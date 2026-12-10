@@ -1,16 +1,30 @@
 # Off-GitHub Archival Files — Register
 
-Generated 2026-11-22T17:09:18Z by `scripts/off_github_manifest_v1.py` v1.0. Read-only scan; nothing was moved or deleted.
+Generated 2026-12-10T14:11:30Z by `scripts/off_github_manifest_v1.py` v1.0. Read-only scan; nothing was moved or deleted.
 
 Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the latest GitHub release. "On GitHub" means the SHA-256 appears in `releases/MANIFEST_v2.2.2.sha256`.
 
-- Distinct files registered: **50**, total 1,359,935,068 bytes (one copy each)
-- Locations registered: 108
+- Distinct files registered: **52**, total 5,141,790,656 bytes (one copy each)
+- Locations registered: 84
 - Candidates skipped because identical to a file on GitHub: 44
-- Roots: git-ignored files in `/Users/scott/Desktop/Archive/aberdeen-group-archive`; `/Users/scott/Desktop/Memoirs/FLORIDA-documents`; `/private/tmp/FLORIDA`; home-folder size-match search of `/Users/scott` (24 same-size files checked)
+- Roots: git-ignored files in `/Users/scott/Desktop/Archive/aberdeen-group-archive`; `/Users/scott/Desktop/Memoirs/FLORIDA-documents`; `/private/tmp/FLORIDA`; home-folder search not run
 - Backup status is **not** asserted here. Time Machine or iCloud copies count only after a separate check.
 
 ## Files
+
+### EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf
+
+- SHA-256: `6e24cca9b84e7a66a9c0eff551237e138993700d2df56bbde91e333873ced163`
+- Size: 3,031,772,582 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf`
+
+### EDS-v-HRS-1992CA003618-reel-2573.pdf
+
+- SHA-256: `774763fb8aa7bb7e858187db774af511d2128238873b2a7508f44dad4c92f09d`
+- Size: 750,083,006 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573.pdf`
 
 ### EDS-v-HRS-1992CA003618-complaint-1992-08-21_ocr.pdf
 
@@ -24,47 +38,38 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `88e1b42d22ce45b1b0ed96bd63d1c447a59871f63d863be32cf4d92f00dff6b7`
 - Size: 256,818,279 bytes
-- Copies: 5 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/run_20261121t161910Z_prod/_source-original/6_08211992_Complaint copy.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/6_08211992_Complaint.pdf`
-  - TRANSIENT /tmp (macOS may delete): `/private/tmp/FLORIDA/6_08211992_Complaint copy.pdf`
-  - TRANSIENT /tmp (macOS may delete): `/private/tmp/FLORIDA/6_08211992_Complaint.pdf`
 
 ### OneDrive_1_9-5-2026.zip
 
 - SHA-256: `bdf77ff53b246d812c4ef9bd4dea452a26e2740d6fe2d1c047daa51f81062f19`
 - Size: 171,070,082 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/OneDrive_1_9-5-2026.zip`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/OneDrive_1_9-5-2026.zip`
 
 ### Presentment_-_08-18-1993.pdf
 
 - SHA-256: `9637210cddc5156391151200dbfa1c998e34a4fa6d2cd6853b606548b5cb8107`
 - Size: 103,572,036 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Presentment_-_08-18-1993.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/Presentment_-_08-18-1993.pdf`
 
 ### 13256 vol 1 of 2.pdf
 
 - SHA-256: `2b8f41d5b349d965859378e909f4929dd491589f17b1b276785060fbf5341a71`
 - Size: 101,640,594 bytes
-- Copies: 4 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/13256 vol 1 of 2.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/13256 vol 1 of 2.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/13256 vol 1 of 2.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/13256 vol 1 of 2.pdf`
 
 ### 1992CA003618_Docket_with_Highlights.pdf
 
 - SHA-256: `eb5483a593277875da3a1c14414f74459c7ea9c4b26c3ba13cafb5dbcdd236d7`
 - Size: 99,062,568 bytes
-- Copies: 3 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/1992CA003618_Docket_with_Highlights.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/1992CA003618_Docket_with_Highlights (1).pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/1992CA003618_Docket_with_Highlights.pdf`
 
 ### AG-13256-vol1.pdf
 
@@ -78,31 +83,25 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `2337a605d3811d4a6a2fbb1f3f0fe6b34c2308202fc84af93b6e45c87f1d0afa`
 - Size: 44,482,083 bytes
-- Copies: 4 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/13256 SSAF.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/13256 SSAF.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/13256 SSAF.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/13256 SSAF.pdf`
 
 ### 12061.pdf
 
 - SHA-256: `87c26ad61fb6070102d7af4261ba0b12f77cb430f66daf196735dc308bdf2691`
 - Size: 42,901,530 bytes
-- Copies: 4 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/12061.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/12061-1992.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/12061.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/12061-1992.pdf`
 
 ### 13256 vol 2 of 2.pdf
 
 - SHA-256: `ade61a15365db6cca5f428975825b27ba1a24277208e2ffc21b71d4a53915fc7`
 - Size: 38,906,731 bytes
-- Copies: 4 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/13256 vol 2 of 2.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/13256 vol 2 of 2.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/13256 vol 2 of 2.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/13256 vol 2 of 2.pdf`
 
 ### AG-12061-p130-166_fixed.pdf
 
@@ -115,55 +114,46 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `d4be6de0d56d195474e85a3a2a73c094359bf3c9502ecf82293dcc4cf233d0bc`
 - Size: 32,056,513 bytes
-- Copies: 4 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/11619.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/11619-1991.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/11619.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/11619-1991.pdf`
 
 ### 12656_ocr.pdf
 
 - SHA-256: `2dc1add1a16a865ed851e576fcecb86d33d4e7913208818381b8da342be55d34`
 - Size: 29,257,616 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/12656_ocr.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12656_ocr.pdf`
 
 ### 11178.pdf
 
 - SHA-256: `96b83b66a971ec45db233436df0ac72208435027efa34c5ef98d53008bc479f9`
 - Size: 25,469,366 bytes
-- Copies: 4 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/11178.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/11178-1986-87.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/11178.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/11178-1986-87.pdf`
 
 ### 12886_ocr.pdf
 
 - SHA-256: `5d271cf19845804edcec0f36fc652b0c42cb43da62c3ca03e90608052709c4dc`
 - Size: 17,379,776 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/12886_ocr.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12886_ocr.pdf`
 
 ### 13287_ocr.pdf
 
 - SHA-256: `ff5b29a3a8d0cda66916a98b9d08691980f882e6fef5c560fd0b93eb4ed0bfe1`
 - Size: 14,248,809 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/13287_ocr.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/13287_ocr.pdf`
 
 ### user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI (1).zip
 
 - SHA-256: `edb7de61be8ddce582876bbfe86fd5da6a3dbb667af4ff78cfb088235e4e4d59`
 - Size: 5,461,411 bytes
-- Copies: 4 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI (1).zip`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI.zip`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI (1).zip`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI.zip`
 
 ### Record_Disposition_Documents_ocr.pdf
 
@@ -183,17 +173,15 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `bba1fe429b0e0a16378f9c26d659a32d376faa27e63b891cc6938101037cab08`
 - Size: 3,613,651 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/12583_ocr.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12583_ocr.pdf`
 
 ### FLORIDA and federal legislation_ the failures of t.pdf
 
 - SHA-256: `fb64fff9b264342fb2a78d812a6938142cbfde2357a321be526ef60e216b0f97`
 - Size: 1,060,092 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/FLORIDA and federal legislation_ the failures of t.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/FLORIDA and federal legislation_ the failures of t.pdf`
 
 ### F4863_20120622DCF10ACCESSFloridaReplacementITNv1.0_ocr.pdf
 

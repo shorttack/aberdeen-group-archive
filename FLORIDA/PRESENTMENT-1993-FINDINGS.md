@@ -2,6 +2,8 @@
 
 Prepared October 26, 2026. This document makes no edits to published papers.
 
+*Updated December 15, 2026 (sweep): the October 1991 MOU is now acquired, as Exhibit B to EDS's August 1992 complaint; the lineage table gives its date as October 4 with Amendment One as of October 18; § 2.2 adds EDS's own allegations about the 1992 IBM study. Logged in `PENDING-CHANGES.md` § 5.*
+
 **Decisions recorded October 26, 2026 (Kastner):**
 1. A compressed, searchable PDF is filed in the GitHub `FLORIDA/` folder.
 2. Rows 55 and 57 are **not** immediate-fix exceptions; all paper changes wait for the sweep and are logged as PENDING-CHANGES rows 55–71.
@@ -59,6 +61,8 @@ It does describe a **second, different IBM capacity study**. The archive must ke
 
 **Reading.** This was a 1992 measurement-based study of a running, untuned system. It is not the 1988 predictive model. It is probably the same IBM methodology family; that is an inference to verify. The grand jury's complaint is about inputs and conditions ("not tuned"), not about the tool. That is consistent with the archive's thesis, not against it. One detail cuts against the "marketing tool" characterization: **IBM's study recommended a smaller machine (860) than the one HRS bought (900).** The decision to oversize was the Secretary's, not IBM's.
 
+**EDS's account, a second interested one.** EDS's 1992 complaint alleges, on information and belief, that HRS bought upgraded equipment directly from IBM without competitive bidding after an IBM "snap-shot" benchmark (Compl. ¶48), and that the 1991 upgrade came out of "secret discussions" between HRS, "including Ms. Viann Hardy," and IBM (¶19). These are a party's allegations, not findings; read them with ¶¶49, 53–55 above, and the same 1988-versus-1992 distinction applies.
+
 **Risk to manage.** A reader who sees "Snapshot … not a valid one … marketing tool" could carry it back to the 1988 SNAP/SHOT modeling. Every paper that discusses SNAP/SHOT needs a one-sentence distinction.
 
 ### 2.3 As-built topology: the machine lineage is now fuller
@@ -68,7 +72,7 @@ The presentment supplies the configuration sequence from 1991 to 1992 that the t
 | Date | Configuration | ¶ |
 |---|---|---|
 | By Oct. 1991 | **IBM 300J** (read: 3090-300J) | 49 |
-| Oct. 18, 1991 (MOU) | 300J upgraded to an **ES/9000-720**; HRS buys a **3090-600J** from EDS; the two are coupled by an **IRLM hookup** | 49–50 |
+| Oct. 4, 1991 (MOU; Amendment One dated as of Oct. 18, which the jury's date most likely refers to, inference) | 300J upgraded to an **ES/9000-720**; HRS buys a **3090-600J** from EDS; the two are coupled by an **IRLM hookup** | 49–50 |
 | 1991–92 | IRLM coupling: "40% or more of the machine's time was used by the machines communicating with each other." Duggar's single-720-with-more-memory recommendation is rejected | 50 |
 | By mid-1992 | HRS "determined that the IRLM hook up was no good and put all the programs on the 720." WIC/PI memory is moved to the 720 | 53 |
 | Mid-Aug. 1992 | **IBM 900** (ES/9021-900) installed without ITRPAC approval | 54 |
@@ -126,7 +130,7 @@ The "40 percent" therefore compresses three costs: IRLM and VTAM path length on 
 
 **This is new to the archive and important.** The archive's account runs through AG 12061's two-part SLA, Webster's finding on the March 1991 assumption error, the August 1992 EDS suit, and the $42.8 million settlement. That account treats EDS as still bound by its performance standards. If the grand jury's reading of the MOU is right, the State signed away its leverage in October 1991. That is seven months before the May 1992 test at 2.8 minutes, and before HRS's warranty claim, which Hardy urged in ¶100.
 
-The two accounts conflict: Hardy's testimony assumes a live warranty, and the jury says the MOU released EDS. The MOU itself is now the highest-value document the archive lacks. It also explains the 65/35 hardware cost split.
+The two accounts conflict: Hardy's testimony assumes a live warranty, and the jury says the MOU released EDS. The MOU itself was then the highest-value document the archive lacked. It also explains the 65/35 hardware cost split. **Acquired, November 2026:** the signed MOU and Amendment One are Exhibit B to EDS's August 21, 1992 complaint (pp. 44–52). It is narrower than the jury's reading: it keeps a capacity test (¶1D) and tuning (¶1F), and removes the benchmark as a deliverable for Tasks 12–15 once the upgrade is installed (¶3A); see the main report § 5.
 
 ### 2.5 Money: the $5.1 million upgrade problem
 
@@ -278,4 +282,4 @@ B1. File this document's § 2 as `FLORIDA/PRESENTMENT-1993-FINDINGS.md` on GitHu
 1. **Now, no approval needed:** A1 (done), A4, A5, B1, D1 through D3, and appending rows 55–71.
 2. **Your decision:** the A2 and A3 folder, and whether row 55, 57, or both are immediate-fix exceptions.
 3. **On your sweep instruction:** rows 55–69 and 71 across the papers, with Step E finding aids.
-4. **Records:** a new request for the MOU and the 1992 Snapshot. The best routes are probably DCF and State Archives; they need drafts and your approval before sending.
+4. **Records:** a new request for the MOU (acquired November 2026 from the court file; see above) and the 1992 Snapshot. The best routes are probably DCF and State Archives; they need drafts and your approval before sending.

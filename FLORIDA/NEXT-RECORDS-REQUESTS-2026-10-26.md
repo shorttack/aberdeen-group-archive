@@ -2,12 +2,14 @@
 
 Prepared October 26, 2026. **Drafts 1–4 were sent October 26, 2026 at 2:06 PM EDT from Gmail, with Kastner's approval.** Draft 1 went as a reply to Patti on the P022996-082026 thread. The State Archives inquiry (row 5) has not been sent.
 
+*Updated December 15, 2026 (sweep): target 2, the MOU, is acquired from the court file and its date corrected; the DCF ITN request is answered; the follow-on DCF request and the new targets from the 1992 complaint are added to the sequence. The sent texts of the drafts below are left as sent. Logged in `PENDING-CHANGES.md` § 5.*
+
 ## Targets
 
 The presentment points to three documents the archive does not have:
 
 1. **The change from a distributed to a centralized system, around October 1989.** EDS proposed it, Secretary Coler signed off without a rebid, and ITRPAC and the IRC approved it (¶¶36–39).
-2. **The October 18, 1991 HRS–EDS Memorandum of Understanding (MOU).** It covered the 720 and 600J hardware and a 65/35 cost split. The presentment says it waived EDS's performance requirements (¶49).
+2. ~~The October 18, 1991 HRS–EDS Memorandum of Understanding (MOU).~~ **Acquired November 2026** as Exhibit B to EDS's August 21, 1992 complaint (pp. 44–52). The MOU is dated **October 4, 1991**; Amendment One is dated as of October 18, 1991, which the presentment's date most likely refers to (inference). Earlier text here gave October 18 as the MOU's date. It covered the 720 and 600J hardware and a 65/35 cost split. The presentment says it waived EDS's performance requirements (¶49); the document is narrower (main report § 5).
 3. **The 1992 IBM "Snapshot" capacity study and Secretary Williams's executive summary to the Governor** (¶53).
 
 ## Sequence
@@ -19,7 +21,10 @@ The presentment points to three documents the archive does not have:
 | 3 | **DMS: ITRPAC records, 1988–1993** | publicrecords@dms.myflorida.com ([EOG open-government contacts](https://www.flgov.com/eog/sites/default/files/documents/Open%20Government%20Contact%20by%20Agency.pdf)) | ITRPAC approved both the centralization and the 720/600 coupling. Official meeting minutes are permanent records ([GS1-SL Item #32](https://files.floridados.gov/media/706717/gs1-sl-june-2023.pdf)) | None |
 | 4 | **USDA appeal, 2026-FNS-07231-F** | SM.fn.APPEALS-FNA@usda.gov, subject "FOIA APPEAL" (per the September 11 letter) | The search was inadequate on its face; FNS demonstrably created FLORIDA records | **December 10, 2026.** Send by about November 20 |
 | 5 | **State Archives reference inquiry** | State Archives reference desk, 850-245-6719 (email address from the [catalog FAQ page](https://dos.fl.gov/library-archives/archives/research/catalog-faq/)) | Fallback custodian for ITRPAC, IRC, Governor Martinez and Chiles, and HRS Secretary files. The catalog first needs a manual search; the site would not load for automated reading | None |
-| Hold | DCF ITN P257878-072926 | Status check | Outstanding since July 28; last checked October 14. Check economically, by Gmail only | — |
+| ~~Hold~~ Closed | DCF ITN P257878-072926 | — | **Answered:** produced by November 21, 2026, 22 PDFs (ITN, Q&A, Addenda 1–15, award record) | — |
+| Sent | DCF follow-on, P270441-112226 | DCF Public Records Center | ITN 03F12GC1 supporting documents, response-time definition and monthly reports, call-centre data, executed Deloitte contract, s. 287.057(1)(c) determination. Sent by Kastner November 22, 2026; acknowledged by DCF's Office of General Counsel December 9, 2026 at 9:01 AM ET ("received and is being reviewed"). No production, fee estimate or denial yet | — |
+| Not drafted | New targets from the 1992 complaint | Leon County Clerk; DCF | Letters E1115 (EDS, Mar. 28, 1991) and H1246 (Aug. 23, 1991) on the benchmark worker activities; Contract Amendment 3 (Dec. 1990; pages that appear to be it are on Reel 2573, pp. 1327–1336, archive OCR, image read needed before it is struck); the 1992 HRS–IBM acquisition, bid #92-6BC. The amended complaint (Nov. 9, 1992) is found on Reel 2573 at pp. 633–714 | — |
+| Not drafted | HRS/DCF data-center workload inventory, 1993–1998 | DCF | Would show whether any other application moved onto the FLORIDA hosts after 1993; no source shows one | — |
 | Later | DFS (Comptroller) payment files for EDS task payments and the $9.15M IBM payment | DFS public records | Lower priority; corroborates figures already sourced | — |
 
 ---
@@ -60,6 +65,8 @@ This message clarifies, and does not expand, my request **2027-HHS-FOIA-000263**
 
 1. **An APD Update, about October 1989 to 1990,** reflecting Florida HRS's change of the FLORIDA system design from a **distributed** to a **centralized** architecture after the May 15, 1989 award to EDS Federal Corporation. Also requested: ACF/FSA's (or OCSE's) approval or disapproval of that change, and any federal study or comment on centralized versus distributed designs.
 2. **An APD Update, about October 1991,** covering an HRS–EDS Memorandum of Understanding of October 18, 1991, under which IBM upgraded the system's mainframe and HRS purchased a second mainframe. Also requested: the federal approval.
+
+*[Note added December 15, 2026, outside the text as sent: the MOU is dated October 4, 1991; October 18 is the date of its Amendment One. The request remains valid for the APD Update.]*
 3. **An APD Update or federal-financial-participation request, 1992–93,** for the IBM ES/9021-900 computer installed in August 1992. The State paid $9,150,000 on February 12, 1993.
 
 These are useful search anchors for the regional office files (Atlanta, Region IV) and for any records transferred to the Federal Records Center or the National Archives. If the records were destroyed, please identify the records schedule and disposition date.

@@ -53,7 +53,7 @@ The archive now has three primary-source snapshots of the FLORIDA System hardwar
 | Period | Production processor | Source |
 |---|---|---|
 | Pre-August 1992 | Two-mainframe configuration; interim single-mainframe **IBM ES9000/720** (OCR renders "9000/720" and "ES9000/720" inconsistently — see § 9) | 12061 ¶¶18, ¶¶49–59 |
-| August 1992 – 1995 | **IBM ES9021/900**, installed "on a trial basis" August 1992, upgraded from the ES9000/720 which "had been deemed inadequate" | 12061 ¶18; 12581 ¶9 |
+| August 1992 – 1995 | **IBM ES9021/900**, installed "on a trial basis" August 1992, upgraded from the ES9000/720 which "had been deemed inadequate". A December 1992 capacity review by John O. Ethridge and John Morais (Cutler-Williams engagement) for the HRS Technology Centre recommended acquiring it and spreading the workload across the 900 ("FLIH") and the 3090-600J ("FLIF"); that this review is what turned the trial into a purchase is inference (added December 15, 2026) | 12061 ¶18; 12581 ¶9; Reel 2573 pp. 904–927 |
 | April 1995 – 1998 | **IBM ES9021/982**, eight processors, installed April 22–23, 1995 at $5,438,079.75 | 12581 ¶¶9, ¶23 |
 | 1998 | **Three-machine Sysplex**: ES9021-982, 9672-R83, 9672-R44; no 3090 | 13287 pp. 15–16 |
 

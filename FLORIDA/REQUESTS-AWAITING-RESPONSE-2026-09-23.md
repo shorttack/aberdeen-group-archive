@@ -3,6 +3,14 @@
 As of September 23, 2026, reconciled against the connected Gmail account, the USDA final-response PDF, and the Mac's current records-request log. Three governmental request tracks remain awaiting a substantive response; several previously described as unanswered have already been answered.
 
 
+## Update, December 15, 2026 (sweep; supersedes the rows it names below)
+
+| Request | Status |
+|---|---|
+| DCF ITN 03F12GC1 (P257878-072926) | **Answered: closed.** Produced by November 21, 2026, 22 PDFs (ITN v1.0, Q&A, Addenda 1–15, award record). Fee and exact production date still to be read from the DCF portal or Gmail. |
+| **DCF ITN follow-on (P270441-112226) (new)** | **Sent** by Kastner November 22, 2026; logged by DCF as received that day; **acknowledged December 9, 2026 at 9:01 AM ET** by DCF's Office of General Counsel, "received and is being reviewed." No production, fee estimate or denial yet. Keep open. |
+| Leon County Clerk: EDS v. HRS civil file, 1992 CA 003618 | **Partly answered.** The complaint was received in November 2026; microfilm Reel 2573 (case 92-3618, 1,968 pages, PDF created December 4, 2026) and then Reel 2574 followed. Ask the Clerk which further reels, if any, hold the rest of 92-3618. |
+
 ## Current status: October 26, 2026 (supersedes the September 23 tables below)
 
 | Request | Status |

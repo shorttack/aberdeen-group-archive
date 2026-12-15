@@ -137,8 +137,8 @@ Share the narrative (`<TOPIC>_NARRATIVE_v1.md`). Rewrites (voice, citation forma
 **Runtime for Phase 3.** Cloud is the current default because no locked fixture yet exists for Kastner-voice narrative drafting, and voice fidelity to `kastner_voice_prompt_v1.md` is the accuracy criterion that matters. This is under active revision:
 
 - The Databases study (`DB_LONGITUDINAL_DOSSIER_v2.md` → `RDBMS_NARRATIVE_KASTNER_v1.md`) is the designated Phase-3-narrative fixture pending Pete's approval. Once frozen, it becomes the yardstick.
-- The Lane-C bakeoff runs cloud frontier vs. current Ollama incumbent (Qwen 3.5 27B MLX) vs. PPLX Qwen 3.8 27B via Hybrid, judged by Pete on voice + factual fidelity. See `local-model-upgrade-gates` → Kastner-voice narrative workload.
-- **The 64GB M5 Pro Mac mini (arriving October 2026) changes what “local” can mean for this workload.** At 64GB unified memory a substantially larger MLX model becomes viable — rerun the bakeoff after cutover with any new candidate that clears Gates 0–4.
+- The Lane-C bakeoff (verdict v2, 2026-10-13) made Ollama `qwen3.8:27b-mlx` the local workload-4 incumbent, judged by Pete on voice + factual fidelity. Local reasoning passes use the thinking model, Ollama `qwen4:35b-a3b-nvfp4` (designated 2026-12-11). See the model roster in `local-model-upgrade-gates`.
+- **The 64GB M5 Pro Mac mini (in service since October 2026) changes what “local” can mean for this workload.** At 64GB unified memory a substantially larger model becomes viable — rerun the bakeoff with any new candidate that clears Gates 0–4.
 - Until the bakeoff concludes, run local narrative drafts in parallel with cloud on any study Pete authorizes as a comparison; do not silently substitute.
 
 ### `kw ask` availability caveat (both phases)

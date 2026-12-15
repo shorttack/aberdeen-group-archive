@@ -1,11 +1,11 @@
 # Off-GitHub Archival Files — Register
 
-Generated 2026-12-10T14:11:30Z by `scripts/off_github_manifest_v1.py` v1.0. Read-only scan; nothing was moved or deleted.
+Generated 2026-12-10T14:11:30Z by `scripts/off_github_manifest_v1.py` v1.0. Read-only scan; nothing was moved or deleted. Two entries (reel 2574) were added by hand by the AI agent on 2026-12-15 without a rescan; the next script run will regenerate them.
 
 Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the latest GitHub release. "On GitHub" means the SHA-256 appears in `releases/MANIFEST_v2.2.2.sha256`.
 
-- Distinct files registered: **52**, total 5,141,790,656 bytes (one copy each)
-- Locations registered: 84
+- Distinct files registered: **54**, total 7,803,107,308 bytes (one copy each)
+- Locations registered: 86
 - Candidates skipped because identical to a file on GitHub: 44
 - Roots: git-ignored files in `/Users/scott/Desktop/Archive/aberdeen-group-archive`; `/Users/scott/Desktop/Memoirs/FLORIDA-documents`; `/private/tmp/FLORIDA`; home-folder search not run
 - Backup status is **not** asserted here. Time Machine or iCloud copies count only after a separate check.
@@ -18,6 +18,20 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 - Size: 3,031,772,582 bytes
 - Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf`
+
+### EDS-v-HRS-1992CA003618-reel-2574_ocr.pdf
+
+- SHA-256: `73f520d0da112b7b6b2e3884d488f70c5c944c44158132d8dcdf978295e39ce8`
+- Size: 1,541,351,938 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574_ocr.pdf`
+
+### EDS-v-HRS-1992CA003618-reel-2574.pdf
+
+- SHA-256: `bb1dd20a7dcbb342da37642dfa871d5bb6501e9c6381e0b296375be5a73a884d`
+- Size: 1,119,964,714 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574.pdf`
 
 ### EDS-v-HRS-1992CA003618-reel-2573.pdf
 

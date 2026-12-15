@@ -3,10 +3,10 @@ name: local-model-upgrade-gates
 description: "Five-gate decision flow for evaluating ANY candidate local LLM (Qwen, Gemma, Llama, Mistral, etc.) before pulling and refactoring. Use when Pete receives a Perplexity Events notification about a new local model, asks 'should I upgrade to model X', mentions a new Ollama release, or proposes swapping the LOCAL_MODEL constant in _llm_helper. Codifies the lesson from §11q (2026-06-02): a 20 GB Qwen 3.6 pull + 4 hours of bug-chasing was avoidable with 5 minutes of paper review. Gate 0 (added 2026-06-14) requires reading Perplexity_Only/OLLAMA_GOTCHAS.md so institutional memory enters the evaluation before benchmark reading. Locks identical fixtures (Phase 3 wiki gen + kw_ask synthesis + Pass C scoring) across all future evaluations so models are comparable apples-to-apples regardless of family."
 metadata:
   author: pete-kastner
-  version: '1.4'
+  version: '1.6'
   created: '2026-06-02'
-  updated: '2026-10-13'
-  changelog: 'v1.5 (2026-10-13) records the M5 Pro 64GB re-run: Ollama qwen3.8:27b-mlx replaces qwen3.6:35b-mlx as workload-4 incumbent by Pete blind ranking; workloads 1-3 unchanged; v1.4 (2026-09-28) records the workload-4 bakeoff verdict (Ollama qwen3.6:35b-mlx incumbent), updates Gate 6 so Ollama writes and Hybrid/PPLX never writes, and demotes sidecar/anchor pre-filters to a separate validation pass; v1.3 (2026-09-06) added workload-4 protocol requirements from the Hybrid smoke test; v1.2 (2026-06-14) rescales Pass C fixture to canonical 1-5 (matches master); v1.1 added Gate 0'
+  updated: '2026-12-11'
+  changelog: 'v1.6 (2026-12-11) designates Ollama qwen4:35b-a3b-nvfp4 as the local thinking model, adds the current model roster, and corrects the stale workload-4 model in the Gate 6 decision rule; workloads 1-4 unchanged; v1.5 (2026-10-13) records the M5 Pro 64GB re-run: Ollama qwen3.8:27b-mlx replaces qwen3.6:35b-mlx as workload-4 incumbent by Pete blind ranking; workloads 1-3 unchanged; v1.4 (2026-09-28) records the workload-4 bakeoff verdict (Ollama qwen3.6:35b-mlx incumbent), updates Gate 6 so Ollama writes and Hybrid/PPLX never writes, and demotes sidecar/anchor pre-filters to a separate validation pass; v1.3 (2026-09-06) added workload-4 protocol requirements from the Hybrid smoke test; v1.2 (2026-06-14) rescales Pass C fixture to canonical 1-5 (matches master); v1.1 added Gate 0'
   scope: kastner-aberdeen-archive
 ---
 
@@ -140,6 +140,19 @@ No contestant passed every mechanical pre-filter (length, sidecar, coverage), so
 **Rollback (one line):** in this file, change the Gate 6 Ollama row's `workload 4 incumbent: qwen3.8:27b-mlx` back to `workload 4 incumbent: qwen3.6:35b-mlx`. No code constant holds the workload-4 model; `LOCAL_MODEL` in `_llm_helper_v4.py` (`qwen3.5:27b-mlx`) serves workloads 1-3 and was not touched.
 
 **Known prompt gaps that confound workload-4 runs (not yet fixed, fixture is LOCKED):** the prompt names `kastner_voice_prompt_v1.md` and README §5 by path but does not include their text, and it gives no chapter thesis or scope, so each model picks its own path through the six-chapter dossier. Any fix is a fixture change and needs a fresh incumbent baseline.
+
+**Current local model roster (as of 2026-12-11, M5 Pro 64GB, Ollama client 0.40.21).** This table is the single place to look up which model holds which role. Change a role here, then update the matching row in Gate 6.
+
+| Role | Model | Status |
+|---|---|---|
+| Local thinking model (reasoning passes, thinking enabled) | Ollama `qwen4:35b-a3b-nvfp4` (35.9 GB, pulled 2026-12-10) | Designated by Pete 2026-12-11. No locked-fixture or blind-ranking result recorded yet. |
+| Workloads 1-3 (Phase 3 wiki gen, `kw_ask`, Pass C) | Ollama `qwen3.5:27b-mlx` | `LOCAL_MODEL` in `_llm_helper_v4.py`; unchanged |
+| Workload 4 (Kastner-voice drafting) | Ollama `qwen3.8:27b-mlx` | Incumbent since 2026-10-13 |
+| Secondary drafting/critique | Ollama `qwen3.6:35b-mlx` | Kept installed by the 2026-10-13 verdict |
+| Embeddings | Ollama `bge-m3:latest` | Production `kw ask` retrieval |
+| Hybrid/PPLX | `pplx-computer-qwen-3-6-35b-a3b-mlx-20260709` | App-managed; critique only, never writes |
+
+Thinking-model rules: the Qwen 3.x `"think": false` rule (Gate 0) covers the non-thinking extraction workloads. It does not apply to the thinking role, so run the thinking model with thinking on. Do not move workloads 1-4 onto the thinking model without passing Gates 3-5 for that workload. Rollback: change the thinking-model row back to "none designated." No code constant holds this role.
 
 **Workload-4 protocol requirements (v1.3, revised by the verdict).** The 2026-09-06 smoke test (`Perplexity_Only/SMOKE_TEST_local_model_2026-09-06.md`) set three requirements for every contestant:
 
@@ -288,7 +301,7 @@ For all families, prefer MLX-native tags over GGUF on Pete's M4 Pro Mac mini. ML
 
 | Runtime | What it is | Fits which workloads | Fixture history |
 |---|---|---|---|
-| **Ollama on Mac** | Direct Ollama server, MLX-native tags preferred, incumbent for all archive workloads | Phase 3, `kw_ask`, Pass C, and Kastner-voice narrative drafting (workload 4 incumbent: `qwen3.8:27b-mlx`, since 2026-10-13). The only runtime with a locked fixture regime today. | Pass C has Layer-2 κ history at 0.331 (Qwen 3.5 27B MLX); workload 4 has the 2026-09-07 blind-ranking baseline. |
+| **Ollama on Mac** | Direct Ollama server, MLX-native tags preferred, incumbent for all archive workloads | Phase 3, `kw_ask`, Pass C, and Kastner-voice narrative drafting (workload 4 incumbent: `qwen3.8:27b-mlx`, since 2026-10-13; local thinking model: `qwen4:35b-a3b-nvfp4`, since 2026-12-11). The only runtime with a locked fixture regime today. | Pass C has Layer-2 κ history at 0.331 (Qwen 3.5 27B MLX); workload 4 has the 2026-09-07 blind-ranking baseline. |
 | **Hybrid / PPLX** | Cloud-orchestrated with local model (PPLX Qwen 3.6 35B A3B MLX) invoked for gated steps. App-managed; no Terminal, no Ollama. | Interactive Computer sessions where cloud planning + one-shot local reads are the shape of the work. Not scriptable from `pipeline_canonical_v3.sh`. | Workload 4 only: ranked 3rd of 5 (2026-09-07). |
 | **Cloud** | Frontier cloud models via Computer | Orchestration, web and restricted-source retrieval, assimilation and QA, Phase 1/2 interpretive synthesis, secondary narrative critique over public archive content, any workload needing cross-archive breadth. | Not applicable to this skill's regime. |
 
@@ -296,10 +309,10 @@ For all families, prefer MLX-native tags over GGUF on Pete's M4 Pro Mac mini. ML
 
 1. **Batch, scripted, reproducibility-critical work (Phase 3 wiki gen, Pass C, `kw_ask` at scale)** → **Ollama on Mac.** Hybrid's orchestration model does not support unattended overnight runs driven by `pipeline_canonical_v3.sh`, and its lack of fixture history means adopting it for Pass C would invalidate prescience-score comparability. This is not a quality claim about PPLX; it is a claim about the runtime's fit to the surrounding tooling.
 2. **Interactive, one-shot, human-in-the-loop work (Phase 2 v2 ingest, narrow verification passes, ad-hoc `kw ask`-like questions when the bridge sandbox blocks localhost)** → **Hybrid/PPLX is a legitimate first-class option.** Zero cloud credits, runs entirely on the Mac, sensible when the question is bounded and the answer is not headed for a master CSV. Hybrid/PPLX never writes Kastner-voice prose.
-3. **Narrative drafting (workload 4)** → **Ollama `qwen3.6:35b-mlx`.** Ollama writes; cloud and Hybrid/PPLX orchestrate, research, and critique. For serious research, gather independent perspectives from the top four bakeoff contestants and synthesize before the Ollama writing pass. `kastner-build-study-on-mac` implements this split.
+3. **Narrative drafting (workload 4)** → **Ollama `qwen3.8:27b-mlx`.** Ollama writes; cloud and Hybrid/PPLX orchestrate, research, and critique. For serious research, gather independent perspectives from the top four bakeoff contestants and synthesize before the Ollama writing pass. `kastner-build-study-on-mac` implements this split.
 4. **Never mix runtimes on a single load-bearing pipeline invocation.** A Pass C run is Ollama end-to-end or it is not a Pass C run; a Hybrid narrative pass is Hybrid end-to-end.
 
-**Post-M5-Pro-cutover (October 2026):** re-run the workload-4 bakeoff on the same locked dossier and prompt, with `qwen3.6:35b-mlx` as the M4 baseline to beat plus any 40-70B MLX candidate that clears Gates 0-2. Score sidecar and anchor compliance separately from Pete's blind ranking. Do not assume the runtime split above is stable across hardware changes.
+**Post-M5-Pro-cutover (October 2026, completed 2026-10-13 as verdict v2):** re-run the workload-4 bakeoff on the same locked dossier and prompt, with `qwen3.6:35b-mlx` as the M4 baseline to beat plus any 40-70B MLX candidate that clears Gates 0-2. Score sidecar and anchor compliance separately from Pete's blind ranking. Do not assume the runtime split above is stable across hardware changes.
 
 ## Anti-Patterns (don't repeat §11q)
 

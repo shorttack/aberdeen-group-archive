@@ -4,7 +4,7 @@
      DO NOT hand-edit. Do NOT copy these numbers into prose elsewhere —
      link to this file instead. Regenerate after every masters/rebuild change. -->
 
-_Generated 2026-07-20T14:23:49Z from `db/kastner.duckdb`._
+_Generated 2026-12-15T20:39:25Z from `db/kastner.duckdb`._
 
 ## Corpus shape
 | Metric | Count |
@@ -18,11 +18,11 @@ _Generated 2026-07-20T14:23:49Z from `db/kastner.duckdb`._
 ## Long-horizon (holistic) prescience
 | Metric | Count |
 |---|---:|
-| Observation-level scores (`_master_prescience_scores.csv`) | 21,828 |
-| Observations carrying a long-horizon score | 21,575 |
+| Observation-level scores (`_master_prescience_scores.csv`) | 21,854 |
+| Observations carrying a long-horizon score | 21,601 |
 | Verdict enum = high | 140 |
-| Verdict enum = medium | 470 |
-| Verdict enum = low | 506 |
+| Verdict enum = medium | 472 |
+| Verdict enum = low | 504 |
 | Verdict enum = not-applicable | 401 |
 | `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 913 |
 | `prescience_mean ≥ 3.5` (tight) | 89 |

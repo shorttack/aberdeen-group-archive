@@ -8,6 +8,8 @@
 
 **Figures:** every number in this note is in the companion workbook, `KALMES-DEPOSITION-1995-FIGURES.xlsx`.
 
+**Added December 16, 2026 (sweep).** The Special Master's Final Report of August 14, 1995 (Reel 2574 pp. 1677–1741, image-checked by Kastner) makes the modelling gap a finding of fact after trial. It is no longer only Kalmes's concession. "By no later than June 1991, EDS had discovered the source of the problem", two internal transactions rather than one per screen (p. 7), and EDS "Signed the MOU knowing it had made a capacity modeling error and that HRS was unaware of the mistake" (p. 27). The report calls 3.69 million a day the capacity "at 80 percent utilization" (pp. 28, 35), where this note, following MAXIMUS, calls it the saturation point. Both readings stand; neither is reconciled with the other. The 95 percent/7 s standard is the Special Master's gap-fill (pp. 37–39), as § 5 says.
+
 ## 1. Kastner's reading, December 9, 2026
 
 Recorded as he gave it. My assessment follows each item.

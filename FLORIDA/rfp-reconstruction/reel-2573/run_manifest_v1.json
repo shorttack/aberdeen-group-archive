@@ -1,0 +1,17 @@
+{
+  "script": "extract_rfp_refs_v1",
+  "written_by": "agent (Perplexity Computer)",
+  "reel": "2573",
+  "ocr_md": "/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/sources/courts/eds-v-hrs-1992CA003618-reel-2573-ocr.md",
+  "ocr_md_sha256": "0c37b9426ce9160e3904a740cc99d8f44aa480e441a5888f3cac69c3f9365c1e",
+  "pdf": "/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573.pdf",
+  "pdf_bytes": 750083006,
+  "pages": 1968,
+  "pass1_hits": 419,
+  "pass1_windows": 222,
+  "model": "qwen3.6:35b-mlx",
+  "status": "not citation-verified",
+  "started": "2026-12-16T16:57:38",
+  "records": 304,
+  "finished": "2026-12-16T16:57:38"
+}

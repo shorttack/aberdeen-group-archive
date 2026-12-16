@@ -11,7 +11,7 @@
 1. **Pleadings, memoranda and exceptions are advocacy.** Statements in EDS's or HRS's papers are that party's allegations or arguments. Cite them as "HRS argued (Reel 2573 p. N)".
 2. **Testimony quoted inside a memorandum is the party's excerpt**, not the transcript itself. Where a memorandum quotes trial-transcript pages ("TT 2383", "Tr. 2410"), cite the transcript page and the reel page, and note that the excerpt was chosen by the filer. EDS's memorandum (p. 1141) accuses HRS of selective quotation from the same testimony; both excerpts are recorded below.
 3. **Orders, the special master's recommended order, and the final judgment are adjudications.** They can be cited as findings of the tribunal.
-4. **The special master's Final Report and Recommendation (August 14, 1995) has not been located in the reel in this first pass.** The reel holds the recommended order and many quotations from the report ("Webster at p. 17"). It remains a collection target.
+4. **Resolved December 16, 2026: the Final Report is on Reel 2574, pp. 1677–1741 (see REEL-2574-EDS-v-HRS-FINDINGS.md).** Earlier text: the special master's Final Report and Recommendation (August 14, 1995) has not been located in the reel in this first pass. The reel holds the recommended order and many quotations from the report ("Webster at p. 17"). It remains a collection target.
 
 ## Provenance
 

@@ -128,7 +128,7 @@ The "40 percent" therefore compresses three costs: IRLM and VTAM path length on 
 
 ¶49: "all performance requirements that EDS was responsible for were waived. This Memorandum released EDS from further obligation." ¶80 adds that IRC staff "did not know" the MOU released EDS.
 
-**This is new to the archive and important.** The archive's account runs through AG 12061's two-part SLA, Webster's finding on the March 1991 assumption error, the August 1992 EDS suit, and the $42.8 million settlement. That account treats EDS as still bound by its performance standards. If the grand jury's reading of the MOU is right, the State signed away its leverage in October 1991. That is seven months before the May 1992 test at 2.8 minutes, and before HRS's warranty claim, which Hardy urged in ¶100.
+**This is new to the archive and important.** The archive's account runs through AG 12061's two-part SLA, Webster's finding on the 1991 assumption error (cause found "by no later than June 1991", Final Report p. 7; earlier versions said March 1991), the August 1992 EDS suit, and the $42.8 million settlement. That account treats EDS as still bound by its performance standards. If the grand jury's reading of the MOU is right, the State signed away its leverage in October 1991. That is seven months before the May 1992 test at 2.8 minutes, and before HRS's warranty claim, which Hardy urged in ¶100.
 
 The two accounts conflict: Hardy's testimony assumes a live warranty, and the jury says the MOU released EDS. The MOU itself was then the highest-value document the archive lacked. It also explains the 65/35 hardware cost split. **Acquired, November 2026:** the signed MOU and Amendment One are Exhibit B to EDS's August 21, 1992 complaint (pp. 44–52). It is narrower than the jury's reading: it keeps a capacity test (¶1D) and tuning (¶1F), and removes the benchmark as a deliverable for Tasks 12–15 once the upgrade is installed (¶3A); see the main report § 5.
 
@@ -153,7 +153,7 @@ The two accounts conflict: Hardy's testimony assumes a live warranty, and the ju
 | Centralization change | not in the archive | **c. October 1989** (¶36) |
 | ITRPAC after-the-fact approval of the 900 | AG 12061, Dec. 29, 1992 | Agrees; Comptroller Lewis's letter of Dec. 28, 1992 to Meggs (¶57) |
 
-The March 1991 discovery of EDS's capacity-assumption error (Webster) can now be placed precisely. It came after the vendor's own March–April warning to slow down and before a July 1, 1991 cutover that HRS ordered over objections.
+The 1991 discovery of EDS's capacity-assumption error can now be placed precisely: Kalmes was "surprised" in March, and Webster's Final Report (p. 7) puts the discovery of the cause no later than June. It came after the vendor's own March–April warning to slow down and before a July 1, 1991 cutover that HRS ordered over objections.
 
 ### 2.7 Oversight: the strongest support yet for "no independent validation"
 

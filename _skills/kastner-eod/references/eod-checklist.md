@@ -6,7 +6,7 @@ git steps by hand instead of `scripts/eod.sh`.
 ## Pre-flight (before running eod.sh)
 
 1. Notes-dir check (kastner-github rule): `git -C ~/Repos/kastner-aberdeen-wiki status --porcelain wiki/notes/` — if non-empty, those notes ride in the wiki commit or get a one-line deferral note in WORKLIST.
-2. WORKLIST refreshed for today (mirror rule A: `WORKLIST_<date>.md` and `WORKLIST.md` byte-identical; repo path is always `WORKLIST.md`).
+2. WORKLIST refreshed for today (mirror rule A: `WORKLIST_<date>.md` and `WORKLIST.md` byte-identical; repo path is always `in-process/WORKLIST.md`).
 3. If releasing: `releases/RELEASE_NOTES_v<VERSION>.md` exists in the archive repo.
 
 ## Flag reference

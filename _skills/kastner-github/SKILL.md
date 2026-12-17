@@ -27,7 +27,7 @@ Established 2026-05-26. This is the operating rhythm for Pete's archive work —
 
 ### Session start
 
-1. If this is the first interaction of a new calendar day, route through the **`kastner-new-day`** skill — it fetches `WORKLIST.md` from `shorttack/aberdeen-group-archive` root and writes the dated workspace file `/home/user/workspace/WORKLIST_<YYYY_MM_DD>.md`. Otherwise, today's dated file should already exist in workspace — keep using it.
+1. If this is the first interaction of a new calendar day, route through the **`kastner-new-day`** skill — it fetches `in-process/WORKLIST.md` from `shorttack/aberdeen-group-archive` and writes the dated workspace file `/home/user/workspace/WORKLIST_<YYYY_MM_DD>.md`. Otherwise, today's dated file should already exist in workspace — keep using it.
 2. Optionally fetch the tail of `_decisions_log.md` for recent state
 3. Summarize: ship state, current "Next up" item, anything done in previous session not yet cleared
 4. Propose **one concrete next action** — don't list 5 options, pick the one that makes most sense
@@ -56,7 +56,7 @@ If Pete says "checkpoint" — push the in-flight changes via the end-of-day batc
    ```
    If the output is non-empty, the EOD commit MUST either (a) include those notes in the wiki-repo batch commit, or (b) be explicitly deferred with a one-line note in today's WORKLIST under "Done this session" explaining why (e.g. "draft note left uncommitted pending Pete review — wiki/notes/note-foo-2026-06-13.md"). Never silently leave notes uncommitted.
 3. Update today's dated `/home/user/workspace/WORKLIST_<YYYY_MM_DD>.md`: refresh "Last updated" stamp, move completed items to "Done this session", append any new backlog items that emerged
-4. **File-mapping rule for the WORKLIST (mirror rule A)**: workspace holds two byte-identical copies all day — `WORKLIST_<YYYY_MM_DD>.md` (the edit target) and `WORKLIST.md` (the mirror, re-copied after every edit). Repo path is **always** `WORKLIST.md` at archive root (unsuffixed, no date). At EOD, refresh the mirror one final time, then commit `/home/user/workspace/WORKLIST.md` verbatim to repo path `WORKLIST.md` so tomorrow's `kastner-new-day` fetch finds it. The prior session's `WORKLIST_<prior-date>.md` stays in workspace for forensics — do **not** delete or commit it. Never edit `WORKLIST.md` directly.
+4. **File-mapping rule for the WORKLIST (mirror rule A)**: workspace holds two byte-identical copies all day — `WORKLIST_<YYYY_MM_DD>.md` (the edit target) and `WORKLIST.md` (the mirror, re-copied after every edit). Repo path is **always** `in-process/WORKLIST.md` (unsuffixed, no date; moved from the archive root in v2.4.0). At EOD, refresh the mirror one final time, then commit `/home/user/workspace/WORKLIST.md` verbatim to repo path `in-process/WORKLIST.md` so tomorrow's `kastner-new-day` fetch finds it. The prior session's `WORKLIST_<prior-date>.md` stays in workspace for forensics — do **not** delete or commit it. Never edit `WORKLIST.md` directly.
 
    Pre-commit sanity check (run before staging the blob):
    ```bash
@@ -72,7 +72,7 @@ If Pete says "checkpoint" — push the in-flight changes via the end-of-day batc
 
    ```bash
    TODAY=$(date +%Y-%m-%d)   # or the session date in America/New_York
-   COMMITTED_STAMP=$(gh api /repos/shorttack/aberdeen-group-archive/contents/WORKLIST.md \
+   COMMITTED_STAMP=$(gh api /repos/shorttack/aberdeen-group-archive/contents/in-process/WORKLIST.md \
      --jq '.content' | base64 -d | grep -m1 'Last updated' | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}')
    echo "today=$TODAY  committed WORKLIST stamp=$COMMITTED_STAMP"
    # HARD GATE: if $COMMITTED_STAMP != $TODAY, EOD is NOT done — the worklist commit
@@ -325,10 +325,10 @@ print(f'PDFs: {len(pdfs)}')
 
 ## URL encoding for paths with spaces
 
-Some Kastner paths contain spaces (e.g., `Kastner Memoir/`). The contents API expects URL-encoded paths:
+Some Kastner paths contain spaces (e.g., the FLORIDA paper filenames). The contents API expects URL-encoded paths:
 
 ```bash
-gh api /repos/shorttack/aberdeen-group-archive/contents/Kastner%20Memoir \
+gh api "/repos/shorttack/aberdeen-group-archive/contents/FLORIDA/Making%20It%20Workable%20%20FLORIDA%20System%20Remediation%20Measures%2C%201991%E2%80%931997.md" \
   --jq '.[].name'
 ```
 

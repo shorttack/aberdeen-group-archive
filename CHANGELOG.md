@@ -7,6 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.4.0] — 2026-12-17
+
+### Changed
+- Collections renamed to kebab-case: `Kastner Memoir/` → `kastner-memoir/`, `Project Examples/` → `project-examples/` (with `maxtor-storage/` and `sun-as-400/`), `Aberdeen Outbound Marketing/` → `aberdeen-outbound-marketing/`; `project_examples/` merged into `project-examples/`. Two master cells carrying these paths were updated (`_master_studies.csv`, `_master_observations.csv`).
+- Entity alias maps moved to `alias-maps/`; decisions, tools, the prescience scoring guide and the off-GitHub register moved to `docs/`; provenance candidates to `reports/provenance/`; the worklist and the IEEE Annals manuscript to `in-process/`.
+- README rewritten: repository layout table, current skills, no hard-coded counts. Each top-level folder has a README.
+
+### Removed
+- Legacy root copies `master_studies.csv`, `master_entities.csv`, `master_technologies.csv`; `prescience_scores_pass_c_cloud_v1.csv` (Pass C v1); `_MASTER_INDEX.md` (counts as of v1.0.0, superseded by `ARCHIVE_STATS.md`); `_archive_thread_prompt_v1.md`; `_checkpoint.json`; old session logs; a duplicate memoir e-book; `wiki_docs/` (the user guide lives in the wiki repository).
+- `Pete_Only/` is no longer published.
+
+## [2.3.0] — 2026-12-17
+
+### Removed
+- Master CSV backups, agent session files and superseded scripts; git history rewritten to carry only current files, so clones are smaller. Earlier commit hashes no longer resolve.
+
+### Added
+- `_skills/`: the 13 current archive skills.
+
+## Versions 1.2.0 – 2.2.9
+
+See [`releases/`](./releases/) for the release notes of each version.
+
 ## [1.1.0] — 2026-05-21
 
 ### Added

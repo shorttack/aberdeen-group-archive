@@ -41,7 +41,7 @@ A date-stamped filename per day:
 
 Before doing anything, verify:
 
-1. The previous session ended with an EOD batch commit (the file `WORKLIST.md` exists on `origin/main` of `shorttack/aberdeen-group-archive` and matches the most recently committed worklist)
+1. The previous session ended with an EOD batch commit (the file `in-process/WORKLIST.md` exists on `origin/main` of `shorttack/aberdeen-group-archive` and matches the most recently committed worklist)
 2. Today's date in the user's timezone (America/New_York) — fetch the current time from context, format as `YYYY_MM_DD`
 3. No file matching `WORKLIST_<today>.md` already exists in `/home/user/workspace/` (if it does, today's session has already been started — keep using that file, do not overwrite)
 
@@ -52,7 +52,7 @@ If any of these checks fail, stop and ask Pete for clarification. Never proceed 
 The single source of truth is the file at the root of `shorttack/aberdeen-group-archive`:
 
 ```bash
-gh api /repos/shorttack/aberdeen-group-archive/contents/WORKLIST.md \
+gh api /repos/shorttack/aberdeen-group-archive/contents/in-process/WORKLIST.md \
   --jq '.content' | base64 -d > /home/user/workspace/WORKLIST_<YYYY_MM_DD>.md
 
 # Mirror rule (A): also write the undated copy. Both files are byte-identical.

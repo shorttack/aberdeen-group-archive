@@ -631,7 +631,7 @@ After Phase 1 + Phase 2 succeed and verification passes, route through `kastner-
 3. New scripts under `scripts/`
 4. Candidates CSV (if it represents a source of truth for the change, like `pub_year_candidates_v6.csv`)
 5. Audit trail (`<col>_apply_v<N>_applied.txt`)
-6. `WORKLIST.md` refresh — edit today's dated workspace file `WORKLIST_<YYYY_MM_DD>.md`, then re-mirror to `/home/user/workspace/WORKLIST.md` so the two are byte-identical. The EOD commit writes the undated mirror to the repo as `WORKLIST.md` (see `kastner-github` skill EOD step 3 for the full mirror rule A)
+6. `WORKLIST.md` refresh — edit today's dated workspace file `WORKLIST_<YYYY_MM_DD>.md`, then re-mirror to `/home/user/workspace/WORKLIST.md` so the two are byte-identical. The EOD commit writes the undated mirror to the repo as `in-process/WORKLIST.md` (see `kastner-github` skill EOD step 3 for the full mirror rule A)
 7. `_decisions_log.md` append — **must include the shape-audit output** (before + after)
 8. `future_work_v<N>.md` (if items deferred)
 

@@ -19,7 +19,7 @@ Scatter search
   them, and adds every identical copy as another location. iCloud placeholders
   (dataless files) are listed but not hashed, so nothing is downloaded.
 
-Outputs (in --out-dir, default the repo root)
+Outputs (in --out-dir, default docs/ in the repo)
   OFF-GITHUB-MANIFEST.csv  one row per (sha256, location)
   OFF-GITHUB-MANIFEST.md   one entry per distinct file, with all its locations
 If a previous CSV exists it is compared first: NEW, GONE, and CHANGED
@@ -118,7 +118,7 @@ def main():
     a = ap.parse_args()
     repo = os.path.realpath(a.repo)
     roots = a.root if a.root is not None else EXTRA_ROOTS
-    out_dir = a.out_dir or repo
+    out_dir = a.out_dir or os.path.join(repo, "docs")
     global ARCHIVAL
     if a.include_images:
         ARCHIVAL = re.compile(rf"\.({DOCS}|{IMAGES})$", re.I)

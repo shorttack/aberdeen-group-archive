@@ -16,9 +16,7 @@ abstract: >
   surfaces are published in the generated ARCHIVE_STATS.md. The archive
   carries full-corpus long-horizon prescience scoring plus fixed 3-year and
   5-year short-horizon reads (with window-elapsed validation on the
-  short-horizon scorer) and PC Deals per-SKU price journeys. Version 2.1.1
-  is a documentation and repository-hygiene release with no data, schema,
-  or scoring change from v2.1.
+  short-horizon scorer) and PC Deals per-SKU price journeys.
 authors:
   - family-names: Kastner
     given-names: Peter S.

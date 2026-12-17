@@ -24,4 +24,4 @@ Deduplicated technology dictionary.
 At minimum: `collection, study_count`. Other columns optional.
 
 ## Duplicate handling
-The archive has known duplicate `study_id`s due to path-merging (some studies appear in both `kastner-author/` and `Project Examples/`, etc.). On load, dedupe by `study_id`, keeping the first occurrence. Log the dedupe count to the build manifest.
+The archive has known duplicate `study_id`s due to path-merging (some studies appear in both `kastner-author/` and `project-examples/`, etc.). On load, dedupe by `study_id`, keeping the first occurrence. Log the dedupe count to the build manifest.

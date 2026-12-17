@@ -142,11 +142,11 @@ The archive carries a growing library of **per-cluster entity alias maps** that 
 
 ### Where the maps live
 
-- Canonical location (archive repo root): `~/Desktop/Archive/aberdeen-group-archive/entity_alias_map_v1_<cluster>_only.csv`
+- Canonical location (`alias-maps/` in the archive repo, since v2.4.0): `~/Desktop/Archive/aberdeen-group-archive/alias-maps/entity_alias_map_v1_<cluster>_only.csv`
 - Mirror in `scripts/` for the ones shipped with an apply script.
 - As of 2026-07-10 the library covers: `sap` (the original), plus `oracle`, `sybase`, `informix`, `ingres`, `computer-associates`, `ncr`, `software-ag`, `ibm-db2`, `cca`. Check the repo root for the current set before assuming a cluster is missing:
   ```bash
-  ls ~/Desktop/Archive/aberdeen-group-archive/entity_alias_map_v1_*_only.csv
+  ls ~/Desktop/Archive/aberdeen-group-archive/alias-maps/entity_alias_map_v1_*_only.csv
   ```
 
 ### Schema (9 columns, one file per cluster, one CANONICAL_SURVIVOR per file)

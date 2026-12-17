@@ -57,3 +57,8 @@ commit_msg_*.txt
 /_ops/
 /_archive/
 scripts/_legacy/
+
+# Added 2026-12-17 (reorg_archive_root_v2)
+Pete_Only/
+_MASTER_INDEX.md
+_checkpoint.json

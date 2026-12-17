@@ -110,7 +110,7 @@ Correctly assessed Teradata's strategic importance to retail analytics, which gr
 
 - **Engagement:** Aberdeen Group / Maxtor Midline Storage market-creation project
 - **Lead:** Stephen DiFranco (CMO, Maxtor) and Peter Kastner (Aberdeen)
-- **Path:** [Project Examples/Maxtor Storage](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage)
+- **Path:** [project-examples/Maxtor Storage](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/Maxtor%20Storage)
 
 **Why it matters**
 
@@ -118,22 +118,22 @@ A complete client-engagement archive showing the Aberdeen RAMP (Rapid Accurate M
 
 **Notable contents**
 
-- [computerworld-ilm-waiting-2004](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/computerworld-ilm-waiting-2004) — ILM/Information Lifecycle Management coverage
-- [dell-storage-profile-2004](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/dell-storage-profile-2004) — Dell storage business profile
-- [infiniband-data-center-wp-2002](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/infiniband-data-center-wp-2002) — InfiniBand data-center white paper
-- [maxtor-engagement-letter-nov2003](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/maxtor-engagement-letter-nov2003) — Engagement letter (Nov 2003)
-- [maxtor-flash-demo-2003](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/maxtor-flash-demo-2003) — Flash demonstration tool
-- [maxtor-midline-evaluation-a8d823](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/maxtor-midline-evaluation-a8d823) — Midline storage evaluation
-- [midline-storage-white-paper-jun2003](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/midline-storage-white-paper-jun2003) — Midline storage white paper (Jun 2003)
-- [snap-appliance-snapshot-2003](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/snap-appliance-snapshot-2003) — Snap Appliance competitor snapshot
-- [technology-themes-2003-04](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/technology-themes-2003-04) — 2003-04 technology themes
-- [RAMP Interview Notes/](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/RAMP%20Interview%20Notes) — Customer interview transcripts and survey responses
-- [Internal Project Files/](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Maxtor%20Storage/Internal%20Project%20Files) — Engagement-team correspondence and working drafts
+- [computerworld-ilm-waiting-2004](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/computerworld-ilm-waiting-2004) — ILM/Information Lifecycle Management coverage
+- [dell-storage-profile-2004](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/dell-storage-profile-2004) — Dell storage business profile
+- [infiniband-data-center-wp-2002](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/infiniband-data-center-wp-2002) — InfiniBand data-center white paper
+- [maxtor-engagement-letter-nov2003](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/maxtor-engagement-letter-nov2003) — Engagement letter (Nov 2003)
+- [maxtor-flash-demo-2003](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/maxtor-flash-demo-2003) — Flash demonstration tool
+- [maxtor-midline-evaluation-a8d823](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/maxtor-midline-evaluation-a8d823) — Midline storage evaluation
+- [midline-storage-white-paper-jun2003](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/midline-storage-white-paper-jun2003) — Midline storage white paper (Jun 2003)
+- [snap-appliance-snapshot-2003](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/snap-appliance-snapshot-2003) — Snap Appliance competitor snapshot
+- [technology-themes-2003-04](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/technology-themes-2003-04) — 2003-04 technology themes
+- [RAMP Interview Notes/](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/RAMP%20Interview%20Notes) — Customer interview transcripts and survey responses
+- [Internal Project Files/](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/Internal%20Project%20Files) — Engagement-team correspondence and working drafts
 
 ### 6. Sun Microsystems AS/400 RAMP Project Directory (2002)
 
 - **Engagement:** Aberdeen Group / Sun Microsystems iSeries-replacement opportunity assessment
-- **Path:** [Project Examples/Sun AS-400](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Sun%20AS-400)
+- **Path:** [project-examples/Sun AS-400](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/Sun%20AS-400)
 
 **Why it matters**
 
@@ -141,11 +141,11 @@ Five-package vendor-commissioned RAMP study assessing how Sun could displace IBM
 
 **Contents**
 
-- [sun-as400-main-report-2002-c37e2a](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Sun%20AS-400/sun-as400-main-report-2002-c37e2a) — Main report
-- [sun-as400-market-data-2002-5faa8f](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Sun%20AS-400/sun-as400-market-data-2002-5faa8f) — Market data tables
-- [sun-as400-presentation-2002-9d925e](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Sun%20AS-400/sun-as400-presentation-2002-9d925e) — Executive presentation deck
-- [top-iseries-isvs-2002-2e8695](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Sun%20AS-400/top-iseries-isvs-2002-2e8695) — Top iSeries ISV analysis
-- [world-it-spending-2002-2005-2265a2](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/Sun%20AS-400/world-it-spending-2002-2005-2265a2) — Worldwide IT spending forecast 2002-2005
+- [sun-as400-main-report-2002-c37e2a](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/sun-as-400/sun-as400-main-report-2002-c37e2a) — Main report
+- [sun-as400-market-data-2002-5faa8f](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/sun-as-400/sun-as400-market-data-2002-5faa8f) — Market data tables
+- [sun-as400-presentation-2002-9d925e](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/sun-as-400/sun-as400-presentation-2002-9d925e) — Executive presentation deck
+- [top-iseries-isvs-2002-2e8695](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/sun-as-400/top-iseries-isvs-2002-2e8695) — Top iSeries ISV analysis
+- [world-it-spending-2002-2005-2265a2](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/sun-as-400/world-it-spending-2002-2005-2265a2) — Worldwide IT spending forecast 2002-2005
 
 ### 7. SARS Supply-Chain Insight (April 2003)
 
@@ -394,28 +394,28 @@ The archive contains two paired memoirs that together cover the *why* of a half-
 
 ### Volume 1 — *Arguments with Reality: Fifty Years in Computing, Consulting, and Consequence* (2026)
 
-Full-length first-person narrative ingested as 14 chapter-level study packages under [Kastner Memoir/](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir). Approximately 32,000 words covering 1960–2026, yielding **1,242 structured observations** (every named person, company, technology, dated event, and analytical judgment in the volume).
+Full-length first-person narrative ingested as 14 chapter-level study packages under [kastner-memoir/](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir). Approximately 32,000 words covering 1960–2026, yielding **1,242 structured observations** (every named person, company, technology, dated event, and analytical judgment in the volume).
 
-- **Path:** [Kastner Memoir/](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir)
+- **Path:** [kastner-memoir/](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir)
 - **Type:** memoir (chapter-level Frictionless packages)
 - **Date:** 2026-05-14
 
 **Chapter packages (chronological):**
 
-1. [Introduction: The Physics of the Machine](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-introduction-physics-of-the-machine) — the organizing principle
-2. [Chapter 1: Waiting for Automation (1960–1969)](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-ch01-waiting-for-automation-1960-1969) — Cape Cod restaurant, MIT, pre-computer commerce
-3. [Chapter 2: The Physics of the Machine (1969–1972)](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-ch02-physics-of-the-machine-1969-1972) — PHI Computer Services, Chase Manhattan, IBM 360
-4. [Chapter 3: Eight Years in the Physics of Consulting (1972–1979)](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-ch03-physics-of-consulting-1972-1979) — Arthur D. Little, public-safety / CAD systems
-5. [Chapter 4: Prime Computer (1979–1981)](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-ch04-prime-computer-1979-1981) — market planning, the 1981 product gap vs. DEC VAX, INSLAW/PROMIS
-6. [Chapter 5: Stratus Computer — Six Years in the Fault-Tolerant Wars (1981–1987)](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-ch05-stratus-fault-tolerant-wars-1981-1987) — Stratus vs. Tandem, OLTP, the Stratus/32 architecture
-7. [Chapter 6: Digital Equipment Corporation — The Mainframe's Last Stand (1987–1988)](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-ch06-dec-mainframes-last-stand-1987-1988) — VAX, Debit-Credit, the founding of the TPC
-8. [Chapter 7: Founding Aberdeen Group (1988–1997)](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-ch07-founding-aberdeen-1988-1997) — co-founders, methodology, Bulkeley/Bray press partnership
-9. [Chapter 8: The Go-Go Years — Aberdeen at Scale (1998–2006)](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-ch08-aberdeen-go-go-years-1998-2006) — 150 analysts, 100,000-copy print runs, four major calls (SOA, open source, data-integration tax, consumerization of IT), Harte-Hanks acquisition
-10. [Chapter 9: Expert Witness — Technology on Trial (1992–2015)](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-ch09-expert-witness-technology-on-trial-1992-2015) — IE v. Andersen, Safeway, and other cases
-11. [Chapter 10: The Long View — What Fifty Years of Technology Markets Teach (1966–2026)](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-ch10-the-long-view-1966-2026) — synthesis chapter; named patterns, predictions, lessons
-12. [Epilogue: The Argument with Reality](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-epilogue-argument-with-reality)
-13. [About the Author](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-about-the-author)
-14. [Appendix: Career Timeline](https://github.com/shorttack/aberdeen-group-archive/tree/main/Kastner%20Memoir/volume-1-appendix-career-timeline)
+1. [Introduction: The Physics of the Machine](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-introduction-physics-of-the-machine) — the organizing principle
+2. [Chapter 1: Waiting for Automation (1960–1969)](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-ch01-waiting-for-automation-1960-1969) — Cape Cod restaurant, MIT, pre-computer commerce
+3. [Chapter 2: The Physics of the Machine (1969–1972)](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-ch02-physics-of-the-machine-1969-1972) — PHI Computer Services, Chase Manhattan, IBM 360
+4. [Chapter 3: Eight Years in the Physics of Consulting (1972–1979)](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-ch03-physics-of-consulting-1972-1979) — Arthur D. Little, public-safety / CAD systems
+5. [Chapter 4: Prime Computer (1979–1981)](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-ch04-prime-computer-1979-1981) — market planning, the 1981 product gap vs. DEC VAX, INSLAW/PROMIS
+6. [Chapter 5: Stratus Computer — Six Years in the Fault-Tolerant Wars (1981–1987)](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-ch05-stratus-fault-tolerant-wars-1981-1987) — Stratus vs. Tandem, OLTP, the Stratus/32 architecture
+7. [Chapter 6: Digital Equipment Corporation — The Mainframe's Last Stand (1987–1988)](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-ch06-dec-mainframes-last-stand-1987-1988) — VAX, Debit-Credit, the founding of the TPC
+8. [Chapter 7: Founding Aberdeen Group (1988–1997)](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-ch07-founding-aberdeen-1988-1997) — co-founders, methodology, Bulkeley/Bray press partnership
+9. [Chapter 8: The Go-Go Years — Aberdeen at Scale (1998–2006)](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-ch08-aberdeen-go-go-years-1998-2006) — 150 analysts, 100,000-copy print runs, four major calls (SOA, open source, data-integration tax, consumerization of IT), Harte-Hanks acquisition
+10. [Chapter 9: Expert Witness — Technology on Trial (1992–2015)](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-ch09-expert-witness-technology-on-trial-1992-2015) — IE v. Andersen, Safeway, and other cases
+11. [Chapter 10: The Long View — What Fifty Years of Technology Markets Teach (1966–2026)](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-ch10-the-long-view-1966-2026) — synthesis chapter; named patterns, predictions, lessons
+12. [Epilogue: The Argument with Reality](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-epilogue-argument-with-reality)
+13. [About the Author](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-about-the-author)
+14. [Appendix: Career Timeline](https://github.com/shorttack/aberdeen-group-archive/tree/main/kastner-memoir/volume-1-appendix-career-timeline)
 
 Each chapter package cross-references the breadth memoir below and its adjacent chapters via observations of type `topic-insight` (see `data/observations.csv`).
 
@@ -423,7 +423,7 @@ Each chapter package cross-references the breadth memoir below and its adjacent 
 
 For a quantified meta-analysis of *what* the career covers, see the breadth memoir in **Project Examples**:
 
-- **Path:** [Project Examples/kastner-technology-breadth-memoir](https://github.com/shorttack/aberdeen-group-archive/tree/main/Project%20Examples/kastner-technology-breadth-memoir)
+- **Path:** [project-examples/kastner-technology-breadth-memoir](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/kastner-technology-breadth-memoir)
 - **Type:** memoir (first-person, ~4,000 words)
 - **Date:** 2026-05-05
 

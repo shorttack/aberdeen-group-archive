@@ -6,7 +6,7 @@
 1. **Scale corrected to canonical 0-5** per `prescience_score_prompt_v2.md` (Mac, authored 2026-05-25). v2 said 1-5; this was a misread of the production master distribution. 0 is a legitimate "cannot assess" verdict, NOT a placeholder. The prompt file on Mac is the source of truth.
 2. **1,041-obs paired evaluation fixture locked** at `scripts/qwen_master_kappa_v2_paired.csv` in `shorttack/aberdeen-group-archive`. This single-pair smoke test (one prediction/outcome pair) is preserved for structural-output checking only. The real candidate-vs-incumbent decision happens on the 1,041-obs paired fixture, which has both Qwen and Sonar scores on the same observations.
 
-See: `decisions/decisions_log_entry_2026_06_14_qwen27b_calibration_failed_v1.md` and `Perplexity_Only/OLLAMA_GOTCHAS.md` G3.
+See: `docs/decisions/decisions_log_entry_2026_06_14_qwen27b_calibration_failed_v1.md` and `Perplexity_Only/OLLAMA_GOTCHAS.md` G3.
 
 ## What this fixture probes
 
@@ -124,7 +124,7 @@ The fixture also records the **score itself** for each model — not as a pass/f
 
 - **v1 (2026-06-02 §11q):** Initial 0-100 scale. Did NOT match production master, which used 1-5 from day one.
 - **v2 (2026-06-14 AM):** Rescaled to 1-5. Confidence allowed 1-5 (wrong per canonical prompt).
-- **v3 (2026-06-14 PM):** Rescaled to canonical 0-5. Confidence corrected to 1-3. Abstain tier added. Layer 2 paired-fixture lock at 1,041 obs. Qwen 3.5 27B MLX baseline-to-beat: κ_max = 0.331. Decision: `decisions/decisions_log_entry_2026_06_14_qwen27b_calibration_failed_v1.md`.
+- **v3 (2026-06-14 PM):** Rescaled to canonical 0-5. Confidence corrected to 1-3. Abstain tier added. Layer 2 paired-fixture lock at 1,041 obs. Qwen 3.5 27B MLX baseline-to-beat: κ_max = 0.331. Decision: `docs/decisions/decisions_log_entry_2026_06_14_qwen27b_calibration_failed_v1.md`.
 
 ## The Qwen 3.5 27B MLX baseline (numbers any successor must beat)
 

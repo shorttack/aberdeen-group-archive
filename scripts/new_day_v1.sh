@@ -87,8 +87,8 @@ HOUR=$(TZ=America/New_York date +%H)
 if [ "$HOUR" -lt 12 ]; then APM="AM"; else APM="PM"; fi
 TODAY_ISO=$(TZ=America/New_York date +%Y-%m-%d)
 
-DATED_FILE="WORKLIST_${TODAY}.md"
-MIRROR_FILE="WORKLIST.md"
+DATED_FILE="in-process/WORKLIST_${TODAY}.md"
+MIRROR_FILE="in-process/WORKLIST.md"
 PRE_EDIT_SNAPSHOT="/tmp/WORKLIST_${TODAY}_pre_edit.md"
 
 [ -f "$DATED_FILE" ] && fail "$DATED_FILE already exists — today's session already started" 1
@@ -115,7 +115,7 @@ fi
 #  fetch fresh anyway per skill invariant #1: source of truth is origin/main,
 #  not any workspace/working-tree file.)
 if [ "$SKIP_FETCH" -eq 0 ]; then
-    gh api /repos/shorttack/aberdeen-group-archive/contents/WORKLIST.md \
+    gh api /repos/shorttack/aberdeen-group-archive/contents/in-process/WORKLIST.md \
       --jq '.content' 2>/dev/null | base64 -d > "$DATED_FILE" \
       || fail "gh api fetch of WORKLIST.md failed" 2
 else

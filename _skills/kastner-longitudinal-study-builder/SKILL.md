@@ -81,7 +81,6 @@ Steps:
 2. **Resolve aliases using the persistent alias maps (reuse before rebuild).** The masters are heavily alias-fragmented (Oracle had 6+ entity IDs, Informix ~10, CA ~9, Ingres/Sybase/NCR split). **Do not re-derive clusters from scratch** — a growing library of per-cluster alias maps already encodes this work. See the "Entity Alias Map" section below for paths, schema, and the reuse/extend/contribute protocol. In short: load any existing `entity_alias_map_v1_<cluster>_only.csv` for your topic's vendors and use its `alias_entity_id → canonical_entity_id` rows to build the read-only consolidation CTE; only build a new cluster map when none exists; always report **consolidated totals plus a per-alias appendix**. Alias resolution here is **analytical only** — never edit masters to merge unless Pete explicitly approves under `kastner-archive-pipeline`.
 3. **Extract via SQL**, not `kw ask`, for everything quantitative: consolidated vendor/tech volume, 5-year-bucket timeline, per-chapter study inventories (title, year, study_id, type, obs count, ★=Pete-authored), representative verbatim observation quotes per chapter, and the prescience layer (enum + mean + n).
    - Write the extraction as a `.sql` file, push to the Mac (`pc push`), run read-only via `/opt/homebrew/bin/duckdb -readonly ... -c ".read <file>"`, and pull the output back. Do NOT hand-fire dozens of interactive queries.
-   - **Runtime for Phase 1.** The extraction itself is SQL and requires no LLM. Interpretive synthesis over the extracted dossier defaults to cloud (breadth over the full archive context) but has two legitimate local warrants: (a) narrow entity-alias sanity checks where the answer is a lookup against `entity_alias_map_v1_*.csv`, and (b) `kw ask` retrieval passes when the sandbox blocks `localhost:11434` — in that case Hybrid (PPLX runtime) is a first-class substitute because it runs local without going through the bridge sandbox. Never route master-CSV-bound extraction through Hybrid until PPLX clears the standard fixture gates.
 4. **Assemble a single chapter-mapped dossier** (`<TOPIC>_DOSSIER_v1.md`): §0 method + alias map + consolidated volume, one section per requested chapter with evidence tables and quotes, a per-alias appendix, a **data-quality / gaps** section (flag under-tagged or sparse threads honestly), and a full study_id index by chapter.
 5. **Mark synthetic studies** (e.g. `2026-*` longitudinal and `volume-1-*` memoir chapters are Pete/Perplexity assemblies) so they are cited as scaffolding/secondary, not period-primary.
 6. Share the dossier. **Pause.** Pete may return an enriched `v2`.
@@ -93,7 +92,6 @@ Goal: read whatever Pete hands back and make it the source of truth for the narr
 - Pete typically returns a **`_v2` dossier** with material only he knows: private engagements, personal connections, off-archive facts (e.g. on the Databases build he added the Yankee Group ghostwrite, TPC founding/auditor role, the Software AG TP-1 audit for Roel Pieper, the Unisys/Florida-HRS expert-witness case, the CCA personal connection). **Read the attached v2 in full** before writing — do not write from your Phase-1 memory.
 - Treat Pete-supplied facts as authoritative for voice/biography even when they are not in the archive. Where a claim is not archive-backed, keep it but do not attach a fake study citation — cite only real study_ids, and let Pete-supplied context stand on his authority.
 - If v2 introduces new study_ids, verify they resolve in `v_studies`; if not, keep them but flag as unverified in the gaps note.
-- **Runtime for Phase 2.** Reading the v2 dossier is a factual-extraction task and a natural fit for local when the enrichment is dense or Pete wants the ingest to be reproducible without cloud credits. Cloud remains the default when the v2 introduces material Pete wants cross-checked against the broader web (unverified study_ids, third-party names, dated engagements) — that check needs cloud retrieval and there is no privacy reason to withhold the v2 from it.
 
 ### Phase 3 — Narrative in Kastner's strong first-person voice, with superscript citations
 
@@ -133,13 +131,6 @@ Citation mechanics (**the locked format**):
 - Keep a provenance footer describing the citation scheme and flagging synthetic-study usage + any deferred `kw ask` enrichment.
 
 Share the narrative (`<TOPIC>_NARRATIVE_v1.md`). Rewrites (voice, citation format, length) bump the version and reuse the same `share_file` `name` for version history.
-
-**Runtime for Phase 3.** Cloud is the current default because no locked fixture yet exists for Kastner-voice narrative drafting, and voice fidelity to `kastner_voice_prompt_v1.md` is the accuracy criterion that matters. This is under active revision:
-
-- The Databases study (`DB_LONGITUDINAL_DOSSIER_v2.md` → `RDBMS_NARRATIVE_KASTNER_v1.md`) is the designated Phase-3-narrative fixture pending Pete's approval. Once frozen, it becomes the yardstick.
-- The Lane-C bakeoff (verdict v2, 2026-10-13) made Ollama `qwen3.8:27b-mlx` the local workload-4 incumbent, judged by Pete on voice + factual fidelity. Local reasoning passes use the thinking model, Ollama `qwen4:35b-a3b-nvfp4` (designated 2026-12-11). See the model roster in `local-model-upgrade-gates`.
-- **The 64GB M5 Pro Mac mini (in service since October 2026) changes what “local” can mean for this workload.** At 64GB unified memory a substantially larger model becomes viable — rerun the bakeoff with any new candidate that clears Gates 0–4.
-- Until the bakeoff concludes, run local narrative drafts in parallel with cloud on any study Pete authorizes as a comparison; do not silently substitute.
 
 ### `kw ask` availability caveat (both phases)
 

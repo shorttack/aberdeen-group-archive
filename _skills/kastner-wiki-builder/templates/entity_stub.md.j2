@@ -1,0 +1,38 @@
+---
+title: "{{ entity_name }}"
+slug: {{ entity_id }}
+page_type: entity
+entity_type: {{ entity_type }}
+sector: {{ sector }}
+status: {{ status }}
+successor: "{{ successor }}"
+years_active: "{{ years_active }}"
+tier: 2
+study_count: {{ study_count }}
+obs_count: {{ obs_count }}
+aliases: {{ aliases_yaml }}
+tags: [type/entity{% if sector %}, sector/{{ sector|slugify }}{% endif %}{% if status %}, status/{{ status|slugify }}{% endif %}]
+source_csv: known_entities.csv
+---
+
+# {{ entity_name }}
+
+{{ summary_sentence }}
+
+**Appears in {{ study_count }} studies, {{ obs_count }} observations.**
+
+## Studies citing this entity
+
+{% for s in studies_top_10 %}
+- [[{{ s.study_id }}|{{ s.title }}]] ({{ s.date }}){% endfor %}
+
+## DuckDB query for full data
+
+```sql
+SELECT * FROM observations WHERE entity_id = '{{ entity_id }}';
+```
+
+## See also
+
+{% for slug in see_also %}- [[{{ slug }}]]
+{% endfor %}

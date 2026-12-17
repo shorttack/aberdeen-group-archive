@@ -1160,7 +1160,7 @@ cd kastner-aberdeen-wiki && python scripts/verify.py
 # Expect: all 13 checks PASS
 git add -A && \
   git -c user.name="Peter S. Kastner" \
-      -c user.email="pete.kastner@bluebridgegrp.com" \
+      -c user.email="$GIT_AUTHOR_EMAIL" \
       commit -m "Propagate archive <archive-commit-sha> to wiki" && \
   git push origin main 2>&1 | tail -10
 # Verify HEAD landed via Section 20.4.

@@ -1,0 +1,2 @@
+"alias_entity_id","alias_entity_name_as_stored","alias_occ","alias_study_refs","disposition","canonical_entity_id","confidence","source_rule","review_notes"
+"computer-corporation-of-america","Computer Corporation of America","1","1","CANONICAL_SURVIVOR","computer-corporation-of-america","high","occurrence_max_survivor","Single canonical row for cca - no aliases found in the masters. Documented for completeness. entity_type='company'."

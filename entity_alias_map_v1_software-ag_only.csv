@@ -1,0 +1,3 @@
+"alias_entity_id","alias_entity_name_as_stored","alias_occ","alias_study_refs","disposition","canonical_entity_id","confidence","source_rule","review_notes"
+"software-ag","Software AG","5","5","CANONICAL_SURVIVOR","software-ag","high","occurrence_max_survivor","Canonical survivor for the software-ag cluster: highest study-ref count (5) among cluster members. RECORD-ONLY map (2026-07-10) - no master merge implied; apply is a separate Pete-approved step."
+"e91-17","Software AG","1","1","MERGE_INTO","software-ag","high","pass_b_placeholder_id","Name/placeholder variant of software-ag (stored name 'Software AG', 1 study refs). Would re-point 1 study ref(s) to software-ag on merge. Provisional - record-only until Pete approves a merge."

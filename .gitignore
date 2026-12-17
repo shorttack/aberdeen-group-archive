@@ -41,3 +41,19 @@ FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21.pdf
 FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573.pdf
 FLORIDA/PENDING-CHANGES.md.bak-*
 FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574.pdf
+
+# Added 2026-12-17 (archive_cleanup_v2): keep backups and agent leftovers out of the corpus
+*.bak
+*.bak-*
+*.applied_*.txt
+*_applied_2*.txt
+session_checkpoint_*.json
+commit_msg_*.txt
+*.patch
+/logs/
+/staging/
+/v2_handoff/
+/passb_batch/
+/_ops/
+/_archive/
+scripts/_legacy/

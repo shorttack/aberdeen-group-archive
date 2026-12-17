@@ -1,0 +1,38 @@
+---
+title: "{{ tech_name }}"
+slug: {{ tech_id }}
+page_type: technology
+category: {{ category }}
+vendor: "{{ vendor }}"
+era: "{{ era }}"
+lifecycle_at_study: {{ lifecycle_at_study }}
+lifecycle_current: {{ lifecycle_current }}
+tier: 2
+study_count: {{ study_count }}
+obs_count: {{ obs_count }}
+aliases: {{ aliases_yaml }}
+tags: [type/technology{% if category %}, category/{{ category|slugify }}{% endif %}{% if vendor %}, vendor/{{ vendor|slugify }}{% endif %}]
+source_csv: known_technologies.csv
+---
+
+# {{ tech_name }}
+
+{{ summary_sentence }}
+
+**Appears in {{ study_count }} studies, {{ obs_count }} observations.**
+
+## Studies citing this technology
+
+{% for s in studies_top_10 %}
+- [[{{ s.study_id }}|{{ s.title }}]] ({{ s.date }}){% endfor %}
+
+## DuckDB query for full data
+
+```sql
+SELECT * FROM observations WHERE tech_id = '{{ tech_id }}';
+```
+
+## See also
+
+{% for slug in see_also %}- [[{{ slug }}]]
+{% endfor %}

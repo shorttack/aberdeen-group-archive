@@ -2,55 +2,68 @@
 
 [![DOI](https://zenodo.org/badge/1181715405.svg)](https://doi.org/10.5281/zenodo.20245076)
 
-A structured archive of research studies, articles, memoirs, and related artifacts spanning **1979–2026**, centered on the work of **Peter S. Kastner** at Aberdeen Group, Arthur D. Little, Philip Hankins Inc. (PHI), Digital Equipment Corporation, Stratus Computer, and Obian Group, plus contributions from other Aberdeen analysts.
+A structured archive of research studies, articles, memoirs, expert reports and related artifacts spanning **1972–2026**, centered on the work of **Peter S. Kastner** at Aberdeen Group, Arthur D. Little, PHI Computer Services, Prime Computer, Stratus Computer, Digital Equipment Corporation and Obian Group, with contributions from other Aberdeen analysts.
 
-Every study is packaged as a self-contained [Frictionless Data Package](https://frictionlessdata.io/), with structured CSV tables, a JSON descriptor, a Schema.org dataset descriptor, and a human-readable README.
+Every study is a self-contained [Frictionless Data Package](https://frictionlessdata.io/): structured CSV tables, a JSON descriptor, a Schema.org dataset descriptor and a human-readable README. Each forecast-bearing observation is scored for **prescience** against what actually happened, over the long horizon and at fixed 3- and 5-year windows.
 
-Kastner had the prescience to save much of his work in digital form; about one-third has survived. It is all in this "Kastner Research Archive".
+**Current counts** — studies, observations, entities, technologies and prescience distributions — are generated from the live database into [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md). This README does not repeat them.
 
-**v2.1 — "Complete Long-Horizon Prescience Scoring"** (2026-07-18)
+## Repository layout
 
-> **All corpus counts live in one generated file: [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md)** (written by `scripts/generate_archive_stats.py` from the live DuckDB, refreshed on every rebuild). This README no longer hard-codes numbers — see that file for current studies / observations / entities / technologies / prescience surfaces / embedding pages. When in doubt, `_master_*.csv` is truth and `ARCHIVE_STATS.md` is its generated summary.
+| Path | Contents |
+|---|---|
+| [`kastner-author/`](./kastner-author/) | Studies by Peter S. Kastner, grouped by employer (`employer/`), Digital Consumer Technology (`dct/`), memoir essays and topics |
+| [`other-authors/`](./other-authors/) | Studies by other Aberdeen Group analysts and outside writers |
+| [`kastner-memoir/`](./kastner-memoir/) | *Arguments with Reality*, Volume 1 chapter packages and the first Volume 2 chapters |
+| [`FLORIDA/`](./FLORIDA/) | The FLORIDA System case archive: eight papers with court, audit and records-request sources |
+| [`project-examples/`](./project-examples/) | Client engagements showing Aberdeen's RAMP method end to end |
+| [`aberdeen-group-inc/`](./aberdeen-group-inc/) | Aberdeen Group corporate history and company documents |
+| [`aberdeen-outbound-marketing/`](./aberdeen-outbound-marketing/) | Aberdeen marketing collateral, packaged as studies |
+| `_master_*.csv`, `_known_*.csv`, `_collection_stats.csv` | Corpus-wide master tables (at the root, where the pipeline reads them) |
+| [`alias-maps/`](./alias-maps/) | Per-vendor entity alias maps used by longitudinal studies |
+| [`_skills/`](./_skills/) | The Perplexity skills that ingest, score, rebuild and release the archive |
+| [`scripts/`](./scripts/) | Pipeline (`scripts/build/`, `pipeline_canonical_v4.sh`) and maintenance scripts |
+| [`docs/`](./docs/) | Prescience scoring guide, design decisions, tools and the off-GitHub file register |
+| [`reports/`](./reports/) | Audit, validation and provenance outputs |
+| [`releases/`](./releases/) | Release notes and manifests |
+| [`data_sources/`](./data_sources/) | Processed source bundles from the original ingest passes |
+| [`in-process/`](./in-process/) | Work in progress: the session worklist and manuscripts under review |
 
-The archive spans **1972–2026** across **6 decades**, centered on Peter S. Kastner's work.
+Large source files (court reels, scanned audits, PDFs over GitHub's size guidance) are kept off GitHub and listed in [`docs/OFF-GITHUB-MANIFEST.md`](./docs/OFF-GITHUB-MANIFEST.md).
 
-New in v2.1: the long-horizon (holistic) Pass C scoring is now **complete across the corpus**. Every gradeable observation is now scored, and study-level verdicts are computed by Rule A over the full score set rather than a sampled subset. Complete scoring produces a more conservative and better-calibrated holistic verdict distribution than the earlier sampled pass. The 24 memoir chapters (`type = memoir`) carry curated verdicts and are evaluated separately. This is a data/scoring release — no schema change (studies master stays 20 cols). The v2.0 short-horizon (3y/5y) layer is unchanged. Current numbers: [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md). See also [`RELEASE_NOTES_v2.1.md`](./releases/RELEASE_NOTES_v2.1.md).
-
----
-
-## For Researchers
+## For researchers
 
 The archive is organized by who wrote each study and, for Peter S. Kastner's own work, by which employer he was at when the study was produced. Most readers will start in `kastner-author/` and drill into the employer subdirectory of interest.
 
 ### Key reading paths
 
-- **`kastner-author/employer/aberdeen-group/`** — Kastner's published Aberdeen Group analyst work (1988–2007 core), including the SOA / BPM / EII / outsourcing series of 2003–2007; **46 studies**.
-- **`kastner-author/employer/stratus-computer/`** — Stratus Computer marketing/sales-support era (1981–1985), including corporate overviews, fault-tolerant market analyses, the Stratus-Tandem competitive series, and Kastner's June 1983 IEEE *Database Engineering Bulletin* technical article on the Stratus/32 architecture; **13 studies**.
-- **`kastner-author/employer/DEC/`** — Digital Equipment Corporation engineering, competitive-marketing, and OLTP/Debit-Credit performance memos (1986–1989); **5 studies**.
-- **`kastner-author/employer/arthur-d-little/`** — ADL consulting engagements (1972–1979), including 9-1-1 / CAD public-safety systems and the ASE/ASEP two-way power-line communications study; **3 studies**.
-- **`kastner-author/employer/phi-computer-services/`** — PHI Computer Services (1969–1972) and the 1995 Wang Labs *Riding the Runaway Horse* retrospective; **2 studies**.
-- **`kastner-author/employer/prime-computer/`** — Prime Computer Market Planning era (1979–1981), built around the July 15, 1981 *Industry Product Requirements Plan* — the principal surviving Kastner-authored five-year strategic plan covering all Prime vertical markets, seven System Use Categories, and the 1981 product-gap priority list against DEC VAX; **1 study**.
-- **`kastner-author/employer/obian-group/`** — Obian Group consulting engagements; **1 study**.
-- **`kastner-author/dct/`** — Digital Consumer Technology (DCT) studies, **76 entries**.
-- **`kastner-author/`** (top-level) — **226 studies** that pre-date the employer-scoped reorganization or sit outside any single employer (memoirs, AI responses, technology topics, expert reports, video transcripts, the Top-100 Economic Calls ranking, and the Prescience Methodology Demo).
-- **`other-authors/`** — **487 studies** authored by other Aberdeen analysts and outside writers.
-- **`prepared/`** — **493 newly-ingested studies** from the May 2026 weekend bucket pass. These are fully registered in the masters and indexed in the companion wiki, but physically remain in this v1.4 staging directory pending classification into `kastner-author/`, `other-authors/`, or `employer/` subtrees. Promotion is tracked as a v1.5 backlog item.
-- **`Project Examples/`** — **45 client-engagement studies** (Maxtor Midline Storage RAMP, Sun AS/400 RAMP, the 2026 Kastner Technology Breadth Memoir, etc.) showing the full Aberdeen RAMP methodology in action and the meta-narrative of the archive's coverage.
-- **`aberdeen-group-inc/`** — Aberdeen Group corporate / about-the-company files; **29 studies**.
-- **`Aberdeen Outbound Marketing/`** — Period marketing collateral as analyzable studies; **3 studies**.
-- **`Kastner Memoir/`** — Volume 1 of *Arguments with Reality: Fifty Years in Computing, Consulting, and Consequence* (2026), split into 14 chapter-level study packages (Introduction + 10 chapters + Epilogue + About + Appendix); **14 studies**, 1,242 observations covering 1960–2026.
+- **`kastner-author/employer/aberdeen-group/`** — Kastner's published Aberdeen Group analyst work (1988–2007 core), including the SOA / BPM / EII / outsourcing series of 2003–2007.
+- **`kastner-author/employer/stratus-computer/`** — Stratus Computer marketing/sales-support era (1981–1985), including corporate overviews, fault-tolerant market analyses, the Stratus-Tandem competitive series, and Kastner's June 1983 IEEE *Database Engineering Bulletin* technical article on the Stratus/32 architecture.
+- **`kastner-author/employer/DEC/`** — Digital Equipment Corporation engineering, competitive-marketing, and OLTP/Debit-Credit performance memos (1986–1989).
+- **`kastner-author/employer/arthur-d-little/`** — ADL consulting engagements (1972–1979), including 9-1-1 / CAD public-safety systems and the ASE/ASEP two-way power-line communications study.
+- **`kastner-author/employer/phi-computer-services/`** — PHI Computer Services (1969–1972) and the 1995 Wang Labs *Riding the Runaway Horse* retrospective.
+- **`kastner-author/employer/prime-computer/`** — Prime Computer Market Planning era (1979–1981), built around the July 15, 1981 *Industry Product Requirements Plan* — the principal surviving Kastner-authored five-year strategic plan covering all Prime vertical markets, seven System Use Categories, and the 1981 product-gap priority list against DEC VAX.
+- **`kastner-author/employer/obian-group/`** — Obian Group consulting engagements.
+- **`kastner-author/dct/`** — Digital Consumer Technology (DCT) studies.
+- **`kastner-author/`** (top level) — Studies that pre-date the employer-scoped reorganization or sit outside any single employer (memoirs, AI responses, technology topics, expert reports, video transcripts, the Top-100 Economic Calls ranking, and the Prescience Methodology Demo).
+- **`other-authors/`** — Studies by other Aberdeen analysts and outside writers.
+- **`project-examples/`** — Client-engagement studies (Maxtor Midline Storage RAMP, Sun AS/400 RAMP, the 2026 Kastner Technology Breadth Memoir, etc.) showing the full Aberdeen RAMP methodology in action and the meta-narrative of the archive's coverage.
+- **`aberdeen-group-inc/`** — Aberdeen Group corporate / about-the-company files.
+- **`aberdeen-outbound-marketing/`** — Period marketing collateral as analyzable studies.
+- **`kastner-memoir/`** — Volume 1 of *Arguments with Reality: Fifty Years in Computing, Consulting, and Consequence* (2026), as chapter-level study packages (Introduction, ten chapters, Epilogue, About the Author, career-timeline Appendix), plus the first chapters of Volume 2.
+- **`FLORIDA/`** — The FLORIDA System case archive: the 1988–1997 Florida HRS public-benefits eligibility system built by EDS and IBM, the 1988–89 Unisys bid protests, *EDS v. HRS* (Leon County Case 1992 CA 003618), and the 2012 successor procurement. Eight papers plus court, audit and records-request sources.
 
 ### Companion wiki: Kastner Aberdeen Wiki
 
 A second-pass deliverable built directly from this archive's master CSVs.
 
 - **Format**: Obsidian vault + DuckDB query layer + Parquet exports + bge-m3 embedding index (1024-dim).
-- **Pages**: study, entity, tech, and code pages plus decade/theme/collection/index pages, all rebuilt against the v2.0 masters. Study pages now carry a **Short-horizon prescience** section rendering the 3y/5y verdicts so `kw ask` can answer horizon questions from retrieved text.
-- **Embedding index**: bge-m3 (1024-dim), **10,944 pages** re-embedded (Phase 5).
+- **Pages**: study, entity, tech, and code pages plus decade/theme/collection/index pages, all rebuilt against the current masters. Study pages carry a **Short-horizon prescience** section rendering the 3y/5y verdicts so `kw ask` can answer horizon questions from retrieved text.
+- **Embedding index**: bge-m3 (1024-dim); page count in [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md).
 - **Cross-linking**: Every study page emits `[[entity-slug]]` and `[[tech-slug]]` wikilinks, powering Dataview reverse-lookups on every entity and technology page.
-- **Local-first**: Lives at `~/Repos/kastner-aberdeen-wiki/` on the build host (migrated from `~/Desktop/kastner_wiki/` on 2026-06-01 to escape iCloud Desktop sync). Opens in Obsidian, queryable from DuckDB, browsable from Python/pandas via the Parquet exports.
-- **Builder skill**: `kastner-wiki-builder` (custom user skill).
-- **GitHub mirror**: [shorttack/kastner-aberdeen-wiki](https://github.com/shorttack/kastner-aberdeen-wiki) — same v2.0 tag.
+- **Local-first**: Opens in Obsidian, queryable from DuckDB, browsable from Python/pandas via the Parquet exports.
+- **Builder skill**: [`_skills/kastner-wiki-builder/`](./_skills/kastner-wiki-builder/).
+- **GitHub mirror**: [shorttack/kastner-aberdeen-wiki](https://github.com/shorttack/kastner-aberdeen-wiki)
 
 ### Prescience ratings
 
@@ -58,7 +71,7 @@ Each study is rated for the prescience of its forecasts when checked against sub
 
 Three prescience surfaces are exposed in `v_studies`, and they measure different things:
 
-- **`study_prescience_enum`** — the Rule-A *mean* verdict (high / medium / low / not-applicable). The scorer makes the call; verdicts are not hand-overridden. This is the holistic headline verdict. (v2.1 reports this over complete corpus scoring, giving a fully calibrated distribution.)
+- **`study_prescience_enum`** — the Rule-A *mean* verdict (high / medium / low / not-applicable). The scorer makes the call; verdicts are not hand-overridden. This is the holistic headline verdict. Computed over complete corpus scoring.
 - **`prescience_max ≥ 4`** (loose) — flags any study with at least one observation scored 4–5. This is what the `v_studies_with_high_prescience` view filters on, and what the "high-prescience studies" corpus headline refers to.
 - **`prescience_mean ≥ 3.5`** (tight) — the strictest mean threshold.
 
@@ -66,7 +79,7 @@ Pick the surface that fits your question. Exact current counts for all three are
 
 ### Short-horizon prescience (3-year / 5-year)
 
-v2.0 added fixed-window prescience reads alongside the holistic verdict (unchanged in v2.1). Every gradeable observation is scored at **3 years** and **5 years** after its anchor year, with rolled-up `prescience_3y_enum` / `prescience_5y_enum` study verdicts. Current 3y/5y verdict counts and the per-horizon high/medium/low distribution live in [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md) and the `v_sh_3y_distribution` / `v_sh_5y_distribution` views.
+Fixed-window reads sit alongside the holistic verdict. Every gradeable observation is scored at **3 years** and **5 years** after its anchor year, with rolled-up `prescience_3y_enum` / `prescience_5y_enum` study verdicts. Current 3y/5y verdict counts and the per-horizon high/medium/low distribution live in [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md) and the `v_sh_3y_distribution` / `v_sh_5y_distribution` views.
 
 The observation-level scores live in `_master_prescience_short_horizon.csv` and are exposed as `v_prescience_sh`, `v_studies_with_sh_verdicts`, `v_observations_with_sh`, `v_sh_3y_distribution`, and `v_sh_5y_distribution`. Sentinel values: `-1` = prefiltered / parse-reject; `-2` = window not elapsed. Both are excluded from verdict means.
 
@@ -98,67 +111,36 @@ photographs, etc.) remains the property of its respective rights holders.
 
 For academic / data-set citation, use [`CITATION.cff`](./CITATION.cff) or:
 
-> Kastner, Peter S. (2026). *Kastner IT Research Archive*, version 2.0.
+> Kastner, Peter S. (2026). *Kastner IT Research Archive*, version 2.4.0.
 > Licensed under CC-BY-4.0. DOI: 10.5281/zenodo.20245076.
 
-Version history is in [`CHANGELOG.md`](./CHANGELOG.md).
+Version history: [`CHANGELOG.md`](./CHANGELOG.md) and [`releases/`](./releases/).
 
 ---
 
-## For Data Engineers / Analysts
+---
 
-### Top-level layout (v2.0)
+## For data engineers and analysts
 
-```
-aberdeen-group-archive/
-├── _master_studies.csv          #   20 cols — index of all studies (incl. 3y/5y enums)   [row counts: ARCHIVE_STATS.md]
-├── _master_entities.csv         #   per-study entity rows
-├── _master_technologies.csv     #   per-study technology rows
-├── _master_observations.csv     #   every observation
-├── _master_prescience_scores.csv  # obs-level holistic scores (Pass C)
-├── _master_prescience_short_horizon.csv  # obs-level 3y/5y scores (SH sweep, v9)
-├── _master_player_rebuttals.csv  # author rebuttals of scorer verdicts (Path B)
-├── _master_tech_studies.csv     # tech_id → study_id bridge
-├── _master_tech_field_conflicts.csv  # tech-field conflict audit
-├── _master_tech_canonicalization_TODO.csv  # tech_id canonicalization queue
-├── _known_entities.csv          #   3,300 rows — deduped entity cache (root)
-├── _known_technologies.csv      #   4,371 rows — deduped technology cache (root)
-├── WORKLIST.md                  # Current session worklist (release-facing)
-├── CHANGELOG.md  ·  CITATION.cff  ·  LICENSE  ·  .zenodo.json
-├── _skills/                     # Frozen copy of the archival-ingest skill (v20)
-├── releases/                    # v2.0 reorg — RELEASE_NOTES_v*.md, future_work_v*.md, RESUME_2026_*.md
-├── reports/                     # v2.0 reorg — audit/validation outputs
-│   ├── _audits/                 #   Referential-integrity audit reports
-│   ├── _validation_log.csv  ·  _rebuild_diff_report.csv  ·  _collection_stats.csv
-│   ├── _missing_sources.csv  ·  _skipped_sources.md  ·  PASS_A_VERIFICATION_REPORT.md
-│   ├── _web_cache.json  ·  _web_verification_results.json
-│   └── *_audit_*.csv  ·  model_prescience_scoring_finding_v1.md  ·  _master_entity_field_conflicts.csv
-├── data_sources/                # v2.0 reorg — *_processed.zip source bundles (7)
-├── _local_backups/              # v2.0 reorg — *.bak* and archive_masters_pre_* (gitignored; NOT in Zenodo tarball)
-├── kastner-author/              # 372 studies authored by Peter S. Kastner
-│   ├── _known_entities.csv      # Collection-scoped cache
-│   ├── _known_technologies.csv
-│   ├── dct/                     # Digital Consumer Technology — 76 studies
-│   ├── employer/                # Studies grouped by Kastner's employer at the time
-│   │   ├── aberdeen-group/          (46 studies)
-│   │   ├── stratus-computer/        (13 studies)
-│   │   ├── DEC/                     ( 5 studies)
-│   │   ├── arthur-d-little/         ( 3 studies)
-│   │   ├── phi-computer-services/   ( 2 studies)
-│   │   ├── prime-computer/          ( 1 study)
-│   │   └── obian-group/             ( 1 study)
-│   └── <study-slug>/                (226 top-level studies)
-├── other-authors/               # 487 studies by other authors
-│   ├── _known_entities.csv
-│   ├── _known_technologies.csv
-│   └── <study-slug>/
-├── prepared/                    # 493 newly-ingested studies — v1.4 staging directory
-│   └── <study-slug>/            #   awaiting promotion to kastner-author/, other-authors/, or employer/* in v1.5
-├── aberdeen-group-inc/          # Aberdeen Group corporate / about-the-company files (29 studies)
-├── Aberdeen Outbound Marketing/ # Period marketing collateral (3 studies)
-├── Project Examples/            # Sample / illustrative engagements (45 studies)
-└── Kastner Memoir/              # 'Arguments with Reality' Vol. 1 — 14 chapter packages (14 studies, 1,242 obs)
-```
+### Master tables (repository root)
+
+| File | Contents |
+|---|---|
+| `_master_studies.csv` | One row per study, including the 3-year and 5-year prescience verdicts |
+| `_master_observations.csv` | Every structured observation |
+| `_master_entities.csv` · `_master_technologies.csv` | Per-study entity and technology rows |
+| `_master_entity_studies.csv` · `_master_tech_studies.csv` | Entity→study and technology→study bridges |
+| `_known_entities.csv` · `_known_technologies.csv` | Deduplicated entity and technology caches |
+| `_master_codes.csv` | Controlled vocabulary for observation types |
+| `_master_prescience_scores.csv` | Observation-level long-horizon (holistic) scores |
+| `_master_prescience_short_horizon.csv` | Observation-level 3-year and 5-year scores |
+| `_master_quotations_prescience.csv` | Scored Kastner press quotations |
+| `_master_player_rebuttals.csv` | Author rebuttals of scorer verdicts |
+| `_master_entity_field_conflicts.csv` | Entity-field conflict audit |
+| `_prediction_outcome_links.csv` | Links from predictions to observed outcomes |
+| `_collection_stats.csv` | Per-collection statistics |
+
+Row counts are in [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md). When in doubt, the `_master_*.csv` files are the source of truth.
 
 ### Per-study layout (Frictionless Data Package)
 
@@ -253,9 +235,9 @@ con.sql("""
 
 For a fully pre-built DuckDB database and Parquet exports against these same masters, see the companion **Kastner Aberdeen Wiki** at `~/Repos/kastner-aberdeen-wiki/` ([shorttack/kastner-aberdeen-wiki](https://github.com/shorttack/kastner-aberdeen-wiki)).
 
-### Ingestion pipeline
+### Ingestion and maintenance
 
-Studies are produced by the `archival-ingest` skill (currently **v20**). The frozen skill source — including the assembler, validator, and supporting templates — is mirrored at `_skills/archival-ingest/`. The assembler invocation pattern:
+Studies are produced by the `archival-ingest` skill (v20); its assembler, validator and templates are in [`_skills/archival-ingest/`](./_skills/archival-ingest/):
 
 ```bash
 ASM=_skills/archival-ingest/scripts/assembler.py
@@ -264,33 +246,25 @@ python3 "$ASM" validate    <study_dir>
 python3 "$ASM" cache-update . <study_dir>
 ```
 
-After per-study cache updates, masters are regenerated by `_audits/` tooling and audited by `audit_script_v2.py` in three layers:
+Every study is audited at three layers: per-study referential integrity (A), CSV write validation (B) and cross-study cache integrity (C).
 
-1. **Layer A** — per-study referential integrity (entity_id / tech_id / observation_type all resolve within the study).
-2. **Layer B** — §16 CSV write validation gate (no base64, correct quoting, schema-conformant headers).
-3. **Layer C** — cross-study cache integrity (no missing entries, no duplicate IDs).
+The masters feed a six-phase rebuild of the companion wiki (`scripts/pipeline_canonical_v4.sh`, phases in `scripts/build/`) and the prescience passes. The skills in [`_skills/`](./_skills/) document each operation:
 
-The current archive passes all three layers with 0 failures across all audited studies (count in [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md)).
+| Skill | Purpose |
+|---|---|
+| `archival-ingest` | Turn source documents into Frictionless study packages |
+| `archive-queue-ingest` | Daily Markdown ingest with duplicate checks |
+| `expand-pc-deals` | Re-extract the PC Deals sub-corpus as per-SKU price journeys |
+| `kastner-archive-pipeline` | Master edits, backfills, wiki/DuckDB rebuilds, prescience scoring |
+| `kastner-wiki-builder` | Build the Obsidian + DuckDB + embedding wiki from the masters |
+| `duckdb-queries` | Read-only SQL and semantic retrieval over the archive |
+| `kastner-longitudinal-study-builder` · `kastner-build-study-on-mac` | Build longitudinal studies from archive evidence |
+| `florida-changes` | Batch new FLORIDA evidence into scheduled correction sweeps |
+| `local-model-upgrade-gates` | Evaluate a new local model before adopting it |
+| `kastner-github` · `kastner-eod` · `kastner-new-day` | Commit, release and session mechanics |
 
-v20 of the ingest skill adds the **obs_id Universal Normalizer** (13-bucket classifier-driven repair of legacy observation IDs) and the **`legacy_obs_id` audit column** on `_master_observations.csv`.
+The skills were written for the maintainer's Perplexity agent and refer to his local paths; adapt them before use elsewhere.
 
-### v2.0 changes
+## Versions
 
-- **Full-corpus 3-year / 5-year prescience**: new `_master_prescience_short_horizon.csv` (**17,030 rows**) scores every gradeable observation at fixed 3y and 5y windows; **792 studies** carry rolled-up `prescience_3y_enum` / `prescience_5y_enum` verdicts. Studies master grew 16 → 20 columns. 3y: 522 high / 264 med / 4 low / 1 na / 1 pending. 5y: 518 high / 268 med / 4 low / 1 na / 1 pending.
-- **v9 window-elapsed validation**: the SH scorer enforces a **window-not-elapsed sentinel (`-2`)** at the chokepoint, so a fixed-window verdict is only recorded once the 3y/5y window has actually elapsed relative to the observation's anchor year. Across the 16,232-call sweep, 13,885 SH calls scored cleanly. SH sentinel taxonomy: `-1` = prefiltered / parse-reject; `-2` = window not elapsed; both excluded from verdict means.
-- **PC Deals per-SKU price journeys**: the weekly-bulletin `-mx` tier gains **249 per-SKU journeys**, tracking individual hardware SKUs across successive bulletins as longitudinal price-history series.
-- **Pipeline**: Phase 1 → `01_load_csvs_v3.py` (reads SH master, writes `short_horizon.parquet`); Phase 2 → `02_build_data_layer_v5.py` (promotes `short_horizon`, registers `v_prescience_sh` / `v_studies_with_sh_verdicts` / `v_observations_with_sh` / `v_sh_3y_distribution` / `v_sh_5y_distribution`); Phase 3 → `03_generate_vault_v3.py` (study pages render the SH section); Phase 6 → `06_emit_scaffolding_v2.py` (README/AGENTS/chat-starter SH blocks, `verify.py` +4 SH views).
-- **New scripts**: `merge_sh_scores_to_master_v1.py`, `apply_sh_study_verdicts_v1.py`.
-- **Wiki rebuild**: Phase 3-6 on local Ollama; bge-m3 (1024-dim) re-embed of **10,862 pages**. `kw ask` now answers 3y/5y questions from real retrieved text.
-
-#### Prior releases
-
-- **v1.9.0** (2026-06-22): Substrate coverage completion + CompChem 1989 exemplar.
-- **v1.7.0** (2026-06-18): Multi-horizon prescience groundwork; `row_class` backfill.
-- **v1.6.2** (2026-06-17): Tier B promote; observation-level scores 3,829 → 15,924; deferred-scoring backlog completed (370 → 1).
-- **v1.6.1** (2026-06-13): Pass B reconcile; Path B player rebuttal (Plaza DECtp).
-- **v1.6** (2026-05-31): Full 1,400+ study content; initial Pass C cloud scoring.
-- **v1.5.1** (2026-05-27): pub_year backfill v6+v6.1.
-- **v1.4.0** (2026-05-23): +490 studies from the May 2026 weekend bucket pass; obs_id Universal Normalizer.
-
-
+Release notes for every version are in [`releases/`](./releases/); the summary is in [`CHANGELOG.md`](./CHANGELOG.md). Each GitHub release is archived on Zenodo under the concept DOI [10.5281/zenodo.20245076](https://doi.org/10.5281/zenodo.20245076).

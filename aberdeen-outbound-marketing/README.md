@@ -11,3 +11,5 @@ This folder contains outbound marketing collateral produced by Aberdeen Group be
 | `aberdeen-corporate-background-deck-f70fe9` | Aberdeen Corporate Background Presentation | ~2001 |
 
 Each subfolder is a complete Frictionless Data Package with `data/`, `schema/`, `source/`, and `scripts/` plus a `README.md`. License: CC-BY-4.0.
+
+Part of the [Kastner IT Research Archive](../README.md).

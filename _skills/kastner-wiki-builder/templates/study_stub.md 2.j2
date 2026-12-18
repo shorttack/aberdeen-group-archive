@@ -1,0 +1,47 @@
+---
+title: "{{ title }}"
+slug: {{ study_id }}
+page_type: study
+author: "{{ author }}"
+date: "{{ date }}"
+study_type: {{ study_type }}
+subject_domain: {{ subject_domain }}
+methodology: "{{ methodology }}"
+importance: {{ importance }}
+importance_rationale: "{{ importance_rationale }}"
+relevance: {{ relevance }}
+relevance_rationale: "{{ relevance_rationale }}"
+prescience: {{ prescience }}
+prescience_rationale: "{{ prescience_rationale }}"
+license: {{ license }}
+tier: 2
+entity_count: {{ entity_count }}
+tech_count: {{ tech_count }}
+obs_count: {{ obs_count }}
+tags: [type/study{% if importance %}, importance/{{ importance }}{% endif %}{% if prescience %}, prescience/{{ prescience }}{% endif %}{% if decade %}, decade/{{ decade }}{% endif %}]
+source_csv: master_studies.csv
+---
+
+# {{ title }}
+
+> {{ abstract }}
+
+**Author:** {{ author }} · **Date:** {{ date }} · **Type:** {{ study_type }}
+**Importance:** {{ importance }} — *{{ importance_rationale }}*
+**Prescience:** {{ prescience }} — *{{ prescience_rationale }}*
+
+## Entities ({{ entity_count }})
+
+{% for e in entities_top_10 %}- [[{{ e.entity_id }}|{{ e.entity_name }}]]
+{% endfor %}
+
+## Technologies ({{ tech_count }})
+
+{% for t in techs_top_10 %}- [[{{ t.tech_id }}|{{ t.tech_name }}]]
+{% endfor %}
+
+## DuckDB query for full observation set
+
+```sql
+SELECT * FROM observations WHERE study_id = '{{ study_id }}' ORDER BY year_observed;
+```

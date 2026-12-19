@@ -1,6 +1,6 @@
 # FLORIDA System — Processor Capacity Over Time, 1988–1998
 
-*Superseded by `CAPACITY-OVER-TIME-BRIEF-2026-10-29.md`, which adds the demand and workload sections and carries later corrections. December 15, 2026: the October 1991 row below is corrected to the signed MOU (Compl. Exh. B); it earlier gave the grand jury's "over 11 million dollars" and the two MOU dates without resolving them.*
+*Superseded by `CAPACITY-OVER-TIME-BRIEF-2026-10-29.md`, which adds the demand and workload sections and carries later corrections. December 15, 2026: the October 1991 row below is corrected to the signed MOU (Compl. Exh. B); it earlier gave the grand jury's "over 11 million dollars" and the two MOU dates without resolving them.* *December 19, 2026: the August 28, 1988 SNAP/SHOT run of the bid machine (300E, 60.92 percent average CPU, 1.160 s average processor response; Reel 2573 p. 1280) and the Kalmes deposition's model rates (36.27, 65.7 or 66.7, and 50.6 a second) are carried in the brief, which supersedes this file; they are not repeated here.*
 
 *Brief prepared October 29, 2026. Working document for the IEEE Annals article ("Bought After the Fact") and the next PENDING-CHANGES sweep. It changes no published paper. New facts here are logged as proposed pending rows in § 6 rather than carried into the papers.*
 

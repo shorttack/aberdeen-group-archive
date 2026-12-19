@@ -1,0 +1,2024 @@
+NEW IBM ENTERPRISE SYSTEM/9000 AND ES/3090-9000T WATER-COOLED
+PROCESSOR MODELS AND ASSOCIATED UPGRADES
+Contents
+Announcement Letter Number 190-125 dated September 5, 1990
+US  - Last Revised on September 5, 1990
+Brief Description of Announcement, Charges, and Availability
+        IBM today announces the new Enterprise Systems
+Architecture/390 (TM) (ESA/390 (TM)) which provides customers with
+solutions to solve today's business challenges.  The new ESA/390
+architecture delivers increased enterprise connectivity, enhanced
+enterprise security, improved coordination between processors, and
+substantial growth opportunity.  Supporting this architecture are the
+new ES/9000 (TM) family of processors with eight water-cooled models.
+The ESA/370 (TM) architecture is also being enhanced to include
+optional facilities of the ESA/390 architecture.  These optional
+facilities are supported by the new ES/3090-9000T (TM) models and
+selected ES/3090 (TM) J-Models.
+Customer Letter Section
+ HIGHLIGHTS
+o   Customer growth and increased user productivity enabled with:
+    -   The new ES Connection Architecture facilities that improve
+        access to critical enterprise data.  Customers have enhanced
+        ability to manage data and application growth.
+    -   The new Cryptographic Architecture facilities implemented
+        with the Integrated Cryptographic Feature (ICRF) for the
+        ES/9000 processors and available as an RPQ on ES/3090-9000T
+        and selected ES/3090 J-Models.  This integrated feature can
+        significantly enhance the ease and performance of a number of
+        user applications.
+    -   New multisystems architecture facilities with an IBM Sysplex
+        Timer that provides the capability of synchronizing the
+        processor time-of-day clocks of the systems in a complex,
+        establishing a foundation for managing multiple systems.
+    -   Design for availability to help achieve significant
+        fault-tolerant function in power, processors, and memory
+        arrays.
+    -   The ES/9000 Model 900, IBM's most powerful single-system
+        image.  The Model 900 offers processor throughput from 1.7 to
+        1.9 times the batch and interactive commercial performance of
+        the ES/3090 Model 600J.
+    -   The ES/9000 Models 820 and 900, IBM's fastest scalar
+        processors.  The Model 900 offers internal throughput from
+        2.0 to 2.7 times the scalar performance, and from 2.0 to 2.8
+        times the vector performance of the ES/3090 Model 600J.
+    -   New ES/3090-9000T models that offer an attractive migration
+        into the ES/9000 family.
+    -   A combination of enhancements to IBM hardware and software
+        that can provide up to a 37% reduction in elapsed time and up
+        to a 62% reduction in CPU time for DB2 queries using sort,
+        when used with DB2 Version 2 Release 3.
+    -   The synergy between IBM hardware and VM/ESA (TM) 1.1 can
+        provide significant performance benefit by using a new
+        function called VM Data Spaces.
+o   Customer investment in data processing resources are enhanced
+    with the introduction of interfamily upgrade paths from selected
+    ES/3090-9000T and ES/3090 J-Models to the ES/9000 family.  In
+    addition, the key functions that the new Enterprise Systems
+    Architecture/390 (ESA/390) provides will be available on
+    ES/3090-9000T and selected ES/3090 J-Models for a smooth
+    transition into the integrated information system of tomorrow.
+o   One of the major expenses of an information system budget --
+    systems management -- is addressed with numerous new enhancements
+    including:
+    -   Dynamic reconfiguration management, available with MVS/ESA
+        (TM) SP Version 4 Release 2, provides for dynamic changes to
+        the processor's channel-attached I/O configuration
+        definition.  A user can now add, delete, or modify a hardware
+        and software I/O configuration definition without incurring a
+        planned outage.
+    -   Console Integration, supported by MVS/ESA SP Version 4
+        Release 2, allows the hardware system console to support both
+        hardware functions and the operating system functions of
+        initial start-up, recovery, and problem analysis.
+    -   PR/SM as a standard offering on the ES/9000 and ES/3090-9000T
+        processors to aid in software migration, image management,
+        and to provide the benefits of multi-image management.
+DESCRIPTION
+GROWTH ENABLEMENT
+IBM today announces the new ES/9000 water-cooled processors and the
+9000T models of the ES/3090 family.  The ES/9000 family has eight new
+models that deliver increased performance and function.  Included in
+the ES/9000 family are the Models 330, 340, 500, 580, 620, and 720
+that offer upgradeability for installed ES/3090 J-Models or
+9000T-Models and the Models 820 and 900 that offer significant growth
+above the ES/3090 family.  The ES/9000 Model 900 provides throughput
+performance from 1.7 to 1.9 times that of the ES/3090 Model 600J.
+These new processors are supported by the new ESA/390 architecture
+that provides user growth in a number of areas.  The new ES
+Connection Architecture facilities of the ESA/390 architecture offer
+significant advantages in the ability to improve connectivity,
+availability, and increase distance.  The new ES/9000 Models 820 and
+900 offer significantly enhanced logic packaging, with new,
+high-performance, high-capacity logic and array chips, and
+high-capacity 4-megabit memory chips.  Customers can continue to grow
+within the IBM large systems family as their requirements change.
+       The upgrade strategy implemented with the ES/3090 family is
+continued into the ES/9000 family.  The substantial growth within the
+ES/9000 family is taken one step further with the interfamily upgrade
+options from selected ES/3090 processors to ES/9000 processors.
+Customers can plan their growth with IBM large systems at a pace that
+is right for their businesses, all the way up to the largest
+single-system image supporting the Enterprise Systems Architecture.
+       The ES/9000, ES/3090-9000T, and selected ES/3090 J-Models
+(180J, 200J, 280J, and above) provide ESCON channel support.  These
+channels increase the allowable distance between control units and
+the processor over 70 times from the existing bus-and-tag
+environment, thus enhancing the ability to manage a "campus" style
+data center.  The new architecture supports the dynamic addition,
+deletion, and modification of channel paths, control units, I/O
+devices, and I/O configuration definitions to both hardware and
+software without requiring an outage.  This growth capability can
+save an enterprise the cost and service problems associated with
+planned processor downtime to change I/O.  The new ES Connection
+architectural protocols allow for increased data sharing by
+establishing switched point-to-point connection between processors
+and I/O.  Integrated into the ESCON channels is the capability for
+direct channel-to-channel communication without the necessity of an
+attached channel-to-channel device.  The channel-to-channel
+communication and data sharing increases the cooperation between
+processors in a "sysplex" (SYStem comPLEX).  Refer to IBM Product
+Announcement 190-134, dated September 5, 1990, for comprehensive
+information on the new ES Connection architectural facilities.
+       The new models feature integrated Vector Facilities available
+for each central processor.  These vector features are compatible
+with all ES/3090 vector features and will run all ES/3090 vector
+applications.  Customers may upgrade their ES/3090 J vector-equipped
+systems to the new ES/9000 and ES/3090-9000T models.  Processor
+design enhancements of the ES/9000 Model 900 provide vector
+performance gains from 2.0 to 2.8 times the performance of the
+ES/3090 600J.  Scalar computing with the ES/9000 Model 900 increases
+from 2.0 to 2.7 times that of the ES/3090 600J.  A customer can enjoy
+the richness of the ESA/390 instruction set and the technical
+computing capability of vector processing on the same processor.
+Coupled with the recent parallel processing enhancements announced in
+VS FORTRAN Version 2 Release 5, the ES/9000 processors continue to
+deliver the balanced (vector, scalar, parallel) high-performance
+computing capabilities established with the ES/3090 to the technical
+computing customer.
+       Additional performance improvements can be achieved for DB2
+users due to hardware enhancements in the ES/3090-9000T, ES/9000,
+selected ES/3090 J-Models, and in DB2 Version 2 Release 3.  Elapsed
+time can be reduced up to 37% and CPU time can be reduced up to 62%
+for DB2 queries using sort.  Actual customer performance may vary
+depending on the environment.  Customers can keep pace with growth in
+their DB2 applications with the improved synergy between IBM hardware
+and software.
+       With the introduction of the IBM Sysplex Timer, growth beyond
+a single processor is enhanced with the ability to synchronize the
+time-of-day clocks of processors.  The IBM Sysplex Timer improves the
+capability of managing multiple systems.  User productivity is
+increased with the improved operator interfaces and improved recovery
+via time-synchronized logs.  Today's multisystem management
+announcement establishes the foundation for horizontal growth for
+multiple systems.  Multisystem growth and cooperation are essential
+to build the strategic cooperative processing environment necessary
+for tomorrow.
+INVESTMENT PROTECTION
+Currently installed ES/3090 J-Models have options available to
+upgrade to the ES/9000 or ES/3090-9000T Models.  This helps enhance
+and protect a customer's current investment in ES/3090 processors and
+shows the value of seamless growth with IBM large systems.  These
+upgrades allow customers to stay on the leading edge of processing
+hardware by upgrading their installed ES/3090 J-Models.  This
+upgradeability has been one reason IBM hardware retains its value so
+well.
+       The new processors have the ability to support parallel and
+ESCON channels enabling the flexibility to fit each customer's needs.
+Customers can use the functional enhancements and availability
+characteristics of ESCON channels while protecting their investment
+in parallel channels and I/O devices.
+       The new ES/9000 processors support the functions of the
+ESA/390 architecture.  On these models, the System/370 (TM)
+architecture is supported only in a logical partition.  The
+ES/3090-9000T and selected ES/3090 J-Models support the ESA/370
+architecture and optional facilities of the ESA/390 architecture.
+Upgrades from ES/9000 Model 620 to 820 and Model 720 to 900 involve
+substantial change to a customer's existing processor.
+ (TM) Trademark of International Business Machines Corporation.
+USER PRODUCTIVITY
+The growth available with the ES/9000 models gives users a potential
+throughput from 1.7 to 1.9 times the throughput of the ES/3090
+family.  This performance improvement can translate to benefits for
+the end user, such as faster response times, shorter DB2 elapsed
+times, improved access to data through the use of ESCON channels,
+larger memory increments to take advantage of data-in-memory and
+decreased run times for numerically intensive applications.
+       The throughput capability of the largest of the ES/9000 models
+allows more work in one system image and, therefore, allows much more
+performance for the same operator support.
+       A number of enhancements introduced today are designed to move
+towards IBM's goal of continuous availability for our customers.  The
+ES/9000 water-cooled processor improvements includes a power
+subsystem that provides continuous power to the processor for most
+power-supply malfunctions.  A new function called concurrent
+processor maintenance allows one of the processors in a dyadic or
+larger machine to be varied offline and central processor TCM's
+replaced, while the rest of the central processors are running,
+should a central processor encounter a problem.  Several significant
+improvements in the array design decrease the likelihood of an error
+and improve the memories' ability to correct and tolerate problems
+without affecting end users.  Many new features are targeted to
+improve planned outages.  The dynamic addition, deletion, or
+modification of the I/O configuration definition and the ES
+Connection architectural facilities reduce the necessity of commonly
+planned outages to change I/O.  The distance capability of the new ES
+Connection architecture allows the movement of control units and
+other processors in an enterprise outside the current limit of 400
+feet.  All these enhancements focus on IBM's goal of continuous
+availability of the processor complex, seven days a week for
+twenty-four hours a day.  See the "Reliability, Availability, and
+Serviceability" section for information on other important
+availability items.
+SYSTEMS MANAGEMENT
+The footprints of the water-cooled ES/9000 processors are similar to
+the footprints of the ES/3090 processors, yet can provide from 1.7 to
+1.9 times the throughput performance.  This enables greater
+consolidation of workloads into one image -- one image to manage,
+control, and update.  The new ES/9000 family eliminates the power
+input requirement of 415 Hz.  This eliminates the need for motor
+generators or frequency converters to condition the power for a large
+system.  This change converts the processor to the same frequency
+requirement as most of the equipment in the data center.
+       The new optional ESCON channels remove some of the distance
+limitations imposed on current data centers and improve the ability
+to identify and manage both physical and logical connectivity to I/O
+devices.  The introduction of ESCON channels also allows for reduced
+planned outages for changed I/O, and reduces the impact of unplanned
+outages.
+       The dynamic reconfiguration management capability of the
+ES/9000 family, together with new function provided by MVS/ESA
+Version 4 Release 2 and the Hardware Configuration Definition (HCD)
+decrease the complexity and improve the accuracy of adding, deleting,
+and modifying I/O configuration definitions for channel paths,
+control units, and I/O devices to both hardware and software without
+an outage.
+       The new Integrated Cryptographic Feature (ICRF) improves the
+security of customer data.  The ability to manage and control
+sensitive data is crucial today, and the risk of data compromise
+continues to grow.  The Integrated Cryptographic Feature can help
+manage this risk.  Data can be encrypted throughout a network and
+only allow those people authorized to access this data to decrypt and
+use it.  An important benefit of the Integrated Cryptographic Feature
+is the ease in which data can be secured and the complementary
+cooperation between the Integrated Cryptographic Feature and IBM's
+access security products such as RACF.  Refer to IBM Product
+Announcement 190-128, dated September 5, 1990, for additional
+information on the Integrated Cryptographic Feature.
+       The new Console Integration function of the ES/9000 processors
+allows the hardware system console to support the operating system
+functions of initial start-up, recovery, and problem analysis.  This
+consolidation can improve operator productivity.
+       The installation planning information for the ES/9000
+processors will be available online (HONE) or by soft copy in CD-ROM
+form to improve the access to and the timeliness of the information
+required for installation planning.
+       The development of these critical functions demonstrates IBM's
+commitment to improve the ability to manage information systems.
+BUSINESS SOLUTIONS
+The new architectural platforms enable customers to build flexible,
+responsive, cost-effective I/S systems to address the demands of
+today's business environment.  The competitive environment that
+exists today requires every enterprise to look at opportunities to
+gain that competitive edge in information handling.  IBM enhances
+these opportunities with the introduction of ES/9000 processors.  The
+ES/9000 family provides increased performance and usability for
+cost-effective computing along with features such as the Integrated
+Cryptographic Feature, ESCON channel support, improved systems
+management, and vector performance improvements, all enabling better
+access to information that may not have been available in the past.
+       Improved access to enterprise data, improved connectivity,
+movement beyond today's data center walls, are all solutions offered
+by the robust connection architecture.  A data center can expand
+beyond its current limitations by enabling solutions to business or
+I/S problems not available in the past.  In addition, today's
+solutions can be implemented with reduced complexity.
+       The Integrated Cryptographic Feature establishes a stronghold
+for the security of data in an environment of cooperative processing.
+One of a corporation's most valuable assets is its data.  By managing
+and controlling the access to and use of this data, a company can
+protect its integrity and maintain its competitive edge.  This
+data-protection capability can be done without investing large
+amounts of resources to manage data security.  As the information
+industry evolves to increasing connectivity and access to data and
+other processors, it is essential that security products be there to
+protect against the unauthorized use of key business information.  In
+addition, the Integrated Cryptographic Feature establishes a new
+level of security for the processor complex when logically
+partitioned with the PR/SM feature.  Partitions can establish their
+own master keys, and may utilize the Integrated Cryptographic Feature
+with either dedicated or shared processors.
+PUBLICATIONS
+       The following publications are available now:
+o   For IBM ES/9000, ES/3090-9000T, and IBM ES/3090:
+    -   IBM Processor Resource/Systems Manager Planning Guide
+        (GA22-7123)
+    -   Introducing and Planning for the ES Connection Analyzer
+        (GA23-0384)
+    -   IBM Processor Controller Element -- LAN Support:
+        Description/Installation/Operation (GA23-0385)
+o   For IBM ES/9000:
+    -   IBM ES/9000 Processor Complex Installation Manual -- Physical
+        Planning (GC22-7083)
+    -   IBM ES/9000 Processor Complex Physical Planning Template
+        (Metric Units) (GX22-7133)
+    -   IBM ES/9000 Processor Complex Physical Planning Template
+        (English Units) (GX22-7134)
+o   For IBM ES/3090:
+    -   IBM ES/3090 Processor Complex Installation Manual -- Physical
+        Planning (GC22-7080)
+    -   IBM ES/3090 Processor Complex Physical Planning Template
+        (Metric Units) (GX22-7123)
+    -   IBM ES/3090 Processor Complex Physical Planning Template
+        (English Units) (GX22-7124)
+    -   IBM General Information Manual Installation Manual --
+        Physical Planning (GC22-7072)
+       The following publication will be available sixty days after
+announcement:
+o   For IBM ES/9000, ES/3090-9000T, and IBM ES/3090:
+    -   Using the Enterprise Systems Connection Analyzer (GA23-0386)
+o   For IBM ES/9000:
+    -   IBM ES/9000 Processor Complex Models 330, 340, 500, 580, 620,
+        and 720: Functional Characteristics and Configuration Guide
+        (GA22-7138)
+    -   IBM ES/9000 Processor Complex Models 820 and 900: Functional
+        Characteristics and Configuration Guide (GA22-7139)
+o   For IBM ES/3090:
+    -   IBM ES/9000 Processor Complex J Models and 9000T Models:
+        Functional Characteristics and Configuration Guide
+        (GA22-7135)
+    -   TNL to SA22-7121 IBM Processor Complex Functional
+        Characteristics (SN22-5361);
+        NOTE: For the 3090 and ES/3090 E-Models
+    -   TNL to SA22-7127 IBM Processor Complex S Models:  Functional
+        Characteristics and Configuration Guide (SN22-5362)
+       The following publication will be available 120 days after
+announcement:
+o   For IBM ES/9000:  IBM Enterprise Systems Architecture/390
+    Principles of Operation
+       System Library Subscription Service (SLSS) is available by
+product number and subject code.  Customers currently subscribing to
+SLSS will receive publication updates automatically
+EDUCATION SUPPORT
+       The appropriate customer education will be updated, as
+necessary, to include the enhancements in this announcement.  For
+further information, call IBM Direct Education toll-free at
+1-800-IBM-2468.
+SCHEDULE
+       Please refer to the planned availability dates given earlier
+in this announcement letter.
+TECHNICAL INFORMATION
+SPECIFIED OPERATING ENVIRONMENT
+MACHINE REQUIREMENTS:  The minimum configurations for ES/9000 and
+ES/3090-9000T processors shipped or upgraded from the plant include
+the following:
+                 Processor            Power/Coolant
+Processor        Controller           Distribution Unit
+ES/3090 15T,     3092 Model 5 or 1    3097 Model 1 or 2
+17T, 18T
+ES/3090 25T,     3092 Model 5* or 2   3097 Model 1 or 2 (two)
+28T
+ES/9000 330,     9022 Model 1A        9027 Model 1
+340, 500, 580
+ES/9000 620,     9022 Model 1A*       9027 Model 1 (two)
+720, 820, 900
+* Requires specify code 5050.
+IBM 9022 PROCESSOR CONTROLLER:  An IBM 9022 Processor Controller is
+required with every ES/9000 model.  When upgrading from a ES/3090
+J-Model or 9000T-Model to an ES/9000 model, a new Processor
+Controller is required.  This upgrade requires the replacement of the
+currently installed Processor Controller.
+       The IBM 9022 Processor Controller provides control and
+maintenance support including remote support for the ES/9000
+Processors.  It monitors and controls the Processor Unit, the IBM
+9027 Power/Coolant Distribution Unit, and the IBM 9022 Processor
+Controller itself.
+       The IBM 9022 Processor Controller Model 1A supports the 330,
+340, 500, and 580 system models.  The Model 1A (with specify code
+5050) supports the ES/9000 Models 620, 720, 820, and 900.  The Model
+1A utilizes dual processors and optical DASD to provide backup of
+critical functions.  The Model 1A has the ability to allow concurrent
+maintenance on itself should one side require repair, provided the
+system is not in a physically partitioned configuration.
+       The following are the device requirements for the IBM 9022
+Processor Controller Model 1A:
+o   MODEM: Switched network modem, supporting autoanswer and autocall
+    function.  One modem with autocall function is required for the
+    3092 or 9022 Model 1A without specify code 5050.  Two modems,
+    each with autocall function, are required for the 3092 or 9022
+    Model 1A with specify code 5050.
+o   DISPLAY STATIONS:  Two display stations for use as the system
+    display and the service support display are required for the 3092
+    or 9022 Model 1A without specify code #5050.  Three display
+    stations -- two for use as the system displays and one as the
+    service support display -- are required for the 3092 or 9022
+    Model 1A with specify code 5050.  The service support display
+    must be within ten meters of the Processor Controller, and the
+    system displays may be up to 1,500 meters (4,921 feet) from the
+    3092 or 9022 Processor Controller.
+o   OPTIONAL PRINTER AND CONSOLE TABLE:  One printer is supported by
+    the 3092 or 9022 Model 1A without specify code 5050.  Up to two
+    printers are supported by the 3092 or 9022 Model 1A with specify
+    code 5050.  The printers are optional and may be used for
+    printing screens from the display station.
+           An optional accessory console table is available to
+    provide an operator workstation for up to two operators and their
+    display consoles.  The table provides concealed cable routing for
+    display consoles and has a shelf facing the back which provides
+    space for a modem.
+IBM 9027 POWER/COOLANT DISTRIBUTION UNIT:  An IBM 9027 Power/Coolant
+Distribution Unit is required with every ES/9000 model.  When
+upgrading from an ES/3090 J-Model or 9000T to an ES/9000 model, a new
+Power/Coolant Distribution Unit is required.  This upgrade requires
+the replacement of the currently installed Power/Coolant Distribution
+Unit.
+       The IBM 9027 Power/Coolant Distribution Unit provides the
+power and cooling required by the processor complex.  It contains the
+power distribution functions and the heat transfer functions for the
+liquid-cooled portion of the processor complex.
+       POWER REQUIREMENTS FOR POWER/COOLANT
+DISTRIBUTION UNIT:
+       The ES/9000 Processor Complex is directly attached to a 50Hz
+or 60Hz (power is based on country of purchase) power source via a
+single or dual feed to the Power/Coolant Distribution Unit.  The
+Power/Coolant Distribution Unit requires one of the following
+voltages:
+         50HZ            60HZ
+     200V-240V or     200V-240V or
+    380V/400V/415V*     480V*
+* Each of these voltages requires ordering a transformer feature
+  number for the Power/Coolant Distribution Unit.  For further
+  details, see installation planning manual GC22-7083.
+       The ES/9000 Processor Complex requires either a directly
+attached 50 Hz or 60 Hz, single-feed power source, described in the
+preceding paragraph, or optionally, a dual-feed, 50 Hz or 60 Hz power
+source.  The dual-feed feature requires 200V-240V.  Specify code 9369
+for the Power/Coolant and Distribution Unit must be ordered for the
+dual-feed feature.  For further details, see GC22-7083.
+       COOLING REQUIREMENTS FOR THE POWER/COOLANT
+DISTRIBUTION UNIT:
+       The customer-supplied chilled-water connection consists of one
+supply and one return connection to the water main with the
+appropriate flow rate supplied.  Most ES/9000 models support a dual
+connection feature, which requires two supply and two return
+connections to the water main with the appropriate flow rate.
+Specify code 9367 for the Power/Coolant Distribution Unit must be
+ordered for the dual connection feature.  For further details, see
+GC22-7083.
+NOTE: This IBM equipment is subject to the applicable rules and
+regulations of the United States Federal Communication Commission
+(FCC).  This equipment will comply with the applicable rules and
+regulations of the FCC before final delivery to the customer.
+OPTIONAL IBM 9023 POWER SEQUENCE CONTROL UNIT:  The Power Sequence
+Control Unit (IOPS) provides the capability to power on/off up to 196
+I/O control units on selected models.  The IOPS gives the user the
+ability to power-on or power-off control units that do not have a
+customer accessible power on/off switch.  The IOPS also provides an
+electric ground reference attachment for specified devices.
+PERFORMANCE
+HIGHLIGHTS:
+o   The ES/9000 Model 900, IBM's most powerful single system image
+    supporting IBM's Enterprise Systems Architecture with performance
+    increase expected to be 1.7 to 1.9 times the internal throughput
+    rate of the ES/3090 Model 600J, when executing in batch and
+    interactive commercial environments
+o   The ES/9000 Models 820 and 900, IBM's fastest scalar processors.
+    The performance of the ES/9000 Models 820 and 900 are both
+    expected to be 2.0 to 2.7 times that of the corresponding ES/3090
+    Models, 400J and 600J.
+o   The ES/9000 820 and 900, IBM's fastest vector processors.  The
+    performance of the ES/9000 Models 820 and 900 are both expected
+    to be 2.0 to 2.8 times that of the corresponding ES/3090 Models,
+    400J and 600J.
+o   Introduction of enhancements to IBM hardware and software can
+    provide up to a 37% reduction in elapsed time and up to a 62%
+    reduction in CPU time for DB2 queries using sort, when used with
+    DB2 Version 2 Release 3.
+o   ES/9000 water-cooled processors and the VM/ESA VM Data Spaces
+    function provide users with improved performance and throughput,
+    as well as virtually unlimited data addressability.
+o   Performance for secured transactions can be improved up to four
+    times using the Integrated Cryptographic Feature, as compared to
+    a IBM 3848 stand-alone encryption unit.
+       The ES/9000 family brings out a number of functional
+improvements that enhance overall processor throughput.  The new
+improved architecture along with the latest levels of systems
+software provide improved levels of processor throughput depending on
+the customer's application.  This architecture offers business
+solutions throughout the 1990s.
+       The two largest ES/9000 models offer substantially increased
+performance over the largest processor in the ES/3090 family.  The
+Model 900 of the ES/9000 family offers from 1.7 to 1.9 times the
+throughput of the ES/3090 Model 600J in batch/interactive commercial
+environments.  The SEAP scalar performance of the Models 820 and 900
+is from 2.0 to 2.7 times that of the ES/3090 Model 600J.  The SEAP
+vector performance of the Models 820 and 900 is from 2.0 to 2.8 times
+that of the ES/3090 Model 600J, with the high end of the range
+characterized by single-precision jobs and the low end characterized
+by double-precision jobs.
+       The new Integrated Cryptographic Feature offers substantial
+growth for customers requiring large numbers of secured transactions.
+The new Integrated Cryptographic Feature is capable of handling up to
+1000 secured transactions per second, offering significant growth in
+capacity.
+       The ES/9000 continues to demonstrate the excellent cooperation
+between IBM hardware and software with enhancements for DB2 Version 2
+Release 3 and VM/ESA.
+       In DB2, this cooperation can provide up to a 37% reduction in
+elapsed time and up to a 62% reduction in CPU time for DB2 queries
+using sort running under MVS/ESA Version 3 Release 1.3 and DB2
+Version 2 Release 3.  This improvement will be implemented on
+ES/9000, ES/3090-9000T, and ES/3090 180J, 200J, 280J, and above.
+Refer to IBM Programming Announcement 290-523, dated September 5,
+1990, for detailed information regarding DB2 Version 2 Release 3.
+       For VM/ESA, the ES/9000 processor family provides a solid
+foundation for growth.  VM Data Spaces, a new function in VM/ESA
+Release 1.1 which uses the ESA/390 architecture, provides users with
+the capability of using multiple data spaces of 2 gigabytes (2GB).
+These data spaces also provide high-speed data transfer between
+server-based applications and users of those applications.  VM/ESA's
+Shared File System (SFS) in Release 1.1 will utilize VM Data Spaces
+and therefore SFS users will realize a significant performance
+benefit.  Refer to IBM Programming Announcement 290-499, dated
+September 5, 1990, for detailed VM/ESA performance information.
+SCALAR PROCESSING:  The ES/9000 Models 820 and 900 offer significant
+performance improvements for scalar processing.  The design of these
+processors improves the scalar performance greater than that of the
+commercial performance.
+       The ES/9000 had been designed to provide excellent
+engineering/scientific computational performance in a general-purpose
+computer.  Jobs executing on the ES/9000 Models 820 and 900 have been
+measured at speeds faster than any other scalar processors used in
+scientific processing.  When executing a LINPACK benchmark program
+for a matrix of order 100 in a FORTRAN environment, the ES/9000
+Models 820 and 900 were the fastest scalar processors listed in
+PERFORMANCE OF VARIOUS COMPUTERS USING STANDARD LINEAR EQUATIONS
+SOFTWARE by Dr. Jack J. Dongarra of the Computer Science Department,
+University of Tennessee, Knoxville, TN, and Mathematical Sciences
+Section, Oak Ridge National Laboratory, Oak Ridge, TN, Report
+CS-89-85, September 5, 1990.
+NOTE: A number of engineering/scientific application packages
+available from software vendors run ESA/390 architected processors,
+including the ES/9000.  Some include run-time estimates for each
+processor on which the application will execute.  The PERFORMANCE OF
+VARIOUS COMPUTERS USING STANDARD LINEAR EQUATION SOFTWARE is a widely
+used document listing the performance of various computer systems
+while solving dense systems of linear equations using LINPACK
+software in a FORTRAN environment.
+VECTOR FACILITY:  The performance improvements provided by adding
+vector features to the ES/9000 Processors with their powerful scalar
+engineering/scientific performance are highly dependent upon both the
+type of problem and solution technique.  The amount of vector
+processing, the length of the vectors, their storage characteristics,
+addressing patterns, and re-use all have a significant effect on the
+performance gain realized.  The standard subset of vectorized SEAP
+(Scientific and Engineering Application Programs benchmark job set as
+described in the Washington System Center Technical Bulletin IBM
+ES/3090 ENGINEERING/SCIENTIFIC PERFORMANCE, GG66-0245) showed gains
+from 2.0 to 2.8 times the performance of the ES/3090 600J.  Some jobs
+may realize more gains when the vectorization is greater or the use
+of library routines is higher than the observed jobs.  Other jobs may
+not respond to vectorization due to data organization, solution
+method, coding style, or job-specific parameters.
+       The Vector Facility features may be installed on an ES/9000 or
+ES/3090-9000T system and have no other operational dependencies.
+HIPPI AND CLUSTERED FORTRAN:  The High Performance Parallel Interface
+and Clustered FORTRAN are part of the Supercomputing Systems
+Extensions.  The High Performance Parallel Interface is available on
+all ES/9000 water-cooled models; Clustered FORTRAN is available on
+ES/9000 Models 620, 720, 820, and 900.  Contact the Dallas
+Engineering and Scientific National Support Center for qualification,
+pricing, scheduling, and information.
+PERFORMANCE DETAIL
+                         ES/3090 AND ES/9000
+                   PERFORMANCE COMPARISON BY MODEL
+                          (ITR RATIO CHART)
+                     MVS/ESA      VM/XA SP    NIC       NIC
+Processor    Model    3.1.3          2.1      Scalar    Vector
+ ES/3090     110J     0.3-0.4     0.3-0.4    0.3-0.4   0.4-0.5
+ ES/3090     120J     0.4-0.4     0.4-0.4    0.3-0.4   0.4-0.6
+ ES/3090     150J     0.5-0.6     0.6-0.7    0.6-0.8   0.6-0.7
+ ES/3090     170J     0.6-0.7     0.7-0.8    0.7-0.8   0.7-0.8
+ ES/3090     180J       1.0         1.0        1.0       1.0
+ ES/3090     200J     1.9-1.9     1.8-2.0    2.0-2.0   1.9-2.0
+ ES/3090     250J     1.0-1.3     1.2-1.3    1.2-1.6   1.1-1.4
+ ES/3090     280J     1.8-1.9     1.8-2.0    1.9-2.0   1.9-2.0
+ ES/3090     300J     2.6-2.8     2.9-3.0    2.9-3.0   2.6-3.0
+ ES/3090     380J     2.5-2.8     2.8-3.0    2.9-3.0   2.7-3.0
+ ES/3090     400J     3.4-3.7     3.8-4.0    3.9-4.0   3.3-3.9
+ ES/3090     500J     4.0-4.6     4.6-4.9    4.8-5.0   3.9-5.0
+ ES/3090     600J     4.6-5.3     5.5-5.9    5.8-6.0   4.3-5.9
+ ES/3090      15T     0.5-0.7     0.7-0.8    0.8-0.9   0.7-0.8
+ ES/3090      17T     0.7-0.8     0.8-0.9    0.8-0.9   0.8-0.9
+ ES/3090      25T     1.1-1.4     1.3-1.5    1.6-1.8   1.4-1.7
+ ES/3090      18T     1.0-1.0     1.0-1.0    1.0-1.0   1.0-1.0
+ ES/3090      28T     1.8-1.9     1.8-2.0    1.9-2.0   1.9-2.0
+ ES/9000      330     0.9-0.9     0.9-0.9    0.9-0.9   0.9-0.9
+ ES/9000      340     1.0-1.0     1.0-1.0    1.0-1.0   1.0-1.0
+ ES/9000      500     1.9-1.9     1.8-2.0    2.0-2.0   1.9-2.0
+ ES/9000      580     2.6-2.8     2.9-3.0    2.9-3.0   2.6-3.0
+ ES/9000      620     3.4-3.7     3.8-4.0    3.9-4.0   3.3-3.9
+ ES/9000      720     4.6-5.3     5.5-5.9    5.8-6.0   4.3-5.9
+NOTE: Additional performance information of the ES/9000 Models 820
+and 900 will be available prior to general availability.
+Additional detail is available in the Washington Systems Center Large
+Systems Performance Reference Document (LSPR/PC) available for review
+with your IBM marketing representative.
+       Results are based on measurements and projections made in a
+controlled environment using standard performance workloads and
+methodology.  The actual throughput improvements that any user will
+experience will vary depending upon considerations such as amount of
+multiprogramming in the user's job stream, the I/O configuration, and
+the workload processed.  Therefore, no assurance can be given that an
+individual user will achieve throughput improvement equivalent to the
+performance ratios stated here.
+NOTE:  PR/SM configurations on the ES/9000 Models 820 and 900 are, in
+general, expected to exhibit performance gains similar to those
+indicated in the announced commercial ratios.  Some unique
+configurations, such as an ES/9000 Model 900 with six shared 6-way
+partitions, may exhibit slightly lower ratios.
+CONFIGURATIONS
+                    ES/9000 MODEL CONFIGURATIONS
+                   (M = megabytes; G = gigabytes)
+            330/340    500/580      620/720       820        900
+Central
+Stor (CS):
+Min/Max     32/128M    64/256M     128/512M    256/1G      512/1G
+Increment   32M        64/128M     64/128M     128/256M    256M
+                                   Note 4      Note 4      Note 4
+Expanded
+Stor (ES):
+Min/Max     0/512-330  0/2G        0/4G        0/8G        0/8G
+            0/1G-340
+Increment   64M        64M         64M         256/512M    256/512M
+            Note 1     Note 1      Note 1      1G-note6    1G-note6
+Channels
+(T/P/E*):
+Min T/P/E   16/16/0    32/32/0     64/64/0     128/0/32    128/0/32
+Max T/P/E   64/32/32   64/64/32    128/128/64  256/96/256  256/96/256
+Increment   16         16          16          16          16
+                                   Note 2      Note 2,5    Note 2,5
+Vectors:
+Min/Max     0/1        0/2-500     0/4-620     0/4         0/6
+                       0/3-580     0/6-720
+            Note 3     Note 3      Note 3      Note 3      Note 3
+ICRF:
+Min/Max     0/1        0/1         0/2         0/2         0/2
+            Note 3     Note 3      Note 3      Note 3      Note 3
+Sysplex
+Timer:
+Min/Max     0/1        0/1         0/2         0/2         0/2
+                                   Note 7      Note 7      Note 7
+* T/P/E = Total/Parallel/ESCON channels.
+Notes:
+1.  64MB ES increment up to 256MB; 256MB increment to 512MB; 512MB
+    increment up to 2GB; 1GB increment up to 4GB.  MP expanded
+    storage configuration may be asymmetrical beyond any initial
+    increment per side.
+2.  16 channel increments per side.  Channel configurations may be
+    asymmetrical above the minimum per side.
+3.  ICRF and Vector feature are mutually exclusive for a CP.
+4.  Central storage configuration may be asymmetrical above the
+    minimum per side.
+5.  Upgraded channel configurations may vary.
+6.  ES increments are 256MB to 512MB; 512MB to 2GB; 1GB increment to
+    4GB (per side).
+7.  Must be symmetrical.
+                 ES/3090-9000T MODEL CONFIGURATIONS
+                   (M = megabytes; G = gigabytes)
+                15T         17T        18T          25T       28T
+Central
+Stor (CS):
+Min/Max       32/128M    32/128M     32/128M     64/256M    64/256M
+Increments    32M        32M         32M         32M        32M
+                                                 Note 4     Note 4
+Expanded
+Stor (ES):
+Min/Max       0/256M     0/256M      0/256M      0/512M     0/512M
+Increment     64M        64M         64M         64M        64M
+              Note 1     Note 1      Note 1      Note 1     Note 1
+Channels
+(T/P/E*):
+Min T/P/E     16/16/0    16/16/0     16/16/0     32/32/0    32/32/0
+Max T/P/E     64/32/32   64/32/32    64/32/32    128/64/64  128/64/64
+Incr P        8          8           8           8          8
+Incr E        4/8/16     4/8/16      4/8/16      4/8/16     4/8/16
+                                                 Note 2     Note 2
+Vectors:
+Min/Max       0/1        0/1         0/1         0/2        0/2
+              Note 3     Note 3      Note 3      Note 3     Note 3
+ICRF (RPQ):
+Min/Max       0/1        0/1         0/1         0/2        0/2
+              Note 3     Note 3      Note 3      Note 3     Note 3
+Sysplex
+Timer:
+Min/Max       0/1        0/1         0/1         0/2        0/2
+                                                 Note 5     Note 5
+* T/P/E = Total/Parallel/ESCON channels.
+       Notes:
+1.  64MB ES increment up to 256MB per side.  MP may be asymmetrical
+    beyond any initial increment per side.
+2.  Channel configuration may be asymmetrical above the minimum per
+    side.
+3.  ICRF and Vector are mutually exclusive for a CP.
+4.  Central storage may be asymmetrical above the minimum per side.
+5.  Must be symmetrical.
+ADDITIONAL CAPABILITIES
+PR/SM:  PR/SM is standard on the ES/9000 and ES/3090-9000T Models.
+All users can enjoy the benefits of multi-image management with the
+efficient capability of an event-driven scheduler.
+       Included in PR/SM is an automatic reconfiguration facility
+that improves the operation of "hot standby" or backup partitions.
+When used in conjunction with MVS/ESA (see IBM Programming
+Announcement 290-488, dated September 5, 1990), a partition can
+invoke the automatic reconfiguration facility which will reset the
+primary partition, automatically reconfigure storage to the secondary
+partition, and automatically deactivate the primary partition,
+without operator intervention.
+       MVS/ESA XCF policy allows users to specify that the primary
+partition is to be system reset or deactivated (which includes a
+reset) and the back-up acquire the primary's storage resources if the
+two systems are executing on the same processor complex; or the
+backup deactivate expendable partitions and acquire their storage
+when the two systems are executing in partitions on different
+physical processor complexes.
+       Support has been added when using PR/SM partitions to bring
+physical processors online into the operating configuration without
+an outage to the running system.  The processor can immediately be
+used by partitions that are sharing processors.  The central
+processor can also be dedicated to a future dedicated partition, but
+cannot be brought back to an already activated dedicated partition.
+This function can be used when a processor has been previously
+deconfigured from the system or if the central processor has
+checkstopped, concurrently had a TCM replaced with the new TCM
+concurrent maintenance capability, and the processor varied back into
+the configuration.  Complementing support has been added when using
+Logical Partitioning Facility (LPAR) to vary a physical processor
+offline from the operating configuration without an outage.  The
+processor can be left out of the configuration or this function can
+be used to have the processor concurrently repaired when there has
+been a deferred repair call made for replacement of a processor TCM.
+       Also included in PR/SM is support for the dynamic
+reconfiguration capability provided with MVS/ESA (see IBM Programming
+Announcement  290-489, dated September 5, 1990).  With this
+capability, an MVS/ESA image running in one partition can dynamically
+add, delete or modify I/O configuration definitions for channel
+paths, control units, and I/O devices without requiring a
+re-initialization of the hardware (that is, power-on reset) or MVS
+control program software (that is, initial program load).
+ESCON CHANNELS:  The ESCON Channel is available on the IBM ES/3090
+Models 180J, 200J, 280J, and above, the ES/3090-9000T Models, and the
+ES/9000 water-cooled models.  The ESCON Channel is also available as
+a field upgrade or a new feature.  Utilizing the new architecture and
+the proven LED technology in the 3044 Model 2, ESCON channels are
+capable of attaching directly to I/O devices at distances of up to
+three kilometers with a 10MB/second data rate.  When configured with
+two ESCON Directors, distances may be extended up to nine kilometers.
+Both 62.5/125 and 50/125 micrometer multi-mode fibers are also
+supported.  Nine kilometer distances are obtained when using 62.5/125
+micrometer fiber, while 50/125 micrometer supports a maximum distance
+of six kilometers.  Refer to PLANNING FOR ENTERPRISE SYSTEM
+CONNECTION LINKS(GA23-0367) for fiber specifications.
+       To ease migration to the ESCON environment, IBM is introducing
+two migration devices, the ESCON Converters.  These devices allow a
+customer to manage migration to an ESCON environment while preserving
+their investment in I/O and processors that are not ESCON capable.
+       The ESCON architecture is implemented with the following IBM
+products:
+o   ESCON Channels and Adapters
+o   ESCON Directors
+o   ESCON Converters
+o   ESCON Manager software
+       These products work together to provide solutions in the
+areas:
+o   Configuration management under program control
+o   High availability
+o   Simplified device connectivity and sharing
+o   Increased connectivity distances
+o   Basis for growth and I/O performance
+o   Efficient use of channels and adapters
+o   Reduced cable bulk and weight
+       Extended and enhanced enterprise connectivity requires new
+methods of reporting and determining errors on fiber connections.
+Since devices and links are extended to new locations several
+kilometers away, it is critical that errors are identified and
+reported as quickly as possible.  IBM is introducing the ESCON
+Analyzer to address these requirements.  The ESCON Analyzer is
+provided at no direct charge to all ESCON channel customers
+implementing this centralized and automated error reporting tool.
+       The ESCON Analyzer is installed on a customer-provided,
+dedicated IBM PS/2 (R) 8580 A31 (or equivalent).  The ESCON Analyzer
+provides the support for viewing and selecting online panels
+associated with the collection and analysis of ES Connection link
+incident records from ES Connection devices such as channels, ESCON
+Directors, or ESCON-capable control units that are attached to the
+processor.  The ESCON Analyzer has been designed to assist in the
+management of the ES Connection Sysplex environment.
+       Contact your IBM marketing representative for ordering
+assistance and for the necessary hardware prerequisites.
+       Additional information on the Enterprise Systems Connection
+Architecture (TM) can be found in IBM Product Announcement 190-138,
+dated September 5, 1990.
+ (R) Registered Trademark of International Business Machines
+   Corporation.
+ (TM) Trademark of International Business Machines Corporation.
+IBM SYSPLEX TIMER:  A new IBM Sysplex Timer is available for
+attachment to the ES/9000, ES/3090-9000T, and selected ES/3090 J
+models.  The Sysplex Timer provides an external time source for
+attached processors.  Closely cooperating processors require
+coordinated time-of-day clocks when sharing data and/or workload.
+The Sysplex Timer improves the accuracy of audit trail and accounting
+information in a shared-data environment.  This provides faster and
+higher quality problem determination.  The future of large systems
+will require enhanced cooperation between other large systems.  The
+Sysplex Timer device establishes this cooperative foundation.
+Additional information about the Sysplex Timer can be found in IBM
+Product Announcement 190-127, dated September 5, 1990.
+INTEGRATED CRYPTOGRAPHIC FEATURE (ICRF):  ES/9000 systems can now
+incorporate an exclusive total security system that features an
+IBM-developed cryptographic architecture.  The new Integrated
+Cryptographic Feature is an integrated encryption feature, coupled
+with the central processor, that is capable of high performance in
+protecting both high-speed transactions and voluminous data being
+stored or transmitted.  The Integrated Cryptographic Feature adheres
+to international encryption standards and is tamper-resistant.  It
+can be ordered as a feature on ES/9000 Models and as an RPQ on
+selected ES/3090 J-Models and ES/3090-9000T models.  Additional
+information, special configuration conditions and ordering
+information, for the new Integrated Cryptographic Feature can be
+found in IBM Product Announcement 190-128, dated September 5, 1990.
+SOFT-COPY DOCUMENTATION:  For the first time, ES/9000 manuals will be
+available in CD-ROM form for user convenience and improved ability to
+maintain the timeliness of the product documentation.  Soft-copy
+information is provided with all ES/9000 Processor Units on a CD-ROM
+disc.  This soft-copy information can be viewed by the BookManager
+(TM) READ licensed programs (refer to the BookManager announcement --
+IBM Programming Announcement 290-375, dated July 3, 1990 -- for the
+hardware and software requirements to display soft-copy information
+on the CD-ROM disc).  The following ES/9000 manuals will be available
+in soft-copy:
+o   Operator Guide, SC38-0085
+o   Recovery Guide, SC38-0089
+o   Operator Messages, SC38-0093
+o   Input/Output Configuration Program User's Guide, SC38-0097
+o   Installation Manual, Physical Planning, GC22-7083
+o   PR/SM Planning Guide, GA22-7123
+       In addition to hard copy, a CD-ROM disc will be shipped with
+the product at no charge.  Additional copies of the CD-ROM disc can
+be ordered from IBM via order number SK2T-6685.
+       A new release of the ES/9000 Processor Unit CD-ROM disc will
+contain the latest version of the library plus the previous library
+releases, enabling the customer to support multiple engineering
+levels by using a single disc.
+VECTOR FACILITY:  The ES/9000 and ES/3090-9000T models support the
+Vector Facility architecture.  The Vector Facilities may be shipped
+with the processor or installed in the field.  Each central processor
+(CP) of processor complex may have an optional Vector Facility (VF)
+feature to enhance its performance in processing vectors of fixed-
+and floating-point numbers.  The Vector Facility is an extension of
+the central processor's instruction and execution elements which
+allows the CP to execute vector arithmetic and logical operations on
+vectors of any length, from one element on up to 256 sets of
+operands, with a single instruction.  Longer vectors are handled by
+simple instruction loops.  Vector instructions are precisely
+interruptible for easy exception handling.
+       The ES/9000 Vector Facility is fully compatible with the
+ES/3090 Vector Facility.  To exploit the potential of the Vector
+Facility capabilities, programs must include vector instructions.
+This may be accomplished using the Assembler, prewritten vector
+routines such as IBM's Engineering Scientific Subroutine Library
+(ESSL), and/or recompilation utilizing the automatic vectorizing
+capabilities of VS FORTRAN or Clustered FORTRAN.
+PROGRAMMING REQUIREMENTS:
+IBM ES/9000 AND ES/3090-9000T MODELS:  The IBM ES/9000 and
+ES/3090-9000T Models will be supported at general availability by the
+following operating systems:
+o   MVS
+    -   MVS/ESA System Product Version 4 Release 1 and subsequent
+        releases.
+    -   MVS/System Product Version 3 Release 1.0e and subsequent
+        releases.
+    -   MVS/System Product Version 2 Release 2.0 and subsequent
+        releases (maximum central storage supported is 256MB; maximum
+        expanded storage supported is 2GB).
+        NOTE: Specific PTFs for the above-listed operating system
+        versions must be applied and may be obtained from the IBM
+        Support Center.
+        NOTE: MVS/SP Version 2 does not support the new ESCON
+        architecture.
+        NOTE: ES/3090-9000T models support MVS/System Product Version
+        1 Release 3.5.
+        NOTE: For ES/9000 models installed with MVS/SP Version 3 or
+        MVS/SP Version 4.1 to obtain RMF I/O activity and
+        configuration information, you must install RMF authorized
+        program analysis report (APAR) OY29112 or be running RMF
+        Version 4.1.2.
+o   VM
+           For ES/9000:
+    -   VM/ESA Version 1 Release 1.0 and 1.1
+    -   VM/XA System Product Release 2.1
+        NOTE: VM/HPO Releases 5 and 6 are supported in a PR/SM
+        partition on ES/9000 processors.
+           For ES/3090-9000T:
+    -   VM/ESA System Product Releases 1.0 and 1.1.
+    -   VM/XA System Product Releases 1, 2, and 2.1.  (Release 2.1
+        will support the use of the move-page facility by an MVS/SP
+        Version 3 Release 1.3 guest.)
+    -   VM/XA Systems Facility Release 2.
+    -   VM/SP HPO Release 5.0 and subsequent releases will support
+        Models 15T, 17T, and 18T.  It also supports Models 25T and
+        28T when physically partitioned.  (The maximum central
+        storage supported is 64MB.)
+    -   Guest operating systems utilizing ESA/370 are supported by
+        VM/XA SP Release 2 and 2.1 and VM/ESA -- SP 1.0 and 1.1.
+        NOTE: AIX (R)/370 Version 1.2 and subsequent releases are
+        supported as a VM guest.
+o   TRANSACTION PROCESSING FACILITY (TPF)
+    -   TPF Version 3 Release 1
+               The base product and the High Performance Option (HPO)
+        Loosely Coupled facility supports the water-cooled ES/9000
+        models and ES/3090-9000T models.  The Sysplex Timer
+        attachment or the TPF Enabler RPQ is required when running in
+        a loosely coupled environment.  The TPF Enabler RPQ is
+        supported on water-cooled ES/9000 Models 340 and above.  To
+        achieve stated performance in multi-engine environments, the
+        TPF Enabler RPQ must be activated.  Before adding a system
+        that does not support the TPF enabler RPQ to a loosely
+        coupled configuration, I/O configurations and I/O loads
+        should be analyzed to project effective performance.
+        NOTE: ES/9000 Models 820 and 900 will be supported physically
+        partitioned only.
+o   EREP -- The ES/9000 and ES/3090-9000T models will be supported by
+    Release 3.4 feature 2 of the IBM Environmental Record Editing and
+    Printing Program (EREP).
+o   IOCP -- IOCP IXP Version 2.0 supports MVS, VM, and standalone
+    versions.
+ (R) Registered trademark of International Business Machines
+   Corporation.
+                  ARCHITECTURAL/FUNCTIONAL SUPPORT
+               Supporting        Minimum Supporting Release
+Function        Model            MVS           VM          TPF
+ES Connection
+(including CTC):
+               ES/3090 J         MVS/ESA SP    VM/ESA      TPF
+               ES/3090-9000T     3.1.0e*       1.1         3.1
+               ES/9000
+ESCON
+Analyzer:
+               ES/3090 J         MVS/ESA SP    Trans-      Trans-
+               ES/3090-9000T     3.1.0e*       parent      parent
+               ES/9000
+Dynamic
+Reconfiguration
+Manager:
+               ES/9000           MVS/ESA SP
+                                 4.2
+Console
+Integration:
+               ES/9000           MVS/ESA SP
+                                 4.2
+ICRF:
+          (RPQ)ES/3090 J         MVS/ESA SP
+          (RPQ)ES/3090-9000T     3.1.3
+               ES/9000
+Sysplex Timer:
+               ES/3090 J         MVS/ESA SP                TPF
+               ES/3090-9000T     4.1                       3.1
+               ES/9000
+VM Data
+Spaces:
+               ES/9000                         VM/ESA
+                                               1.1
+DB2 Sorting
+Facility:
+               ES/3090 J         Transparent   VM/XA SP
+               ES/3090-9000T     (DB2 2.3)     2.1
+               ES/9000                         (Guest)
+Concurrent CP
+TCM Maint:
+               ES/3090 J         Transparent   VM/XA SP
+               ES/3090-9000T                   2.1
+               ES/9000
+J= 180J, 200J, 280J, 300J, 380J, 400J, 500J, and 600J.
+*= Available via SPE.
+PR/SM SOFTWARE SUPPORT:  The logically partitioned (LPAR) mode of
+operation on ES/9000 and ES/3090-9000T models will be supported by
+the following operating systems:
+o   MVS
+    -   MVS/ESA System Product Version 4 Release 1 and subsequent
+        releases.
+    -   MVS/System Product Version 3 Release 1.0e and subsequent
+        releases.
+    -   MVS/System Product Version 2 Release 2.0 and subsequent
+        releases.  IMS/VS, including the Extended Recovery Facility
+        (XRF) will be supported when operating in a logical
+        partition.  CICS/MVS (TM) Version 2 Release 1 Extended
+        Recovery Facility (XRF) will be supported when operating in a
+        logical partition.  (Maximum central storage supported is
+        256MB; maximum expanded storage supported is 2GB.)
+    -   MVS/System Product Version 1 Release 3.5 and subsequent
+        releases support execution on up to two logical processors
+        when operating in a logical partition.
+        NOTE: MVS/370 does not support the Vector Facility, Expanded
+        Storage, more than 16 channels per channel set, or greater
+        than 64MB of central storage.
+        NOTE: Specific PTFs for the above-listed operating system
+        versions must be applied and may be obtained from the IBM
+        Support Center.
+        NOTE: For ES/9000 models installed with MVS/SP Version 3 or
+        MVS/SP Version 4.1 to obtain RMF I/O activity and
+        configuration information, you must install RMF authorized
+        program analysis report (APAR) OY29112 or be running RMF
+        Version 4.1.2.
+o   VM
+    -   VM/ESA Version 1 Release 1 and 1.1 may be executed in a
+        logical partition.
+    -   VM/XA SP Release 2 and 2.1 may be executed in a logical
+        partition (LPAR mode) with production-level performance on
+        ES/9000 and ES/3090-9000T Models.
+    -   VM/System Product High Performance Option Release 5.0 and
+        subsequent releases support execution on up to two logical
+        processors when operating in a logical partition.  VM/SP HPO
+        supports a maximum central storage size of 64MB.
+    -   VM/System Product Release 5 and subsequent release.  VM/SP
+        supports a maximum 16MB of central storage and a maximum of
+        16 channels per logical channel set, and does not support
+        expanded storage or the Vector Facility.
+o   VSE
+    -   VSE/ESA Version 1 Release 1.0 and 1.1
+    -   VSE/SP Version 4
+    -   VSE/Advanced Functions Version 4
+    -   VSE/SP Version 3 Release 2
+    -   VSE/SP Version 3 Release 1 and APAR DY36770
+    -   VSE/SP Version 2 Release 1 and APAR DY36770
+    -   VSE/Advanced Function Version 2 Release 1 and APAR DY36770
+        NOTE: VSE/ESA supports a maximum central storage size of
+        384MB and a maximum of 256 channels.  VSE/ESA supports one
+        logical processor and does not support Expanded Storage or
+        the Vector Facility.
+        NOTE: VSE supports a maximum central storage size of 16MB and
+        a maximum of 16 channels.  VSE supports one logical processor
+        and does not support Expanded Storage or the Vector Facility.
+        NOTE: PTFs UD90184, UD90185, and UD90186 should also be
+        applied.
+        NOTE: VSE supports parallel and fiber-attached OEMI devices
+        only.
+o   TRANSACTION PROCESSING FACILITY (TPF)
+    -   TPF Version 3 Release 1
+               The base product is supported when operating in a
+        logical partition.  The TPF enabler RPQ is required to
+        achieve stated performance claims when running multi-engine
+        TPF logical partitions.  The High Performance Option (HPO)
+        Loosely Coupled facility support between systems or between
+        logical partitions on the same systems will be available
+        March 1991.  Sysplex Timer attachment through PR/SM is
+        required when running in a loosely coupled environment
+        between systems or between logical partitions on the same
+        systems
+o   MUSIC/SP VERSION 2 RELEASE 2
+    -   See IBM Programming  Announcement 290-062, dated February 6,
+        1990, for additional information on MUSIC/SP Version 2
+        Release 2.
+COMPATIBILITY:  Any program written for ESA/370 architecture, or
+written to an optional ESA/390 architectural facility (ES Connection,
+Cryptography, Multisystems) when installed in ESA/370 mode, will run
+on a machine executing according to the ESA/390 architecture,
+provided that the program:
+o   Is not time-dependent.
+o   Does not depend on the presence of system facilities (such as
+    storage capacity, I/O equipment, or optional features) when the
+    facilities are not included in the configuration.
+o   Does not depend on the absence of system facilities when the
+    facilities are included in the configuration.
+o   Does not depend on results or functions that are defined in the
+    appropriate PRINCIPLES OF OPERATIONS manual as being
+    unpredictable or model-dependent.
+o   In ESA/370 mode, recognizes the presence of interception format 2
+    using instruction parameter fields B and C on interception of the
+    SIE instruction.  See IBM SYSTEM/370 EXTENDED ARCHITECTURE
+    INTERPRETIVE EXECUTION (SA22-7195) for additional information.
+       Any program written for 370-XA mode operates in ESA/390 mode,
+any problem-state program written for System/370 operates in ESA/390
+mode, and any problem-state program written for System/360 (TM)
+operates in ESA/390 mode, provided that the program:
+o   Observes the limitations in the preceding statements.
+o   Does not depend on any programming support facilities that are
+    not provided or that have been modified.
+o   Takes into account other changes made that affect compatibility
+    between modes.  These changes are described in the IBM ESA/370
+    PRINCIPLES OF OPERATION (SA22-7200) and in the IBM SYSTEM/370
+    PRINCIPLES OF OPERATION (GA22-7000).
+       LPAR Mode: In general, any program, including its programming
+support, that complies with the compatibility statements for the IBM
+ES/9000, ES/3090-9000T, and ES/3090 J-Models will operate in a
+logical partition with the following exceptions:
+o   VM/XA Migration Aid, VM/XA Systems Facility, and VM/XA System
+    Product Release 1 are not supported in a logical partition.
+o   When operating in a logical partition, the CPUID presented to
+    that logical partition is not the same as when operating in
+    ESA/370 mode.  This may impact operation of software products
+    that use the CPUID field.  For additional information see the IBM
+    PROCESSOR RESOURCE/SYSTEMS MANAGER PLANNING GUIDE (GA22-7123).
+USER GROUP REQUIREMENTS:  This announcement satisfies, or partially
+satisfies, five requirements from one or more of the World Wide User
+Group Communities, which include Australian GUIDE SHARE (ASG),
+COMMON, GUIDE, European G.U.I.D.E., Japan GUIDE SHARE (JGS), Latin
+American GUIDE (LAG), SEAS, and SHARE.
+PLANNING INFORMATION
+CUSTOMER RESPONSIBILITIES:  Site preparation for the ES/9000 or
+ES/3090-9000T models is the responsibility of the customer.
+Information regarding space, power, cooling, and customer-supplied
+cables can be found in the following manuals:
+o   IBM ES/9000 Processor Complex Installation Manual -- Physical
+    Planning (GC22-7083)
+o   IBM ES/9000 Processor Complex Physical Planning Template (Metric
+    Units) (GX22-7133)
+o   IBM ES/9000 Processor Complex Physical Planning Template (English
+    Units) (GX22-7134)
+o   IBM ES/3090 Processor Complex Installation Manual -- Physical
+    Planning (GC22-7080)
+o   IBM ES/3090 Processor Complex Physical Planning Template (Metric
+    Units) (GX22-7123)
+o   IBM ES/3090 Processor Complex Physical Planning Template (English
+    Units) (GX22-7124)
+CABLE ORDERS:  The above manuals also contain details on
+customer-supplied cables, as well as cables to be ordered from IBM.
+Cable-length restrictions are also detailed in these publications for
+the ES/9000 Processor Complex.
+INSTALLABILITY:  The approximate system installation times are:
+ ES/9000 single-sided models                            11-12 hrs
+ ES/9000 multiprocessor models                          16-17 hrs
+The approximate field model upgrade times are:
+ 3090, ES/3090, ES/3090-9000T
+   to ES/3090-9000T Models                              11-22 hrs
+ ES/3090 J, ES/3090-9000T to ES/9000 Models             16-24 hrs
+ ES/9000 to ES/9000 Models                              15-25 hrs
+       Field upgrades require different lengths of time depending
+upon the customer configuration, the amount of parallel work that can
+be accomplished at the customer location, and the method used to do
+the upgrade.  For example, an upgrade that can be done in a different
+floor location than where the processor currently resides may require
+up to six hours less than an upgrade with the processor remaining in
+the same location.
+       A new procedure is to include instructions to do a physically
+partitioned upgrade for multiprocessor upgrades.  A physically
+partitioned upgrade allows a processor to be upgraded one side at a
+time and can greatly reduce the hours of downtime a customer
+experiences when upgrading their processor.  The processor will
+experience degraded performance because the side being upgraded will
+not be available to the customer.  Customers should understand,
+physically partitioned upgrades require operating the processor
+without some of the redundancy provided by the duplexed functions of
+the IBM Processor Controller.  The IBM Processor Controller will
+exhibit the reliability characteristics that are experienced during
+normal physically partitioned operation.  This may cause an impact to
+availability during the course of the upgrade.  All physically
+partitioned upgrades must be completed within 14 calendar days.  The
+benefit of a physically partitioned upgrade is that it allows a
+customer to reduce the total downtime of the system to approximately
+8 hours.
+       These times assume the prerequisite ECs and MESs are installed
+prior to the model upgrade.  To minimize upgrade time, existing
+machines should be brought up to the current EC levels.  Additional
+features may be required to meet minimum configuration requirements
+and should be ordered as separate MESs.
+       Contact the local IBM marketing representative or field
+engineering manager for specific installation times on field upgrades
+of particular models and configurations
+SECURITY, AUDITABILITY AND CONTROL
+       The ES/9000 and ES/3090-9000T models continue to maintain the
+same high level of data integrity and security inherent in the design
+of the ES/3090 Processor Complex.  The exclusive new security
+capability of the Integrated Cryptographic Feature takes the
+security-conscious customer one step further with reduced complexity,
+increased throughput, and enhanced capabilities.
+RELIABILITY, AVAILABILITY, SERVICEABILITY
+HIGHLIGHTS:
+o   The ability to vary a central processor offline for TCM
+    maintenance.
+o   Power system capable of supporting a processor complex for most
+    power-supply failures.  Repair can then be scheduled at the
+    customer's convenience.
+o   The ability to dynamically add, delete, or modify the I/O
+    configuration definitions for channel paths, control units, and
+    I/O devices without a power-on reset (POR) or initial program
+    load (IPL).
+o   New PR/SM capability to bring a processor online and offline.
+o   The ability to vary central storage offline in increments of four
+    megabytes.
+o   The ability to vary channels offline in single channel
+    increments.
+o   Key duplexed functions in the IBM 3092 and IBM 9022 Processor
+    Controllers.
+o   Concurrent maintenance functions of the IBM 3092 and IBM 9022
+    Processor Controllers.
+o   Automated approach to problem diagnosis and isolation.
+o   Channel recovery.
+o   Instruction retry.
+o   Error checking and correction for processor storage.
+Numerous characteristics of the IBM ES/9000 design assist in
+providing a high degree of availability and minimizing user downtime.
+       Included in the new ES/9000 processors are many new
+state-of-the-art features.  The power subsystem in the ES/9000 family
+provides backup support for most power supply problems.  The power
+supplies automatically adjust to pick up the output of a failing
+supply.  With the new power subsystem, a customer can defer replacing
+a failed power supply to when maintenance can be scheduled.
+       The ES/3090 J, ES/3090-9000T, and ES/9000 models will be
+enhanced with a new function that allows the maintenance of a central
+processor's TCMs while other processors within the system continue to
+run.  This function enables all models with two or more central
+processors to vary a central processor offline for TCM maintenance
+and vary it back online without a power-on reset.
+       Additional new availability functions include I/O interface
+reset, optional threshold time selection, and MVS dynamic physical
+partitioning improvements.  These functions will be enabled on
+ES/3090-9000T, ES/9000, and selected ES/3090 J models.
+       I/O interface reset removes outstanding I/O reserves for data
+sets in a multisystem environment for shared I/O devices.  The IBM
+Processor Controller will then reset all the outstanding reserves for
+that system.
+       Optional threshold time selection allows a user to specify a
+selected hardware recovery time limit before a system checkstop in an
+XRF environment.  This feature allows faster takeover by a backup
+processor, if required.
+       For users utilizing MVS dynamic physical partitioning, the
+amount of time to reconfigure central storage has been significantly
+reduced.  In a laboratory test environment, reconfiguring 256MB of
+central storage was decreased from 16 minutes to 1 minute.  This
+decrease could enhance the user's ability to move quickly from
+single-image to physically partitioned operation.
+       User management is responsible for evaluation, selection, and
+implementation of security features, administrative procedures, and
+appropriate controls in application systems and communications
+facilities.
+TERMS AND CONDITIONS
+VOLUME PURCHASE DISCOUNT:  Volume purchasing is not available under
+the Volume Procurement Amendment (VPA) to Agreement for Purchase of
+IBM Machines.
+IBM CREDIT CORPORATION FINANCING:  Term leases and installment
+payment plans are available for commercial and state and local
+government customers.
+       In support of the ES/9000 family, the IBM Credit Corporation
+will offer a wide range of term lease and installment payment plans
+for commercial and state and local government customers.  These plans
+will be available for new ES/9000 installations and upgrades.
+       A new promotion is also being announced for the customer who
+prefers the benefits of a longer lease with upgrade protection.  This
+promotion will be available on selected models.
+       For more information on these offerings, contact your IBM
+marketing representative.
+ELIGIBLE MACHINE UNDER ALTERNATIVE CERTIFICATION FOR IBM MACHINES:
+Not applicable.
+WARRANTY PERIOD:  One year.
+IBM ON-SITE REPAIR:  (IOR).
+IBM HOURLY SERVICE RATE CLASSIFICATION:  Three.
+       IBM warranty service, maintenance service, or hourly service
+may be obtained by calling 1-800-IBM-SERV.  IBM hourly service is
+available at the applicable rate and terms, including element
+exchange price if applicable.
+CORPORATE SERVICE AMENDMENT:  All ES/9000 and ES/3090-9000T models
+are eligible machines for the Corporate Service Amendment to the IBM
+Maintenance Amendment.
+                  DISCOUNT
+ OPTION        3-YEAR    5-YEAR
+ System         14%        19%
+EXTENDED MAINTENANCE OPTION AMENDMENT:  The announced product is an
+eligible machine for the Extended Maintenance Option Amendment to the
+IBM Maintenance Agreement.  A revised exhibit will be available at a
+later date.
+PRODUCT AVAILABILITY STATUS:  New product available.
+FIELD INSTALLABLE FEATURES/MODEL CONVERSIONS:  Yes
+GRADUATED CHARGES:  The Exhibit (IBM System/370 and System/390
+Machines) to Agreement for IBM Licensed Programs has been revised to
+include the following for software with graduated charges:
+                ES/9000     ES/3090-9000T
+Group 32                    15T
+Group 35        330,340     17T,18T
+Group 38        500         25T,28T
+Group 40        580,620
+Group 60        720
+Group 70        820
+Group 80        900
+LICENSED INTERNAL CODE:  Yes.
+EDUCATIONAL ALLOWANCE:  An educational allowance is not applicable to
+upgrades to the ES/9000 Model 330.  A 15% educational allowance is
+available for the rest of the ES/9000 and ES/3090-9000T models to
+qualifying institutions in accordance with the Educational Allowance
+Amendment.  The educational allowance may not be added to any other
+discount or allowance unless specifically stated otherwise.
+ON-SITE ALLOWANCE:  None.
+CHARGES
+PROCESSOR PURCHASE PRICES
+                   MACHINE
+DESCRIPTION        TYPE      MODEL   PURCHASE PRICE
+Processor Unit      9021      340   $ 2,125,000
+Processor Unit      9021      500     4,100,000
+Processor Unit      9021      580     5,715,000  (1)
+Processor Unit      9021      620     8,050,000
+Processor Unit      9021      720    10,545,000  (2)
+Processor Unit      9021      820    16,025,000
+Processor Unit      9021      900    22,280,000  (2)
+1.  Feature #7430 required.
+2.  Features #7430 and #7431 required.
+NOTE: See AI90-201 for administrative details.
+MODEL CONVERSION COMPLEX PURCHASE PRICES
+ CONVERSION          CONVERSION           PURCHASE PRICE*
+      FROM                TO              (PROCESSOR UPGRADE
+TYPE       MODEL    TYPE      MODEL       + 9022 + 9027)
+3090       180J     9021       500   (1,2)  $1,675,900
+3090       200J     9021       580   (1,3)   1,815,000
+3090       200J     9021       620   (1)     4,275,000
+3090       280J     9021       620   (1,2)   3,351,800
+3090       300J     9021       720   (1,3)   5,730,000
+3090       400J     9021       720   (1,4)   3,066,000
+3090       500J     9021       720   (1,4)   3,498,000
+3090       600J     9021       720   (1,4)   1,930,000
+3090        15T     9021       330   (1)       850,000
+3090        17T     9021       330   (1)       850,000
+3090        18T     9021       500   (1,2)   1,675,900
+3090        28T     9021       620   (1,2)   3,351,800
+*   Parts removed or replaced become IBM property and must be
+    returned.  Price assumes return of 3092 and 3097 to IBM. See
+    AI90-201 for administrative details.
+1.  All 3090 to 9021 conversions require replacement of processor
+    controller and Power/Coolant Distribution Unit.
+2.  This conversion may require additional memory and channels
+    depending on the configuration of the "from" processor.
+3.  Feature #7430 required.
+4.  Features #7430 and #7431 required.
+MODEL CONVERSION    MODEL CONVERSION
+      FROM                TO                  PURCHASE
+TYPE       MODEL    TYPE      MODEL           PRICE
+3090       180J     9021       500 (1,2)     $1,470,900 +
+3090       200J     9021       580 (1,3)      1,610,000 +
+3090       200J     9021       620 (1)        3,945,000 +
+3090       280J     9021       620 (1,2)      3,058,800 +
+3090       300J     9021       720 (1,3)      5,400,000 +
+3090       400J     9021       720 (1,4)      2,773,000 +
+3090       500J     9021       720 (1,4)      3,205,000 +
+3090       600J     9021       720 (1,4)      1,637,000 +
+9021       330      9021       500 (2)        1,760,900 +
+9021       340      9021       500 (2)        1,565,900
+9021       500      9021       580 (3)        1,615,000
+9021       500      9021       620            3,950,000
+9021       580      9021       620            2,300,000
+9021       580      9021       720 (3)        4,830,000
+9021       620      9021       720 (4)        2,495,000
+9021       620      9021       820 (2)        6,338,600 +
+9021       720      9021       900 (2)        9,074,600 +
+9021       820      9021       900 (2,4)      5,231,000
+3090       150      3090       17T            1,116,000 +
+3090       150      3090       25T            2,182,400 +
+3090       120E     3090       15T              864,800 +
+3090       150E     3090       17T            1,060,000 +
+3090       150E     3090       25T            2,124,400 +
+3090       120S     3090       15T              862,850 +
+3090       150S     3090       17T              740,000 +
+3090       150S     3090       25T            1,870,400 +
+3090       170S     3090       18T              905,000 +
+3090       250S     3090       28T            2,250,000 +
+3090       110J     3090       15T              862,850 +
+3090       120J     3090       15T              781,000 +
+3090       150J     3090       17T              550,000 +
+3090       150J     3090       25T            1,697,400 +
+3090       170J     3090       18T              592,000 +
+3090       250J     3090       28T            1,938,000 +
+3090       15T      3090       17T              380,000 +
+3090       15T      3090       18T              965,000 +
+3090       15T      3090       25T            1,580,000
+3090       17T      3090       18T              585,000 +
+3090       25T      3090       28T            1,660,000 +
+3090       15T      9021       330 (1)          645,000 +
+3090       17T      9021       330 (1)          645,000 +
+3090       18T      9021       500 (1,2)      1,470,900 +
+3090       28T      9021       620 (1,2)      3,058,800 +
++   Parts removed or replaced become IBM property and must be
+    returned.
+1.  All 3090 to 9021 conversions require replacement of processor
+    controller
+    and Power/Coolant Distribution Unit.
+2.  This conversion may require additional memory and channels
+    depending on the configuration of the "from" processor.
+3.  Feature #7430 required.
+4.  Features #7430 and #7431 required.
+NOTE:  See AI90-201 for administrative details.
+FEATURES PRICES, ES/9021 -- MODELS 330-580
+                      FEATURE  PURCHASE           --- MODEL TYPE
+DESCRIPTION           NUMBER   PRICE   CODE  NOTE 330  340  500 580
+Vector Facility
+1st Vector-A           1545   $190,000  +    (1,5) X*   X    X   X
+2nd Vector-A           1550    190,000  +    (1,5)           X   X
+3rd Vector-A           1555    190,000  +    (1,5)               X
+Channel Group
+16 - 32 & Parallel-A   3862    281,100             X    X
+32 - 48 & Parallel-A   3864    281,100                       X   X
+48 - 64 & Parallel-A   3866    281,100                       X   X
+ 0 - 16 & ESCON-A      3876    281,100             X    X    X   X
+16 - 32 & ESCON-A      3874    281,100             X    X    X   X
+Central Storage
+32MB to 64MB-A         4064    128,000             X    X
+32MB to 96MB-A         4095    256,000  +          X    X
+64MB to 96MB-A         4096    128,000  +          X    X
+32MB to 128MB-A        4129    384,000  +          X    X
+64MB to 128MB-A        4128    256,000  +          X    X    X   X
+96MB to 128MB-A        4127    128,000  +          X    X
+64MB to 256MB-A        4257    768,000  +                    X   X
+128MB to 256MB-A       4256    512,000  +                    X   X
+Expanded Storage                              (4)
+1st 64MB-A             5064    195,000             X    X    X   X
+1st 128MB-A            5128    295,000             X    X    X   X
+1st 192MB-A            5192    395,000             X    X    X   X
+1st 256MB-A            5256    495,000             X    X    X   X
+1st 512MB-A            5512    895,000             X    X    X   X
+1st 1024MB-A           5024  1,695,000                  X    X   X
+1st 1536MB-A           5536  2,495,000                       X   X
+1st 2048MB-A           5048  3,295,000                       X   X
+64MB to 128MB-A        6128    100,000  +          X    X    X   X
+64MB to 192MB-A        6192    200,000             X    X    X   X
+128MB to 192MB-A       6193    100,000             X    X    X   X
+64MB to 256MB-A        6256    300,000  +          X    X    X   X
+128MB to 256MB-A       6257    200,000             X    X    X   X
+192MB to 256MB-A       6258    100,000  +          X    X    X   X
+64MB to 512MB-A        6512    700,000  +          X    X    X   X
+128MB to 512MB-A       6513    600,000  +          X    X    X   X
+192MB to 512MB-A       6514    500,000  +          X    X    X   X
+256MB to 512MB-A       6515    400,000  +          X    X    X   X
+64MB to 1024MB-A       6024  1,500,000  +               X    X   X
+128MB to 1024MB-A      6025  1,400,000  +               X    X   X
+192MB to 1024MB-A      6026  1,300,000  +               X    X   X
+256MB to 1024MB-A      6027  1,200,000  +               X    X   X
+512MB to 1024MB-A      6028    800,000  +               X    X   X
+512MB to 1536MB-A      6540  1,600,000  +                    X   X
+1024MB to 1536MB-A     6541    800,000  +                    X   X
+512MB to 2048MB-A      6052  2,400,000  +                    X   X
+1024MB to 2048MB-A     6053  1,600,000  +                    X   X
+1536MB to 2048MB-A     6054    800,000  +                    X   X
+Integrated Cryptographic
+ Feature (ICRF)
+A-Side Processor 1     1645    125,000  +          X    X    X   X
+A-Side Processor 2     1650    125,000  +                    X   X
+A-Side Processor 3     1655    125,000  +                        X
+Sysplex Timer Attachment
+A-Side                 4501      8,000             X    X    X   X
+Expansion Frame        7430     35,000                  X    X   X
++   If field-installed on a purchased machine, parts removed or
+    replaced become the property of IBM and must be returned.
+*   #7430/#7431 not required.
+1.  Feature #7430 required.
+2.  Feature #7431 Required.
+3.  Only one ICRF can be specified.
+4.  ES on one side requires ES on the other.
+5.  Cannot coexist with ICRF on same CP.
+NOTE:  See AI90-201 for administrative details.
+FEATURES PRICES, ES/9021 -- MODELS 620-900
+                      FEATURE  PURCHASE           --- MODEL TYPE
+DESCRIPTION           NUMBER   PRICE   CODE  NOTE 620  720  820 900
+Vector Facility
+1st Vector-A           1545   $190,000  +    (1,6) X    X    X*  X*
+1st Vector-B           1546    190,000  +    (2,6) X    X    X*  X*
+2nd Vector-A           1550    190,000  +    (1,6) X    X    X*  X*
+2nd Vector-B           1551    190,000  +    (2,6) X    X    X*  X*
+3rd Vector-A           1555    190,000  +    (1,6)      X        X*
+3rd Vector-B           1556    190,000  +    (2,6)      X        X*
+Channel Group
+ 0 - 16 & Parallel-A   3860    281,100                       X   X
+ 0 - 16 & Parallel-B   3861    281,100                       X   X
+16 - 32 & Parallel-A   3862    281,100                       X   X
+16 - 32 & Parallel-B   3863    281,100                       X   X
+32 - 48 & Parallel-A   3864    281,100             X    X    X   X
+32 - 48 & Parallel-B   3865    281,100             X    X    X   X
+48 - 64 & Parallel-A   3866    281,100             X    X
+48 - 64 & Parallel-B   3867    281,100             X    X
+ 0 - 16 & ESCON-A      3876    281,100             X    X
+ 0 - 16 & ESCON-B      3877    281,100             X    X
+16 - 32 & ESCON-A      3874    281,100             X    X    X   X
+16 - 32 & ESCON-B      3875    281,100             X    X    X   X
+32 - 48 & ESCON-A      3878    281,100                       X   X
+32 - 48 & ESCON-B      3879    281,100                       X   X
+48 - 64 & ESCON-A      3880    281,100                       X   X
+48 - 64 & ESCON-B      3881    281,100                       X   X
+64 - 80 & ESCON-A      3882    281,100                       X   X
+64 - 80 & ESCON-B      3883    281,100                       X   X
+80 - 96 & ESCON-A      3884    281,100                       X   X
+80 - 96 & ESCON-B      3885    281,100                       X   X
+96 -112 & ESCON-A      3886    281,100                       X   X
+96 -112 & ESCON-B      3887    281,100                       X   X
+112-128 & ESCON-A      3888    281,100                       X   X
+112-128 & ESCON-B      3889    281,100                       X   X
+Central Storage
+64MB to 128MB-A        4128    256,000  +          X    X
+64MB to 256MB-A        4257    768,000  +          X    X
+128MB to 256MB-A       4256    512,000  +          X    X     X
+256MB to 512MB-A       4512  1,024,000  +                     X   X
+64MB to 128MB-B        4228    256,000  +          X    X
+64MB to 256MB-B        4357    768,000  +          X    X
+128MB to 256MB-B       4356    512,000  +          X    X     X
+256MB to 512MB-B       4612  1,024,000  +                     X   X
+Expanded Storage                             (4)
+1st 64MB-A             5064    195,000             X    X
+1st 128MB-A            5128    295,000             X    X
+1st 192MB-A            5192    395,000             X    X
+1st 256MB-A            5256    495,000             X    X     X   X
+1st 512MB-A            5512    895,000             X    X     X   X
+1st 1024MB-A           5024  1,695,000             X    X     X   X
+1st 1536MB-A           5536  2,495,000             X    X     X   X
+1st 2048MB-A           5048  3,295,000             X    X     X   X
+64MB to 128MB-A        6128    100,000  +          X    X
+64MB to 192MB-A        6192    200,000             X    X
+128MB to 192MB-A       6193    100,000             X    X
+64MB to 256MB-A        6256    300,000  +          X    X
+128MB to 256MB-A       6257    200,000             X    X
+192MB to 256MB-A       6258    100,000  +          X    X
+64MB to 512MB-A        6512    700,000  +          X    X
+128MB to 512MB-A       6513    600,000             X    X
+192MB to 512MB-A       6514    500,000  +          X    X
+256MB to 512BM-A       6515    400,000  +          X    X     X   X
+64MB to 1024MB-A       6024  1,500,000  +          X    X
+128MB to 1024MB-A      6025  1,400,000  +          X    X
+192MB to 1024MB-A      6026  1,300,000  +          X    X
+256MB to 1024MB-A      6027  1,200,000  +          X    X     X   X
+512MB to 1024MB-A      6028    800,000  +          X    X     X   X
+512MB to 1536MB-A      6540  1,600,000  +          X    X     X   X
+                               (Continued on next page.)
+FEATURES PRICES, ES/9021 -- MODELS 620-900 (CONT'D)
+                      FEATURE  PURCHASE           -- MODEL TYPE
+DESCRIPTION           NUMBER   PRICE   CODE  NOTE 620  720  820 900
+1024MB to 1536MB-A     6541    800,000  +          X    X     X   X
+512MB to 2048MB-A      6052  2,400,000  +          X    X     X   X
+1024MB to 2048MB-A     6053  1,600,000  +          X    X     X   X
+1536MB to 2048MB-A     6054    800,000  +          X    X     X   X
+2048MB to 3072MB-A     6070  1,600,000  +                     X   X
+3072MB to 4096MB-A     6080  1,600,000  +                     X   X
+Expanded Storage                             (4)
+1st 64MB-B             7064    195,000             X    X
+1st 128MB-B            7128    295,000             X    X
+1st 192MB-B            7192    395,000             X    X
+1st 256MB-B            7256    495,000             X    X    X   X
+1st 512MB-B            7512    895,000             X    X    X   X
+1st 1024MB-B           7024  1,695,000             X    X    X   X
+1st 1536MB-B           7536  2,495,000             X    X    X   X
+1st 2048MB-B           7048  3,295,000             X    X    X   X
+64MB to 128MB-B        8128    100,000  +          X    X
+64MB to 192MB-B        8192    200,000             X    X
+128MB to 192MB-B       8193    100,000             X    X
+64MB to 256MB-B        8256    300,000  +          X    X
+128MB to 256MB-B       8257    200,000             X    X
+192MB to 256MB-B       8258    100,000  +          X    X
+64MB to 512BM-B        8512    700,000  +          X    X
+128MB to 512MB-B       8513    600,000  +          X    X
+192MB to 512MB-B       8514    500,000  +          X    X
+256MB to 512MB-B       8515    400,000  +          X    X    X   X
+64MB to 1024MB-B       8024  1,500,000  +          X    X
+128MB to 1024MB-B      8025  1,400,000  +          X    X
+192MB to 1024MB-B      8026  1,300,000  +          X    X
+256MB to 1024MB-B      8027  1,200,000  +          X    X    X   X
+512MB to 1024MB-B      8028    800,000  +          X    X    X   X
+512MB to 1536MB-B      8540  1,600,000  +          X    X    X   X
+1024MB to 1536MB-B     8541    800,000  +          X    X    X   X
+512MB to 2048MB-B      8052  2,400,000  +          X    X    X   X
+1024MB to 2048MB-B     8053  1,600,000  +          X    X    X   X
+1536MB to 2048MB-B     8054    800,000  +          X    X    X   X
+2048MB to 3072MB-B     8070  1,600,000  +                    X   X
+3072MB to 4096MB-B     8080  1,600,000  +                    X   X
+Integrated Cryptographic
+Feature (ICRF)
+A-Side Processor 1     1645    125,000  +    (3)   X    X     X   X
+B-Side Processor 1     1646    125,000  +    (3)   X    X     X   X
+A-Side Processor 2     1650    125,000  +    (3)   X    X     X   X
+B-Side Processor 2     1651    125,000  +    (3)   X    X     X   X
+A-Side Processor 3     1655    125,000  +    (3)        X         X
+B-Side Processor 3     1656    125,000  +    (3)        X         X
+Sysplex Timer Attachment
+A-Side                 4501      8,000       (5)   X    X     X   X
+B-Side                 5501      8,000       (5)   X    X     X   X
+Expansion Frame
+Expansion Frame-A      7430     35,000             X    X         X
+Expansion Frame-B      7431     35,000             X    X         X
++   If field-installed on a purchased machine, parts removed or
+    replaced become the
+    property of IBM and must be returned.
+*   #7430/#7431 not required.
+1.  Feature #7430 required.
+2.  Feature #7431 required.
+3.  Only one ICRF per side can be specified.
+4.  ES on one side requires ES on the other.
+5.  Must be symmetrical.
+6.  Cannot coexist with ICRF on same CP.
+NOTE:  See AI90-201 for administrative details.
+FEATURES PRICES, ES/3090-9000T -- ALL MODELS
+                    FEATURE PURCHASE           ---- MODEL TYPE
+DESCRIPTION         NUMBER  PRICE    CODE NOTE 15T 17T 18T 25T 28T
+Vector Facility
+1st Vector-A         1545 $190,000    +         X   X    X   X   X
+1st Vector-B         1546  190,000    +                      X   X
+Channel Group
+16 - 24 & Parallel-A 3848  140,550              X   X    X   X   X
+16 - 24 & Parallel-B 3858  140,550                           X   X
+24 - 32 & Parallel-A 3849  140,550              X   X    X   X   X
+24 - 32 & Parallel-B 3859  140,550                           X   X
+ 0 -  4 & ESCON-A    3868   84,330         (1)  X   X    X   X   X
+ 0 -  4 & ESCON-B    3870   84,330         (2)               X   X
+ 4 -  8 & ESCON-A    3869   84,330              X   X    X   X   X
+ 4 -  8 & ESCON-B    3871   84,330                           X   X
+ 8 - 16 & ESCON-A    3872  140,550              X   X    X   X   X
+ 8 - 16 & ESCON-B    3873  140,550                           X   X
+16 - 32 & ESCON-A    3874  281,100              X   X    X   X   X
+16 - 32 & ESCON-B    3875  281,100                           X   X
+Central Storage
+32MB to 64MB-A       4064  128,000              X   X    X   X   X
+32MB to 96MB-A       4095  256,000              X   X    X   X   X
+64MB to 96MB-A       4096  128,000   +          X   X    X   X   X
+32MB to 128MB-A      4129  384,000   +          X   X    X   X   X
+64MB to 128MB-A      4128  256,000   +          X   X    X   X   X
+96MB to 128MB-A      4127  128,000   +          X   X    X   X   X
+32MB to 64MB-B       4264  128,000                           X   X
+32MB to 96MB-B       4295  256,000                           X   X
+64MB to 96MB-B       4296  128,000   +                       X   X
+32MB to 128MB-B      4229  384,000   +                       X   X
+64MB to 128MB-B      4228  256,000   +                       X   X
+96MB to 128MB-B      4227  128,000   +                       X   X
+Expanded Storage                          (3)
+1st 64MB-A           5064  195,000              X   X    X   X   X
+1st 128MB-A          5128  295,000              X   X    X   X   X
+1st 192MB-A          5192  395,000              X   X    X   X   X
+1st 256MB-A          5256  495,000              X   X    X   X   X
+64MB to 128MB-A      6128  100,000   +          X   X    X   X   X
+64MB to 192MB-A      6192  200,000              X   X    X   X   X
+128MB to 192MB-A     6193  100,000              X   X    X   X   X
+64MB to 256MB-A      6256  300,000   +          X   X    X   X   X
+128MB to 256MB-A     6257  200,000              X   X    X   X   X
+192MB to 256MB-A     6258  100,000   +          X   X    X   X   X
+1st 64MB-B           7064  195,000                           X   X
+1st 128MB-B          7128  295,000                           X   X
+1st 192MB-B          7192  395,000                           X   X
+1st 256MB-B          7256  495,000                           X   X
+64MB to 128MB-B      8128  100,000   +                       X   X
+64MB to 192MB-B      8192  200,000                           X   X
+128MB to 192MB-B     8193  100,000                           X   X
+64MB to 256MB-B      8256  300,000   +                       X   X
+128MB to 256MB-B     8257  200,000                           X   X
+192MB to 256MB-B     8258  100,000   +                       X   X
+Sysplex Timer Attachment
+A-Side               4501    8,000   +    (4)   X   X    X   X   X
+B-Side               5501    8,000   +    (4)                X   X
+Expansion Frame
+Expansion Frame-A    7330   48,600              X   X    X   X   X
+Expansion Frame-B    7331   48,600                           X   X
++   If field-installed on a purchased machine, parts removed or
+    replaced become the
+    property of IBM and must be returned.
+1.  Feature #7330 a prerequisite.
+2.  Feature #7331 a prerequisite.
+3.  ES on one side requires ES on the other.
+4.  Must be symmetrical.
+NOTE: See AI90-201 for administrative details.
+FEATURES PRICES, ES/3090-J
+                     FEATURE    PURCHASE
+DESCRIPTION          NUMBER     PRICE     CODE   NOTE
+Channel Group
+ 0 -  4 & ESCON-A     3868     $ 84,330           (1)
+ 0 -  4 & ESCON-B     3870       84,330           (2)
+ 4 -  8 & ESCON-A     3869       84,330           (1)
+ 4 -  8 & ESCON-B     3871       84,330           (2)
+ 8 - 16 & ESCON-A     3872      140,550           (1)
+ 8 - 16 & ESCON-B     3873      140,550           (2)
+16 - 32 & ESCON-A     3874      281,100           (1)
+16 - 32 & ESCON-B     3875      281,100           (2)
+Sysplex Timer Attachment
+A-Side                4501        8,000     +   (1,4)
+B-Side                5501        8,000     +   (4,3)
++   If field-installed on a purchased machine, parts removed or
+    replaced
+    become the property of IBM and must be returned.
+1.  Not available on Models 110J, 120J, 150J, 170J and 250J.
+2.  Not available on Models 110J, 120J, 150J, 170J, 180J, 200J, 250J
+    and 300J.
+3.  Not available on 250J.
+4.  Must be symmetrical.
+NOTE:  See AI90-201 for administrative details.
+CHARGES -- SUPPORT BOXES/ACCESSORIES
+                         MACHINE           FEATURE   PURCHASE
+DESCRIPTION              TYPE      MODEL   NUMBER    PRICE
+Transformer Frame        9021              7340      $15,000
+ICRF Key                 9021              1595          850
+Processor Controller     9022      1A                200,000
+Power and Coolant        9027       1                125,000
+  Distribution Unit
+IOPS Unit                9023       1                 12,000
+                                           4650        6,400
+                                           4652        6,400
+Processor Controller     3092       5                286,850
+Power and Coolant        3097       1                124,600
+ Distribution Unit
+Power and Coolant        3097       2                114,300
+ Distribution Unit
+Power Unit               3089       3                 41,090
+Console Table            3090              1590        1,510
+Console Table            9021              1590        1,510
+NOTE:  See AI90-201 for administrative details.
+SUPPORT BOXES CONVERSION PURCHASE PRICE
+  CONVERSION          CONVERSION
+     FROM                  TO             PURCHASE
+TYPE       MODEL    TYPE      MODEL       PRICE
+3092        001     3092       002         $ 36,000  +
+3092        003     3092       001           82,400
+3092        004     3092       005          126,850  +
+3097        002     3097       001           10,300
++  If field-installed on a purchased machine, parts removed or
+   replaced become the property of IBM and must be returned.
+NOTE:  See AI90-201 for administrative details.
+MAINTENANCE CHARGES -- PROCESSORS
+                                     MINIMUM
+                                     MAINTENANCE
+                  MACHINE            CHARGE
+DESCRIPTION       TYPE     MODEL     (MONTHLY)
+Processor Unit     9021     330      $ 2,755
+Processor Unit     9021     340        2,755
+Processor Unit     9021     500        5,490
+Processor Unit     9021     580        8,140
+Processor Unit     9021     620       11,510
+Processor Unit     9021     720       16,300
+Processor Unit     9021     820       23,160
+Processor Unit     9021     900       32,340
+Processor Unit     3090     15T        2,005
+Processor Unit     3090     17T        2,465
+Processor Unit     3090     18T        2,755
+Processor Unit     3090     25T        4,705
+Processor Unit     3090     28T        5,860
+MAINTENANCE CHARGES, ES/9021 FEATURES -- MODELS 330-580
+                                    MINIMUM
+                                    MAINTENANCE
+                           FEATURE  CHARGE     ----- MODEL TYPE -----
+DESCRIPTION                NUMBER   (MONTHLY)  330  340 500  580
+Vector Facility
+1st Vector-A                1545   $  250       X    X   X    X
+2nd Vector-A                1550      250                X    X
+3rd Vector-A                1555      250                     X
+Channel Group
+16 - 32 & Parallel-A        3862      322       X    X
+32 - 48 & Parallel-A        3864      322                X    X
+48 - 64 & Parallel-A        3866      322                X    X
+ 0 - 16 & ESCON-A           3876      322       X    X   X    X
+16 - 32 & ESCON-A           3874      322       X    X   X    X
+Central Storage
+32MB to 64MB-A              4064      209       X    X
+32MB to 96MB-A              4095      417       X    X
+64MB to 96MB-A              4096      209       X    X
+32MB to 128MB-A             4129      626       X    X
+64MB to 128MB-A             4128      417       X    X   X    X
+96MB to 128MB-A             4127      209       X    X
+64MB to 256MB-A             4257    1,250                X    X
+128MB to 256MB-A            4256      834                X    X
+                           (Continued on next page.)
+MAINTENANCE CHARGES, ES/9021 FEATURES -- MODELS 330-580 (CONT'D)
+                                    MINIMUM
+                                    MAINTENANCE
+                           FEATURE  CHARGE     ----- MODEL TYPE -----
+DESCRIPTION                NUMBER   (MONTHLY)  330  340 500  580
+Expanded Storage
+1st 64MB-A                  5064      445       X    X   X    X
+1st 128MB-A                 5128      780       X    X   X    X
+1st 192MB-A                 5192    1,115       X    X   X    X
+1st 256MB-A                 5256    1,450       X    X   X    X
+1st 512MB-A                 5512    2,790       X    X   X    X
+1st 1024MB-A                5024    5,470            X   X    X
+1st 1536MB-A                5536    8,150                X    X
+1st 2048MB-A                5048   10,830                X    X
+64MB to 128MB-A             6128      335       X    X   X    X
+64MB to 192MB-A             6192      670       X    X   X    X
+128MB to 192MB-A            6193      335       X    X   X    X
+64MB to 256MB-A             6256    1,005       X    X   X    X
+128MB to 256MB-A            6257      670       X    X   X    X
+192MB to 256MB-A            6258      335       X    X   X    X
+64MB to 512MB-A             6512    2,345       X    X   X    X
+128MB to 512MB-A            6513    2,010       X    X   X    X
+192MB to 512MB-A            6514    1,675       X    X   X    X
+256MB to 512BM-A            6515    1,340       X    X   X    X
+64MB to 1024MB-A            6024    5,025            X   X    X
+128MB to 1024MB-A           6025    4,690            X   X    X
+192MB to 1024MB-A           6026    4,355            X   X    X
+256MB to 1024MB-A           6027    4,020            X   X    X
+512MB to 1024MB-A           6028    2,680            X   X    X
+512MB to 1536MB-A           6540    5,360                X    X
+1024MB to 1536MB-A          6541    2,680                X    X
+512MB to 2048MB-A           6052    8,040                X    X
+1024MB to 2048MB-A          6053    5,360                X    X
+1536MB to 2048MB-A          6054    2,680                X    X
+Integrated Cryptographic
+Feature (ICRF)
+A-Side Processor 1          1645      300       X    X   X    X
+A-Side Processor 2          1650      300                X    X
+A-Side Processor 3          1655      300                     X
+Sysplex Timer Attachment
+A-Side                      4501       65       X    X   X    X
+Expansion Frame
+Expansion Frame-A           7430       45            X   X    X
+MAINTENANCE CHARGES, ES/9021 FEATURES -- MODELS 620-900
+                                    MINIMUM
+                                    MAINTENANCE
+                           FEATURE  CHARGE     ----- MODEL TYPE -----
+DESCRIPTION                NUMBER   (MONTHLY)  620  720 820  900
+Vector Facility
+1st Vector-A                1545   $  250       X    X   X    X
+1st Vector-B                1546      250       X    X   X    X
+2nd Vector-A                1550      250       X    X   X    X
+2nd Vector-B                1551      250       X    X   X    X
+3rd Vector-A                1555      250            X        X
+3rd Vector-B                1556      250            X        X
+Channel Group
+ 0 - 16 & Parallel-A        3860      322                X    X
+ 0 - 16 & Parallel-B        3861      322                X    X
+16 - 32 & Parallel-A        3862      322                X    X
+16 - 32 & Parallel-B        3863      322                X    X
+32 - 48 & Parallel-A        3864      322       X    X   X    X
+32 - 48 & Parallel-B        3865      322       X    X   X    X
+48 - 64 & Parallel-A        3866      322       X    X
+48 - 64 & Parallel-B        3867      322       X    X
+ 0 - 16 & ESCON-A           3876      322       X    X
+ 0 - 16 & ESCON-B           3877      322       X    X
+16 - 32 & ESCON-A           3874      322       X    X   X    X
+16 - 32 & ESCON-B           3875      322       X    X   X    X
+32 - 48 & ESCON-A           3878      322                X    X
+32 - 48 & ESCON-B           3879      322                X    X
+48 - 64 & ESCON-A           3880      322                X    X
+48 - 64 & ESCON-B           3881      322                X    X
+64 - 80 & ESCON-A           3882      322                X    X
+64 - 80 & ESCON-B           3883      322                X    X
+Channel Group
+80 - 96 & ESCON-A           3884      322                 X    X
+80 - 96 & ESCON-B           3885      322                 X    X
+96 -112 & ESCON-A           3886      322                 X    X
+96 -112 & ESCON-B           3887      322                 X    X
+112-128 & ESCON-A           3888      322                 X    X
+112-128 & ESCON-B           3889      322                 X    X
+Central Storage
+64MB to 128MB-A             4128      417        X    X
+64MB to 256MB-A             4257    1,250        X    X
+128MB to 256MB-A            4256      834        X    X   X
+256MB to 512MB-A            4512    1,670                 X    X
+64MB to 128MB-B             4228      417        X    X
+64MB to 256MB-B             4357    1,250        X    X
+128MB to 256MB-B            4356      834        X    X   X
+256MB to 512MB-B            4612    1,670                 X    X
+Expanded Storage
+1st 64MB-A                  5064      445       X    X
+1st 128MB-A                 5128      780       X    X
+1st 192MB-A                 5192    1,115       X    X
+1st 256MB-A                 5256    1,450       X    X   X    X
+1st 512MB-A                 5512    2,790       X    X   X    X
+1st 1024MB-A                5024    5,470       X    X   X    X
+1st 1536MB-A                5536    8,150       X    X   X    X
+1st 2048MB-A                5048   10,830       X    X   X    X
+64MB to 128MB-A             6128      335       X    X
+64MB to 192MB-A             6192      670       X    X
+128MB to 192MB-A            6193      335       X    X
+64MB to 256MB-A             6256    1,005       X    X
+128MB to 256MB-A            6257      670       X    X
+192MB to 256MB-A            6258      335       X    X
+64MB to 512MB-A             6512    2,345       X    X
+128MB to 512MB-A            6513    2,010       X    X
+192MB to 512MB-A            6514    1,675       X    X
+256MB to 512BM-A            6515    1,340       X    X   X    X
+                           (Continued on next page.)
+MAINTENANCE CHARGES, ES/9021 FEATURES -- MODELS 620-900 (CONT'D)
+                                    MINIMUM
+                                    MAINTENANCE
+                           FEATURE  CHARGE     ----- MODEL TYPE -----
+DESCRIPTION                NUMBER   (MONTHLY)  620  720 820  900
+64MB to 1024MB-A            6024    5,025       X    X
+128MB to 1024MB-A           6025    4,690       X    X
+192MB to 1024MB-A           6026    4,355       X    X
+256MB to 1024MB-A           6027    4,020       X    X   X    X
+512MB to 1024MB-A           6028    2,680       X    X   X    X
+512MB to 1536MB-A           6540    5,360       X    X   X    X
+1024MB to 1536MB-A          6541    2,680       X    X   X    X
+512MB to 2048MB-A           6052    8,040       X    X   X    X
+1024MB to 2048MB-A          6053    5,360       X    X   X    X
+1536MB to 2048MB-A          6054    2,680       X    X   X    X
+2048MB to 3072MB-A          6070    5,360                X    X
+3072MB to 4096MB-A          6080    5,360                X    X
+Expanded Storage
+1st 64MB-B                  7064      445       X    X
+1st 128MB-B                 7128      780       X    X
+1st 192MB-B                 7192    1,115       X    X
+1st 256MB-B                 7256    1,450       X    X   X    X
+1st 512MB-B                 7512    2,790       X    X   X    X
+1st 1024MB-B                7024    5,470       X    X   X    X
+1st 1536MB-B                7536    8,150       X    X   X    X
+1st 2048MB-B                7048   10,830       X    X   X    X
+64MB to 128MB-B             8128      335       X    X
+64MB to 192MB-B             8192      670       X    X
+128MB to 192MB-B            8193      335       X    X
+64MB to 256MB-B             8256    1,005       X    X
+128MB to 256MB-B            8257      670       X    X
+192MB to 256MB-B            8258      335       X    X
+64MB to 512BM-B             8512    2,345       X    X
+128MB to 512MB-B            8513    2,010       X    X
+192MB to 512MB-B            8514    1,675       X    X
+256MB to 512MB-B            8515    1,340       X    X   X    X
+64MB to 1024MB-B            8024    5,025       X    X
+128MB to 1024MB-B           8025    4,690       X    X
+192MB to 1024MB-B           8026    4,355       X    X
+256MB to 1024MB-B           8027    4,020       X    X   X    X
+512MB to 1024MB-B           8028    2,680       X    X   X    X
+512MB to 1536MB-B           8540    5,360       X    X   X    X
+1024MB to 1536MB-B          8541    2,680       X    X   X    X
+512MB to 2048MB-B           8052    8,040       X    X   X    X
+1024MB to 2048MB-B          8053    5,360       X    X   X    X
+1536MB to 2048MB-B          8054    2,680       X    X   X    X
+2048MB to 3072MB-B          8070    5,360                X    X
+3072MB to 4096MB-B          8080    5,360                X    X
+Integrated Cryptographic
+Feature (ICRF)
+A-Side Processor 1          1645      300       X    X   X    X
+B-Side Processor 1          1646      300       X    X   X    X
+A-Side Processor 2          1650      300       X    X   X    X
+B-Side Processor 2          1651      300       X    X   X    X
+A-Side Processor 3          1655      300            X        X
+B-Side Processor 3          1656      300            X        X
+Sysplex Timer Attachment
+A-Side                      4501       65       X    X   X    X
+B-Side                      5501       65       X    X   X    X
+Expansion Frame
+Expansion Frame-A           7430       45       X    X        X
+Expansion Frame-B           7431       45       X    X        X
+MAINTENANCE CHARGES, ES/3090-9000T FEATURES -- ALL MODELS
+                           MINIMUM
+                           MAINTENANCE
+                  FEATURE  CHARGE      --------- MODEL TYPE
+DESCRIPTION       NUMBER   (MONTHLY)   15T 17T 18T 25T 28T
+Vector Facility
+1st Vector-A       1545    $ 250        X   X   X   X   X
+1st Vector-B       1546      250                    X   X
+Channel Group
+16 - 24 & Parallel-3848      161        X   X   X   X   X
+16 - 24 & Parallel-3858      161                    X   X
+24 - 32 & Parallel-3849      161        X   X   X   X   X
+24 - 32 & Parallel-3859      161                    X   X
+ 0 -  4 & ESCON-A  3868       81        X   X   X   X   X
+ 0 -  4 & ESCON-B  3870       81                    X   X
+ 4 -  8 & ESCON-A  3869       81        X   X   X   X   X
+ 4 -  8 & ESCON-B  3871       81                    X   X
+ 8 - 16 & ESCON-A  3872      161        X   X   X   X   X
+ 8 - 16 & ESCON-B  3873      161                    X   X
+16 - 32 & ESCON-A  3874      322        X   X   X   X   X
+16 - 32 & ESCON-B  3875      322                    X   X
+Central Storage
+32MB to 64MB-A     4064      209        X   X   X   X   X
+32MB to 96MB-A     4095      417        X   X   X   X   X
+64MB to 96MB-A     4096      209        X   X   X   X   X
+32MB to 128MB-A    4129      626        X   X   X   X   X
+64MB to 128MB-A    4128      417        X   X   X   X   X
+96MB to 128MB-A    4127      209        X   X   X   X   X
+32MB to 64MB-B     4264      209                    X   X
+32MB to 96MB-B     4295      417                    X   X
+64MB to 96MB-B     4296      209                    X   X
+32MB to 128MB-B    4229      626                    X   X
+64MB to 128MB-B    4228      417                    X   X
+96MB to 128MB-B    4227      209                    X   X
+Expanded Storage
+1st 64MB-A         5064      445        X   X   X   X   X
+1st 128MB-A        5128      780        X   X   X   X   X
+1st 192MB-A        5192    1,115        X   X   X   X   X
+1st 256MB-A        5256    1,450        X   X   X   X   X
+64MB to 128MB-A    6128      335        X   X   X   X   X
+64MB to 192MB-A    6192      670        X   X   X   X   X
+128MB to 192MB-A   6193      335        X   X   X   X   X
+64MB to 256MB-A    6256    1,005        X   X   X   X   X
+128MB to 256MB-A   6257      670        X   X   X   X   X
+192MB to 256MB-A   6258      335        X   X   X   X   X
+1st 64MB-B         7064      445                    X   X
+1st 128MB-B        7128      780                    X   X
+1st 192MB-B        7192    1,115                    X   X
+1st 256MB-B        7256    1,450                    X   X
+64MB to 128MB-B    8128      335                    X   X
+64MB to 192MB-B    8192      670                    X   X
+128MB to 192MB-B   8193      335                    X   X
+64MB to 256MB-B    8256    1,005                    X   X
+128MB to 256MB-B   8257      670                    X   X
+192MB to 256MB-B   8258      335                    X   X
+Sysplex Timer Attachment
+A-Side             4501       65        X   X   X   X   X
+B-Side             5501       65                    X   X
+Expansion Frame
+Expansion Frame-A  7330       55        X   X   X   X   X
+Expansion Frame-B  7331       55                    X   X
+MAINTENANCE CHARGES -- ES/3090-J FEATURES
+                                        MINIMUM
+                                        MAINTENANCE
+                           FEATURE      CHARGE
+DESCRIPTION                NUMBER       (MONTHLY)
+Channel Group
+ 0 -  4 & ESCON-A           3868        $ 81
+ 0 -  4 & ESCON-B           3870          81
+ 4 -  8 & ESCON-A           3869          81
+ 4 -  8 & ESCON-B           3871          81
+ 8 - 16 & ESCON-A           3872         161
+ 8 - 16 & ESCON-B           3873         161
+16 - 32 & ESCON-A           3874         322
+16 - 32 & ESCON-B           3875         322
+Sysplex Timer Attachment
+A-Side                      4501          65
+B-Side                      5501          65
+MAINTENANCE CHARGES -- SUPPORT BOXES/ACCESSORIES
+                                                      MINIMUM
+                                                      MAINTENANCE
+                           MACHINE           FEATURE  CHARGE
+DESCRIPTION                TYPE      MODEL   NUMBER   (MONTHLY)
+Transformer Frame          9021               7340    $  45
+ICRF Key                   9021               1595        -
+Processor Controller       9022       1A              1,125
+Power and Coolant          9027       1                 175
+  Distribution Unit
+IOPS Unit                  9023       1                  75
+                                              4650       45
+                                              4652       45
+Processor Controller       3092       5               1,490
+Power and Coolant          3097       1                 237
+ Distribution Unit
+Power and Coolant          3097       2                 217
+ Distribution Unit
+Power Unit                 3089       3                  98
+Console Table              3090       NA      1590       NA
+Console Table              9021       NA      1590       NA

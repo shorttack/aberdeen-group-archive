@@ -19,8 +19,8 @@
 |---|---|
 | Source | `/tmp/Leon/Reel_2573.pdf` (Leon County Clerk production, received early December 2026) |
 | OCR run | `ocr_scan_v3.sh`, run by Kastner in Terminal on December 7, 2026 (folder `ocr_reel_2573_20261207T203942`): ocrmypdf with forced OCR, deskew, and oversampling; 1,968 pages in, 1,968 out |
-| Searchable PDF | `reel_2573_ocr.pdf`, 3,031,772,582 bytes (optimization disabled; too large for GitHub; record in OFF-GITHUB-MANIFEST) |
-| Text | `reel_2573.md` (page-marked, built from the Tesseract sidecar on December 8, 2026) |
+| Searchable PDF | `PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf`, 3,031,772,582 bytes (optimization disabled; too large for GitHub; record in OFF-GITHUB-MANIFEST) |
+| Text | `sources/courts/eds-v-hrs-1992CA003618-reel-2573-ocr.md` (canonical OCR text; page-marked, built from the Tesseract sidecar on December 8, 2026) |
 | Quality | Median dictionary-word ratio 0.79 per page. 212 pages scored below 0.55, mostly line-printer listings and SNAP/SHOT reports filmed sideways, plus small-print invoices; 102 pages are near-empty (targets, blank frames, signature pages). The 212 pages were re-read on December 8 at four rotations (`reocr_rotations_v1.py`), and the better read replaced the original on 168 pages in `reel_2573.v2.md` (each marked in place; log in `reocr/_merge_report.csv`). Only 14 of those reach a ratio of 0.70. Most of the sideways line-printer listings remain poor at any rotation and need a vision-model or human pass |
 | Citation verification | **not performed**, except p. 983, which was image-checked December 8, 2026 |
 

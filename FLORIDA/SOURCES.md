@@ -4,6 +4,8 @@ Every external source cited in the analytical papers of this archive, grouped by
 
 *Updated December 15, 2026 (sweep): adds the IBM SRM-constants table and the capacity brief that uses it, with the condition that no capacity ratio is printed until period LSPR tables are in hand; the complaint entry now notes that Exhibit B is the acquired MOU. Logged in `PENDING-CHANGES.md` § 5.*
 
+*Updated December 19, 2026: adds IBM Announcement Letter 190-125 (Sept. 5, 1990), whose ITR Ratio Chart is the first period IBM ITR table in this archive, and the May 1987 IBM 3090 brochure G320-9705-01. Technical and scholarly count 13 → 15; total 145 → 147. Logged in `PENDING-CHANGES.md` (LSPR precondition row).*
+
 This file exists because the archive's central claim about itself is that it is traceable. A reader who wants to check any statement in any paper should be able to find the underlying document without reading fifteen files. It also exists because link rot is the standing threat to work of this kind: the events described here are thirty-eight years old, several of the newspapers that covered them have changed platforms twice, and one primary procurement document went off the web during the research.
 
 ## Mirroring pass, August 19, 2026
@@ -63,10 +65,10 @@ The general lesson is worth stating because it applies to roughly a dozen other 
 | Administrative, judicial, and statutory record | 35 |
 | Federal oversight, policy, and program documents | 22 |
 | Florida state records and official publications | 15 |
-| Technical and scholarly literature | 13 |
+| Technical and scholarly literature | 15 |
 | Contemporaneous and later press | 10 |
 | Other press, trade, and secondary sources | 50 |
-| **Total** | **145** |
+| **Total** | **147** |
 
 Counts recounted November 22, 2026 from the tables below; the administrative count had not been updated for four entries added in September–October 2026 (Auditor General reports, Leon grand jury presentment, EDS v. HRS complaint, State v. Mitchell). The link-status survey of July 28, 2026 covered the original 140.
 
@@ -193,6 +195,8 @@ The `research-*.md` files carry a further 180-odd URLs. Those are raw retrieval 
 | [IBM program directory](https://publibfp.dhe.ibm.com/epubs/pdf/i1085472.pdf) — mirrored: [`sources/ibm-program-directory-eto.txt`](sources/ibm-program-directory-eto.txt) | operating | OK |
 | [IBM zEXPO 2006, "CCL Customer Experiences"](https://web.archive.org/web/20221019025134/http://www.vm.ibm.com/events/2006-L79.PDF) | topology | OK |
 | [IBM, Processor version codes and SRM constants](https://www.ibm.com/support/pages/processor-version-codes-and-srm-constants) — service units per CPU-second per engine, used in `CAPACITY-OVER-TIME-BRIEF-2026-10-29.md` (the archive's working brief on processor capacity, 1988–1998) as a **relative proxy, labeled "not MIPS."** Precondition: no capacity ratio or "× bid" multiple goes into a paper until period IBM LSPR (ITR) tables for the 3090-E/J and 9021 lines replace or corroborate this proxy (the two already differ: SRM puts the 900 at 2.0× the 600J; IBM's marketing claim was 1.7–1.9×), and the 9672-R83 and R44 generations are confirmed | capacity brief | IBM reference; not mirrored |
+| [IBM Announcement Letter 190-125, Sept. 5, 1990](https://www.ibm.com/docs/en/announcements/archive/ENUS190-125) — new ES/9000 and ES/3090-9000T water-cooled models. Its "Performance Comparison by Model (ITR Ratio Chart)" gives IBM's ITR ratios relative to the 3090-180J (= 1.0) under MVS/ESA 3.1.3, VM/XA SP 2.1 and two NIC (scalar, vector) workloads, for the 3090 J and T models and the 9021-330 through 720. MVS/ESA column: 3090-600J 4.6–5.3; 9021-720 4.6–5.3. No chart row for the 820 or 900 ("will be available prior to general availability"); the letter's text gives the 900 as 1.7–1.9 times the 600J internal throughput rate in batch and interactive commercial work. IBM's basis: "measurements and projections made in a controlled environment." Covers neither the 3090-E models nor the 9021-520. Further detail is referred to the Washington Systems Center LSPR/PC. PDF: `PDFs/IBM-ENUS190-125-ES9000-announcement-1990-09-05.pdf` — IBM's published web text, assembled as a PDF by the Perplexity agent on Dec. 19, 2026; not a scan of the 1990 paper letter. Mirrored: [`sources/ibm-enus190-125-es9000-announcement-1990-09-05.txt`](sources/ibm-enus190-125-es9000-announcement-1990-09-05.txt) | capacity brief (not yet cited) | OK |
+| [IBM, *The IBM 3090*, G320-9705-01, May 1987](http://bitsavers.org/pdf/ibm/3090/G320-9705-01_The_IBM_3090_May87.pdf) — 13-page marketing brochure (bitsavers.org copy, supplied by Kastner Dec. 19, 2026). Base and E models; no ITR tables. Its one performance claim: "Up to three times improvement in performance (IERR) is offered over the largest 308X processor." Confirms the 3090-600E as the largest single-image system and the existence of the 300E. Not a substitute for LSPR tables. PDF: `PDFs/G320-9705-01_The_IBM_3090_May87.pdf` | not yet cited | OK |
 | [IBM, CICS TS documentation, LSPR terminology](https://www.ibm.com/docs/en/cics-ts/6.x?topic=terminology-large-systems-performance-reference) — **NOT mirrored**: blocked automated retrieval on Aug. 19, 2026 across 4 attempted URL variants (`missing_corpus` / client-error responses from ibm.com's docs platform to both `fetch_url` and direct `curl`). Page content is a standard glossary definition of "LSPR" corroborated by IBM's own LSPR reference documents already mirrored elsewhere in this table (see `ibm-lspr-large-systems-performance-reference.txt`); not re-attempted further as low marginal value. | capacity | Live; blocks automated checks |
 | [IMS migration guide](https://publibfp.dhe.ibm.com/epubs/pdf/dfsmigg5.pdf) — mirrored: [`sources/ims-migration-guide-glossary.txt`](sources/ims-migration-guide-glossary.txt) | annals, operating | OK |
 | [IMS System Definition manual](https://publibfp.dhe.ibm.com/epubs/pdf/dfssdgi5.pdf) — mirrored: [`sources/ims-system-definition-manual.txt`](sources/ims-system-definition-manual.txt) | annals, operating | OK |

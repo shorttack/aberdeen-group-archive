@@ -341,7 +341,7 @@ Only after approval:
 - Do not add master CSV files, columns, or relocate masters unless Pete explicitly approves those exact changes.
 - After any wiki markdown changes, consider Phase 5 embeddings stale until recomputed.
 
-Use the canonical phase chain when a full or partial rebuild is needed. **Prefer the orchestrator** `pipeline_canonical_v3.sh` (pins the Python interpreter; see `kastner-archive-pipeline` Gotcha 14) over hand-invoking phases. Canonical script versions as of 2026-07-09:
+Use the canonical phase chain when a full or partial rebuild is needed. **Prefer the orchestrator** `pipeline_canonical_v4.sh` (pins the Python interpreter; see `kastner-archive-pipeline` Gotcha 14) over hand-invoking phases. Canonical script versions as of 2026-07-09:
 
 | Phase | Script |
 |---|---|
@@ -351,7 +351,7 @@ Use the canonical phase chain when a full or partial rebuild is needed. **Prefer
 | 3 | `scripts/build/03_generate_vault_v3.py` (tier-1 LLM, ~6.5h) |
 | 4 | `scripts/build/04_generate_indices_v6.py` |
 | 5 | `scripts/build/05_compute_embeddings_v3.py` |
-| 6 | `scripts/build/06_emit_scaffolding_v2.py` |
+| 6 | `scripts/build/06_emit_scaffolding_v6.py` |
 
 Always defer to `kastner-archive-pipeline` for the authoritative version chain and rebuild discipline — it is updated more often than this table.
 

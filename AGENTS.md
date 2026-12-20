@@ -55,7 +55,7 @@ on regression against the frozen baseline; re-freeze with `--write-baseline` aft
 
 ## Pipeline
 
-After a masters edit: `bash ~/Desktop/Archive/scripts/pipeline_canonical_v3.sh --commit --only 1,2`
+After a masters edit: `bash ~/Desktop/Archive/scripts/pipeline_canonical_v4.sh --commit --only 1,2`
 (Phase 1+2). Phases 3–6 (pages, indices, embeddings, scaffolding) only when `kw ask` or README counts
 must change; see the `kastner-archive-pipeline` skill in `_skills/`. Shape-audit before and after.
 

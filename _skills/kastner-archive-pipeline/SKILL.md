@@ -1,9 +1,9 @@
 ---
 name: kastner-archive-pipeline
-description: "Operating Pete Kastner's Aberdeen archive pipeline: modifying master CSVs, backfills, rebuilding the DuckDB + parquet layer, refreshing wiki markdown + embeddings, Pass C prescience scoring. Use for adding a column to a master, backfilling, correcting rows, rebuilding wiki/DuckDB, regenerating parquets/pages, refreshing scaffolding, re-embedding, fixing shape numbers, running Pass C, rolling up verdicts. Codifies the SH-aware Phase 1-6 chain via pipeline_canonical_v3.sh, shape-audit query, stale-embeddings gotcha, Pass C. v1.12 (2026-07-11): canonical Pass C promote is promote_pass_c_v7_to_master_v1.py (--input); write_study_verdict_rule_a_v1.py added; two v7 traps documented (manifest needs full obs rows incl metric_value; --output is a resume-skip list). v1.11: orchestrator v3 pins the Python interpreter (Gotcha 14). v1.10: Phase 3 budget 3h->6h34m. v1.9: Pass C v5->v7. v1.8: masters at repo root; canonical 01_v3/02_v5/03_v3/04_v6/05_v3/06_v2 + Phase 0 gate; baseline 1504/24842/3288/4368/876-high."
+description: "Operating Pete Kastner's Aberdeen archive pipeline: modifying master CSVs, backfills, rebuilding the DuckDB + parquet layer, refreshing wiki markdown + embeddings, Pass C prescience scoring. Use for adding a column to a master, backfilling, correcting rows, rebuilding wiki/DuckDB, regenerating parquets/pages, refreshing scaffolding, re-embedding, fixing shape numbers, running Pass C, rolling up verdicts. Codifies the SH-aware Phase 1-6 chain via pipeline_canonical_v4.sh, shape-audit query, stale-embeddings gotcha, Pass C. v1.13 (2026-12-20): canonical orchestrator is pipeline_canonical_v4.sh (Phase 6 -> 06_emit_scaffolding_v6.py; the ARCHIVE_STATS step runs and writes in the repo — v3 looked in ~/Desktop/Archive/scripts/ and failed with a non-fatal warning). v1.12 (2026-07-11): canonical Pass C promote is promote_pass_c_v7_to_master_v1.py (--input); write_study_verdict_rule_a_v1.py added; two v7 traps documented (manifest needs full obs rows incl metric_value; --output is a resume-skip list). v1.11: orchestrator v3 pins the Python interpreter (Gotcha 14). v1.10: Phase 3 budget 3h->6h34m. v1.9: Pass C v5->v7. v1.8: masters at repo root; canonical 01_v3/02_v5/03_v3/04_v6/05_v3/06_v2 + Phase 0 gate; baseline 1504/24842/3288/4368/876-high."
 metadata:
   author: pete-kastner
-  version: '1.12'
+  version: '1.13'
 ---
 
 # Kastner Archive Pipeline
@@ -70,8 +70,8 @@ Forever-archive principle: nothing is deleted; legacy versions are visibility-se
 | `03_generate_vault_v3.py` | Phase 3 | Writes wiki markdown pages under `<wiki>/wiki/`. v3 (2026-07-07 overnight, v2.0-cleanse) injects SH content into study pages (792 gradeable studies now carry SH sections). Tier-1 LLM **~6h33m runtime** on 1504-study corpus (measured 2026-07-08; the old ~3h figure was pre-SH). |
 | `04_generate_indices_v6.py` | Phase 4 | Indices, Bases, Dataview queries. v6 (2026-06-30 v2.0) uses `_llm_helper_v4` with LOCAL_MODEL=qwen3.5:27b-mlx. |
 | `05_compute_embeddings_v3.py` | Phase 5 | Embeds pages with **bge-m3 (1024-dim)** via Ollama. v3 (2026-05-31) emits the full `kw_ask.py`-compatible 6-column schema `(page_path, page_type, slug, title, vector, dim)`; the prior v2 emitted a 4-column schema that crashed `kw_ask` (see Gotcha 9). v4 (qwen3-embedding candidate) was REJECTED 2026-07-01 — bge-m3 stays canonical. |
-| `06_emit_scaffolding_v2.py` | Phase 6 | AGENTS.md, chat-starter, README. v2 (2026-07-01) is SH-aware — README lists both LH (Pass C, 8589 scored obs) and SH (17030 scores, 792 verdicts) with the dual-horizon architecture explained. Item #9 on WORKLIST (2026-07-08) proposes v3 that injects live DuckDB shape counts into the templates. |
-| `pipeline_canonical_v3.sh` | Orchestrator | **CANONICAL ENTRY POINT.** Wraps Phase 1→2→0→3→4→5→6 with `--commit`, `--only`, `--skip`, `--resume-from` flags. Locks the version chain above. **v3 (2026-07-09) pins the Python interpreter** (auto-detects a pandas+pyarrow+duckdb-capable python; override via `PYTHON_BIN=`) — see Gotcha 14. v2 (2026-07-08) fixed v1's dry-run-writes-to-disk bug (Gotcha 13); both properties carry forward in v3. Replaces `overnight_v2.sh` + `overnight_v3_resume.sh` + hand-run phase invocations. See `Perplexity_Only/PIPELINE_CANONICAL.md` for full contract. |
+| `06_emit_scaffolding_v6.py` | Phase 6 | AGENTS.md, chat-starter, README. v6 (2026-12-15, used by orchestrator v4): the generated .gitignore keeps `data/embeddings.parquet` and `data/_validated/` out of git. v2 (2026-07-01) is SH-aware — README lists both LH (Pass C, 8589 scored obs) and SH (17030 scores, 792 verdicts) with the dual-horizon architecture explained. Item #9 on WORKLIST (2026-07-08) proposes v3 that injects live DuckDB shape counts into the templates. |
+| `pipeline_canonical_v4.sh` | Orchestrator | **CANONICAL ENTRY POINT.** **v4 (2026-12-15)** runs Phase 6 as `06_emit_scaffolding_v6.py` and runs the ARCHIVE_STATS step from `$REPO/scripts/generate_archive_stats.py` into `$REPO/ARCHIVE_STATS.md` (v3 pointed at `~/Desktop/Archive/scripts/` and `~/Desktop/Archive/ARCHIVE_STATS.md`, so the step failed non-fatally); otherwise identical to v3. Wraps Phase 1→2→0→3→4→5→6 with `--commit`, `--only`, `--skip`, `--resume-from` flags. Locks the version chain above. **v3 (2026-07-09) pins the Python interpreter** (auto-detects a pandas+pyarrow+duckdb-capable python; override via `PYTHON_BIN=`) — see Gotcha 14. v2 (2026-07-08) fixed v1's dry-run-writes-to-disk bug (Gotcha 13); both properties carry forward in v3. Replaces `overnight_v2.sh` + `overnight_v3_resume.sh` + hand-run phase invocations. See `Perplexity_Only/PIPELINE_CANONICAL.md` for full contract. |
 | `build_duckdb_only_v3.py` | (partial) | **AVOID for masters-edit rebuilds.** Loads tables only; does NOT derive `pub_year` or other enriched cols. |
 
 **For a typical masters-edit refresh, only Phase 1 and Phase 2 need to run** to update the DuckDB. **But Phases 3-6 are NOT optional if `kw ask` results need to reflect the change** — the wiki markdown pages, scaffolding docs (README, AGENTS.md, chat-starter.md), and the bge-m3 embedding index are downstream of Phases 1+2 and will silently report stale numbers if not refreshed. See Workflow C below for the decision tree, and Gotcha 7 for the stale-embeddings failure mode that prompted version 1.1 of this skill.
@@ -79,12 +79,12 @@ Forever-archive principle: nothing is deleted; legacy versions are visibility-se
 **Preferred way to run the full chain**: use the canonical orchestrator, not hand-invoked python calls:
 
 ```bash
-bash ~/Desktop/Archive/scripts/pipeline_canonical_v3.sh            # dry-run (prints plan, no writes)
-bash ~/Desktop/Archive/scripts/pipeline_canonical_v3.sh --commit   # run all phases
-bash ~/Desktop/Archive/scripts/pipeline_canonical_v3.sh --commit --only 1,2  # partial rebuild
+bash ~/Desktop/Archive/scripts/pipeline_canonical_v4.sh            # dry-run (prints plan, no writes)
+bash ~/Desktop/Archive/scripts/pipeline_canonical_v4.sh --commit   # run all phases
+bash ~/Desktop/Archive/scripts/pipeline_canonical_v4.sh --commit --only 1,2  # partial rebuild
 ```
 
-The orchestrator locks the version chain (01_v3, 02_v5, 07_v1, 03_v3, 04_v6, 05_v3, 06_v2), runs Phase 0 as a regression gate between Phase 2 and Phase 3, tees each phase's stdout/stderr to `<archive>/logs/pipeline_<STAMP>/<phase>.log`, writes STATUS_OK / STATUS_FAIL sentinels, and fires a macOS notification on completion or failure. Hand-invoking individual phases (as the tables below show) is still supported for re-runs and debugging, but a full rebuild goes through the orchestrator.
+The orchestrator locks the version chain (01_v3, 02_v5, 07_v1, 03_v3, 04_v6, 05_v3, 06_v6), runs Phase 0 as a regression gate between Phase 2 and Phase 3, tees each phase's stdout/stderr to `<archive>/logs/pipeline_<STAMP>/<phase>.log`, writes STATUS_OK / STATUS_FAIL sentinels, and fires a macOS notification on completion or failure. Hand-invoking individual phases (as the tables below show) is still supported for re-runs and debugging, but a full rebuild goes through the orchestrator.
 
 ## Workflow A: Adding a column to a master CSV
 
@@ -229,10 +229,10 @@ python3 ~/Desktop/Archive/scripts/build/04_generate_indices_v6.py --wiki ~/Repos
 caffeinate -i python3 ~/Desktop/Archive/scripts/build/05_compute_embeddings_v3.py --wiki ~/Repos/kastner-aberdeen-wiki
 
 # Phase 6 — scaffolding (README/AGENTS/chat-starter counts)
-python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v2.py --wiki ~/Repos/kastner-aberdeen-wiki
+python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v6.py --wiki ~/Repos/kastner-aberdeen-wiki
 ```
 
-**Prereq (CRITICAL ordering — learned the hard way 2026-07-14):** Phase 1+2 must run **AFTER Pass C promote + Rule A verdicts**, not merely after the masters merge. The targeted refresh's tier-1 gate reads `prescience_max` from `studies.parquet`. If you rebuilt the parquets right after the merge but before promoting scores, `prescience_max` is still NULL and `study_prescience_enum` is `[DEFERRED]` — so **every new study emits as tier-2 with NO LLM enrichment** (pages written, but only scaffold + obs tables, no analytical narrative). The symptom is `[tier-2] -> None` for studies you know are high/medium. Fix: re-run `pipeline_canonical_v3.sh --commit --only 1,2` so the parquets pick up the promoted scores + verdicts, confirm `prescience_max` is non-NULL (4-5) for the new studies, THEN run the targeted Phase 3. Correct sequence for a new-study batch: **merge masters → Phase 1+2 → Pass C score+promote+verdicts → Phase 1+2 AGAIN → targeted Phase 3 → Phase 4/5/6.** The second Phase 1+2 is non-optional.
+**Prereq (CRITICAL ordering — learned the hard way 2026-07-14):** Phase 1+2 must run **AFTER Pass C promote + Rule A verdicts**, not merely after the masters merge. The targeted refresh's tier-1 gate reads `prescience_max` from `studies.parquet`. If you rebuilt the parquets right after the merge but before promoting scores, `prescience_max` is still NULL and `study_prescience_enum` is `[DEFERRED]` — so **every new study emits as tier-2 with NO LLM enrichment** (pages written, but only scaffold + obs tables, no analytical narrative). The symptom is `[tier-2] -> None` for studies you know are high/medium. Fix: re-run `pipeline_canonical_v4.sh --commit --only 1,2` so the parquets pick up the promoted scores + verdicts, confirm `prescience_max` is non-NULL (4-5) for the new studies, THEN run the targeted Phase 3. Correct sequence for a new-study batch: **merge masters → Phase 1+2 → Pass C score+promote+verdicts → Phase 1+2 AGAIN → targeted Phase 3 → Phase 4/5/6.** The second Phase 1+2 is non-optional.
 
 **Smoke test after:** `kw ask` a question that only the new studies can answer; confirm they're retrieved.
 
@@ -241,7 +241,7 @@ python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v2.py --wiki ~/Repos
 | Situation | Path |
 |---|---|
 | Added ≤ ~20 studies; need `kw ask` recall tonight | **Workflow D** (targeted Phase 3 + full 4/5/6) — minutes, not hours |
-| Corpus-wide change (new column affecting all pages, re-scored whole archive, version bump) | Full `pipeline_canonical_v3.sh --commit` (the 6.5h overnight is correct here) |
+| Corpus-wide change (new column affecting all pages, re-scored whole archive, version bump) | Full `pipeline_canonical_v4.sh --commit` (the 6.5h overnight is correct here) |
 | Only need SQL/DuckDB to see the change (not `kw ask`) | Phase 1+2 only — skip 3-6 entirely |
 
 The rule of thumb from the decision tree still holds — but Workflow D means "pages + embeddings need refreshing for a SMALL set" no longer implies an overnight. Reserve the full Phase 3 for changes that actually touch most pages.
@@ -384,7 +384,7 @@ In order. Each is independently re-runnable.
 
 ```bash
 # Preferred: use the orchestrator to run all downstream phases in order
-bash ~/Desktop/Archive/scripts/pipeline_canonical_v3.sh --commit --only 3,4,5,6
+bash ~/Desktop/Archive/scripts/pipeline_canonical_v4.sh --commit --only 3,4,5,6
 
 # Or hand-invoke individual phases (canonical versions locked as of 2026-07-08 v1.8):
 
@@ -398,7 +398,7 @@ python3 ~/Desktop/Archive/scripts/build/04_generate_indices_v6.py --wiki ~/Repos
 python3 ~/Desktop/Archive/scripts/build/05_compute_embeddings_v3.py --wiki ~/Repos/kastner-aberdeen-wiki
 
 # Phase 6 — README, AGENTS.md, chat-starter.md (scaffolding — SH-aware)
-python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v2.py --wiki ~/Repos/kastner-aberdeen-wiki
+python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v6.py --wiki ~/Repos/kastner-aberdeen-wiki
 ```
 
 **Time budget**:
@@ -435,7 +435,7 @@ Keep this section as archaeology. If Pete ever moves the wiki back under `~/Desk
 
 This script loads CSVs into a fresh DuckDB but **does not run derivation logic**. It produces parquets at `~/Desktop/Archive/kastner_duckdb_build/data/` that **lack** `pub_year`, prescience rollups, and occurrence counts. **Never promote these parquets to `~/Repos/kastner-aberdeen-wiki/data/`.** The wiki will break.
 
-**Rule**: after any masters edit, the correct rebuild is `01_load_csvs_v3.py` → `02_build_data_layer_v5.py` (or `pipeline_canonical_v3.sh --commit --only 1,2`). Not `build_duckdb_only_v3.py`.
+**Rule**: after any masters edit, the correct rebuild is `01_load_csvs_v3.py` → `02_build_data_layer_v5.py` (or `pipeline_canonical_v4.sh --commit --only 1,2`). Not `build_duckdb_only_v3.py`.
 
 ### Gotcha 2: The wiki path migrated 2026-06-01 — old `~/Desktop/` path is dead
 
@@ -490,7 +490,7 @@ Never overwrite a `_v1`. If you'd edit it, save as `_v2`.
 
 ### Gotcha 8: Phase 6 scaffolding overwrites README and AGENTS.md
 
-Phase 6 (`06_emit_scaffolding_v2.py`) regenerates `README.md`, `AGENTS.md`, and `chat-starter.md` **from templates**. Any hand-edits to those files between builds are lost.
+Phase 6 (`06_emit_scaffolding_v6.py`) regenerates `README.md`, `AGENTS.md`, and `chat-starter.md` **from templates**. Any hand-edits to those files between builds are lost.
 
 **Mitigations**:
 - If you need a hand-authored note in those docs, put it in a section the template preserves (consult `kastner-wiki-builder` skill §5 Phase 6 for template structure)
@@ -559,7 +559,7 @@ done
 ```
 The one printing `OK` is the interpreter the pipeline should use.
 
-**Fix landed in `pipeline_canonical_v3.sh` (2026-07-09)**: the orchestrator now resolves `PYTHON_BIN` at startup by probing candidates (`/usr/local/bin/python3`, `/opt/homebrew/bin/python3`, `$(command -v python3)`, `/usr/bin/python3`) for the ability to `import pandas, pyarrow, duckdb`, uses the first that passes, prints it in the plan header (`Python: /usr/local/bin/python3`), and **fails preflight with an actionable message if none work** (both dry-run and commit — the probe is read-only, so Gotcha 13 dry-run-safety is preserved). Override explicitly with `PYTHON_BIN=/path/to/python3 bash pipeline_canonical_v3.sh ...`. All `run_phase` invocations call `"$PYTHON_BIN"`, not bare `python3`.
+**Fix landed in `pipeline_canonical_v3.sh` (2026-07-09; carried forward in v4)**: the orchestrator now resolves `PYTHON_BIN` at startup by probing candidates (`/usr/local/bin/python3`, `/opt/homebrew/bin/python3`, `$(command -v python3)`, `/usr/bin/python3`) for the ability to `import pandas, pyarrow, duckdb`, uses the first that passes, prints it in the plan header (`Python: /usr/local/bin/python3`), and **fails preflight with an actionable message if none work** (both dry-run and commit — the probe is read-only, so Gotcha 13 dry-run-safety is preserved). Override explicitly with `PYTHON_BIN=/path/to/python3 bash pipeline_canonical_v4.sh ...`. All `run_phase` invocations call `"$PYTHON_BIN"`, not bare `python3`.
 
 **General rule**: any orchestrator or long-running script in this archive that shells out to `python3` MUST pin the interpreter (resolve-and-verify at startup, or accept a `PYTHON_BIN` override). A bare `python3` is a latent trap — a `brew upgrade` months later can silently repoint it to an interpreter missing a compiled dep, and the failure surfaces as a confusing mid-phase ImportError, not as "wrong python". The phase scripts' own `#!/usr/bin/env python3` shebangs share this weakness; running them *through* the orchestrator (which pins the interpreter) is safer than invoking them directly. If you must hand-invoke a phase, prefix it: `/usr/local/bin/python3 03_generate_vault_v3.py ...`.
 
@@ -608,16 +608,16 @@ prescience_obs_count
 | Verify masters column count | `duckdb -c "SELECT * FROM read_csv_auto('~/Desktop/Archive/aberdeen-group-archive/_master_studies.csv') LIMIT 1;"` |
 | Verify live DuckDB | `duckdb ~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb -c "SELECT COUNT(*) FROM v_studies;"` |
 | **Shape audit (run before AND after every rebuild)** | See "Shape audit" section above |
-| Full pipeline (canonical) | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v3.sh --commit` |
-| Full pipeline dry-run | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v3.sh` |
-| Partial rebuild (Phase 1+2 only) | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v3.sh --commit --only 1,2` |
+| Full pipeline (canonical) | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v4.sh --commit` |
+| Full pipeline dry-run | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v4.sh` |
+| Partial rebuild (Phase 1+2 only) | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v4.sh --commit --only 1,2` |
 | Phase 1 (derive, SH-aware) | `python3 ~/Desktop/Archive/scripts/build/01_load_csvs_v3.py --archive ~/Desktop/Archive/aberdeen-group-archive --wiki ~/Repos/kastner-aberdeen-wiki` |
 | Phase 2 (DuckDB, 32 views) | `python3 ~/Desktop/Archive/scripts/build/02_build_data_layer_v5.py --wiki ~/Repos/kastner-aberdeen-wiki` |
 | Phase 0 (audit regression) | `python3 ~/Desktop/Archive/scripts/build/07_audit_masters_v1.py --db ~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb --baseline ~/Desktop/Archive/Perplexity_Only/audit_masters_baseline.json` |
 | Phase 3 (pages, SH-aware) | `python3 ~/Desktop/Archive/scripts/build/03_generate_vault_v3.py --wiki ~/Repos/kastner-aberdeen-wiki` |
 | Phase 4 (indices) | `python3 ~/Desktop/Archive/scripts/build/04_generate_indices_v6.py --wiki ~/Repos/kastner-aberdeen-wiki` |
 | Phase 5 (embed) | `python3 ~/Desktop/Archive/scripts/build/05_compute_embeddings_v3.py --wiki ~/Repos/kastner-aberdeen-wiki` (v3 emits `kw_ask.py`-compatible 6-column schema; see Gotcha 9) |
-| Phase 6 (scaffolding, SH-aware) | `python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v2.py --wiki ~/Repos/kastner-aberdeen-wiki` |
+| Phase 6 (scaffolding, SH-aware) | `python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v6.py --wiki ~/Repos/kastner-aberdeen-wiki` |
 | List `v_*` views | `duckdb ~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb -c "SHOW TABLES;"` (DuckDB shows views here too) |
 | Check Phase 1 manifest | `cat ~/Repos/kastner-aberdeen-wiki/build_manifest.json` |
 | Validate kw ask matches shape | `kw ask "what is the shape of the Kastner archive"` then compare to shape-audit numbers |
@@ -658,7 +658,7 @@ One commit to `shorttack/aberdeen-group-archive`. If Workflow C ran (Phases 3-6)
 5. Does the script use `csv.QUOTE_ALL` on write?
 6. Does the script write a backup `_master_<table>.csv.bak_<reason>_<utc-stamp>` BEFORE the write?
 7. Does the script preserve row count and report it?
-8. After the edit, am I running Phase 1 (`01_load_csvs_v3.py`) and Phase 2 (`02_build_data_layer_v5.py`) — preferably via `pipeline_canonical_v3.sh --commit --only 1,2`?
+8. After the edit, am I running Phase 1 (`01_load_csvs_v3.py`) and Phase 2 (`02_build_data_layer_v5.py`) — preferably via `pipeline_canonical_v4.sh --commit --only 1,2`?
 9. **Did I consult the Workflow C decision tree** to determine whether Phases 3-6 also need to run? (If `kw ask` results matter, the answer is usually yes.)
 10. Am I verifying against `~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb` (not the deleted `~/Desktop/kastner_wiki/` path)?
 11. Did I run the **shape audit again** after the rebuild and confirm the delta matches expectations?

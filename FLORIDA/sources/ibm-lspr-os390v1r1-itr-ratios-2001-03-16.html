@@ -1,0 +1,6396 @@
+<html>
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("http://www-1.ibm.com:80/servers/eserver/zseries/lspr/os390t1.html","20010608193855","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "992029135");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+<title>LSPR ratios for OS/390 V1 R1 - IBM processors</title>
+<meta name="abstract" content="LSPR ITR ratios for IBM processors with OS/390 V1 R1."/>
+<meta name="description" content="LSPR ITR ratios for IBM processors with OS/390 V1 R1."/>
+<meta name="keywords" content=""/>
+<meta name="ibm.country" content="us(,us)*"/>
+<meta name="robots" content="noindex, nofollow"/>
+<meta name="owner" content="lsprpc@us.ibm.com"/>
+<meta name="author" content="basener@us.ibm.com"/>
+<meta name="lastupdate" content="2001-03-16"/>
+<meta name="dc.date" scheme="iso8601" content="2001-03-16"/>
+<script type="text/javascript" language="JavaScript">
+<!--
+if ((navigator.appName == "Microsoft Internet Explorer") && (parseInt(navigator.appVersion) >= 4 )) {document.write('<link rel="stylesheet" href="//web.archive.org/web/20010608193855/http://www.ibm.com/data/css/v11/ie1.css" type="text/css"/>') }
+else if ((navigator.appName == "Netscape") && (parseInt(navigator.appVersion) >= 4)) {
+document.write('<link rel="stylesheet" href="//web.archive.org/web/20010608193855/http://www.ibm.com/data/css/v11/ns1.css" type="text/css"/>') }
+else {document.write('<link rel="stylesheet" href="//web.archive.org/web/20010608193855/http://www.ibm.com/data/css/v11/r1.css" type="text/css"/>') }
+// -->
+</script> 
+<noscript><link rel="stylesheet" href="//web.archive.org/web/20010608193855cs_/http://www.ibm.com/data/css/v11/r1.css" type="text/css"/></noscript>
+
+
+
+<style type="text/css">
+a.mbody:link { text-decoration: none; color: "#006699"; }
+a.mbody:visited { text-decoration: none; color: "#006699"; }
+a.mbody:hover { text-decoration: underline; color: "#006699";}
+pre { font-family: monospace; font-weight: normal; font-size: 12px; }
+</style>
+
+
+</head>
+
+<!-- BEGIN HEADER -->
+<script language="JavaScript">
+<!--
+function redirect(select) {
+  var page = select.options[select.selectedIndex].value
+  if (page!="#") document.location.href = page
+}
+
+
+// end the hiding comment --> 
+</script> 
+
+<body bgcolor="#ffffff" marginheight="2" marginwidth="2" topmargin="2" leftmargin="2">
+<table width="760" border="0" cellspacing="0" cellpadding="0" summary="">
+  <tr>
+    <td width="150" class="tbgc"><a href="https://web.archive.org/web/20010608193855/http://www.ibm.com/"><img src="//web.archive.org/web/20010608193855im_/http://www.ibm.com/i/v11/m/en/mast_logo.gif" border="0" alt="IBM" width="150" height="47"/></a></td>
+    <td width="310" class="tbg"> <a href="#main"><img src="//web.archive.org/web/20010608193855im_/http://www.ibm.com/i/c.gif" border="0" width="1" height="1" alt="Skip to main content"/></a></td>
+    <td width="300" class="tbgc" align="right" valign="top">
+      <table border="0" cellpadding="0" cellspacing="0">
+        <form method="get" action="https://web.archive.org/web/20010608193855/http://www.ibm.com/Search"><input type="hidden" name="v" value="11"/><input type="hidden" name="lang" value="en"/><input type="hidden" name="cc" value="us"/>
+        <tr><td colspan="4"><img src="//web.archive.org/web/20010608193855im_/http://www.ibm.com/i/c.gif" border="0" width="1" height="12" alt=""/></td></tr>
+        <tr valign="middle">
+          <td><font face="Verdana, sans-serif" size="-1"><input type="text" value="" name="q" size="15" class="input" maxlength="100"/></font></td>
+          <td><img src="//web.archive.org/web/20010608193855im_/http://www.ibm.com/i/c.gif" border="0" width="5" height="1" alt=""/></td>
+          <td width="64"><input type="image" src="//web.archive.org/web/20010608193855im_/http://www.ibm.com/i/v11/m/en/search.gif" width="64" height="23" border="0" value="Search" name="Search" alt="Search button"/></td>
+          <td valign="top"><img src="//web.archive.org/web/20010608193855im_/http://www.ibm.com/i/c.gif" border="0" width="40" height="1" alt=""/></td>
+        </tr>
+        </form>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td width="150" height="21" class="hbg">&nbsp;</td>
+    <td colspan="2" height="21" valign="top" class="bbg">
+      &nbsp;&nbsp;&nbsp;
+      <a class="mainlink" href="https://web.archive.org/web/20010608193855/http://www.ibm.com/">Home</a>
+      <span class="divider">&nbsp;&nbsp;|&nbsp;&nbsp;</span>
+      <a class="mainlink" href="https://web.archive.org/web/20010608193855/http://www.ibm.com/products/">Products &amp; services</a>
+      <span class="divider">&nbsp;&nbsp;|&nbsp;&nbsp;</span>
+      <a class="mainlink" href="https://web.archive.org/web/20010608193855/http://www.ibm.com/support/">Support &amp; downloads</a>
+      <span class="divider">&nbsp;&nbsp;|&nbsp;&nbsp;</span>
+      <a class="mainlink" href="https://web.archive.org/web/20010608193855/http://www.ibm.com/account/" ">My account</a>
+    </td>
+  </tr>
+</table>
+
+<!-- END HEADER -->
+<!-- BEGIN LEFT NAVIGATION -->
+<!-- END LEFT NAVIGATION -->
+<!-- BEGIN CONTENT -->
+
+<table width="600" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td valign="top">
+<table border="0" cellspacing="0" cellpadding="0" width="600">
+<tr height="21">
+<td valign="middle" height="21" colspan="2">
+<font color="#000000" size="-2" face="Arial, sans-serif">
+<a href="https://web.archive.org/web/20010608193855/http://ibm.com/products/" style="color:#000000">Products</a>&nbsp;&nbsp;&gt;&nbsp;&nbsp;
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/" style="color:#000000">Servers</a>&nbsp;&nbsp;&gt;&nbsp;&nbsp;
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/" style="color:#000000">Enterprise servers</a>&nbsp;&nbsp;&gt;&nbsp;&nbsp;
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/" style="color:#000000">LSPR</a>
+</font></td>
+</tr>
+</table>
+
+<a name="Top_Of_Page">&#32;</a>
+<basefont face="ARIAL,HELVETICA">
+<font size="+2">
+<strong>
+OS/390 V1 R1 LSPR ITR ratios for IBM processors</font>
+</strong>
+<p>
+All capacity numbers are relative to the IBM 9672-R15.
+Information presented in this table is current as of March 16, 2001.
+<br>
+<strong>Note:</strong>
+Please contact your IBM marketing representative
+to insure that you are using the most current data.  Proper use of
+this data requires an understanding of the
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/lsprmeth.html">LSPR methodology</a>.
+
+<hr>
+<b>
+<a name="Table_Of_Contents">Table of Contents</a>
+</b>
+<p>
+<a name="TOC_0.1" href="#Section_0.1">IBM ES/4381 - 4381-E</a>
+<br>
+<a name="TOC_0.2" href="#Section_0.2">IBM ES/3090 - 3090-E</a>
+<br>
+<a name="TOC_0.3" href="#Section_0.3">IBM ES/3090 - 3090-S</a>
+<br>
+<a name="TOC_0.4" href="#Section_0.4">IBM ES/3090 - 3090-J</a>
+<br>
+<a name="TOC_0.5" href="#Section_0.5">IBM ES/9000 - 3090-T</a>
+<br>
+<a name="TOC_0.6" href="#Section_0.6">IBM ES/9000 - 9221 Air cooled / rack mount 170 based</a>
+<br>
+<a name="TOC_0.7" href="#Section_0.7">IBM ES/9000 - 9221 Air cooled / rack mount 211 based</a>
+<br>
+<a name="TOC_0.8" href="#Section_0.8">IBM ES/9000 - 9121 Air cooled / 320 Based</a>
+<br>
+<a name="TOC_0.9" href="#Section_0.9">IBM ES/9000 - 9121 Air cooled / 511 Based</a>
+<br>
+<a name="TOC_1.0" href="#Section_1.0">IBM ES/9000 - 9021 Water cooled / 340 Based</a>
+<br>
+<a name="TOC_1.1" href="#Section_1.1">IBM ES/9000 - 9021 Water cooled / 520 Based</a>
+<br>
+<a name="TOC_1.2" href="#Section_1.2">IBM ES/9000 - 9021 Water cooled / 711 Based</a>
+<br>
+<a name="TOC_1.3" href="#Section_1.3">IBM S/390 Multiprise 2000 Series 100</a>
+<br>
+<a name="TOC_1.4" href="#Section_1.4">IBM S/390 Multiprise 2000 Series 200</a>
+<br>
+<a name="TOC_1.5" href="#Section_1.5">
+IBM S/390 Parallel Enterprise Server 9672-R*1 Models</a>
+<br>
+<a name="TOC_1.6" href="#Section_1.6">
+IBM S/390 Parallel Enterprise Server 9672-R*2 Models</a>
+<br>
+<a name="TOC_1.7" href="#Section_1.7">
+IBM S/390 Parallel Enterprise Server 9672-R*3 Models</a>
+<br>
+<a name="TOC_1.8" href="#Section_1.8">
+IBM S/390 Parallel Enterprise Server - Generation 3</a>
+<br>
+<a name="TOC_1.9" href="#Section_1.9">
+IBM S/390 Parallel Enterprise Server - Generation 4</a>
+<br>
+<a name="TOC_2.0" href="#Section_2.0">
+IBM S/390 Parallel Enterprise Server - Generation 5</a>
+<br>
+<a name="TOC_2.1" href="#Section_2.1">
+IBM S/390 Parallel Enterprise Server - Generation 5 Turbo</a>
+<br>
+
+<hr>
+<a name="Section_0.1" href="#TOC_0.1">IBM ES/4381 - 4381-E (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+
+<td align="LEFT" valign="TOP" height="10" width="8%">4381-90E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">28/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">4381-91E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">28/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">4381-92E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">30/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_0.2" href="#TOC_0.2">IBM ES/3090 - 3090-E (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-120E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">30/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-150E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">31/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-180E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-200E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.55
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.51
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-280E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.49
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-300E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.72
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.74
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-400E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.91
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.93
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.92
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-500E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.12
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-600E
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.24
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_0.3" href="#TOC_0.3">IBM ES/3090 - 3090-S (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-100S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">28/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-120S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">30/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-150S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-170S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-180S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.35
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-200S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.69
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.65
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-250S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.37
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-280S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.66
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.66
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-300S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.94
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.88
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-380S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.97
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.91
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.91
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.91
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-400S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.98
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.18
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-500S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.31
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.55
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.43
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-600S
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.55
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.69
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.66
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_0.4" href="#TOC_0.4">IBM ES/3090 - 3090-J (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-110J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">30/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-120J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">30/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-150J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-170J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-180J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-200J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.73
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-250J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.40
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-280J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.72
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-300J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.97
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.07
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-380J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.05
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-400J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.37
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-500J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.68
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-600J
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.93
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.97
+</td>
+</tr>
+<tr>
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_0.5" href="#TOC_0.5">IBM ES/9000 - 3090-T (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-15T
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-17T
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.31
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.31
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-18T
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-25T
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.54
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.54
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">3090-28T
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.72
+</td>
+</tr>
+<tr>
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_0.6" href="#TOC_0.6">IBM ES/9000 - 9221 Air cooled / rack mount 170 based (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9221-120
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">18/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.03
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9221-130
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">25/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.05
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9221-150
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">28/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9221-170
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">29/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9221-200
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">30/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+</tr>
+<tr>
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_0.7" href="#TOC_0.7">IBM ES/9000 - 9221 Air cooled / rack mount 211 based (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9221-191
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">30/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9221-201
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">31/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9221-211
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9221-221
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.29
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9221-421
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.47
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_0.8" href="#TOC_0.8">IBM ES/9000 - 9121 Air cooled / 320 Based (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-180
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">29/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-190
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">30/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.12
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-210
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">31/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.18
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-260
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-320
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.33
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-440
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.47
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-480
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.61
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-490
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.55
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.61
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-570
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.93
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.88
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.97
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.89
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-610
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.14
+</td>
+</tr>
+<tr>
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_0.9" href="#TOC_0.9">IBM ES/9000 - 9121 Air cooled / 511 Based (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-311
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.34
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-411
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.40
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-511
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.54
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.50
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-521
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-522
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.76
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-621
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.93
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.99
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.72
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-622
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.94
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.98
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-732
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.37
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9121-742
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.66
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.75
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_1.0" href="#TOC_1.0">IBM ES/9000 - 9021 Water cooled / 340 Based (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-330
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.35
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-340
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-500
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.73
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-580
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.97
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.07
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-620
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.37
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-720
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.93
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.97
+</td>
+</tr>
+<tr>
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_1.1" href="#TOC_1.1">IBM ES/9000 - 9021 Water cooled / 520 Based (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-520
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.69
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.69
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.77
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-640
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.42
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-660
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.46
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-740
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.89
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.99
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.01
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.04
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-820
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">70/29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.66
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.94
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.69
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.75
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-860
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">70/36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.37
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-900
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.99
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.94
+</td>
+</tr>
+<tr>
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_1.2" href="#TOC_1.2">IBM ES/9000 - 9021 Water cooled / 711 Based (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-711
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.97
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.91
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-821
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.86
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-822
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.89
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-831
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">70/30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.88
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.68
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-832
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">70/30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.66
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.75
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-941
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.31
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.46
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-942
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.94
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.54
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.57
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">p9021-9X2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">NA
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.55
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.24
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-952
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.36
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-962
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.66
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.91
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.12
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-972
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.82
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-982
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.48
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9021-9X2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.88
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">9.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.69
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_1.3" href="#TOC_1.3">IBM S/390 Multiprise 2000 Series 100 (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-102
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">25/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-103
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">28/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-104
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">30/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-105
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">31/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-106
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-107
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.40
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-115
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.48
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-116
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.55
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.59
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-124
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.88
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.81
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-125
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/9
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.87
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-126
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.09
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-135
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.31
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.23
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-1C5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.40
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-136
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.54
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.58
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.53
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-146
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.99
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.96
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-156
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.93
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.26
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_1.4" href="#TOC_1.4">IBM S/390 Multiprise 2000 Series 200 (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-202
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">25/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.06
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-203
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">28/1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.09
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-204
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">30/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.14
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-205
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">31/2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.20
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-206
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.26
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-207
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.40
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-215
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.48
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-216
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.58
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.60
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-224
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.80
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-225
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.04
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-227
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.23
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-2C5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.41
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-237
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.71
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.01
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.73
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-246
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.99
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.98
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-247
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.21
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">2003-257
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.91
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.53
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_1.5" href="#TOC_1.5">IBM S/390 Parallel Enterprise Server 9672-R*1 Models (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.45
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R31
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.80
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/9
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.97
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.89
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.93
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.98
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.05
+</td>
+</tr>
+<tr>
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_1.6" href="#TOC_1.6">IBM S/390 Parallel Enterprise Server 9672-R*2 Models (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RA2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">32/3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.24
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">35/4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.34
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.71
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.65
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.88
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.98
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.94
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.93
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.18
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.41
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R72
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.77
+</td>
+</tr>
+<tr>
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_1.7" href="#TOC_1.7">IBM S/390 Parallel Enterprise Server 9672-R*3 Models (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.62
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.88
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.31
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.14
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.36
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RX3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">70/30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.99
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.71
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.71
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_1.8" href="#TOC_1.8">IBM S/390 Parallel Enterprise Server - Generation 3 (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RA4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.54
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.53
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RB4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.07
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.98
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.01
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RC4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.89
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.01
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.90
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.69
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.76
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.46
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.01
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.11
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.98
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.73
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R54
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">70/35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.32
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.72
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.31
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.12
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.86
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.69
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.34
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.54
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.66
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.91
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.75
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R94
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 9
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/55
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.58
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.11
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RX4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.89
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.31
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.38
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RY4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.98
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.93
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_1.9" href="#TOC_1.9">IBM S/390 Parallel Enterprise Server - Generation 4 (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RA5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">38/8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">0.78
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RB5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.41
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RC5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/24
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.55
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.54
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.31
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.00
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.88
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.86
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.69
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.91
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.62
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">70/35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.31
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R55
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.98
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.20
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.97
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.74
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.78
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.47
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.98
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.02
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.29
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R85
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.89
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.93
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.73
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 9
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/65
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.29
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.66
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.07
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RX5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/69
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">9.09
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">9.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.36
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RY5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/78
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.72
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.10
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_2.0" href="#TOC_2.0">IBM S/390 Parallel Enterprise Server - Generation 5 (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RA6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">40/15
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.40
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">50/20
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.89
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.88
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.89
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.86
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RB6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.72
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.64
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.08
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.62
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">70/37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.58
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.48
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RC6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/55
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.91
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.18
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.19
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.03
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RD6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/71
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.01
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.72
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.51
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-T16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.99
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.03
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.94
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.02
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-T26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.84
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.69
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.01
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.78
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.75
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.47
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.28
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.95
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.10
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/93
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">9.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">9.13
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.65
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R66
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/109
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">9.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.93
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.31
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">9.99
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.15
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/124
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.00
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">11.53
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">11.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">11.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">11.32
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/136
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.71
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.22
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">11.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.43
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-R96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%"> 9
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/146
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">11.50
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.54
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.43
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">16.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.43
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-RX6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/156
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">15.52
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">15.51
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">17.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.01
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.30
+</td>
+</tr>
+</table>
+<hr>
+<a name="Section_2.1" href="#TOC_2.1">IBM S/390 Parallel Enterprise Server - Generation 5 Turbo (IBM 9672-R15 = 1.00)</a>
+<table border>
+<tr>
+<th align="LEFT" valign="TOP" height="10" width="41%">
+<b>Processor
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">#CP
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">SMG/MSU
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">TSO
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CICS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">DB2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">IMSDS
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CB84
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">CBW2
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">FPC1
+</th>
+<th align="RIGHT" valign="TOP" height="10" width="8%">
+<a href="/web/20010608193855/http://www-1.ibm.com/servers/eserver/zseries/lspr/mix.html">MIX*</b>
+</a>
+</th>
+</tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-Y16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">60/26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.35
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.39
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.33
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">1.82
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2.42
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-Y26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">2
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.31
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.68
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.59
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.41
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3.61
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4.51
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-Y36
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">3
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">80/70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.11
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.83
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.37
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.57
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.73
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5.38
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6.49
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-Y46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">4
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.77
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.58
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.48
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7.14
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.38
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-Y56
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">5
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/109
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">9.34
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.44
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.06
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.30
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8.89
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.19
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-Y66
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/128
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.93
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.21
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">11.80
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.01
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10.62
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">11.92
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-Y76
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">7
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/146
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">11.99
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.46
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.67
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.25
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.63
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.94
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.23
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.35
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-Y86
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">8
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/161
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">12.98
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">15.90
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">15.10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.60
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">15.26
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">17.05
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.88
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.70
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-Y96
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">9
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/174
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">13.79
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">17.27
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">16.45
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">15.87
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">16.81
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">19.16
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">15.40
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">15.94
+</td>
+</tr>
+<tr>
+<td align="LEFT" valign="TOP" height="10" width="8%">9672-YX6
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">
+<br>
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">10
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">IMLC/186
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">14.42
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">18.49
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">17.58
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">16.92
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">18.04
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">21.17
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">16.70
+</td>
+<td align="LEFT" valign="TOP" height="10" width="8%">16.96
+</td>
+</tr>
+</table>
+<hr>
+* This column contains the LSPR/PC default Mixed Workload ITR ratio.
+This consists of an equal mix of CB84, DB2, TSO, CICS, and IMSDS.
+<a name="Bot_Of_Page">&#32;</a>
+
+<strong>
+
+
+
+</strong>
+
+<!-- END CONTENT -->
+<!-- BEGIN FOOTER -->
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<table width="760" border="0" cellspacing="0" cellpadding="0">
+  <tr><td><img src="//web.archive.org/web/20010608193855im_/http://www.ibm.com/i/c.gif" width="1" height="1" alt=""/></td></tr>
+  <tr valign="top">
+    <td height="21" class="bbg">
+      &nbsp;&nbsp;<a href="https://web.archive.org/web/20010608193855/http://www.ibm.com/ibm/" class="mainlink">About IBM</a>
+      <span class="divider">&nbsp;&nbsp;|&nbsp;&nbsp;</span>
+      <a href="https://web.archive.org/web/20010608193855/http://www.ibm.com/privacy/" class="mainlink">Privacy</a>
+      <span class="divider">&nbsp;&nbsp;|&nbsp;&nbsp;</span>
+      <a href="https://web.archive.org/web/20010608193855/http://www.ibm.com/legal/" class="mainlink">Legal</a>
+      <span class="divider">&nbsp;&nbsp;|&nbsp;&nbsp;</span>
+      <a href="https://web.archive.org/web/20010608193855/http://www.ibm.com/contact/" class="mainlink">Contact</a>
+    </td>
+  </tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2" src="//web.archive.org/web/20010608193855js_/http://www.ibm.com/common/stats/stats.js"></script>
+<noscript>
+  <img src="//web.archive.org/web/20010608193855im_/http://i.ihost.com/i/c.gif" width="1" height="1" alt="" border="0"/>
+</noscript>
+</body>
+
+<!--  END FOOTER -->
+</body>
+</html>
+<!--
+     FILE ARCHIVED ON 19:38:55 Jun 08, 2001 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 21:24:07 Dec 20, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.619
+  exclusion.robots: 0.07
+  exclusion.robots.policy: 0.058
+  esindex: 0.012
+  cdx.remote: 6.283
+  LoadShardBlock: 1816.302 (3)
+  PetaboxLoader3.datanode: 332.515 (4)
+  Locations.resolve: 1229.528 (3)
+  load_resource: 1156.396
+-->

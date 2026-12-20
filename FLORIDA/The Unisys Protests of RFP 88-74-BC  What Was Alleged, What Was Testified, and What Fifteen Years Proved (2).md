@@ -5,6 +5,8 @@ July 27, 2026
 
 ---
 
+*Revised December 20, 2026 (sweep): the reference to the companion paper `FLORIDA-capacity-modeling-tools.md` now says that paper is not held in this archive. Logged in `PENDING-CHANGES.md` § 5 (row 173).*
+
 *Revised October 28, 2026: adds § 3.4 on the 1993 Leon County presentment; the grand jury is no longer described as statewide; the "$5.1 million" upgrade figure is replaced by primary-source figures; the Mitchell outcome is sourced. Logged in `PENDING-CHANGES.md` § 5.*
 
 ## Abstract
@@ -115,7 +117,7 @@ Two findings of the 1989 order were tested by events and failed.
 
 **"The assumptions that went into the modeling... were reasonable" (¶145).** Webster found that "[b]y no later than June 1991, EDS had discovered the source of the problem": two internal transactions rather than one for each screen, which understated the load by about a factor of two. He also found that "good faith and fair dealing required EDS to disclose the erroneous modeling assumption to HRS" (Final Report pp. 7, 34, Reel 2574 pp. 1685, 1712; [Tampa Bay Times, 1995](https://www.tampabay.com/archive/1995/08/16/faulty-computer-could-cost-state-more/)). Earlier versions, following the press account, said March 1991. The assumptions were not reasonable. The specific failure mode Kastner was discounted for not understanding — the inputs to the IBM models — is the failure mode that occurred.
 
-Webster's own phrase repays attention. He did not write that EDS had an erroneous model. He wrote **"the erroneous modeling assumption,"** singular, locating the defect in an input rather than in the tool. The distinction runs through the archive and is developed in `FLORIDA-capacity-modeling-tools.md`: IBM's simulator was sound and widely used, the transferred Ohio code was real enough to yield instruction and I/O counts, and the parameter that governed the answer — the mix of transactions a caseworker actually generates — was a fact about an operating welfare agency that no bidder could derive from software and that only the losing bidder had measured.
+Webster's own phrase repays attention. He did not write that EDS had an erroneous model. He wrote **"the erroneous modeling assumption,"** singular, locating the defect in an input rather than in the tool. The distinction runs through the archive and is developed in `FLORIDA-capacity-modeling-tools.md` (a companion working paper which is not held in this archive): IBM's simulator was sound and widely used, the transferred Ohio code was real enough to yield instruction and I/O counts, and the parameter that governed the answer — the mix of transactions a caseworker actually generates — was a fact about an operating welfare agency that no bidder could derive from software and that only the losing bidder had measured.
 
 **"There is no credible evidence that the EDS system would fail to satisfy any applicable response times set forth in the RFP" (¶146).** By June 1992 response times were measured in minutes; in January 1994 they were 8 seconds; and the machine ran at 95–100% CPU against the 60–65% standard the same tribunal had recited in the companion case ([Tampa Bay Times, Sept. 15, 1995](https://www.tampabay.com/archive/1995/09/15/hrs-supercomputer-can-t-hack-it-report-says/); 88-2942BID ¶56).
 

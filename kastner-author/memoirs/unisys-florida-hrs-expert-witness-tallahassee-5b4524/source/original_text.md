@@ -1,6 +1,8 @@
 # Unisys vs. Florida HRS — Expert Witness Memoir (Senate Chamber Tallahassee, c.1990-1991)
 
-> **Correction, October 28, 2026 (PENDING-CHANGES row 49, Kastner, 2026-09-07).** Earlier versions of this package described the IBM/EDS proposal and the as-built FLORIDA system as "DB2 on mainframe." The database was IMS (IMS DB and IMS/TM), as the as-built review in Auditor General Report 13287 (pp. 15–16) and the FLORIDA archive README § 5 establish; no contemporaneous proposal document establishes DB2. DB2 has been replaced by IMS throughout; the `ibm-db2` technology association was replaced by `ibm-ims`.
+> **Correction, October 28, 2026 (PENDING-CHANGES row 49, Kastner, 2026-09-07).** Earlier versions of this package described the IBM/EDS proposal and the as-built FLORIDA system as "DB2 on mainframe." The as-built and production database was IMS (IMS DB and IMS/TM), as the as-built review in Auditor General Report 13287 (pp. 15–16) establishes. DB2 has been replaced by IMS throughout where the text describes that system; the `ibm-db2` technology association was replaced by `ibm-ims`.
+>
+> **Correction, December 20, 2026 (PENDING-CHANGES row 170, Kastner).** The October 28 note said "no contemporaneous proposal document establishes DB2." One does. IBM's June 30, 1988 capacity memorandum, from Jerry D. Pace to Tom Ward, gives the hardware chosen as "a 3090-300E running MVS/ESA, CICS, and DB/2 at a central site in Tallahassee" (Leon County Reel 2574 p. 1423), and EDS's August 28, 1988 SNAP/SHOT sizing run carries a DB2 component, DB2FILE (Reel 2573 pp. 1280–1281). DB2 is therefore part of the 1988 bid record, as the FLORIDA archive README § 5 records; IMS remains the as-built database. An `ibm-db2` association for the bid-era DB2 was added the same day, beside `ibm-ims` (row 170).
 
 > Archived from: Unisys-Florida-expert-witness-4.md
 > Original publication date: 2026-01-12

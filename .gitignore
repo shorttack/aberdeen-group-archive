@@ -62,3 +62,8 @@ scripts/_legacy/
 Pete_Only/
 _MASTER_INDEX.md
 _checkpoint.json
+
+# Added 2026-12-20 (import_florida_originals_v1): outside-only originals, kept off GitHub
+FLORIDA/PDFs/auditor-general/originals/
+FLORIDA/sources/auditor-general/
+FLORIDA/PDFs/courts/Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf

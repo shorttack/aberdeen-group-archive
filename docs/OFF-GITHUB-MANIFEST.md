@@ -1,14 +1,26 @@
 # Off-GitHub Archival Files — Register
 
-Generated 2026-12-10T14:11:30Z by `scripts/off_github_manifest_v1.py` v1.0. Read-only scan; nothing was moved or deleted. Two entries (reel 2574) were added by hand by the AI agent on 2026-12-15 without a rescan; the next script run will regenerate them.
+Generated 2026-12-20T20:45:24Z by `scripts/off_github_manifest_v1.py` v1.0. Read-only scan; nothing was moved or deleted.
 
 Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the latest GitHub release. "On GitHub" means the SHA-256 appears in `releases/MANIFEST_v2.2.2.sha256`.
 
-- Distinct files registered: **54**, total 7,803,107,308 bytes (one copy each)
-- Locations registered: 86
+- Distinct files registered: **61**, total 7,845,319,211 bytes (one copy each)
+- Locations registered: 104
 - Candidates skipped because identical to a file on GitHub: 44
 - Roots: git-ignored files in `/Users/scott/Desktop/Archive/aberdeen-group-archive`; `/Users/scott/Desktop/Memoirs/FLORIDA-documents`; `/private/tmp/FLORIDA`; home-folder search not run
 - Backup status is **not** asserted here. Time Machine or iCloud copies count only after a separate check.
+
+## Changes since the previous register
+
+| Change | Path | SHA-256 |
+|---|---|---|
+| NEW | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/G320-9705-01_The_IBM_3090_May87_ocr.pdf` | `103208f872302166…` |
+| NEW | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12581_ocr.pdf` | `cc05f17cb8f4f812…` |
+| NEW | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13043_ocr.pdf` | `90ff64f90699889c…` |
+| NEW | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2016-046_ocr.pdf` | `e324d335e12dad34…` |
+| NEW | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2017-009_ocr.pdf` | `875aef3d1c8e6012…` |
+| NEW | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2019-022_ocr.pdf` | `ed83e419fe2edd8a…` |
+| NEW | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/Leon-County-Clerk-letter-Viann-Hardy-no-information-found_ocr.pdf` | `3c1e4401fe12c434…` |
 
 ## Files
 
@@ -63,18 +75,20 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 - Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/OneDrive_1_9-5-2026.zip`
 
-### Presentment_-_08-18-1993.pdf
+### Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf
 
 - SHA-256: `9637210cddc5156391151200dbfa1c998e34a4fa6d2cd6853b606548b5cb8107`
 - Size: 103,572,036 bytes
-- Copies: 1 — SINGLE durable copy
+- Copies: 2 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Presentment_-_08-18-1993.pdf`
 
-### 13256 vol 1 of 2.pdf
+### AG-13256-vol1.pdf
 
 - SHA-256: `2b8f41d5b349d965859378e909f4929dd491589f17b1b276785060fbf5341a71`
 - Size: 101,640,594 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256-vol1.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/13256 vol 1 of 2.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/13256 vol 1 of 2.pdf`
 
@@ -93,27 +107,30 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
   - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13256-vol1.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/auditor-general/AG-13256-vol1.pdf`
 
-### 13256 SSAF.pdf
+### AG-13256.pdf
 
 - SHA-256: `2337a605d3811d4a6a2fbb1f3f0fe6b34c2308202fc84af93b6e45c87f1d0afa`
 - Size: 44,482,083 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/13256 SSAF.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/13256 SSAF.pdf`
 
-### 12061.pdf
+### AG-12061.pdf
 
 - SHA-256: `87c26ad61fb6070102d7af4261ba0b12f77cb430f66daf196735dc308bdf2691`
 - Size: 42,901,530 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-12061.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/12061.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/12061-1992.pdf`
 
-### 13256 vol 2 of 2.pdf
+### AG-13256-vol2.pdf
 
 - SHA-256: `ade61a15365db6cca5f428975825b27ba1a24277208e2ffc21b71d4a53915fc7`
 - Size: 38,906,731 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256-vol2.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/13256 vol 2 of 2.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/13256 vol 2 of 2.pdf`
 
@@ -124,42 +141,61 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 - Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12061-p130-166_fixed.pdf`
 
-### 11619.pdf
+### AG-11619.pdf
 
 - SHA-256: `d4be6de0d56d195474e85a3a2a73c094359bf3c9502ecf82293dcc4cf233d0bc`
 - Size: 32,056,513 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-11619.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/11619.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/11619-1991.pdf`
 
-### 12656_ocr.pdf
+### AG-12656_ocr.pdf
 
 - SHA-256: `2dc1add1a16a865ed851e576fcecb86d33d4e7913208818381b8da342be55d34`
 - Size: 29,257,616 bytes
-- Copies: 1 — SINGLE durable copy
+- Copies: 2 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12656_ocr.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/12656_ocr.pdf`
 
-### 11178.pdf
+### AG-11178.pdf
 
 - SHA-256: `96b83b66a971ec45db233436df0ac72208435027efa34c5ef98d53008bc479f9`
 - Size: 25,469,366 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-11178.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/11178.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/11178-1986-87.pdf`
 
-### 12886_ocr.pdf
+### AG-12886_ocr.pdf
 
 - SHA-256: `5d271cf19845804edcec0f36fc652b0c42cb43da62c3ca03e90608052709c4dc`
 - Size: 17,379,776 bytes
-- Copies: 1 — SINGLE durable copy
+- Copies: 2 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12886_ocr.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/12886_ocr.pdf`
 
-### 13287_ocr.pdf
+### AG-12581_ocr.pdf
+
+- SHA-256: `cc05f17cb8f4f81273686d30a7f3cb4bcc600e198c7339c1437e4db160e6b901`
+- Size: 14,490,505 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12581_ocr.pdf`
+
+### AG-13287_ocr.pdf
 
 - SHA-256: `ff5b29a3a8d0cda66916a98b9d08691980f882e6fef5c560fd0b93eb4ed0bfe1`
 - Size: 14,248,809 bytes
-- Copies: 1 — SINGLE durable copy
+- Copies: 2 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13287_ocr.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/13287_ocr.pdf`
+
+### Leon-County-Clerk-letter-Viann-Hardy-no-information-found_ocr.pdf
+
+- SHA-256: `3c1e4401fe12c434303b43a58932011d92d4121a1ae270fb36cd2e9f4b197172`
+- Size: 12,418,535 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/Leon-County-Clerk-letter-Viann-Hardy-no-information-found_ocr.pdf`
 
 ### user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI (1).zip
 
@@ -169,12 +205,26 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI (1).zip`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI.zip`
 
+### AG-2016-046_ocr.pdf
+
+- SHA-256: `e324d335e12dad349121562939df36e2827822d573c7b740e41d0bbfed3a27ea`
+- Size: 5,297,845 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2016-046_ocr.pdf`
+
 ### Record_Disposition_Documents_ocr.pdf
 
 - SHA-256: `60f182fbc80eaf5d80fe7d6f3bd9d2f00517783ece1c21d3920de732c81e0f89`
 - Size: 4,515,024 bytes
 - Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/DOAH/Record_Disposition_Documents_ocr.pdf`
+
+### G320-9705-01_The_IBM_3090_May87_ocr.pdf
+
+- SHA-256: `103208f872302166fa505544308d3f1839bdfcbb810212461978aa0e2c03a142`
+- Size: 4,510,656 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/G320-9705-01_The_IBM_3090_May87_ocr.pdf`
 
 ### 88002942Docket_ocr.pdf
 
@@ -183,12 +233,27 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 - Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/DOAH/88002942Docket_ocr.pdf`
 
-### 12583_ocr.pdf
+### AG-12583_ocr.pdf
 
 - SHA-256: `bba1fe429b0e0a16378f9c26d659a32d376faa27e63b891cc6938101037cab08`
 - Size: 3,613,651 bytes
-- Copies: 1 — SINGLE durable copy
+- Copies: 2 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12583_ocr.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/12583_ocr.pdf`
+
+### AG-2019-022_ocr.pdf
+
+- SHA-256: `ed83e419fe2edd8ad7d2d184a2959d2ab844d739d0c047ac513e06d90af882ab`
+- Size: 2,567,826 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2019-022_ocr.pdf`
+
+### AG-13043_ocr.pdf
+
+- SHA-256: `90ff64f90699889c7070ee1f3f80b5518ba24188a7699a2adf3ba1ed7839345f`
+- Size: 2,074,493 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13043_ocr.pdf`
 
 ### FLORIDA and federal legislation_ the failures of t.pdf
 
@@ -204,6 +269,13 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 - Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F4863_20120622DCF10ACCESSFloridaReplacementITNv1.0_a2617288/ocr/F4863_20120622DCF10ACCESSFloridaReplacementITNv1.0_ocr.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/run_20261122t020853Z_dcs/F4863_20120622DCF10ACCESSFloridaReplacementITNv1.0_a2617288/ocr/F4863_20120622DCF10ACCESSFloridaReplacementITNv1.0_ocr.pdf`
+
+### AG-2017-009_ocr.pdf
+
+- SHA-256: `875aef3d1c8e60126d405e5a3e318709ceb0a1fc7b4b90a030a2999f451db5ba`
+- Size: 852,043 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2017-009_ocr.pdf`
 
 ### Gartner Study FLORIDA.pdf
 

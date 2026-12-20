@@ -53,3 +53,22 @@ Confirmed by direct retrieval on August 21, 2026: the Auditor General's publishe
 | 13256 | State of Florida — Federal Awards Programs, FYE 06/30/1997, issued 05/29/1998 | **Not online. Supplied September 5, 2026** in three files: `AG-13256.pdf` (SSAF, 210 pages, 25.0 MB), `AG-13256-vol1.pdf` (358 pages, 68.1 MB), `AG-13256-vol2.pdf` (148 pages). Statewide federal single audit; the FLORIDA-relevant portion is a subset. All OCR via `ocr_pdf_v1.sh` |
 
 **The reports supplied by the Auditor General's office in 2026 exist nowhere else that this project has found.** As of September 5, 2026: the August 11 tranche is held as OCR markdown for four (12583, 12656, 12886, 13287) and as PDFs for two (12581, 13043); the September 5 tranche (11178, 11619, 12061, 13256 in three files) is held as searchable PDFs with reading-order Markdown produced by `ocr_pdf_v1.sh`. The four August 11 markdown-only reports still need their source PDFs added when convenient. Their PDFs should be committed to the repository alongside the OCR markdown, not left as loose files.
+
+## Original scans and the August 11 PDFs (added December 20, 2026)
+
+At Kastner's direction ("Bring the outside-only Auditor General and presentment originals into the archive off GitHub"), the copies that until now existed only in `~/Downloads/FLORIDA` were copied into the archive by `scripts/import_florida_originals_v1.py`, each checked by sha256 against its source. All are git-ignored and listed in `docs/OFF-GITHUB-MANIFEST`. This supersedes the note above that the August 11 PDFs should be committed to the repository.
+
+| File | Report | Pages | What it is |
+|---|---|---:|---|
+| `originals/AG-11178.pdf` | 11178 | 82 | The office's original scan (September 5, 2026 delivery); `AG-11178.pdf` above is its OCR copy |
+| `originals/AG-11619.pdf` | 11619 | 110 | Same, for `AG-11619.pdf` |
+| `originals/AG-12061.pdf` | 12061 | 168 | Same, for `AG-12061.pdf` |
+| `originals/AG-13256.pdf` | 13256 (SSAF) | 210 | Same, for `AG-13256.pdf` |
+| `originals/AG-13256-vol1.pdf` | 13256 vol. 1 | 358 | Same, for `AG-13256-vol1.pdf` |
+| `originals/AG-13256-vol2.pdf` | 13256 vol. 2 | 148 | Same, for `AG-13256-vol2.pdf` |
+| `AG-12583_ocr.pdf` | 12583 | 30 | Searchable PDF of the August 11, 2026 delivery (OCR August 21); no unOCR'd original found |
+| `AG-12656_ocr.pdf` | 12656 | 164 | Same |
+| `AG-12886_ocr.pdf` | 12886 | 100 | Same |
+| `AG-13287_ocr.pdf` | 13287 | 80 | Same |
+
+The OCR text of the four August 11 reports is at `../../sources/auditor-general/<report>.md` (also off GitHub). The Leon County grand jury presentment's original scan was filed the same day at `../courts/Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf`.

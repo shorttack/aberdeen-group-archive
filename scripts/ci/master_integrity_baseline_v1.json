@@ -1,0 +1,216 @@
+{
+  "checks": {
+    "A7": {
+      "count": 16,
+      "severity": "INFO"
+    },
+    "B2:_prediction_outcome_links.csv:prediction_obs_id+outcome_obs_id": {
+      "count": 99,
+      "severity": "WARN"
+    },
+    "B3:_master_entities.csv": {
+      "count": 1,
+      "severity": "WARN"
+    },
+    "B3:_master_technologies.csv": {
+      "count": 1,
+      "severity": "WARN"
+    },
+    "C13a:outcome_obs_id": {
+      "count": 803,
+      "severity": "WARN"
+    },
+    "C13a:prediction_obs_id": {
+      "count": 760,
+      "severity": "WARN"
+    },
+    "C13b:outcome_obs_id": {
+      "count": 403,
+      "severity": "ERROR"
+    },
+    "C13b:prediction_obs_id": {
+      "count": 392,
+      "severity": "ERROR"
+    },
+    "C14": {
+      "count": 1395,
+      "severity": "INFO"
+    },
+    "C14b": {
+      "count": 543,
+      "severity": "INFO"
+    },
+    "C15": {
+      "count": 32,
+      "severity": "INFO"
+    },
+    "C18": {
+      "count": 251,
+      "severity": "WARN"
+    },
+    "C2": {
+      "count": 2,
+      "severity": "ERROR"
+    },
+    "C20": {
+      "count": 1219,
+      "severity": "WARN"
+    },
+    "C3": {
+      "count": 206,
+      "severity": "ERROR"
+    },
+    "D1": {
+      "count": 2,
+      "severity": "INFO"
+    },
+    "D2": {
+      "count": 1858,
+      "severity": "INFO"
+    },
+    "D3": {
+      "count": 1305,
+      "severity": "INFO"
+    },
+    "D4": {
+      "count": 337,
+      "severity": "WARN"
+    },
+    "D5": {
+      "count": 227,
+      "severity": "WARN"
+    },
+    "D6": {
+      "count": 0,
+      "severity": "INFO"
+    },
+    "E11": {
+      "count": 790,
+      "severity": "WARN"
+    },
+    "E12": {
+      "count": 9,
+      "severity": "INFO"
+    },
+    "E13": {
+      "count": 354,
+      "severity": "INFO"
+    },
+    "E14": {
+      "count": 124,
+      "severity": "WARN"
+    },
+    "E15": {
+      "count": 123,
+      "severity": "WARN"
+    },
+    "E17": {
+      "count": 113,
+      "severity": "INFO"
+    },
+    "E18": {
+      "count": 16,
+      "severity": "WARN"
+    },
+    "E2": {
+      "count": 7,
+      "severity": "WARN"
+    },
+    "E3": {
+      "count": 7,
+      "severity": "WARN"
+    },
+    "E6": {
+      "count": 62,
+      "severity": "WARN"
+    },
+    "F1:_master_entities.csv": {
+      "count": 772,
+      "severity": "WARN"
+    },
+    "F1:_master_observations.csv": {
+      "count": 147,
+      "severity": "WARN"
+    },
+    "F1:_master_studies.csv": {
+      "count": 14,
+      "severity": "WARN"
+    },
+    "F1:_master_technologies.csv": {
+      "count": 100,
+      "severity": "WARN"
+    },
+    "F2:_master_entities.csv": {
+      "count": 26,
+      "severity": "WARN"
+    },
+    "F2:_master_observations.csv": {
+      "count": 219,
+      "severity": "WARN"
+    },
+    "F2:_master_technologies.csv": {
+      "count": 2,
+      "severity": "WARN"
+    },
+    "G1": {
+      "count": 72,
+      "severity": "WARN"
+    },
+    "G1b": {
+      "count": 9,
+      "severity": "INFO"
+    },
+    "G2": {
+      "count": 189,
+      "severity": "WARN"
+    },
+    "G2b": {
+      "count": 2517,
+      "severity": "INFO"
+    },
+    "G3": {
+      "count": 137,
+      "severity": "WARN"
+    },
+    "G3b": {
+      "count": 3071,
+      "severity": "INFO"
+    },
+    "G4": {
+      "count": 575,
+      "severity": "WARN"
+    },
+    "G6": {
+      "count": 85,
+      "severity": "INFO"
+    },
+    "H1": {
+      "count": 283,
+      "severity": "INFO"
+    },
+    "H2": {
+      "count": 250,
+      "severity": "INFO"
+    }
+  },
+  "frozen": "2026-12-20T18:09:54Z",
+  "shape": {
+    "_collection_stats.csv": 953,
+    "_known_entities.csv": 3329,
+    "_known_technologies.csv": 4396,
+    "_master_codes.csv": 1297,
+    "_master_entities.csv": 3324,
+    "_master_entity_field_conflicts.csv": 3698,
+    "_master_entity_studies.csv": 4044,
+    "_master_observations.csv": 25196,
+    "_master_player_rebuttals.csv": 1,
+    "_master_prescience_scores.csv": 21854,
+    "_master_prescience_short_horizon.csv": 17030,
+    "_master_quotations_prescience.csv": 334,
+    "_master_studies.csv": 1517,
+    "_master_tech_studies.csv": 5507,
+    "_master_technologies.csv": 4401,
+    "_prediction_outcome_links.csv": 3347
+  },
+  "version": "audit_master_integrity_v3"
+}

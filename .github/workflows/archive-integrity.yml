@@ -1,0 +1,80 @@
+# .github/workflows/archive-integrity.yml
+# Automatic integrity checks for shorttack/aberdeen-group-archive.
+#
+# Runs on every push to main, every pull request, and on demand. Read-only:
+# it never commits, never pushes, never touches Git LFS (lfs: false).
+#
+# Gate (fails the run):
+#   audit_master_integrity_v3.py --baseline  — fails only on REGRESSION vs the
+#   frozen baseline (new ERROR/WARN check, a check count that rose, or a master
+#   row count that fell). Known pre-existing findings do not fail the run.
+# Informational (never fails the run):
+#   check_commit_refs_v1.py --no-network     — commit hashes cited in text files
+#   that no longer resolve in this repo's history.
+#
+# Re-freeze the baseline after approved fixes (on the Mac):
+#   /usr/local/bin/python3 scripts/audit_master_integrity_v3.py --archive . \
+#     --write-baseline scripts/ci/master_integrity_baseline_v1.json
+# (bump to _v2.json if you want to keep the old one.)
+
+name: archive-integrity
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: archive-integrity-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  masters:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout (full history for commit-ref check; no LFS)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Master CSV integrity gate (baseline)
+        run: |
+          python scripts/audit_master_integrity_v3.py \
+            --archive . \
+            --baseline scripts/ci/master_integrity_baseline_v1.json \
+            --out audit_out
+
+      - name: Commit-reference check (informational)
+        if: always()
+        continue-on-error: true
+        run: |
+          python scripts/check_commit_refs_v1.py \
+            --repo aberdeen-group-archive=. \
+            --no-network \
+            --out audit_out/commit_refs.csv
+
+      - name: Job summary
+        if: always()
+        run: |
+          if [ -f audit_out/master_integrity_report.md ]; then
+            sed -n '1,/^## Samples/p' audit_out/master_integrity_report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: integrity-report
+          path: audit_out
+          retention-days: 30

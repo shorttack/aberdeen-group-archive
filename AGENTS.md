@@ -1,0 +1,78 @@
+# AGENTS.md — Kastner IT Research Archive
+
+Operating rules for coding agents (Perplexity for Engineering, Claude Code, Codex) working in
+`shorttack/aberdeen-group-archive`. Read before editing anything. The README is for researchers;
+this file is for agents.
+
+## Where things live (Pete's Mac)
+
+| What | Path |
+|---|---|
+| This repo (git working tree, masters at root) | `~/Desktop/Archive/aberdeen-group-archive/` |
+| Scripts Pete runs | `~/Desktop/Archive/scripts/` (mirrors `scripts/` here) |
+| Agent backups, audits, scratch (git-ignored) | `~/Desktop/Archive/Perplexity_Only/` — never `/tmp` |
+| Live wiki + DuckDB (`kw ask` target) | `~/Repos/kastner-aberdeen-wiki/` and `.../db/kastner.duckdb` |
+| Read-only MCP bridge | `~/Repos/mac_mcp_bridge/` (connector "Perplexity bridge v2") |
+| Private source PDFs | `~/Desktop/kastner-restricted-sources/` — never copy into this repo |
+
+`Pete_Only/` never goes to GitHub. This repo is public: no credentials, tokens or personal data in
+any committed file, commit message or log.
+
+## Hard rules
+
+1. **Masters are truth.** The `_master_*.csv` files at the repo root are canonical; parquets and the
+   DuckDB are derived. Never edit parquets or DuckDB tables directly.
+2. **Ask before changing master shape.** Adding, removing, renaming or moving a master column or a
+   master file needs Pete's explicit permission. Row edits go through a versioned apply script.
+3. **Apply-script invariants.** Dry-run by default, `--commit` to write; backup first
+   (`.bak_<reason>_<UTC>Z` or `Perplexity_Only/backups/`); `csv.QUOTE_ALL` on every write;
+   print row counts before/after.
+4. **Version every script** `_v1`, `_v2` … and never overwrite a shipped version.
+5. **Deletions go to the Trash**, not `rm`. Removed repo files: `git rm` only after Pete approves.
+6. **Pin the interpreter.** Use `/usr/local/bin/python3` (pandas + pyarrow + duckdb); Homebrew's
+   `python3` lacks pyarrow.
+7. **Bash blocks Pete pastes** start with an explicit `cd` and run independently.
+8. **No commits mid-session** unless Pete asks; end-of-day ships one batch commit per repo
+   (`kastner-eod` skill). Commit messages end with the `Co-authored-by` trailer when an agent wrote
+   the change.
+9. **Never force-push `main`** without first pushing an archival tag of the old head.
+10. Before giving Pete a runnable script, state its rationale, scope and risks.
+
+## Checks to run
+
+```bash
+cd ~/Desktop/Archive/aberdeen-group-archive
+/usr/local/bin/python3 scripts/audit_master_integrity_v3.py --archive . \
+  --baseline scripts/ci/master_integrity_baseline_v1.json \
+  --out ../Perplexity_Only/audits/master_integrity_$(date -u +%Y%m%dT%H%M%SZ)
+/usr/local/bin/python3 scripts/check_commit_refs_v1.py --repo aberdeen-group-archive=. \
+  --repo kastner-aberdeen-wiki=$HOME/Repos/kastner-aberdeen-wiki \
+  --out ../Perplexity_Only/audits/commit_refs_$(date -u +%Y%m%dT%H%M%SZ).csv
+```
+
+The same integrity gate runs on every push in `.github/workflows/archive-integrity.yml`. It fails only
+on regression against the frozen baseline; re-freeze with `--write-baseline` after Pete approves fixes.
+
+## Pipeline
+
+After a masters edit: `bash ~/Desktop/Archive/scripts/pipeline_canonical_v3.sh --commit --only 1,2`
+(Phase 1+2). Phases 3–6 (pages, indices, embeddings, scaffolding) only when `kw ask` or README counts
+must change; see the `kastner-archive-pipeline` skill in `_skills/`. Shape-audit before and after.
+
+## FLORIDA
+
+New FLORIDA evidence is cached in `FLORIDA/PENDING-CHANGES.md` and applied in scheduled sweeps (the
+`florida-changes` skill). Do not edit the eight published papers ad hoc. OCR quotations need Pete's
+check against the page image before they are printed.
+
+## Worklist
+
+The worklist is moving from `in-process/WORKLIST.md` to `_master_worklist.csv` +
+`_master_sessions.csv` (v2.2, decision of 2026-07-30). Until Pete approves the migration the Markdown
+file remains canonical. Tools: `scripts/wl_v1.py`, `scripts/render_worklist_v1.py`,
+`scripts/migrate_worklist_to_csv_v1.py`.
+
+## Skills
+
+The archive's own Perplexity skills are in `_skills/` (ingest, pipeline, GitHub, EOD, FLORIDA,
+DuckDB queries). Prefer them over re-deriving procedures.

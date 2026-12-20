@@ -1,0 +1,360 @@
+{
+  "version": "audit_master_integrity_v3",
+  "run": "2026-12-20T18:19:29Z",
+  "shape": {
+    "_master_studies.csv": 1517,
+    "_master_observations.csv": 25196,
+    "_master_entities.csv": 3324,
+    "_master_technologies.csv": 4401,
+    "_master_codes.csv": 1297,
+    "_master_entity_studies.csv": 4044,
+    "_master_tech_studies.csv": 5507,
+    "_master_prescience_scores.csv": 21854,
+    "_master_prescience_short_horizon.csv": 17030,
+    "_master_quotations_prescience.csv": 334,
+    "_master_player_rebuttals.csv": 1,
+    "_master_entity_field_conflicts.csv": 3698,
+    "_prediction_outcome_links.csv": 3347,
+    "_known_entities.csv": 3329,
+    "_known_technologies.csv": 4396,
+    "_collection_stats.csv": 953
+  },
+  "checks": [
+    {
+      "check_id": "C13b:outcome_obs_id",
+      "severity": "ERROR",
+      "file": "_prediction_outcome_links.csv",
+      "title": "outcome_obs_id dangling: matches no current or legacy obs_id",
+      "count": 403
+    },
+    {
+      "check_id": "C13b:prediction_obs_id",
+      "severity": "ERROR",
+      "file": "_prediction_outcome_links.csv",
+      "title": "prediction_obs_id dangling: matches no current or legacy obs_id",
+      "count": 392
+    },
+    {
+      "check_id": "C2",
+      "severity": "ERROR",
+      "file": "_master_observations.csv",
+      "title": "entity_id not found in _master_entities",
+      "count": 2
+    },
+    {
+      "check_id": "C3",
+      "severity": "ERROR",
+      "file": "_master_observations.csv",
+      "title": "tech_id not found in _master_technologies",
+      "count": 206
+    },
+    {
+      "check_id": "B2:_prediction_outcome_links.csv:prediction_obs_id+outcome_obs_id",
+      "severity": "WARN",
+      "file": "_prediction_outcome_links.csv",
+      "title": "duplicate key (prediction_obs_id+outcome_obs_id)",
+      "count": 99
+    },
+    {
+      "check_id": "B3:_master_entities.csv",
+      "severity": "WARN",
+      "file": "_master_entities.csv",
+      "title": "entity_id values differing only by case/space",
+      "count": 1
+    },
+    {
+      "check_id": "B3:_master_technologies.csv",
+      "severity": "WARN",
+      "file": "_master_technologies.csv",
+      "title": "tech_id values differing only by case/space",
+      "count": 1
+    },
+    {
+      "check_id": "C13a:outcome_obs_id",
+      "severity": "WARN",
+      "file": "_prediction_outcome_links.csv",
+      "title": "outcome_obs_id uses a pre-normaliser legacy id (remappable via legacy_obs_id)",
+      "count": 803
+    },
+    {
+      "check_id": "C13a:prediction_obs_id",
+      "severity": "WARN",
+      "file": "_prediction_outcome_links.csv",
+      "title": "prediction_obs_id uses a pre-normaliser legacy id (remappable via legacy_obs_id)",
+      "count": 760
+    },
+    {
+      "check_id": "C18",
+      "severity": "WARN",
+      "file": "_prediction_outcome_links.csv",
+      "title": "link row fields disagree with the referenced observation (stale denormalised copy)",
+      "count": 251
+    },
+    {
+      "check_id": "C20",
+      "severity": "WARN",
+      "file": "_master_observations.csv",
+      "title": "obs_id not in <study_id>-OBS-NNN form",
+      "count": 1219
+    },
+    {
+      "check_id": "D4",
+      "severity": "WARN",
+      "file": "_master_entity_studies.csv",
+      "title": "entity used by an observation but no entity_studies row for that study",
+      "count": 337
+    },
+    {
+      "check_id": "D5",
+      "severity": "WARN",
+      "file": "_master_tech_studies.csv",
+      "title": "tech used by an observation but no tech_studies row for that study",
+      "count": 227
+    },
+    {
+      "check_id": "E11",
+      "severity": "WARN",
+      "file": "_master_prescience_scores.csv",
+      "title": "row_class inconsistent with score / parse_ok",
+      "count": 790
+    },
+    {
+      "check_id": "E14",
+      "severity": "WARN",
+      "file": "_master_observations.csv",
+      "title": "year_observed not a plain 4-digit year in 1940\u20132035 (breakdown {'<empty>': 2455, 'non-YYYY': 119, 'out-of-range': 5})",
+      "count": 124
+    },
+    {
+      "check_id": "E15",
+      "severity": "WARN",
+      "file": "_master_studies.csv",
+      "title": "date not ISO YYYY-MM-DD",
+      "count": 123
+    },
+    {
+      "check_id": "E18",
+      "severity": "WARN",
+      "file": "_master_observations.csv",
+      "title": "verification_method = placeholder",
+      "count": 16
+    },
+    {
+      "check_id": "E2",
+      "severity": "WARN",
+      "file": "_master_studies.csv",
+      "title": "prescience_3y_enum outside allowed set ['', 'high', 'low', 'medium', 'not-applicable']",
+      "count": 7
+    },
+    {
+      "check_id": "E3",
+      "severity": "WARN",
+      "file": "_master_studies.csv",
+      "title": "prescience_5y_enum outside allowed set ['', 'high', 'low', 'medium', 'not-applicable']",
+      "count": 7
+    },
+    {
+      "check_id": "E6",
+      "severity": "WARN",
+      "file": "_master_observations.csv",
+      "title": "confidence outside allowed set ['high', 'low', 'medium', 'partially-verified', 'refuted', 'verified']",
+      "count": 62
+    },
+    {
+      "check_id": "F1:_master_entities.csv",
+      "severity": "WARN",
+      "file": "_master_entities.csv",
+      "title": "workflow markers left in data successor[DEFERRED]=281; notes[REVIEW]=181; status[REVIEW]=115; status[DEFERRED]=105; years_active[DEFERRED]=77; years_active[REVIEW]=11; sector[DEFERRED]=1; successor[REVIEW]=1",
+      "count": 772
+    },
+    {
+      "check_id": "F1:_master_observations.csv",
+      "severity": "WARN",
+      "file": "_master_observations.csv",
+      "title": "workflow markers left in data metric_value[DEFERRED]=58; confidence[DEFERRED]=58; year_observed[REVIEW]=8; notes[REVIEW]=7; year_observed[DEFERRED]=6; source_page[DEFERRED]=6; metric_value[REVIEW]=3; metric_name[REVIEW]=1",
+      "count": 147
+    },
+    {
+      "check_id": "F1:_master_studies.csv",
+      "severity": "WARN",
+      "file": "_master_studies.csv",
+      "title": "workflow markers left in data prescience_3y_enum[DEFERRED]=6; prescience_5y_enum[DEFERRED]=6; abstract[REVIEW]=2",
+      "count": 14
+    },
+    {
+      "check_id": "F1:_master_technologies.csv",
+      "severity": "WARN",
+      "file": "_master_technologies.csv",
+      "title": "workflow markers left in data lifecycle_current[REVIEW]=52; lifecycle_current[DEFERRED]=39; era[DEFERRED]=4; lifecycle_at_study[DEFERRED]=3; notes[REVIEW]=2",
+      "count": 100
+    },
+    {
+      "check_id": "F2:_master_entities.csv",
+      "severity": "WARN",
+      "file": "_master_entities.csv",
+      "title": "null-ish strings (nan/None/NULL/N/A) stored as text",
+      "count": 26
+    },
+    {
+      "check_id": "F2:_master_observations.csv",
+      "severity": "WARN",
+      "file": "_master_observations.csv",
+      "title": "null-ish strings (nan/None/NULL/N/A) stored as text",
+      "count": 219
+    },
+    {
+      "check_id": "F2:_master_technologies.csv",
+      "severity": "WARN",
+      "file": "_master_technologies.csv",
+      "title": "null-ish strings (nan/None/NULL/N/A) stored as text",
+      "count": 2
+    },
+    {
+      "check_id": "G1",
+      "severity": "WARN",
+      "file": "_master_studies.csv",
+      "title": "authored prescience differs from Rule A recompute (no player rebuttal on file)",
+      "count": 72
+    },
+    {
+      "check_id": "G2",
+      "severity": "WARN",
+      "file": "_known_entities.csv",
+      "title": "_known_entities.csv out of sync with master (97 cache-only, 92 master-only)",
+      "count": 189
+    },
+    {
+      "check_id": "G3",
+      "severity": "WARN",
+      "file": "_known_technologies.csv",
+      "title": "_known_technologies.csv out of sync with master (66 cache-only, 71 master-only)",
+      "count": 137
+    },
+    {
+      "check_id": "G4",
+      "severity": "WARN",
+      "file": "_collection_stats.csv",
+      "title": "stale derived file: 573 studies missing, 0 unknown ids, 2 obs-count mismatches",
+      "count": 575
+    },
+    {
+      "check_id": "A7",
+      "severity": "INFO",
+      "file": "(all)",
+      "title": "record terminators differ across files (csv.writer default CRLF vs LF)",
+      "count": 16
+    },
+    {
+      "check_id": "C14",
+      "severity": "INFO",
+      "file": "_master_entities.csv",
+      "title": "successor is free text, not an entity_id (cannot be joined)",
+      "count": 1395
+    },
+    {
+      "check_id": "C14b",
+      "severity": "INFO",
+      "file": "_master_entities.csv",
+      "title": "successor sentinel spellings (normalisation candidates)",
+      "count": 543
+    },
+    {
+      "check_id": "C15",
+      "severity": "INFO",
+      "file": "_master_observations.csv",
+      "title": "methodology_code values not present in _master_codes.code_id",
+      "count": 32
+    },
+    {
+      "check_id": "D1",
+      "severity": "INFO",
+      "file": "_master_studies.csv",
+      "title": "studies with zero observations",
+      "count": 2
+    },
+    {
+      "check_id": "D2",
+      "severity": "INFO",
+      "file": "_master_entities.csv",
+      "title": "entities referenced by no study or observation",
+      "count": 1858
+    },
+    {
+      "check_id": "D3",
+      "severity": "INFO",
+      "file": "_master_technologies.csv",
+      "title": "technologies referenced by no study or observation",
+      "count": 1305
+    },
+    {
+      "check_id": "D6",
+      "severity": "INFO",
+      "file": "_master_prescience_scores.csv",
+      "title": "observations with no long-horizon score row (excluding not-applicable studies)",
+      "count": 0
+    },
+    {
+      "check_id": "E12",
+      "severity": "INFO",
+      "file": "_master_prescience_scores.csv",
+      "title": "source_pass \u00d7 scorer_version combinations (label drift inventory)",
+      "count": 9
+    },
+    {
+      "check_id": "E13",
+      "severity": "INFO",
+      "file": "_master_observations.csv",
+      "title": "observation_type vocabulary: 577 distinct; values used \u22642 times",
+      "count": 354
+    },
+    {
+      "check_id": "E17",
+      "severity": "INFO",
+      "file": "_master_studies.csv",
+      "title": "methodology lists using ',' without space (format drift)",
+      "count": 113
+    },
+    {
+      "check_id": "G1b",
+      "severity": "INFO",
+      "file": "_master_studies.csv",
+      "title": "G1 divergence pattern tally",
+      "count": 9
+    },
+    {
+      "check_id": "G2b",
+      "severity": "INFO",
+      "file": "_known_entities.csv",
+      "title": "shared ids whose field values differ between cache and master",
+      "count": 2517
+    },
+    {
+      "check_id": "G3b",
+      "severity": "INFO",
+      "file": "_known_technologies.csv",
+      "title": "shared ids whose field values differ between cache and master",
+      "count": 3071
+    },
+    {
+      "check_id": "G6",
+      "severity": "INFO",
+      "file": "_master_entity_field_conflicts.csv",
+      "title": "conflict rows whose id is neither an entity nor a tech",
+      "count": 85
+    },
+    {
+      "check_id": "H1",
+      "severity": "INFO",
+      "file": "_master_entities.csv",
+      "title": "entity_name values colliding after normalisation (alias-map candidates; KEEP_SEPARATE flags apply)",
+      "count": 283
+    },
+    {
+      "check_id": "H2",
+      "severity": "INFO",
+      "file": "_master_technologies.csv",
+      "title": "tech_name values colliding after normalisation (alias-map candidates; KEEP_SEPARATE flags apply)",
+      "count": 250
+    }
+  ]
+}

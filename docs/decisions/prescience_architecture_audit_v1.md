@@ -43,7 +43,7 @@
 |---|---|---|
 | `run_prescience_pass_c_v5.py` | Old driver | yes (kept for archaeology) |
 | `run_prescience_pass_c_v6.py` | Tier A driver | yes |
-| `run_prescience_pass_c_v7.py` | Tier B driver (network-hardened) | yes (commit `bec0398d`) |
+| `run_prescience_pass_c_v7.py` | Tier B driver (network-hardened) | yes (commit `b6c8be29`) |
 | `prescience_acceptance_gates_v1.py` | Gates v1 (single-score) | yes |
 | `roll_up_prescience_to_master_v3.py` | Master rollup | yes |
 | `audit_prescience_runs_v1.py` | Run auditor | yes |

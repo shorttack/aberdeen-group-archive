@@ -11,7 +11,7 @@ Changes from v3
   * `kastner-author/employer/aberdeen-group/categories-created/` — Pete-authored category notes, stay public
   * `submissions/`                   — work-in-progress (IEEE preprint etc.), stay public
 * Oracle-Ellison-and-PSK-7.pdf was MOVED into `memoirs/photos/` in
-  a prior commit (62c50c1), so it's now caught by the memoirs/ exclude.
+  a prior commit (38e531e), so it's now caught by the memoirs/ exclude.
 * Year=2025 (PSA) and year=2026 (IEEE) edge cases are now excluded
   by the new prefixes, so no defensive year-guard needed.
 

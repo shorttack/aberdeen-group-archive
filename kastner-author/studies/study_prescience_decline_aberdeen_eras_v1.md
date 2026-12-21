@@ -169,7 +169,7 @@ The `run_quality_decline_tests_v1.py` script will be authored after the sweep co
 
 ## References
 
-- `Archive/decisions/hypothesis_analyst_quality_decline_v1.md` (pre-registered hypothesis, commit `9ef87947`)
+- `Archive/decisions/hypothesis_analyst_quality_decline_v1.md` (pre-registered hypothesis, commit `60a49e4f`)
 - `Archive/decisions/decisions_log_entry_2026_06_15_short_horizon_prescience_v3.md` (SH spec v3)
 - `Archive/decisions/short_horizon_design/short_horizon_acceptance_gates_v2_spec.md` (G1-G10 gates)
 - `Archive/decisions/decisions_log_entry_2026_06_14_prescience_scale_1_5_v1.md` (canonical 0–5 scale)

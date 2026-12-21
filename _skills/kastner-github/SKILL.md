@@ -17,8 +17,8 @@ metadata:
   - `shorttack/kastner-restricted-sources` — the source PDFs and copyrighted captures, e.g. FLORIDA press/mirror captures in `florida/` (separated from the public archive for copyright posture)
 - Default branch: `main`
 - Pete's local clones live at:
-  - `/Users/scott/Desktop/Archive/aberdeen-group-archive/` (public)
-  - `/Users/scott/Desktop/Archive_legacy_2026_May/kastner-restricted-sources/` (private; FLORIDA press and mirror captures in `florida/`, symlinked from `FLORIDA/PDFs/{press,mirrors}` in the public clone)
+  - `/Users/scott/Archive/aberdeen-group-archive/` (public; `~/Desktop/Archive` is a symlink to `~/Archive` since 2026-12-21)
+  - `/Users/scott/Repos/kastner-restricted-sources/` (private; FLORIDA press and mirror captures in `florida/`, symlinked from `FLORIDA/PDFs/{press,mirrors}` in the public clone)
   - `/Users/scott/Repos/kastner-aberdeen-wiki/` (wiki — OUTSIDE iCloud sync, see rule below)
 
 ## Daily session workflow (mandatory)
@@ -350,7 +350,7 @@ gh api "/repos/shorttack/aberdeen-group-archive/contents/FLORIDA/Making%20It%20W
 
 Observed in v1.5.1 (2026-05-26): a 12-minute `python3 scripts/reembed.py` run from `/Users/scott/Desktop/kastner_wiki/` left git with 1,977 deletions and 2,084 dupe files. No commit had been staged, so `git push` reported "Everything up-to-date" — the corruption was invisible until inspection. Recovery required a full re-clone and a re-run.
 
-**Rule**: All Kastner git working trees go under `~/Repos/` or `~/Code/`. The public archive currently still lives at `~/Desktop/Archive/aberdeen-group-archive/` for historical reasons — if Pete ever asks to relocate, propose `~/Repos/aberdeen-group-archive/`. When in doubt, ask before recommending a path.
+**Rule**: All Kastner git working trees stay outside `~/Desktop/` and `~/Documents/`: under `~/Repos/`, `~/Code/` or `~/Archive/`. The archive folder moved off the Desktop to `~/Archive/` on 2026-12-21 (Desktop path kept as a symlink, so old paths resolve). The private clone is at `~/Repos/kastner-restricted-sources/`. When in doubt, ask before recommending a path.
 
 Detection heuristic: any time the user shows a path that includes `/Desktop/` or `/Documents/` and contains `.git`, warn them and recommend `~/Repos/`.
 

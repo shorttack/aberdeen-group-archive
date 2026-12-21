@@ -11,7 +11,7 @@
 
 Three big things shipped:
 
-1. **Canonical layout decision** — the working wiki has moved from `~/Desktop/kastner_wiki/` to `~/Repos/kastner-aberdeen-wiki/`, off iCloud Drive. Pipeline scripts canonicalized at `~/Desktop/Archive/scripts/`; researcher scripts canonicalized inside the wiki at `scripts/`. The third "working location" (`~/Desktop/kastner_wiki/`) is now deprecated; schedule its rename to `.DEPRECATED_20260528/` after 2026-06-04. Decision document: `decisions/canonical_layout_decision_v1.md` (already on GitHub as commit `91d48e55`).
+1. **Canonical layout decision** — the working wiki has moved from `~/Desktop/kastner_wiki/` to `~/Repos/kastner-aberdeen-wiki/`, off iCloud Drive. Pipeline scripts canonicalized at `~/Desktop/Archive/scripts/`; researcher scripts canonicalized inside the wiki at `scripts/`. The third "working location" (`~/Desktop/kastner_wiki/`) is now deprecated; schedule its rename to `.DEPRECATED_20260528/` after 2026-06-04. Decision document: `decisions/canonical_layout_decision_v1.md` (already on GitHub as commit `87532cb0`).
 
 2. **Phases 1-6 refresh against the canonical wiki** — Phase 1+2 (data layer), Phase 4 (indices), Phase 5 (re-embed with bge-m3, 65 MB embeddings.parquet, zero iCloud dupes), Phase 6 (scaffolding). Phase 3 ran with `--skip-llm` after the first attempt hung on the tier-1 LLM; 10,246 wiki pages emitted clean, 459 tier-1 LLM regeneration deferred to v1.6.
 

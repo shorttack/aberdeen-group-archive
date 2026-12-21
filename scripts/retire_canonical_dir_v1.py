@@ -175,7 +175,7 @@ def main() -> int:
         "hardcoded_references_found": len(refs_relevant),
         "hardcoded_references": refs_relevant,
         "rationale": (
-            "After 2026-06-23 masters reconcile (commit 2b6976cd), the repo "
+            "After 2026-06-23 masters reconcile (commit ec495b6f), the repo "
             "working tree is the single source of truth. The standalone "
             "archive_masters/ directory is retired to prevent two-tree drift "
             "(9-day drift incident, see _decisions_log.md 2026-06-23)."

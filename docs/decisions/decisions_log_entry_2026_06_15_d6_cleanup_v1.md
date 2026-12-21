@@ -20,7 +20,7 @@ Six §11v audit items closed in one atomic batch. Master `_master_prescience_sco
 
 ### F2 — Promote script committed to version control
 
-Committed `scripts/promote_pass_c_to_master_v1.py` with the 5-line CSV-provenance-preservation patch applied. Patch preserves row-borne `scorer_version` and `source_pass` over CLI-default values — required for Tier A retag (parse-fail tagging) and now for future row-class-marker preservation. Patch attribution in inline comment: commit `c587fee6`, 2026-06-15 ~05:00 EDT inline-fix.
+Committed `scripts/promote_pass_c_to_master_v1.py` with the 5-line CSV-provenance-preservation patch applied. Patch preserves row-borne `scorer_version` and `source_pass` over CLI-default values — required for Tier A retag (parse-fail tagging) and now for future row-class-marker preservation. Patch attribution in inline comment: commit `fd4bb5a7`, 2026-06-15 ~05:00 EDT inline-fix.
 
 ### F3 — `row_class` column added
 
@@ -160,7 +160,7 @@ shasum -a 256 ~/Desktop/Archive/archive_masters/_master_prescience_scores.csv
 
 ## Cross-references
 
-- `Archive/decisions/prescience_architecture_audit_v1.md` (audit, commit `1559d41a`)
+- `Archive/decisions/prescience_architecture_audit_v1.md` (audit, commit `1ec45c30`)
 - `Archive/decisions/decisions_log_entry_2026_06_15_short_horizon_prescience_v3.md` (v3 SH spec)
 - `scripts/promote_pass_c_to_master_v1.py` (this commit, with F2 patch)
 - Workspace verification artifact: `audit_d6/backfill_master_presc_v1.py`

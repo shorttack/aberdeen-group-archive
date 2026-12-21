@@ -83,7 +83,7 @@ For each argument the study records:
 
 The structure makes the framework **queryable and self-auditing**. Anyone disputing a claim can re-run its filter against the master CSV and inspect the universe. Anyone wanting to extend the framework can add a new argument with its own filter and watch its population evolve as the archive grows.
 
-This is the second study in the archive built on the archive-as-protagonist convention. The first, [[kastner-prescience-methodology-demo]] (published 12 May 2026, commit `6b439b33`), established the convention. This study extends it from methodology demonstration to framework synthesis.
+This is the second study in the archive built on the archive-as-protagonist convention. The first, [[kastner-prescience-methodology-demo]] (published 12 May 2026, commit `966a55b4`), established the convention. This study extends it from methodology demonstration to framework synthesis.
 
 ## 2. Headline result
 
@@ -534,7 +534,7 @@ This study was assembled by the archival-ingest v18 skill from:
 - 3,281 unique entities in `_known_entities.csv`
 - 4,277 unique technologies in `_known_technologies.csv`
 
-Phase 3 web verification (commit `e8b1d24e`, 16 May 2026) resolved 109 entity statuses and 80 prediction outcomes, eliminating all `[DEFERRED]` placeholder values from the archive before this synthesis ran.
+Phase 3 web verification (commit `6cd863a9`, 16 May 2026) resolved 109 entity statuses and 80 prediction outcomes, eliminating all `[DEFERRED]` placeholder values from the archive before this synthesis ran.
 
 Filter specs are intentionally simple text-matches against `metric_name + metric_value + notes`. They are biased toward recall (capture broad evidence) over precision (would require entity-resolved tagging). Future work could replace the text-match filters with structured entity-id or technology-id filters once the master tables are fully entity-linked.
 

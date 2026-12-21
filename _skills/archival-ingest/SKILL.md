@@ -1042,7 +1042,7 @@ python scripts/assembler.py pass-a output/
 
 #### 17.5 Ground-Truth Distribution (Reference)
 
-Pass A v2 on the 949-study, 19,694-observation corpus (commit `7f0dad1c`)
+Pass A v2 on the 949-study, 19,694-observation corpus (commit `4461ed78`)
 produced this verification_method distribution. Use as a sanity check
 when re-running Pass A on the full corpus — large deviations signal a
 regression:
@@ -1167,7 +1167,7 @@ git add -A && \
 ```
 
 Reference state: wiki commit `b0f0302` (8,716 pages) propagated archive
-commit `7f0dad1c`.
+commit `4461ed78`.
 
 ---
 
@@ -1323,7 +1323,7 @@ Watch for these slug-collision sources:
 
 #### 20.5 Reference State
 
-Treat archive commit **`7f0dad1c`** on `shorttack/aberdeen-group-archive`
+Treat archive commit **`4461ed78`** on `shorttack/aberdeen-group-archive`
 `main` as the v19 reference state:
 
 - 949 studies

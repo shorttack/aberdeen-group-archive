@@ -9,7 +9,7 @@
 
 ## Context
 
-Prescience master rebuild committed earlier today (commit `aef5cc83`: 3,761→4,082 rows on main). Remaining work: score 19,844 unscored observations across 941 studies, using Sonar Reasoning Pro via API (NOT Claude — explicit user directive to minimize cost).
+Prescience master rebuild committed earlier today (commit `9e165bc9`: 3,761→4,082 rows on main). Remaining work: score 19,844 unscored observations across 941 studies, using Sonar Reasoning Pro via API (NOT Claude — explicit user directive to minimize cost).
 
 Strategy gates established:
 - 200,000 credit ceiling + API costs
@@ -97,8 +97,8 @@ Gates G1–G6 evaluated. If pass: promote to `_master_prescience_scores.csv` via
 
 ## References
 
-- Commit `aef5cc83`: Rebuild prescience master 3,761→4,082 rows
-- Commit `b249408a`: Stage Pass C v6 driver + acceptance gates + calibration sample
+- Commit `9e165bc9`: Rebuild prescience master 3,761→4,082 rows
+- Commit `09edf280`: Stage Pass C v6 driver + acceptance gates + calibration sample
 - Commit `86398de3`: probe-2026-06-14 branch: 10-obs probe
 - Commit `9b734bf6`: probe-2026-06-14 branch: 100-obs calibration results
 - Commit `d2f6abb7`: Stage Tier A 5,000-obs stratified prescience sample

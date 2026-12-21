@@ -151,7 +151,7 @@ def main() -> int:
                 # Preserve provenance carried in the CSV (Tier A retag, parse-fail tagging,
                 # row-class markers). Fall back to CLI defaults only when row is empty.
                 # Patch applied 2026-06-15 (§11v audit F2); originally inline-fixed by Pete
-                # during Tier A promote (commit c587fee6, 2026-06-15 ~05:00 EDT).
+                # during Tier A promote (commit fd4bb5a7, 2026-06-15 ~05:00 EDT).
                 "scorer_version":   row.get("scorer_version") or args.scorer_version,
                 "source_pass":      row.get("source_pass") or args.source_pass,
                 "elapsed_sec":      row["elapsed_sec"],

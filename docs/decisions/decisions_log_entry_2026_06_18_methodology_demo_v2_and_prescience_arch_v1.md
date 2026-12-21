@@ -24,7 +24,7 @@
 
 **Rationale:** Schema-contract verified against Gotcha 9 (6-col contract `page_path, page_type, slug, title, vector, dim`). Atomic write means no risk of corrupting the live index. Row-parity check (10,439 → 10,439) means we know we replaced exactly one row.
 
-**Outcome:** `kw ask` now retrieves v2.0 at top (score 0.499). Shipped as commit `53fc748c`. **Adds Gotcha 13 candidate**: Phase 5 reads file list at start; mid-flight git pulls race.
+**Outcome:** `kw ask` now retrieves v2.0 at top (score 0.499). Shipped as commit `523038dd`. **Adds Gotcha 13 candidate**: Phase 5 reads file list at start; mid-flight git pulls race.
 
 ---
 

@@ -17,7 +17,7 @@
   - Per Pete's directive: "no limit on observations" — extracted comprehensively from all 168 pages.
 - **Validation:** All 5 CSV gate checks PASS (after in-place fix of 5 hardware-share rows where `tech_id` was initially placed in the `entity_id` column). All assembler validations PASS.
 - **PDF source:** 8.5MB, 168 pages, ABBYY FineReader OCR.
-- **Archive commit:** `a02c23f1` — 175-file tree commit via Git Data API batch pattern (create N blobs → POST `/git/trees` with base_tree + entries → POST `/git/commits` → PATCH `/git/refs/heads/main`; tree request body for 175 files = ~33KB JSON, well under limits).
+- **Archive commit:** `0b00b07c` — 175-file tree commit via Git Data API batch pattern (create N blobs → POST `/git/trees` with base_tree + entries → POST `/git/commits` → PATCH `/git/refs/heads/main`; tree request body for 175 files = ~33KB JSON, well under limits).
 - **Private repo commit:** `33a52bf3` — `aberdeen-1989/CompChem.pdf` (single-blob commit via `--input` JSON body for E2BIG safety).
 
 **§1 missing-sources registry status:** Casale 1989 CLOSED. Two remain:

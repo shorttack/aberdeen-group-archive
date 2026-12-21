@@ -76,7 +76,7 @@ Carried into the next release cycle (does not block v1.6.1):
 - `archive_masters/archive_masters_pre_passb_v2_20260612T172545Z/` — pre-merge backups.
 - `Perplexity_Only/MASTERS_NOTES.md` — **MUST READ before any masters edit.**
 - `Perplexity_Only/README.md` — directory purpose.
-- `scripts/apply_passb_transcripts_v2.py` — the apply script that produced this state (shipped earlier today as commit `0391dabf`).
+- `scripts/apply_passb_transcripts_v2.py` — the apply script that produced this state (shipped earlier today as commit `a0843112`).
 - `RELEASE_NOTES_v1.6.1.md` — this file.
 - `_decisions_log.md` — full §11u-cont Pass B narrative.
 

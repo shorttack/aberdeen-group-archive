@@ -22,7 +22,7 @@ import argparse, csv, sys, json
 from collections import Counter
 from pathlib import Path
 
-# Baseline reference: 3,829 numeric-scored rows from master at commit aef5cc83
+# Baseline reference: 3,829 numeric-scored rows from master at commit 9e165bc9
 # Distribution: -1=20.8%, 0=45.8%, 1=0.4%, 2=1.8%, 3=9.3%, 4=20.2%, 5=1.8%
 BASELINE_DIST = {
     "-1": 0.208, "0": 0.458, "1": 0.004, "2": 0.018,

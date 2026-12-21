@@ -81,8 +81,8 @@ v1.6.2 codifies **Path B** — when the math-derived prescience verdict and the 
 
 ## Provenance
 
-- Phase 1 v3 commit: `27a2f9d7`
-- Tier B promote commit: `a1661603`
+- Phase 1 v3 commit: `1f9b98c6`
+- Tier B promote commit: `5e27946d`
 - Master location audit decision: `b2c45f39`
 - Sentinel filter decision + log: `40d5bc9c`
 - Phase 3-6 monitor: `7e85eaee`

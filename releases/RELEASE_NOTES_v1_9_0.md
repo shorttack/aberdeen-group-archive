@@ -2,7 +2,7 @@
 
 **Released:** 2026-06-22
 **Predecessor:** v1.7.0 (2026-06-18) — Multi-Horizon Prescience: row_class discipline + cloud parse-fail retag
-**Archive HEAD at release:** `a02c23f1` (`shorttack/aberdeen-group-archive`)
+**Archive HEAD at release:** `0b00b07c` (`shorttack/aberdeen-group-archive`)
 **Wiki HEAD at release:** `97355369` (`shorttack/kastner-aberdeen-wiki`)
 
 This release rolls together two distinct workstreams completed since v1.7.0:
@@ -31,7 +31,7 @@ The v1.8.0 work was never independently tagged; this release consolidates it wit
 
 - `scripts/discover_unindexed_kastner_quotes_v2.py` (`4316f9d8`) — single-rule R1 headline-probe discovery, 24-column output (reject + 18 canonical + 5 provenance).
 - Dry-run surfaced 125 candidates; Pete's Numbers review yielded 121 admit / 4 reject.
-- `scripts/apply_unindexed_quotes_v3.py --commit` (`67d88731`) — admitted 121 rows to `kastner_quotes_clean.csv`, csv.QUOTE_ALL write, row-parity verified, timestamped backup written.
+- `scripts/apply_unindexed_quotes_v3.py --commit` (`d2390b54`) — admitted 121 rows to `kastner_quotes_clean.csv`, csv.QUOTE_ALL write, row-parity verified, timestamped backup written.
 - `scripts/union_article_corpus_v1.py` re-run produced the +89 Pipeline 1 / +32 Pipeline 2 split.
 
 ### F4 substrate-cap finding (the residual 437 `pdf_format_mismatch` rows)

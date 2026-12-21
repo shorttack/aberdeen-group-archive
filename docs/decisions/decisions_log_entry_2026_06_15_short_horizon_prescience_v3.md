@@ -256,7 +256,7 @@ Scope: Phase 0 design deliverables. Does NOT extend to API calls.
 
 - `Archive/decisions/5_year_prescience_proposal_v1.md` (original analysis)
 - `Archive/decisions/decisions_log_entry_2026_06_15_short_horizon_prescience_v1.md` (superseded)
-- `Archive/decisions/decisions_log_entry_2026_06_15_short_horizon_prescience_v2.md` (superseded, repo commit `cf4225f3`)
+- `Archive/decisions/decisions_log_entry_2026_06_15_short_horizon_prescience_v2.md` (superseded, repo commit `82a02c2d`)
 - `_master_observations.csv` (current 8,440 rows scored, all-time only)
 - `scripts/run_prescience_pass_c_v7.py` (current driver, all-time, network-hardened)
 - Tier B in progress: PID 2163, output `~/Desktop/Archive/pass_c_v6_tier_b_results.csv`

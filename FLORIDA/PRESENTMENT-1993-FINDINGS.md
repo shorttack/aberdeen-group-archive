@@ -153,7 +153,7 @@ The two accounts conflict: Hardy's testimony assumes a live warranty, and the ju
 | Centralization change | not in the archive | **c. October 1989** (¶36) |
 | ITRPAC after-the-fact approval of the 900 | AG 12061, Dec. 29, 1992 | Agrees; Comptroller Lewis's letter of Dec. 28, 1992 to Meggs (¶57) |
 
-The 1991 discovery of EDS's capacity-assumption error can now be placed precisely: Kalmes was "surprised" in March, and Webster's Final Report (p. 7) puts the discovery of the cause no later than June. It came after the vendor's own March–April warning to slow down and before a July 1, 1991 cutover that HRS ordered over objections.
+The 1991 discovery of EDS's capacity-assumption error can now be placed precisely: by HRS counsel's account "it certainly surprised Mr. Kalmes in March of 1991" (Reel 2573 p. 1217), and Webster's Final Report (p. 7) puts the discovery of the cause no later than June. It came after the vendor's own March–April warning to slow down and before a July 1, 1991 cutover that HRS ordered over objections.
 
 ### 2.7 Oversight: the strongest support yet for "no independent validation"
 

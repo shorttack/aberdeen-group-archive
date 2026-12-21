@@ -4,7 +4,7 @@
 **Session arc:** Move the `kastner-new-day` skill off the multi-turn LLM round-trip through the bridge and onto a single self-verifying Mac-side script (following the `kastner-eod` pattern). Mid-project, surfaced a deeper problem — the append-only Markdown `WORKLIST.md` has become an undifferentiated 787-line backlog morass — and locked a v2.2 milestone to migrate the worklist to a CSV/DuckDB row store. This entry captures both so either thread can be recovered later.
 
 **Outcome:**
-- **v1 script SHIPPED** — `scripts/new_day_v1.sh` committed to `shorttack/aberdeen-group-archive` at commit [`61e1dbc6`](https://github.com/shorttack/aberdeen-group-archive/commit/61e1dbc6a9c27ebd7146fc45caaf7a7cc008bbf0). Skill revision + save deferred pending a dry-run on the Mac (Mac was intermittently offline during this session).
+- **v1 script SHIPPED** — `scripts/new_day_v1.sh` committed to `shorttack/aberdeen-group-archive` at commit [`94496f80`](https://github.com/shorttack/aberdeen-group-archive/commit/94496f8036e1d59902d2d521d6b7705b554e4cf3). Skill revision + save deferred pending a dry-run on the Mac (Mac was intermittently offline during this session).
 - **v2.2 milestone LOCKED** — retire the append-only Markdown worklist in favor of `_master_worklist.csv` + `_master_sessions.csv` + a DuckDB view; ship `scripts/wl` (row CLI) + `scripts/render_worklist.py` (Markdown view); cut `new_day_v2.sh` and `eod_v2.sh` off the CSV.
 
 ---
@@ -187,7 +187,7 @@ Move the task inventory to a queryable row store; keep Markdown as a rendered *v
 
 | repo | path | action |
 |---|---|---|
-| `shorttack/aberdeen-group-archive` | `scripts/new_day_v1.sh` | ADD (commit `61e1dbc6`) |
+| `shorttack/aberdeen-group-archive` | `scripts/new_day_v1.sh` | ADD (commit `94496f80`) |
 | `shorttack/aberdeen-group-archive` | `Archive/decisions/decisions_log_entry_2026_07_30_new_day_local_migration_and_worklist_csv_v1.md` | ADD (this file) |
 
 ## Deferred to next session

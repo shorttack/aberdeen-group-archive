@@ -4,6 +4,8 @@ Companion to *The FLORIDA System: EDS, IBM, and the Collapse of a Landmark State
 
 *Revised December 15, 2026: the October 1991 memorandum of understanding is recovered (Exhibit B to EDS's 1992 complaint); its own terms, the October 1991 workload agreement and the RFP's § 7.32.4 text are added. Logged in `PENDING-CHANGES.md` § 5.*
 
+*Revised December 21, 2026 (sweep, row 189). The GAO/IMTEC-92-29 finding printed a paraphrase as a quotation; it now quotes the report's Executive Summary (p. 3).*
+
 ---
 
 ## Part I — Webster's August 1995 special master report
@@ -78,7 +80,7 @@ This section previously reasoned that there probably were no enforceable perform
 
 The RFP's requirements framework was not freely designed by HRS. To obtain 90% federal match, the system had to conform to the federal **FAMIS** standard and the AFDC **Automated Application Processing and Information Retrieval System (AAPIRS) Guide**, with the state's Advance Planning Document approved in advance and required to contain a requirements analysis, information flows and input/output formats, security and interface requirements, resource projections, a cost-benefit analysis of alternatives, a cost-distribution plan, and "an implementation plan with charts of development events, testing description, **proposed acceptance criteria**, and backup and fallback procedures" ([45 CFR § 205.37](https://www.law.cornell.edu/cfr/text/45/205.37); [§ 205.38](https://www.govregs.com/regulations/expand/title45_chapterII_part205_section205.50)).
 
-Note what that list contains and what it omits. It mandates *functional* completeness, compatibility, security, and documented acceptance criteria — but nothing about throughput, response time, availability, or utilization headroom. GAO identified this defect at the moment FAMIS was created, warning that the FAMIS requirements "do not contain sufficiently specific performance standards for evaluating the quality of State developed systems" and had never been pilot tested ([GAO/HRD-81-119](https://www.gao.gov/products/hrd-81-119)). GAO repeated the systemic critique a decade later in [IMTEC-92-29](https://www.gao.gov/products/imtec-92-29), finding that HHS and USDA "generally do not provide effective oversight or monitoring, resulting in costly automated system problems."
+Note what that list contains and what it omits. It mandates *functional* completeness, compatibility, security, and documented acceptance criteria — but nothing about throughput, response time, availability, or utilization headroom. GAO identified this defect at the moment FAMIS was created, warning that the FAMIS requirements "do not contain sufficiently specific performance standards for evaluating the quality of State developed systems" and had never been pilot tested ([GAO/HRD-81-119](https://www.gao.gov/products/hrd-81-119)). GAO repeated the systemic critique a decade later in [IMTEC-92-29](https://www.gao.gov/products/imtec-92-29), finding that HHS and USDA "are not effectively monitoring states' efforts to develop automated systems" (Executive Summary, p. 3), under the title *Welfare Programs: Ineffective Federal Oversight Permits Costly Automated System Problems*.
 
 ### The contract modification that removed the acceptance gates
 

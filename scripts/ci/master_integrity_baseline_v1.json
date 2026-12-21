@@ -85,7 +85,7 @@
       "severity": "INFO"
     },
     "E11": {
-      "count": 790,
+      "count": 788,
       "severity": "WARN"
     },
     "E12": {
@@ -177,7 +177,7 @@
       "severity": "INFO"
     },
     "G4": {
-      "count": 575,
+      "count": 573,
       "severity": "WARN"
     },
     "G6": {
@@ -193,7 +193,7 @@
       "severity": "INFO"
     }
   },
-  "frozen": "2026-12-20T18:09:54Z",
+  "frozen": "2026-12-21T19:30:43Z",
   "shape": {
     "_collection_stats.csv": 953,
     "_known_entities.csv": 3329,
@@ -202,13 +202,13 @@
     "_master_entities.csv": 3324,
     "_master_entity_field_conflicts.csv": 3698,
     "_master_entity_studies.csv": 4044,
-    "_master_observations.csv": 25196,
+    "_master_observations.csv": 25194,
     "_master_player_rebuttals.csv": 1,
-    "_master_prescience_scores.csv": 21854,
+    "_master_prescience_scores.csv": 21852,
     "_master_prescience_short_horizon.csv": 17030,
     "_master_quotations_prescience.csv": 334,
-    "_master_studies.csv": 1517,
-    "_master_tech_studies.csv": 5507,
+    "_master_studies.csv": 1515,
+    "_master_tech_studies.csv": 5506,
     "_master_technologies.csv": 4401,
     "_prediction_outcome_links.csv": 3347
   },

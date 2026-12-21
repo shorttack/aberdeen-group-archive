@@ -13,7 +13,7 @@ VERSION HISTORY
 ---------------
 v1 (2026-06-11): targeted 15-col schema (pre-§11t reconcile).
 v2 (2026-06-12): bumped to 17-col schema after §11t added `section` and
-                 `legacy_obs_id` columns (commit 22a89d34). Greenfield rows
+                 `legacy_obs_id` columns (commit 300fb650). Greenfield rows
                  emit empty string for both new columns. No semantic change
                  to source_page (still gets the chart label / Methodology /
                  Kastner connection). `section` stays empty because the DECtp

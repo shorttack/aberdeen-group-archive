@@ -48,7 +48,7 @@ All three steps executed, plus an unplanned but critical Phase 1 patch.
 
 The two DIFFER cases (`_master_observations.csv`, `_master_studies.csv`) represent recent repo-side edits (SH extend) that haven't been reconciled back to `archive_masters/`. Separate reconcile track logged as backlog.
 
-**Full audit:** `Archive/decisions/decisions_log_entry_2026_06_17_master_location_audit_v1.md` (commit `b2c45f39`).
+**Full audit:** `Archive/decisions/decisions_log_entry_2026_06_17_master_location_audit_v1.md` (commit `a0dd1736`).
 
 ## Decision 3: Tier B promote (D3 preauth granted)
 
@@ -72,7 +72,7 @@ python3 scripts/promote_pass_c_to_master_v1.py \
 
 **Reconcile to repo:** `cp archive_masters/_master_prescience_scores.csv aberdeen-group-archive/_master_prescience_scores.csv` — both locations now SHA `0840e327...`.
 
-**Repo commit:** `a1661603` (push bypassed PR/signature rules per admin override; normal for this archive).
+**Repo commit:** `5e27946d` (push bypassed PR/signature rules per admin override; normal for this archive).
 
 ## Decision 4: Phase 1 v3 — sentinel filter at ingest (the unplanned but critical patch)
 
@@ -90,7 +90,7 @@ python3 scripts/promote_pass_c_to_master_v1.py \
 
 **Implementation:** `01_load_csvs_v3.py`. Filter added immediately after master read, before any joins/aggregations. Reports filtered count to stdout and to `build_manifest.json` (`prescience_rows_filtered_as_sentinels`).
 
-**Repo commit:** `27a2f9d7` (sandbox → repo via gh API tree-commit pattern).
+**Repo commit:** `1f9b98c6` (sandbox → repo via gh API tree-commit pattern).
 
 **No Phase 2 patch needed** — study-level views read sentinel-clean parquets from Phase 1. Obs-level `v_observations_with_prescience` view's `IS NOT NULL` filter is now sentinel-clean because the parquet itself has no negative scores.
 

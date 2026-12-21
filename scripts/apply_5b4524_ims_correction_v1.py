@@ -2,7 +2,7 @@
 """apply_5b4524_ims_correction_v1.py — PENDING-CHANGES row 49 (Kastner, 2026-09-07), masters side.
 
 The FLORIDA System's database was IMS, not DB2 (AG Report 13287 pp. 15-16; FLORIDA README § 5).
-The 5b4524 study package was corrected on 2026-10-28 (commit 86e0135). This script applies the
+The 5b4524 study package was corrected on 2026-10-28 (commit a88d015). This script applies the
 same correction to the masters at repo root, which are the pipeline's source of truth.
 
 Touches, for study_id = unisys-florida-hrs-expert-witness-tallah-5b4524 only:

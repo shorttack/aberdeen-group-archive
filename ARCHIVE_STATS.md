@@ -4,13 +4,13 @@
      DO NOT hand-edit. Do NOT copy these numbers into prose elsewhere —
      link to this file instead. Regenerate after every masters/rebuild change. -->
 
-_Generated 2026-12-15T20:39:25Z from `db/kastner.duckdb`._
+_Generated 2026-12-21T19:17:38Z from `db/kastner.duckdb`._
 
 ## Corpus shape
 | Metric | Count |
 |---|---:|
-| Studies | 1,517 |
-| Observations | 25,196 |
+| Studies | 1,515 |
+| Observations | 25,194 |
 | Entity rows | 3,324 |
 | Technology rows | 4,401 |
 | Decades covered | 6 (1972–2026) |
@@ -18,12 +18,12 @@ _Generated 2026-12-15T20:39:25Z from `db/kastner.duckdb`._
 ## Long-horizon (holistic) prescience
 | Metric | Count |
 |---|---:|
-| Observation-level scores (`_master_prescience_scores.csv`) | 21,854 |
-| Observations carrying a long-horizon score | 21,601 |
+| Observation-level scores (`_master_prescience_scores.csv`) | 21,852 |
+| Observations carrying a long-horizon score | 21,599 |
 | Verdict enum = high | 140 |
 | Verdict enum = medium | 472 |
 | Verdict enum = low | 504 |
-| Verdict enum = not-applicable | 401 |
+| Verdict enum = not-applicable | 399 |
 | `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 913 |
 | `prescience_mean ≥ 3.5` (tight) | 89 |
 

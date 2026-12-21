@@ -546,8 +546,8 @@ def build_backup_readme(timestamp: str, repo_blobs: dict, main_sha: str) -> byte
         "  - `~/Desktop/Archive/_audit_mac_vs_repo_20260612T005318Z.csv`",
         "  - `~/Desktop/Archive/_audit_schema_overlap_20260612T005802Z.json`",
         "- Audit scripts (in repo):",
-        "  - `scripts/audit_mac_vs_repo_v1.py` (commit `71ed3165`)",
-        "  - `scripts/audit_schema_and_overlap_v1.py` (commit `187be686`)",
+        "  - `scripts/audit_mac_vs_repo_v1.py` (commit `148ae821`)",
+        "  - `scripts/audit_schema_and_overlap_v1.py` (commit `c9e92816`)",
         "",
     ]
     return ("\n".join(lines)).encode("utf-8")

@@ -14,7 +14,7 @@
 
 **Question.** The repo copy of `scripts/promote_pass_c_to_master_v1.py` was the stale 207-line pre-patch version. The Mac active copy (canonical for §11v Path A — File 1 → File 2 promotion) is 211 lines and contains the §11v F2 patch (4-line provenance comment + 2-line `scorer_version`/`source_pass` default-injection at lines 151-156). Should the sandbox just commit a guess, or get the Mac active copy verbatim?
 
-**Decision.** Pete pasted the cat output of the Mac active 211-line copy. Sandbox saved verbatim to `/home/user/workspace/promote_pass_c_to_master_v1.py`, verified byte-identity against the paste, then overwrote the repo copy via `gh api -X PUT contents/`. Commit `7935aec7`. Sandbox ↔ Mac promote script now byte-identical; future Path A promotions on Mac run against the canonical file with no surprises.
+**Decision.** Pete pasted the cat output of the Mac active 211-line copy. Sandbox saved verbatim to `/home/user/workspace/promote_pass_c_to_master_v1.py`, verified byte-identity against the paste, then overwrote the repo copy via `gh api -X PUT contents/`. Commit `6adb9947`. Sandbox ↔ Mac promote script now byte-identical; future Path A promotions on Mac run against the canonical file with no surprises.
 
 **Why this matters.** Path A (scorer-is-judge) depends on the promote script appending File 1 rows to File 2 with the correct `scorer_version=cloud_v1` and `source_pass=pass_c_cloud` tags. Pre-patch behavior left those columns empty for the runner's default invocation, which the existing File 2 rows did NOT tolerate (per `kastner-archive-pipeline` skill Pass C §"Existing File 2 rows use `scorer_version=cloud_v1`..."). The §11v patch makes the defaults explicit so Path A is replayable from a clean checkout.
 

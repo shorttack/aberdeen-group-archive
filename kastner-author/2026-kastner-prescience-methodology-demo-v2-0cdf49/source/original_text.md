@@ -515,7 +515,7 @@ The same four-type structure applies to any analyst archive. Forrester's, Gartne
 | Regeneration date (v2.0) | 2026-06-18 |
 | Build software | Perplexity Computer (Claude Sonnet 4.6) |
 | Archive commit (v1.0) | `8d00ab5` |
-| Archive commit (v2.0 regen target) | `a472cc4f` (v1.6.2 release) |
+| Archive commit (v2.0 regen target) | `57fb9456` (v1.6.2 release) |
 | Studies queried (v1.0) | 466 (high-prescience subset of 933) |
 | Studies queried (v2.0) | 865 (high-prescience subset of 1,452) |
 | Sources cited (Phase 3, v1.0) | 60+ across 15 themes |

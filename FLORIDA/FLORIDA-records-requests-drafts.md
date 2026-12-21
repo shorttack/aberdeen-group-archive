@@ -621,6 +621,10 @@ Draft body: "Please provide a copy of Report No. 10983, an AFDC Operational Perf
 
 Drafted November 22, 2026 from the ITN production. It asks for: the ACCESS Florida Technical Architecture v1.0 (its § 7.0 Key Statistics, cited in the Q&A, is the most important missing item for capacity history); the Feasibility Study v3.0 (Schedule IV-B); the Requirements Definition Document v1.3; the FLORIDA IMS and FLODS data dictionaries (A1–A4); the response-time definition and the first year of monthly performance reports (B5–B6); call-centre source data (C7); the executed Deloitte contract, the negotiation team's memo and the s. 287.057(1)(c) determination (D8–D10). Addendum 2 lists the first five as posted only on DCF's now-dead website, and the Internet Archive holds none of them.
 
+## 10. Benchmark-month records (targets only, not yet drafted; added December 21, 2026 from PENDING row 146)
+
+For the open question whether March 13, 1992 was a representative benchmark day (PENDING § 3 item 11): the March 1992 SLR exception reports (HRS MSDA; Kalmes Exh. 2 covers only March 13); the Broadbent February 1992 benchmark memo; any HRS or MAXIMUS analysis of the month. Likely holders: DCF (successor to HRS) and the Leon County Clerk file in 1992 CA 003618 beyond Reels 2573–2574.
+
 ## Sequencing
 
 **Superseded — §§ 1, 3, 4, 5, and 6 were sent July 28, 2026 and § 2 on August 20, 2026, so the sequencing question is now entirely moot.** The reasoning is retained below because it explains what to expect from each response and in what order the responses are likely to arrive: § 4 and § 3 slowest, §§ 1 and 5 fastest.

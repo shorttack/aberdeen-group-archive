@@ -83,7 +83,7 @@ employer-scoped organization for Peter S. Kastner's career corpus.
 - `README.md` — full rewrite reflecting current 822-study state, employer-
   scoped layout, prescience distribution, Aberdeen Category Creator roster,
   pandas + DuckDB quickstart, and three-layer audit overview
-  (commit `a7731ed`).
+  (commit `5893472`).
 - `_MASTER_INDEX.md` — Summary block refreshed to current totals
   (822 studies / 14,742 observations / 7,834 entity rows / 6,269 tech rows
   / 3,198 unique entities / 4,054 unique technologies / 1,087 quote rows).
@@ -94,7 +94,7 @@ employer-scoped organization for Peter S. Kastner's career corpus.
   `e6ecd41`); adds DCT collection type, `.xls`/`.xlsx` ingestion support,
   canonical retailer + PCmaker entity_id tables.
 
-### Fixed (deferred-work cleanup — April 25, 2026, commit `b9a1012`)
+### Fixed (deferred-work cleanup — April 25, 2026, commit `22e10ab`)
 - Layer-B alt-schema remediation across 10 legacy studies converted from
   pre-v18 schemas to canonical 9-column entities/technologies CSVs:
   `cacustsell98-3b53c6`, `docucorp-3c562a`,
@@ -155,7 +155,7 @@ brochure, podium keynote, 1989 Unix quote, PSK-10 collection).
 integrity audit auto-fixes drove failures from 2,194 → 30. Master CSVs
 rebuilt post-remediation.
 
-### Prescience Phase 3 (commit `85b1a56`, 2026-04-25)
+### Prescience Phase 3 (commit `935ad29`, 2026-04-25)
 All 230 deferred-review quotes resolved. Final prescience distribution:
 high=394, medium=250, low=67, not-applicable=110.
 

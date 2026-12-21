@@ -14,11 +14,11 @@ metadata:
   - `shorttack/aberdeen-group-archive` — the masters, scripts, decisions log, prepared studies. Released through v1.4.
   - `shorttack/kastner-aberdeen-wiki` — Obsidian/DuckDB wiki built from masters
 - Private repo:
-  - `shorttack/kastner-restricted-sources` — the source PDFs (separated from the public archive for copyright posture)
+  - `shorttack/kastner-restricted-sources` — the source PDFs and copyrighted captures, e.g. FLORIDA press/mirror captures in `florida/` (separated from the public archive for copyright posture)
 - Default branch: `main`
 - Pete's local clones live at:
   - `/Users/scott/Desktop/Archive/aberdeen-group-archive/` (public)
-  - `/Users/scott/Desktop/kastner-restricted-sources/` (private)
+  - `/Users/scott/Desktop/Archive_legacy_2026_May/kastner-restricted-sources/` (private; FLORIDA press and mirror captures in `florida/`, symlinked from `FLORIDA/PDFs/{press,mirrors}` in the public clone)
   - `/Users/scott/Repos/kastner-aberdeen-wiki/` (wiki — OUTSIDE iCloud sync, see rule below)
 
 ## Daily session workflow (mandatory)

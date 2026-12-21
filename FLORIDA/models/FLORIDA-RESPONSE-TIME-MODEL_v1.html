@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLORIDA Response-Time Model, v1 — One Caseworker Screen, 1988–1992</title>
+<style>
+:root{
+  --paper:#f6f3ec; --ink:#1d1f21; --muted:#5d6066; --rule:#d8d2c4; --card:#fffdf8;
+  --bid:#2f5d62; --built:#a0522d; --host:#7a2e2e; --net:#6b7f3a; --q:#b58a2e; --meas:#1d1f21; --ok:#2f6b3a; --bad:#9b2c2c;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans: -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --mono: ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#16181a; --ink:#e7e3da; --muted:#a3a29c; --rule:#34363a; --card:#1e2023;
+        --bid:#7fb3b8; --built:#d9915f; --host:#d07a7a; --net:#a9bd6e; --q:#d9b45e; --meas:#e7e3da; --ok:#7fc28c; --bad:#e07b7b;}
+}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink)}
+body{margin:0;font:16px/1.55 var(--serif)}
+main{max-width:980px;margin:0 auto;padding:40px 22px 64px}
+header{border-bottom:2px solid var(--ink);padding-bottom:16px;margin-bottom:24px}
+.kicker{font:600 12px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.15;margin:6px 0 10px;font-weight:600}
+h2{font:600 13px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;margin:36px 0 10px;color:var(--muted);border-top:1px solid var(--rule);padding-top:14px}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 12px} .lede{font-size:18px;max-width:70ch}
+.muted{color:var(--muted)} .small{font-size:13.5px}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 18px}
+.kpi{font:600 34px/1.1 var(--mono);margin:4px 0}
+.kpi small{font:500 14px var(--sans);color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font:600 12px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.r,th.r{text-align:right}
+.tag{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:3px 6px;border-radius:3px;border:1px solid currentColor}
+.tag.doc{color:var(--bid)} .tag.calc{color:var(--q)} .tag.inf{color:var(--built)} .tag.ill{color:var(--host)}
+.controls{display:grid;gap:12px 18px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));font-family:var(--sans);font-size:14px}
+.controls label{display:flex;flex-direction:column;gap:4px}
+.controls input,.controls select{font:15px var(--mono);padding:6px 8px;border:1px solid var(--rule);border-radius:4px;background:var(--paper);color:var(--ink)}
+button{font:600 13px var(--sans);padding:7px 12px;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:4px;cursor:pointer}
+button:hover{background:var(--ink);color:var(--paper)}
+.bar{display:flex;height:30px;border-radius:3px;overflow:hidden;border:1px solid var(--rule);margin:8px 0 4px}
+.bar span{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:10px 16px;font:13px var(--sans);color:var(--muted)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+svg text{font-family:var(--sans);fill:var(--muted);font-size:11.5px}
+.check{font:600 13px var(--sans)} .check.ok{color:var(--ok)} .check.bad{color:var(--bad)}
+ol.src{font-size:13.5px;padding-left:22px} ol.src li{margin-bottom:5px}
+.callout{border-left:3px solid var(--host);padding:6px 0 6px 14px;margin:14px 0}
+footer{margin-top:44px;border-top:1px solid var(--rule);padding-top:12px;font:13px var(--sans);color:var(--muted)}
+html,body{overflow-x:hidden} td.r{white-space:nowrap} .svgwrap{overflow-x:auto} .svgwrap svg{min-width:680px} td{overflow-wrap:anywhere} .card{min-width:0}
+@media (max-width:560px){ main{padding:26px 16px 48px} table{font-size:13px} td.small{font-size:12px} .controls select{max-width:100%} .kpi{font-size:28px} th,td{padding:5px 5px} }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="kicker">Kastner IT Research Archive · FLORIDA collection · model v1 · December 20, 2026</div>
+  <h1>FLORIDA response-time model: one caseworker screen, as bid, as built, and as measured</h1>
+  <p class="lede">This page puts four things in one calculation: the network hops a screen made (four as bid, two as built), EDS's 0.4 second of host processing, CRIS-E's two internal IMS transactions per screen, and the May 13, 1992 test that averaged 2.8 minutes. Every input is tied to a page in the record. The same arithmetic is in <span class="num">florida_response_time_model_v1.py</span>, and this page checks itself against that script's output.</p>
+  <p class="small muted">Labels: <span class="tag doc">document</span> a figure stated in the record · <span class="tag calc">computed</span> the archive's arithmetic · <span class="tag inf">inference</span> a reading the record does not state · <span class="tag ill">illustration</span> a standard queueing formula, not a measurement of FLORIDA.</p>
+  <p class="check" id="selfcheck">Checking against the Python output…</p>
+</header>
+
+<section aria-labelledby="h-headline">
+  <h2 id="h-headline">What the model shows</h2>
+  <div class="grid">
+    <div class="card"><div class="kicker">Bid budget, 95th percentile</div><div class="kpi"><span id="k-p95"></span> <small>s</small></div><p class="small">EDS's design target for the generic transaction, including <span class="num">0.4</span> s of host processing. <span class="tag doc">document</span></p></div>
+    <div class="card"><div class="kicker">Measured, May 13, 1992</div><div class="kpi"><span id="k-meas"></span> <small>s average</small></div><p class="small">2.8 minutes, keystroke to screen, network included. Auditor General Report 12061 ¶53. <span class="tag doc">document</span></p></div>
+    <div class="card"><div class="kicker">Host share against the bid's 0.4 s</div><div class="kpi"><span id="k-factor"></span><small>×</small></div><p class="small" id="k-factor-note"></p></div>
+  </div>
+</section>
+
+<section aria-labelledby="h-controls">
+  <h2 id="h-controls">Inputs you can change</h2>
+  <div class="card">
+    <div class="controls">
+      <label>Host processing per IMS transaction (s)<input id="in-host" type="number" step="0.05" min="0.05"></label>
+      <label>IMS transactions per screen, actual<input id="in-txn" type="number" step="1" min="1"></label>
+      <label>As-built hop line rate<select id="in-line"><option value="1200">9600 bps — 1,200 char/s (proposal rate)</option><option value="7000">56 Kbps — 7,000 char/s</option></select></label>
+      <label>Measured network round trip (s)<input id="in-net" type="number" step="0.1" min="0"></label>
+      <label>Measured end-to-end average (s)<input id="in-meas" type="number" step="1" min="1"></label>
+      <label style="justify-content:flex-end"><button id="reset" type="button">Reset to the record</button></label>
+    </div>
+    <p class="small muted" style="margin-top:10px">Defaults are the record's figures. Changing them shows how sensitive each result is; the self-check above applies only to the defaults.</p>
+  </div>
+</section>
+
+<section aria-labelledby="h-bid">
+  <h2 id="h-bid">1. As bid, 1988: four hops through the district node</h2>
+  <p>EDS's 1988 network design sent each screen from the terminal controller to a district 9370 over a 9600 bps line, from the district to Tallahassee over a 56 Kbps SUNCOM circuit, and back the same way. EDS costed serialization at 1,200 characters a second for 9600 bps and 7,000 for 56 Kbps, and sized the network for a generic transaction of 247 characters in and 781 out.</p>
+  <table id="t-bid"><thead><tr><th>Component</th><th class="r">Seconds</th><th>Basis</th></tr></thead><tbody></tbody></table>
+  <div class="bar" id="b-bid" role="img" aria-label="As-bid budget"></div>
+  <div class="legend"><span><i style="background:var(--net)"></i>serialization</span><span><i style="background:var(--bid)"></i>routing and backbone</span><span><i style="background:var(--q)"></i>queuing allowance</span><span><i style="background:var(--host)"></i>host processing</span><span><i style="background:var(--rule)"></i>unitemized to 3.6 s</span></div>
+</section>
+
+<section aria-labelledby="h-built">
+  <h2 id="h-built">2. As built, after Amendment 3: two hops to the Tallahassee host</h2>
+  <p>Amendment 3 removed the district 9370s and put the application on one central host. A screen went from the terminal controller to Tallahassee and back. EDS put the network delay at about 1.5 seconds and the 300J host at under 1 second, for 2.5 seconds on average.</p>
+  <table id="t-built"><thead><tr><th>Component</th><th class="r">Seconds</th><th>Basis</th></tr></thead><tbody></tbody></table>
+  <div class="bar" id="b-built" role="img" aria-label="As-built budget"></div>
+  <p class="small muted" id="note-asbuilt"></p>
+</section>
+
+<section aria-labelledby="h-two">
+  <h2 id="h-two">3. Two IMS transactions per screen</h2>
+  <p>The models counted one internal transaction per screen; CRIS-E generated two. That doubles the host work for every screen and leaves the network hops unchanged. On a machine the Amendment 3 model put at about 80 percent busy at peak, doubling the work offers it more than it can process.</p>
+  <div class="grid">
+    <div class="card"><div class="kicker">Host service per screen</div><div class="kpi"><span id="k-s1"></span> → <span id="k-s2"></span> <small>s</small></div><p class="small">Modeled, then actual, before any queueing. <span class="tag calc">computed</span></p></div>
+    <div class="card"><div class="kicker">Offered load on the modeled 300J</div><div class="kpi"><span id="k-offer"></span><small>%</small></div><p class="small">80 percent at peak in the model, times the transactions per screen. Above 100 percent there is no steady state: the queue grows until users stop or are stopped. <span class="tag calc">computed</span></p></div>
+  </div>
+</section>
+
+<section aria-labelledby="h-may">
+  <h2 id="h-may">4. May 13, 1992: 2.8 minutes, decomposed</h2>
+  <p>The test measured keystroke to screen, so it includes the network. Kalmes testified that the network time on the benchmark day "was running one and a half seconds" round trip, and the December 1992 capacity review put telecommunications at 1.5 to 2 seconds. Nearly all of the 2.8 minutes was therefore at the host.</p>
+  <table id="t-may"><thead><tr><th>Result</th><th class="r">Value</th><th>Basis</th></tr></thead><tbody></tbody></table>
+  <div class="callout small" id="may-callout"></div>
+</section>
+
+<section aria-labelledby="h-q">
+  <h2 id="h-q">5. Why the host time explodes: a queueing illustration</h2>
+  <p>For a single server with random arrivals (M/M/1), average response is service time divided by one minus utilization: <span class="num">R = S / (1 − ρ)</span>. With two transactions at 0.4 s, <span class="num">S</span> is 0.8 s per screen. The curve shows how little room there is near saturation. The formula is a textbook illustration, not a model of FLORIDA's IMS regions; it shows the shape of the failure, not its exact size. <span class="tag ill">illustration</span></p>
+  <div class="card svgwrap"><svg id="curve" viewBox="0 0 900 320" width="100%" role="img" aria-label="Response time against utilization"></svg>
+  <p class="small" id="q-note"></p></div>
+</section>
+
+<section aria-labelledby="h-time">
+  <h2 id="h-time">6. Every response-time figure in the record, on one scale</h2>
+  <p class="small muted">Logarithmic scale. Targets and model figures are outlined; measurements are solid.</p>
+  <div class="card svgwrap"><svg id="timeline" viewBox="0 0 900 430" width="100%" role="img" aria-label="Response times on a log scale"></svg></div>
+</section>
+
+<section aria-labelledby="h-cite">
+  <h2 id="h-cite">How the papers may cite this</h2>
+  <p>Cite as: Kastner IT Research Archive, <em>FLORIDA response-time model</em>, v1 (December 20, 2026), <span class="num">FLORIDA/models/</span>. Suggested sentences, with their status:</p>
+  <ul id="cite-list" class="small"></ul>
+</section>
+
+<section aria-labelledby="h-src">
+  <h2 id="h-src">Inputs and sources</h2>
+  <table id="t-src"><thead><tr><th>Input</th><th class="r">Value</th><th>Source</th></tr></thead><tbody></tbody></table>
+</section>
+
+<footer>FLORIDA/models/FLORIDA-RESPONSE-TIME-MODEL_v1.html · generated from florida_response_time_model_v1.py · Page images read December 20, 2026: Reel 2573 pp. 1276–1277, 1337–1338; Reel 2574 p. 1590. The archive's OCR rule applies: quotations need Kastner's image check before they are printed in a paper.</footer>
+</main>
+
+<script id="model-json" type="application/json">{"model": "florida_response_time_model_v1", "inputs": {"chars_in": {"value": 247, "source": "Generic transaction, characters in (to the CPU). EDS proposal, 'Transaction Characteristics', p. IX-F-19 exhibit, Reel 2573 p. 1277 (page image read Dec. 20, 2026)"}, "chars_out": {"value": 781, "source": "Generic transaction, characters out (to the terminal). Same exhibit, Reel 2573 p. 1277"}, "cps_9600": {"value": 1200, "source": "Character serialization at 9600 bps: 'estimated at 1200 characters per second'. EDS proposal p. IX-F-18, Reel 2573 p. 1275"}, "cps_56k": {"value": 7000, "source": "Character serialization at 56 Kbps: '7000 characters per second'. Same page, Reel 2573 p. 1275"}, "routing_s": {"value": 0.1, "source": "Distributed routing time for pass-through transactions, '.1 seconds'. EDS proposal p. IX-F-19, Reel 2573 p. 1276"}, "backbone_s": {"value": 0.1, "source": "Backbone transport, 'the maximum transport time for SUNCOM stated in the RFP of .1 second'. Reel 2573 p. 1276"}, "queue_allow_s": {"value": 0.5, "source": "'An additional .5 seconds is used for possible queuing time'. Reel 2573 p. 1276 (Kastner's reading; the OCR gives '5')"}, "host_s_per_txn": {"value": 0.4, "source": "Host processing, generic transaction, '.4'. Reel 2573 pp. 1276-1277; from SNAP/SHOT (p. 1275)"}, "design_p95_s": {"value": 3.6, "source": "Network design target: '95th percentile for this generic transaction of 3.6 seconds (including .4 seconds processing time)'. Reel 2573 p. 1276"}, "txn_per_screen_model": {"value": 1, "source": "The 1988-1990 models: one internal transaction per screen. Final Report p. 34 (Reel 2574 p. 1712); Kalmes Tr. 33 (Reel 2573 p. 1914)"}, "txn_per_screen_actual": {"value": 2, "source": "CRIS-E 'was generating two internal transactions, not one, for every screen'. Final Report pp. 7, 24 (Reel 2574 pp. 1685, 1702)"}, "a3_host_s": {"value": 1.0, "source": "Amendment 3 SNAP/SHOT run for the 300J: internal response 'less than 1 second for any kind of transaction' (upper bound used). Reel 2573 p. 1336"}, "a3_network_s": {"value": 1.5, "source": "Amendment 3: 'add approximately 1.5 seconds for network delay'; 'An average network delay ... will be 1.5 seconds'. Reel 2573 pp. 1336, 1338"}, "a3_avg_s": {"value": 2.5, "source": "Amendment 3: 'average external response time of 2.5 seconds'. Reel 2573 p. 1336"}, "a3_peak_util": {"value": 0.8, "source": "Amendment 3: the 300J model 'showed approximately 80 percent utilization at peak load' at 1993+20% volumes. Reel 2573 p. 1336"}, "net_measured_s": {"value": 1.5, "source": "Kalmes, final hearing: network time on the benchmark day 'was running one and a half seconds' ... 'That should have been both ways'. TT 1592, Reel 2574 p. 1590 (page image read Dec. 20, 2026)"}, "net_review_lo_s": {"value": 1.5, "source": "Capacity Review, Dec. 1992: 'Telecommunications times would add another 1.5 to 2 seconds per transaction'. Reel 2573 p. 918"}, "net_review_hi_s": {"value": 2.0, "source": "Same, upper end. Reel 2573 p. 918"}, "measured_may1992_s": {"value": 168.0, "source": "Manual response-time test, May 13, 1992: average 2.8 minutes (168 s), keystroke to screen. Auditor General Report No. 12061, para. 53"}, "npm_bench_avg_s": {"value": 3.17, "source": "Benchmark, March 13, 1992, 12:00-3:00 p.m.: NPM average 'Operator time' 3.17 s overall. Reel 2573 pp. 1351, 1355"}, "rfp_lo_s": {"value": 1.0, "source": "RFP s. 7.32.4 standards, 1 to 8 seconds at 95 percent (screen/page 1 s, raised to 3 s by Amendment 3). Reel 2573 pp. 276-277, 1329; AG 12061 para. 51"}, "rfp_hi_s": {"value": 8.0, "source": "Same, case assessment 8 s"}}, "note_asbuilt": "As built, a screen made two hops, terminal controller to the Tallahassee host and back (Kastner). Amendment 3 removed processing from the district nodes 'without removing the connectivity of the district equipment' and added a 56 Kbps circuit to each district node (Reel 2573 pp. 1336-1337). The as-built hop is costed at the proposal's 9600 bps rate (inference); at 56 Kbps the network falls to about 0.75 s, below every measured figure.", "results": {"bid_hops": [["terminal controller to district node, 9600 bps", 0.206], ["district node to Tallahassee, 56 Kbps SUNCOM", 0.035], ["Tallahassee to district node, 56 Kbps SUNCOM", 0.112], ["district node to terminal controller, 9600 bps", 0.651]], "bid_serialization_s": 1.0035238095238095, "bid_network_itemized_s": 1.7035238095238097, "bid_total_itemized_s": 2.10352380952381, "bid_unitemized_margin_s": 1.4964761904761903, "asbuilt_cps": 1200, "asbuilt_hops": [["terminal controller to Tallahassee host", 0.206], ["Tallahassee host to terminal controller", 0.651]], "asbuilt_serialization_s": 0.8566666666666667, "asbuilt_network_itemized_s": 1.4566666666666666, "asbuilt_total_model_1txn_s": 1.8566666666666665, "asbuilt_total_model_2txn_s": 2.256666666666667, "host_service_per_screen_modeled_s": 0.4, "host_service_per_screen_actual_s": 0.8, "offered_util_on_modeled_300J": 1.6, "may1992_host_share_s": 166.5, "may1992_host_share_range_s": [166.0, 166.5], "factor_vs_bid_0p4": 416.25, "factor_vs_two_txn": 208.125, "factor_vs_a3_host": 166.5, "orders_of_magnitude_vs_bid": 2.6193542465143764, "factor_total_vs_bid_p95": 46.666666666666664, "factor_total_vs_a3_avg": 67.2, "factor_total_vs_rfp_hi": 21.0, "mm1_rho_implied": 0.9951951951951952, "mm1_curve": [[0.5, 1.6], [0.6, 2.0], [0.7, 2.67], [0.8, 4.0], [0.9, 8.0], [0.95, 16.0], [0.98, 40.0], [0.99, 80.0], [0.995, 160.0]], "asbuilt_network_at_56k_s": 0.7468571428571429}}</script>
+<script>
+(function(){
+const M = JSON.parse(document.getElementById('model-json').textContent);
+const SRC = M.inputs, EXP = M.results;
+const D = {}; for (const k in SRC) D[k] = SRC[k].value;
+const $ = id => document.getElementById(id);
+const f = (x,d=2) => Number(x).toFixed(d);
+
+function compute(v, cpsAB){
+  const r = {};
+  const hb = [
+    ['terminal controller to district node, 9600 bps', v.chars_in/v.cps_9600],
+    ['district node to Tallahassee, 56 Kbps SUNCOM', v.chars_in/v.cps_56k],
+    ['Tallahassee to district node, 56 Kbps SUNCOM', v.chars_out/v.cps_56k],
+    ['district node to terminal controller, 9600 bps', v.chars_out/v.cps_9600]];
+  r.bid_hops = hb;
+  r.bid_serialization_s = hb.reduce((a,h)=>a+h[1],0);
+  r.bid_network_itemized_s = r.bid_serialization_s + v.routing_s + v.backbone_s + v.queue_allow_s;
+  r.bid_total_itemized_s = r.bid_network_itemized_s + v.host_s_per_txn*v.txn_per_screen_model;
+  r.bid_unitemized_margin_s = v.design_p95_s - r.bid_total_itemized_s;
+  const ab = [['terminal controller to Tallahassee host', v.chars_in/cpsAB], ['Tallahassee host to terminal controller', v.chars_out/cpsAB]];
+  r.asbuilt_cps = cpsAB; r.asbuilt_hops = ab;
+  r.asbuilt_serialization_s = ab.reduce((a,h)=>a+h[1],0);
+  r.asbuilt_network_itemized_s = r.asbuilt_serialization_s + v.backbone_s + v.queue_allow_s;
+  r.asbuilt_total_model_1txn_s = r.asbuilt_network_itemized_s + v.host_s_per_txn*v.txn_per_screen_model;
+  r.asbuilt_total_model_2txn_s = r.asbuilt_network_itemized_s + v.host_s_per_txn*v.txn_per_screen_actual;
+  r.host_service_per_screen_modeled_s = v.host_s_per_txn*v.txn_per_screen_model;
+  r.host_service_per_screen_actual_s = v.host_s_per_txn*v.txn_per_screen_actual;
+  r.offered_util_on_modeled_300J = v.a3_peak_util*v.txn_per_screen_actual/v.txn_per_screen_model;
+  r.may1992_host_share_s = v.measured_may1992_s - v.net_measured_s;
+  r.may1992_host_share_range_s = [v.measured_may1992_s - v.net_review_hi_s, v.measured_may1992_s - v.net_review_lo_s];
+  r.factor_vs_bid_0p4 = r.may1992_host_share_s / v.host_s_per_txn;
+  r.factor_vs_two_txn = r.may1992_host_share_s / r.host_service_per_screen_actual_s;
+  r.factor_vs_a3_host = r.may1992_host_share_s / v.a3_host_s;
+  r.orders_of_magnitude_vs_bid = Math.log10(r.factor_vs_bid_0p4);
+  r.factor_total_vs_bid_p95 = v.measured_may1992_s / v.design_p95_s;
+  r.factor_total_vs_a3_avg = v.measured_may1992_s / v.a3_avg_s;
+  r.factor_total_vs_rfp_hi = v.measured_may1992_s / v.rfp_hi_s;
+  const S = r.host_service_per_screen_actual_s;
+  r.mm1_rho_implied = 1 - S / r.may1992_host_share_s;
+  r.mm1_curve = [0.5,0.6,0.7,0.8,0.9,0.95,0.98,0.99,0.995].map(rho=>[rho, S/(1-rho)]);
+  r.asbuilt_network_at_56k_s = (v.chars_in+v.chars_out)/v.cps_56k + v.backbone_s + v.queue_allow_s;
+  return r;
+}
+
+// self-check against the Python output at the record's defaults
+(function(){
+  const r = compute(D, D.cps_9600); const keys = Object.keys(EXP).filter(k=>typeof EXP[k]==='number');
+  const bad = keys.filter(k => Math.abs(r[k]-EXP[k]) > 1e-9);
+  const el = $('selfcheck');
+  if (!bad.length){ el.textContent = '✓ Self-check passed: all '+keys.length+' scalar results match florida_response_time_model_v1.py at the record\u2019s defaults.'; el.className='check ok'; }
+  else { el.textContent = '✗ Self-check failed for: '+bad.join(', '); el.className='check bad'; }
+})();
+
+function rows(tb, list){ tb.innerHTML = list.map(([a,b,c])=>`<tr><td>${a}</td><td class="r num">${b}</td><td class="small">${c}</td></tr>`).join(''); }
+function bar(el, parts, total){ el.innerHTML = parts.map(([w,c,t])=>`<span title="${t}: ${f(w)} s" style="width:${100*w/total}%;background:${c}"></span>`).join(''); }
+
+function render(){
+  const v = Object.assign({}, D, {
+    host_s_per_txn: +$('in-host').value, txn_per_screen_actual: +$('in-txn').value,
+    net_measured_s: +$('in-net').value, measured_may1992_s: +$('in-meas').value });
+  const cpsAB = +$('in-line').value;
+  const r = compute(v, cpsAB);
+  $('k-p95').textContent = f(v.design_p95_s,1);
+  $('k-meas').textContent = f(v.measured_may1992_s,0);
+  $('k-factor').textContent = Math.round(r.factor_vs_bid_0p4);
+  $('k-factor-note').innerHTML = `The host share of the measured time, ${f(r.may1992_host_share_s,1)} s, is about ${Math.round(r.factor_vs_bid_0p4)} times the bid's ${f(v.host_s_per_txn,2)} s: ${f(r.orders_of_magnitude_vs_bid,2)} orders of magnitude. <span class="tag calc">computed</span>`;
+
+  const B = 'Reel 2573 p. ';
+  rows($('t-bid').tBodies[0], [
+    ...r.bid_hops.map(h=>[`Hop: ${h[0]}`, f(h[1],3), `${h[0].includes('9600')?'1,200':'7,000'} char/s; ${h[0].includes('to Tallahassee')||h[0].includes('to district node, 9600')?'247 chars in':'781 chars out'}. ${B}1275, 1277 <span class="tag calc">computed</span>`]),
+    ['Distributed routing, pass-through', f(v.routing_s,3), `${B}1276 <span class="tag doc">document</span>`],
+    ['Backbone transport (SUNCOM maximum)', f(v.backbone_s,3), `${B}1276 <span class="tag doc">document</span>`],
+    ['Queuing allowance', f(v.queue_allow_s,3), `${B}1276 <span class="tag doc">document</span>`],
+    ['Host processing, one transaction', f(v.host_s_per_txn*v.txn_per_screen_model,3), `${B}1276–1277, from SNAP/SHOT <span class="tag doc">document</span>`],
+    ['<strong>Itemized total</strong>', `<strong>${f(r.bid_total_itemized_s,3)}</strong>`, '<span class="tag calc">computed</span>'],
+    ['Unitemized, to the 3.6 s 95th-percentile target', f(r.bid_unitemized_margin_s,3), `Line queuing and percentile spread left to TOPAS (inference). ${B}1276 <span class="tag inf">inference</span>`]]);
+  bar($('b-bid'), [[r.bid_serialization_s,'var(--net)','serialization'],[v.routing_s+v.backbone_s,'var(--bid)','routing and backbone'],[v.queue_allow_s,'var(--q)','queuing allowance'],[v.host_s_per_txn,'var(--host)','host'],[Math.max(0,r.bid_unitemized_margin_s),'var(--rule)','unitemized']], v.design_p95_s);
+
+  rows($('t-built').tBodies[0], [
+    ...r.asbuilt_hops.map(h=>[`Hop: ${h[0]}`, f(h[1],3), `${cpsAB.toLocaleString()} char/s; ${h[0].startsWith('terminal')?'247 chars in':'781 chars out'} <span class="tag inf">inference</span>`]),
+    ['Backbone transport', f(v.backbone_s,3), `${B}1276 <span class="tag doc">document</span>`],
+    ['Queuing allowance', f(v.queue_allow_s,3), `${B}1276 <span class="tag doc">document</span>`],
+    ['<strong>Network, itemized</strong>', `<strong>${f(r.asbuilt_network_itemized_s,3)}</strong>`, `EDS said about 1.5 (${B}1336, 1338); Kalmes measured 1.5 on the benchmark day (Reel 2574 p. 1590); Dec. 1992 review 1.5–2 (${B}918) <span class="tag calc">computed</span>`],
+    ['Screen as modeled, one transaction', f(r.asbuilt_total_model_1txn_s,3), '<span class="tag calc">computed</span>'],
+    ['Screen with two transactions, before queueing', f(r.asbuilt_total_model_2txn_s,3), `Amendment 3 claimed 2.5 s on average (${B}1336) <span class="tag calc">computed</span>`]]);
+  bar($('b-built'), [[r.asbuilt_serialization_s,'var(--net)','serialization'],[v.backbone_s,'var(--bid)','backbone'],[v.queue_allow_s,'var(--q)','queuing allowance'],[r.host_service_per_screen_actual_s,'var(--host)','host, two transactions']], Math.max(v.design_p95_s, r.asbuilt_total_model_2txn_s));
+  $('note-asbuilt').textContent = M.note_asbuilt + ` At the selected rate the as-built network is ${f(r.asbuilt_network_itemized_s,2)} s; at 56 Kbps it would be ${f(r.asbuilt_network_at_56k_s,2)} s.`;
+
+  $('k-s1').textContent = f(r.host_service_per_screen_modeled_s,1);
+  $('k-s2').textContent = f(r.host_service_per_screen_actual_s,1);
+  $('k-offer').textContent = Math.round(r.offered_util_on_modeled_300J*100);
+
+  rows($('t-may').tBodies[0], [
+    ['Measured end to end, average', f(v.measured_may1992_s,0)+' s', 'AG 12061 ¶53 <span class="tag doc">document</span>'],
+    ['Less measured network round trip', f(v.net_measured_s,1)+' s', 'Kalmes, TT 1592, Reel 2574 p. 1590 <span class="tag doc">document</span>'],
+    ['Host share', f(r.may1992_host_share_s,1)+' s', `Range ${f(r.may1992_host_share_range_s[0],1)}–${f(r.may1992_host_share_range_s[1],1)} s on the Dec. 1992 review's 1.5–2 s <span class="tag calc">computed</span>`],
+    ["Host share ÷ the bid's 0.4 s", Math.round(r.factor_vs_bid_0p4)+'×', `${f(r.orders_of_magnitude_vs_bid,2)} orders of magnitude <span class="tag calc">computed</span>`],
+    ['Host share ÷ two transactions at 0.4 s', Math.round(r.factor_vs_two_txn)+'×', 'What remains after the two-to-one <span class="tag calc">computed</span>'],
+    ["Host share ÷ Amendment 3's <1 s", Math.round(r.factor_vs_a3_host)+'×', '<span class="tag calc">computed</span>'],
+    ['End to end ÷ the 3.6 s design target', Math.round(r.factor_total_vs_bid_p95)+'×', '<span class="tag calc">computed</span>'],
+    ["End to end ÷ the RFP's loosest standard, 8 s", Math.round(r.factor_total_vs_rfp_hi)+'×', '<span class="tag calc">computed</span>']]);
+  $('may-callout').innerHTML = `Two transactions per screen explain a factor of ${v.txn_per_screen_actual}. The remaining factor of about ${Math.round(r.factor_vs_two_txn)} is queueing at a host offered more work than it could process. On the M/M/1 illustration, a host share of ${f(r.may1992_host_share_s,1)} s with ${f(r.host_service_per_screen_actual_s,1)} s of service implies utilization of ${f(r.mm1_rho_implied*100,2)} percent: a machine at saturation. <span class="tag ill">illustration</span>`;
+
+  drawCurve(r, v); drawTimeline(v);
+  cites(r, v);
+}
+
+function drawCurve(r, v){
+  const svg = $('curve'), W=900,H=320,L=60,R=20,T=16,Bm=40;
+  const S = r.host_service_per_screen_actual_s, rmax = 0.997;
+  const yMax = 200, x = rho => L + (W-L-R)*(rho-0.5)/(1-0.5), y = s => T + (H-T-Bm)*(1 - Math.min(s,yMax)/yMax);
+  let d=''; for(let i=0;i<=200;i++){ const rho=0.5+(rmax-0.5)*i/200; const s=S/(1-rho); d+=(i?'L':'M')+x(rho).toFixed(1)+','+y(s).toFixed(1); }
+  let g = '';
+  [0,50,100,150,200].forEach(s=>{ g+=`<line x1="${L}" x2="${W-R}" y1="${y(s)}" y2="${y(s)}" stroke="var(--rule)"/><text x="${L-8}" y="${y(s)+4}" text-anchor="end">${s} s</text>`; });
+  [0.5,0.6,0.7,0.8,0.9,1.0].forEach(p=>{ g+=`<text x="${x(p)}" y="${H-Bm+18}" text-anchor="middle">${Math.round(p*100)}%</text>`; });
+  g+=`<text x="${(L+W-R)/2}" y="${H-4}" text-anchor="middle">host utilization ρ</text>`;
+  const hy = y(r.may1992_host_share_s), hx = x(Math.min(r.mm1_rho_implied, rmax));
+  g+=`<line x1="${L}" x2="${W-R}" y1="${hy}" y2="${hy}" stroke="var(--host)" stroke-dasharray="5 4"/><text x="${L+6}" y="${hy-6}" style="fill:var(--host)">May 13, 1992 host share, ${f(r.may1992_host_share_s,1)} s</text>`;
+  g+=`<path d="${d}" fill="none" stroke="var(--ink)" stroke-width="2"/>`;
+  g+=`<circle cx="${hx}" cy="${hy}" r="5" fill="var(--host)"/>`;
+  const y80 = y(S/(1-0.8)); g+=`<circle cx="${x(0.8)}" cy="${y80}" r="4" fill="var(--bid)"/><text x="${x(0.8)+8}" y="${y80-8}" style="fill:var(--bid)">80%: ${f(S/0.2,1)} s</text>`;
+  svg.innerHTML = g;
+  $('q-note').innerHTML = `At 80 percent the illustration gives ${f(S/0.2,1)} s at the host; at 99 percent, ${f(S/0.01,0)} s. The measured host share sits at ρ ≈ ${f(r.mm1_rho_implied*100,2)} percent. <span class="tag ill">illustration</span>`;
+}
+
+function drawTimeline(v){
+  const pts = [
+    ['RFP § 7.32.4 standards, 95%', v.rfp_lo_s, v.rfp_hi_s, 'target', '1988'],
+    ['EDS bid: 95th-percentile design target', v.design_p95_s, null, 'target', 'Sept. 1988'],
+    ["EDS bid: host processing", v.host_s_per_txn, null, 'target', 'Sept. 1988'],
+    ['Amendment 3: average response (300J model)', v.a3_avg_s, null, 'target', '1990'],
+    ['Benchmark, NPM average operator time', v.npm_bench_avg_s, null, 'meas', 'Mar. 13, 1992'],
+    ['Network round trip, benchmark day (Kalmes)', v.net_measured_s, null, 'meas', 'Mar. 1992'],
+    ['Manual test, average', v.measured_may1992_s, null, 'meas', 'May 13, 1992'],
+    ['Average response (press)', 8, null, 'meas', 'Jan. 1994'],
+    ['Average response, after night and Saturday shifts (press)', 4, null, 'meas', 'June 1994'],
+    ['Average response (press)', 3, null, 'meas', 'Dec. 1994']];
+  const svg=$('timeline'), W=900, L=330, R=30, T=10, rowH=38;
+  const lo=Math.log10(0.2), hi=Math.log10(300), x=s=>L+(W-L-R)*(Math.log10(s)-lo)/(hi-lo);
+  let g='';
+  [0.2,0.5,1,2,5,10,20,50,100,200].forEach(s=>{ g+=`<line x1="${x(s)}" x2="${x(s)}" y1="${T}" y2="${T+rowH*pts.length}" stroke="var(--rule)"/><text x="${x(s)}" y="${T+rowH*pts.length+16}" text-anchor="middle">${s}</text>`; });
+  g+=`<text x="${(L+W-R)/2}" y="${T+rowH*pts.length+34}" text-anchor="middle">seconds (log scale)</text>`;
+  pts.forEach((p,i)=>{
+    const yy=T+rowH*i+rowH/2, col=p[3]==='meas'?'var(--meas)':'var(--bid)';
+    g+=`<text x="8" y="${yy-2}" style="fill:var(--ink)">${p[0]}</text><text x="8" y="${yy+12}">${p[4]}</text>`;
+    if(p[2]) g+=`<rect x="${x(p[1])}" y="${yy-6}" width="${x(p[2])-x(p[1])}" height="12" fill="none" stroke="${col}" stroke-width="2"/><text x="${x(p[2])+6}" y="${yy+4}">${p[1]}–${p[2]} s</text>`;
+    else g+=`<circle cx="${x(p[1])}" cy="${yy}" r="6" fill="${p[3]==='meas'?col:'none'}" stroke="${col}" stroke-width="2"/><text x="${x(p[1])+10}" y="${yy+4}">${p[1]<10?f(p[1],2).replace(/0$/,''):f(p[1],0)} s</text>`;
+  });
+  svg.innerHTML=g;
+}
+
+function cites(r, v){
+  const L = [
+    [`As bid, a generic transaction of 247 characters in and 781 out spent about ${f(r.bid_serialization_s,1)} s in serialization over four hops, and EDS's itemized budget comes to ${f(r.bid_total_itemized_s,1)} s against its 3.6 s design target.`, 'calc'],
+    [`As built, with two hops to the Tallahassee host, the same screen's network time computes to about ${f(r.asbuilt_network_itemized_s,1)} s, matching the 1.5 s EDS projected and Kalmes reported for the benchmark day.`, 'calc'],
+    [`Two internal transactions per screen doubled the host work per screen, from ${f(r.host_service_per_screen_modeled_s,1)} to ${f(r.host_service_per_screen_actual_s,1)} s, and on the 300J the Amendment 3 model put at 80 percent busy at peak it offered ${Math.round(r.offered_util_on_modeled_300J*100)} percent.`, 'calc'],
+    [`Of the 2.8 minutes measured on May 13, 1992, about ${f(r.may1992_host_share_s,0)} s was at the host: about ${Math.round(r.factor_vs_bid_0p4)} times the bid's 0.4 s of processing, between two and three orders of magnitude.`, 'calc'],
+    [`The remainder beyond the two-to-one is queueing at a host offered more work than it could process (an M/M/1 illustration puts it at ${f(r.mm1_rho_implied*100,1)} percent utilization).`, 'ill']];
+  $('cite-list').innerHTML = L.map(([t,k])=>`<li style="margin-bottom:6px">${t} <span class="tag ${k}">${k==='calc'?'computed':'illustration'}</span></li>`).join('');
+}
+
+function fillSources(){
+  $('t-src').tBodies[0].innerHTML = Object.entries(SRC).map(([k,o])=>`<tr><td class="num small">${k}</td><td class="r num">${o.value}</td><td class="small">${o.source}</td></tr>`).join('');
+}
+function reset(){ $('in-host').value=D.host_s_per_txn; $('in-txn').value=D.txn_per_screen_actual; $('in-line').value=String(D.cps_9600); $('in-net').value=D.net_measured_s; $('in-meas').value=D.measured_may1992_s; render(); }
+['in-host','in-txn','in-line','in-net','in-meas'].forEach(id=>$(id).addEventListener('input',render));
+$('reset').addEventListener('click',reset);
+fillSources(); reset();
+})();
+</script>
+</body>
+</html>

@@ -13,7 +13,7 @@ this file is for agents.
 | Agent backups, audits, scratch (git-ignored) | `~/Desktop/Archive/Perplexity_Only/` — never `/tmp` |
 | Live wiki + DuckDB (`kw ask` target) | `~/Repos/kastner-aberdeen-wiki/` and `.../db/kastner.duckdb` |
 | Read-only MCP bridge | `~/Repos/mac_mcp_bridge/` (connector "Perplexity bridge v2") |
-| Private source PDFs | `~/Desktop/kastner-restricted-sources/` — never copy into this repo |
+| Private source PDFs and copyrighted captures (`shorttack/kastner-restricted-sources`, private) | `~/Desktop/Archive_legacy_2026_May/kastner-restricted-sources/` — never copy into this repo. FLORIDA press and mirror captures are in its `florida/`; `FLORIDA/PDFs/press` and `FLORIDA/PDFs/mirrors` here are git-ignored symlinks to them |
 
 `Pete_Only/` never goes to GitHub. This repo is public: no credentials, tokens or personal data in
 any committed file, commit message or log.

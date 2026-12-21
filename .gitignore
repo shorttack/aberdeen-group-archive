@@ -67,3 +67,8 @@ _checkpoint.json
 FLORIDA/PDFs/auditor-general/originals/
 FLORIDA/sources/auditor-general/
 FLORIDA/PDFs/courts/Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf
+
+# FLORIDA press retention captures (full articles; copyright) — manifest is public in FLORIDA/sources/press/
+FLORIDA/PDFs/press
+# FLORIDA mirror captures (non-press sources) — manifest is public in FLORIDA/sources/mirrors/
+FLORIDA/PDFs/mirrors

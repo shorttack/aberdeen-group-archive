@@ -1,0 +1,188 @@
+{
+  "model": "florida_response_time_model_v1",
+  "inputs": {
+    "chars_in": {
+      "value": 247,
+      "source": "Generic transaction, characters in (to the CPU). EDS proposal, 'Transaction Characteristics', p. IX-F-19 exhibit, Reel 2573 p. 1277 (page image read Dec. 20, 2026)"
+    },
+    "chars_out": {
+      "value": 781,
+      "source": "Generic transaction, characters out (to the terminal). Same exhibit, Reel 2573 p. 1277"
+    },
+    "cps_9600": {
+      "value": 1200,
+      "source": "Character serialization at 9600 bps: 'estimated at 1200 characters per second'. EDS proposal p. IX-F-18, Reel 2573 p. 1275"
+    },
+    "cps_56k": {
+      "value": 7000,
+      "source": "Character serialization at 56 Kbps: '7000 characters per second'. Same page, Reel 2573 p. 1275"
+    },
+    "routing_s": {
+      "value": 0.1,
+      "source": "Distributed routing time for pass-through transactions, '.1 seconds'. EDS proposal p. IX-F-19, Reel 2573 p. 1276"
+    },
+    "backbone_s": {
+      "value": 0.1,
+      "source": "Backbone transport, 'the maximum transport time for SUNCOM stated in the RFP of .1 second'. Reel 2573 p. 1276"
+    },
+    "queue_allow_s": {
+      "value": 0.5,
+      "source": "'An additional .5 seconds is used for possible queuing time'. Reel 2573 p. 1276 (Kastner's reading; the OCR gives '5')"
+    },
+    "host_s_per_txn": {
+      "value": 0.4,
+      "source": "Host processing, generic transaction, '.4'. Reel 2573 pp. 1276-1277; from SNAP/SHOT (p. 1275)"
+    },
+    "design_p95_s": {
+      "value": 3.6,
+      "source": "Network design target: '95th percentile for this generic transaction of 3.6 seconds (including .4 seconds processing time)'. Reel 2573 p. 1276"
+    },
+    "txn_per_screen_model": {
+      "value": 1,
+      "source": "The 1988-1990 models: one internal transaction per screen. Final Report p. 34 (Reel 2574 p. 1712); Kalmes Tr. 33 (Reel 2573 p. 1914)"
+    },
+    "txn_per_screen_actual": {
+      "value": 2,
+      "source": "CRIS-E 'was generating two internal transactions, not one, for every screen'. Final Report pp. 7, 24 (Reel 2574 pp. 1685, 1702)"
+    },
+    "a3_host_s": {
+      "value": 1.0,
+      "source": "Amendment 3 SNAP/SHOT run for the 300J: internal response 'less than 1 second for any kind of transaction' (upper bound used). Reel 2573 p. 1336"
+    },
+    "a3_network_s": {
+      "value": 1.5,
+      "source": "Amendment 3: 'add approximately 1.5 seconds for network delay'; 'An average network delay ... will be 1.5 seconds'. Reel 2573 pp. 1336, 1338"
+    },
+    "a3_avg_s": {
+      "value": 2.5,
+      "source": "Amendment 3: 'average external response time of 2.5 seconds'. Reel 2573 p. 1336"
+    },
+    "a3_peak_util": {
+      "value": 0.8,
+      "source": "Amendment 3: the 300J model 'showed approximately 80 percent utilization at peak load' at 1993+20% volumes. Reel 2573 p. 1336"
+    },
+    "net_measured_s": {
+      "value": 1.5,
+      "source": "Kalmes, final hearing: network time on the benchmark day 'was running one and a half seconds' ... 'That should have been both ways'. TT 1592, Reel 2574 p. 1590 (page image read Dec. 20, 2026)"
+    },
+    "net_review_lo_s": {
+      "value": 1.5,
+      "source": "Capacity Review, Dec. 1992: 'Telecommunications times would add another 1.5 to 2 seconds per transaction'. Reel 2573 p. 918"
+    },
+    "net_review_hi_s": {
+      "value": 2.0,
+      "source": "Same, upper end. Reel 2573 p. 918"
+    },
+    "measured_may1992_s": {
+      "value": 168.0,
+      "source": "Manual response-time test, May 13, 1992: average 2.8 minutes (168 s), keystroke to screen. Auditor General Report No. 12061, para. 53"
+    },
+    "npm_bench_avg_s": {
+      "value": 3.17,
+      "source": "Benchmark, March 13, 1992, 12:00-3:00 p.m.: NPM average 'Operator time' 3.17 s overall. Reel 2573 pp. 1351, 1355"
+    },
+    "rfp_lo_s": {
+      "value": 1.0,
+      "source": "RFP s. 7.32.4 standards, 1 to 8 seconds at 95 percent (screen/page 1 s, raised to 3 s by Amendment 3). Reel 2573 pp. 276-277, 1329; AG 12061 para. 51"
+    },
+    "rfp_hi_s": {
+      "value": 8.0,
+      "source": "Same, case assessment 8 s"
+    }
+  },
+  "note_asbuilt": "As built, a screen made two hops, terminal controller to the Tallahassee host and back (Kastner). Amendment 3 removed processing from the district nodes 'without removing the connectivity of the district equipment' and added a 56 Kbps circuit to each district node (Reel 2573 pp. 1336-1337). The as-built hop is costed at the proposal's 9600 bps rate (inference); at 56 Kbps the network falls to about 0.75 s, below every measured figure.",
+  "results": {
+    "bid_hops": [
+      [
+        "terminal controller to district node, 9600 bps",
+        0.206
+      ],
+      [
+        "district node to Tallahassee, 56 Kbps SUNCOM",
+        0.035
+      ],
+      [
+        "Tallahassee to district node, 56 Kbps SUNCOM",
+        0.112
+      ],
+      [
+        "district node to terminal controller, 9600 bps",
+        0.651
+      ]
+    ],
+    "bid_serialization_s": 1.0035238095238095,
+    "bid_network_itemized_s": 1.7035238095238097,
+    "bid_total_itemized_s": 2.10352380952381,
+    "bid_unitemized_margin_s": 1.4964761904761903,
+    "asbuilt_cps": 1200,
+    "asbuilt_hops": [
+      [
+        "terminal controller to Tallahassee host",
+        0.206
+      ],
+      [
+        "Tallahassee host to terminal controller",
+        0.651
+      ]
+    ],
+    "asbuilt_serialization_s": 0.8566666666666667,
+    "asbuilt_network_itemized_s": 1.4566666666666666,
+    "asbuilt_total_model_1txn_s": 1.8566666666666665,
+    "asbuilt_total_model_2txn_s": 2.256666666666667,
+    "host_service_per_screen_modeled_s": 0.4,
+    "host_service_per_screen_actual_s": 0.8,
+    "offered_util_on_modeled_300J": 1.6,
+    "may1992_host_share_s": 166.5,
+    "may1992_host_share_range_s": [
+      166.0,
+      166.5
+    ],
+    "factor_vs_bid_0p4": 416.25,
+    "factor_vs_two_txn": 208.125,
+    "factor_vs_a3_host": 166.5,
+    "orders_of_magnitude_vs_bid": 2.6193542465143764,
+    "factor_total_vs_bid_p95": 46.666666666666664,
+    "factor_total_vs_a3_avg": 67.2,
+    "factor_total_vs_rfp_hi": 21.0,
+    "mm1_rho_implied": 0.9951951951951952,
+    "mm1_curve": [
+      [
+        0.5,
+        1.6
+      ],
+      [
+        0.6,
+        2.0
+      ],
+      [
+        0.7,
+        2.67
+      ],
+      [
+        0.8,
+        4.0
+      ],
+      [
+        0.9,
+        8.0
+      ],
+      [
+        0.95,
+        16.0
+      ],
+      [
+        0.98,
+        40.0
+      ],
+      [
+        0.99,
+        80.0
+      ],
+      [
+        0.995,
+        160.0
+      ]
+    ],
+    "asbuilt_network_at_56k_s": 0.7468571428571429
+  }
+}

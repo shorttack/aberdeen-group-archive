@@ -14,7 +14,7 @@
 
 ---
 
-**Last updated:** 2026-12-20 PM (Engineering tasks 1-5: master CSV integrity audit v3 + CI baseline gate, commit-ref checker after the 2026-12-17 rewrite, worklist-CSV migration drafts + wl/render tools, AGENTS.md for Perplexity for Engineering, Mac bridge 0.1.0. Prior stamp: 2026-07-25 PM; FLORIDA work since July is tracked in FLORIDA/PENDING-CHANGES.md.)
+**Last updated:** 2026-12-21 AM (FLORIDA source retention: press + non-press captures moved to kastner-restricted-sources `florida/`, registers in FLORIDA/sources/; response-time model v1; PENDING-CHANGES rows 188-189 + sweep-sheet page cites; AGENTS.md + kastner-github restricted-path fix. Prior stamp: 2026-12-20 PM.)
 **Current ship state:** **v2.1 RELEASED (2026-07-18) — both repos pushed + tagged `v2.1`.** "Complete Long-Horizon Prescience Scoring". Full Pass C backlog scored; verdicts recomputed Rule A; counts now generated to `ARCHIVE_STATS.md` (single source of truth) and refreshed by the orchestrator every rebuild. **Live archive shape is no longer quoted here — see `ARCHIVE_STATS.md`** (as of 2026-07-25: 1517 studies / 25196 obs / 3324 entities / 4401 techs / 6 decades; LH scores 21,828; enum high 140 / med 470 / low 506 / n-a 401; `prescience_max≥4` view 913; mean≥3.5 tight 89; SH 17,030 scores / 798 verdicts; embed 10,944 pages). Prior released tag: `v2.0` (2026-06-30). bge-m3 (1024-dim) index. NOTE (new-day deviation): this ship-state line and the Last-updated line are the only header lines edited during new-day setup; all backlog sections below are byte-frozen per the kastner-new-day skill. **Security:** git `user.name` was set to a personal password (value REDACTED — never write it here; Perplexity_Only + WORKLIST are public); leak found 2026-06-01 PM, rotated to `shorttack`; the leaked value persists in historical commit Author metadata until a future history rewrite.
 
 This is the **daily living doc**. Every session begins by reading this and proposing the next action. Items are appended as they emerge during sessions. At release time (v1.6, v1.7, ...) a versioned snapshot is saved (e.g., `future_work_v1.6.md`) and items shipped in that release are removed from here.
@@ -794,3 +794,20 @@ _Owner: Pete Kastner. Updates inline during sessions; end-of-day commit clears "
 - Update PASS_C_RUNBOOK.md for v7.
 - Build the next Volume 2 longitudinal studies from the dossier pipeline.
 - Decide whether the wiki's `Example 29` should keep a runnable cloud-LLM command or stay as the neutral placeholder.
+
+---
+
+## Session 2026-12-21 — Done this session
+
+- **FLORIDA press retention:** captured all 27 press sources (172 citations): 19 live, 6 Wayback, 2 cloud fetch, 0 missed; 23 new Wayback saves. Register, manifests, curated metadata and quote check in `FLORIDA/sources/press/`.
+- **FLORIDA non-press retention:** captured the 82 sources whose SOURCES.md mirror files were missing: 37 original PDFs, 32 live, 10 Wayback, 2 cloud fetch, 1 homepage only; 76 new Wayback saves. Files in `FLORIDA/sources/mirrors/`. Link rot found: M77 (404), M69 (TLS mismatch), M78 (no answer).
+- **Copyright storage:** 518 capture files moved to private `shorttack/kastner-restricted-sources` `florida/{press,mirror}-captures/` (commit `f685545`, SHA-verified); `FLORIDA/PDFs/{press,mirrors}` are git-ignored symlinks; originals in the Trash.
+- **PENDING-CHANGES:** row 188 (press misquotes, missing mirror links) and row 189 (four quotation errors); sweep sheet gained the row-189 section with exact page cites.
+- **Response-time model v1** in `FLORIDA/models/`.
+- **Paths:** AGENTS.md and the kastner-github skill (repo copy and installed copy, v8) now give the real restricted clone path.
+- Public batch commit `a6fd67d9` (integrity check passed). The `fl` search tool stays local, off GitHub.
+
+## Next up (follow-ups)
+- Decide whether to move the restricted clone out of `~/Desktop/Archive_legacy_2026_May/` (iCloud-synced Desktop; propose `~/Repos/`), then update symlinks, AGENTS.md and kastner-github together.
+- Pete's image check of the row-189 quotations before the next FLORIDA sweep.
+- Re-run `scripts/off_github_manifest_v1.py` to pick up the moved captures.

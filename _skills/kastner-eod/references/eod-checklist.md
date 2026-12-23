@@ -52,7 +52,7 @@ gh api /repos/shorttack/aberdeen-group-archive/contents/README.md --jq '.content
   | base64 --decode | grep -ciE 'confabulat|silent.loss|did not survive|partial scoring|perplexity computer|_decisions_log|data-hygiene'
 # private paths gone from the tree?
 gh api '/repos/shorttack/aberdeen-group-archive/git/trees/main?recursive=1' --jq '.tree[].path' \
-  | grep -icE 'Perplexity_Only|_decisions_log'
+  | grep -icE 'Perplexity_Only|Perplexity_Reference|_decisions_log'
 # zenodo metadata version matches the release?
 gh api /repos/shorttack/aberdeen-group-archive/contents/.zenodo.json --jq '.content' \
   | base64 --decode | python3 -c 'import json,sys;print(json.load(sys.stdin)["version"])'

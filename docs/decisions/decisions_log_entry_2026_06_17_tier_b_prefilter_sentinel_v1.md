@@ -67,7 +67,7 @@ These are equivalent for Tier B v7 because the only negative-score producer is t
 - Tier B output: `~/Desktop/Archive/pass_c_v6_tier_b_results.csv` (8,645 rows, 6.9 MB)
 - Tier B report: `~/Desktop/Archive/logs/pass_c_v6_tier_b_results_report.md`
 - Driver: `scripts/run_prescience_pass_c_v7.py`
-- Input manifest: `Perplexity_Only/prescience_tier_b_sample_v1.csv`
+- Input manifest: `Perplexity_Reference/prescience_tier_b_sample_v1.csv`
 - Decision: this file
 
 ## Related decisions

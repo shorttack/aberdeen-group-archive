@@ -125,7 +125,7 @@ Master CSVs at archive repo root: `_master_studies.csv`, `_master_observations.c
 `_known_entities.csv`, `_known_technologies.csv`.
 
 Schemas of masters DIFFER from per-study schemas — for any master-shape
-question consult `Perplexity_Only/MASTERS_NOTES.md` before trusting columns.
+question consult `Perplexity_Reference/MASTERS_NOTES.md` before trusting columns.
 
 ## Recipe: list synthetic / longitudinal studies
 

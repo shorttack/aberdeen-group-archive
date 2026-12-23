@@ -104,7 +104,7 @@ def main() -> int:
     )
     ap.add_argument(
         "--out",
-        default=str(Path.home() / "Desktop/Archive/aberdeen-group-archive/Perplexity_Only/blog_artifact_cleaning_candidates_v2.csv"),
+        default=str(Path.home() / "Desktop/Archive/aberdeen-group-archive/Perplexity_Reference/blog_artifact_cleaning_candidates_v2.csv"),
     )
     args = ap.parse_args()
 

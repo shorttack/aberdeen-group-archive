@@ -26,6 +26,7 @@ venv/
 _local_backups/
 _master_backups/
 Perplexity_Only/
+Perplexity_Reference/
 _decisions_log.md
 
 # FLORIDA — derived OCR artifacts, regenerable via scripts/ocr_pdf_v1.sh

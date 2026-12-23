@@ -32,7 +32,7 @@
 - Driver v8 emitted -1 for both true parse failures and Sonar refusals.
 - Post-hoc script `reclassify_sonar_refusals_v1.py` walked the 27 -1 rows, classified 16 as refusals (→ -99) and retained 11 as true parse_fail (→ -1).
 - Pre-reclass file SHA `adb0e22e…`, post-reclass `ba99b96e…`.
-- Refusal manifest persisted: `Perplexity_Only/sh_sweep_le_2015_refusal_manifest_v1.csv`
+- Refusal manifest persisted: `Perplexity_Reference/sh_sweep_le_2015_refusal_manifest_v1.csv`
 - **Follow-on (deferred):** bake the -99 distinction into Driver v9 to avoid the post-hoc step on future sweeps.
 
 ### D6 — Per-author analysis (T2) deferred to a separate future study

@@ -99,7 +99,7 @@ Goal: a readable, human-facing longitudinal narrative written **in Pete's voice*
 
 Voice rules (Kastner's "strong voice"):
 
-> **Canonical voice spec:** `Perplexity_Only/kastner_voice_prompt_v1.md` (archive repo, Pete-provided 2026-07-15) is the definitive reference — the full Identity / Voice Architecture / 8 rhetorical moves / diction / 6-lens framework. **Read it before drafting any Kastner-voice narrative.** The rules below are the working distillation. **Pete's standing guidance (2026-07-15): draw from the prompt as a palette; do NOT slavishly hit every item every time.** Deploy each move only where it earns its place — not every study needs a literary allusion or a supply-chain telescope.
+> **Canonical voice spec:** `Perplexity_Reference/kastner_voice_prompt_v1.md` (archive repo, Pete-provided 2026-07-15) is the definitive reference — the full Identity / Voice Architecture / 8 rhetorical moves / diction / 6-lens framework. **Read it before drafting any Kastner-voice narrative.** The rules below are the working distillation. **Pete's standing guidance (2026-07-15): draw from the prompt as a palette; do NOT slavishly hit every item every time.** Deploy each move only where it earns its place — not every study needs a literary allusion or a supply-chain telescope.
 
 Core (always on):
 - **First person throughout** ("I," "my franchise"). Confident, opinionated, plain-spoken; short declarative punches mixed with longer analytical sentences. Practitioner-who-became-an-analyst authority — never academic-outsider.

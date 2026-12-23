@@ -70,7 +70,7 @@ def main():
     out = root / a.out
     if out.exists():
         stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-        b = (root.parent / "Perplexity_Only" if (root.parent / "Perplexity_Only").exists() else root / "Perplexity_Only") / "backups" / f"worklist_render_{stamp}"
+        b = (root.parent / "Perplexity_Only" if (root.parent / "Perplexity_Only").exists() else root / "Perplexity_Reference") / "backups" / f"worklist_render_{stamp}"
         b.mkdir(parents=True, exist_ok=True); shutil.copy2(out, b / out.name)
     out.write_text(text, encoding="utf-8")
     print(f"wrote {out} ({len(md)} lines)")

@@ -30,13 +30,13 @@ future archive-hygiene pass.
 
 Usage (dry-run, default):
   python3 scripts/reclassify_sonar_refusals_v1.py \\
-    --input Perplexity_Only/sh_sweep_le_2015_results.csv
+    --input Perplexity_Reference/sh_sweep_le_2015_results.csv
 
 Usage (real write — requires explicit --apply):
   python3 scripts/reclassify_sonar_refusals_v1.py \\
-    --input Perplexity_Only/sh_sweep_le_2015_results.csv \\
-    --backup Perplexity_Only/sh_sweep_le_2015_results.csv.bak_pre_refusal_reclass_$(date +%Y%m%dT%H%M%SZ) \\
-    --manifest Perplexity_Only/sh_sweep_le_2015_refusal_manifest_v1.csv \\
+    --input Perplexity_Reference/sh_sweep_le_2015_results.csv \\
+    --backup Perplexity_Reference/sh_sweep_le_2015_results.csv.bak_pre_refusal_reclass_$(date +%Y%m%dT%H%M%SZ) \\
+    --manifest Perplexity_Reference/sh_sweep_le_2015_refusal_manifest_v1.csv \\
     --apply
 """
 from __future__ import annotations

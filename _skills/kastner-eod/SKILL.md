@@ -81,7 +81,7 @@ script prints. Never pull README/WORKLIST/masters into agent context just to
 - **Remote self-verify** (reads `origin/main` via `gh`, not the working copy):
   - archive README has 0 banned phrases (`confabulat|silent.loss|did not
     survive|partial scoring|perplexity computer|_decisions_log|data-hygiene`)
-  - `Perplexity_Only/` and `_decisions_log.md` are absent from the remote tree
+  - `Perplexity_Only/`, `Perplexity_Reference/` and `_decisions_log.md` are absent from the remote tree
   - `.zenodo.json` version matches the release
   - wiki `SETUP.md` / `USER_GUIDE.md` have 0 `perplexity|sonar` brand refs
 

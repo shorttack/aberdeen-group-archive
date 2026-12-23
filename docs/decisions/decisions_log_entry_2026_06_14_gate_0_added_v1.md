@@ -9,7 +9,7 @@ Insert Gate 0 ("Read the gotchas ledger") as the first gate in `local-model-upgr
 
 ## What Gate 0 requires
 Before any benchmark reading, the agent MUST:
-1. Fetch `Perplexity_Only/OLLAMA_GOTCHAS.md` from `shorttack/aberdeen-group-archive`.
+1. Fetch `Perplexity_Reference/OLLAMA_GOTCHAS.md` from `shorttack/aberdeen-group-archive`.
 2. Read every G-entry end-to-end.
 3. For each G-entry whose `Affected models` matches the candidate's family, hold the symptom + fix in working context.
 4. Pre-apply documented fixes to Gate 3 fixture predictions and Gate 4 A/B harness payloads.
@@ -25,7 +25,7 @@ Before any benchmark reading, the agent MUST:
 Gate 1 is open-web evidence reading (independent benchmarks). Gate 0 is closed-loop institutional memory (our own ledger). The two are categorically different sources — Kaitchup will never document our specific Ollama HTTP payload quirks, and our ledger will never have benchmark scores. Conflating them would lose either signal.
 
 ## File anchoring decision
-OLLAMA_GOTCHAS.md lives in the **archive repo** (`Perplexity_Only/`), NOT inside the skill's `references/`. Rationale:
+OLLAMA_GOTCHAS.md lives in the **archive repo** (`Perplexity_Reference/`), NOT inside the skill's `references/`. Rationale:
 - The repo file is fetched by name from Mac, sandbox, and any future session without loading this skill.
 - New gotchas can be added by any session that hits one, without forcing a skill version bump.
 - Future skills that aren't model-evaluation-specific can also reference it (e.g., daily ingest skill could read it before any LLM call).

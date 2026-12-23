@@ -407,7 +407,7 @@ def check_citations(docs, archive, reel_max, offgh_names, tracked, F, stats):
                 except ValueError:
                     continue
                 if hit.is_file() and tracked is not None and rel not in tracked and base not in offgh_names \
-                        and not rel.startswith(("Perplexity_Only/", "Pete_Only/")):
+                        and not rel.startswith(("Perplexity_Only/", "Perplexity_Reference/", "Pete_Only/")):
                     F.add("citations", "low", name, ln, "source path not tracked", p, "tracked in git or registered off-GitHub",
                           line, "exists on the Mac but is not in git and not in docs/OFF-GITHUB-MANIFEST.md")
 

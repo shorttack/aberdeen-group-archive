@@ -36,7 +36,6 @@
 "ENT-DOT-002","Object Management Group (OMG)","Standards Body","IT Standards","Active","","1989-present","OMG governed CORBA specification; still active today managing UML and other standards"
 "ENT-DOT-003","Microsoft Corporation","Technology Vendor","Enterprise Software","Active","","1975-present","Proponent of DCOM (Distributed Component Object Model) as competitor to CORBA"
 "ENT-DOT-004","Sun Microsystems","Technology Vendor","Enterprise Computing","Acquired","Oracle Corporation (2010)","1982-2010","Key CORBA backer; later acquired by Oracle in 2010"
-"ENT-DOT-005","Hewlett-Packard (HP)","Technology Vendor","Enterprise Computing","Active (split)","HP Inc. and Hewlett Packard Enterprise (2015)","1939-present","Major CORBA ecosystem participant in the late 1990s"
 "ENT-DR-001","EMC Corporation","Vendor","Storage / Enterprise Technology","Acquired","Dell Technologies","1979-2016","Co-developer of DataReach; partnered with BMC Software; acquired by Dell in 2016 for $67 billion to form Dell EMC"
 "ENT-DR-002","BMC Software","Vendor","Enterprise Software","Active (Private)","BMC Software (Thoma Bravo portfolio)","1980-present","Co-developer of DataReach; mainframe software specialist; taken private in 2013 by investor consortium"
 "ENT-DR-004","Aberdeen Group","Research / Analyst Firm","IT Research","Acquired","Aberdeen (acquired by Harte-Hanks 2001; divested 2019)","1988-present","Publisher of study; Boston-based IT research firm"
@@ -46,7 +45,6 @@
 "ENT-DYS-001","DynaSoft AB","Technology Vendor","Enterprise Security","Acquired","Security Dynamics Inc. (July 1997, $115M)","1984-1997","Stockholm Sweden; acquired by Security Dynamics for $115M in July 1997 — just weeks after this Aberdeen profile was published"
 "ENT-DYS-002","Securix Inc.","Technology Vendor","Enterprise Security","Acquired","Security Dynamics / RSA Security","~1994-1997","DynaSoft's US subsidiary in Sunnyvale CA; absorbed into Security Dynamics acquisition"
 "ENT-DYS-003","Security Dynamics Inc.","Technology Vendor","Enterprise Security","Renamed","RSA Security Inc. (1999)","1984-1999","Acquirer of DynaSoft ($115M July 1997); had also acquired RSA Data Security in 1996 ($251M); renamed RSA Security in 1999"
-"ENT-DYS-005","Hewlett-Packard","Technology Vendor","Enterprise Computing","Active (split)","HP Inc. and Hewlett Packard Enterprise","1939-present","Incorporated DynaSoft BoKS technology into HP Praesidium Single Sign-On solution; strategic partner"
 "ENT-DYS-006","Sun Microsystems","Technology Vendor","Enterprise Computing","Acquired","Oracle Corporation (2010)","1982-2010","Chose DynaSoft as strategic partner for Sun Security Manager offerings; incorporated BoKS technology"
 "ENT-DYS-007","Entrust Technologies","Technology Vendor","PKI / Certificate Authority","Public then Acquired","Entrust Datacard (2009), then Entrust Corp","1994-present","CA services provider whose products integrate with BoKS for multi-level intra-company authorizations"
 "ENT-DYS-008","BankBoston","Financial Institution","Banking","Merged","Fleet Financial then Bank of America (2004)","1784-1999","Named BoKS user; BankBoston merged with Fleet Financial in 1999"
@@ -65,7 +63,6 @@
 "ENT-EMC-001","EMC Corporation","Corporation","Enterprise Storage","Acquired","Dell EMC (2016)","1979-2016","Major enterprise storage vendor. EMC's Celerra NAS line and Symmetrix SAN products exemplified the network storage model. Acquired by Dell in 2016."
 "ENT-ERICSSON-001","Ericsson AB","Corporation","Telecommunications Equipment","Active","","1876-present","Acquired Nortel's wireless infrastructure assets for $1.13B in November 2009."
 "ENT-HILL-001","David Hill","Individual/Analyst","IT Research","Unknown","","1990s-2000s","Aberdeen Group storage analyst and author of this viewpoint."
-"ENT-HP-001","Hewlett-Packard Company","Vendor","Enterprise Computing / PCs","Split / Active","HP Inc. + Hewlett Packard Enterprise","1939-2015","HP split into HP Inc. (PCs and printers) and Hewlett Packard Enterprise (servers/services) in 2015; Vectra PC line discontinued 2002 after HP-Compaq merger"
 "ENT-HP-002","Compaq Computer Corporation","Vendor","Enterprise Computing / PCs","Acquired","Hewlett-Packard (merged 2002)","1982-2002","HP's primary rival in study; maker of Intelligent Manageability; acquired by HP in 2002 for $25 billion"
 "ENT-HP-003","Desktop Management Task Force (DMTF)","Standards Body","IT Standards","Active","DMTF (rebranded; active)","1992-present","Industry consortium that created DMI standard; DMTF ended DMI end-of-life March 31 2005; now focuses on CIM and DASH standards"
 "ENT-HP-004","Advanced Micro Devices (AMD)","Vendor","Semiconductor","Active","AMD","1969-present","Co-developed Magic Packet remote power-on technology with HP for NightDIRECTOR capability"
@@ -78,7 +75,6 @@
 "ENT-I2O-001","I2O Special Interest Group (I2O SIG)","Standards Body","Server/Computing Standards","Dissolved","N/A","1995-2002","Industry consortium developing I2O specification; dissolved in early 2000s as standard failed to gain traction"
 "ENT-I2O-002","Intel Corporation","Technology Company","Semiconductors/Computing","Active (public)","N/A","1968-present","I2O SIG steering committee member; primary I/O architecture platform"
 "ENT-I2O-003","Compaq Computer","Hardware Vendor","Enterprise Computing","Acquired","HP (acquired 2002 for $25B)","1982-2002","I2O SIG steering committee member; major Intel architecture server vendor"
-"ENT-I2O-004","Hewlett-Packard Company","Technology Company","Enterprise Computing","Active (split into HP Inc/HPE 2015)","HP Inc / Hewlett Packard Enterprise","1939-present","I2O SIG steering committee member; major Intel architecture server vendor"
 "ENT-I2O-005","Microsoft Corporation","Software Vendor","Operating Systems / Cloud","Active (public)","N/A","1975-present","I2O SIG steering committee member; Windows NT I2O support was limited; WDM (Windows Driver Model) ultimately replaced I2O approach"
 "ENT-I2O-006","Novell Inc.","Software Vendor","Networking","Acquired","Attachmate (acquired 2011)","1979-2011","I2O SIG steering committee member; NetWare was primary OS where I2O saw some adoption"
 "ENT-I2O-007","Santa Cruz Operations (SCO)","Software Vendor","Unix Operating Systems","Acquired/Restructured","X/Open / later SCO Group (litigious successor)","1978-2011","Cited as target OS for I2O support; SCO later became notorious for Unix IP lawsuits"
@@ -139,7 +135,6 @@
 "ENT-NOV-006","Oracle Corporation","Vendor","Database / Enterprise Software","Active","","1977-present","Agreed to use NDS authentication and management on shared platforms. Aberdeen predicted rolling NDS embedding announcements."
 "ENT-NOV-007","SunSoft (Sun Microsystems)","Vendor","Workstation / Server","Acquired","Oracle (2010)","1982-2010","Porting NDS to all versions of Solaris as of 1997. Sun later released its own Sun Directory Services based on LDAP."
 "ENT-NOV-008","Caldera","Vendor","Linux Distribution","Acquired","SCO Group; various","1994-2001","Porting NDS to Linux operating system in 1997. Caldera later acquired SCO's Unix business."
-"ENT-NOV-009","Hewlett-Packard","Vendor","IT Infrastructure","Active (as HP Inc./HPE)","","1939-present","Agreed to ship free copy of NDS with every HP/UX platform."
 "ENT-NOV-010","AT&T","Telecom","Telecommunications","Active","","1885-present","One of three ISPs hosting NDS on the Internet in 1997. Contributing to 500000 new NDS users."
 "ENT-NOV-011","Deutsche Telekom","Telecom","Telecommunications","Active","","1995-present","One of three ISPs hosting NDS on the Internet in 1997."
 "ENT-NOV-012","NTT","Telecom","Telecommunications","Active","","1952-present","One of three ISPs hosting NDS on the Internet in 1997. Contributing to 500000 new NDS users collectively with AT&T and Deutsche Telekom."
@@ -160,7 +155,6 @@
 "ENT-PS-002","Ardent Software Inc.","Technology Vendor","Data Integration / ETL","Acquired","Informix Corporation (March 2000 $880M stock deal)","1990-2000","Westboro MA; acquired Prism Solutions in Jan 1999; DataStage ETL product; itself acquired by Informix for ~$880M in March 2000"
 "ENT-PS-003","Informix Corporation","Technology Vendor","Database / Data Integration","Acquired (split)","IBM (database business 2001 $1B); remainder became Ascential Software (acquired by IBM 2005 $1.1B)","1980-2001","Acquired Ardent (and thus Prism) in March 2000; sold database business to IBM 2001; remainder became Ascential Software"
 "ENT-PS-004","IBM (via Ascential)","Technology Vendor","Enterprise Software","Active","","1911-present","Acquired Ascential Software in 2005 for $1.1B; DataStage (from Ardent/Prism lineage) became IBM InfoSphere DataStage"
-"ENT-PS-005","Hewlett-Packard","Technology Vendor","Enterprise Computing","Active (split)","HP Inc. and HPE","1939-present","HP Intelligent Warehouse exchanges metadata with Prism via CDIF standard"
 "ENT-PS-006","PLATINUM technology inc.","Technology Vendor","Data Management","Acquired","Computer Associates (CA) 1999","1987-1999","PR/MVS and R&O/Rochade repositories integrate with Prism via CDIF; acquired by Computer Associates in 1999"
 "ENT-PS-007","Cognos Corp.","Technology Vendor","Business Intelligence","Acquired","IBM Cognos (2008 $4.9B)","1969-2008","BI tool vendor with Prism Warehouse Directory metadata integration; acquired by IBM for $4.9B in 2008"
 "ENT-PS-008","Brio Technology Inc.","Technology Vendor","Business Intelligence","Acquired","Hyperion Solutions (2003) then Oracle","1989-2003","BI tool vendor integrated with Prism metadata; acquired by Hyperion 2003 then Oracle"
@@ -787,7 +781,7 @@
 "cognicase","COGNICASE Inc.","company","IT-services","acquired","","1980s-2003","Canadian IT services firm; acquired post-Y2K era"
 "cognizant-corporation","Cognizant Corporation","company","diversified-information-services","dissolved","IMS Health / Nielsen Media Research","1996-1998","Parent company formed 1996 from D&B spinoffs including Pilot Software; split into IMS Health and Nielsen Media Research in 1998"
 "cognos","Cognos Incorporated","business-intelligence","Business Intelligence / Analytics","[DEFERRED]","IBM (acquired 2008 for $5B)","1969-present","Report sponsor; world leader in BI and performance planning software; founded 1969; 3000 employees, 22000+ customers in 135 countries at time of study; acquired by IBM January 2008 for $5B"
-"cognos-corp","Sun Microsystems","software-vendor","business-intelligence","acquired","IBM (2008)","1969-2008","status_detail=Acquired by IBM in January 2008 for approximately $5 billion; now operates as IBM Cognos.; hq_location=Ottawa, Ontario, Canada; description=Business intelligence vendor offering Impromptu query and reporting tool and Powerplay multidimensional database.; status_source_url=https://www.ibm.com/investor/att/pdf/ircorner/08-04-03-1.pdf"
+"cognos-corp","Cognos Corp.","software-vendor","business-intelligence","acquired","IBM (2008)","1969-2008","status_detail=Acquired by IBM in January 2008 for approximately $5 billion; now operates as IBM Cognos.; hq_location=Ottawa, Ontario, Canada; description=Business intelligence vendor offering Impromptu query and reporting tool and Powerplay multidimensional database.; status_source_url=https://www.ibm.com/investor/att/pdf/ircorner/08-04-03-1.pdf"
 "colin-powell","Colin L. Powell","person","US-government","deceased","","1937-2021","US Secretary of State at time of article"
 "colsa-corporation","COLSA Corporation","company","defense-IT-services","active","","1980-present","Integrator, ~800 employees"
 "combinet","Combinet, Inc.","company","networking-hardware","acquired","Acquired by Cisco in August 1995 for $114.2M","1991-1995","Cisco's August 1995 SOHO/ISDN acquisition; spawned Cisco 750 series"
@@ -840,7 +834,7 @@
 "concurrent-computer","Concurrent Computer Corporation","company","computer-hardware","active","","1966-present","Under $200M RISC/Unix revenues 1995; real-time Unix niche supplier"
 "conexant","Conexant Systems","company","Semiconductors","acquired-by-synaptics-2017","Synaptics (acquired July 2017)","1999-present","3| |Cisco Systems, Inc.|||||36| |Coactive Networks|||||38| |Conexant Systems, Inc.|||||41| |Cypress Semiconductor Corporation|||||43| |D"
 "connect-inc","Connect Inc.","company","Internet Software / e-Commerce","acquired","Harbinger (1998)","1993-2000s","Order Management and Purchasing Management applications; Java/Netscape Enterprise Server/Oracle architecture; B2B EC solutions; Mountain View CA"
-"consonus","Consonus Inc.","vendor","","diminished","","1990s-2000s","Data center operator; hosted Safeway's Teradata system in Portland OR"
+"consonus","Consonus Inc.","vendor","","diminished","","1990s-2000s","Data center operator; hosted Safeway's Teradata system in Salt Lake City UT"
 "consumer-reports","Consumer Reports / Consumers Union","institution","consumer-advocacy","active","","1936-present","Secondary source quoted"
 "consumer-world","Consumer World","publication","consumer-advocacy-website","active","","1995-present","Edgar Dworsky's consumer-protection site"
 "consumers-union","Consumers Union (Consumer Reports)","institution","consumer-advocacy","active","Consumer Reports (org rename 2017)","1936-present","Letter author"
@@ -1019,14 +1013,12 @@
 "e1-03","Conextion Inc.","company","Enterprise Software","defunct","unknown","1990s","Partner providing Enterprise Access Server (EAS) for Forte legacy integration."
 "e1-04","Sun Microsystems","company","IT Hardware/Software","acquired","Oracle Corporation (2010)","1982-2010","Acquired Forte Software in 1999. Sun itself acquired by Oracle in January 2010."
 "e1-05","Digital Equipment Corporation","company","IT Hardware","acquired","Compaq (1998); HP (2002)","1957-1998","Key Forte distribution partner. Acquired by Compaq in 1998; Compaq merged with HP in 2002."
-"e2-01","Hewlett-Packard Company","company","IT Hardware/Software","split","HP Inc. + Hewlett Packard Enterprise (2015)","1939-2015","HP split into HP Inc. (PCs/printers) and Hewlett Packard Enterprise in 2015. HP merged with Compaq in 2002."
 "e2-02","Convex Computer Corporation","company","Supercomputing","acquired","Hewlett-Packard (1995)","1982-1995","HP acquired Convex in 1995; V-Class HyperPlane crossbar backplane derived from Convex supercomputing technology."
 "e2-03","Sun Microsystems","company","IT Hardware/Software","acquired","Oracle Corporation (2010)","1982-2010","Primary competitor to HP V-Class; Ultra Enterprise 6000/10000 cited as main OLTP/DSS rivals."
 "e2-04","IBM","company","IT Hardware/Software","active","IBM (ongoing)","1911-present","RS/6000 SP cited as competitive MPP option; IBM mainframe Parallel Sysplex compared to EPS40."
 "e2-05","Digital Equipment Corporation","company","IT Hardware","acquired","Compaq (1998); HP (2002)","1957-1998","AlphaServer TruCluster cited; DEC strategy described as NT-focused which hampered UNIX sales."
 "e2-06","Storage Technology Corporation","company","Storage Hardware","acquired","Sun Microsystems (2005)","1969-2005","g graphics and video easily accessible.   ## **Benefits**   Storage technology can have a great business impact when used in the right pla"
 "e2-07","EMC Corporation","company","Storage Hardware","acquired","Dell EMC (2016)","1979-2016","V-Class supported EMC storage peripherals for enterprise-scale deployments."
-"e3-01","Hewlett-Packard Company","company","IT Hardware/Software","split","HP Inc. + Hewlett Packard Enterprise (2015)","1939-2015","$38B revenue in 1997. Acquired Compaq 2002 for $25B. Split into HP Inc. and HPE in 2015."
 "e3-02","Compaq Computer Corporation","company","IT Hardware","acquired","Hewlett-Packard Company (2002)","1982-2002","$20B revenue in 1997. Acquired Tandem Computers 1997. Acquired DEC 1998. Acquired by HP 2002 for ~$25B."
 "e3-03","Microsoft Corporation","company","Software","active","Microsoft Corporation (ongoing)","1975-present","HP co-announced Simplified Enterprise Computing with Bill Gates in March 1997. HP endorsed Exchange Server, IIS, Wolfpack clustering, ZAW initiative."
 "e3-04","Tandem Computers","company","IT Hardware","acquired","Compaq Computer Corporation (1997)","1974-1997","Non-Stop fault-tolerant systems. Acquired by Compaq 1997. Tandem handled 70% of world monetary transactions, 66% ATM/credit card, 90% stock transactions. NonStop eventually became HPE NonStop."
@@ -1049,7 +1041,6 @@
 "e89-01","Stanley-Vidmar","company","industrial-manufacturing","active","Now Vidmar, division of Stanley Black & Decker","1966-present","Allentown, PA manufacturer of heavy-duty storage cabinets; HP 3000 Models 48 and 70 installed in 1989."
 "e89-02","Aberdeen Group","consulting-firm","IT-research-consulting","dissolved","Acquired by Harte-Hanks 2001","1988-2001","Boston-based IT research and consulting firm; principals: Casale, Kastner, Logan, Willmott."
 "e89-03","IBM","company","computer-hardware-software","active","","1911-present","AS/400 launched June 1988; RAMP-C benchmark used to compare with HP."
-"e89-04","Hewlett-Packard","company","computer-hardware","active","Split into HP Inc and Hewlett Packard Enterprise 2015","1939-present","HP 3000 with MPE/XL operating system; HPPA Precision Architecture recommended."
 "e89-05","Arthur Andersen & Co.","company","professional-services","dissolved","Dissolved 2002 following Enron audit scandal; Accenture spun off 2001","1913-2002","Audited IBM RAMP-C benchmark; partner Richard Stuckey publicly praised HP TurboImage performance."
 "e89-06","Gartner Group","consulting-firm","IT-research-consulting","active","","1979-present","Compared unfavorably to Aberdeen in report; characterized as subscription research vs. Aberdeen's custom consulting."
 "e89-07","System Software Associates (SSA)","company","enterprise-software","dissolved","SSA acquired by Infor 2004","1981-2004","Chicago-based developer of BPCS manufacturing package for AS/400."
@@ -1088,7 +1079,6 @@
 "e91-15","Continuum Company","company","insurance-software","dissolved","Acquired by EDS 1993","1964-1993","Insurance software provider; emotional reaction to Apple's capabilities during interview."
 "e91-16","Sabre Group (Federated Department Stores)","company","retail-IT","dissolved","Federated Department Stores became Macy's Inc. 2007; Sabre spun off from American Airlines 1996","1980s-1990s","IT division for Federated/Campeau Group; 4x 3090-600S; 20,000+ 3270 terminals; no Apple presence."
 "e91-17","Software AG","company","enterprise-software","active","IBM acquired Software AG's integration and API management portfolio 2023","1969-present","Natural Connection product supports Macintosh for client CASE tools; recommended for joint marketing with Apple."
-"e91-18","Hewlett-Packard","company","computer-hardware","active","Split into HP Inc and Hewlett Packard Enterprise 2015","1939-present","HP NewWave cited as the only proprietary cooperative processing solution with potential; Unix servers attractive for RDBMS decision support."
 "e91-19","Businessland","company","computer-retail","dissolved","Dissolved 1991 (coincidentally, same year as this study); assets acquired by JMB","1982-1991","Major PC dealer channel; sold IBM PCs by taking orders rather than educating market about Apple."
 "e91-20","Unisys / Convergent Technologies","company","computer-hardware","active","Convergent Technologies (CTOS) acquired by Unisys 1988","1986-present","Prudential-Bache used 8,000 CTOS-based broker workstations; Aberdeen predicted Unisys would lose replacement contract."
 "early-cloud-and-co","Early, Cloud & Co.","company","enterprise-software","dissolved","","early 1990s","Offered MDp, a Workflow Manager compatible with MQSeries and in-house Commercial Messaging implementations"
@@ -1146,7 +1136,6 @@
 "enc-01","Encore Computer Corporation","company","computer-hardware","dissolved","Encore Real-Time Computing (Gores Technology Group, 1998); liquidated 1999","1983-1999","Founded 1983 by Kenneth Fisher, Gordon Bell, Henry Burkhardt III. Liquidated Jan 1999 after selling storage business to Sun Microsystems ($185M, 1997)."
 "enc-02","Aberdeen Group","consulting-firm","IT-research-consulting","dissolved","Aberdeen Group acquired by Harte-Hanks (2001), then by Aberdeen Publishing (various owners)","1988-2001","Boston-based IT consulting and research firm; principals include Kastner, Casale, Logan, Willmott."
 "enc-03","IBM","company","computer-hardware-software","active","","1911-present","IBM 3090 mainframe was the dominant OLTP platform in 1988 at high-end; Series 3090-180J cited at ~40 TPS."
-"enc-04","Hewlett-Packard","company","computer-hardware","active","Split into HP Inc and Hewlett Packard Enterprise (2015)","1939-present","Cited as major competitor in shop floor control and manufacturing OLTP."
 "enc-05","Digital Equipment Corporation","company","computer-hardware","dissolved","Acquired by Compaq 1998; Compaq acquired by HP 2002","1957-1998","Major competitor in manufacturing and distributed OLTP."
 "enc-06","American Airlines (SABRE)","company","transportation-IT","active","SABRE spun off as independent company 1996","1960-present","SABRE reservation system: 200 TPS/IBM 3090-200, peak 2000 TPS."
 "enc-07","VISA / MasterCard","company","financial-services","active","","1958-present","Credit authorization systems cited at volumes to 200 TPS."
@@ -1457,11 +1446,42 @@
 "herb-siegel","Herb Siegel","person","IT-research","unknown [REVIEW]","","1990s-2000s","VP Analyst Relations at Computer Associates; proposal addressee."
 "hercules-inc","Hercules Inc.","company","specialty-chemicals","acquired","Ashland Inc. ($2.6B acquisition 2008)","1912-2009","Chemical company headquartered Wilmington DE; addressed to William Phile CSD Building 8145; acquired by Ashland for $2.6B in 2008"
 "hewitt-associates","Hewitt Associates","company","HR-consulting","acquired","Aon (2010)","1940-2010","Tenner's employer"
-"hewlett-packard","Hewlett-Packard Company (Post-Merger)","hardware-vendor","Consumer Electronics / IT Hardware","active (split: HP Inc. / HPE 2015)","HP Inc. (consumer/PC) and Hewlett Packard Enterprise (enterprise), split November 2015","1939-present","Named as conspicuously absent from vertical SOA competitive landscape: 'Missing from this competitive playing field to date is HP, which has had outstanding vertical process models on the shelf for three years and now, with the new SOA infrastructure from the Mercury Interactive acquisition, is in a better position to enter the next-generation application space than ever before.' Use existing entity ID. | Source: HP Inc. and Hewlett Packard Enterprise both active after 2015 split. Original HP active as multiple successor entities."
-"hewlett-packard-co","Hewlett-Packard","company","IT-hardware-services","active","HP Inc. + HPE (split 2015)","1939-present","Listed as SAP National Logo Partner for AcceleratedSAP"
-"hewlett-packard-company","Hewlett-Packard Company","organization","Enterprise Computing / PCs","[DEFERRED]","HP Inc.; Hewlett Packard Enterprise","[DEFERRED]","role=platform-vendor-referenced; status_note=Split into HP Inc. and Hewlett Packard Enterprise in 2015; both entities remain active as of 2026.; hq_location=Palo Alto, CA, USA"
+"hewlett-packard","Hewlett-Packard Company","hardware-vendor","Consumer Electronics / IT Hardware","active (split: HP Inc. / HPE 2015)","HP Inc. (consumer/PC) and Hewlett Packard Enterprise (enterprise), split November 2015","1939-present","Named as conspicuously absent from vertical SOA competitive landscape: 'Missing from this competitive playing field to date is HP, which has had outstanding vertical process models on the shelf for three years and now, with the new SOA infrastructure from the Mercury Interactive acquisition, is in a better position to enter the next-generation application space than ever before.' Use existing entity ID. | Source: HP Inc. and Hewlett Packard Enterprise both active after 2015 split. Original HP active as multiple successor entities.
+---
+[merged from ENT-DOT-005] Major CORBA ecosystem participant in the late 1990s
+---
+[merged from ENT-DYS-005] Incorporated DynaSoft BoKS technology into HP Praesidium Single Sign-On solution; strategic partner
+---
+[merged from ENT-HP-001] HP split into HP Inc. (PCs and printers) and Hewlett Packard Enterprise (servers/services) in 2015; Vectra PC line discontinued 2002 after HP-Compaq merger
+---
+[merged from ENT-I2O-004] I2O SIG steering committee member; major Intel architecture server vendor
+---
+[merged from ENT-NOV-009] Agreed to ship free copy of NDS with every HP/UX platform.
+---
+[merged from ENT-PS-005] HP Intelligent Warehouse exchanges metadata with Prism via CDIF standard
+---
+[merged from e2-01] HP split into HP Inc. (PCs/printers) and Hewlett Packard Enterprise in 2015. HP merged with Compaq in 2002.
+---
+[merged from e3-01] $38B revenue in 1997. Acquired Compaq 2002 for $25B. Split into HP Inc. and HPE in 2015.
+---
+[merged from e89-04] HP 3000 with MPE/XL operating system; HPPA Precision Architecture recommended.
+---
+[merged from e91-18] HP NewWave cited as the only proprietary cooperative processing solution with potential; Unix servers attractive for RDBMS decision support.
+---
+[merged from enc-04] Cited as major competitor in shop floor control and manufacturing OLTP.
+---
+[merged from hewlett-packard-co] Listed as SAP National Logo Partner for AcceleratedSAP
+---
+[merged from hewlett-packard-company] role=platform-vendor-referenced; status_note=Split into HP Inc. and Hewlett Packard Enterprise in 2015; both entities remain active as of 2026.; hq_location=Palo Alto, CA, USA
+---
+[merged from hewlett-packard-hp] First to submit TPC-A result (HP 960 in January 1990); HP 3000 and HP-UX product lines; split into HP Inc. and Hewlett Packard Enterprise in 2015
+---
+[merged from hp] Subject of the analyst call; divisions: PSG (Personal Computing Group), IPG (Imaging and Printing Group), ESG (Enterprise Systems Group), Services. [REVIEW]
+---
+[merged from hp-hewlett-packard] C110 and 712/100 Unix workstations benchmarked; HP J210 priced at $34,980 vs Alpha XL at $17,413
+---
+[merged from ent-hp] General Systems Division in Cupertino CA; merged with Compaq 2002; split into HP Inc and HPE 2015"
 "hewlett-packard-enterprise","Hewlett Packard Enterprise","company","Enterprise IT Hardware/Services","active","active","2015-present","HPE NonStop division carries forward Tandem's mission-critical computing heritage; NonStop servers still deployed in stock exchanges and banks"
-"hewlett-packard-hp","Hewlett-Packard (HP)","hardware-vendor","fault-tolerant computing","active (split)","Compaq (1997) then HP (2002)","1939-present","First to submit TPC-A result (HP 960 in January 1990); HP 3000 and HP-UX product lines; split into HP Inc. and Hewlett Packard Enterprise in 2015"
 "hewlett-packard-professional","Hewlett-Packard Professional Services","company","IT-services","active (as HPE)","","1939-present","HP's professional services arm profiled"
 "hiawatha-bray","Hiawatha Bray","person","journalism / technology press","active","[DEFERRED]","long-tenured Globe technology reporter","ce of information.   ""I learn a lot from the Boston Globe.  Hiawatha Bray is one of the columnists who does a really good job in talk"
 "hideo-esaka","Hideo Esaka","person","technology-executive","active","","","Cisco program manager for SMB Class Solutions at article date"
@@ -1486,14 +1506,12 @@
 "hotmail-co","Hotmail Corporation","company","webmail-service","acquired","Microsoft (1997)","1996-1997","Webmail firm; $400M acquisition Dec 1997"
 "houghton-mifflin","Houghton Mifflin","company","publishing","acquired","HarperCollins (trade) / Houghton Mifflin Harcourt (education)","1832-present","Forensic consulting engagement; new system launched January 1 due to accounting convenience; IT manager fired; company weeks from being unable to close books."
 "howard-johnsons","Howard Johnson's","company","hospitality / food service","dissolved","La Mancha Group/Wyndham (motel brand); Restaurants franchised then ceased operations (last closed 2022)","","Adopted Robert Chase's Cornell simulation programs for management training."
-"hp","HP (Hewlett-Packard)","information-technology","Enterprise IT Hardware/Services","unknown [REVIEW]","HP Inc. + Hewlett Packard Enterprise","1939-present (post-2015 split)","Subject of the analyst call; divisions: PSG (Personal Computing Group), IPG (Imaging and Printing Group), ESG (Enterprise Systems Group), Services. [REVIEW]"
 "hp-brazil","Hewlett-Packard Brazil","subsidiary","computer-systems","active","","1967-present","Brazilian arm of HP; host of MFASC'92 Mainframe Alternative Solution Conference"
 "hp-commercial-systems-division","HP Commercial Systems Division","firm","computing-hardware","dissolved","Hewlett-Packard Enterprise Systems Group","1984-2002","Responsible for HP 3000 product development and management"
 "hp-compaq","Hewlett-Packard / Compaq","company","hardware","merged","","1939-2015","HP acquired Compaq for $25B in May 2002; HP split into HP Inc. and Hewlett Packard Enterprise in 2015"
 "hp-electronic-business-software","HP Electronic Business Software Organization","company","enterprise-software","dissolved","","1995-2000","HP business unit that owned Smart Contact; dissolved as HP restructured its software portfolio in early 2000s"
 "hp-enterprise-servers","Hewlett-Packard (Server Division)","company","enterprise-hardware","active","Hewlett Packard Enterprise (HPE) 2015","1939-present","NT hardware vendor; referenced as server platform provider"
 "hp-general-systems-division","HP General Systems Division","firm","computing-hardware","dissolved","HP Enterprise Systems Group","1988-2002","Responsible for $6B+ in HP 9000 revenues; developed common hardware platform"
-"hp-hewlett-packard","Hewlett-Packard Company","company","computer-hardware-software","active","Split into HP Inc. and HPE in 2015","1939-present","C110 and 712/100 Unix workstations benchmarked; HP J210 priced at $34,980 vs Alpha XL at $17,413"
 "hp-inc","HP Inc.","company","personal-systems-printing","active","active","2015-present","Role: successor-entity; Status: active; HQ: USA. Consumer PCs and printers successor to Hewlett-Packard post-2015 split"
 "hp-storage","Hewlett-Packard (Storage)","company","storage-hardware","merged","HPE","1939-present","Led open SAN market with 31.2% share Q3 2003; split into HP Inc and HPE 2015; storage under HPE"
 "hp-utilities","Hewlett-Packard Telecommunications & Utilities","company","enterprise-software","merged","HP (parent) -> HPE","1939-present","HP's vertical unit for utilities; parent HP split into HP Inc and HPE in 2015"
@@ -2580,7 +2598,7 @@
 "sabre","Sabre Corporation","company","travel-tech","active","","1960-present","Subject of 1997 Sabre's Challenge study"
 "sabre-group","Sabre Group Holdings, Inc.","company","travel-technology","active","Sabre Corporation (2014 IPO); NASDAQ: SABR","1960-present","Airline GDS and travel-tech vendor; spun from AMR 1996"
 "safenet-inc","SafeNet Inc.","company","network-security","acquired","Gemalto","1983-2014","Encryption and VPN security; acquired by Gemalto in 2014"
-"safeway","Safeway Inc.","end-user","retail / grocery","acquired","Albertsons Companies","1915-2015","Plaintiff/party in major antitrust and breach-of-contract dispute centered on data-warehousing technology; one of the largest North American supermarket chains."
+"safeway","Safeway Inc.","end-user","retail / grocery","acquired","Albertsons Companies","1915-2015","Plaintiff in Safeway v. Consonus (D. Utah, 2:02-cv-01216), a contract case over damage to its Teradata data warehouse; one of the largest North American supermarket chains."
 "sagent-technology","Sagent Technology","company","business-intelligence","acquired","Sagent -> Group 1 Software","1995-2003","BI and reporting tools vendor; acquired by Group 1 Software 2003"
 "saic","Science Applications International Corporation (SAIC)","company","IT Professional Services / Defense","active","","1969-present","San Diego CA; professional services and systems integration for healthcare."
 "saint-gobain","Saint-Gobain","company","Industrial / Materials","active","[DEFERRED]","1665-present","lements Its Financial Process Re-engineering Efforts.....35 Saint-Gobain Takes a Proactive Approach to Its Invoice Process.........."
@@ -3189,7 +3207,6 @@
 "ent-dyf-004","EarthLink","firm","Internet Services","[DEFERRED]","EarthLink Holdings then Windstream","[DEFERRED]","*   Partners include AT&T, Cable & Wireless, Cisco Systems, Earthlink, Ericsson, Fiberlink, Hewlett Packard, IBM, InterMute, iPas"
 "ent-dys-004","RSA Security Inc.","Technology Vendor","Enterprise Security","[DEFERRED]","EMC Corporation (2006 $2.1B) then Dell then Symphony Technology Group (2020)","[DEFERRED]","September 2006 following EMC Corporation’s acquisitions of RSA Security Inc. and Network Intelligence.   **For additional information on"
 "ent-g2000-001","Global 2000 Enterprises","Enterprise Segment (Abstract)","Enterprise IT","[DEFERRED]","[DEFERRED]","[DEFERRED]","A).   ## **Markets**   Mirror Image markets its services to global 2000 enterprises, service and hosting providers, e-businesses, and content p"
-"ent-hp","Hewlett-Packard Company","vendor","computer-hardware-software","active","HP Inc / Hewlett Packard Enterprise","1939-present","General Systems Division in Cupertino CA; merged with Compaq 2002; split into HP Inc and HPE 2015"
 "ent-ibm-db2","IBM DB2","product","database-software","[DEFERRED]","[DEFERRED]","1983-present","ped COBOL programs for others.  Databases typically include IBM DB2, with some use of Microsoft SQL Server (for ported applicat"
 "ent-irp-002","Aberdeen Group Inc.","Research Firm","IT Research & Advisory","[DEFERRED]","Spiceworks Ziff Davis","[DEFERRED]","*==> picture [390 x 293] intentionally omitted <==**  _1995 Aberdeen Group Inc._   _1_   **==> picture [390 x 293] intentionally omitted <="
 "ent-kod-001","Eastman Kodak Company","Technology / Manufacturing","Imaging / Photography / Digital","Active (restructured)","N/A (reorganized through bankruptcy 2012)","1892-present","and public sector organizations, including Bank of America, Eastman Kodak, ITT Industries, KLM Royal Dutch Airlines, Kraft Foods, OND"
@@ -3333,3 +3350,11 @@
 "sap","SAP SE","company","enterprise-software","active","","1972-present","ERP vendor; subject of the longitudinal study"
 "hasso-plattner","Hasso Plattner","person","technology-executive","","","1972-present","SAP co-founder and CEO; subject of 1999 Boston meeting testimony"
 "denis-george","Denis George","person","technology-executive","","","","HP executive; author-testimony source on HP's own R/3 install"
+"advanced-logic-research","ALR (Advanced Logic Research)","company","computer-systems","unknown","","","Added 2026-12-23 when misfiled observations were moved here."
+"andyne-computing","Andyne Computing Ltd.","company","business-intelligence","unknown","","","Added 2026-12-23 when misfiled observations were moved here."
+"arkansas-blue-cross-blue-shield","Arkansas Blue Cross Blue Shield","company","healthcare","unknown","","","Added 2026-12-23 when misfiled observations were moved here."
+"brooktrout-technologies","Brooktrout Technologies","company","computer-telephony","unknown","","","Added 2026-12-23 when misfiled observations were moved here."
+"constellar-corporation","Constellar Corporation","company","data-integration","unknown","","","Added 2026-12-23 when misfiled observations were moved here."
+"datafocus","DataFocus Incorporated","company","software-development-tools","unknown","","","Added 2026-12-23 when misfiled observations were moved here."
+"holistic-systems","Holistic Systems Inc.","company","business-intelligence","unknown","","","Added 2026-12-23 when misfiled observations were moved here."
+"mks-mortice-kern-systems","MKS Inc. (Mortice Kern Systems)","company","software-development-tools","unknown","","","Added 2026-12-23 when misfiled observations were moved here."

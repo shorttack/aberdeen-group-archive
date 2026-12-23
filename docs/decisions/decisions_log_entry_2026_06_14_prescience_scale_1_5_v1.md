@@ -17,7 +17,7 @@ The master is the source of truth for what Aberdeen has already been told the sc
 ## Scope of changes
 1. **`scripts/run_prescience_calibration_v7_qwen_30obs.py`** — new driver, does NOT overwrite v5b/v6. Prompt rubric, validation range (1-5), bin_score function, kappa binning all aligned to 1-5.
 2. **`local-model-upgrade-gates/assets/fixtures/pass_c_scoring.md`** — bumped to v2. System prompt, tier mapping, pass criteria, bonus check, anti-fixture rules all updated. Version history added.
-3. **`Perplexity_Only/OLLAMA_GOTCHAS.md`** — added G2: "Prompt scale must match production master scale". Includes the pre-flight check command.
+3. **`Perplexity_Reference/OLLAMA_GOTCHAS.md`** — added G2: "Prompt scale must match production master scale". Includes the pre-flight check command.
 4. **No master CSV mutations.** Existing Sonar+Claude rows are unchanged.
 5. **Full ~24,221-obs rescore (when it ships)** will produce 1-5 integer scores, compatible with existing rows, no schema migration needed.
 
@@ -45,7 +45,7 @@ Both required to GO for full ~24,221-obs Qwen rescore.
 
 ## Repo location
 - `decisions/decisions_log_entry_2026_06_14_prescience_scale_1_5_v1.md` (this file)
-- `Perplexity_Only/OLLAMA_GOTCHAS.md` (G2 entry)
+- `Perplexity_Reference/OLLAMA_GOTCHAS.md` (G2 entry)
 - `scripts/run_prescience_calibration_v7_qwen_30obs.py`
 - Skill update: `local-model-upgrade-gates` user library (skill_id `0fda0938-7ab8-4670-838a-70b19bcb4b49`), fixture v2.
 

@@ -44,7 +44,7 @@
 
 **Context:** Pete flagged "audit the entire prescience architecture locally on the Mac and at GitHub. It used to be simple. Now, I don't think I can explain the process or the files used." A prior findings report exists at `Archive/decisions/prescience_architecture_audit_v1.md` (2026-06-15) with F1-F10 enumerated. Gates v1.7.0 ship.
 
-**Decision:** Write the missing **architecture MAP** at `Perplexity_Only/PRESCIENCE_ARCHITECTURE.md` — companion to (not replacement for) the findings report. The findings report says *what's broken*; the architecture map says *how the system actually works*.
+**Decision:** Write the missing **architecture MAP** at `Perplexity_Reference/PRESCIENCE_ARCHITECTURE.md` — companion to (not replacement for) the findings report. The findings report says *what's broken*; the architecture map says *how the system actually works*.
 
 **Rationale:** Pete's stated problem is explanatory, not diagnostic. He has the F1-F10 list. What he doesn't have is one document where the file inventory, schemas, Path A/B flows, Phase 1 join contract, and lag points are all laid out side by side. Two docs, two purposes — neither subsumes the other.
 
@@ -76,7 +76,7 @@
 | `49f33d3f` | kastner-aberdeen-wiki | Hand-authored v2.0 wiki page + patched `RELEASE_NOTES_v1_6_2.md` |
 | `53fc748c` | aberdeen-group-archive | `reembed_single_page_v1.py` (surgical embedding repair) |
 | `229843c4` | aberdeen-group-archive | `06_emit_scaffolding_v5.py` (fix .gitignore + qwen3.5 fallback) |
-| `0f5c9d71` | aberdeen-group-archive | `Perplexity_Only/PRESCIENCE_ARCHITECTURE.md` (§11v D6 map) |
+| `0f5c9d71` | aberdeen-group-archive | `Perplexity_Reference/PRESCIENCE_ARCHITECTURE.md` (§11v D6 map) |
 
 ---
 

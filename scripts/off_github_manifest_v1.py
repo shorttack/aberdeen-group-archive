@@ -42,7 +42,7 @@ IMAGES = r"tiff?|jpe?g|png|gif|heic"
 ARCHIVAL = re.compile(rf"\.({DOCS})$", re.I)  # images added with --include-images
 SHALLOW_ROOTS = ("/private/tmp/FLORIDA",)  # only top-level files: where originals land; subfolders are OCR scratch
 SKIP_PARTS = {".git", "Library", ".Trash", "__pycache__", "node_modules", ".venv", "venv",
-              "Perplexity_Only", "_local_backups", "_master_backups", ".cache", ".Spotlight-V100",
+              "Perplexity_Only", "Perplexity_Reference", "_local_backups", "_master_backups", ".cache", ".Spotlight-V100",
               ".DocumentRevisions-V100", ".fseventsd"}
 SF_DATALESS = 0x40000000
 MIN_SCATTER = 1_000_000  # only size-match files >= 1 MB during the home scan

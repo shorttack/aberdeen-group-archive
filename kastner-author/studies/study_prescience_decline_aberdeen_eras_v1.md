@@ -9,7 +9,7 @@ subject_domain: ["technology-industry-history", "research-methodology", "prescie
 license: "CC BY 4.0"
 status: "draft — results pending SH sweep completion (~2026-06-16 PM)"
 sources:
-  - "Perplexity_Only/sh_sweep_le_2015_results.csv (PID 59349, 8,659 obs, anchor ≤ 2015)"
+  - "Perplexity_Reference/sh_sweep_le_2015_results.csv (PID 59349, 8,659 obs, anchor ≤ 2015)"
   - "_master_observations.csv (post-SH-extend, 23,926 rows × 31 cols, SHA 83f97b38…)"
   - "_master_studies.csv (1,452 entries)"
   - "Archive/decisions/hypothesis_analyst_quality_decline_v1.md (pre-registered hypothesis, 2026-06-16 08:47 ET)"
@@ -43,7 +43,7 @@ If observable prescience tracks this evolution, the archive carries a measurable
 
 ### Data
 
-- **Primary source**: `Perplexity_Only/sh_sweep_le_2015_results.csv` produced by `scripts/run_prescience_short_horizon_v8.py` against 8,659 observations.
+- **Primary source**: `Perplexity_Reference/sh_sweep_le_2015_results.csv` produced by `scripts/run_prescience_short_horizon_v8.py` against 8,659 observations.
 - **Join key**: `obs_id` (results) ↔ `obs_id` (`_master_observations.csv`) for `methodology_code` and `study_id`.
 - **Anchor source**: `anchor_year` column in results CSV (resolved by `anchor_year_resolver_v2`; 73.7% from `obs.year_observed`, 26.3% from `study.date` fallback).
 - **Score columns**: `prescience_3y` and `prescience_5y`, both on the locked canonical 0–5 scale (per `decisions_log_entry_2026_06_14_prescience_scale_1_5_v1.md` and SH spec v3).
@@ -158,11 +158,11 @@ To reproduce the results in this study after the SH sweep completes:
 ```bash
 cd ~/Desktop/Archive/aberdeen-group-archive
 python3 scripts/run_quality_decline_tests_v1.py \
-  --results Perplexity_Only/sh_sweep_le_2015_results.csv \
+  --results Perplexity_Reference/sh_sweep_le_2015_results.csv \
   --obs _master_observations.csv \
   --studies _master_studies.csv \
-  --output Perplexity_Only/study_prescience_decline_results_v1.json \
-  --md Perplexity_Only/study_prescience_decline_results_v1.md
+  --output Perplexity_Reference/study_prescience_decline_results_v1.json \
+  --md Perplexity_Reference/study_prescience_decline_results_v1.md
 ```
 
 The `run_quality_decline_tests_v1.py` script will be authored after the sweep completes, committed to `scripts/`, and referenced from this study's bibliography. The script's output JSON + Markdown will populate the [TBD] sections of this document, and the final study will be committed as a versioned snapshot.

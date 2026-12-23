@@ -5,6 +5,8 @@ category-creation engagement (2002–2004). These files include strategy
 presentations, contracts, workshop materials, analytical models, and the
 critical DiFranco board report that laid out the entire vision.
 
+> Studies 03, 05, 06 and 19 were moved to the private source repository on 2026-12-23. The counts and descriptions below cover the full original set.
+
 ## Collection Summary
 
 | Metric | Value |

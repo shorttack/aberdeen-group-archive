@@ -8,7 +8,7 @@
 
 This release adds **17 video transcripts** to the Kastner Aberdeen Archive, spanning **1988 through 2003**. The set includes Pete Kastner's internal DEC "Blue Monday" sales-training session on DECtp vs. IBM (1988) and his on-camera CNBC and NBC Nightly News coverage of the 2003 SARS outbreak's impact on the electronics supply chain.
 
-Schema is unchanged from v1.6.0. This is a content-only release plus a major documentation reorganization (new `Perplexity_Only/` directory and `MASTERS_NOTES.md` v2).
+Schema is unchanged from v1.6.0. This is a content-only release plus a major documentation reorganization (new `Perplexity_Reference/` directory and `MASTERS_NOTES.md` v2).
 
 ## What's new
 
@@ -52,8 +52,8 @@ All 295 new observation IDs follow the canonical `<study_id>-OBS-NNN` format per
 
 ### Documentation reorganization
 
-- **New** `Perplexity_Only/` directory at repo root and at `~/Desktop/Archive/` for AI-agent operating context. See `Perplexity_Only/README.md`.
-- **New** `Perplexity_Only/MASTERS_NOTES.md` (v2, 329 lines) — authoritative reference for the seven master CSVs. Supersedes the 2026-05-24 v1 (which documented a pre-2026-05-26-M:N-refactor schema and had become misleading).
+- **New** `Perplexity_Only/` directory at repo root and at `~/Desktop/Archive/` for AI-agent operating context. See `Perplexity_Reference/README.md`. (The repo copy was renamed `Perplexity_Reference/` on 2026-12-23.)
+- **New** `Perplexity_Reference/MASTERS_NOTES.md` (v2, 329 lines) — authoritative reference for the seven master CSVs. Supersedes the 2026-05-24 v1 (which documented a pre-2026-05-26-M:N-refactor schema and had become misleading).
 
 ## Compatibility
 
@@ -67,15 +67,15 @@ Carried into the next release cycle (does not block v1.6.1):
 
 1. **2,399 non-canonical legacy observation IDs** remain in `_master_observations.csv` (8.5% of total). These predate the §21 Universal Normalizer (2026-05-24) and are tagged in `legacy_obs_id`. A batch normalizer pass is planned.
 2. **Entity canonicalization sweep** — `_master_entities.csv` has known duplicate candidates (variants of the same entity not yet merged into a single canonical row).
-3. **Skill amendments** for `kastner-archive-pipeline`, `archival-ingest` v20, and `kastner-new-day` to gate on `Perplexity_Only/MASTERS_NOTES.md` at thread-start — patches in progress.
+3. **Skill amendments** for `kastner-archive-pipeline`, `archival-ingest` v20, and `kastner-new-day` to gate on `Perplexity_Reference/MASTERS_NOTES.md` at thread-start — patches in progress.
 4. **`kastner-archive-pipeline` §11v shape audit query** — needs `/` → `//` correction for integer-division of `decades_covered`.
 
 ## Files of interest in this release
 
 - `archive_masters/_master_*.csv` — the six updated master tables.
 - `archive_masters/archive_masters_pre_passb_v2_20260612T172545Z/` — pre-merge backups.
-- `Perplexity_Only/MASTERS_NOTES.md` — **MUST READ before any masters edit.**
-- `Perplexity_Only/README.md` — directory purpose.
+- `Perplexity_Reference/MASTERS_NOTES.md` — **MUST READ before any masters edit.**
+- `Perplexity_Reference/README.md` — directory purpose.
 - `scripts/apply_passb_transcripts_v2.py` — the apply script that produced this state (shipped earlier today as commit `a0843112`).
 - `RELEASE_NOTES_v1.6.1.md` — this file.
 - `_decisions_log.md` — full §11u-cont Pass B narrative.

@@ -2,7 +2,7 @@
 
 **Raised**: 2026-06-16 08:47 EDT
 **By**: Pete Kastner (mid-SH-sweep observation)
-**Status**: HYPOTHESIS — testable against `Perplexity_Only/sh_sweep_le_2015_results.csv` once PID 59349 completes (~17:30 ET tonight)
+**Status**: HYPOTHESIS — testable against `Perplexity_Reference/sh_sweep_le_2015_results.csv` once PID 59349 completes (~17:30 ET tonight)
 **Refs**: `Archive/logs/log_entry_2026_06_16_sh_calibration_and_sweep_launch_v1.md` (sweep launch); `Archive/decisions/decisions_log_entry_2026_06_15_short_horizon_prescience_v3.md` (SH spec v3)
 
 ---
@@ -44,7 +44,7 @@ Bin the 8,659 results by decade of `anchor_year` and compute mean `prescience_3y
 Sharpness of the decline is the signal — a flat profile or a U-shape disconfirms.
 
 ### Test 2 — Author-level prescience (most decisive)
-Join `Perplexity_Only/sh_sweep_le_2015_results.csv` ⨝ `_master_observations.csv` ⨝ `_master_studies.csv` on `study_id`. Aggregate by `_master_studies.author`, restrict to authors with **≥10 obs in the sweep**, rank by mean prescience (3y and 5y separately).
+Join `Perplexity_Reference/sh_sweep_le_2015_results.csv` ⨝ `_master_observations.csv` ⨝ `_master_studies.csv` on `study_id`. Aggregate by `_master_studies.author`, restrict to authors with **≥10 obs in the sweep**, rank by mean prescience (3y and 5y separately).
 
 Predictions:
 - Top of the ranking skews to early-Aberdeen names (Kastner, Yphantis, et al.).
@@ -97,7 +97,7 @@ Preference: **Approach B for the first cut.** Simpler, fewer assumptions, plenty
 
 ## Refs
 
-- Sweep manifest: `Perplexity_Only/sh_sweep_le_2015_manifest_v1.csv` (8,659 obs, anchor ≤ 2015)
-- Sweep results (in-flight): `Perplexity_Only/sh_sweep_le_2015_results.csv` (PID 59349)
-- Calibration results: `Perplexity_Only/sh_calibration_results.csv` (100 obs, anchor ≤ 2020)
-- Calibration gates report: `Perplexity_Only/sh_calibration_gates_report.md`
+- Sweep manifest: `Perplexity_Reference/sh_sweep_le_2015_manifest_v1.csv` (8,659 obs, anchor ≤ 2015)
+- Sweep results (in-flight): `Perplexity_Reference/sh_sweep_le_2015_results.csv` (PID 59349)
+- Calibration results: `Perplexity_Reference/sh_calibration_results.csv` (100 obs, anchor ≤ 2020)
+- Calibration gates report: `Perplexity_Reference/sh_calibration_gates_report.md`

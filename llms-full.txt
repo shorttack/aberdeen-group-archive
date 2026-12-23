@@ -127,7 +127,7 @@ A complete client-engagement archive showing the Aberdeen RAMP (Rapid Accurate M
 - [midline-storage-white-paper-jun2003](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/midline-storage-white-paper-jun2003) — Midline storage white paper (Jun 2003)
 - [snap-appliance-snapshot-2003](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/snap-appliance-snapshot-2003) — Snap Appliance competitor snapshot
 - [technology-themes-2003-04](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/technology-themes-2003-04) — 2003-04 technology themes
-- [RAMP Interview Notes/](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/RAMP%20Interview%20Notes) — Customer interview transcripts and survey responses
+- [RAMP Interview Notes/](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/RAMP%20Interview%20Notes) — Survey instruments (interview transcripts are held privately)
 - [Internal Project Files/](https://github.com/shorttack/aberdeen-group-archive/tree/main/project-examples/maxtor-storage/Internal%20Project%20Files) — Engagement-team correspondence and working drafts
 
 ### 6. Sun Microsystems AS/400 RAMP Project Directory (2002)

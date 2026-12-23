@@ -7,15 +7,22 @@
 
 **Current ship state:** EOD batch commit, archive + wiki
 
-**Counts:** 74 open · 0 in progress · 24 done · 0 deferred · 6 dropped
+**Counts:** 80 open · 0 in progress · 24 done · 0 deferred · 6 dropped
 
 ## Next up
 
-### P2 — This week (9)
+### P1 — Today (1)
+
+- [ ] **Check every reference in the masters against its source, and fix what is wrong** `masters-reference-truth-check` — masters,entities,ingest · owner agent
+
+### P2 — This week (12)
 
 - [ ] **§11u-cont-tail Investigate `wiki/technologies/tech-006.md` (raised 2026-06-13 AM). Filename pattern `tech-NNN` is a fallback slug, …** `11u-cont-tail-investigate-wiki-technologies-tech-006.md-rais` — wiki
 - [ ] **§11u-cont-tail Reconcile +49 master_technologies vs +48 wiki technology pages (1 short, raised 2026-06-13 AM). Phase 1+2 added 49 tech rows …** `11u-cont-tail-reconcile-49-mastertechnologies-vs-48-wiki-tec` — pipeline,wiki
 - [ ] **§11v-cont OCR-garbage study `ra-web-site-search-3910-sli-16eb05` (raised 2026-06-13 AM mid-session). Confirmed on Mac via shape-audit …** `11v-cont-ocr-garbage-study-ra-web-site-search-3910-sli-16eb0`
+- [ ] **Clean up ~/Archive/Perplexity_Only (12 GB)** `clean-up-perplexity-only-directory` — storage,hygiene · owner pete
+- [ ] **DECISION: Maxtor source files, remaining follow-up** `decide-maxtor-names-and-git-history` — privacy,masters,decision · owner pete
+- [ ] **DECISION: approve the Safeway corrections in Memoir Volume 1** `decide-memoir-safeway-edits` — memoir,decision · owner pete
 - [ ] **Re-run scripts/off_github_manifest_v1.py after the capture and repo moves** `re-run-scripts-off-github-manifest-v1.py-after-the-capture-a` — maintenance
 - [ ] **Update kastner-new-day and kastner-github skills for the CSV worklist (wl + render, no hand-edits of WORKLIST.md)** `update-kastner-new-day-and-kastner-github-skills-for-the-csv` — skill
 - [ ] **v1.8.0 BACKLOG — `_master_studies.csv` row delta 1452→1453 (raised 2026-06-19 PM §11x). Phase 1 reported 1453 studies — one above the …** `v1.8.0-backlog-masterstudies.csv-row-delta-1452-1453-raised` — pipeline,masters
@@ -23,12 +30,14 @@
 - [ ] **Trash stuck scratch folder (raised 2026-12-20). `~/Desktop/Archive/Perplexity_Only/transfer/bridge_test_extract_20261220/` (scratch copy of …** `trash-stuck-scratch-folder-raised-2026-12-20.-desktop-archiv` — hygiene · bridge
 - [ ] **11j. Resolve dual scripts directories (~/Desktop/Archive/aberdeen-group-archive/scripts/build/ vs /Archive/scripts/)** `resolve-dual-scripts-directories-desktop-archive-aberdeen-gr` — v1.6 · pipeline,prescience,wiki,embeddings
 
-### P3 — This release (28)
+### P3 — This release (30)
 
 - [ ] **§11p Git-author password leak postmortem (new, raised 2026-06-01) — write a forever-archive memo on the credential exposure: how `git …** `11p-git-author-password-leak-postmortem-new-raised-2026-06-0`
 - [ ] **§11v Skill amendments for D3 standing rule (raised 2026-06-13 PM). Add to `kastner-archive-pipeline` and `kastner-github` skills: …** `11v-skill-amendments-for-d3-standing-rule-raised-2026-06-13` — pipeline,skill
 - [ ] **Annals manuscript Two Transactions per Screen: image checks and submission decision** `annals-manuscript-two-transactions-per-screen-image-checks-a` — florida · owner pete
 - [ ] **`CANONICAL_IDS.md` back-fill for slugs formalized this session but not yet listed there: `oltp` (already implicitly canonical, add row); …** `canonicalids.md-back-fill-for-slugs-formalized-this-session`
+- [ ] **DECISION: move the court reel PDFs to Google Drive for archive** `decide-move-ocr-reels-to-google-drive` — florida,storage,decision · owner pete
+- [ ] **DECISION: replace the archive's OCR text for the FLORIDA court reels with the new OCR** `decide-replace-florida-reel-ocr` — florida,decision · owner pete
 - [ ] **FLORIDA row 191: add the 2013 4–3 Accenture recommendation to DCF-ITN findings, One Model and README** `florida-row-191-add-the-2013-4-3-accenture-recommendation-to` — florida
 - [ ] **`kastner-archive-pipeline` skill update: detect-and-backfill mode for ship-gate scripts (raised 2026-06-18 PM-3). F3 dry-run aborted with …** `kastner-archive-pipeline-skill-update-detect-and-backfill-mo` — pipeline,skill
 - [ ] **`_master_observations.csv` 14-col schema migration audit (raised 2026-06-18 PM-3 during cutover pre-commit). Pre-commit `git status` showed …** `masterobservations.csv-14-col-schema-migration-audit-raised` — masters
@@ -194,10 +203,10 @@ Decisions log: `src WORKLIST.md L57-L74`
 - Archive repo (`shorttack/aberdeen-group-archive`):
   - `scripts/pipeline_canonical_v2.sh` (new; dry-run-safe orchestrator)
   - `scripts/legacy_moves_v1.sh` + `legacy_moves_v1_msg.txt` (new; Pete runs to trigger **61** `git mv`s; NOT 62 — `_llm_helper_v1.py` held back as noted above)
-  - `Perplexity_Only/history/kastner-archive-pipeline_SKILL_v1_7_backup.md` + `_v1_8.md` + `_v1_9.md` (skill snapshots for v1.7 baseline + both today's patches)
+  - `Perplexity_Reference/history/kastner-archive-pipeline_SKILL_v1_7_backup.md` + `_v1_8.md` + `_v1_9.md` (skill snapshots for v1.7 baseline + both today's patches)
   - `_decisions_log.md` entry (2026-07-08 close-out)
   - `WORKLIST_2026_07_08.md` → `WORKLIST.md` (mirror rule A)
-  - **(Already shipped mid-session, note only)**: `Perplexity_Only/CANONICAL_IDS.md` v2 at commit `6e2b4a5b`
+  - **(Already shipped mid-session, note only)**: `Perplexity_Reference/CANONICAL_IDS.md` v2 at commit `6e2b4a5b`
 - Wiki repo (`shorttack/kastner-aberdeen-wiki`):
   - `wiki/themes/kastner-archive-shape-live.md` (updated content) — requires surgical Phase 5 re-embed on Mac after Pete pulls, to update `kw ask` retrieval.
   - `requirements.txt` (refreshed for Python 3.14 + real dep list)
@@ -208,7 +217,7 @@ Decisions log: `src WORKLIST.md L599-L666`
 
 - [x] v1.8.0 ORIG ITEM (now CLOSED, kept for context) — calibration A/B scoping note (raised 2026-06-19 AM; unblocked AM-3 with 220 scorable … `v1.8.0-orig-item-now-closed-kept-for-context-calibration-a-b` — done 2026-12-21
 - [x] Junk file cleanup hardening — Phase 3-6 wrapper script quoting (raised 2026-06-18 PM-3). Pre-commit `git status` surfaced 5 terminal-typo … `junk-file-cleanup-hardening-phase-3-6-wrapper-script-quoting` — done 2026-12-21
-- [x] Untracked work catalog (raised 2026-06-18 PM-3). On Mac after cutover: 10+ files under `Perplexity_Only/` (SH calibration outputs), 10+ … `untracked-work-catalog-raised-2026-06-18-pm-3.-on-mac-after` — done 2026-12-21
+- [x] Untracked work catalog (raised 2026-06-18 PM-3). On Mac after cutover: 10+ files under `Perplexity_Reference/` (SH calibration outputs), 10+ … `untracked-work-catalog-raised-2026-06-18-pm-3.-on-mac-after` — done 2026-12-21
 - [x] Build `Pete_Only/` directory at `~/Desktop/Archive/Pete_Only/` (today, after the 3 tail items above are scoped). Companion to … `build-peteonly-directory-at-desktop-archive-peteonly-today-a` — done 2026-12-21
 - [x] Confirm Zenodo DOI minted for v1.6.1 (next session). Webhook fired 2026-06-13 ~11:55 UTC. Check … `confirm-zenodo-doi-minted-for-v1.6.1-next-session.-webhook-f` — done 2026-12-21
 - [x] §11u-cont Pass B Mac merge + downstream pipeline (next session's primary task). Pete on Mac: `11u-cont-pass-b-mac-merge-downstream-pipeline-next-session-s` — done 2026-12-21
@@ -237,4 +246,4 @@ Decisions log: `src WORKLIST.md L599-L666`
 - [x] 11d. Identify the 1 remaining `[DEFERRED]` study + the 1 `NULL`-prescience study `identify-the-1-remaining-deferred-study-the-1-null-prescienc` — done
 - [x] 11i. Fix `datetime.utcnow()` deprecation in `roll_up_prescience_v3.py` `fix-datetime.utcnow-deprecation-in-rolluppresciencev3.py` — dropped
 
-_Rendered 2026-12-21T23:03Z by render_worklist_v1.py_
+_Rendered 2026-12-23T21:01Z by render_worklist_v1.py_

@@ -44,7 +44,7 @@
 
 **Question.** Preseed-skip rows are observations the LH (long-horizon, 10y window) driver deferred because of a preseed-suppression rule (e.g., the entity/tech was preseeded as low-prescience and the observation didn't override). Should the SH driver (v8, new for v1.7.0) honor that suppression and skip them too, or score them normally?
 
-**Decision.** Pete chose **A — score normally under SH.** Rationale documented in `Perplexity_Only/F7_preseed_skip_sh_treatment_decision_v1.md` (89 LOC). The preseed rule is fundamentally a **long-horizon** rule: it says "this entity/tech is preseeded as low-prescience over the full 10y window, so an observation about it isn't worth scoring against that LH window unless it explicitly overrides." A 5y SH window doesn't trigger that suppression — the entity/tech might have been preseeded low at 10y but plausibly high at 3y/5y (or vice versa).
+**Decision.** Pete chose **A — score normally under SH.** Rationale documented in `Perplexity_Reference/F7_preseed_skip_sh_treatment_decision_v1.md` (89 LOC). The preseed rule is fundamentally a **long-horizon** rule: it says "this entity/tech is preseeded as low-prescience over the full 10y window, so an observation about it isn't worth scoring against that LH window unless it explicitly overrides." A 5y SH window doesn't trigger that suppression — the entity/tech might have been preseeded low at 10y but plausibly high at 3y/5y (or vice versa).
 
 **Implications.**
 - Driver v8 (for SH) does NOT honor preseed-skip flags. It scores all observations against the SH window.
@@ -102,22 +102,22 @@ v1.7.0 is a **schema-and-discipline release**, not a corpus release. Corpus shap
 | Commit | Branch | Files | Purpose |
 |---|---|---|---|
 | `7935aec7` | archive/main | `scripts/promote_pass_c_to_master_v1.py` (overwrite) | **F2 closure** — byte-align to Mac §11v patch (211 lines) |
-| `5f945dd9` | archive/main | `scripts/add_row_class_to_prescience_scores_v1.py` (new, 251 LOC) + `scripts/retag_cloud_parse_fails_v1.py` (new, 154 LOC) + `Perplexity_Only/F7_preseed_skip_sh_treatment_decision_v1.md` (new, 89 LOC) | **F3 + F6 + F7 closure** — scripts + decision doc |
-| `a6c7a007` | archive/main | `Perplexity_Only/PRESCIENCE_ARCHITECTURE.md` (overwrite, rev2) + `Perplexity_Only/MASTERS_NOTES.md` (overwrite, v3) + `Perplexity_Only/RELEASE_NOTES_v1_7_0.md` (new, 205 LOC) | **Docs batch** — close F2/F3/F6/F7 in architecture map + masters notes; release notes for v1.7.0 with Mac-side cutover runbook |
+| `5f945dd9` | archive/main | `scripts/add_row_class_to_prescience_scores_v1.py` (new, 251 LOC) + `scripts/retag_cloud_parse_fails_v1.py` (new, 154 LOC) + `Perplexity_Reference/F7_preseed_skip_sh_treatment_decision_v1.md` (new, 89 LOC) | **F3 + F6 + F7 closure** — scripts + decision doc |
+| `a6c7a007` | archive/main | `Perplexity_Reference/PRESCIENCE_ARCHITECTURE.md` (overwrite, rev2) + `Perplexity_Reference/MASTERS_NOTES.md` (overwrite, v3) + `Perplexity_Reference/RELEASE_NOTES_v1_7_0.md` (new, 205 LOC) | **Docs batch** — close F2/F3/F6/F7 in architecture map + masters notes; release notes for v1.7.0 with Mac-side cutover runbook |
 | EOD (this commit) | archive/main | `WORKLIST.md` + `WORKLIST_2026_06_18.md` + this decisions log entry + `logs/log_entry_2026_06_18_v1_7_0_ship_gate_cleanup_v1.md` | **EOD batch** |
 
 ---
 
 ## Open follow-ups for next session
 
-1. **v1.7.0 Mac-side cutover** (top priority next session). Sequence per `Perplexity_Only/RELEASE_NOTES_v1_7_0.md` §"Pre-flight for the v1.7.0 cutover":
+1. **v1.7.0 Mac-side cutover** (top priority next session). Sequence per `Perplexity_Reference/RELEASE_NOTES_v1_7_0.md` §"Pre-flight for the v1.7.0 cutover":
    - `cd ~/Desktop/Archive/aberdeen-group-archive && git pull`
    - `cp scripts/add_row_class_to_prescience_scores_v1.py scripts/retag_cloud_parse_fails_v1.py ~/Desktop/Archive/scripts/`
    - F3 dry-run → diff distribution vs. expected (8119/64/4/253/0/0=8440) → `--commit`
    - F6 dry-run → diff against expected (exactly 12 rows touched) → `--commit`
    - Phase 1+2 rebuild on `~/Repos/kastner-aberdeen-wiki/`
    - Shape audit → must be 1453/23926/3276/4361/865-high (unchanged)
-   - Surgical Phase 5 re-embed of the 3 changed `Perplexity_Only/` docs only (PRESCIENCE_ARCHITECTURE.md, MASTERS_NOTES.md, RELEASE_NOTES_v1_7_0.md) via `reembed_single_page_v1.py`
+   - Surgical Phase 5 re-embed of the 3 changed `Perplexity_Reference/` docs only (PRESCIENCE_ARCHITECTURE.md, MASTERS_NOTES.md, RELEASE_NOTES_v1_7_0.md) via `reembed_single_page_v1.py`
    - If counts drift from prediction: sandbox patches MASTERS_NOTES/PRESCIENCE_ARCHITECTURE/RELEASE_NOTES + ships doc-only update commit before tag
 2. **Tag v1.7.0 + GitHub Release** after cutover green. Proposed title: "Multi-Horizon Prescience: row_class discipline + cloud parse-fail retag". Body: RELEASE_NOTES_v1_7_0.md.
 3. **Six should-fix items NOT in v1.7.0** (per the §11v audit findings report): F1 (stray artifacts at repo root), F4 (scorer_version naming drift), F5 (1,106 cloud rows have `elapsed_sec='0.0'`), F8 (pass_c_prefilter_v1 unmodeled in v8 spec), F9, F10. Defer to v1.7.1 or v1.8.
@@ -126,4 +126,4 @@ v1.7.0 is a **schema-and-discipline release**, not a corpus release. Corpus shap
 
 ---
 
-_Pete's standing rule (D3 from §11v): production master moves require preauthorization. This segment touched no masters — only `Perplexity_Only/` docs, `scripts/`, and (in EOD) `WORKLIST.md`. Rule respected._
+_Pete's standing rule (D3 from §11v): production master moves require preauthorization. This segment touched no masters — only `Perplexity_Reference/` docs, `scripts/`, and (in EOD) `WORKLIST.md`. Rule respected._

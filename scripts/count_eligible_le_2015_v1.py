@@ -24,8 +24,8 @@ from anchor_year_resolver_v2 import resolve_anchor_year, AnchorResolutionError  
 REPO_ROOT = Path.cwd()
 OBS_CSV = REPO_ROOT / "_master_observations.csv"
 STUDIES_CSV = REPO_ROOT / "_master_studies.csv"
-TIER_A = REPO_ROOT / "Perplexity_Only" / "prescience_tier_a_sample_v1.csv"
-TIER_B = REPO_ROOT / "Perplexity_Only" / "prescience_tier_b_sample_v1.csv"
+TIER_A = REPO_ROOT / "Perplexity_Reference" / "prescience_tier_a_sample_v1.csv"
+TIER_B = REPO_ROOT / "Perplexity_Reference" / "prescience_tier_b_sample_v1.csv"
 
 
 def load_obs_ids(path: Path) -> set:

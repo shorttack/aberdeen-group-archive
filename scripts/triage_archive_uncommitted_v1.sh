@@ -25,9 +25,9 @@ classify() {
         # The literal junk filename
         '"\\012"'|*'\012'*) echo "JUNK" ;;
         # v1.8.0 quotations research outputs
-        Perplexity_Only/quality_decline_*) echo "V1_8_RESEARCH" ;;
-        Perplexity_Only/sh_calibration_*) echo "V1_8_RESEARCH" ;;
-        Perplexity_Only/sh_sweep_*) echo "V1_8_RESEARCH" ;;
+        Perplexity_Reference/quality_decline_*) echo "V1_8_RESEARCH" ;;
+        Perplexity_Reference/sh_calibration_*) echo "V1_8_RESEARCH" ;;
+        Perplexity_Reference/sh_sweep_*) echo "V1_8_RESEARCH" ;;
         kastner-author/quotations/*) echo "V1_8_RESEARCH" ;;
         scripts/audit_abandoned_qwen*) echo "V1_8_RESEARCH" ;;
         scripts/qwen_master_kappa*) echo "V1_8_RESEARCH" ;;

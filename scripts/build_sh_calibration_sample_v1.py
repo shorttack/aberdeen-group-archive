@@ -3,7 +3,7 @@
 build_sh_calibration_sample_v1.py — Stratified 100-obs short-horizon calibration sample.
 
 Spec: short_horizon_calibration_plan_v1.md
-Sister to: Tier A stratification (`Perplexity_Only/prescience_tier_a_sample_v1.csv`)
+Sister to: Tier A stratification (`Perplexity_Reference/prescience_tier_a_sample_v1.csv`)
 
 What this does:
   1. Load _master_observations.csv + _master_studies.csv
@@ -29,7 +29,7 @@ Usage:
   python3 build_sh_calibration_sample_v1.py \
     --obs        ~/Desktop/Archive/aberdeen-group-archive/_master_observations.csv \
     --studies    ~/Desktop/Archive/aberdeen-group-archive/_master_studies.csv \
-    --tier-a     ~/Desktop/Archive/aberdeen-group-archive/Perplexity_Only/prescience_tier_a_sample_v1.csv \
+    --tier-a     ~/Desktop/Archive/aberdeen-group-archive/Perplexity_Reference/prescience_tier_a_sample_v1.csv \
     --tier-b     ~/Desktop/Archive/pass_c_v6_tier_b_results.csv \
     --output     ~/Desktop/Archive/prescience_calibration_sh_sample_v1.csv \
     --target-n   100 \

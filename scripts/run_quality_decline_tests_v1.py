@@ -18,9 +18,9 @@ Sentinel handling:
   -2   pending (window short) -> excluded from numerators, tracked
 
 Inputs (defaults assume repo root):
-  --sweep      Perplexity_Only/sh_sweep_le_2015_results.csv
+  --sweep      Perplexity_Reference/sh_sweep_le_2015_results.csv
   --master     _master_observations.csv
-  --outdir     Perplexity_Only/
+  --outdir     Perplexity_Reference/
 
 Outputs:
   quality_decline_tests_v1_report.json
@@ -31,9 +31,9 @@ Outputs:
 
 CLI:
   python3 scripts/run_quality_decline_tests_v1.py \
-      --sweep Perplexity_Only/sh_sweep_le_2015_results.csv \
+      --sweep Perplexity_Reference/sh_sweep_le_2015_results.csv \
       --master _master_observations.csv \
-      --outdir Perplexity_Only/
+      --outdir Perplexity_Reference/
 """
 import argparse
 import csv

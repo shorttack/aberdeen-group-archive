@@ -1,6 +1,6 @@
 ---
 name: local-model-upgrade-gates
-description: "Five-gate decision flow for evaluating ANY candidate local LLM (Qwen, Gemma, Llama, Mistral, etc.) before pulling and refactoring. Use when Pete receives a Perplexity Events notification about a new local model, asks 'should I upgrade to model X', mentions a new Ollama release, or proposes swapping the LOCAL_MODEL constant in _llm_helper. Codifies the lesson from §11q (2026-06-02): a 20 GB Qwen 3.6 pull + 4 hours of bug-chasing was avoidable with 5 minutes of paper review. Gate 0 (added 2026-06-14) requires reading Perplexity_Only/OLLAMA_GOTCHAS.md so institutional memory enters the evaluation before benchmark reading. Locks identical fixtures (Phase 3 wiki gen + kw_ask synthesis + Pass C scoring) across all future evaluations so models are comparable apples-to-apples regardless of family."
+description: "Five-gate decision flow for evaluating ANY candidate local LLM (Qwen, Gemma, Llama, Mistral, etc.) before pulling and refactoring. Use when Pete receives a Perplexity Events notification about a new local model, asks 'should I upgrade to model X', mentions a new Ollama release, or proposes swapping the LOCAL_MODEL constant in _llm_helper. Codifies the lesson from §11q (2026-06-02): a 20 GB Qwen 3.6 pull + 4 hours of bug-chasing was avoidable with 5 minutes of paper review. Gate 0 (added 2026-06-14) requires reading Perplexity_Reference/OLLAMA_GOTCHAS.md so institutional memory enters the evaluation before benchmark reading. Locks identical fixtures (Phase 3 wiki gen + kw_ask synthesis + Pass C scoring) across all future evaluations so models are comparable apples-to-apples regardless of family."
 metadata:
   author: pete-kastner
   version: '1.4'
@@ -46,13 +46,12 @@ Gates are sequential. Each is a STOP point if the candidate fails. Document the 
 
 ### Gate 0 — Read the gotchas ledger (cost: 60 sec, 1 file fetch)
 
-**Goal:** before doing ANY analysis on a candidate, read `Perplexity_Only/OLLAMA_GOTCHAS.md` end-to-end. This is the canonical, append-only ledger of every Ollama / local-LLM landmine we've stepped on. Skipping this gate caused us to re-discover the Qwen 3.x `think:false` requirement on 2026-06-14, ~2 weeks after first finding it.
+**Goal:** before doing ANY analysis on a candidate, read `Perplexity_Reference/OLLAMA_GOTCHAS.md` end-to-end. This is the canonical, append-only ledger of every Ollama / local-LLM landmine we've stepped on. Skipping this gate caused us to re-discover the Qwen 3.x `think:false` requirement on 2026-06-14, ~2 weeks after first finding it.
 
 **Fetch command:**
 
 ```bash
-gh api -H "Accept: application/vnd.github.raw" \
-  /repos/shorttack/aberdeen-group-archive/contents/Perplexity_Only/OLLAMA_GOTCHAS.md
+cat ~/Archive/aberdeen-group-archive/Perplexity_Reference/OLLAMA_GOTCHAS.md
 ```
 
 **Process:**
@@ -111,7 +110,7 @@ This gate has no judgment calls and no quality assessment. It exists purely to e
 | **Phase 3 wiki generation** | Template-following: render structured CSV fields as Obsidian Markdown with YAML frontmatter + fixed section headers. Discipline > creativity. | Stable long-context reading of the CSV row + masters context. Acceptable Markdown structural fidelity over ~1,400 pages. | Math reasoning. Coding. Multimodality. Long thinking traces. |
 | **kw_ask synthesis** | Faithful extractive Q&A over retrieved bge-m3 passages. Citation discipline: cite passage IDs that appear in input; never invent. | Concise prose. Refusing to answer when context is insufficient. | Math reasoning. Coding. Agentic tool use. Multimodality. |
 | **Pass C prescience scoring** | Calibrated numeric output (0-100) with structured JSON. Consistent rationale formatting. | Light reasoning to compare prediction → outcome. Tolerance for ambiguous evidence. | Coding. Multimodality. Visual reasoning. |
-| **Kastner-voice narrative drafting** (added 2026-09-01) | Voice fidelity to `Perplexity_Only/kastner_voice_prompt_v1.md`: correct we/I split, thesis discipline (Kastner argues to a point), the 8 rhetorical moves used only where they earn their place, no invented facts. | Citation-tag placement in `[study-<id>]` form for `convert_citations.py`, concrete-number anchoring, register shifts to fit the passage, honest "what I got wrong" reckoning. | Coding. Math. Multimodality. Agentic tool use. |
+| **Kastner-voice narrative drafting** (added 2026-09-01) | Voice fidelity to `Perplexity_Reference/kastner_voice_prompt_v1.md`: correct we/I split, thesis discipline (Kastner argues to a point), the 8 rhetorical moves used only where they earn their place, no invented facts. | Citation-tag placement in `[study-<id>]` form for `convert_citations.py`, concrete-number anchoring, register shifts to fit the passage, honest "what I got wrong" reckoning. | Coding. Math. Multimodality. Agentic tool use. |
 
 **Workload 4 verdict (resolved 2026-09-07).** Fixture: `DB_LONGITUDINAL_DOSSIER_v2.md` at `_skills/local-model-upgrade-gates/assets/fixtures/workload4_databases/` (gold reference deferred, Option B). Five-model bakeoff run `20260906T220000Z`, blind-ranked by Pete on voice, factual fidelity, thesis discipline, and usefulness:
 
@@ -307,13 +306,13 @@ For all families, prefer MLX-native tags over GGUF on Pete's M4 Pro Mac mini. ML
 
 ## External Companion Files (not in skill, but required reading)
 
-- `Perplexity_Only/OLLAMA_GOTCHAS.md` in `shorttack/aberdeen-group-archive` — the append-only landmine ledger. Gate 0 reads this. Add entries here, not in this skill, when new gotchas surface in production. The repo file is the single source of truth so it's accessible from Mac, sandbox, and future sessions without loading this skill.
+- `Perplexity_Reference/OLLAMA_GOTCHAS.md` in `shorttack/aberdeen-group-archive` — the append-only landmine ledger. Gate 0 reads this. Add entries here, not in this skill, when new gotchas surface in production. The repo file is the single source of truth so it's accessible from Mac, sandbox, and future sessions without loading this skill.
 
 ## Quick Reference
 
 | Gate | Cost | What to do | Output |
 |---|---|---|---|
-| 0 | 60 sec | Fetch + read `Perplexity_Only/OLLAMA_GOTCHAS.md` | List of relevant G-entries + inherited payload changes |
+| 0 | 60 sec | Fetch + read `Perplexity_Reference/OLLAMA_GOTCHAS.md` | List of relevant G-entries + inherited payload changes |
 | 1 | 5 min | Read Kaitchup + ArtificialAnalysis | Stop OR proceed; quote regressions found |
 | 2 | 3 min | Map candidate gains to 3 workloads | Stop OR list workloads that benefit |
 | 3 | 10 min | Read 3 fixtures, predict failures | Stop OR document predictions |

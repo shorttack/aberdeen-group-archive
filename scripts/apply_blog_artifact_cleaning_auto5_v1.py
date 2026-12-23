@@ -31,7 +31,7 @@ def main() -> int:
     )
     ap.add_argument(
         "--candidates",
-        default=str(Path.home() / "Desktop/Archive/aberdeen-group-archive/Perplexity_Only/blog_artifact_cleaning_candidates_v2.csv"),
+        default=str(Path.home() / "Desktop/Archive/aberdeen-group-archive/Perplexity_Reference/blog_artifact_cleaning_candidates_v2.csv"),
     )
     ap.add_argument("--commit", action="store_true")
     args = ap.parse_args()
@@ -39,7 +39,7 @@ def main() -> int:
     master = Path(args.master)
     candidates_path = Path(args.candidates)
     stamp = utc_stamp()
-    audit_path = master.parent / "Perplexity_Only" / f"blog_artifact_cleaning_apply_auto5_v1_audit_{stamp}.csv"
+    audit_path = master.parent / "Perplexity_Reference" / f"blog_artifact_cleaning_apply_auto5_v1_audit_{stamp}.csv"
     backup_path = master.with_suffix(f".csv.bak_blog_artifact_auto5_{stamp}")
 
     with candidates_path.open(newline="") as f:

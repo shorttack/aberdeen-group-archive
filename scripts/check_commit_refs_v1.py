@@ -18,7 +18,7 @@ For each hash it reports:
                      exactly one current commit has the same subject + author date
                      -> proposed replacement given
   pruned             old commit still served by GitHub but has no current equivalent
-                     (typically a commit that only touched purged Perplexity_Only/ or
+                     (typically a commit that only touched purged Perplexity_Reference/ or
                      Pete_Only/ paths) -> cite a release tag or file path instead
   gone               not found anywhere (often not a commit at all — review)
 
@@ -37,7 +37,7 @@ import argparse, collections, csv, json, re, subprocess, sys
 from pathlib import Path
 
 EXT = {".md", ".txt", ".cff", ".json", ".yml", ".yaml", ".py", ".sh"}
-SKIP_DIRS = {".git", "node_modules", "data", "db", "Perplexity_Only", "Pete_Only", "__pycache__"}
+SKIP_DIRS = {".git", "node_modules", "data", "db", "Perplexity_Only", "Perplexity_Reference", "Pete_Only", "__pycache__"}
 URL = re.compile(r"github\.com/shorttack/([\w.-]+)/(?:commit|tree|blob)/([0-9a-f]{7,40})\b")
 KW = re.compile(r"(?i)\b(commit|sha|landed|pushed|merge[d]?|HEAD)\b[^\n]{0,40}?(?<![0-9a-f-])([0-9a-f]{7,40})(?![0-9a-f-])(?!…|\.\.\.)")
 

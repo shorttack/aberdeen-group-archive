@@ -8,7 +8,7 @@
 
 ## Overview
 
-This is a 50-page expert damages report prepared by Aberdeen Group (Hugh Bishop with Peter Kastner) for Safeway Inc.'s damages claim following a fire suppression system discharge at the Consonus data center in Portland, Oregon on February 22, 2002. The incident damaged Safeway's 40-node Teradata data warehouse system, resulting in 144+ hours of complete downtime, 111 hours of degraded performance, and extensive application recovery work.
+This is a 50-page expert damages report prepared by Aberdeen Group (Hugh Bishop with Peter Kastner) for Safeway Inc.'s damages claim following a fire suppression system discharge at the Consonus data center in Salt Lake City, Utah on February 6, 2002. The incident damaged Safeway's 40-node Teradata data warehouse system, resulting in 144+ hours of complete downtime, 111 hours of degraded performance, and extensive application recovery work.
 
 The report quantifies total damages at **$15,994,053.94** across three categories: direct recovery ($1.3M), direct replacement ($11.7M), and business interruption ($2.9M).
 

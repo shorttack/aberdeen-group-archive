@@ -148,10 +148,10 @@ verify_remote() {
   local badrefs
   badrefs="$(gh api /repos/shorttack/aberdeen-group-archive/contents/README.md --jq '.content' 2>/dev/null | base64 --decode 2>/dev/null | grep -ciE "$BANNED")"
   if [ "${badrefs:-1}" = 0 ]; then say "  [PASS] archive README: 0 banned phrases on remote"; else say "  [FAIL] archive README: $badrefs banned phrase(s) still on remote"; ok=0; fi
-  # 2. Perplexity_Only / _decisions_log must be absent from the remote tree
+  # 2. Perplexity_Only / Perplexity_Reference / _decisions_log must be absent from the remote tree
   local leak
-  leak="$(gh api '/repos/shorttack/aberdeen-group-archive/git/trees/main?recursive=1' --jq '.tree[].path' 2>/dev/null | grep -icE 'Perplexity_Only|_decisions_log')"
-  if [ "${leak:-1}" = 0 ]; then say "  [PASS] no Perplexity_Only/_decisions_log on remote tree"; else say "  [FAIL] $leak private path(s) still tracked on remote"; ok=0; fi
+  leak="$(gh api '/repos/shorttack/aberdeen-group-archive/git/trees/main?recursive=1' --jq '.tree[].path' 2>/dev/null | grep -icE 'Perplexity_Only|Perplexity_Reference|_decisions_log')"
+  if [ "${leak:-1}" = 0 ]; then say "  [PASS] no Perplexity_Only/Perplexity_Reference/_decisions_log on remote tree"; else say "  [FAIL] $leak private path(s) still tracked on remote"; ok=0; fi
   # 3. .zenodo.json version matches the release, if one was cut
   if [ -n "$RELEASE" ]; then
     local zver

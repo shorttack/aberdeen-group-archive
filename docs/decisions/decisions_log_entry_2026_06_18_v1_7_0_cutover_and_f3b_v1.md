@@ -173,21 +173,21 @@ Both `rm` commands ran without complications. F3b output staged cleanly.
 
 ---
 
-## Decision 4 — Phase 5 skip: Perplexity_Only/ docs are not in the wiki embedding index
+## Decision 4 — Phase 5 skip: Perplexity_Reference/ docs are not in the wiki embedding index
 
 ### Context
 
-The three Perplexity_Only/ docs that v1.7.0 added or modified are:
+The three Perplexity_Reference/ docs that v1.7.0 added or modified are:
 
-- `Perplexity_Only/PRESCIENCE_ARCHITECTURE.md` (rev2)
-- `Perplexity_Only/MASTERS_NOTES.md` (v3)
-- `Perplexity_Only/RELEASE_NOTES_v1_7_0.md` (NEW)
+- `Perplexity_Reference/PRESCIENCE_ARCHITECTURE.md` (rev2)
+- `Perplexity_Reference/MASTERS_NOTES.md` (v3)
+- `Perplexity_Reference/RELEASE_NOTES_v1_7_0.md` (NEW)
 
-PM-2's RELEASE_NOTES_v1_7_0.md said: "surgical Phase 5 re-embed for the 3 changed `Perplexity_Only/` docs only … via `reembed_single_page_v1.py`."
+PM-2's RELEASE_NOTES_v1_7_0.md said: "surgical Phase 5 re-embed for the 3 changed `Perplexity_Reference/` docs only … via `reembed_single_page_v1.py`."
 
 ### Diagnosis
 
-`grep -r "PRESCIENCE_ARCHITECTURE\|MASTERS_NOTES\|RELEASE_NOTES_v1_7_0" ~/Repos/kastner-aberdeen-wiki/wiki/ ~/Repos/kastner-aberdeen-wiki/scripts/` returned **zero matches**. The `Perplexity_Only/` directory lives in the archive repo only; it is not symlinked, not copied, not referenced from the wiki repo, and not part of any Phase 3 vault generation. It exists as agent-context only.
+`grep -r "PRESCIENCE_ARCHITECTURE\|MASTERS_NOTES\|RELEASE_NOTES_v1_7_0" ~/Repos/kastner-aberdeen-wiki/wiki/ ~/Repos/kastner-aberdeen-wiki/scripts/` returned **zero matches**. The `Perplexity_Reference/` directory lives in the archive repo only; it is not symlinked, not copied, not referenced from the wiki repo, and not part of any Phase 3 vault generation. It exists as agent-context only.
 
 ### Decision
 
@@ -286,8 +286,8 @@ Six items added to "Next up" in `WORKLIST_2026_06_18.md`:
 3. **`datetime.utcnow()` deprecation in `backfill_row_class_v1.py`** (Python 3.12+ DeprecationWarning; companion to long-standing items for `roll_up_prescience_v3.py` and `apply_passb_reconcile_v2.py`)
 4. **Junk file cleanup hardening — Phase 3-6 wrapper script quoting** (5 fresh + 5 older orphan files; root cause is `tee` quoting in the wrappers)
 5. **Commit signing setup on Mac** (restate of pre-existing 2026-06-13 item; now visibly nagging on every push)
-6. **Untracked work catalog** (10+ Perplexity_Only/ SH calibration outputs + 10+ scripts/ qwen kappa audits + entire `scripts/v3_obsolete/` directory + 5 `phaseN_.log012` orphans)
+6. **Untracked work catalog** (10+ Perplexity_Reference/ SH calibration outputs + 10+ scripts/ qwen kappa audits + entire `scripts/v3_obsolete/` directory + 5 `phaseN_.log012` orphans)
 
 ---
 
-_Author: Sandbox agent collaborating with Pete Kastner. Source-of-truth references: `Perplexity_Only/PRESCIENCE_ARCHITECTURE.md` (rev2), `Perplexity_Only/MASTERS_NOTES.md` (v3), `Perplexity_Only/RELEASE_NOTES_v1_7_0.md`. Release: [aberdeen-group-archive/releases/tag/v1.7.0](https://github.com/shorttack/aberdeen-group-archive/releases/tag/v1.7.0)._
+_Author: Sandbox agent collaborating with Pete Kastner. Source-of-truth references: `Perplexity_Reference/PRESCIENCE_ARCHITECTURE.md` (rev2), `Perplexity_Reference/MASTERS_NOTES.md` (v3), `Perplexity_Reference/RELEASE_NOTES_v1_7_0.md`. Release: [aberdeen-group-archive/releases/tag/v1.7.0](https://github.com/shorttack/aberdeen-group-archive/releases/tag/v1.7.0)._

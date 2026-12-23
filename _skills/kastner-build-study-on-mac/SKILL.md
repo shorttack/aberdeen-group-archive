@@ -55,7 +55,7 @@ Canonical paths:
 
 Before dispatching any work to the Mac, ensure you have:
 
-- **Voice spec** — `Perplexity_Only/kastner_voice_prompt_v1.md` in the archive repo. Fetch from GitHub if not already in context. Include the full spec text in every Ollama write brief (the Mac worker cannot load Perplexity skills).
+- **Voice spec** — `Perplexity_Reference/kastner_voice_prompt_v1.md` in the archive repo folder on the Mac (git-ignored, not on GitHub). Read it there if not already in context. Include the full spec text in every Ollama write brief (the Mac worker cannot load Perplexity skills).
 - **Alias maps** — reuse `alias-maps/entity_alias_map_v1_<cluster>_only.csv` per the `kastner-longitudinal-study-builder` "Entity Alias Map" section. Do not rebuild clusters from scratch. Honor `KEEP_SEPARATE` judgment flags.
 - **Evidence discipline** — the parent skill's rules on synthetic-study marking, Pete-supplied v2 material, and citation format apply unchanged. Read the parent skill if you need the specifics.
 

@@ -48,7 +48,7 @@ def write(path, cols, rows, archive):
     if path.exists():
         bdir = archive.parent / "Perplexity_Only" / "backups" / f"worklist_{stamp}"
         if not (archive.parent / "Perplexity_Only").exists():
-            bdir = archive / "Perplexity_Only" / "backups" / f"worklist_{stamp}"
+            bdir = archive / "Perplexity_Reference" / "backups" / f"worklist_{stamp}"
         bdir.mkdir(parents=True, exist_ok=True)
         shutil.copy2(path, bdir / path.name)
     tmp = path.with_suffix(".csv.tmp")

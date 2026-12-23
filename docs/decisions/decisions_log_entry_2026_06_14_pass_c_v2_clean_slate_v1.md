@@ -71,7 +71,7 @@ If count > 0 → HALT Phase 3. Operator must run Pass C or explicitly waive via 
 
 ## Files affected (this decision)
 
-- **New:** `Perplexity_Only/PASS_C_V2_QWEN_FULL_RESCORE_PLAN_v1.md` (commit `75509f35`)
+- **New:** `Perplexity_Reference/PASS_C_V2_QWEN_FULL_RESCORE_PLAN_v1.md` (commit `75509f35`)
 - **New (this entry):** `decisions/decisions_log_entry_2026_06_14_pass_c_v2_clean_slate_v1.md`
 - **New (running log):** `logs/session_2026_06_14_agent_progress.md`
 - **Existing (untouched):** `_master_prescience_scores.csv`, all Pass C scripts, all spool files
@@ -81,7 +81,7 @@ If count > 0 → HALT Phase 3. Operator must run Pass C or explicitly waive via 
 
 - Pete Kastner, 2026-06-14 ~08:08 EDT — clean-slate approved
 - Pete Kastner, 2026-06-14 ~08:10 EDT — re-score the 295 (no surgical promote), build the 30
-- Pete Kastner, 2026-06-14 ~08:18 EDT — plan saved to `Perplexity_Only/` confirmed
+- Pete Kastner, 2026-06-14 ~08:18 EDT — plan saved to `Perplexity_Reference/` confirmed
 
 ---
 

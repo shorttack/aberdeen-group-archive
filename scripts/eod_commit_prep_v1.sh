@@ -12,13 +12,13 @@ echo "=================== ARCHIVE REPO ==================="
 cd "$ARCHIVE"
 # sync the audit baseline repo-copy from the canonical (updated Sat)
 cp /Users/scott/Desktop/Archive/Perplexity_Only/audit_masters_baseline.json \
-   "$ARCHIVE/Perplexity_Only/audit_masters_baseline.json"
+   "$ARCHIVE/Perplexity_Reference/audit_masters_baseline.json"
 echo "[archive] plan:"
 echo "  - 3 masters (prescience_scores, studies, technologies)"
 echo "  - audit baseline (synced from canonical)"
 echo "  - 3 audit sidecar .txt (batch_verdict, appdev_lifecycle, powerbuilder)"
 git add _master_prescience_scores.csv _master_studies.csv _master_technologies.csv \
-        Perplexity_Only/audit_masters_baseline.json \
+        Perplexity_Reference/audit_masters_baseline.json \
         _master_studies.csv.applied_batch_verdict_*.txt \
         _master_technologies.csv.applied_appdev_lifecycle_*.txt \
         _master_technologies.csv.applied_powerbuilder_*.txt

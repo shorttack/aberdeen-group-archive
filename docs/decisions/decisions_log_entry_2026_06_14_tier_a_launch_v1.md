@@ -46,7 +46,7 @@ Strategy gates established:
 - **Random seed:** 20260614
 - **Exclusions:** 99 cal100 obs already scored
 - **Final:** 5,000 obs · 882 distinct studies
-- **File:** `Perplexity_Only/prescience_tier_a_sample_v1.csv` (commit `d2f6abb7` on main)
+- **File:** `Perplexity_Reference/prescience_tier_a_sample_v1.csv` (commit `d2f6abb7` on main)
 
 Bucket allocation top 5:
 - market-research: 1,165 / 4,678 available

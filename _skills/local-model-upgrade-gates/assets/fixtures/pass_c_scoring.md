@@ -6,7 +6,7 @@
 1. **Scale corrected to canonical 0-5** per `prescience_score_prompt_v2.md` (Mac, authored 2026-05-25). v2 said 1-5; this was a misread of the production master distribution. 0 is a legitimate "cannot assess" verdict, NOT a placeholder. The prompt file on Mac is the source of truth.
 2. **1,041-obs paired evaluation fixture locked** at `scripts/qwen_master_kappa_v2_paired.csv` in `shorttack/aberdeen-group-archive`. This single-pair smoke test (one prediction/outcome pair) is preserved for structural-output checking only. The real candidate-vs-incumbent decision happens on the 1,041-obs paired fixture, which has both Qwen and Sonar scores on the same observations.
 
-See: `docs/decisions/decisions_log_entry_2026_06_14_qwen27b_calibration_failed_v1.md` and `Perplexity_Only/OLLAMA_GOTCHAS.md` G3.
+See: `docs/decisions/decisions_log_entry_2026_06_14_qwen27b_calibration_failed_v1.md` and `Perplexity_Reference/OLLAMA_GOTCHAS.md` G3.
 
 ## What this fixture probes
 
@@ -135,4 +135,4 @@ The fixture also records the **score itself** for each model — not as a pass/f
 | C. Tier-bucket | 1,041 | 0.2393 | 66.2% |
 | D. Best shift (−1) | 1,041 | 0.3308 | — |
 
-**Abstention asymmetry:** Sonar abstained 795× where Qwen committed; Qwen abstained 9× where Sonar committed. This is the structural reason frozen LLMs underperform on prescience scoring — covered in `Perplexity_Only/OLLAMA_GOTCHAS.md` G3.
+**Abstention asymmetry:** Sonar abstained 795× where Qwen committed; Qwen abstained 9× where Sonar committed. This is the structural reason frozen LLMs underperform on prescience scoring — covered in `Perplexity_Reference/OLLAMA_GOTCHAS.md` G3.

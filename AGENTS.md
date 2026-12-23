@@ -11,6 +11,7 @@ this file is for agents.
 | This repo (git working tree, masters at root) | `~/Archive/aberdeen-group-archive/` |
 | Scripts Pete runs | `~/Archive/scripts/` (mirrors `scripts/` here) |
 | Agent backups, audits, scratch (git-ignored) | `~/Archive/Perplexity_Only/` — never `/tmp` |
+| Agent reference notes: schemas, canonical IDs, pipeline and Ollama gotchas (git-ignored) | `Perplexity_Reference/` in this repo — renamed from `Perplexity_Only/` on 2026-12-23. Not the same folder as `~/Archive/Perplexity_Only/` |
 | Live wiki + DuckDB (`kw ask` target) | `~/Repos/kastner-aberdeen-wiki/` and `.../db/kastner.duckdb` |
 | Read-only MCP bridge | `~/Repos/mac_mcp_bridge/` (connector "Perplexity bridge v2") |
 | Private source PDFs and copyrighted captures (`shorttack/kastner-restricted-sources`, private) | `~/Repos/kastner-restricted-sources/` — never copy into this repo. FLORIDA press and mirror captures are in its `florida/`; `FLORIDA/PDFs/press` and `FLORIDA/PDFs/mirrors` here are git-ignored symlinks to them |

@@ -5,7 +5,7 @@
 
 PID_FILE="$HOME/Desktop/Archive/logs/sh_sweep_le_2015.pid"
 LOG_FILE="$HOME/Desktop/Archive/logs/sh_sweep_le_2015_run.log"
-OUT_FILE="$HOME/Desktop/Archive/aberdeen-group-archive/Perplexity_Only/sh_sweep_le_2015_results.csv"
+OUT_FILE="$HOME/Desktop/Archive/aberdeen-group-archive/Perplexity_Reference/sh_sweep_le_2015_results.csv"
 TARGET_ROWS=8659
 
 echo "=================================================="

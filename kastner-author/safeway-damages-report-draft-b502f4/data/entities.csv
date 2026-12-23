@@ -1,7 +1,7 @@
 "entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
 "safeway","Safeway Inc.","end-user","","acquired","Albertsons Companies","1915-2015","safeway-damages-report-draft-b502f4","Grocery retailer; acquired by Albertsons/Cerberus 2015 for $9.4B"
 "ncr-teradata","NCR Corporation / Teradata Division","vendor","","active","","1884-present","safeway-damages-report-draft-b502f4","Teradata data warehouse division; spun off as independent company 2007"
-"consonus","Consonus Inc.","vendor","","diminished","","1990s-2000s","safeway-damages-report-draft-b502f4","Data center operator; hosted Safeway's Teradata system in Portland OR"
+"consonus","Consonus Inc.","vendor","","diminished","","1990s-2000s","safeway-damages-report-draft-b502f4","Data center operator; hosted Safeway's Teradata system in Salt Lake City UT"
 "aberdeen-group","Aberdeen Group","analyst","","acquired","Spiceworks Ziff Davis","1988-2008","safeway-damages-report-draft-b502f4","Acquired by Harte-Hanks 2007; then Spiceworks Ziff Davis"
 "albertsons","Albertsons Companies","end-user","","active","","1939-present","safeway-damages-report-draft-b502f4","Grocery retailer; acquired Safeway 2015; attempted Kroger merger blocked 2024"
 "walmart","Walmart Inc.","end-user","","active","","1962-present","safeway-damages-report-draft-b502f4","Largest US retailer; competitor benchmark for data warehouse investment"

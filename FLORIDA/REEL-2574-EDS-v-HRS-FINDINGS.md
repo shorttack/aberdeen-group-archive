@@ -1,5 +1,7 @@
 # Leon County Clerk microfilm Reel 2574: EDS Federal v. HRS (1992 CA 003618), findings
 
+*Revised December 23, 2026 (sweep, row 193): § 2 closes the 8.8-percent arithmetic question with the Special Master's September 5, 1995 nunc pro tunc amendment (9.95 percent; set-off $3,329,737; Reel 2575 pp. 1621–1622). Logged in `PENDING-CHANGES.md` § 5.*
+
 **Written by the AI agent (Perplexity Computer), December 15, 2026, from the OCR text of the reel. Not by Kastner.** Every quotation below is an OCR reading. None is citation-verified until it is checked against the page image (see "Image checks" at the end). Reel pages are PDF pages of `PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574.pdf` (2,491 pages). The Final Report's printed page = reel page − 1678 (reel 1737 prints "- 59 -"; the report's own cross-reference "pp. 38-39" lands on reel 1716–1717).
 
 ## 1. What the reel holds
@@ -37,9 +39,11 @@ REEL-2573-EDS-v-HRS-FINDINGS.md item 4 recorded that the Final Report "has not b
 
 **Arithmetic check (computed by the agent; this is inference, not a finding).** 3.69 ÷ 3.356 = 1.0995, so about 10% more than the contract volume, not 8.8%. The report's set-off of 91.2% is 100 − 8.8. Kastner image check, December 15, 2026: both 1706 and 1713 read "8.8 percent," so the digit is the report's, not the OCR's. The report either computed 8.8% from a figure not shown or made an arithmetic slip; which one is open. The digits "3.69" and "3.356" were checked on the image by Kastner on December 16, 2026 (§ 6; until December 19 this sentence said they had not yet been checked). KALMES-DEPOSITION-1995-FINDINGS.md already records the 10% figure and has Kalmes describing 3.69 million as a saturation point. The Final Report instead calls it the capacity at 80% utilization. These two readings of what 3.69 million measures have not been reconciled.
 
+**Resolved December 23, 2026 (PENDING-CHANGES row 193):** the 8.8 percent was the report's error, corrected by its author. The Special Master's Recommended Nunc Pro Tunc Amendment of September 5, 1995 says "an incorrect formula was used" and finds HRS "actually received only 9.95 percent more capacity than required by the original contract," with the working shown: "3.69 - 3.356 = .334 / .334/3.356 = 9.95%; 9.95% / 35% = 28.4%; 100% - 28.4% = 71.6%; 71.6% x 4,650,470 = $3,329,736.50" (Reel 2575 pp. 1621–1622; agent image-read, Kastner approved). The question of slip against unshown figure above is closed. What 3.69 million measures (80 percent capacity or saturation) is still open.
+
 **The holdings on capacity.**
 - At turnover, May 31, 1992, "the upgraded CPU was in conformity with the requirements of the basic contract and possessed the capacity needed to handle the originally projected 1993 caseload plus 20 percent at 80 percent utilization." EDS recovers on Count II (CPC) "$16,518,062" (1737; also 1699).
-- HRS recovers on Counterclaim Count V (breach of implied warranty of fitness) a set-off of "91.2 percent of the amount it contributed to the cost of the upgrade, or $4,241,228.60" (1738; 1713).
+- HRS recovers on Counterclaim Count V (breach of implied warranty of fitness) a set-off of "91.2 percent of the amount it contributed to the cost of the upgrade, or $4,241,228.60" (1738; 1713). Amended nunc pro tunc on September 5, 1995 to $3,329,737 (Reel 2575 pp. 1621–1622); the final judgment applies the amended figure (Reel 2573 p. 983).
 - Slow response near turnover was "attributable to insufficient capacity (addressed supra), higher than expected caseload and a few particularly long-running transactions," and was not shown to be a design defect (1720).
 
 ## 3. The Final Report on response time

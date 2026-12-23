@@ -27,8 +27,6 @@
 "1996-electronic-commerce-25d31b-OBS-007","1996-electronic-commerce-25d31b","-1","","prefilter:thin_obs_no_scorable_claim","-1","","prefilter:thin_obs_no_scorable_claim","","","1999","year_observed","2026-06-29T14:02:41Z","pass_c_sonar_sh_v1","pass_c_sh_prefilter_thin",""
 "1998-industry-dynamics-in-u-s-it-usage-and-spending-199-26aed6-OBS-002","1998-industry-dynamics-in-u-s-it-usage-and-spending-199-26aed6","-1","","prefilter:thin_obs_no_scorable_claim","-1","","prefilter:thin_obs_no_scorable_claim","","","1998","year_observed","2026-06-29T14:02:41Z","pass_c_sonar_sh_v1","pass_c_sh_prefilter_thin",""
 "1998-industry-dynamics-in-u-s-it-usage-and-spending-199-26aed6-OBS-003","1998-industry-dynamics-in-u-s-it-usage-and-spending-199-26aed6","-1","","prefilter:thin_obs_no_scorable_claim","-1","","prefilter:thin_obs_no_scorable_claim","","","1998","year_observed","2026-06-29T14:02:41Z","pass_c_sonar_sh_v1","pass_c_sh_prefilter_thin",""
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-007","2001-hp-compaq-kastner-insight1-d6dc38","-1","","prefilter:thin_obs_no_scorable_claim","-1","","prefilter:thin_obs_no_scorable_claim","","","2003","year_observed","2026-06-29T14:02:41Z","pass_c_sonar_sh_v1","pass_c_sh_prefilter_thin",""
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-015","2001-hp-compaq-kastner-insight1-d6dc38","-1","","prefilter:thin_obs_no_scorable_claim","-1","","prefilter:thin_obs_no_scorable_claim","","","2004","year_observed","2026-06-29T14:02:41Z","pass_c_sonar_sh_v1","pass_c_sh_prefilter_thin",""
 "2010-intel-ia-continuum-wp-1-2-fc5653-OBS-016","2010-intel-ia-continuum-wp-1-2-fc5653","-1","","prefilter:thin_obs_no_scorable_claim","-1","","prefilter:thin_obs_no_scorable_claim","","","2015","year_observed","2026-06-29T14:02:41Z","pass_c_sonar_sh_v1","pass_c_sh_prefilter_thin",""
 "2010-intel-ia-continuum-wp-1-2-fc5653-OBS-019","2010-intel-ia-continuum-wp-1-2-fc5653","-1","","prefilter:thin_obs_no_scorable_claim","-1","","prefilter:thin_obs_no_scorable_claim","","","2012","year_observed","2026-06-29T14:02:41Z","pass_c_sonar_sh_v1","pass_c_sh_prefilter_thin",""
 "2010-intel-ia-continuum-wp-1-2-fc5653-OBS-022","2010-intel-ia-continuum-wp-1-2-fc5653","-1","","prefilter:thin_obs_no_scorable_claim","-1","","prefilter:thin_obs_no_scorable_claim","","","2019","year_observed","2026-06-29T14:02:41Z","pass_c_sonar_sh_v1","pass_c_sh_prefilter_thin",""
@@ -29558,128 +29556,6 @@
   ""windows_diverge"": false,
   ""divergence_note"": """"
 }"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-001","2001-hp-compaq-kastner-insight1-d6dc38","5","3","From 2001–2003 HP-Compaq faced intense integration and internal focus: bitter 2002 proxy fight, shareholder opposition, falling combined market cap, and ongoing questions about realizing merger upside, all reflecting the feared inward focus.[5][6][8]","4","3","By 2001–2006, integration turbulence persisted and HP failed to create expected shareholder value, culminating in Fiorina’s 2005 ouster; however, later assessments credit Hurd’s post-2005 leadership with eventually validating the merger logic, tempering the inward-focus concern.[1][4][7]","true","Around 2005–2006, Hurd’s leadership and emerging consensus that the merger logic was sound began to shift views from inward-focused failure toward longer-term strategic vindication.","2001","year_observed","2026-06-29T17:24:03Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 5,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""From 2001–2003 HP-Compaq faced intense integration and internal focus: bitter 2002 proxy fight, shareholder opposition, falling combined market cap, and ongoing questions about realizing merger upside, all reflecting the feared inward focus.[5][6][8]"",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 2001–2006, integration turbulence persisted and HP failed to create expected shareholder value, culminating in Fiorina’s 2005 ouster; however, later assessments credit Hurd’s post-2005 leadership with eventually validating the merger logic, tempering the inward-focus concern.[1][4][7]"",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Around 2005–2006, Hurd’s leadership and emerging consensus that the merger logic was sound began to shift views from inward-focused failure toward longer-term strategic vindication.""
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-002","2001-hp-compaq-kastner-insight1-d6dc38","4","3","From 2001–2004, HP remained the clear global leader in printers, with its LaserJet and DeskJet/inkjet lines dominating office and consumer printing and generating substantial profit, while Compaq’s storage portfolio (folded into HP after the 2002 merger) gave HP one of the stronger enterprise storage offerings versus Dell and others.[7][5]","4","2","By 2006 HP still led in printers and imaging—LaserJet and inkjet lines remained category-defining cash cows—and HP’s enterprise storage (largely rooted in Compaq’s assets) was a core, differentiated part of HP’s enterprise systems portfolio, although competition from EMC/IBM limited uniqueness.[7][5]","false","","2001","year_observed","2026-06-29T17:24:03Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""From 2001–2004, HP remained the clear global leader in printers, with its LaserJet and DeskJet/inkjet lines dominating office and consumer printing and generating substantial profit, while Compaq’s storage portfolio (folded into HP after the 2002 merger) gave HP one of the stronger enterprise storage offerings versus Dell and others.[7][5]"",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2006 HP still led in printers and imaging—LaserJet and inkjet lines remained category-defining cash cows—and HP’s enterprise storage (largely rooted in Compaq’s assets) was a core, differentiated part of HP’s enterprise systems portfolio, although competition from EMC/IBM limited uniqueness.[7][5]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-003","2001-hp-compaq-kastner-insight1-d6dc38","4","3","From 2001–2004 HP and Compaq’s overlapping Intel/Windows server lines (e.g., ProLiant, HP NetServer) were a central integration issue, requiring portfolio rationalization and causing channel confusion while HP sought cost synergies and clearer positioning in x86 servers.[4][5][7]","4","3","Through 2006 HP continued consolidating around ProLiant/x86 and integrating former HP and Compaq Intel/Windows offerings; overlap remained a core integration theme in EU merger review and strategy discussions, though it was increasingly resolved into a unified HP server line.[4][6][7]","false","","2001","year_observed","2026-06-29T17:24:05Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""From 2001–2004 HP and Compaq’s overlapping Intel/Windows server lines (e.g., ProLiant, HP NetServer) were a central integration issue, requiring portfolio rationalization and causing channel confusion while HP sought cost synergies and clearer positioning in x86 servers.[4][5][7]"",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""Through 2006 HP continued consolidating around ProLiant/x86 and integrating former HP and Compaq Intel/Windows offerings; overlap remained a core integration theme in EU merger review and strategy discussions, though it was increasingly resolved into a unified HP server line.[4][6][7]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-009","2001-hp-compaq-kastner-insight1-d6dc38","2","2","By 2003 IBM Global Services remained the clear leader in higher-margin consulting and outsourcing; Forbes in 2001 noted HP’s services were still mostly lower-margin support, not truly comparable in strategic profile to IBM within 2001–2004.[4]","2","2","Through 2006 IBM Global Services continued to outpace HP in scale and margins in IT services and outsourcing; industry commentary in the period still framed HP as a weaker, more support-centric services player versus IBM’s global consulting/outsourcing powerhouse.[4][6]","false","","2001","year_observed","2026-06-29T17:24:06Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 2,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""By 2003 IBM Global Services remained the clear leader in higher-margin consulting and outsourcing; Forbes in 2001 noted HP’s services were still mostly lower-margin support, not truly comparable in strategic profile to IBM within 2001–2004.[4]"",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""Through 2006 IBM Global Services continued to outpace HP in scale and margins in IT services and outsourcing; industry commentary in the period still framed HP as a weaker, more support-centric services player versus IBM’s global consulting/outsourcing powerhouse.[4][6]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-005","2001-hp-compaq-kastner-insight1-d6dc38","3","3","HP and Compaq were both leading Itanium backers at merger announcement in 2001, and HP shipped multiple Itanium servers through 2004, but x86/Opteron and continued IA-32 dominance limited Itanium’s broader 64-bit impact in this window.","2","3","By 2006, Itanium remained niche while AMD64/x86-64 became the de facto 64‑bit standard; HP stayed committed to Itanium, but the forecast of a shared, central Itanium-based 64-bit future proved largely misaligned with industry adoption.","true","Around 2003–2005, AMD64/x86‑64’s rise and Itanium’s stall turned the initially plausible joint Itanium 64‑bit roadmap into a clear strategic misalignment.","2001","year_observed","2026-06-29T17:24:06Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""HP and Compaq were both leading Itanium backers at merger announcement in 2001, and HP shipped multiple Itanium servers through 2004, but x86/Opteron and continued IA-32 dominance limited Itanium’s broader 64-bit impact in this window."",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 2006, Itanium remained niche while AMD64/x86-64 became the de facto 64‑bit standard; HP stayed committed to Itanium, but the forecast of a shared, central Itanium-based 64-bit future proved largely misaligned with industry adoption."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Around 2003–2005, AMD64/x86‑64’s rise and Itanium’s stall turned the initially plausible joint Itanium 64‑bit roadmap into a clear strategic misalignment.""
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-004","2001-hp-compaq-kastner-insight1-d6dc38","5","3","Between 2001–2004, both HP and Compaq sold overlapping Unix enterprise servers (HP-UX on HP 9000/Integrity and Tru64/Unix servers from Compaq), a duplication explicitly noted in merger commentary about ""duplicate product lines"" including UNIX.[3][1]","5","2","By 2006, HP continued HP-UX Unix enterprise servers while rationalizing inherited Compaq Unix lines, but for most of 2001–2006 the combined firm still derived its Unix server business from both legacy product families, confirming overlapping Unix offerings in that window.[1][3]","false","","2001","year_observed","2026-06-29T17:24:07Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 5,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""Between 2001–2004, both HP and Compaq sold overlapping Unix enterprise servers (HP-UX on HP 9000/Integrity and Tru64/Unix servers from Compaq), a duplication explicitly noted in merger commentary about \""duplicate product lines\"" including UNIX.[3][1]"",
-  ""prescience_5y"": 5,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2006, HP continued HP-UX Unix enterprise servers while rationalizing inherited Compaq Unix lines, but for most of 2001–2006 the combined firm still derived its Unix server business from both legacy product families, confirming overlapping Unix offerings in that window.[1][3]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-010","2001-hp-compaq-kastner-insight1-d6dc38","4","2","Aberdeen’s call for immediate, differentiated customer communication aligns with early concerns about Compaq customer defections and uncertainty after the 2001 merger announcement and 2002 close; studies warned of Alpha server defections if messaging wasn’t clear.[6][9]","4","2","From 2001–2006 HP struggled to convince investors and customers of merger benefits, with analysts noting two years out that upside was still unclear and integration issues persisted, underscoring the importance of strong, early customer communication Aberdeen highlighted.[4][7]","false","","2001","year_observed","2026-06-29T17:24:07Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""Aberdeen’s call for immediate, differentiated customer communication aligns with early concerns about Compaq customer defections and uncertainty after the 2001 merger announcement and 2002 close; studies warned of Alpha server defections if messaging wasn’t clear.[6][9]"",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""From 2001–2006 HP struggled to convince investors and customers of merger benefits, with analysts noting two years out that upside was still unclear and integration issues persisted, underscoring the importance of strong, early customer communication Aberdeen highlighted.[4][7]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-006","2001-hp-compaq-kastner-insight1-d6dc38","3","3","By ~2 years post‑announcement (2003–2004), HP was still ""waiting for the upside""; Wharton notes lagging performance and unresolved integration, with critics viewing the deal as a failure and shareholder value not yet created[4][2]. This suggests the merger had not yet clearly met Kastner’s success condition in the 3y window.","4","3","Within 5 years, HP’s view shifted: Mark Hurd’s post‑2005 leadership emphasized operational discipline and customer focus, and later analyses argue the merger logic was ultimately right, with HP’s stronger enterprise and server position validating the deal’s long‑term viability[3][2]. This aligns with the claim that sustained outward customer focus over integration years was required for success.","true","Around 2005–2006, with Fiorina’s ouster and Hurd’s customer‑focused turnaround, the merger evolved from a perceived failure to a widely judged strategic success.","2001","year_observed","2026-06-29T17:24:07Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""By ~2 years post‑announcement (2003–2004), HP was still \""waiting for the upside\""; Wharton notes lagging performance and unresolved integration, with critics viewing the deal as a failure and shareholder value not yet created[4][2]. This suggests the merger had not yet clearly met Kastner’s success condition in the 3y window."",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""Within 5 years, HP’s view shifted: Mark Hurd’s post‑2005 leadership emphasized operational discipline and customer focus, and later analyses argue the merger logic was ultimately right, with HP’s stronger enterprise and server position validating the deal’s long‑term viability[3][2]. This aligns with the claim that sustained outward customer focus over integration years was required for success."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Around 2005–2006, with Fiorina’s ouster and Hurd’s customer‑focused turnaround, the merger evolved from a perceived failure to a widely judged strategic success.""
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-008","2001-hp-compaq-kastner-insight1-d6dc38","4","3","From 2001–2004 Dell rapidly grew PC share and was widely viewed as the aggressive rival capitalizing on HP/Compaq turmoil, while HP’s integration and shareholder issues (proxy fight, culture clash) distracted it, validating Dell as a key competitive beneficiary.[1][5][6]","4","2","Through 2006 Dell remained a top PC winner vs a still-struggling, post-merger HP whose stock underperformed and whose CEO was ousted in 2005, confirming Dell’s advantaged position, though later reassessments in the 2000s cast the merger as strategically right, tempering the forecast’s strength.[1][2][5]","false","","2001","year_observed","2026-06-29T17:24:08Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""From 2001–2004 Dell rapidly grew PC share and was widely viewed as the aggressive rival capitalizing on HP/Compaq turmoil, while HP’s integration and shareholder issues (proxy fight, culture clash) distracted it, validating Dell as a key competitive beneficiary.[1][5][6]"",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""Through 2006 Dell remained a top PC winner vs a still-struggling, post-merger HP whose stock underperformed and whose CEO was ousted in 2005, confirming Dell’s advantaged position, though later reassessments in the 2000s cast the merger as strategically right, tempering the forecast’s strength.[1][2][5]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-011","2001-hp-compaq-kastner-insight1-d6dc38","3","2","In 2001-2004, the merger did not show a clear operating win from sales-force retraining; HP instead faced a bitter proxy fight in 2002 and persistent integration strain, while accounts noted Compaq’s stronger sales force and that top sales jobs went to former Compaq staff.[1][8]","4","2","By 2006, the merger was increasingly judged a good idea in hindsight, with Stanford noting the consensus shift and tying it partly to post-merger leadership and integration choices.[4] That makes a recommendation to invest in sales-force quality/retraining more vindicated over the longer window, even if the evidence is indirect.[4]","true","The claim is only weakly supported by 2004, but by 2006 the merger’s reputation had improved after later integration and leadership changes.","2001","year_observed","2026-06-29T17:24:08Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{""prescience_3y"":3,""confidence_3y"":2,""rationale_3y"":""In 2001-2004, the merger did not show a clear operating win from sales-force retraining; HP instead faced a bitter proxy fight in 2002 and persistent integration strain, while accounts noted Compaq’s stronger sales force and that top sales jobs went to former Compaq staff.[1][8]"",""prescience_5y"":4,""confidence_5y"":2,""rationale_5y"":""By 2006, the merger was increasingly judged a good idea in hindsight, with Stanford noting the consensus shift and tying it partly to post-merger leadership and integration choices.[4] That makes a recommendation to invest in sales-force quality/retraining more vindicated over the longer window, even if the evidence is indirect.[4]"",""windows_diverge"":true,""divergence_note"":""The claim is only weakly supported by 2004, but by 2006 the merger’s reputation had improved after later integration and leadership changes.""}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-012","2001-hp-compaq-kastner-insight1-d6dc38","4","2","2001–2004 saw intense channel-friction risk as HP-Compaq integrated overlapping enterprise, PC, and reseller networks; partners reported anxiety about line rationalization and margin impacts, confirming that multi-channel balance was a critical execution risk.[4][7]","4","2","By 2006 HP had largely stabilized the merged business and was seen as having navigated complex overlaps in enterprise, PC and reseller channels; later reassessments credit the merger logic while noting that managing conflicting routes to market was a central challenge.[3][6]","false","","2001","year_observed","2026-06-29T17:24:09Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""2001–2004 saw intense channel-friction risk as HP-Compaq integrated overlapping enterprise, PC, and reseller networks; partners reported anxiety about line rationalization and margin impacts, confirming that multi-channel balance was a critical execution risk.[4][7]"",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2006 HP had largely stabilized the merged business and was seen as having navigated complex overlaps in enterprise, PC and reseller channels; later reassessments credit the merger logic while noting that managing conflicting routes to market was a central challenge.[3][6]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-014","2001-hp-compaq-kastner-insight1-d6dc38","4","2","HP’s 2001 announcement did not trigger a rush away from the company; shortly after, Fiorina said the employee base was stable and attrition was at all-time lows, while the merger itself completed in 2002, indicating no immediate customer collapse in 2001-2004.[3][2]","4","2","Within 2001-2006, the merger still had not produced the feared customer exodus; later coverage described the company as still awaiting upside two years out, and by the mid-2000s HP remained a going concern rather than losing its base in a sudden defection.[6][5]","false","","2001","year_observed","2026-06-29T17:24:09Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{""prescience_3y"":4,""confidence_3y"":2,""rationale_3y"":""HP’s 2001 announcement did not trigger a rush away from the company; shortly after, Fiorina said the employee base was stable and attrition was at all-time lows, while the merger itself completed in 2002, indicating no immediate customer collapse in 2001-2004.[3][2]"",""prescience_5y"":4,""confidence_5y"":2,""rationale_5y"":""Within 2001-2006, the merger still had not produced the feared customer exodus; later coverage described the company as still awaiting upside two years out, and by the mid-2000s HP remained a going concern rather than losing its base in a sudden defection.[6][5]"",""windows_diverge"":false,""divergence_note"":""""}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-017","2001-hp-compaq-kastner-insight1-d6dc38","4","2","From 2001–2004 HP–Compaq successfully integrated complex product lines and became the world’s largest PC vendor, indicating strong engineering capability despite strategic/financial controversy.[1][2][7]","4","2","By 2006 analyses noted that, under Hurd, the merger logic was sound and HP had built a leading global tech platform, consistent with both firms having top-notch engineering organizations enabling innovation.[3][8]","false","","2001","year_observed","2026-06-29T17:24:10Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""From 2001–2004 HP–Compaq successfully integrated complex product lines and became the world’s largest PC vendor, indicating strong engineering capability despite strategic/financial controversy.[1][2][7]"",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2006 analyses noted that, under Hurd, the merger logic was sound and HP had built a leading global tech platform, consistent with both firms having top-notch engineering organizations enabling innovation.[3][8]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-016","2001-hp-compaq-kastner-insight1-d6dc38","4","2","2001–2004 HP struggled to articulate a clear, compelling post‑merger value proposition; analysts in 2003–2004 noted HP‑Compaq integration synergies but “still waiting for the upside,” reflecting weak, confusing marketing execution.[3][5]","3","2","By 2004–2006 HP had stabilized the business and emphasized cost synergies and portfolio breadth, achieving some clearer positioning even as critics argued the merger hadn’t paid off for investors, so marketing clarity improved but remained mixed.[2][5]","true","By around 2004–2005 HP’s messaging around synergies and portfolio breadth became more coherent, shifting the assessment from strongly correct to partially correct.","2001","year_observed","2026-06-29T17:24:10Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""2001–2004 HP struggled to articulate a clear, compelling post‑merger value proposition; analysts in 2003–2004 noted HP‑Compaq integration synergies but “still waiting for the upside,” reflecting weak, confusing marketing execution.[3][5]"",
-  ""prescience_5y"": 3,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2004–2006 HP had stabilized the business and emphasized cost synergies and portfolio breadth, achieving some clearer positioning even as critics argued the merger hadn’t paid off for investors, so marketing clarity improved but remained mixed.[2][5]"",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""By around 2004–2005 HP’s messaging around synergies and portfolio breadth became more coherent, shifting the assessment from strongly correct to partially correct.""
-}"
 "2001-hp-cpq-merger-collection-edbca1-OBS-002","2001-hp-cpq-merger-collection-edbca1","2","3","By 2004 the combined HP-Compaq was large in revenue but widely judged a troubled merger: integration challenges, weak PC margins, and shareholder underperformance led to intense criticism, setting up Fiorina’s ouster in early 2005.[1][7][4]","3","3","By 2006, after Fiorina’s 2005 removal and Mark Hurd’s execution-focused turnaround, HP had clearly strengthened into a broad-based IT powerhouse in PCs, printers and servers, closer to the original strategic vision.[1][3][6][4]","true","Execution improved materially under Mark Hurd starting 2005, shifting the merger from widely viewed failure to a foundation for an HP powerhouse.","2001","year_observed","2026-06-29T17:24:11Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
   ""prescience_3y"": 2,
   ""confidence_3y"": 3,
@@ -29689,16 +29565,6 @@
   ""rationale_5y"": ""By 2006, after Fiorina’s 2005 removal and Mark Hurd’s execution-focused turnaround, HP had clearly strengthened into a broad-based IT powerhouse in PCs, printers and servers, closer to the original strategic vision.[1][3][6][4]"",
   ""windows_diverge"": true,
   ""divergence_note"": ""Execution improved materially under Mark Hurd starting 2005, shifting the merger from widely viewed failure to a foundation for an HP powerhouse.""
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-013","2001-hp-compaq-kastner-insight1-d6dc38","3","3","From announcement in Sept 2001 through at least 2003–2004, HP’s merger story to investors and customers focused heavily on scale, market leadership and cost synergies (e.g., No.1 in multiple OS/server markets, $2B synergies by FY03), not a clearly differentiated ‘better not more’ customer-value narrative; by two years out analysts noted they were still ‘waiting for the upside’ in financial and market terms, indicating only partial success in delivering a compelling improvement versus mere bigness.[1][5]","3","3","By 2005, HP’s stock traded below pre‑merger levels and Carly Fiorina was asked to resign, with multiple case studies characterizing HP‑Compaq as a failed or value‑destructive combination that struggled to integrate and to beat IBM/Dell, suggesting the merger’s scale‑centric pitch did not translate into a strongly perceived ‘better’ proposition; however, the combined firm did achieve No.1 positions in servers and PCs and substantial cost synergies, so the idea that success required a genuine improvement rather than mere size was directionally validated, albeit not decisively.[2][3][6]","false","","2001","year_observed","2026-06-29T17:24:12Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""From announcement in Sept 2001 through at least 2003–2004, HP’s merger story to investors and customers focused heavily on scale, market leadership and cost synergies (e.g., No.1 in multiple OS/server markets, $2B synergies by FY03), not a clearly differentiated ‘better not more’ customer-value narrative; by two years out analysts noted they were still ‘waiting for the upside’ in financial and market terms, indicating only partial success in delivering a compelling improvement versus mere bigness.[1][5]"",
-  ""prescience_5y"": 3,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 2005, HP’s stock traded below pre‑merger levels and Carly Fiorina was asked to resign, with multiple case studies characterizing HP‑Compaq as a failed or value‑destructive combination that struggled to integrate and to beat IBM/Dell, suggesting the merger’s scale‑centric pitch did not translate into a strongly perceived ‘better’ proposition; however, the combined firm did achieve No.1 positions in servers and PCs and substantial cost synergies, so the idea that success required a genuine improvement rather than mere size was directionally validated, albeit not decisively.[2][3][6]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
 }"
 "2001-hp-cpq-merger-collection-edbca1-OBS-001","2001-hp-cpq-merger-collection-edbca1","3","2","By 2003–2004 HP realized substantial **cost synergies** (target ~$2–2.5B run-rate by mid‑2004) validating “significant upside potential,” but revenue/enterprise growth synergies lagged and investor skepticism remained high.[1][3]","4","2","By 2005 Fiorina was ousted amid views the deal failed on shareholder value, yet subsequent analysis concludes the merger’s strategic logic and synergies were ultimately sound under Hurd, aligning with Kastner’s upside-plus-execution thesis.[2][5]","true","Around 2005–2006, post‑Fiorina leadership and performance reframe the merger from near‑failure to strategically vindicated, upgrading prescience from directional to substantially correct.","2001","year_observed","2026-06-29T17:24:12Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
   ""prescience_3y"": 3,
@@ -29719,16 +29585,6 @@
   ""rationale_5y"": ""By 2010, HP’s Compaq-driven scale supported revenue leadership and solid earnings, yet strategic turmoil (successive CEOs, integration and focus problems) confirmed that HP never achieved stable, uncontested powerhouse status despite merger cost-savings success."",
   ""windows_diverge"": false,
   ""divergence_note"": """"
-}"
-"2001-hp-compaq-kastner-insight1-d6dc38-OBS-018","2001-hp-compaq-kastner-insight1-d6dc38","3","2","HP–Compaq closed in 2002 and integration turmoil did remove a focused competitor for a time, but Sun’s own performance was weak in 2001–2004 as the tech downturn and x86 competition (incl. Dell, IBM) hurt its Unix server franchise; it was a directional but not strong ‘winner’.","2","2","By 2006 HP–Compaq had substantially integrated and, under new leadership, was viewed more favorably, while Sun was struggling with revenue growth and strategic missteps; Sun was not a clear competitive beneficiary over the full 2001–2006 window.","true","Early HP–Compaq integration disruption in 2002–2003 briefly aided competitors, but HP’s operational improvement by mid‑decade reduced any sustained advantage to Sun.","2001","year_observed","2026-06-29T17:24:12Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""HP–Compaq closed in 2002 and integration turmoil did remove a focused competitor for a time, but Sun’s own performance was weak in 2001–2004 as the tech downturn and x86 competition (incl. Dell, IBM) hurt its Unix server franchise; it was a directional but not strong ‘winner’."",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2006 HP–Compaq had substantially integrated and, under new leadership, was viewed more favorably, while Sun was struggling with revenue growth and strategic missteps; Sun was not a clear competitive beneficiary over the full 2001–2006 window."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Early HP–Compaq integration disruption in 2002–2003 briefly aided competitors, but HP’s operational improvement by mid‑decade reduced any sustained advantage to Sun.""
 }"
 "2001-hp-cpq-merger-collection-edbca1-OBS-005","2001-hp-cpq-merger-collection-edbca1","4","3","Q3 FY2002 HP reported the combined PC segment at $4.8B, down 19% year over year, matching the “initial struggles” part of the observation; by Q4 FY2002 HP also said it had met integration milestones and was on track, supporting early recovery, though the exact >50% loss cut is not in the provided result.[1]","4","2","Within 2002–2007, the merger was later seen as having “boosted sales of low-end servers and wrung costs out of its PC business,” and Stanford notes the merger’s logic was ultimately accepted, which fits the recovery narrative; however, the supplied sources do not directly document the full PC turnaround metrics inside the window.[7][6]","false","","2002","year_observed","2026-06-29T17:24:13Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{""prescience_3y"":4,""confidence_3y"":3,""rationale_3y"":""Q3 FY2002 HP reported the combined PC segment at $4.8B, down 19% year over year, matching the “initial struggles” part of the observation; by Q4 FY2002 HP also said it had met integration milestones and was on track, supporting early recovery, though the exact >50% loss cut is not in the provided result.[1]"",""prescience_5y"":4,""confidence_5y"":2,""rationale_5y"":""Within 2002–2007, the merger was later seen as having “boosted sales of low-end servers and wrung costs out of its PC business,” and Stanford notes the merger’s logic was ultimately accepted, which fits the recovery narrative; however, the supplied sources do not directly document the full PC turnaround metrics inside the window.[7][6]"",""windows_diverge"":false,""divergence_note"":""""}"
 "2001-hp-cpq-merger-collection-edbca1-OBS-004","2001-hp-cpq-merger-collection-edbca1","2","2","By 2003–2004 HP had integrated Compaq’s PC operations and pursued a broad Wintel-based PC/server strategy, but the merger was widely viewed as disappointing, combining two weak PC businesses and failing to deliver strong competitive gains vs. IBM/Dell in that window.[2][7]","3","2","Within 2001–2006 HP kept the PC business central and broadly aligned with a Wintel strategy, helping build the scale later seen as validating the merger logic, though much of the clear upside only became widely recognized after subsequent leadership and later years.[5][2]","true","Initial 3y evidence showed weak PC-led results, but by the 5y window the integrated PC/Wintel scale was better positioned, setting up benefits that became more apparent under later leadership.","2001","year_observed","2026-06-29T17:24:14Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
@@ -72878,16 +72734,6 @@
   ""windows_diverge"": false,
   ""divergence_note"": """"
 }"
-"computerworld-ilm-article-15f604-OBS-002","computerworld-ilm-article-15f604","2","1","The 2009 ILM (Information Lifecycle Management) software maturity level is marked UNVERIFIED, and I find no concrete adoption or capability data for ILM software between 2009–2012; storage vendors discussed ILM concepts, but measurable maturity outcomes are largely undocumented, so only weak alignment can be inferred.","2","1","By 2014, ILM ideas were partly embedded into broader data management and archiving tools, but explicit ILM software maturity metrics or large-scale verified outcomes remain scarce; without specific validation of the 2009 maturity value, any assessment of correctness is weak and largely inferential.","false","","2009","year_observed","2026-06-29T18:07:39Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 2,
-  ""confidence_3y"": 1,
-  ""rationale_3y"": ""The 2009 ILM (Information Lifecycle Management) software maturity level is marked UNVERIFIED, and I find no concrete adoption or capability data for ILM software between 2009–2012; storage vendors discussed ILM concepts, but measurable maturity outcomes are largely undocumented, so only weak alignment can be inferred."",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 1,
-  ""rationale_5y"": ""By 2014, ILM ideas were partly embedded into broader data management and archiving tools, but explicit ILM software maturity metrics or large-scale verified outcomes remain scarce; without specific validation of the 2009 maturity value, any assessment of correctness is weak and largely inferential."",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
 "comdex-2003-sun-aggressive-seattletimes--9ca4dd-OBS-007","comdex-2003-sun-aggressive-seattletimes--9ca4dd","5","3","Oracle completed the Sun acquisition Jan 27, 2010 for ~$7.4B, ending Sun as an independent company[4][6]. Oracle focused on its own engineered systems and SPARC lines, and Sun’s x64 Sun Fire servers were effectively wound down by around 2013, validating the claim.","5","3","Within 2010–2015, Oracle’s post‑acquisition strategy centered on SPARC/Exadata engineered systems rather than expanding Sun’s Opteron/x64 server franchise[4][7]. Sun’s former x64 business did not re‑emerge as a growth engine, and the customer‑retention bet did not save Sun’s hardware franchise.","false","","2010","year_observed","2026-06-29T18:07:39Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
   ""prescience_3y"": 5,
   ""confidence_3y"": 3,
@@ -72898,128 +72744,6 @@
   ""windows_diverge"": false,
   ""divergence_note"": """"
 }"
-"computerworld-ilm-article-15f604-OBS-001","computerworld-ilm-article-15f604","2","2","By 2004–2007, ILM was mostly a marketing framework with fragmented tools (e.g., EMC, IBM, HP offering tiered storage, archiving, backup) rather than truly integrated cross‑application suites, so enterprise‑wide maturity had not broadly arrived, though groundwork was being laid.","3","2","By 2008–2009, major vendors had more integrated ILM/archiving/e‑discovery and policy engines spanning email, file, and content systems, with some large enterprises deploying them, but adoption and real enterprise‑wide maturity were uneven and often fell short of the report’s general 4–5 year horizon.","true","In the 3‑year window ILM suites were still immature; by 2008–2009, more integrated cross‑application ILM platforms and deployments existed, partially vindicating the 4–5 year timeline.","2004","year_observed","2026-06-29T18:07:40Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 2,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""By 2004–2007, ILM was mostly a marketing framework with fragmented tools (e.g., EMC, IBM, HP offering tiered storage, archiving, backup) rather than truly integrated cross‑application suites, so enterprise‑wide maturity had not broadly arrived, though groundwork was being laid."",
-  ""prescience_5y"": 3,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2008–2009, major vendors had more integrated ILM/archiving/e‑discovery and policy engines spanning email, file, and content systems, with some large enterprises deploying them, but adoption and real enterprise‑wide maturity were uneven and often fell short of the report’s general 4–5 year horizon."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""In the 3‑year window ILM suites were still immature; by 2008–2009, more integrated cross‑application ILM platforms and deployments existed, partially vindicating the 4–5 year timeline.""
-}"
-"computerworld-ilm-article-15f604-OBS-003","computerworld-ilm-article-15f604","4","2","By 2004–2007, midrange Fibre Channel/iSCSI SANs and NAS appliances had fallen in price and were sold explicitly to SMEs (e.g., EMC Clariion, NetApp FAS, Dell/HP iSCSI), and ILM discussions assumed centralized storage as a prerequisite, matching the claim though not universally for the very smallest firms.","5","3","By 2004–2009, SAN/NAS pricing and iSCSI adoption made shared storage mainstream for small and mid-sized enterprises, and ILM/data-lifecycle offerings from major vendors (EMC, IBM, NetApp) explicitly built on centralized SAN/NAS architectures, strongly confirming that centralization was a practical prerequisite.","true","Affordability and mainstream SME adoption of SAN/NAS solidified around 2008–2009, making the observation more strongly and specifically correct in the 5-year window than in 2004–2007.","2004","year_observed","2026-06-29T18:07:40Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""By 2004–2007, midrange Fibre Channel/iSCSI SANs and NAS appliances had fallen in price and were sold explicitly to SMEs (e.g., EMC Clariion, NetApp FAS, Dell/HP iSCSI), and ILM discussions assumed centralized storage as a prerequisite, matching the claim though not universally for the very smallest firms."",
-  ""prescience_5y"": 5,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 2004–2009, SAN/NAS pricing and iSCSI adoption made shared storage mainstream for small and mid-sized enterprises, and ILM/data-lifecycle offerings from major vendors (EMC, IBM, NetApp) explicitly built on centralized SAN/NAS architectures, strongly confirming that centralization was a practical prerequisite."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Affordability and mainstream SME adoption of SAN/NAS solidified around 2008–2009, making the observation more strongly and specifically correct in the 5-year window than in 2004–2007.""
-}"
-"computerworld-ilm-article-15f604-OBS-004","computerworld-ilm-article-15f604","4","2","From 2004–2007, SATA/midline drives in arrays like EMC Clariion and HP EVA were typically priced at a small fraction of enterprise 10K/15K FC/SCSI disks, and were actively marketed for tier‑2/reference data, broadly validating the ~25% cost and migration driver claim.","5","3","By 2004–2009, midline SATA/SAS had become the dominant tier for backup/archive and reference data in major arrays and nearline platforms, with clear multi‑x $/GB advantage over FC/SCSI and widespread ILM/tiered‑storage adoption, making the 25% cost-based migration thesis strongly correct and ahead of consensus.","true","Evidence and adoption patterns in 2008–2009 (e.g., SATA/SAS nearline as de facto reference tier) strongly reinforce and generalize the 2004 observation beyond the partial validation visible by 2007.","2004","year_observed","2026-06-29T18:07:41Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""From 2004–2007, SATA/midline drives in arrays like EMC Clariion and HP EVA were typically priced at a small fraction of enterprise 10K/15K FC/SCSI disks, and were actively marketed for tier‑2/reference data, broadly validating the ~25% cost and migration driver claim."",
-  ""prescience_5y"": 5,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 2004–2009, midline SATA/SAS had become the dominant tier for backup/archive and reference data in major arrays and nearline platforms, with clear multi‑x $/GB advantage over FC/SCSI and widespread ILM/tiered‑storage adoption, making the 25% cost-based migration thesis strongly correct and ahead of consensus."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Evidence and adoption patterns in 2008–2009 (e.g., SATA/SAS nearline as de facto reference tier) strongly reinforce and generalize the 2004 observation beyond the partial validation visible by 2007.""
-}"
-"computerworld-ilm-article-15f604-OBS-008","computerworld-ilm-article-15f604","4","2","By 2004–2007, cases like Zubulake had already made backup tapes central to e‑discovery, with courts ordering costly restoration of sample sets and stressing preservation duties, confirming that retained offline tapes posed major litigation and compliance risk.[1]","4","2","Through 2009, federal e‑discovery practice continued to treat backup tapes as burdensome but discoverable, with no bright‑line exemption from preservation and frequent disputes over cost‑shifting, so offline tape stockpiles remained a significant litigation liability.[1]","false","","2004","year_observed","2026-06-29T18:07:42Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""By 2004–2007, cases like Zubulake had already made backup tapes central to e‑discovery, with courts ordering costly restoration of sample sets and stressing preservation duties, confirming that retained offline tapes posed major litigation and compliance risk.[1]"",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""Through 2009, federal e‑discovery practice continued to treat backup tapes as burdensome but discoverable, with no bright‑line exemption from preservation and frequent disputes over cost‑shifting, so offline tape stockpiles remained a significant litigation liability.[1]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"computerworld-ilm-article-15f604-OBS-006","computerworld-ilm-article-15f604","3","2","IDC data for 2005 shows total disk storage systems capacity in petabytes growing 59.3% YoY, with revenue up ~9–10%, indicating very fast data/capacity growth but not a clearly documented, sustained 45% enterprise storage growth CAGR across 2004–2007.[7]","3","1","Available mid‑2000s IDC data shows strong capacity growth (59.3% YoY in 2005) and mid‑teens networked storage revenue growth, suggesting rapid expansion but no evidence that a ~45% annual growth rate was consistently realized across 2004–2009.[7]","false","","2004","year_observed","2026-06-29T18:07:42Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""IDC data for 2005 shows total disk storage systems capacity in petabytes growing 59.3% YoY, with revenue up ~9–10%, indicating very fast data/capacity growth but not a clearly documented, sustained 45% enterprise storage growth CAGR across 2004–2007.[7]"",
-  ""prescience_5y"": 3,
-  ""confidence_5y"": 1,
-  ""rationale_5y"": ""Available mid‑2000s IDC data shows strong capacity growth (59.3% YoY in 2005) and mid‑teens networked storage revenue growth, suggesting rapid expansion but no evidence that a ~45% annual growth rate was consistently realized across 2004–2009.[7]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"computerworld-ilm-article-15f604-OBS-007","computerworld-ilm-article-15f604","4","2","From 2004–2007, midline disk/VTL systems were adopted specifically to shrink backup windows vs tape, with vendors and users reporting materially faster backup completion on disk targets, often in the tens-of-percent range, broadly consistent with “up to 50%” time reduction.","4","2","By 2004–2009, D2D with deduplication (e.g., HP D2D/StoreOnce) was an established best practice for nearline backup; guidance focused on optimizing disk throughput rather than tape, and disk-based backup routinely delivered substantially shorter backup windows than tape, aligning with the stated ~50% time compression.","false","","2004","year_observed","2026-06-29T18:07:43Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""From 2004–2007, midline disk/VTL systems were adopted specifically to shrink backup windows vs tape, with vendors and users reporting materially faster backup completion on disk targets, often in the tens-of-percent range, broadly consistent with “up to 50%” time reduction."",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2004–2009, D2D with deduplication (e.g., HP D2D/StoreOnce) was an established best practice for nearline backup; guidance focused on optimizing disk throughput rather than tape, and disk-based backup routinely delivered substantially shorter backup windows than tape, aligning with the stated ~50% time compression."",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"computerworld-ilm-article-15f604-OBS-005","computerworld-ilm-article-15f604","4","2","By 2004–2007, analyst and vendor discussions around ILM and tiered storage assumed that email, documents, media files, and backups already dominated enterprise capacity, with estimates commonly putting unstructured+semi-structured at well over 50% of stored data, supporting midline/SATA disk tiers.","5","3","By 2004–2009, industry reports and vendor briefs were consistently citing 70–90% of enterprise data as unstructured (e.g., email, documents, images, media), with semi-structured formats like XML/JSON/logs growing rapidly, validating the claim that >50% of enterprise data was semi-structured or unstructured and relatively seldom-changing, and underpinning broad adoption of midline/tiered disk in ILM and archive solutions.","true","Evidence by ~2008–2009 (widespread claims of 70–90% unstructured enterprise data and mature tiered storage/archiving) raises the score from solidly correct to strongly prescient.","2004","year_observed","2026-06-29T18:07:43Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""By 2004–2007, analyst and vendor discussions around ILM and tiered storage assumed that email, documents, media files, and backups already dominated enterprise capacity, with estimates commonly putting unstructured+semi-structured at well over 50% of stored data, supporting midline/SATA disk tiers."",
-  ""prescience_5y"": 5,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 2004–2009, industry reports and vendor briefs were consistently citing 70–90% of enterprise data as unstructured (e.g., email, documents, images, media), with semi-structured formats like XML/JSON/logs growing rapidly, validating the claim that >50% of enterprise data was semi-structured or unstructured and relatively seldom-changing, and underpinning broad adoption of midline/tiered disk in ILM and archive solutions."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Evidence by ~2008–2009 (widespread claims of 70–90% unstructured enterprise data and mature tiered storage/archiving) raises the score from solidly correct to strongly prescient.""
-}"
-"computerworld-ilm-article-15f604-OBS-010","computerworld-ilm-article-15f604","4","2","By 2007, storage virtualization was being described as a way to simplify administration and automate tedious tasks, reducing management costs[1][6]. That supports a rising terabytes-per-admin ratio, though the exact metric was not widely quantified in the sources.","4","2","By 2009, the same trend was still consistent with industry framing: virtualization and related management tools were positioned to reduce staff burden and improve productivity, with Microsoft’s 2007 VMM emphasizing centralized VM management and workload reporting[1][8]. The direction was right, but the source set does not provide a precise terabytes-per-admin measure.","false","","2004","year_observed","2026-06-29T18:07:43Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{""prescience_3y"":4,""confidence_3y"":2,""rationale_3y"":""By 2007, storage virtualization was being described as a way to simplify administration and automate tedious tasks, reducing management costs[1][6]. That supports a rising terabytes-per-admin ratio, though the exact metric was not widely quantified in the sources."",""prescience_5y"":4,""confidence_5y"":2,""rationale_5y"":""By 2009, the same trend was still consistent with industry framing: virtualization and related management tools were positioned to reduce staff burden and improve productivity, with Microsoft’s 2007 VMM emphasizing centralized VM management and workload reporting[1][8]. The direction was right, but the source set does not provide a precise terabytes-per-admin measure."",""windows_diverge"":false,""divergence_note"":""""}"
-"computerworld-ilm-article-15f604-OBS-009","computerworld-ilm-article-15f604","2","2","2004–2007 saw major platforms (e.g., J2EE app servers, Microsoft .NET Framework 1.1→2.0) refreshed on roughly 3–5y cycles, but many enterprise platforms had longer support lifecycles, and vendors sometimes forced upgrades via end-of-support before a neat 5-year mark.","3","2","By 2004–2009, several mainstream app platforms followed ~3–7y product lifecycles (e.g., Red Hat JBoss EAP’s 7-year life with 4y full support[1]), providing predictable refresh points useful for data-migration planning, yet the claim that all platforms change within 5y and never force earlier migration overstates uniformity.","true","Evidence of formalized multi-year platform lifecycles and refresh planning practices is clearer by 2009, modestly strengthening the observation vs. the 2004–2007 window.","2004","year_observed","2026-06-29T18:07:44Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 2,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""2004–2007 saw major platforms (e.g., J2EE app servers, Microsoft .NET Framework 1.1→2.0) refreshed on roughly 3–5y cycles, but many enterprise platforms had longer support lifecycles, and vendors sometimes forced upgrades via end-of-support before a neat 5-year mark."",
-  ""prescience_5y"": 3,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2004–2009, several mainstream app platforms followed ~3–7y product lifecycles (e.g., Red Hat JBoss EAP’s 7-year life with 4y full support[1]), providing predictable refresh points useful for data-migration planning, yet the claim that all platforms change within 5y and never force earlier migration overstates uniformity."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Evidence of formalized multi-year platform lifecycles and refresh planning practices is clearer by 2009, modestly strengthening the observation vs. the 2004–2007 window.""
-}"
-"computerworld-ilm-article-15f604-OBS-012","computerworld-ilm-article-15f604","0","1","The observation is marked UNVERIFIED and neither the study context nor 2010–2013 data in the record clarify what “ILM 80% Hours Reduction Actual Outcome” refers to or whether any such 80% reduction was achieved; no concrete metric, sector, or event can be tied to this claim.","0","1","Even extending to 2010–2015, available evidence does not identify any specific ILM-related 80% hours reduction metric being realized or measured, so the claim cannot be substantiated or meaningfully scored against observed outcomes in that window.","false","","2010","year_observed","2026-06-29T18:07:45Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 0,
-  ""confidence_3y"": 1,
-  ""rationale_3y"": ""The observation is marked UNVERIFIED and neither the study context nor 2010–2013 data in the record clarify what “ILM 80% Hours Reduction Actual Outcome” refers to or whether any such 80% reduction was achieved; no concrete metric, sector, or event can be tied to this claim."",
-  ""prescience_5y"": 0,
-  ""confidence_5y"": 1,
-  ""rationale_5y"": ""Even extending to 2010–2015, available evidence does not identify any specific ILM-related 80% hours reduction metric being realized or measured, so the claim cannot be substantiated or meaningfully scored against observed outcomes in that window."",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"computerworld-ilm-article-15f604-OBS-011","computerworld-ilm-article-15f604","1","1","Between 2004–2007, ILM (information lifecycle management) remained mostly aspirational; large enterprises were still wrestling with basic tiered storage, policy definition, and compliance tooling, with no broad evidence of mature ILM programs or 80% storage‑ops hour reductions in production environments.","2","1","By 2008–2009, e‑discovery, Sarbanes‑Oxley, and archiving/compliance pressures did push more policy‑driven storage automation and some organizations reported sizable admin‑hour savings, but ILM remained fragmented and tool‑driven rather than a widely ‘mature’ discipline delivering consistent 80% hour reductions across production systems; the prediction was directionally right on efficiency gains but overstated in magnitude and adoption.","true","In 2008–2009, compliance and e‑discovery pressures noticeably accelerated storage automation and ILM‑like practices, modestly improving the forecast’s validity versus the 2004–2007 view.","2004","year_observed","2026-06-29T18:07:46Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 1,
-  ""confidence_3y"": 1,
-  ""rationale_3y"": ""Between 2004–2007, ILM (information lifecycle management) remained mostly aspirational; large enterprises were still wrestling with basic tiered storage, policy definition, and compliance tooling, with no broad evidence of mature ILM programs or 80% storage‑ops hour reductions in production environments."",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 1,
-  ""rationale_5y"": ""By 2008–2009, e‑discovery, Sarbanes‑Oxley, and archiving/compliance pressures did push more policy‑driven storage automation and some organizations reported sizable admin‑hour savings, but ILM remained fragmented and tool‑driven rather than a widely ‘mature’ discipline delivering consistent 80% hour reductions across production systems; the prediction was directionally right on efficiency gains but overstated in magnitude and adoption."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""In 2008–2009, compliance and e‑discovery pressures noticeably accelerated storage automation and ILM‑like practices, modestly improving the forecast’s validity versus the 2004–2007 view.""
-}"
-"computerworld-ilm-article-15f604-OBS-013","computerworld-ilm-article-15f604","3","1","The claim is directionally plausible, but the window evidence only weakly matches it: by mid-2004 Singapore’s growth already moderated after a strong post-SARS rebound, showing a slowdown in activity rather than a specific FC/SCSI mix shift. No window-bound evidence directly confirms FC/SCSI spending reallocation.[1]","2","1","Within 2004-2009, the available evidence still does not directly validate the specific midline-pool absorption thesis. The closest corroboration is broad growth moderation in 2004 and a later macro pattern of changing investment mix, but not a documented FC/SCSI shift driven by cheaper midline pools.[1][2]","false","","2004","year_observed","2026-06-29T18:07:46Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{""prescience_3y"":3,""confidence_3y"":1,""rationale_3y"":""The claim is directionally plausible, but the window evidence only weakly matches it: by mid-2004 Singapore’s growth already moderated after a strong post-SARS rebound, showing a slowdown in activity rather than a specific FC/SCSI mix shift. No window-bound evidence directly confirms FC/SCSI spending reallocation.[1]"",""prescience_5y"":2,""confidence_5y"":1,""rationale_5y"":""Within 2004-2009, the available evidence still does not directly validate the specific midline-pool absorption thesis. The closest corroboration is broad growth moderation in 2004 and a later macro pattern of changing investment mix, but not a documented FC/SCSI shift driven by cheaper midline pools.[1][2]"",""windows_diverge"":false,""divergence_note"":""""}"
-"computerworld-ilm-article-15f604-OBS-014","computerworld-ilm-article-15f604","2","1","The 2004 prescription-style claim is only weakly testable in 2004-2007. In that span, Medicare Part D began in 2006 with a voluntary prescription drug benefit, but the specific ""six steps in order"" ILM sequence is not evidenced in the provided results.[2]","2","1","By 2004-2009, prescription-drug systems did expand materially, including Medicare Part D's launch in 2006 and broader formulary/benefit management practices, but the exact six-step sequential prescription for ILM remains unsupported in the window.[2][7]","false","","2004","year_observed","2026-06-29T18:07:47Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 2,
-  ""confidence_3y"": 1,
-  ""rationale_3y"": ""The 2004 prescription-style claim is only weakly testable in 2004-2007. In that span, Medicare Part D began in 2006 with a voluntary prescription drug benefit, but the specific \""six steps in order\"" ILM sequence is not evidenced in the provided results.[2]"",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 1,
-  ""rationale_5y"": ""By 2004-2009, prescription-drug systems did expand materially, including Medicare Part D's launch in 2006 and broader formulary/benefit management practices, but the exact six-step sequential prescription for ILM remains unsupported in the window.[2][7]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"computerworld-ilm-article-15f604-OBS-015","computerworld-ilm-article-15f604","3","2","2004–2007 saw clear tiered storage adoption: high‑end FC/SCSI for transactional workloads, midrange arrays, SATA nearline, and tape libraries for backup/archiving at many enterprises. Direction was right, but most environments had more nuanced tiers than a simple four-pool standard.","4","3","By 2004–2009, ILM and tiered storage were mainstream: Tier‑0/1 FC/SCSI, Tier‑2 midline, Tier‑3 SATA nearline, and tape/offline widely standardized in large IT shops. While labels differed, the substance of a four‑tier model became common practice, validating the forecast.","true","In the 2004–2007 window, tiering was emerging but not broadly standardized; by 2008–2009, widespread ILM/tiered storage deployments made the four-pool concept effectively standard in large enterprises.","2004","year_observed","2026-06-29T18:07:47Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""2004–2007 saw clear tiered storage adoption: high‑end FC/SCSI for transactional workloads, midrange arrays, SATA nearline, and tape libraries for backup/archiving at many enterprises. Direction was right, but most environments had more nuanced tiers than a simple four-pool standard."",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 2004–2009, ILM and tiered storage were mainstream: Tier‑0/1 FC/SCSI, Tier‑2 midline, Tier‑3 SATA nearline, and tape/offline widely standardized in large IT shops. While labels differed, the substance of a four‑tier model became common practice, validating the forecast."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""In the 2004–2007 window, tiering was emerging but not broadly standardized; by 2008–2009, widespread ILM/tiered storage deployments made the four-pool concept effectively standard in large enterprises.""
-}"
 "computerworld-ilm-waiting-2004-OBS-001","computerworld-ilm-waiting-2004","4","3","Between 2004–2007 ILM was broadly framed as managing data across its lifecycle based on business value and policies, with automated migration across storage tiers central to the vision, matching the Computerworld/industry definitions.[2][4][7]","4","3","By 2009 ILM was still defined as lifecycle-wide, policy-driven management aligning information value with appropriate storage infrastructure, including tiering and migration, consistent with later Computerworld and SNIA-style descriptions.[2][4][7]","false","","2004","year_observed","2026-06-29T18:07:47Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
   ""prescience_3y"": 4,
   ""confidence_3y"": 3,
@@ -73029,16 +72753,6 @@
   ""rationale_5y"": ""By 2009 ILM was still defined as lifecycle-wide, policy-driven management aligning information value with appropriate storage infrastructure, including tiering and migration, consistent with later Computerworld and SNIA-style descriptions.[2][4][7]"",
   ""windows_diverge"": false,
   ""divergence_note"": """"
-}"
-"computerworld-ilm-article-15f604-OBS-016","computerworld-ilm-article-15f604","4","2","2004–2007 saw ILM/storage tiering and burgeoning compliance push firms to segment data across pools; classifying by type (structured vs. unstructured) and use (active vs. archive) was complex but yielded benefits in e‑discovery, compliance, and cost‑optimized storage, aligning with the claim.","5","3","By 2009, widespread ILM adoption, exploding unstructured content (email, docs, rich media) and regulatory demands made multi‑axis classification (type, use, pool/tier) central to governance and storage economics; the observation that systematic but messy classification is enormously beneficial proved strongly and specifically correct.","true","Value was evident by 2007, but the full strategic centrality of multi‑axis classification became clear by ~2008–2009 as ILM and unstructured data growth accelerated.","2004","year_observed","2026-06-29T18:07:47Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""2004–2007 saw ILM/storage tiering and burgeoning compliance push firms to segment data across pools; classifying by type (structured vs. unstructured) and use (active vs. archive) was complex but yielded benefits in e‑discovery, compliance, and cost‑optimized storage, aligning with the claim."",
-  ""prescience_5y"": 5,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 2009, widespread ILM adoption, exploding unstructured content (email, docs, rich media) and regulatory demands made multi‑axis classification (type, use, pool/tier) central to governance and storage economics; the observation that systematic but messy classification is enormously beneficial proved strongly and specifically correct."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Value was evident by 2007, but the full strategic centrality of multi‑axis classification became clear by ~2008–2009 as ILM and unstructured data growth accelerated.""
 }"
 "computerworld-ilm-waiting-2004-OBS-003","computerworld-ilm-waiting-2004","5","3","Between 2009-2012, EMC and HP shipped mature automated tiering (e.g., EMC FAST VP 2009/2010; HP 3PAR Adaptive Optimization 2010), and NetApp delivered virtual storage tiering and FabricPool-style tiering capabilities, confirming the 2008-2010 ILM maturity window.","5","3","By 2009-2014, EMC, NetApp, and HP all had robust, widely deployed automated tiering and virtual storage tiering in production use, validating the forecast that ILM-related automated tiering would reach maturity in the 2008-2010 timeframe and stay on that trajectory.","false","","2009","year_observed","2026-06-29T18:07:50Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
   ""prescience_3y"": 5,
@@ -94691,178 +94405,6 @@
   ""windows_diverge"": false,
   ""divergence_note"": """"
 }"
-"linuxcare-ab95f6-OBS-004","linuxcare-ab95f6","2","3","Linuxcare was no longer clearly surviving as an independent company in the window: Turbolinux agreed to merge with/acquire Linuxcare in 2001, and reports said the combined companies would operate as Turbolinux.[1][7]","2","3","The 2001 acquisition/merger meant Linuxcare did not survive as an independent company through 2006; later 2001 reporting still framed the deal as Turbolinux buying Linuxcare and operating as Turbolinux.[1][4]","false","","2001","year_observed","2026-06-29T18:29:27Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{""prescience_3y"":2,""confidence_3y"":3,""rationale_3y"":""Linuxcare was no longer clearly surviving as an independent company in the window: Turbolinux agreed to merge with/acquire Linuxcare in 2001, and reports said the combined companies would operate as Turbolinux.[1][7]"",""prescience_5y"":2,""confidence_5y"":3,""rationale_5y"":""The 2001 acquisition/merger meant Linuxcare did not survive as an independent company through 2006; later 2001 reporting still framed the deal as Turbolinux buying Linuxcare and operating as Turbolinux.[1][4]"",""windows_diverge"":false,""divergence_note"":""""}"
-"linuxcare-ab95f6-OBS-001","linuxcare-ab95f6","3","3","Linuxcare was indeed founded in 1998 as a Linux support/consulting firm and quickly positioned as an enterprise Linux services specialist with OEM ties like IBM by 1999–2001, but its business struggled, with losses, layoffs, a failed Turbolinux merger, and no clear, sustained evolution to a broad ""full"" enterprise specialist by 2002.[1][7][8]","2","3","By 2004 the firm had largely abandoned its original broad enterprise services mission, pivoting to a product (Levanta) for mainframe Linux deployments after severe financial difficulties and workforce cuts, so the forecast of ongoing growth into a full enterprise Linux specialist was mostly contradicted within 5 years.[1][2]","true","Direction (enterprise Linux services focus) looks partly right by ~2001, but the 2001–2004 pivot to Levanta and retreat from broad services materially worsens the 5y score.","1999","year_observed","2026-06-29T18:29:28Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""Linuxcare was indeed founded in 1998 as a Linux support/consulting firm and quickly positioned as an enterprise Linux services specialist with OEM ties like IBM by 1999–2001, but its business struggled, with losses, layoffs, a failed Turbolinux merger, and no clear, sustained evolution to a broad \""full\"" enterprise specialist by 2002.[1][7][8]"",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 2004 the firm had largely abandoned its original broad enterprise services mission, pivoting to a product (Levanta) for mainframe Linux deployments after severe financial difficulties and workforce cuts, so the forecast of ongoing growth into a full enterprise Linux specialist was mostly contradicted within 5 years.[1][2]"",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Direction (enterprise Linux services focus) looks partly right by ~2001, but the 2001–2004 pivot to Levanta and retreat from broad services materially worsens the 5y score.""
-}"
-"linuxcare-ab95f6-OBS-003","linuxcare-ab95f6","3","3","By 1999–2001 Linuxcare raised $30M from major investors aiming for Q4 2001 profitability, and pursued enterprise certifications and tools, but its core services business struggled with losses, layoffs and model changes, suggesting partial, not fully proven, enterprise viability.[3][6][7][1]","2","2","By 2003–2004 Linuxcare had overhauled its business toward software (Levanta) after failing to scale its original Linux services model, indicating that 1999 claims of proven enterprise viability were largely undercut over the full 1999–2004 window.[1][7]","true","Early funding and certification initiatives (1999–2001) suggested growing viability, but subsequent restructuring toward software by the early 2000s showed the services model did not sustain enterprise viability.","1999","year_observed","2026-06-29T18:29:28Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""By 1999–2001 Linuxcare raised $30M from major investors aiming for Q4 2001 profitability, and pursued enterprise certifications and tools, but its core services business struggled with losses, layoffs and model changes, suggesting partial, not fully proven, enterprise viability.[3][6][7][1]"",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2003–2004 Linuxcare had overhauled its business toward software (Levanta) after failing to scale its original Linux services model, indicating that 1999 claims of proven enterprise viability were largely undercut over the full 1999–2004 window.[1][7]"",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Early funding and certification initiatives (1999–2001) suggested growing viability, but subsequent restructuring toward software by the early 2000s showed the services model did not sustain enterprise viability.""
-}"
-"linuxcare-ab95f6-OBS-005","linuxcare-ab95f6","4","2","1999–2002 saw rapid enterprise Linux server growth: major vendors (IBM, Dell, HP) backed Linux by 1999, and Linux server unit shipments grew 15% annually by 2001, validating rising use for core infra like web, email, and file servers.[1][3]","5","3","By 2004, Linux had become mainstream in enterprise servers: it shipped on ~50% of server blades and 20% of rack-optimized servers, reflecting broad adoption for web, storage, DNS, and commerce workloads as Aberdeen anticipated.[3]","true","Evidence of strong but still maturing adoption by 2002 is eclipsed by clear, majority share in key server segments by 2004.","1999","year_observed","2026-06-29T18:29:29Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""1999–2002 saw rapid enterprise Linux server growth: major vendors (IBM, Dell, HP) backed Linux by 1999, and Linux server unit shipments grew 15% annually by 2001, validating rising use for core infra like web, email, and file servers.[1][3]"",
-  ""prescience_5y"": 5,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 2004, Linux had become mainstream in enterprise servers: it shipped on ~50% of server blades and 20% of rack-optimized servers, reflecting broad adoption for web, storage, DNS, and commerce workloads as Aberdeen anticipated.[3]"",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Evidence of strong but still maturing adoption by 2002 is eclipsed by clear, majority share in key server segments by 2004.""
-}"
-"linuxcare-ab95f6-OBS-002","linuxcare-ab95f6","3","2","Kleiner Perkins led Linuxcare’s first funding round in 1999, explicitly citing its “central position in the Linux market” and focus on enabling adoption, signaling real VC credibility for enterprise Linux services; but Linuxcare did not become a dominant, enduring services platform by 2002.[1][2]","4","2","The 1999 KP investment was indeed an early, high-profile validation of enterprise Linux’s viability; while Linuxcare itself underperformed, by 2004 Linux had strong enterprise traction (e.g., Red Hat’s support business and major vendor/service ecosystems), so the signal about market credibility was substantively right even if the specific vehicle wasn’t.[1][2]","true","Within 3y Linuxcare’s own trajectory limited the signal’s strength; by ~2003–2004, broader enterprise Linux services adoption vindicated the underlying assessment of market credibility.","1999","year_observed","2026-06-29T18:29:29Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""Kleiner Perkins led Linuxcare’s first funding round in 1999, explicitly citing its “central position in the Linux market” and focus on enabling adoption, signaling real VC credibility for enterprise Linux services; but Linuxcare did not become a dominant, enduring services platform by 2002.[1][2]"",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""The 1999 KP investment was indeed an early, high-profile validation of enterprise Linux’s viability; while Linuxcare itself underperformed, by 2004 Linux had strong enterprise traction (e.g., Red Hat’s support business and major vendor/service ecosystems), so the signal about market credibility was substantively right even if the specific vehicle wasn’t.[1][2]"",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Within 3y Linuxcare’s own trajectory limited the signal’s strength; by ~2003–2004, broader enterprise Linux services adoption vindicated the underlying assessment of market credibility.""
-}"
-"linuxcare-ab95f6-OBS-006","linuxcare-ab95f6","4","2","CNET reported in Dec 1999 that Dell signed Linuxcare to support Dell hardware and list Linuxcare in Dell’s Direct Effect program, confirming back-end support across Dell lines in the 1999–2002 window[1].","3","1","By 2004 Dell’s Linux focus had shifted more toward OEM deals with Red Hat and others, and Linuxcare did not remain a visible, central support partner for all listed product families within 1999–2004[9][1].","true","Initial 1999–2002 partnership validated the scope claim, but Dell’s Linux ecosystem pivot by the early 2000s reduced Linuxcare’s centrality by 2004.","1999","year_observed","2026-06-29T18:29:31Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""CNET reported in Dec 1999 that Dell signed Linuxcare to support Dell hardware and list Linuxcare in Dell’s Direct Effect program, confirming back-end support across Dell lines in the 1999–2002 window[1]."",
-  ""prescience_5y"": 3,
-  ""confidence_5y"": 1,
-  ""rationale_5y"": ""By 2004 Dell’s Linux focus had shifted more toward OEM deals with Red Hat and others, and Linuxcare did not remain a visible, central support partner for all listed product families within 1999–2004[9][1]."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Initial 1999–2002 partnership validated the scope claim, but Dell’s Linux ecosystem pivot by the early 2000s reduced Linuxcare’s centrality by 2004.""
-}"
-"linuxcare-ab95f6-OBS-007","linuxcare-ab95f6","3","2","The 1999 IBM–Linuxcare Statement of Work shows a real contract for Linux support, but focused on IBM Global Services/Level 3 support rather than clearly on RS/6000; IBM’s broader Linux push across Netfinity and RS/6000 was real, so the competitive-position call was directionally right but somewhat overstated in specificity.","3","2","By 2004 IBM had deeply committed to Linux across its server lines, including RS/6000/pSeries, and the 1999 Linuxcare deal is documented as support for IBM’s Linux offerings; the observation that IBM contracted Linuxcare for Linux on RS/6000 remains directionally correct but too narrow versus IBM’s wider Linux strategy and partnerships.","false","","1999","year_observed","2026-06-29T18:29:31Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""The 1999 IBM–Linuxcare Statement of Work shows a real contract for Linux support, but focused on IBM Global Services/Level 3 support rather than clearly on RS/6000; IBM’s broader Linux push across Netfinity and RS/6000 was real, so the competitive-position call was directionally right but somewhat overstated in specificity."",
-  ""prescience_5y"": 3,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2004 IBM had deeply committed to Linux across its server lines, including RS/6000/pSeries, and the 1999 Linuxcare deal is documented as support for IBM’s Linux offerings; the observation that IBM contracted Linuxcare for Linux on RS/6000 remains directionally correct but too narrow versus IBM’s wider Linux strategy and partnerships."",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"linuxcare-ab95f6-OBS-011","linuxcare-ab95f6","3","2","Linuxcare University was actively recruiting and authorizing additional training partners in 2000, indicating the training portfolio existed and expanded, but the supplied result does not verify the exact course list or LPI alignment by 2002. [1][6]","2","2","By 2004, the evidence still only supports that Linuxcare had a training program and partner network; it does not confirm the specific curriculum items (e.g., NT Professionals, Samba, Executives) or the stated LPI alignment, so the observation is only weakly substantiated. [1][6]","false","","1999","year_observed","2026-06-29T18:29:31Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""Linuxcare University was actively recruiting and authorizing additional training partners in 2000, indicating the training portfolio existed and expanded, but the supplied result does not verify the exact course list or LPI alignment by 2002. [1][6]"",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2004, the evidence still only supports that Linuxcare had a training program and partner network; it does not confirm the specific curriculum items (e.g., NT Professionals, Samba, Executives) or the stated LPI alignment, so the observation is only weakly substantiated. [1][6]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"linuxcare-ab95f6-OBS-008","linuxcare-ab95f6","5","3","The observation is a factual competitive-position note about 1999: Sun did partner with Linuxcare to provide enterprise support for the Linux version of the StarOffice suite Sun had just acquired from Star Division, with multiple 1999 reports confirming the deal.[1][2][4][5]","5","3","Within 1999–2004, nothing contradicts the 1999 observation; contemporary coverage consistently describes Sun turning to Linuxcare for StarOffice-on-Linux support after acquiring StarOffice from Star Division, accurately capturing the relationship and positioning at the time.[1][2][4][5]","false","","1999","year_observed","2026-06-29T18:29:31Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 5,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""The observation is a factual competitive-position note about 1999: Sun did partner with Linuxcare to provide enterprise support for the Linux version of the StarOffice suite Sun had just acquired from Star Division, with multiple 1999 reports confirming the deal.[1][2][4][5]"",
-  ""prescience_5y"": 5,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""Within 1999–2004, nothing contradicts the 1999 observation; contemporary coverage consistently describes Sun turning to Linuxcare for StarOffice-on-Linux support after acquiring StarOffice from Star Division, accurately capturing the relationship and positioning at the time.[1][2][4][5]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"linuxcare-ab95f6-OBS-009","linuxcare-ab95f6","3","2","By 1999 Linuxcare marketed vendor-neutral support and a hardware/software compatibility lab, aligning with broad, distribution-agnostic Linux support, but concrete evidence that they actively supported all listed CPU platforms at scale through 2002 is thin; Alpha/MIPS/StrongARM Linux remained niche.","2","2","Through 2004 Linux on Intel and some PowerPC/Sparc servers matured, but Alpha, MIPS, StrongARM Linux adoption stayed limited and Linuxcare’s business and visibility declined; the claim of comprehensive platform support looks overstated compared to actual market demand and sustained delivery.","true","As non-x86 Linux hardware (Alpha/MIPS/StrongARM) stagnated or exited the market by the early 2000s, the ambitious multi-platform support claim looked increasingly misaligned by 2003–2004.","1999","year_observed","2026-06-29T18:29:31Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""By 1999 Linuxcare marketed vendor-neutral support and a hardware/software compatibility lab, aligning with broad, distribution-agnostic Linux support, but concrete evidence that they actively supported all listed CPU platforms at scale through 2002 is thin; Alpha/MIPS/StrongARM Linux remained niche."",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""Through 2004 Linux on Intel and some PowerPC/Sparc servers matured, but Alpha, MIPS, StrongARM Linux adoption stayed limited and Linuxcare’s business and visibility declined; the claim of comprehensive platform support looks overstated compared to actual market demand and sustained delivery."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""As non-x86 Linux hardware (Alpha/MIPS/StrongARM) stagnated or exited the market by the early 2000s, the ambitious multi-platform support claim looked increasingly misaligned by 2003–2004.""
-}"
-"linuxcare-ab95f6-OBS-013","linuxcare-ab95f6","5","2","By 1999–2002, enterprise IT vendors (e.g., SUSE and others) were offering exactly this pattern: free, web-searchable knowledgebases with FAQs, patches, and migration tips backed by paid support channels, matching Linuxcare’s described feature.[1][3]","5","2","Between 1999–2004, the model of a free, searchable online support knowledgebase (FAQ, patches, migration docs) tied to commercial support centers had become a standard feature of major Linux/IT vendors’ offerings, fully validating the product concept.[1][3]","false","","1999","year_observed","2026-06-29T18:29:32Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 5,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""By 1999–2002, enterprise IT vendors (e.g., SUSE and others) were offering exactly this pattern: free, web-searchable knowledgebases with FAQs, patches, and migration tips backed by paid support channels, matching Linuxcare’s described feature.[1][3]"",
-  ""prescience_5y"": 5,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""Between 1999–2004, the model of a free, searchable online support knowledgebase (FAQ, patches, migration docs) tied to commercial support centers had become a standard feature of major Linux/IT vendors’ offerings, fully validating the product concept.[1][3]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"linuxcare-ab95f6-OBS-010","linuxcare-ab95f6","3","2","Linuxcare was indeed an enterprise Linux support company founded in 1998, and by 1999 it was already marketing support and professional services for enterprises[1][3][4]. The specific Bronze/Silver/Gold/Platinum tiering and private branding are not confirmed in the window evidence, so the claim is only partially substantiated[1][4].","3","2","Within 1999-2004, Linuxcare’s support/services business was real and documented, including enterprise support, professional services, education, and certification[3][4]. However, the supplied sources do not verify the exact four-tier pricing/response-time structure or white-label/private-branding option, so it remains partially correct rather than fully vindicated[1][4].","false","","1999","year_observed","2026-06-29T18:29:32Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""Linuxcare was indeed an enterprise Linux support company founded in 1998, and by 1999 it was already marketing support and professional services for enterprises[1][3][4]. The specific Bronze/Silver/Gold/Platinum tiering and private branding are not confirmed in the window evidence, so the claim is only partially substantiated[1][4]."",
-  ""prescience_5y"": 3,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""Within 1999-2004, Linuxcare’s support/services business was real and documented, including enterprise support, professional services, education, and certification[3][4]. However, the supplied sources do not verify the exact four-tier pricing/response-time structure or white-label/private-branding option, so it remains partially correct rather than fully vindicated[1][4]."",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"linuxcare-ab95f6-OBS-012","linuxcare-ab95f6","4","2","Linuxcare launched a vendor-neutral hardware/software compatibility lab in 1999, and The Register reported it was only the second vendor offering such certification; this matches the claim that Dell and Compaq DeskPro were already certified.[3]","4","2","Within 1999-2004, Linuxcare was already operating as a Linux services company founded in 1998, and the 1999 lab/certification announcement supports the existence of the certification program in the stated form.[1][3]","false","","1999","year_observed","2026-06-29T18:29:33Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""Linuxcare launched a vendor-neutral hardware/software compatibility lab in 1999, and The Register reported it was only the second vendor offering such certification; this matches the claim that Dell and Compaq DeskPro were already certified.[3]"",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""Within 1999-2004, Linuxcare was already operating as a Linux services company founded in 1998, and the 1999 lab/certification announcement supports the existence of the certification program in the stated form.[1][3]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
-"linuxcare-ab95f6-OBS-017","linuxcare-ab95f6","4","2","Linuxcare did become a visible Linux services firm after 1999, hiring 120 people in 1999 and filing for an IPO in 2000, which supports Aberdeen’s view that it was a credible Linux expertise source for enterprise buyers.[3][2]","2","2","By 2004, Linuxcare had not become a dominant enterprise Linux vendor; the company’s later history does not show the kind of market leadership Aberdeen implied, so the recommendation was only partially borne out in this broader window.[2][3]","true","The 3-year window is supported by Linuxcare’s 1999 growth and 2000 IPO filing, but the broader 5-year window shows no clear sustained enterprise leadership by 2004.","1999","year_observed","2026-06-29T18:29:34Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""Linuxcare did become a visible Linux services firm after 1999, hiring 120 people in 1999 and filing for an IPO in 2000, which supports Aberdeen’s view that it was a credible Linux expertise source for enterprise buyers.[3][2]"",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2004, Linuxcare had not become a dominant enterprise Linux vendor; the company’s later history does not show the kind of market leadership Aberdeen implied, so the recommendation was only partially borne out in this broader window.[2][3]"",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""The 3-year window is supported by Linuxcare’s 1999 growth and 2000 IPO filing, but the broader 5-year window shows no clear sustained enterprise leadership by 2004.""
-}"
-"linuxcare-ab95f6-OBS-014","linuxcare-ab95f6","2","3","Linuxcare’s veteran team quickly faced instability: founding CEO Tyde was replaced by Sarrat, then Sarrat and CIO Doug Nassaur both exited amid layoffs by May 2000, undercutting the presumed durable strength of the management pedigree.[2][9]","1","2","By 2001–2004, Linuxcare’s early promise as an enterprise IT services player had largely dissipated as the leadership churn and staff dispersal continued, and the firm failed to establish a sustained, leading enterprise services franchise.[9][10]","true","Management turmoil and layoffs around 2000–2001 mark the inflection where the forecasted strength of the veteran services leadership clearly failed to materialize.","1999","year_observed","2026-06-29T18:29:35Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 2,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""Linuxcare’s veteran team quickly faced instability: founding CEO Tyde was replaced by Sarrat, then Sarrat and CIO Doug Nassaur both exited amid layoffs by May 2000, undercutting the presumed durable strength of the management pedigree.[2][9]"",
-  ""prescience_5y"": 1,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2001–2004, Linuxcare’s early promise as an enterprise IT services player had largely dissipated as the leadership churn and staff dispersal continued, and the firm failed to establish a sustained, leading enterprise services franchise.[9][10]"",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Management turmoil and layoffs around 2000–2001 mark the inflection where the forecasted strength of the veteran services leadership clearly failed to materialize.""
-}"
-"linuxcare-ab95f6-OBS-016","linuxcare-ab95f6","3","2","By 2001–2004 Linux expanded from servers into appliances/network gear and early embedded devices (e.g., Linksys WRT54G 2002, growing web/server share), but remained niche on desktops and many enterprise apps, so coverage was directionally broadening but still uneven.","4","2","By 2001–2006 Linux was firmly established across servers, telecom/networking, mobile/embedded (Android announced 2005, Maemo 2005) and high‑performance computing, with major enterprise distributions (RHEL, SLES) widely used, delivering substantially broader application‑area coverage than in 2001.","true","Coverage accelerated after 2004 as Linux moved into mobile/embedded and mainstream enterprise stacks, making the 5‑year window materially more favorable than the 3‑year window.","2001","year_observed","2026-06-29T18:29:35Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""By 2001–2004 Linux expanded from servers into appliances/network gear and early embedded devices (e.g., Linksys WRT54G 2002, growing web/server share), but remained niche on desktops and many enterprise apps, so coverage was directionally broadening but still uneven."",
-  ""prescience_5y"": 4,
-  ""confidence_5y"": 2,
-  ""rationale_5y"": ""By 2001–2006 Linux was firmly established across servers, telecom/networking, mobile/embedded (Android announced 2005, Maemo 2005) and high‑performance computing, with major enterprise distributions (RHEL, SLES) widely used, delivering substantially broader application‑area coverage than in 2001."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Coverage accelerated after 2004 as Linux moved into mobile/embedded and mainstream enterprise stacks, making the 5‑year window materially more favorable than the 3‑year window.""
-}"
-"linuxcare-ab95f6-OBS-018","linuxcare-ab95f6","4","3","Linuxcare did provide round-the-clock technical support for TurboLinux in 1999, matching the core claim that TurboLinux tapped Linuxcare for North American support services.[1] The main caveat is that the source does not explicitly confirm the exact customer geography in the quoted line.[1]","4","3","By 2002, the TurboLinux-Linuxcare relationship had been overtaken by a planned merger collapse and separate-company status, but the original support deal itself had already occurred in 1999 and was real.[3][6] The observation is therefore correct in substance, though it is about an event rather than a lasting competitive position.[1]","false","","1999","year_observed","2026-06-29T18:29:35Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{""prescience_3y"":4,""confidence_3y"":3,""rationale_3y"":""Linuxcare did provide round-the-clock technical support for TurboLinux in 1999, matching the core claim that TurboLinux tapped Linuxcare for North American support services.[1] The main caveat is that the source does not explicitly confirm the exact customer geography in the quoted line.[1]"",""prescience_5y"":4,""confidence_5y"":3,""rationale_5y"":""By 2002, the TurboLinux-Linuxcare relationship had been overtaken by a planned merger collapse and separate-company status, but the original support deal itself had already occurred in 1999 and was real.[3][6] The observation is therefore correct in substance, though it is about an event rather than a lasting competitive position.[1]"",""windows_diverge"":false,""divergence_note"":""""}"
-"linuxcare-ab95f6-OBS-015","linuxcare-ab95f6","4","2","By 1999–2002, Linux already had viable alternatives for most major enterprise areas: web servers (Apache), databases (Oracle, IBM DB2, PostgreSQL, MySQL), file/print and directory services (Samba, OpenLDAP), firewalls, and app servers, though support and packaged apps lagged on desktops and some verticals.","5","3","By 1999–2004, major vendors like Oracle, IBM, SAP and BEA had robust Linux support, Apache/MySQL/PostgreSQL dominated web workloads, Samba and LDAP were entrenched, and Red Hat/SUSE offered full enterprise stacks, giving IT managers Linux options in nearly every mainstream server application area despite lingering desktop gaps.","true","Prediction looked somewhat aggressive by 2002 but was clearly validated by 2003–2004 as large ISVs and ERP vendors finished broad Linux porting.","1999","year_observed","2026-06-29T18:29:35Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 4,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""By 1999–2002, Linux already had viable alternatives for most major enterprise areas: web servers (Apache), databases (Oracle, IBM DB2, PostgreSQL, MySQL), file/print and directory services (Samba, OpenLDAP), firewalls, and app servers, though support and packaged apps lagged on desktops and some verticals."",
-  ""prescience_5y"": 5,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""By 1999–2004, major vendors like Oracle, IBM, SAP and BEA had robust Linux support, Apache/MySQL/PostgreSQL dominated web workloads, Samba and LDAP were entrenched, and Red Hat/SUSE offered full enterprise stacks, giving IT managers Linux options in nearly every mainstream server application area despite lingering desktop gaps."",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Prediction looked somewhat aggressive by 2002 but was clearly validated by 2003–2004 as large ISVs and ERP vendors finished broad Linux porting.""
-}"
-"linuxcare-ab95f6-OBS-020","linuxcare-ab95f6","5","3","The claim is purely factual and immediately true: in 1999 Andrew Tridgell, original Samba author, joined Linuxcare, a startup building a team of talented Linux developers, and was described by ZDNet as key Samba developer at Linuxcare.[1][9]","5","3","Within 1999–2004, Tridgell remained globally recognized as Samba’s primary author and rsync co‑inventor, so calling him a Linuxcare Samba/Linux “guru” accurately signaled deep open‑source talent and aged well as an indicator of expertise.[1][9]","false","","1999","year_observed","2026-06-29T18:29:36Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 5,
-  ""confidence_3y"": 3,
-  ""rationale_3y"": ""The claim is purely factual and immediately true: in 1999 Andrew Tridgell, original Samba author, joined Linuxcare, a startup building a team of talented Linux developers, and was described by ZDNet as key Samba developer at Linuxcare.[1][9]"",
-  ""prescience_5y"": 5,
-  ""confidence_5y"": 3,
-  ""rationale_5y"": ""Within 1999–2004, Tridgell remained globally recognized as Samba’s primary author and rsync co‑inventor, so calling him a Linuxcare Samba/Linux “guru” accurately signaled deep open‑source talent and aged well as an indicator of expertise.[1][9]"",
-  ""windows_diverge"": false,
-  ""divergence_note"": """"
-}"
 "linuxcare-profile-1999-OBS-001","linuxcare-profile-1999","4","3","Linuxcare was founded in 1998 and described as providing Linux support services for corporate environments, matching the consulting/support model; by 2001 it was still pursuing enterprise Linux services and certifications, so the claim is largely right inside [1999,2002].[1][4][9]","4","3","Within [1999,2004], Linuxcare’s enterprise-services identity persisted, but the firm was hit by the 2001 dot-com bust and later struggled, so the “pioneered” framing is directionally correct but somewhat inflated.[2][7][8]","false","","1999","year_observed","2026-06-29T18:29:36Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
   ""prescience_3y"": 4,
   ""confidence_3y"": 3,
@@ -94872,16 +94414,6 @@
   ""rationale_5y"": ""Within [1999,2004], Linuxcare’s enterprise-services identity persisted, but the firm was hit by the 2001 dot-com bust and later struggled, so the “pioneered” framing is directionally correct but somewhat inflated.[2][7][8]"",
   ""windows_diverge"": false,
   ""divergence_note"": """"
-}"
-"linuxcare-ab95f6-OBS-019","linuxcare-ab95f6","3","2","By 1999 Linuxcare already offered some Japanese-language access (jpinfo@linuxcare.com), suggesting Asian support efforts were underway but not yet broad regional facilities; the claim of English-only plus targeted Asian expansion is directionally right but underspecified.[1][2]","2","1","Linuxcare’s IPO plans were cancelled and the firm effectively exited its original growth trajectory in the early 2000s, leaving little evidence of completed, wide Asian support facilities by 2004; the forecasted geographic build-out appears mostly unrealized.[2]","true","Within 3y, limited Japanese support aligns with planned Asian expansion; by 5y, Linuxcare’s stalled business and lack of major Asian facilities make the forecast look substantially less realized.","1999","year_observed","2026-06-29T18:29:36Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
-  ""prescience_3y"": 3,
-  ""confidence_3y"": 2,
-  ""rationale_3y"": ""By 1999 Linuxcare already offered some Japanese-language access (jpinfo@linuxcare.com), suggesting Asian support efforts were underway but not yet broad regional facilities; the claim of English-only plus targeted Asian expansion is directionally right but underspecified.[1][2]"",
-  ""prescience_5y"": 2,
-  ""confidence_5y"": 1,
-  ""rationale_5y"": ""Linuxcare’s IPO plans were cancelled and the firm effectively exited its original growth trajectory in the early 2000s, leaving little evidence of completed, wide Asian support facilities by 2004; the forecasted geographic build-out appears mostly unrealized.[2]"",
-  ""windows_diverge"": true,
-  ""divergence_note"": ""Within 3y, limited Japanese support aligns with planned Asian expansion; by 5y, Linuxcare’s stalled business and lack of major Asian facilities make the forecast look substantially less realized.""
 }"
 "linuxcare-profile-1999-OBS-002","linuxcare-profile-1999","4","2","Linuxcare’s KPCB-led round in 1999 signaled VC validation of Linux, and within 1999–2002 Red Hat’s IPO (1999) and rapid enterprise Linux adoption showed Linux was venture‑fundable, even though Linuxcare itself struggled and was not the primary winner.","5","2","KPCB’s 1999 Linuxcare investment presaged broad VC acceptance of enterprise Linux; by 1999–2004, Red Hat and other Linux vendors had established durable enterprise businesses and Linux became standard in servers, fully validating Linux as venture‑fundable.","true","By 2003–2004, the strength of enterprise Linux businesses (e.g., Red Hat’s sustained growth) made the signal much more clearly and specifically vindicated than it appeared by 2002.","1999","year_observed","2026-06-29T18:29:38Z","pass_c_sonar_sh_v1","pass_c_sh_combined","{
   ""prescience_3y"": 4,

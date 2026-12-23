@@ -7,16 +7,15 @@
 
 **Current ship state:** EOD batch commit, archive + wiki
 
-**Counts:** 75 open · 0 in progress · 23 done · 0 deferred · 6 dropped
+**Counts:** 74 open · 0 in progress · 24 done · 0 deferred · 6 dropped
 
 ## Next up
 
-### P2 — This week (10)
+### P2 — This week (9)
 
 - [ ] **§11u-cont-tail Investigate `wiki/technologies/tech-006.md` (raised 2026-06-13 AM). Filename pattern `tech-NNN` is a fallback slug, …** `11u-cont-tail-investigate-wiki-technologies-tech-006.md-rais` — wiki
 - [ ] **§11u-cont-tail Reconcile +49 master_technologies vs +48 wiki technology pages (1 short, raised 2026-06-13 AM). Phase 1+2 added 49 tech rows …** `11u-cont-tail-reconcile-49-mastertechnologies-vs-48-wiki-tec` — pipeline,wiki
 - [ ] **§11v-cont OCR-garbage study `ra-web-site-search-3910-sli-16eb05` (raised 2026-06-13 AM mid-session). Confirmed on Mac via shape-audit …** `11v-cont-ocr-garbage-study-ra-web-site-search-3910-sli-16eb0`
-- [ ] **Pete: image-check row 186 ‡ pages (Reel 2573 pp. 1217, 1914–1915, 1923, 1933–1935, 1941, 1958–1960, 1964–1965) and row 190's five pages, now in print** `pete-image-check-row-186-pages-reel-2573-pp.-1217-1914-1915-` — florida · owner pete
 - [ ] **Re-run scripts/off_github_manifest_v1.py after the capture and repo moves** `re-run-scripts-off-github-manifest-v1.py-after-the-capture-a` — maintenance
 - [ ] **Update kastner-new-day and kastner-github skills for the CSV worklist (wl + render, no hand-edits of WORKLIST.md)** `update-kastner-new-day-and-kastner-github-skills-for-the-csv` — skill
 - [ ] **v1.8.0 BACKLOG — `_master_studies.csv` row delta 1452→1453 (raised 2026-06-19 PM §11x). Phase 1 reported 1453 studies — one above the …** `v1.8.0-backlog-masterstudies.csv-row-delta-1452-1453-raised` — pipeline,masters
@@ -221,6 +220,7 @@ Decisions log: `src WORKLIST.md L599-L666`
 - [x] Assign real priorities to the 82 migrated open tasks (all defaulted to P4) `assign-real-priorities-to-the-82-migrated-open-tasks-all-def` — done 2026-12-21
 - [x] Repoint the 18 remaining SOURCES.md 'mirrored:' links (press and other entries) to the press register `repoint-the-18-remaining-sources.md-mirrored-links-press-and` — done 2026-12-21
 - [x] Decide public-repo relocation: move whole ~/Desktop/Archive to ~/Archive (Desktop symlink + bridge ARCHIVE_ROOT) vs repo-only to ~/Repos `decide-public-repo-relocation-move-whole-desktop-archive-to-` — done 2026-12-21
+- [x] Pete: image-check row 186 ‡ pages (Reel 2573 pp. 1217, 1914–1915, 1923, 1933–1935, 1941, 1958–1960, 1964–1965) and row 190's five pages, now in print `pete-image-check-row-186-pages-reel-2573-pp.-1217-1914-1915-` — done 2026-12-21
 - [x] 11k. Refresh memoir study prose with v1.6 counts — ✅ SHIPPED 2026-06-01 (path-divergent) `refresh-memoir-study-prose-with-v1.6-counts-shipped-2026-06` — done 2026-06-01
 - [x] 11l. Add total count to `_prescient.md` — ✅ SHIPPED 2026-06-01 `add-total-count-to-prescient.md-shipped-2026-06-01` — done 2026-06-01
 - [x] 11a. Re-run Phase 1+2 against canonical wiki (`~/Repos/kastner-aberdeen-wiki/`) — ✅ SHIPPED 2026-05-31 `re-run-phase-1-2-against-canonical-wiki-repos-kastner-aberde` — done 2026-05-31
@@ -237,4 +237,4 @@ Decisions log: `src WORKLIST.md L599-L666`
 - [x] 11d. Identify the 1 remaining `[DEFERRED]` study + the 1 `NULL`-prescience study `identify-the-1-remaining-deferred-study-the-1-null-prescienc` — done
 - [x] 11i. Fix `datetime.utcnow()` deprecation in `roll_up_prescience_v3.py` `fix-datetime.utcnow-deprecation-in-rolluppresciencev3.py` — dropped
 
-_Rendered 2026-12-21T22:55Z by render_worklist_v1.py_
+_Rendered 2026-12-21T23:03Z by render_worklist_v1.py_

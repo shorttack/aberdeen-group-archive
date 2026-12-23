@@ -1,5 +1,7 @@
 # DCF ITN 03F12GC1 — ACCESS Florida System Replacement, 2012–2013 (note first drafted November 23, 2026)
 
+*Revised December 23, 2026 (sweep, row 191): DCF's 2013 negotiation team voted 4–3 on March 5, 2013 to recommend Accenture; the Deputy Secretary approved the March 8 notice of intent to award to Deloitte (Negotiation Team Recommendation, printed p. 33, §§ 5–6). Logged in `PENDING-CHANGES.md` § 5.*
+
 *Findings from the DCF production under request P257878-072926: the ITN v1.0 (F4863, June 22, 2012), the Response to Inquiries (F26854), Addendum 2 (F31900), the shortlist notice (F13332), and the Vendor Bid System intent-to-award notice. All are born-digital PDFs, so quotations come from the publisher's text layer, not OCR. In F26854, each vendor's question and the Department's response are attributed separately. The full batch review is at `~/Perplexity/Perplexity Memoirs/FLORIDA-update-review/batch-02-dcs-access-itn/BATCH-02-REVIEW.md`. Earlier analysis of the same production is in DCS-ANALYSIS.md and PENDING-CHANGES rows 111–119. This note adds rows 121 and 122.*
 
 ## Kastner's observation: a system with the life of a building
@@ -19,7 +21,7 @@
   - its termination in March 1995, with about 60 percent of programmers and support staff leaving;
   - the emergency Unisys award, with a programming-support agreement from September 1995 amended thirteen times.
 
-  In 2012, "Deloitte Consulting currently provides operations and maintenance services for the ACCESS Florida System" (F26854 p. 23, Inquiry 184, Department response). Deloitte then won the replacement (row 111).
+  In 2012, "Deloitte Consulting currently provides operations and maintenance services for the ACCESS Florida System" (F26854 p. 23, Inquiry 184, Department response). Deloitte then won the replacement (row 111), though the negotiation team had recommended Accenture by four votes to three (printed p. 33; row 191).
 - **The ageing plant.** "The most problematic technological issue is the underlying architecture of the FLORIDA mainframe which is inherently rigid and difficult to maintain" (F4863 p. 6). DCF also cited "an ever-increasing risk of infrastructure failure due to the age of the mainframe" (F4863 p. 51) and "on average 1 to 2 abends per day" (F26854 p. 12, Inquiry 83).
 - **Contract terms against service life.** The 2012 contract was "expected to be three (3) years" (F4863 p. 8); Addendum 2 revised it to run to May 31, 2017 (F31900 p. 1). Each contract term was a small fraction of the system's service life.
 
@@ -70,7 +72,7 @@ Read in the cloud on November 23, 2026: Addenda 1–15, the shortlist, the reply
 | Fact | Pinpoint |
 |---|---|
 | If AHCA's study found "the appropriate solution is to remediate rather than replace the ACCESS Florida System, the Department will post an addendum" calling for amended replies. No addendum of the fifteen did so. | F4863 PDF p. 5; Addenda 1–15 |
-| Award posting slipped from December 4, 2012 to March 5, 2013 across Addenda 4–14; the intent to award Deloitte was posted March 8, 2013. | F7380; F11370; F12906; F21686; F14628; VBS record |
+| Award posting slipped from December 4, 2012 to March 5, 2013 across Addenda 4–14; the intent to award Deloitte was posted March 8, 2013. The negotiation team had voted 4–3 by ballot on March 5, 2013 to recommend award to Accenture; the Secretary's designee, the Assistant Deputy Secretary, considered the recommendation, and on March 8 the Deputy Secretary approved the notice of intent to award to Deloitte. | F7380; F11370; F12906; F21686; F14628; VBS record; Negotiation Team Recommendation (`sources/dcf/itn-03f12gc1-negotiation-team-recommendation-2013-03-05.md`), printed p. 33, §§ 5–6 |
 | Contract end May 31, 2017 "but will be dependent on the approach provided by the selected vendor." | F31900 p. 1 (Addendum 2, § 1.3) |
 | Replies must "Describe how the solution will scale to meet Florida's transaction levels." | F4863 PDF p. 24; F31900 p. 3 |
 | Replies must "Describe the skill sets, training, and technologies needed for Department staff to maintain the proposed solution." | F4863 PDF p. 24; F31900 p. 3 |

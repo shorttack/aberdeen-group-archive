@@ -4,13 +4,13 @@
      DO NOT hand-edit. Do NOT copy these numbers into prose elsewhere —
      link to this file instead. Regenerate after every masters/rebuild change. -->
 
-_Generated 2026-12-21T19:17:38Z from `db/kastner.duckdb`._
+_Generated 2026-12-22T13:09:47Z from `db/kastner.duckdb`._
 
 ## Corpus shape
 | Metric | Count |
 |---|---:|
-| Studies | 1,515 |
-| Observations | 25,194 |
+| Studies | 1,508 |
+| Observations | 24,994 |
 | Entity rows | 3,324 |
 | Technology rows | 4,401 |
 | Decades covered | 6 (1972–2026) |
@@ -18,14 +18,14 @@ _Generated 2026-12-21T19:17:38Z from `db/kastner.duckdb`._
 ## Long-horizon (holistic) prescience
 | Metric | Count |
 |---|---:|
-| Observation-level scores (`_master_prescience_scores.csv`) | 21,852 |
-| Observations carrying a long-horizon score | 21,599 |
-| Verdict enum = high | 140 |
-| Verdict enum = medium | 472 |
-| Verdict enum = low | 504 |
+| Observation-level scores (`_master_prescience_scores.csv`) | 21,652 |
+| Observations carrying a long-horizon score | 21,399 |
+| Verdict enum = high | 139 |
+| Verdict enum = medium | 470 |
+| Verdict enum = low | 500 |
 | Verdict enum = not-applicable | 399 |
-| `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 913 |
-| `prescience_mean ≥ 3.5` (tight) | 89 |
+| `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 906 |
+| `prescience_mean ≥ 3.5` (tight) | 88 |
 
 The **enum** is the Rule-A mean verdict (the scorer makes the call; not hand-overridden).
 The **loose view** flags studies with any single obs scored 4–5. The **tight** surface is
@@ -34,10 +34,10 @@ the strictest mean threshold. They measure different things — pick per your qu
 ## Short-horizon prescience (3y / 5y)
 | Metric | Count |
 |---|---:|
-| Short-horizon observation scores (`_master_prescience_short_horizon.csv`) | 17,030 |
-| Studies with rolled-up 3y/5y verdicts | 798 |
+| Short-horizon observation scores (`_master_prescience_short_horizon.csv`) | 16,976 |
+| Studies with rolled-up 3y/5y verdicts | 795 |
 
 ## Wiki
 | Metric | Count |
 |---|---:|
-| Embedding index pages (bge-m3, 1024-dim) | 10,944 |
+| Embedding index pages (bge-m3, 1024-dim) | 10,942 |

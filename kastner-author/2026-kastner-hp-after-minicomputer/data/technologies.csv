@@ -1,0 +1,8 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
+"desktop-pc","Desktop personal computer (tower form factor)","consumer-hardware","multi-vendor","1980s-present","mature","unknown [REVIEW]","2026-kastner-hp-after-minicomputer",""
+"hp-3000","HP 3000 (MPE)","midrange-system","Hewlett-Packard","","","","2026-kastner-hp-after-minicomputer",""
+"hp-9000","HP 9000 (HP-UX)","platform","Hewlett-Packard","1984-present","active","obsolete","2026-kastner-hp-after-minicomputer",""
+"hp-eps","HP Enterprise Parallel Server (EPS)","platform","Hewlett-Packard","1995-2002","emerging","obsolete","2026-kastner-hp-after-minicomputer",""
+"hp-openview","HP OpenView","systems-management","Hewlett-Packard","1990s-2000s","mature","{'lifecycle_current': 'evolved', 'notes': 'HP OpenView was rebranded as HP BTO (Business Technology Optimization) Software in 2007 after HP acquired Mercury Interactive. HPE Software was subsequently sold to Micro Focus in 2017. The HP OpenView brand no longer exists; products live on under Micro Focus (now OpenText) portfolio.', 'source': 'https://en.wikipedia.org/wiki/HP_OpenView'}","2026-kastner-hp-after-minicomputer",""
+"itanium-ia-64","Itanium (IA-64)","processor-architecture","Intel/HP","2001-2017","novel-launching","discontinued","2026-kastner-hp-after-minicomputer",""
+"smp","SMP (Symmetric Multiprocessing)","server-architecture","Multi-vendor","1980s-present","emerging","unknown","2026-kastner-hp-after-minicomputer",""

@@ -1,1 +1,69 @@
-IyBTb2x2aW5nIHRoZSBOZWVkcyBvZiBJbnRlZ3JhdGVkIENvbnRhY3QgQ2VudGVycyB3aXRoIEhld2xldHQtUGFja2FyZCBTbWFydCBDb250YWN0CgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmFsIERhdGFzZXQqKgoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBBdXRob3IgfCBIdWdoIEJpc2hvcCAoQWJlcmRlZW4gR3JvdXApIHwKfCBEYXRlIHwgMTk5NyB8CnwgVHlwZSB8IG1hcmtldC1zdHVkeSB8CnwgRG9tYWluIHwgY29udGFjdC1jZW50ZXItdGVjaG5vbG9neSB8CnwgTGljZW5zZSB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgU3R1ZHkgSUQgfCBgaHAtc21hcnQtY29udGFjdC1iM2MzNTlgIHwKfCBXb3JkIENvdW50IHwgfjIyOSAoYWJzdHJhY3QpIHwKCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBwcm9maWxlcyBIUCdzIFNtYXJ0IENvbnRhY3Qgc29sdXRpb24gZm9yIGludGVncmF0ZWQgY29udGFjdCBjZW50ZXJzLCBhc3Nlc3NpbmcgaXRzIHBvc2l0aW9uIGluIGEgbmFzY2VudCBidXQgc3RyYXRlZ2ljYWxseSBpbXBvcnRhbnQgbWFya2V0LiBIUCBTbWFydCBDb250YWN0IGNvbWJpbmVkIGFkdmFuY2VkIEN1c3RvbWVyIENvbnRhY3QgTWlkZGxld2FyZSAoQ0NNKSB3aXRoIHByb2Zlc3Npb25hbCBzZXJ2aWNlcywgaGFyZHdhcmUsIG5ldHdvcmtpbmcsIGFuZCBhIHBhcnRuZXIgZWNvc3lzdGVtIHRvIGRlbGl2ZXIgYSBjb21wbGV0ZSBjb250YWN0IGNlbnRlciBzb2x1dGlvbi4gQWJlcmRlZW4ncyBIdWdoIEJpc2hvcCBhcmd1ZXMgSFAncyBjb2xsYWJvcmF0aXZlIGJlc3Qtb2YtYnJlZWQgYXBwcm9hY2ggYW5kIGFiaWxpdHkgdG8gcHJvdmlkZSBhIHNpbmdsZSBwb2ludCBvZiBjb250YWN0IGZvciBkZXBsb3lpbmcgQ3VzdG9tZXIgSW50ZXJhY3Rpb24gU29sdXRpb25zIChDSVMpIGRpZmZlcmVudGlhdGVkIGl0IGZyb20gcG9pbnQtcHJvZHVjdCBjb21wZXRpdG9ycy4KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfAp8IEltcG9ydGFuY2UgfCBtZWRpdW0gfAp8IFJlbGV2YW5jZSB8IGxvdyB8CnwgUHJlc2NpZW5jZSB8ICoqbG93KiogfAoKIyMgRGF0YSBUYWJsZXMKCnwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18CnwgYGRhdGEvc3R1ZGllcy5jc3ZgIHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggcmF0aW5ncyB8CnwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IDMgfCBIUCwgSFAgRWxlY3Ryb25pYyBCdXNpbmVzcyBTb2Z0d2FyZSBPcmdhbml6YXRpb24sIEFiZXJkZWVuIEdyb3VwIHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDMgfCBIUCBTbWFydCBDb250YWN0LCBIUCBDQ00sIENvbnRhY3QgQ2VudGVyIFBsYXRmb3JtIChnZW5lcmljKSB8CnwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAxMCB8IFN0cmF0ZWd5IGNsYXNzaWZpY2F0aW9ucywgdGVjaCBhc3Nlc3NtZW50cywgZXhwZXJ0IG9waW5pb25zLCBwcmVkaWN0aW9ucywgb3V0Y29tZXMgfAp8IGBkYXRhL2NvZGVzLmNzdmAgfCAyMCB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSB8CgojIyBMb2FkIEV4YW1wbGUgKFB5dGhvbikKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCgpzdHVkaWVzICAgICAgPSBwZC5yZWFkX2NzdignZGF0YS9zdHVkaWVzLmNzdicpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KCdkYXRhL29ic2VydmF0aW9ucy5jc3YnKQpwcmludChzdHVkaWVzW1sndGl0bGUnLCAnaW1wb3J0YW5jZScsICdwcmVzY2llbmNlJ11dLnRvX3N0cmluZygpKQpwcmludChmIlxuT2JzZXJ2YXRpb25zIGJ5IHR5cGU6XG57b2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10udmFsdWVfY291bnRzKCl9IikKYGBgCgojIyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgRGVtbyBBbmFseXNpcwoKYGBgYmFzaApweXRob24gc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5CmBgYAoKIyMgQ2l0YXRpb24KCj4gQmlzaG9wLCBIdWdoLiAoMTk5NykuICpTb2x2aW5nIHRoZSBOZWVkcyBvZiBJbnRlZ3JhdGVkIENvbnRhY3QgQ2VudGVycyB3aXRoIEhld2xldHQtUGFja2FyZCBTbWFydCBDb250YWN0Ki4gQWJlcmRlZW4gR3JvdXAuCj4gQXJjaGl2ZWQgZGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQo+IFNvdXJjZSBVUkw6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MTIwNTIzMjQxMy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9hYnN0cmFjdC85NzEwMDE5My5odG0KPiBBcmNoaXZhbCBJbmdlc3Q6IHYxMyB8IFByb2Nlc3NlZDogMjAyNi0wMy0xNQoKIyMgTWV0aG9kb2xvZ3kKClZlbmRvciBwcm9maWxlIGFic3RyYWN0LiBBYmVyZGVlbiBhbmFseXN0IEh1Z2ggQmlzaG9wIGFzc2Vzc2VzIEhQJ3MgU21hcnQgQ29udGFjdCBpbnRlZ3JhdGVkIGNvbnRhY3QgY2VudGVyIHNvbHV0aW9uIGFnYWluc3QgdGhlIG1hcmtldCByZXF1aXJlbWVudCBmb3IgY29tcHJlaGVuc2l2ZSBjdXN0b21lciBpbnRlcmFjdGlvbiBpbmZyYXN0cnVjdHVyZS4gVGhlIHN0dWR5IHVzZXMgZXhwZXJ0IG9waW5pb24sIGluZHVzdHJ5IGFuYWx5c2lzLCBhbmQgY29tcGV0aXRpdmUgcHJvZmlsaW5nIHRvIHBvc2l0aW9uIEhQIGluIHRoZSBlbWVyZ2luZyBjb250YWN0IGNlbnRlciBtYXJrZXQuIE5vIHF1YW50aXRhdGl2ZSBiZW5jaG1hcmtzIGFyZSBwcmVzZW50ZWQuCg==
+# Solving the Needs of Integrated Contact Centers with Hewlett-Packard Smart Contact
+
+**Aberdeen Group Archival Dataset**
+
+| Field | Value |
+|-------|-------|
+| Author | Hugh Bishop (Aberdeen Group) |
+| Date | 1997 |
+| Type | market-study |
+| Domain | contact-center-technology |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Study ID | `hp-smart-contact-b3c359` |
+| Word Count | ~229 (abstract) |
+
+## Abstract
+
+Aberdeen Group profiles HP's Smart Contact solution for integrated contact centers, assessing its position in a nascent but strategically important market. HP Smart Contact combined advanced Customer Contact Middleware (CCM) with professional services, hardware, networking, and a partner ecosystem to deliver a complete contact center solution. Aberdeen's Hugh Bishop argues HP's collaborative best-of-breed approach and ability to provide a single point of contact for deploying Customer Interaction Solutions (CIS) differentiated it from point-product competitors.
+
+## Document Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | medium |
+| Relevance | low |
+| Prescience | **low** |
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with ratings |
+| `data/entities.csv` | 3 | HP, HP Electronic Business Software Organization, Aberdeen Group |
+| `data/technologies.csv` | 3 | HP Smart Contact, HP CCM, Contact Center Platform (generic) |
+| `data/observations.csv` | 10 | Strategy classifications, tech assessments, expert opinions, predictions, outcomes |
+| `data/codes.csv` | 20 | Controlled vocabulary |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+
+studies      = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+print(studies[['title', 'importance', 'prescience']].to_string())
+print(f"\nObservations by type:\n{observations['observation_type'].value_counts()}")
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Bishop, Hugh. (1997). *Solving the Needs of Integrated Contact Centers with Hewlett-Packard Smart Contact*. Aberdeen Group.
+> Archived dataset DOI: [pending Zenodo deposit]
+> Source URL: https://web.archive.org/web/19981205232413/http://www.aberdeen.com:80/research/abstract/97100193.htm
+> Archival Ingest: v13 | Processed: 2026-03-15
+
+## Methodology
+
+Vendor profile abstract. Aberdeen analyst Hugh Bishop assesses HP's Smart Contact integrated contact center solution against the market requirement for comprehensive customer interaction infrastructure. The study uses expert opinion, industry analysis, and competitive profiling to position HP in the emerging contact center market. No quantitative benchmarks are presented.

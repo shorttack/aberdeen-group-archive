@@ -1,0 +1,376 @@
+  The New Face of
+      Application
+   Development:
+Components, Internet,
+  and Karen D. Moser
+            Distributed
+   Director, Application Development
+     Deployment
+         Aberdeen Group, Inc.
+            One Boston Place
+           Boston, Mass. 02108
+              (617) 723-7890
+                    Agenda
+
+
+Application Development’s Key Role in the Enterprise
+Application Development Defined
+The State Of The Art In Application Development
+Important Application Development Market Trends
+Keys To Success
+Key Suppliers
+Aberdeen Conclusions
+
+
+
+
+                                     AberdeenGroup     2
+Development: A Key Role
+    in the Enterprise
+One of the primary means by which the IS organization
+   delivers technology to the end-user
+New application development fueled by:
+    Enterprises trying to build new Internet applications
+        and extend client-server applications to the Web
+    Increased interest in distributed computing, particularly
+        Java
+Often the catalyst for technology or platform purchases
+
+
+
+
+                                       AberdeenGroup   3
+        What Application
+        Development Is
+
+Software tools used for designing, coding, testing, deploying,
+   maintaining, and upgrading programs
+         Java
+         Deployment tools
+         Data-aware Visual Programming En-vironments
+         Components.
+Core Development-Tool Components:
+    Analysis/design tool
+    Programming tool
+    Testing tool
+    Deployment tool
+
+
+
+
+                                       AberdeenGroup   4
+      Application Architectures
+
+
+                                       Presentation             Presentation
+  Presentation       Presentation
+Business Process                        Business
+                      Business           Process
+      Data             Process             Data
+
+
+
+                                    Shared business            Internet/Intranet
+                                      processes
+
+
+                                       Presentation
+                                     Business Process      Business Process
+                       Data                Data                  Data
+
+
+
+
+  Host-based       1st Generation   2nd Generation C-          Browser-
+                    C-S             S                          based
+
+
+
+
+                                                                            5
+                                               AberdeenGroup        5
+  Choosing Advanced Tools
+for Application Development
+
+  Incorporate and utilize productive and innovative technology
+       First place where new technology is integrated into the
+           enterprise
+  Critical path for achieving application and systems hardware
+      and software benefits
+       The better the development tool, the quicker the
+           solutions arrive
+       The more rapid the flow of applications and upgrades,
+           the greater the bottom-line com-petitive advantage is
+       Can be a gating factor in delivering new competitive-
+           advantage applications
+
+
+
+
+                                         AberdeenGroup   6
+              3-Tier Application
+                   Example
+
+Database of
+  Record                  Data Warehouse
+                          Transformation &
+                          Replication
+                                  Replication to every
+                                         office
+                                     Transaction Push
+
+
+       Transaction
+           Pull
+
+
+
+                       Classic
+                        2-Tier
+                       Client-
+                       Server
+
+
+
+                                       Network
+                                      Computers
+
+                             AberdeenGroup   7
+ The State Of The Art In
+      Application
+      Development
+The Internet
+     Deployment of applications, rather than the
+        development tool, is becoming the primary concern
+        of application developers
+          A key differentiator for Internet-only application
+            development environment providers.
+     Java
+          Ultimate Internet-friendly language?
+          But: won’t replace C++ as the language of choice
+            for developing applications within the next 2-3
+            years
+     HTML creation
+
+
+
+
+                                       AberdeenGroup   8
+ The State Of The Art In
+      Application
+      Development
+Transition to client-server and network-centric applications:
+     More and more applications will be built using a multi-
+       tier architecture
+         Requires applications to be built as logical modules
+            that can exist across a network
+     Application servers are now a standard tier in most
+       organizations
+         Increased server performance
+         Decreased prices
+
+
+
+
+                                         AberdeenGroup   9
+ The State Of The Art In
+      Application
+      Development
+Component-based and object-oriented application development.
+
+    Categories:
+        those for building object and components
+        and those for putting objects and components
+           together.
+    Components will be a major impetus in bringing new
+      capabilities to old data and applications
+    Component-based development will require repositories
+      and modeling tools
+    Component-based development can more easily reflect
+      the internal business process
+
+
+
+
+                                      AberdeenGroup   10
+  Important Application
+   Development Market
+         Trends
+Component development/assembly and Internet Application
+   Deployment
+Distributed-application deployment.
+     Application partitioning
+Application development modeling and repositories
+     Becoming more important as component-based
+        development and distributed deployment of
+        applications become more universal
+
+
+
+
+                                   AberdeenGroup   11
+         Keys To Success:
+            Suppliers
+
+Strong VAR, ISV and reseller channel
+Modular application code and component application
+    development capabilities
+     Reusable code "templates" or application modules that
+         deliver 70% of the code needed for a working
+         application
+Ability to integrate legacy systems and custom applications
+    with new technology
+Engine technology, to enable users to add appropriate
+    capabilities and add new features
+     e.g., business rules and transaction processing
+Support of all industry standards
+
+
+
+
+                                      AberdeenGroup   12
+Some Key Suppliers
+
+
+
+
+            AberdeenGroup   13
+                 IBM Corp.
+
+Market Position:
+    Wide variety of application development tools available
+       for large-scale systems
+    VisualAge for almost every programming language
+    Bundle of tools for building electronic commerce
+       applications
+    Application framework, called Network Comput-ing
+       Framework (NCF)
+         Infrastructure to move developers to
+            Internet/objects
+               Like Oracle’s Network Computing
+                 Architecture and CA’s Harmony
+
+
+
+
+                                      AberdeenGroup   14
+           Microsoft Corp.
+
+Market Position:
+    Largest number of programmers cur-rently using its
+       tools
+    Host of third-party ISV applications available for use
+       with Microsoft tools
+    Key tools: Visual Basic, Visual C++, Visual J++, Visual
+       InterDev, and COM+
+    Corporate developers are moving to Windows NT as a
+       development environment
+         regardless of the target platform!
+Microsoft tends to chart its own course when it comes to
+   supporting and nurturing industry standards.
+
+
+
+
+                                      AberdeenGroup   15
+               Oracle Corp.
+
+
+Market Position:
+    Tools are primarily used with its database technology
+    Has reputation for delivering lots of good functionality
+       in a package difficult to use
+         Hopes to overturn this perception; however it will
+            take a lot to convince the developer community
+    Developer/2000 and Designer/2000 are a strategic
+       component of Oracle’s Network Computing
+       Architecture (NCA)
+         The NCA takes a component approach to merging
+            existing Oracle products that support client-
+            server, the Internet, and distributed objects with
+            new features through component "cartridges"
+
+
+
+
+                                        AberdeenGroup   16
+                 Sybase Inc.
+
+
+Market Position:
+    The Powersoft Division of Sybase is one of the leaders of
+       the client-server application development market
+    Currently the company is undergoing a transition as it
+       releases Java and Internet development tools that it
+       hopes will be as innovative as those of its former
+       develop-ment offerings
+    Of all the database suppliers, Sybase’s tools are the least
+       tied to the database, due to Powersoft’s origin as a
+       separate company
+
+
+
+
+                                        AberdeenGroup   17
+          Symantec Corp.
+
+
+Market Position:
+    Best known for its desktop utilities, but long a solid
+       player in the development compiler and languages
+       market
+    Has premier place as one of the top three suppliers of a
+       fast Java compiler for Windows market
+    Visual Cafe Pro, the RAD version of the Sy-mantec tool
+       for developing Java applets and applications that
+       connect to databases
+         Combines earlier Visual Café 3GL compile and
+            debugging approach with RAD-like component-
+            based programming
+
+
+
+
+                                      AberdeenGroup   18
+             SunSoft, Inc.
+   (subsidiary of Sun Microsystems)
+Market Position:
+    The owner of the trademark and developer of the Java
+       language, giving them immense credibility in the
+       market
+    Primarily developers of compilers and development
+       technology for Unix developers in general and
+       Solaris in particular
+         Visual Workshop for C++ is an integrated RAD
+           tool for Solaris
+         Java Workshop is a RAD development tool written
+           almost entirely in HTML and Java
+
+
+
+
+                                    AberdeenGroup   19
+  Aberdeen Conclusions
+
+
+IS development-tool buyers are focused on
+      Delivering Internet capabilities
+      Creating distributed applications
+      Implementing competitive-advantage applications
+IS buyers are more frequently looking to the development
+    tool-set to implement Intranets and E-commerce
+Java will not replace C++ and C as the most popular
+    language
+Frameworks show great potential
+      developmnt cost savings to enterprises seeking to "write
+         once, deploy many"
+Windows NT is the defacto development environment,
+    displac-ing Unix and C
+Indirect channels continue to be the primary source of sales
+    for application development environment suppliers
+
+
+
+
+                                       AberdeenGroup   20
+

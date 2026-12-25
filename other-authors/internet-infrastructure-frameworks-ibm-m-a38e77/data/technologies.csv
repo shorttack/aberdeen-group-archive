@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-NOV-002","Active Directory","Directory Service","Microsoft","1999-present","announced","dominant","Microsoft directory service for Windows 2000. Aberdeen predicted release mid-1998; actually shipped February 2000. Became dominant enterprise directory.","internet-infrastructure-frameworks-ibm-m-a38e77"
+"ejb","Enterprise JavaBeans (EJB)","framework","Sun/Java Alliance","1997+","emerging","legacy-active","Viable core for Internet Infrastructure alongside COM+; immature in 1998; supplier alliance forming around it; major vendors rushing in with proprietary EJB environments.
+---
+[merged from enterprise-javabeans] 500,000 developers and 2,000 solutions mentioned; EJB remained in use but overtaken by Spring framework","internet-infrastructure-frameworks-ibm-m-a38e77"

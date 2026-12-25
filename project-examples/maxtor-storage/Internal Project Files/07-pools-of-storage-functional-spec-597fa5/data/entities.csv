@@ -1,6 +1,6 @@
 "entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
 "aberdeen-group","Aberdeen Group","firm","Market Research / IT Consulting","acquired","Aberdeen/Harte-Hanks","1988-present","07-pools-of-storage-functional-spec-597fa5","Internal use only document — Aberdeen authoring organization"
-"peter-kastner","Peter S. Kastner","person","IT Market Research","active","[none]","1988-present","07-pools-of-storage-functional-spec-597fa5","Executive sponsor responsible for overall quality and delivery of program; provides content for tool"
+"peter-s-kastner","Peter S. Kastner","person","IT Market Research","active","[none]","1988-present","07-pools-of-storage-functional-spec-597fa5","Executive sponsor responsible for overall quality and delivery of program; provides content for tool"
 "stan-elbaum","Stan Elbaum","person","Market Research / IT Consulting","unknown [REVIEW]","","2000s","07-pools-of-storage-functional-spec-597fa5","Executive sponsor responsible for overall quality of PoS tool; responsible for business and financial logic in tool"
 "david-hill","David Hill","person","Market Research / IT Consulting","unknown [REVIEW]","","2000s","07-pools-of-storage-functional-spec-597fa5","Analyst; provides content for tool; reviews tool for Maxtor strategy and lexicon alignment"
 "john-boyne","John Boyne","person","Market Research / IT Consulting","unknown [REVIEW]","","2000s","07-pools-of-storage-functional-spec-597fa5","Project Manager for entire Pools of Storage Executive Evangelism Program"

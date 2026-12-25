@@ -1,0 +1,238 @@
+The Wayback Machine - https://web.archive.org/web/19980131053731/http://www.aberdeen.com:80/research/reports/ecoms.htm
+
+                                        Market Research Reports
+
+                              Internet Sales:
+                     Virtual Corporations, Real Proﬁt
+                                       by Chris Stevens
+
+                Order this 170 page report now for $1495.
+                This report includes 39 explanatory illustrations.
+
+
+                Overview
+
+                A few staggering and well-published success stories,
+                frequently parroted double-digit Internet growth rates, and
+                ambiguous Internet sales hype are convincing company
+                executives to delegate commercial Web site development to
+                marketing and information systems (IS) managers. Less than a
+                year ago, similar projects would require intense internal
+                lobbying.
+
+                This report, Internet Sales: Virtual Corporations, Real Proﬁt is
+                for managers and executives charged with opening an Internet
+                sales channel. It will help managers to: realistically assess
+                their company's online market potential; choose the most
+                appropriate commerce application platform; understand
+                emerging online marketing and sales strategies; and identify
+                electronic commerce (EC) technology trends.
+
+                This report reviews specialized-procurement catalog software
+                companies only if their products also offer a retail-oriented
+                (demand-side) sales solution. It does not cover electronic
+                document interchange (EDI) or private ﬁnancial networks.
+                Aberdeen's sister report, The Dollars and Sense of the New
+                Electronic Commerce offers an excellent overview and
+                analysis of supply-side EC processes including multi-vendor
+                and procurement catalog software and EDI.
+
+
+                Table of Contents
+
+                     Chapter 1: Executive Summary
+
+                          The State of the Internet Business in 1997
+                          Mainstream Consumer Adoption
+                          Internet Marketing Strategies
+                          Digital Payment and the Convergence of
+                          Physical and Virtual Corporations
+                          Commerce Application Platforms (CAP)
+                          Technology Trends
+
+                     Chapter 2: Internet Demand
+
+                          How Big is the Internet Market?
+                          Internet Retail Competition
+                          Internet Access
+                          Consumer Access From Work: Wasting
+                          Time?
+                          Consumer Access From Home
+                          Working with Available Consumer
+                          Bandwidth
+                          Getting the Shopping Experience Right
+                          High Speed Consumer Access
+                          Sleeping Giants: Telecommunications
+                          Companies
+                          Summary
+
+                     Chapter 3: Internet Marketing and
+                     Distribution Strategies
+
+                          Internet Demographics
+                          To Buy or Not to Buy: User Perception of
+                          Online Shopping
+                          The Relative Strength of the Online Brand
+                          Is the Internet a Level Playing Field?
+   Emerging Virtual Corporation Business
+   Models
+       Changing Interbusiness Transactional
+       Relationships
+       No Brand is an Island: Virtual Retail
+       Architectures
+
+   Maximizing Revenue Streams
+   The Internet is a Conduit for Multiple
+   Mediums
+
+       One-to-One
+       Mass Customization
+       One-to-Many:
+       Many-to-One
+       Many-to-Many
+
+   Customer Identiﬁcation
+   Site Intelligence: Do You Know Who Your
+   Users Are?
+       Packet Snifﬁng For Reporting
+       Real-Time Reporting
+   Who Owns The Customer Data?
+   Customer Service has Marketing Value
+   The Virtual Sales Force: Associates
+   Programs and Shared Revenue
+   Basic Internet Marketing
+   Internet Advertising: Modern Snake Venom
+   or Just Misunderstood?
+
+       What's the Best Way to Pay for
+       Advertising?
+       Performance-based Advertising:
+       The Advertising Broker Vision
+       Advertising Exchanges
+       Free and Barter-Based Advertising
+       Alternative Advertising
+       Interstitial Advertising:
+
+   Regional and Individual Advertising
+       Regional Newspapers
+       Internet Yellow Pages
+       Other Specialized Marketing Tools
+   Targeted Advertising Requires Excellent
+   Database Marketing Intelligence
+   Internet Database Promotions, Advertising,
+   and Market Testing
+   Logistics: The Internet Commerce Linchpin
+   Where are the Consumers?
+
+Chapter 4: Digital Payment
+
+   The Perception of Security is as Important
+   as Security Itself
+
+       Risk Management: The Larger Issue
+   Security
+       Authentication:
+       SET
+       Secure Socket Layer (SSL)
+       Secure HTTP (S-HTTP)
+   How Much Security is Too Much?
+   Smart Cards
+   The End-Consumer Computer: Smart Cards
+   and the Emerging 4th Tier
+       Complex Smart-Card-Based Afﬁnity
+       Marketing Programs
+   Internet Payment Systems
+       Unauditable Digital Money
+
+Chapter 5: Commerce Application Platforms
+(CAPs)
+
+   Demand-Side Versus Supply-Side
+   Commerce Application Platforms
+       Demand-Side Web Application
+       Platforms
+       Supply-Side CAPs
+       The Demand-Side and Supply-Side
+       Overlap: High-End CAPs
+
+   The Business Process of Electronic
+   Commerce
+   What are the Signiﬁcant Differences
+   Between Commerce Application Platforms?
+
+       How Does the CAP Generate Dynamic
+       HTML Pages?
+       Where is the Transactional Logic?
+       How Does the CAP Access the
+       Database?
+       Is the CAP Transaction- or Publishing-
+       Oriented
+   How Does a CAP Work?
+   High-end CAP Distributed Object
+   Architectures
+       The Market Advantage is Microsoft's
+
+   The Core Components of a Commerce
+   Application Platform
+   Production Requirements for Transactional
+   Sites
+
+       Demand-Side Web Application
+       Performance
+       Transaction Monitors
+       Message Queues
+   The Four Primary Classes Of Third-Party
+   Demand-Side CAPs
+       1. High-End, Distributed, Object-Based
+       CAPs
+       2. Specialized Commerce Processing
+       3. Mid-range Catalog CAPs:
+       4. Low-end Electronic Commerce
+       Solutions:
+   The Commerce Service Provider (CSP):
+   Beyond Transactional Services
+   CAP Return on Investment
+   Buy vs. Build
+       Web Application Development tools
+   Reasons for Excluding the Following
+   Companies
+       Actra
+       Ariba
+       CommerceOne, Inc.
+       Connect
+       Elekom
+       SpaceWorks
+       TRADE'ex
+    Chapter 6: A Table of Low-End and Mid-
+    Range Demand-Side Commerce Application
+    Platform Suppliers
+
+    Chapter 7: Supplier Proﬁles
+
+         Art Technology Group
+         BroadVision, Inc.
+         IBM Corporation
+         iCat Corporation
+         Intershop Communications, Inc.
+         Inex Corporation
+         InterWorld Technology Corporation
+         Mercantec, Inc.
+         Microsoft Corporation
+         Open Market, Inc.
+         Oracle Corporation
+
+    Chapter 8: Key Internet Payment Supplier
+    Proﬁles
+
+         CyberCash, Inc.
+         DigiCash, Inc.
+         First Virtual Holdings Incorporated
+         IC Verify, Inc.
+         VeriFone, Inc., a Hewlett-Packard
+         Company
+
+Click here to order Internet Sales: Virtual Corporations,
+Real Proﬁt
+
+                                             Contact Aberdeen
+

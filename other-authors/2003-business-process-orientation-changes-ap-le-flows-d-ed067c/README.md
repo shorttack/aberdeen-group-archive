@@ -1,1 +1,70 @@
-IyBCdXNpbmVzcyBQcm9jZXNzIE9yaWVudGF0aW9uIENoYW5nZXMgQXBwbGljYXRpb24gVmlldyBmb3IgT3JhY2xlOiAnRmxvd3MnIERlZmluZSBNb3JlIHRoYW4gU29sdXRpb25zCgpBYmVyZGVlbiBHcm91cCBBcmNoaXZlIOKAlCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIHYxMwoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCBgMjAwMy1idXNpbmVzcy1wcm9jZXNzLW9yaWVudGF0aW9uLWNoYW5nZXMtYXAtbGUtZmxvd3MtZC1lZDA2N2NgIHwKfCBhdXRob3IgfCBEci4gS2F0aGVyaW5lIEpvbmVzIHwKfCBkYXRlIHwgMjAwMy0wMy0wMSB8CnwgdHlwZSB8IHBlcnNwZWN0aXZlIHwKfCBzdWJqZWN0X2RvbWFpbiB8IGVudGVycHJpc2Utc29mdHdhcmUsIEVSUCwgQ1JNLCBidXNpbmVzcy1wcm9jZXNzLW1hbmFnZW1lbnQgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGV4cGVydC1vcGluaW9uIHwKfCBsaWNlbnNlIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCBpbXBvcnRhbmNlIHwgbWVkaXVtIHwKfCByZWxldmFuY2UgfCBtZWRpdW0gfAp8IHByZXNjaWVuY2UgfCBoaWdoIHwKCiMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEdyb3VwIFBlcnNwZWN0aXZlIGV4YW1pbmVzIE9yYWNsZSdzIGV2b2x2aW5nIGFwcGxpY2F0aW9uIHN0cmF0ZWd5IGNlbnRlcmVkIG9uIGJ1c2luZXNzIHByb2Nlc3Mgb3JpZW50YXRpb24sIHdoZXJlICdmbG93cycgZGVmaW5lIHRoZSBzb2x1dGlvbiBmcmFtZXdvcmsgcmF0aGVyIHRoYW4gZGlzY3JldGUgZnVuY3Rpb25hbCBtb2R1bGVzLiBUaGUgc3R1ZHkgYXJndWVzIHRoYXQgY3VzdG9tZXJzIHRoaW5rIGluIHByb2Nlc3MgdGVybXMg4oCUIGhvdyB3b3JrZmxvd3Mgb3BlcmF0ZSBhY3Jvc3MgdGhlIGJ1c2luZXNzIGFuZCBiZXlvbmQgb3JnYW5pemF0aW9uYWwgYm91bmRhcmllcyDigJQgYW5kIHRoYXQgT3JhY2xlIG11c3QgZW1icmFjZSBib3RoIGdlbmVyaWMgYnVzaW5lc3MgcHJvY2Vzc2VzIGFuZCB2ZXJ0aWNhbC1zcGVjaWZpYyBwcm9jZXNzZXMgKGdvdmVybm1lbnQsIGVkdWNhdGlvbiwgaGVhbHRoY2FyZSkgdG8gcmVtYWluIGNvbXBldGl0aXZlIHdpdGggU0FQLgoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18Cnwgc3R1ZGllcyB8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwKfCBlbnRpdGllcyB8IGRhdGEvZW50aXRpZXMuY3N2IHwgMyB8CnwgdGVjaG5vbG9naWVzIHwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgNCB8Cnwgb2JzZXJ2YXRpb25zIHwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMTEgfAp8IGNvZGVzIHwgZGF0YS9jb2Rlcy5jc3YgfCAyMyB8CgoqKk9ic2VydmF0aW9uIHR5cGVzOioqIGFjdHVhbC1vdXRjb21lOiAyLCBleHBlcnQtb3BpbmlvbjogMywgZnJhbWV3b3JrLWZhY3RvcjogMiwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb246IDIsIHRlY2hub2xvZ3ktYXNzZXNzbWVudDogMSwgdmlhYmlsaXR5LXByZWRpY3Rpb246IDEKCiMjIExvYWQgd2l0aCBQeXRob24KCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkLCBwYXRobGliCgpwa2cgPSBwYXRobGliLlBhdGgoX19maWxlX18pLnBhcmVudApzdHVkaWVzICAgICAgPSBwZC5yZWFkX2Nzdihwa2cgLyAiZGF0YS9zdHVkaWVzLmNzdiIpCmVudGl0aWVzICAgICA9IHBkLnJlYWRfY3N2KHBrZyAvICJkYXRhL2VudGl0aWVzLmNzdiIpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KHBrZyAvICJkYXRhL3RlY2hub2xvZ2llcy5jc3YiKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2Nzdihwa2cgLyAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IikKY29kZXMgICAgICAgID0gcGQucmVhZF9jc3YocGtnIC8gImRhdGEvY29kZXMuY3N2IikKCnByaW50KGYiT2JzZXJ2YXRpb25zOiB7bGVuKG9ic2VydmF0aW9ucyl9IikKcHJpbnQob2JzZXJ2YXRpb25zLmdyb3VwYnkoJ29ic2VydmF0aW9uX3R5cGUnKS5zaXplKCkpCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKcGlwIGluc3RhbGwgZnJpY3Rpb25sZXNzCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgQ2l0YXRpb24KCj4gRHIuIEthdGhlcmluZSBKb25lcyAoMjAwMykuICpCdXNpbmVzcyBQcm9jZXNzIE9yaWVudGF0aW9uIENoYW5nZXMgQXBwbGljYXRpb24gVmlldyBmb3IgT3JhY2xlOiAnRmxvd3MnIERlZmluZSBNb3JlIHRoYW4gU29sdXRpb25zKi4gQWJlcmRlZW4gR3JvdXAuCj4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDA0MDQwOTIwMzIwNS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMy8wMy8wMzAzMDAwOC5odG0KPiBSZXBhY2thZ2VkOiBBYmVyZGVlbiBHcm91cCBBcmNoaXZlLCBDQy1CWS00LjAuIGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvCj4gRE9JOiBbUEVORElORyDigJQgYXNzaWduIHZpYSBaZW5vZG9dCgojIyBBc3Nlc3NtZW50IFJhdGlvbmFsZQoKLSAqKkltcG9ydGFuY2UgKG1lZGl1bSk6KiogRG9jdW1lbnRzIE9yYWNsZSdzIHN0cmF0ZWdpYyBwaXZvdCB0b3dhcmQgYnVzaW5lc3MtcHJvY2Vzcy1vcmllbnRlZCBhcHBsaWNhdGlvbiBkZXNpZ24gaW4gZWFybHkgMjAwMywgYSBzaGlmdCB0aGF0IHNoYXBlZCBPcmFjbGUgRnVzaW9uIEFwcGxpY2F0aW9ucyBhcmNoaXRlY3R1cmUgZGV2ZWxvcGVkIG92ZXIgdGhlIGZvbGxvd2luZyBkZWNhZGUuCi0gKipSZWxldmFuY2UgKG1lZGl1bSk6KiogVGhlIGNvbmNlcHQgb2YgcHJvY2Vzcy1jZW50cmljIGVudGVycHJpc2Ugc29mdHdhcmUgZGVzaWduIHJlbWFpbnMgaGlnaGx5IGFwcGxpY2FibGU7IHRoZSBzcGVjaWZpYyBPcmFjbGUvU0FQIGNvbXBldGl0aXZlIGR5bmFtaWNzIGRlc2NyaWJlZCBhcmUgZGF0ZWQgYnV0IHRoZSBhbmFseXRpY2FsIGZyYW1ld29yayB0cmFuc2ZlcnMgdG8gbW9kZXJuIEVSUCBhbmQgQlBNIHBsYXRmb3JtIGFuYWx5c2lzLgotICoqUHJlc2NpZW5jZSAoaGlnaCk6KiogVGhlIHByZWRpY3Rpb24gdGhhdCBwcm9jZXNzIGZsb3dzIGFuZCB3b3JrZmxvdyB3b3VsZCBkZWZpbmUgZW50ZXJwcmlzZSBzb2x1dGlvbnMgcHJvdmVkIGNvcnJlY3Q7IE9yYWNsZSBGdXNpb24gQXBwbGljYXRpb25zIChsYXVuY2hlZCAyMDExKSBhbmQgU0FQIFMvNEhBTkEgYm90aCBhZG9wdGVkIHByb2Nlc3MtZmxvdyBhcmNoaXRlY3R1cmUgYXMgdGhlaXIgY29yZSBkZXNpZ24gcHJpbmNpcGxlLgo=
+# Business Process Orientation Changes Application View for Oracle: 'Flows' Define More than Solutions
+
+Aberdeen Group Archive — Frictionless Data Package v13
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| study_id | `2003-business-process-orientation-changes-ap-le-flows-d-ed067c` |
+| author | Dr. Katherine Jones |
+| date | 2003-03-01 |
+| type | perspective |
+| subject_domain | enterprise-software, ERP, CRM, business-process-management |
+| methodology | industry-analysis, expert-opinion |
+| license | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| importance | medium |
+| relevance | medium |
+| prescience | high |
+
+## Abstract
+
+This Aberdeen Group Perspective examines Oracle's evolving application strategy centered on business process orientation, where 'flows' define the solution framework rather than discrete functional modules. The study argues that customers think in process terms — how workflows operate across the business and beyond organizational boundaries — and that Oracle must embrace both generic business processes and vertical-specific processes (government, education, healthcare) to remain competitive with SAP.
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| studies | data/studies.csv | 1 |
+| entities | data/entities.csv | 3 |
+| technologies | data/technologies.csv | 4 |
+| observations | data/observations.csv | 11 |
+| codes | data/codes.csv | 23 |
+
+**Observation types:** actual-outcome: 2, expert-opinion: 3, framework-factor: 2, strategy-classification: 2, technology-assessment: 1, viability-prediction: 1
+
+## Load with Python
+
+```python
+import pandas as pd, pathlib
+
+pkg = pathlib.Path(__file__).parent
+studies      = pd.read_csv(pkg / "data/studies.csv")
+entities     = pd.read_csv(pkg / "data/entities.csv")
+technologies = pd.read_csv(pkg / "data/technologies.csv")
+observations = pd.read_csv(pkg / "data/observations.csv")
+codes        = pd.read_csv(pkg / "data/codes.csv")
+
+print(f"Observations: {len(observations)}")
+print(observations.groupby('observation_type').size())
+```
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Dr. Katherine Jones (2003). *Business Process Orientation Changes Application View for Oracle: 'Flows' Define More than Solutions*. Aberdeen Group.
+> Archived: https://web.archive.org/web/20040409203205/http://www.aberdeen.com:80/ab_abstracts/2003/03/03030008.htm
+> Repackaged: Aberdeen Group Archive, CC-BY-4.0. https://creativecommons.org/licenses/by/4.0/
+> DOI: [PENDING — assign via Zenodo]
+
+## Assessment Rationale
+
+- **Importance (medium):** Documents Oracle's strategic pivot toward business-process-oriented application design in early 2003, a shift that shaped Oracle Fusion Applications architecture developed over the following decade.
+- **Relevance (medium):** The concept of process-centric enterprise software design remains highly applicable; the specific Oracle/SAP competitive dynamics described are dated but the analytical framework transfers to modern ERP and BPM platform analysis.
+- **Prescience (high):** The prediction that process flows and workflow would define enterprise solutions proved correct; Oracle Fusion Applications (launched 2011) and SAP S/4HANA both adopted process-flow architecture as their core design principle.

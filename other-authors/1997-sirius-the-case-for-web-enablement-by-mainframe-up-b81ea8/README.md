@@ -1,1 +1,74 @@
-IyBTaXJpdXMg4oCTIFRoZSBDYXNlIEZvciBXZWIgRW5hYmxlbWVudCBCeSBNYWluZnJhbWUgVXBncmFkZQoKKipBYmVyZGVlbiBHcm91cCBBcmNoaXZhbCBEYXRhc2V0KioKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgQXV0aG9yIHwgV2F5bmUgS2Vybm9jaGFuIChBYmVyZGVlbiBHcm91cCkgfAp8IERhdGUgfCAxOTk3IHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBtYWluZnJhbWUtd2ViLWVuYWJsZW1lbnQgfAp8IExpY2Vuc2UgfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAp8IFN0dWR5IElEIHwgYHNpcml1cy13ZWItZW5hYmxlbWVudC1iODFlYThgIHwKfCBXb3JkIENvdW50IHwgfjI5NCAoYWJzdHJhY3QpIHwKCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBhcmd1ZXMgdGhhdCB0aGUgYWR2ZW50IG9mIHRoZSBJbnRlcm5ldCBwYXJhZG94aWNhbGx5IHN0cmVuZ3RoZW5lZCB0aGUgbWFpbmZyYW1lIGNhc2U6IHJhdGhlciB0aGFuIGZvcmNpbmcgbWlncmF0aW9uIG9yIHJld3JpdGUgb2YgYnVzaW5lc3MtY3JpdGljYWwgYXBwbGljYXRpb25zLCBlbnRlcnByaXNlcyBjb3VsZCB3ZWItZW5hYmxlIGluIHBsYWNlIHVzaW5nIHRvb2xzIGxpa2UgU2lyaXVzIFNvZnR3YXJlJ3MgSmFudXMgV2ViIFNlcnZlci4gTWlncmF0aW9uIGFuZCByZXdyaXRpbmcgd2VyZSBmb3VuZCB0byBiZSByaXNraWVyIGFuZCBsZXNzIHNjYWxhYmxlIHRoYW4gZXhwZWN0ZWQsIHdoaWxlIGluLXBsYWNlIHdlYiBlbmFibGVtZW50IG9mZmVyZWQgYSBjb3N0LWVmZmVjdGl2ZSBwYXRoLiBUaGUgcmVwb3J0IHJlY29tbWVuZHMgc2VuaW9yIElTIG1hbmFnZXJzIHJlY29uc2lkZXIgbWFpbmZyYW1lIG1pZ3JhdGlvbiBpbiBmYXZvciBvZiB0YXJnZXRlZCB1cGdyYWRlIHN0cmF0ZWdpZXMuCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwKfCBJbXBvcnRhbmNlIHwgbWVkaXVtIHwKfCBSZWxldmFuY2UgfCBtZWRpdW0gfAp8IFByZXNjaWVuY2UgfCAqKmhpZ2gqKiB8CgojIyBEYXRhIFRhYmxlcwoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCBpbXBvcnRhbmNlL3JlbGV2YW5jZS9wcmVzY2llbmNlIHJhdGluZ3MgfAp8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCAzIHwgT3JnYW5pemF0aW9uczogU2lyaXVzIFNvZnR3YXJlLCBBYmVyZGVlbiBHcm91cCwgQ0NBIHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDQgfCBKYW51cyBXZWIgU2VydmVyLCBNb2RlbCAyMDQsIElCTSBNYWluZnJhbWUsIEhUVFAvV1dXIHwKfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDEyIHwgU3RyYXRlZ3kgY2xhc3NpZmljYXRpb25zLCB0ZWNobm9sb2d5IGFzc2Vzc21lbnRzLCBleHBlcnQgb3BpbmlvbnMsIHByZWRpY3Rpb25zLCBvdXRjb21lcyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDIwIHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGZvciBvYnNlcnZhdGlvbiB0eXBlcywgbWV0aG9kb2xvZ2llcywgY29uZmlkZW5jZSBsZXZlbHMgfAoKIyMgTG9hZCBFeGFtcGxlIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL3N0dWRpZXMuY3N2JykKZW50aXRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9lbnRpdGllcy5jc3YnKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2NzdignZGF0YS90ZWNobm9sb2dpZXMuY3N2JykKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpCmNvZGVzID0gcGQucmVhZF9jc3YoJ2RhdGEvY29kZXMuY3N2JykKCnByaW50KHN0dWRpZXNbWyd0aXRsZScsICdpbXBvcnRhbmNlJywgJ3ByZXNjaWVuY2UnXV0udG9fc3RyaW5nKCkpCnByaW50KGYiXG5PYnNlcnZhdGlvbnMgYnkgdHlwZTpcbntvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXS52YWx1ZV9jb3VudHMoKX0iKQpgYGAKCiMjIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBEZW1vIEFuYWx5c2lzCgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgojIyBDaXRhdGlvbgoKPiBLZXJub2NoYW4sIFdheW5lLiAoMTk5NykuICpTaXJpdXMg4oCTIFRoZSBDYXNlIEZvciBXZWIgRW5hYmxlbWVudCBCeSBNYWluZnJhbWUgVXBncmFkZSouIEFiZXJkZWVuIEdyb3VwLgo+IEFyY2hpdmVkIGRhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KPiBBcmNoaXZhbCBJbmdlc3Q6IHYxMyB8IFByb2Nlc3NlZDogMjAyNi0wMy0xNQoKIyMgTWV0aG9kb2xvZ3kKClRoaXMgc3R1ZHkgdXNlcyBpbmR1c3RyeSBhbmFseXNpcyBhbmQgZXhwZXJ0IG9waW5pb24gdG8gZXZhbHVhdGUgdGhyZWUgbWFpbmZyYW1lIEludGVybmV0IHN0cmF0ZWdpZXMuIFRoZSBhbmFseXN0CihXYXluZSBLZXJub2NoYW4pIGFzc2Vzc2VkIHRoZSByaXNrcyBhbmQgY29zdHMgb2YgZWFjaCBhcHByb2FjaCBhbmQgZXhhbWluZWQgdGhlIGVtZXJnaW5nIGVjb3N5c3RlbSBvZgptYWluZnJhbWUgd2ViLWVuYWJsZW1lbnQgdG9vbHMsIHNwZWNpZmljYWxseSBTaXJpdXMgU29mdHdhcmUncyBKYW51cyBXZWIgU2VydmVyIGZvciBNb2RlbCAyMDQuCg==
+# Sirius – The Case For Web Enablement By Mainframe Upgrade
+
+**Aberdeen Group Archival Dataset**
+
+| Field | Value |
+|-------|-------|
+| Author | Wayne Kernochan (Aberdeen Group) |
+| Date | 1997 |
+| Type | market-study |
+| Domain | mainframe-web-enablement |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Study ID | `sirius-web-enablement-b81ea8` |
+| Word Count | ~294 (abstract) |
+
+## Abstract
+
+Aberdeen Group argues that the advent of the Internet paradoxically strengthened the mainframe case: rather than forcing migration or rewrite of business-critical applications, enterprises could web-enable in place using tools like Sirius Software's Janus Web Server. Migration and rewriting were found to be riskier and less scalable than expected, while in-place web enablement offered a cost-effective path. The report recommends senior IS managers reconsider mainframe migration in favor of targeted upgrade strategies.
+
+## Document Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | medium |
+| Relevance | medium |
+| Prescience | **high** |
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with importance/relevance/prescience ratings |
+| `data/entities.csv` | 3 | Organizations: Sirius Software, Aberdeen Group, CCA |
+| `data/technologies.csv` | 4 | Janus Web Server, Model 204, IBM Mainframe, HTTP/WWW |
+| `data/observations.csv` | 12 | Strategy classifications, technology assessments, expert opinions, predictions, outcomes |
+| `data/codes.csv` | 20 | Controlled vocabulary for observation types, methodologies, confidence levels |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+entities = pd.read_csv('data/entities.csv')
+technologies = pd.read_csv('data/technologies.csv')
+observations = pd.read_csv('data/observations.csv')
+codes = pd.read_csv('data/codes.csv')
+
+print(studies[['title', 'importance', 'prescience']].to_string())
+print(f"\nObservations by type:\n{observations['observation_type'].value_counts()}")
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Kernochan, Wayne. (1997). *Sirius – The Case For Web Enablement By Mainframe Upgrade*. Aberdeen Group.
+> Archived dataset DOI: [pending Zenodo deposit]
+> Archival Ingest: v13 | Processed: 2026-03-15
+
+## Methodology
+
+This study uses industry analysis and expert opinion to evaluate three mainframe Internet strategies. The analyst
+(Wayne Kernochan) assessed the risks and costs of each approach and examined the emerging ecosystem of
+mainframe web-enablement tools, specifically Sirius Software's Janus Web Server for Model 204.

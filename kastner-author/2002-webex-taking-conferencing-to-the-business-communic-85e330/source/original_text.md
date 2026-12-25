@@ -1,1 +1,113 @@
-IyBXZWJFeDogVGFraW5nIENvbmZlcmVuY2luZyB0byB0aGUgQnVzaW5lc3MgQ29tbXVuaWNhdGlvbnMgU3VtbWl0Cgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTIxNjA0MjQwMy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wNC8wNDAyMjg2NS5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiBBcHJpbCAyMDAyCj4gQXV0aG9yOiBQZXRlciBTLiBLYXN0bmVyCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqUHJvZmlsZTogV2ViRXggQ29tbXVuaWNhdGlvbnMsIEluYy4qKgoKKipXZWJFeDogVGFraW5nIENvbmZlcmVuY2luZyB0byB0aGUgQnVzaW5lc3MgQ29tbXVuaWNhdGlvbnMgU3VtbWl0KioKCkFwcmlsIDIwMDIKCkJ5IGZvY3VzaW5nIG9uIGJ1aWxkaW5nIGEgY29uZmVyZW5jaW5nIHV0aWxpdHktZ3JhZGUgaW5mcmFzdHJ1Y3R1cmUgZGVzaWduZWQgdG8gZGVsaXZlciBidXNpbmVzcyBjb21tdW5pY2F0aW9ucyBzZXJ2aWNlcywgV2ViRXggaGFzIHB1bGxlZCBhd2F5IHRvIGJlY29tZSB0aGUgbGVhZGVyIGluIGRhdGEtcmljaCBvbmxpbmUgYnVzaW5lc3MgbWVldGluZ3MuIFRoZSBwcml2YXRlLW5ldHdvcmsgaW5mcmFzdHJ1Y3R1cmUgYXBwcm9hY2gg4oCUIHVuaXF1ZWx5IHVzZWQgYnkgV2ViRXgg4oCUIGlzIGlkZWFsbHkgc3VpdGVkIGZvciBsaXZlLCBkYXRhLXJpY2ggYnVzaW5lc3MgY29tbXVuaWNhdGlvbnMuCgpUaGlzIFByb2ZpbGUgZXhhbWluZXMgV2ViRXggTWVldGluZyBDZW50ZXIsIGFzIHdlbGwgYXMgdGhlIGZvbGxvd2luZyB0d28gc3BlY2lhbGl6ZWQgc2VydmljZXM6IFdlYkV4IE9uQ2FsbCBmb3IgbGl2ZSwgcmVtb3RlLCBoYW5kcy1vbiBjdXN0b21lciB0ZWNobmljYWwgc3VwcG9ydCBhbmQgV2ViRXggT25TdGFnZSBmb3IgbGFyZ2Ugb25saW5lIGV2ZW50cyBhbmQgV2ViIHNlbWluYXJzLiBBIHRoaXJkIHNwZWNpYWxpemVkIHNlcnZpY2UsIFdlYkV4IFRyYWluaW5nIENlbnRlciwgcm9sbHMgb3V0IGluIEFwcmlsIDIwMDIgdG8gYWRkcmVzcyB0aGUgY29uc2lkZXJhYmxlIG1hcmtldCBmb3IgaW50ZXJuYWwgdHJhaW5pbmcuCgpQZXRlciBTLiBLYXN0bmVyCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKKipLZXl3b3JkczoqKiBjb25mZXJlbmNpbmcsIG9ubGluZSBjb25mZXJlbmNlcywgUG93ZXJQb2ludCwgV2ViRXgsIG1lZXRpbmdzLCBwcm9kdWN0aXZpdHksIGFwcGxpY2F0aW9ucywgdHJhaW5pbmcsIGUtbGVhcm5pbmcsIGJ1c2luZXNzIGNvbW11bmljYXRpb25zLCB2aWRlb2NvbmZlcmVuY2UsIHdlYiB0cmFpbmluZywgcHJpdmF0ZSBuZXR3b3JrcywgSW50ZXJuZXQgaW5mcmFzdHJ1Y3R1cmUsIHRlbGVjb21tdW5pY2F0aW9ucywgY29sbGFib3JhdGlvbgoKLS0tCgpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMiBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDItd2ViZXgtdGFraW5nLWNvbmZlcmVuY2luZy10by10aGUtYnVzaW5lc3MtY29tbXVuaWMtODVlMzMwIHwKfCB0aXRsZSB8IFdlYkV4OiBUYWtpbmcgQ29uZmVyZW5jaW5nIHRvIHRoZSBCdXNpbmVzcyBDb21tdW5pY2F0aW9ucyBTdW1taXQgfAp8IGF1dGhvciB8IFBldGVyIFMuIEthc3RuZXIgfAp8IGRhdGUgfCAyMDAyLTA0LTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IHVuaWZpZWQtY29tbXVuaWNhdGlvbnMgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgdGVjaG5vbG9neS1hc3Nlc3NtZW50LCBleHBlcnQtb3BpbmlvbiB8Cnwgc291cmNlX2ZpbGUgfCAyMDAyIFdlYkV4XyBUYWtpbmcgQ29uZmVyZW5jaW5nIHRvIHRoZSBCdXNpbmVzcyBDb21tdW5pY2F0aW9ucyBTdW1taXQgUFNLLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKClRoaXMgUHJvZmlsZSBleGFtaW5lcyBXZWJFeCBDb21tdW5pY2F0aW9ucywgSW5jLidzIGNvbmZlcmVuY2luZyBwbGF0Zm9ybSBhbmQgaXRzIHByaXZhdGUtbmV0d29yayBpbmZyYXN0cnVjdHVyZSBhcHByb2FjaCB0byBkZWxpdmVyaW5nIGRhdGEtcmljaCBvbmxpbmUgYnVzaW5lc3MgbWVldGluZ3MuIFRoZSBzdHVkeSBjb3ZlcnMgV2ViRXggTWVldGluZyBDZW50ZXIsIFdlYkV4IE9uQ2FsbCwgV2ViRXggT25TdGFnZSwgYW5kIHRoZSBmb3J0aGNvbWluZyBXZWJFeCBUcmFpbmluZyBDZW50ZXIsIGFyZ3VpbmcgdGhhdCBXZWJFeCdzIHV0aWxpdHktZ3JhZGUgaW5mcmFzdHJ1Y3R1cmUgcG9zaXRpb25zIGl0IGFzIHRoZSBsZWFkZXIgaW4gYnVzaW5lc3MgY29tbXVuaWNhdGlvbnMuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgUHVibGlzaGVkIGF0IHRoZSBwZWFrIG9mIFdlYkV4J3MgZ3Jvd3RoIHBoYXNlIGluIDIwMDIsIHRoaXMgQWJlcmRlZW4gUHJvZmlsZSBieSBQZXRlciBTLiBLYXN0bmVyIGlkZW50aWZpZWQgV2ViRXggYXMgdGhlIGNsZWFyIG1hcmtldCBsZWFkZXIgaW4gb25saW5lIGNvbmZlcmVuY2luZzsgV2ViRXggd2FzIHN1YnNlcXVlbnRseSBhY3F1aXJlZCBieSBDaXNjbyBmb3IgJDMuMkIgaW4gMjAwNywgdmFsaWRhdGluZyB0aGlzIGFzc2Vzc21lbnQncyBzaWduaWZpY2FuY2UuIHwKfCAqKlJlbGV2YW5jZSoqIHwgaGlnaCB8IFdlYkV4J3MgcHJvZHVjdCBhcmNoaXRlY3R1cmUgKE1lZXRpbmcgQ2VudGVyLCBPbkNhbGwsIE9uU3RhZ2UsIFRyYWluaW5nIENlbnRlcikgcHJlZmlndXJlcyBldmVyeSBtYWpvciBjb2xsYWJvcmF0aW9uIHBsYXRmb3JtIHRvZGF5OyB0aGUgcHJpdmF0ZS1uZXR3b3JrIHZzLiBwdWJsaWMtaW50ZXJuZXQgaW5mcmFzdHJ1Y3R1cmUgZGViYXRlIG1hcHMgZGlyZWN0bHkgdG8gbW9kZXJuIFVDYWFTIHF1YWxpdHktb2Ytc2VydmljZSBxdWVzdGlvbnMgYW5kIGlzIGRpcmVjdGx5IGFwcGxpY2FibGUgdG8gWm9vbSB2cy4gVGVhbXMgdnMuIEdvb2dsZSBNZWV0IGFuYWx5c2lzLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgS2FzdG5lcidzIGlkZW50aWZpY2F0aW9uIG9mIFdlYkV4IGFzIHRoZSBjb25mZXJlbmNpbmcgbWFya2V0IGxlYWRlciBwcm92ZWQgZXhhY3RseSBjb3JyZWN0IOKAlCBXZWJFeCBjb21tYW5kZWQgdGhlIGVudGVycHJpc2UgbWFya2V0IHVudGlsIENpc2NvJ3MgJDMuMkIgYWNxdWlzaXRpb24gaW4gMjAwNywgYW5kIHRoZSBwbGF0Zm9ybSBzdXJ2aXZlcyB0b2RheSBhcyBDaXNjbyBXZWJleCwgb25lIG9mIHRoZSB0b3AgdGhyZWUgVUNhYVMgcGxhdGZvcm1zIGdsb2JhbGx5LiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIFdlYkV4IFRyYWluaW5nIENlbnRlciBsYXVuY2gKLSAqKkNsYWltZWQ6KiogV2ViRXggVHJhaW5pbmcgQ2VudGVyIHJvbGxzIG91dCBBcHJpbCAyMDAyIHRvIGFkZHJlc3MgY29uc2lkZXJhYmxlIGludGVybmFsIHRyYWluaW5nIG1hcmtldAotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAxOioqIFdlYkV4IFRyYWluaW5nIENlbnRlciBsYXVuY2hlZAotICoqUmVzdWx0OioqIFdlYkV4IFRyYWluaW5nIENlbnRlciBsYXVuY2hlZCBBcHJpbCAyMDAyIGFzIGFubm91bmNlZDsgYmVjYW1lIENpc2NvIFdlYmV4IFRyYWluaW5nIHBvc3QtYWNxdWlzaXRpb24KLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFByb2R1Y3QgbGF1bmNoIGNvbmZpcm1lZCBhcyBwcmVkaWN0ZWQ7IHRyYWluaW5nIG1hcmtldCBwcmVkaWN0aW9uIHByb3ZlZCBjb3JyZWN0LgoKKipQcmVkaWN0aW9uIDI6KiogV2ViRXggY29tcGV0aXRpdmUgc3VzdGFpbmFiaWxpdHkgYXMgbWFya2V0IGxlYWRlcgotICoqQ2xhaW1lZDoqKiBQcml2YXRlLW5ldHdvcmsgaW5mcmFzdHJ1Y3R1cmUgYXBwcm9hY2ggdW5pcXVlbHkgcG9zaXRpb25zIFdlYkV4IGFzIGxvbmctdGVybSBtYXJrZXQgbGVhZGVyCi0gKipZZWFyOioqIDIwMDIKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDI6KiogQ2lzY28gYWNxdWlzaXRpb24gb2YgV2ViRXgKLSAqKlJlc3VsdDoqKiBDaXNjbyBhY3F1aXJlZCBXZWJFeCBmb3IgJDMuMiBiaWxsaW9uIGluIE1heSAyMDA3OyBwbGF0Zm9ybSBjb250aW51ZXMgYXMgQ2lzY28gV2ViZXgg4oCUIG9uZSBvZiB0b3AgMyBVQ2FhUyBwbGF0Zm9ybXMgd29ybGR3aWRlCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBUaGUgJDMuMkIgYWNxdWlzaXRpb24gcHJpY2UgaXMgdGhlIGRlZmluaXRpdmUgdmFsaWRhdGlvbiBvZiBtYXJrZXQgbGVhZGVyc2hpcC4gV2ViRXggc3Vydml2ZWQsIHNjYWxlZCwgYW5kIGJlY2FtZSB0aGUgZW50ZXJwcmlzZSBzdGFuZGFyZCBLYXN0bmVyIHByZWRpY3RlZC4KCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICg1KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBXZWJFeCBDb21tdW5pY2F0aW9ucyBJbmMuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgQ2lzY28gU3lzdGVtcyB8CnwgQ2lzY28gU3lzdGVtcyBJbmMuIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIYXJ0ZS1IYW5rcyB8CnwgTWljcm9zb2Z0IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgUGxhY2VXYXJlIEluYy4gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBNaWNyb3NvZnQgfAoKIyMjIFRlY2hub2xvZ2llcyBSZWZlcmVuY2VkICg4KQoKfCBUZWNobm9sb2d5IHwgQ2F0ZWdvcnkgfCBWZW5kb3IgfCBMaWZlY3ljbGUgKGF0IHN0dWR5KSB8IExpZmVjeWNsZSAoY3VycmVudCkgfAp8LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBXZWJFeCBNZWV0aW5nIENlbnRlciB8IGFwcGxpY2F0aW9uIHwgV2ViRXggQ29tbXVuaWNhdGlvbnMgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgV2ViRXggT25DYWxsIHwgYXBwbGljYXRpb24gfCBXZWJFeCBDb21tdW5pY2F0aW9ucyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFdlYkV4IE9uU3RhZ2UgfCBhcHBsaWNhdGlvbiB8IFdlYkV4IENvbW11bmljYXRpb25zIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgV2ViRXggVHJhaW5pbmcgQ2VudGVyIHwgYXBwbGljYXRpb24gfCBXZWJFeCBDb21tdW5pY2F0aW9ucyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBQcml2YXRlIE5ldHdvcmsgSW5mcmFzdHJ1Y3R1cmUgfCBmcmFtZXdvcmsgfCBXZWJFeCBDb21tdW5pY2F0aW9ucyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFdlYiBDb25mZXJlbmNpbmcgfCBhcHBsaWNhdGlvbiB8IHZhcmlvdXMgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgVmlkZW9jb25mZXJlbmNpbmcgfCBhcHBsaWNhdGlvbiB8IHZhcmlvdXMgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IEUtTGVhcm5pbmcgUGxhdGZvcm0gfCBhcHBsaWNhdGlvbiB8IHZhcmlvdXMgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDE3Ci0gQnkgdHlwZTogdGVjaG5vbG9neS1hc3Nlc3NtZW50ICg1KSwgdmlhYmlsaXR5LXByZWRpY3Rpb24gKDIpLCBhY3R1YWwtb3V0Y29tZSAoNCksIHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uICgyKSwgbWFya2V0LWRhdGEgKDIpLCBleHBlcnQtb3BpbmlvbiAoMikK
+# WebEx: Taking Conferencing to the Business Communications Summit
+
+> Archived from: https://web.archive.org/web/20021216042403/http://www.aberdeen.com:80/ab_abstracts/2002/04/04022865.htm
+> Original publication date: April 2002
+> Author: Peter S. Kastner
+
+---
+
+## Original Document Text
+
+**Profile: WebEx Communications, Inc.**
+
+**WebEx: Taking Conferencing to the Business Communications Summit**
+
+April 2002
+
+By focusing on building a conferencing utility-grade infrastructure designed to deliver business communications services, WebEx has pulled away to become the leader in data-rich online business meetings. The private-network infrastructure approach — uniquely used by WebEx — is ideally suited for live, data-rich business communications.
+
+This Profile examines WebEx Meeting Center, as well as the following two specialized services: WebEx OnCall for live, remote, hands-on customer technical support and WebEx OnStage for large online events and Web seminars. A third specialized service, WebEx Training Center, rolls out in April 2002 to address the considerable market for internal training.
+
+Peter S. Kastner
+
+*Click here to read this report*
+
+**Keywords:** conferencing, online conferences, PowerPoint, WebEx, meetings, productivity, applications, training, e-learning, business communications, videoconference, web training, private networks, Internet infrastructure, telecommunications, collaboration
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-webex-taking-conferencing-to-the-business-communic-85e330 |
+| title | WebEx: Taking Conferencing to the Business Communications Summit |
+| author | Peter S. Kastner |
+| date | 2002-04-01 |
+| type | market-study |
+| subject_domain | unified-communications |
+| methodology | industry-analysis, competitive-profiling, technology-assessment, expert-opinion |
+| source_file | 2002 WebEx_ Taking Conferencing to the Business Communications Summit PSK.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Profile examines WebEx Communications, Inc.'s conferencing platform and its private-network infrastructure approach to delivering data-rich online business meetings. The study covers WebEx Meeting Center, WebEx OnCall, WebEx OnStage, and the forthcoming WebEx Training Center, arguing that WebEx's utility-grade infrastructure positions it as the leader in business communications.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published at the peak of WebEx's growth phase in 2002, this Aberdeen Profile by Peter S. Kastner identified WebEx as the clear market leader in online conferencing; WebEx was subsequently acquired by Cisco for $3.2B in 2007, validating this assessment's significance. |
+| **Relevance** | high | WebEx's product architecture (Meeting Center, OnCall, OnStage, Training Center) prefigures every major collaboration platform today; the private-network vs. public-internet infrastructure debate maps directly to modern UCaaS quality-of-service questions and is directly applicable to Zoom vs. Teams vs. Google Meet analysis. |
+| **Prescience** | high | Kastner's identification of WebEx as the conferencing market leader proved exactly correct — WebEx commanded the enterprise market until Cisco's $3.2B acquisition in 2007, and the platform survives today as Cisco Webex, one of the top three UCaaS platforms globally. |
+
+### Prescience Detail
+
+**Prediction 1:** WebEx Training Center launch
+- **Claimed:** WebEx Training Center rolls out April 2002 to address considerable internal training market
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** WebEx Training Center launched
+- **Result:** WebEx Training Center launched April 2002 as announced; became Cisco Webex Training post-acquisition
+- **Confidence:** verified
+- **Notes:** Product launch confirmed as predicted; training market prediction proved correct.
+
+**Prediction 2:** WebEx competitive sustainability as market leader
+- **Claimed:** Private-network infrastructure approach uniquely positions WebEx as long-term market leader
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 2:** Cisco acquisition of WebEx
+- **Result:** Cisco acquired WebEx for $3.2 billion in May 2007; platform continues as Cisco Webex — one of top 3 UCaaS platforms worldwide
+- **Confidence:** verified
+- **Notes:** The $3.2B acquisition price is the definitive validation of market leadership. WebEx survived, scaled, and became the enterprise standard Kastner predicted.
+
+### Entities Referenced (5)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| WebEx Communications Inc. | company | acquired | Cisco Systems |
+| Cisco Systems Inc. | company | active | — |
+| Aberdeen Group | firm | acquired | Harte-Hanks |
+| Microsoft Corporation | company | active | — |
+| PlaceWare Inc. | company | acquired | Microsoft |
+
+### Technologies Referenced (8)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| WebEx Meeting Center | application | WebEx Communications | emerging | active |
+| WebEx OnCall | application | WebEx Communications | emerging | obsolete |
+| WebEx OnStage | application | WebEx Communications | emerging | obsolete |
+| WebEx Training Center | application | WebEx Communications | emerging | active |
+| Private Network Infrastructure | framework | WebEx Communications | emerging | obsolete |
+| Web Conferencing | application | various | emerging | active |
+| Videoconferencing | application | various | mature | active |
+| E-Learning Platform | application | various | emerging | active |
+
+### Observation Summary
+
+- Total observations: 17
+- By type: technology-assessment (5), viability-prediction (2), actual-outcome (4), strategy-classification (2), market-data (2), expert-opinion (2)

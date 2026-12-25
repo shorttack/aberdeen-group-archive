@@ -1,1 +1,63 @@
-IyBUaGUgRGFzaCB0byBEaWdpdGFsIENhc2g6IEVuYWJsaW5nIEludGVybmV0IENvbW1lcmNlIE1pY3JvdHJhbnNhY3Rpb25zCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUg4oCUIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UqKgoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCBgMTk5OS1kaWdpdGFsY2FzaC10aGUtZGFzaC10by1kaWdpdGFsLWNhc2gtZW5hYmxpbmctaW50ZS0yMzczMmJgIHwKfCBBdXRob3IgfCBBYmVyZGVlbiBHcm91cCAocmV2aXNlZCBmcm9tIFdvcmxkc2NhcGUgU3RyYXRlZ2llcykgfAp8IERhdGUgfCAxOTk5LTEwLTAxIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBkaWdpdGFsLXBheW1lbnRzLWFuZC1taWNyb3BheW1lbnRzIHwKfCBMaWNlbnNlIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCBJbXBvcnRhbmNlIHwgKipoaWdoKiogfAp8IFJlbGV2YW5jZSB8ICoqaGlnaCoqIHwKfCBQcmVzY2llbmNlIHwgKiptZWRpdW0qKiB8CgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBHcm91cCBtYXJrZXQgcmV2aWV3IGFuZCBjb21wZXRpdGl2ZSBhbmFseXNpcyBleGFtaW5lcyB0aGUgZW1lcmdpbmcgZGlnaXRhbCBjYXNoIGFuZCBtaWNyb3BheW1lbnQgbWFya2V0IG9mIE9jdG9iZXIgMTk5OSwgaWRlbnRpZnlpbmcgMjEgdmVuZG9ycyBvZmZlcmluZyBkaXZlcnNlIHBheW1lbnQgYXBwcm9hY2hlcyDigJQgaW5jbHVkaW5nIGNyZWRpdC1jYXJkIGFnZ3JlZ2F0aW9uLCBJU1AvdGVsY28gYmlsbGluZywgc21hcnQgY2FyZHMsIGhhcmR3YXJlLWVtYmVkZGVkIGNoaXBzLCBhbmQgZWxlY3Ryb25pYyB3YWxsZXRzLiBUaGUgcmVwb3J0IHByb3ZpZGVzIGEgU1dPVCBhbmFseXNpcyBhbmQgY29tcGV0aXRpdmUgcG9zaXRpb25pbmcgbWFwLCBwcm9maWxlcyB2ZW5kb3JzIHN1Y2ggYXMgQ3liZXJHb2xkLCBlQ2FzaCBUZWNobm9sb2dpZXMsIFFwYXNzLCBNYXN0ZXJDYXJkL01vbmRleCwgTWljcm9zb2Z0LCBhbmQgVmlzYSwgYW5kIHByZWRpY3RzIHRoYXQgd2VsbC1mdW5kZWQgcGxheWVycyB3aXRoIGxhcmdlIGdsb2JhbCBpbnN0YWxsZWQgYmFzZXMgd2lsbCBtb3N0IGxpa2VseSBzdWNjZWVkIHdoaWxlIHVuZGVyZnVuZGVkIHB1cmUtcGxheSBkaWdpdGFsIGNhc2ggdmVuZG9ycyB3aWxsIHN0cnVnZ2xlLgoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgYW5kIGFzc2Vzc21lbnRzIHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgMjMgfCBPcmdhbml6YXRpb25zIHJlZmVyZW5jZWQgKDIxIHZlbmRvcnMgKyBBYmVyZGVlbiArIFdvcmxkc2NhcGUpIHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDExIHwgUGF5bWVudCB0ZWNobm9sb2dpZXMgYW5kIGRpZ2l0YWwgY2FzaCBhcHByb2FjaGVzIHwKfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDMyIHwgU3RydWN0dXJlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDE5IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCiMjIExvYWQgRXhhbXBsZSAoUHl0aG9uKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvc3R1ZGllcy5jc3YnKSkKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL29ic2VydmF0aW9ucy5jc3YnKSkKCiMgU2hvdyBwcmVkaWN0aW9uIHZzIG91dGNvbWUgcGFpcnMKcHJlZGljdGlvbnMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ3ZpYWJpbGl0eS1wcmVkaWN0aW9uJ10KYWN0dWFscyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYWN0dWFsLW91dGNvbWUnXQpwcmludChmIlByZWRpY3Rpb25zOiB7bGVuKHByZWRpY3Rpb25zKX0sIFZlcmlmaWVkIG91dGNvbWVzOiB7bGVuKGFjdHVhbHMpfSIpCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBNZXRob2RvbG9neQoKQmFzZWQgb24gY29tcGV0aXRpdmUgYW5hbHlzaXMgb2YgMjEgdmVuZG9ycywgU1dPVCBhbmFseXNpcyBmcmFtZXdvcmssIG1hcmtldCBzZWdtZW50YXRpb24sIGFuZCBjb21wZXRpdGl2ZSBwb3NpdGlvbmluZyBtYXAuIE9yaWdpbmFsIHJlcG9ydCBieSBXb3JsZHNjYXBlIFN0cmF0ZWdpZXM7IHJldmlzZWQgZWRpdGlvbiBieSBBYmVyZGVlbiBHcm91cCAoT2N0b2JlciAxOTk5KS4gQWJlcmRlZW4ncyBhbmFseXRpY2FsIGZyYW1ld29yayBjb3ZlcmVkIGZ1bmRpbmcgbWVjaGFuaXNtcywgdGFyZ2V0IG1hcmtldHMsIG1lcmNoYW50IG5ldHdvcmsgY2hhbGxlbmdlcywgYW5kIGNvbnRlbnQgZGlzdHJpYnV0aW9uIG1vZGVscy4KCiMjIENpdGF0aW9uCgo+IEFiZXJkZWVuIEdyb3VwICgxOTk5KS4gKlRoZSBEYXNoIHRvIERpZ2l0YWwgQ2FzaDogRW5hYmxpbmcgSW50ZXJuZXQgQ29tbWVyY2UgTWljcm90cmFuc2FjdGlvbnMqLiBPcmlnaW5hbCDCqSAxOTk5IFdvcmxkc2NhcGUgU3RyYXRlZ2llcy4gUmV2aXNlZCBFZC4gwqkgMTk5OSBBYmVyZGVlbiBHcm91cCwgSW5jLiwgQm9zdG9uLCBNYXNzYWNodXNldHRzLiBTdHJ1Y3R1cmVkIGRhdGFzZXQ6IEFiZXJkZWVuIEdyb3VwIEFyY2hpdmUsIHN0dWR5IElEIGAxOTk5LWRpZ2l0YWxjYXNoLXRoZS1kYXNoLXRvLWRpZ2l0YWwtY2FzaC1lbmFibGluZy1pbnRlLTIzNzMyYmAuIExpY2Vuc2U6IENDLUJZLTQuMC4KCioqRE9JOioqIFtQRU5ESU5HIOKAlCBhc3NpZ24gdmlhIFplbm9kb10K
+# The Dash to Digital Cash: Enabling Internet Commerce Microtransactions
+
+**Aberdeen Group Archive — Frictionless Data Package**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `1999-digitalcash-the-dash-to-digital-cash-enabling-inte-23732b` |
+| Author | Aberdeen Group (revised from Worldscape Strategies) |
+| Date | 1999-10-01 |
+| Type | market-study |
+| Domain | digital-payments-and-micropayments |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Importance | **high** |
+| Relevance | **high** |
+| Prescience | **medium** |
+
+## Abstract
+
+This Aberdeen Group market review and competitive analysis examines the emerging digital cash and micropayment market of October 1999, identifying 21 vendors offering diverse payment approaches — including credit-card aggregation, ISP/telco billing, smart cards, hardware-embedded chips, and electronic wallets. The report provides a SWOT analysis and competitive positioning map, profiles vendors such as CyberGold, eCash Technologies, Qpass, MasterCard/Mondex, Microsoft, and Visa, and predicts that well-funded players with large global installed bases will most likely succeed while underfunded pure-play digital cash vendors will struggle.
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata and assessments |
+| `data/entities.csv` | 23 | Organizations referenced (21 vendors + Aberdeen + Worldscape) |
+| `data/technologies.csv` | 11 | Payment technologies and digital cash approaches |
+| `data/observations.csv` | 32 | Structured analytical observations |
+| `data/codes.csv` | 19 | Controlled vocabulary definitions |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+# Show prediction vs outcome pairs
+predictions = observations[observations['observation_type'] == 'viability-prediction']
+actuals = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(predictions)}, Verified outcomes: {len(actuals)}")
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Methodology
+
+Based on competitive analysis of 21 vendors, SWOT analysis framework, market segmentation, and competitive positioning map. Original report by Worldscape Strategies; revised edition by Aberdeen Group (October 1999). Aberdeen's analytical framework covered funding mechanisms, target markets, merchant network challenges, and content distribution models.
+
+## Citation
+
+> Aberdeen Group (1999). *The Dash to Digital Cash: Enabling Internet Commerce Microtransactions*. Original © 1999 Worldscape Strategies. Revised Ed. © 1999 Aberdeen Group, Inc., Boston, Massachusetts. Structured dataset: Aberdeen Group Archive, study ID `1999-digitalcash-the-dash-to-digital-cash-enabling-inte-23732b`. License: CC-BY-4.0.
+
+**DOI:** [PENDING — assign via Zenodo]

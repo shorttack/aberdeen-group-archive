@@ -1,1 +1,73 @@
-IyBOVCBQcm9mZXNzaW9uYWwgU2VydmljZXMgQnV5aW5nIEd1aWRlOiAxOTk4IEVkaXRpb24KCioqQWJlcmRlZW4gR3JvdXAgQXJjaGl2YWwgRGF0YXNldCoqCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IEF1dGhvciB8IEpvZSBDbGFiYnksIEFiZXJkZWVuIEdyb3VwIHwKfCBEYXRlIHwgMTk5OCB8CnwgVHlwZSB8IG1hcmtldC1zdHVkeSB8CnwgRG9tYWluIHwgSVQtcHJvZmVzc2lvbmFsLXNlcnZpY2VzIHwKfCBQYWdlcyB8IDExNiB8CnwgT3JpZ2luYWwgcHJpY2UgfCAkMSw0OTUgfAp8IExpY2Vuc2UgfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAp8IEFyY2hpdmUgfCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5OTEwMDcyMDE0MTkvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9yZXBvcnRzL250cHJvZi5odG0gfAoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwIGFuYWx5c3QgSm9lIENsYWJieSdzIDExNi1wYWdlIGd1aWRlIGV4YW1pbmVzIHRoZSBOVCBQcm9mZXNzaW9uYWwgU2VydmljZXMgbWFya2V0IGluIDE5OTgsIGRlZmluaW5nIHNlcnZpY2UgY2F0ZWdvcmllcyAoZGVzaWduL2ludGVncmF0aW9uLCBwcm9qZWN0IG1hbmFnZW1lbnQsIGxpZmVjeWNsZSBtYW5hZ2VtZW50LCB0cmFpbmluZyksIHByb2ZpbGluZyAxOCBtYWpvciBzdXBwbGllcnMgaW5jbHVkaW5nIE9FTXMsIElTVnMsIElQU1BzLCBhbmQgcmVzZWxsZXJzLCBhbmQgcHJvdmlkaW5nIElTIGV4ZWN1dGl2ZXMgd2l0aCBjb21wYXJhdGl2ZSBldmFsdWF0aW9uIGNyaXRlcmlhIGZvciBzZWxlY3RpbmcgYW4gTlQgc2VydmljZXMgcGFydG5lci4KCiMjIERhdGEgVGFibGVzCgp8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCBpbXBvcnRhbmNlL3JlbGV2YW5jZS9wcmVzY2llbmNlIHJhdGluZ3MgfAp8IGRhdGEvZW50aXRpZXMuY3N2IHwgMjAgfCAxOCBwcm9maWxlZCB2ZW5kb3JzICsgQWJlcmRlZW4gKyBKb2UgQ2xhYmJ5IHwKfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCA2IHwgTlQsIFNBUCBSLzMsIFVuaXgsIEVSUCwgSW50ZXJuZXQvSW50cmFuZXQsIEFTLzQwMCB8CnwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMjIgfCBGcmFtZXdvcmsgZmFjdG9ycywgYWN0dWFsIE0mQSBvdXRjb21lcywgYnV5ZXIgY3JpdGVyaWEgfAp8IGRhdGEvY29kZXMuY3N2IHwgMTggfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKIyMgTm90YWJsZSBFbnRpdHkgT3V0Y29tZXMgKHBvc3QtMTk5OCkKCnwgRW50aXR5IHwgRXZlbnQgfCBZZWFyIHwKfC0tLS0tLS0tfC0tLS0tLS18LS0tLS0tfAp8IERpZ2l0YWwgRXF1aXBtZW50IENvcnAgfCBBY3F1aXJlZCBieSBDb21wYXEgfCAxOTk4IHwKfCBDb29wZXJzICYgTHlicmFuZCB8IE1lcmdlZCDihpIgUHJpY2V3YXRlcmhvdXNlQ29vcGVycyB8IDE5OTggfAp8IFRhbmRlbSBDb21wdXRlciB8IEFjcXVpcmVkIGJ5IENvbXBhcSAoYWxyZWFkeSBub3RlZCBpbiByZXBvcnQpIHwgMTk5NyB8CnwgRGF0YSBHZW5lcmFsIHwgQWNxdWlyZWQgYnkgRU1DICgkMS4xQikgfCAxOTk5IHwKfCBFbnRleCBJbmZvcm1hdGlvbiBTZXJ2aWNlcyB8IEFjcXVpcmVkIGJ5IFNpZW1lbnMgKH4kMTA1TSkgfCAyMDAwIHwKfCBNaWNyb0FnZSBJbmMuIHwgRmlsZWQgZm9yIGJhbmtydXB0Y3kgfCAyMDAwIHwKfCBDYW1icmlkZ2UgVGVjaG5vbG9neSBQYXJ0bmVycyB8IEFjcXVpcmVkIGJ5IE5vdmVsbCAofiQyNjZNKSB8IDIwMDEgfAoKIyMgUXVpY2sgTG9hZCAoUHl0aG9uKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKCmVudGl0aWVzID0gcGQucmVhZF9jc3YoJ2RhdGEvZW50aXRpZXMuY3N2JykKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpCgojIFNob3cgYWxsIHBvc3QtMTk5OCBhY3R1YWwgb3V0Y29tZXMKb3V0Y29tZXMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2FjdHVhbC1vdXRjb21lJ10KcHJpbnQob3V0Y29tZXNbWydlbnRpdHlfaWQnLCAnbWV0cmljX25hbWUnLCAnbWV0cmljX3ZhbHVlJ11dLnRvX3N0cmluZygpKQpgYGAKCiMjIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBSdW4gRGVtbyBBbmFseXNpcwoKYGBgYmFzaApweXRob24gc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5CmBgYAoKIyMgQ2l0YXRpb24KCj4gQ2xhYmJ5LCBKLiAoMTk5OCkuICpOVCBQcm9mZXNzaW9uYWwgU2VydmljZXMgQnV5aW5nIEd1aWRlOiAxOTk4IEVkaXRpb24qLiBBYmVyZGVlbiBHcm91cCwgSW5jLiwgQm9zdG9uLCBNQS4gQXJjaGl2ZWQgYXQgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDA3MjAxNDE5L2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfcmVwb3J0cy9udHByb2YuaHRtLiBQYWNrYWdlZCBhcyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlLCBBcmNoaXZlLTIyIEJhdGNoIDEsIDIwMjYuIERPSTogW3BlbmRpbmddCgojIyBNZXRob2RvbG9neQoKUHJpbWFyeSByZXNlYXJjaCB2aWEgSVMgYnV5ZXIgaW50ZXJ2aWV3cyBhbmQgc3VydmV5czsgY29tcGV0aXRpdmUgcHJvZmlsaW5nIHZpYSB2ZW5kb3IgYnJpZWZpbmdzIGFuZCBzZWNvbmRhcnkgcmVzZWFyY2g7IG1hcmtldCBzaXppbmcgdmlhIEFiZXJkZWVuIHByb3ByaWV0YXJ5IG1ldGhvZG9sb2d5LiBUaGUgTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIENvbXBhcmF0aXZlIE1hdHJpeCAoQ2hhcHRlciA1KSBjb21wYXJlZCAxOCB2ZW5kb3JzIGFjcm9zcyBzdGFuZGFyZGl6ZWQgc2VydmljZSBkaW1lbnNpb25zLgo=
+# NT Professional Services Buying Guide: 1998 Edition
+
+**Aberdeen Group Archival Dataset**
+
+| Field | Value |
+|-------|-------|
+| Author | Joe Clabby, Aberdeen Group |
+| Date | 1998 |
+| Type | market-study |
+| Domain | IT-professional-services |
+| Pages | 116 |
+| Original price | $1,495 |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Archive | https://web.archive.org/web/19991007201419/http://aberdeen.com:80/ab_reports/ntprof.htm |
+
+## Abstract
+
+Aberdeen Group analyst Joe Clabby's 116-page guide examines the NT Professional Services market in 1998, defining service categories (design/integration, project management, lifecycle management, training), profiling 18 major suppliers including OEMs, ISVs, IPSPs, and resellers, and providing IS executives with comparative evaluation criteria for selecting an NT services partner.
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| data/studies.csv | 1 | Study-level metadata with importance/relevance/prescience ratings |
+| data/entities.csv | 20 | 18 profiled vendors + Aberdeen + Joe Clabby |
+| data/technologies.csv | 6 | NT, SAP R/3, Unix, ERP, Internet/Intranet, AS/400 |
+| data/observations.csv | 22 | Framework factors, actual M&A outcomes, buyer criteria |
+| data/codes.csv | 18 | Controlled vocabulary |
+
+## Notable Entity Outcomes (post-1998)
+
+| Entity | Event | Year |
+|--------|-------|------|
+| Digital Equipment Corp | Acquired by Compaq | 1998 |
+| Coopers & Lybrand | Merged → PricewaterhouseCoopers | 1998 |
+| Tandem Computer | Acquired by Compaq (already noted in report) | 1997 |
+| Data General | Acquired by EMC ($1.1B) | 1999 |
+| Entex Information Services | Acquired by Siemens (~$105M) | 2000 |
+| MicroAge Inc. | Filed for bankruptcy | 2000 |
+| Cambridge Technology Partners | Acquired by Novell (~$266M) | 2001 |
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+entities = pd.read_csv('data/entities.csv')
+observations = pd.read_csv('data/observations.csv')
+
+# Show all post-1998 actual outcomes
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(outcomes[['entity_id', 'metric_name', 'metric_value']].to_string())
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Clabby, J. (1998). *NT Professional Services Buying Guide: 1998 Edition*. Aberdeen Group, Inc., Boston, MA. Archived at https://web.archive.org/web/19991007201419/http://aberdeen.com:80/ab_reports/ntprof.htm. Packaged as Frictionless Data Package, Archive-22 Batch 1, 2026. DOI: [pending]
+
+## Methodology
+
+Primary research via IS buyer interviews and surveys; competitive profiling via vendor briefings and secondary research; market sizing via Aberdeen proprietary methodology. The NT Professional Services Comparative Matrix (Chapter 5) compared 18 vendors across standardized service dimensions.

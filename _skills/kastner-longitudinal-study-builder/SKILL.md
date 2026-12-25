@@ -2,7 +2,7 @@
 name: kastner-longitudinal-study-builder
 description: "Build longitudinal studies from Pete Kastner's Aberdeen archive in a fresh thread. Use when asked to create, scope, draft, or package a longitudinal study about an entity, technology, vendor, market category, or theme using the Kastner archive, DuckDB, kw ask, wiki pages, and master CSV evidence. v1.2 (2026-07-10) adds the persistent Entity Alias Map protocol — reuse per-cluster entity_alias_map_v1_<cluster>_only.csv (sap/oracle/sybase/informix/ingres/CA/ncr/software-ag/db2/cca) before rebuilding alias clusters; honor KEEP_SEPARATE judgment-call flags; extend via references/gen_alias_maps.py; record-only unless merge is separately approved. v1.1 (2026-07-10) adds the three-phase human-facing flow (Mode A): Phase 1 lock-in dossier, Phase 2 ingest Pete's enriched v2, Phase 3 narrative in Kastner's strong first-person voice with Unicode-superscript citations to an end Citations section (references/convert_citations.py); six-gate archive/wiki integration is Mode B. Enforces Pete's hard master-CSV safety rules."
 metadata:
-  version: "1.2"
+  version: "1.3"
   owner: "Pete Kastner"
 ---
 
@@ -341,17 +341,17 @@ Only after approval:
 - Do not add master CSV files, columns, or relocate masters unless Pete explicitly approves those exact changes.
 - After any wiki markdown changes, consider Phase 5 embeddings stale until recomputed.
 
-Use the canonical phase chain when a full or partial rebuild is needed. **Prefer the orchestrator** `pipeline_canonical_v4.sh` (pins the Python interpreter; see `kastner-archive-pipeline` Gotcha 14) over hand-invoking phases. Canonical script versions as of 2026-07-09:
+Use the canonical phase chain when a full or partial rebuild is needed. **Prefer the orchestrator** `pipeline_canonical_v7.sh` (pins the Python interpreter; see `kastner-archive-pipeline` Gotcha 14) over hand-invoking phases. Canonical script versions as of 2026-12-24:
 
 | Phase | Script |
 |---|---|
 | 1 | `scripts/build/01_load_csvs_v3.py` |
 | 2 | `scripts/build/02_build_data_layer_v5.py` |
 | 0 | `scripts/build/07_audit_masters_v1.py` (regression gate, runs after Phase 2) |
-| 3 | `scripts/build/03_generate_vault_v3.py` (tier-1 LLM, ~6.5h) |
-| 4 | `scripts/build/04_generate_indices_v6.py` |
-| 5 | `scripts/build/05_compute_embeddings_v3.py` |
-| 6 | `scripts/build/06_emit_scaffolding_v6.py` |
+| 3 | `scripts/build/03_generate_vault_v5.py` (tier-1 LLM, about 8 h) |
+| 4 | `scripts/build/04_generate_indices_v7.py` |
+| 5 | `scripts/build/05_compute_embeddings_v5.py` |
+| 6 | `scripts/build/06_emit_scaffolding_v7.py` |
 
 Always defer to `kastner-archive-pipeline` for the authoritative version chain and rebuild discipline — it is updated more often than this table.
 

@@ -1,0 +1,95 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"aberdeen-group","Aberdeen Group / Aberdeen Laboratories","market-research","technology research / industry analysis","acquired-by-harte-hanks","Harte-Hanks (Sep 2006) -> Halyard Capital (Apr 2015) -> Spiceworks Ziff Davis (Dec 2020)","1988-2001 (original); rebranded multiple times","Publisher; community of Global 5000 executives; 100,000+ research members in 36+ countries; affiliate research channel partners with total reach >1M value chain executives. | Source: Aberdeen Group acquired by Harte-Hanks in September 2006, then sold to Halyard Capital in April 2015, then acquired by Spiceworks Ziff Davis in December 2020. https://www.mrweb.com/drno/news5946.htm; https://www.pehub.com/spiceworks-ziff-davis-buys-aberdeen/; https://en.wikipedia.org/wiki/Aberdeen_Strategy_and_Research
+---
+[merged from ENT-ABD-001] Published this independent case study. Aberdeen OnSite Analyst conducted multi-month on-site interviews. Received background from Microsoft competitors.
+---
+[merged from ENT-BO-013] Publisher of study
+---
+[merged from ENT-DOT-001] Aberdeen Group published this Technology Viewpoint; later acquired by Harte-Hanks in 2001 and subsequently rebranded
+---
+[merged from ENT-DR-004] Publisher of study; Boston-based IT research firm
+---
+[merged from ENT-DYF-002] Publisher of this vendor profile
+---
+[merged from ENT-DYS-015] Publisher of this profile
+---
+[merged from ENT-EC-001] Publisher of this white paper
+---
+[merged from ENT-HP-007] Publisher of study; Boston-based IT research firm
+---
+[merged from ENT-I2O-008] Publisher of the study
+---
+[merged from ENT-INS-003] Publisher of the study
+---
+[merged from ENT-IRP-001] Publisher of the study; Boston-based IT analyst firm
+---
+[merged from ENT-KD1-002] Publisher of the profile study
+---
+[merged from ENT-KOD-009] Publisher of the study
+---
+[merged from ENT-LAP-003] Publisher of the impact brief
+---
+[merged from ENT-LUC-005] Publisher of the impact brief
+---
+[merged from ENT-MC-003] Publisher of the study
+---
+[merged from ENT-OBJ-003] Author of impact report. Patricia Borns was the analyst.
+---
+[merged from ENT-PS-013] Publisher of this profile
+---
+[merged from ENT-SB-009] Publisher of study
+---
+[merged from ENT-SGI-007] Publisher of the study
+---
+[merged from ENT-XED-004] Publisher of the white paper
+---
+[merged from aberdeen-group-publisher] role_in_study=publisher; status_notes=Publisher of the study; same as ENT001; hq_country=US
+---
+[merged from e1-02] Aberdeen Group acquired by Harte-Hanks in 2001; brand continued under various owners.
+---
+[merged from e4-04] Author of study.
+---
+[merged from e5-04] Author of study.
+---
+[merged from e89-02] Boston-based IT research and consulting firm; principals: Casale, Kastner, Logan, Willmott.
+---
+[merged from e90-02] Survey conducted from Aberdeen's Boston office at 92 State Street.
+---
+[merged from e91-02] Boston office at 92 State Street; Peter Kastner as interviewer/author.
+---
+[merged from enc-02] Boston-based IT consulting and research firm; principals include Kastner, Casale, Logan, Willmott.
+---
+[merged from ent-aberdeen] Publisher of this study; acquired by Harte-Hanks 2001; brand continued under various owners
+---
+[merged from ent-irp-002] *==> picture [390 x 293] intentionally omitted <==**  _1995 Aberdeen Group Inc._   _1_   **==> picture [390 x 293] intentionally omitted <=","compliance-and-interoperability-spark-ne-5f4d1a"
+"allen-systems-group","Allen Systems Group (ASG)","company","enterprise-software","active","","1986-present","Naples Florida; acquired Viasoft for $152M in April 2000 — $8.40/share; privately held software developer producing similar mainframe management software","compliance-and-interoperability-spark-ne-5f4d1a"
+"cognos","Cognos Incorporated","business-intelligence","Business Intelligence / Analytics","[DEFERRED]","IBM (acquired 2008 for $5B)","1969-present","Report sponsor; world leader in BI and performance planning software; founded 1969; 3000 employees, 22000+ customers in 135 countries at time of study; acquired by IBM January 2008 for $5B
+---
+[merged from ENT-BO-012] Named as Business Objects competitor; acquired by IBM in 2008 for $5 billion
+---
+[merged from ENT-PS-007] BI tool vendor with Prism Warehouse Directory metadata integration; acquired by IBM for $4.9B in 2008
+---
+[merged from cognos-corp] status_detail=Acquired by IBM in January 2008 for approximately $5 billion; now operates as IBM Cognos.; hq_location=Ottawa, Ontario, Canada; description=Business intelligence vendor offering Impromptu query and reporting tool and Powerplay multidimensional database.; status_source_url=https://www.ibm.com/investor/att/pdf/ircorner/08-04-03-1.pdf
+---
+[merged from e5-03] Cited in study as third-party tool (Cognos Impromptu) used with IBM BI Family for basic querying. IBM acquired Cognos for ~$5B in 2007, making Cognos the core of IBM Analytics.","compliance-and-interoperability-spark-ne-5f4d1a"
+"computer-associates","Computer Associates International (CA Inc.)","company","enterprise-software-security","dissolved","Broadcom Inc. (November 2018); rebranded as CA Technologies then Broadcom Software","1976-present","Competitor in both ESM and governance/compliance; CA listed in both Table 2 columns (Governance & Compliance and Enterprise Systems Management); HP-Mercury acquisition distances HP from CA and BMC. | Source: Broadcom acquired CA Technologies (formerly Computer Associates) for $18.9 billion in November 2018. https://investors.broadcom.com/news-releases/news-release-details/broadcom-acquire-ca-technologies-189-billion-cash
+---
+[merged from ENT-CA] CA Unicenter referenced as competitor in network management. Acquired by Broadcom in 2018.
+---
+[merged from ENT-NOV-005] Partnered with Novell to integrate ManageWise with Unicenter TNG. CA's object-oriented database planned for NDS integration.
+---
+[merged from ENT-PS-011] CA-7 scheduling integrated with Prism operations management; acquired PLATINUM technology in 1999
+---
+[merged from ca-technologies] Maker of CA Unicenter TNG; direct Tivoli competitor; comprehensive all-or-nothing offering
+---
+[merged from computer-associates-2] CA-Unicenter cited as one of two enterprise network management frameworks alongside IBM Tivoli TME; not the main focus of this study
+---
+[merged from computer-associates-ca] Islandia, NY 11749 (631) 342-6000   ## **Company Facts**   Computer Associates (CA) is one of the largest software suppliers, with 16,000 emplo
+---
+[merged from computer-associates-international] Founded 1976 by Charles B. Wang; third-largest independent software company by 1997; revenues $4B+ with Unicenter at ~$1B run rate. Renamed CA Inc. (2006) then CA Technologies (2010). Acquired by Broadcom Inc. for $18.9B in 2018.","compliance-and-interoperability-spark-ne-5f4d1a"
+"gartner","Gartner Group / Gartner, Inc.","market-research","IT Research / Industry Analysis","active","[DEFERRED]","1979-present","Referenced in Perplexity research context as IT analyst firm; Gartner Hype Cycle mentioned as framework for 1990s tech adoption failures. Reused from cache.","compliance-and-interoperability-spark-ne-5f4d1a"
+"peter-s-kastner","Peter S. Kastner","analyst","technology consulting / industry analysis","historical","[none]","1981-1987 (at Stratus)","Co-founder of Aberdeen Group; shifted role from direct client delivery to research strategy and analyst development; kept Intel as retainer during 2003-2006 transition; returned in 2006 to drive SOA research; departed mid-2007 after completing nine SOA studies.
+---
+[merged from analyst-kastner-peter] Fall for the Siren-Song Price of  Under-Powered Desktop PCs|Kastner, Peter|Impact|| |Sep-98|DataExecutives International: A unique Com
+---
+[merged from peter-kastner] Research VP and Co-Founder, Enterprise Technology Research, Aberdeen Group; 18 years at Aberdeen; founder of Transaction Processing Council; named top 5 sought analysts by MediaMap 2003; Aberdeen board member; 2H 2006 research focused on BPM and real-time operational decision-making","compliance-and-interoperability-spark-ne-5f4d1a"

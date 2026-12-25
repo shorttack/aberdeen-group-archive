@@ -1,1 +1,102 @@
-IyBEb2VzIEludGVsJ3MgRGVjaXNpb24gTm90IFRvIE1hbnVmYWN0dXJlIEluZmluaUJhbmQgU2lsaWNvbiBEYW1hZ2UgdGhlIEluaXRpYXRpdmU/Cgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTAxNjAzMzIxNy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wOC8wODAyMDAwOC5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiBBdWd1c3QgMjAwMgo+IEF1dGhvcnM6IFJ1c3MgQ3JhaWcgYW5kIFBldGVyIFMuIEthc3RuZXIKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKKipJblNpZ2h0OioqCioqRG9lcyBJbnRlbCdzIERlY2lzaW9uIE5vdCBUbyBNYW51ZmFjdHVyZSBJbmZpbmlCYW5kIFNpbGljb24gRGFtYWdlIHRoZSBJbml0aWF0aXZlPyoqCgoqQXVndXN0IDIwMDIqCgpJbmZpbmlCYW5kLCBhbiBpbXBvcnRhbnQgbmV4dC1nZW5lcmF0aW9uIGRhdGEtY2VudGVyIEkvTyAoaW5wdXQvb3V0cHV0KSBpbml0aWF0aXZlIHN1cHBvcnRlZCBieSB0aGUgSVQgKEluZm9ybWF0aW9uIFRlY2hub2xvZ3kpIGluZHVzdHJ5LCBpcyBzY2hlZHVsZWQgZm9yIHByb2R1Y3Rpb24gbGF1bmNoIGxhdGUgdGhpcyB5ZWFyLiBCdXQgd2l0aCB0aGUgbGF1bmNoIGRhdGUgbW92aW5nIGNsb3Nlciwgc3Ryb25nIHN1cHBvcnRlciBJbnRlbCByZWNlbnRseSBjYW5jZWxlZCBwbGFucyB0byBzdXBwbHkgc2lsaWNvbiBmb3IgSW5maW5pQmFuZCBpbnRlcmZhY2UgYWRhcHRlcnMuCgpXaGlsZSBtYW55IGluZHVzdHJ5IG9ic2VydmVycyBiZWxpZXZlIEludGVsJ3MgZGVjaXNpb24gd2lsbCBjYXVzZSBJbmZpbmlCYW5kIHRvIHN0YWxsLCBBYmVyZGVlbiBob2xkcyBhIGRpZmZlcmVudCDigJQgYW5kIG1vcmUgcG9zaXRpdmUg4oCUIHZpZXcuIFRoaXMgQWJlcmRlZW4gSW5TaWdodCBleHBsb3JlcyB0aGUgcmF0aW9uYWxlIGJlaGluZCBJbnRlbCdzIGRlY2lzaW9uIGFuZCBleHBsYWlucyBob3cgdGhlIG1vdmUgaXMgZ29vZCBmb3IgSW50ZWwsIGFuZCDigJQgY29udHJhcnkgdG8gb3RoZXIgb3BpbmlvbnMg4oCUIGhvdyBpdCBpcyBnb29kIGZvciB0aGUgSW5maW5pQmFuZCBlY29zeXN0ZW0uCgoqUnVzcyBDcmFpZyBhbmQgUGV0ZXIgS2FzdG5lcioKCipDbGljayBoZXJlIHRvIHJlYWQgdGhpcyByZXBvcnQqCgpJbnRlbCwgSW5maW5pQmFuZAoKLS0tCgpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMiBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDItZG9lcy1pbnRlbC1zLWRlY2lzaW9uLW5vdC10by1tYW51ZmFjdHVyLWluaWJhbmQtc2ktMGJkNjRiIHwKfCB0aXRsZSB8IERvZXMgSW50ZWwncyBEZWNpc2lvbiBOb3QgVG8gTWFudWZhY3R1cmUgSW5maW5pQmFuZCBTaWxpY29uIERhbWFnZSB0aGUgSW5pdGlhdGl2ZT8gfAp8IGF1dGhvciB8IFJ1c3MgQ3JhaWcsIFBldGVyIFMuIEthc3RuZXIgfAp8IGRhdGUgfCAyMDAyLTA4LTAxIHwKfCB0eXBlIHwgaW5zaWdodCB8Cnwgc3ViamVjdF9kb21haW4gfCBkYXRhLWNlbnRlci1uZXR3b3JraW5nIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGV4cGVydC1vcGluaW9uIHwKfCBzb3VyY2VfZmlsZSB8IDIwMDIgRG9lcyBJbnRlbF9zIERlY2lzaW9uIE5vdCBUbyBNYW51ZmFjdHVyLi4uaW5pQmFuZCBTaWxpY29uIERhbWFnZSB0aGUgSW5pdGlhdGl2ZSBQU0sucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKSW5maW5pQmFuZCwgYSBuZXh0LWdlbmVyYXRpb24gZGF0YS1jZW50ZXIgSS9PIGluaXRpYXRpdmUsIGZhY2VkIGEgbWFqb3IgY2hhbGxlbmdlIGluIEF1Z3VzdCAyMDAyIHdoZW4gc3Ryb25nIGJhY2tlciBJbnRlbCBjYW5jZWxlZCBwbGFucyB0byBzdXBwbHkgc2lsaWNvbiBmb3IgSW5maW5pQmFuZCBpbnRlcmZhY2UgYWRhcHRlcnMgYWhlYWQgb2YgdGhlIGluaXRpYXRpdmUncyBwcm9kdWN0aW9uIGxhdW5jaC4gQWJlcmRlZW4gYXJndWVkIGNvbnRyYXJpbHkgdGhhdCBJbnRlbCdzIHdpdGhkcmF3YWwgd2FzIHJhdGlvbmFsIGZvciBJbnRlbCBhbmQgdWx0aW1hdGVseSBiZW5lZmljaWFsIGZvciB0aGUgSW5maW5pQmFuZCBlY29zeXN0ZW0sIGVuYWJsaW5nIHNwZWNpYWxpemVkIHNpbGljb24gdmVuZG9ycyB0byBmaWxsIHRoZSBnYXAg4oCUIGEgcHJlZGljdGlvbiB0aGF0IHByb3ZlZCBoaWdobHkgYWNjdXJhdGUgb3ZlciB0aGUgZm9sbG93aW5nIHR3byBkZWNhZGVzLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFRoaXMgSW5TaWdodCBhZGRyZXNzZWQgYSBwaXZvdGFsIG1vbWVudCBpbiBkYXRhLWNlbnRlciBpbnRlcmNvbm5lY3QgaGlzdG9yeSB3aGVuIEluZmluaUJhbmQncyB2aWFiaWxpdHkgd2FzIGdlbnVpbmVseSBpbiBxdWVzdGlvbi4gQWJlcmRlZW4ncyBjb250cmFyaWFuIHZpZXcg4oCUIHRoYXQgSW50ZWwncyBleGl0IHdvdWxkIGhlbHAgcmF0aGVyIHRoYW4gaHVydCB0aGUgZWNvc3lzdGVtIOKAlCB3YXMgaGlnaGx5IG5vdGFibGUgYW5kIHByb3ZlZCBhY2N1cmF0ZSBhcyBNZWxsYW5veCByb3NlIHRvIGxlYWQgdGhlIG1hcmtldC4gfAp8ICoqUmVsZXZhbmNlKiogfCBoaWdoIHwgSW5maW5pQmFuZCByZW1haW5zIGEgZG9taW5hbnQgZmFicmljIGluIEhQQyBhbmQgQUkgdHJhaW5pbmcgY2x1c3RlcnMgKG93bmVkIGJ5IE5WSURJQSB2aWEgTWVsbGFub3ggYWNxdWlzaXRpb24gaW4gMjAyMCkuIFRoZSBhbmFseXNpcyBvZiBob3cgYSBtYWpvciBjaGlwIHZlbmRvcidzIG1hcmtldCBleGl0IGNhbiBiZW5lZml0IGFuIGVjb3N5c3RlbSBpcyBicm9hZGx5IGFwcGxpY2FibGUgdG8gY3VycmVudCBHUFUvQUkgYWNjZWxlcmF0b3Igc3VwcGx5IGNoYWluIGRlYmF0ZXMuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBBYmVyZGVlbidzIHByZWRpY3Rpb24gdGhhdCBJbnRlbCdzIHNpbGljb24gZXhpdCB3b3VsZCBub3QgZGFtYWdlIEluZmluaUJhbmQgcHJvdmVkIGNvcnJlY3Q6IE1lbGxhbm94IFRlY2hub2xvZ2llcyBlbWVyZ2VkIGFzIHRoZSBkb21pbmFudCBJbmZpbmlCYW5kIHNpbGljb24gdmVuZG9yLCBhbmQgSW5maW5pQmFuZCBiZWNhbWUgdGhlIHN0YW5kYXJkIEhQQy9BSSBjbHVzdGVyIGludGVyY29ubmVjdC4gTlZJRElBIGFjcXVpcmVkIE1lbGxhbm94IGZvciAkN0IgaW4gMjAyMDsgdGhlIElCIG1hcmtldCBpcyBwcm9qZWN0ZWQgYXQgJDE4LjI4QiBpbiAyMDI0LiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIEluZmluaUJhbmQgZWNvc3lzdGVtIHZpYWJpbGl0eSBwb3N0LUludGVsIGV4aXQKLSAqKkNsYWltZWQ6KiogSW5maW5pQmFuZCBpbml0aWF0aXZlIHdpbGwgbm90IGJlIGRhbWFnZWQgYnkgSW50ZWwncyBleGl0OyB0aGUgbW92ZSBpcyBnb29kIGZvciB0aGUgZWNvc3lzdGVtCi0gKipZZWFyOioqIDIwMDIKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogTWVsbGFub3ggSW5maW5pQmFuZCBtYXJrZXQgZG9taW5hbmNlCi0gKipSZXN1bHQ6KiogTWVsbGFub3ggVGVjaG5vbG9naWVzIGJlY2FtZSBkb21pbmFudCBJbmZpbmlCYW5kIEhDQSBzaWxpY29uIHZlbmRvciB0aHJvdWdob3V0IHRoZSAyMDAwcy0yMDEwczsgSW5maW5pQmFuZCBiZWNhbWUgdGhlIHN0YW5kYXJkIEhQQyBpbnRlcmNvbm5lY3QKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIEFiZXJkZWVuJ3MgY29udHJhcmlhbiBwcmVkaWN0aW9uIHByb3ZlZCBmdWxseSBjb3JyZWN0OyBJbnRlbCdzIGV4aXQgZW5hYmxlZCBNZWxsYW5veCB0byBkb21pbmF0ZQoKKipBY3R1YWwgT3V0Y29tZSAyOioqIE5WSURJQSBNZWxsYW5veCBhY3F1aXNpdGlvbiAoMjAyMCkKLSAqKlJlc3VsdDoqKiBOVklESUEgYWNxdWlyZWQgTWVsbGFub3ggZm9yICQ3IGJpbGxpb24gaW4gMjAyMCwgbWFraW5nIE5WSURJQSB0aGUgb3duZXIgb2YgdGhlIEluZmluaUJhbmQgZWNvc3lzdGVtCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBUaGUgSUIgbWFya2V0IHJlYWNoZWQgJDE4LjI4QiBpbiAyMDI0IGFuZCBpcyBwcm9qZWN0ZWQgdG8gZ3JvdyBhdCA0MCUgQ0FHUiB0aHJvdWdoIDIwMzIKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICg1KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBJbnRlbCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEluZmluaUJhbmQgVHJhZGUgQXNzb2NpYXRpb24gKElCVEEpIHwgaW5zdGl0dXRpb24gfCBhY3RpdmUgfCDigJQgfAp8IE1lbGxhbm94IFRlY2hub2xvZ2llcyB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IE5WSURJQSAoMjAyMCkgfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgSGFydGUtSGFua3Mg4oaSIFNwaXJlIFJlc2VhcmNoIHwKfCBOVklESUEgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoMykKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tfAp8IEluZmluaUJhbmQgfCBwcm90b2NvbCB8IElCVEEvTWVsbGFub3gvTlZJRElBIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IFBDSSBFeHByZXNzIChQQ0llKSB8IHByb3RvY29sIHwgSW50ZWwvUENJLVNJRyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBJbmZpbmlCYW5kIEhDQSB8IHBsYXRmb3JtIHwgTWVsbGFub3gvTlZJRElBIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxMwotIEJ5IHR5cGU6IGFjdHVhbC1vdXRjb21lICg0KSwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDMpLCBleHBlcnQtb3BpbmlvbiAoMiksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoMiksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgxKSwgbWFya2V0LWRhdGEgKDEpCg==
+# Does Intel's Decision Not To Manufacture InfiniBand Silicon Damage the Initiative?
+
+> Archived from: https://web.archive.org/web/20021016033217/http://www.aberdeen.com:80/ab_abstracts/2002/08/08020008.htm
+> Original publication date: August 2002
+> Authors: Russ Craig and Peter S. Kastner
+
+---
+
+## Original Document Text
+
+**InSight:**
+**Does Intel's Decision Not To Manufacture InfiniBand Silicon Damage the Initiative?**
+
+*August 2002*
+
+InfiniBand, an important next-generation data-center I/O (input/output) initiative supported by the IT (Information Technology) industry, is scheduled for production launch late this year. But with the launch date moving closer, strong supporter Intel recently canceled plans to supply silicon for InfiniBand interface adapters.
+
+While many industry observers believe Intel's decision will cause InfiniBand to stall, Aberdeen holds a different — and more positive — view. This Aberdeen InSight explores the rationale behind Intel's decision and explains how the move is good for Intel, and — contrary to other opinions — how it is good for the InfiniBand ecosystem.
+
+*Russ Craig and Peter Kastner*
+
+*Click here to read this report*
+
+Intel, InfiniBand
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-does-intel-s-decision-not-to-manufactur-iniband-si-0bd64b |
+| title | Does Intel's Decision Not To Manufacture InfiniBand Silicon Damage the Initiative? |
+| author | Russ Craig, Peter S. Kastner |
+| date | 2002-08-01 |
+| type | insight |
+| subject_domain | data-center-networking |
+| methodology | industry-analysis, competitive-profiling, expert-opinion |
+| source_file | 2002 Does Intel_s Decision Not To Manufactur...iniBand Silicon Damage the Initiative PSK.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+InfiniBand, a next-generation data-center I/O initiative, faced a major challenge in August 2002 when strong backer Intel canceled plans to supply silicon for InfiniBand interface adapters ahead of the initiative's production launch. Aberdeen argued contrarily that Intel's withdrawal was rational for Intel and ultimately beneficial for the InfiniBand ecosystem, enabling specialized silicon vendors to fill the gap — a prediction that proved highly accurate over the following two decades.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | This InSight addressed a pivotal moment in data-center interconnect history when InfiniBand's viability was genuinely in question. Aberdeen's contrarian view — that Intel's exit would help rather than hurt the ecosystem — was highly notable and proved accurate as Mellanox rose to lead the market. |
+| **Relevance** | high | InfiniBand remains a dominant fabric in HPC and AI training clusters (owned by NVIDIA via Mellanox acquisition in 2020). The analysis of how a major chip vendor's market exit can benefit an ecosystem is broadly applicable to current GPU/AI accelerator supply chain debates. |
+| **Prescience** | high | Aberdeen's prediction that Intel's silicon exit would not damage InfiniBand proved correct: Mellanox Technologies emerged as the dominant InfiniBand silicon vendor, and InfiniBand became the standard HPC/AI cluster interconnect. NVIDIA acquired Mellanox for $7B in 2020; the IB market is projected at $18.28B in 2024. |
+
+### Prescience Detail
+
+**Prediction 1:** InfiniBand ecosystem viability post-Intel exit
+- **Claimed:** InfiniBand initiative will not be damaged by Intel's exit; the move is good for the ecosystem
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Mellanox InfiniBand market dominance
+- **Result:** Mellanox Technologies became dominant InfiniBand HCA silicon vendor throughout the 2000s-2010s; InfiniBand became the standard HPC interconnect
+- **Confidence:** verified
+- **Notes:** Aberdeen's contrarian prediction proved fully correct; Intel's exit enabled Mellanox to dominate
+
+**Actual Outcome 2:** NVIDIA Mellanox acquisition (2020)
+- **Result:** NVIDIA acquired Mellanox for $7 billion in 2020, making NVIDIA the owner of the InfiniBand ecosystem
+- **Confidence:** verified
+- **Notes:** The IB market reached $18.28B in 2024 and is projected to grow at 40% CAGR through 2032
+
+### Entities Referenced (5)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Intel Corporation | company | active | — |
+| InfiniBand Trade Association (IBTA) | institution | active | — |
+| Mellanox Technologies | company | acquired | NVIDIA (2020) |
+| Aberdeen Group | firm | acquired | Harte-Hanks → Spire Research |
+| NVIDIA Corporation | company | active | — |
+
+### Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|-------------------|
+| InfiniBand | protocol | IBTA/Mellanox/NVIDIA | emerging | active |
+| PCI Express (PCIe) | protocol | Intel/PCI-SIG | emerging | active |
+| InfiniBand HCA | platform | Mellanox/NVIDIA | emerging | active |
+
+### Observation Summary
+
+- Total observations: 13
+- By type: actual-outcome (4), strategy-classification (3), expert-opinion (2), technology-assessment (2), viability-prediction (1), market-data (1)

@@ -1,0 +1,97 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"amd","Advanced Micro Devices (AMD)","semiconductor","Semiconductors","active","","1969-present","Competitive reference; presentation argues current-generation AMD options lack 'well supported path' comparable to Intel/Dell transition.
+---
+[merged from ENT-HP-004] Co-developed Magic Packet remote power-on technology with HP for NightDIRECTOR capability
+---
+[merged from advanced-micro-devices] ck, not to mention application dependencies.  Nevertheless, Advanced Micro Devices (AMD) last year deliberately took a step down a slippery slope of
+---
+[merged from amd-corp] Listed as supplier in the Platforms Group practice
+---
+[merged from amd-corporation] Opteron vendor","64-bit-computing-59b60f"
+"gartner","Gartner Group / Gartner, Inc.","market-research","IT Research / Industry Analysis","active","[DEFERRED]","1979-present","Referenced in Perplexity research context as IT analyst firm; Gartner Hype Cycle mentioned as framework for 1990s tech adoption failures. Reused from cache.","64-bit-computing-59b60f"
+"hewlett-packard","Hewlett-Packard Company","hardware-vendor","Consumer Electronics / IT Hardware","active (split: HP Inc. / HPE 2015)","HP Inc. (consumer/PC) and Hewlett Packard Enterprise (enterprise), split November 2015","1939-present","Named as conspicuously absent from vertical SOA competitive landscape: 'Missing from this competitive playing field to date is HP, which has had outstanding vertical process models on the shelf for three years and now, with the new SOA infrastructure from the Mercury Interactive acquisition, is in a better position to enter the next-generation application space than ever before.' Use existing entity ID. | Source: HP Inc. and Hewlett Packard Enterprise both active after 2015 split. Original HP active as multiple successor entities.
+---
+[merged from ENT-DOT-005] Major CORBA ecosystem participant in the late 1990s
+---
+[merged from ENT-DYS-005] Incorporated DynaSoft BoKS technology into HP Praesidium Single Sign-On solution; strategic partner
+---
+[merged from ENT-HP-001] HP split into HP Inc. (PCs and printers) and Hewlett Packard Enterprise (servers/services) in 2015; Vectra PC line discontinued 2002 after HP-Compaq merger
+---
+[merged from ENT-I2O-004] I2O SIG steering committee member; major Intel architecture server vendor
+---
+[merged from ENT-NOV-009] Agreed to ship free copy of NDS with every HP/UX platform.
+---
+[merged from ENT-PS-005] HP Intelligent Warehouse exchanges metadata with Prism via CDIF standard
+---
+[merged from e2-01] HP split into HP Inc. (PCs/printers) and Hewlett Packard Enterprise in 2015. HP merged with Compaq in 2002.
+---
+[merged from e3-01] $38B revenue in 1997. Acquired Compaq 2002 for $25B. Split into HP Inc. and HPE in 2015.
+---
+[merged from e89-04] HP 3000 with MPE/XL operating system; HPPA Precision Architecture recommended.
+---
+[merged from e91-18] HP NewWave cited as the only proprietary cooperative processing solution with potential; Unix servers attractive for RDBMS decision support.
+---
+[merged from enc-04] Cited as major competitor in shop floor control and manufacturing OLTP.
+---
+[merged from hewlett-packard-co] Listed as SAP National Logo Partner for AcceleratedSAP
+---
+[merged from hewlett-packard-company] role=platform-vendor-referenced; status_note=Split into HP Inc. and Hewlett Packard Enterprise in 2015; both entities remain active as of 2026.; hq_location=Palo Alto, CA, USA
+---
+[merged from hewlett-packard-hp] First to submit TPC-A result (HP 960 in January 1990); HP 3000 and HP-UX product lines; split into HP Inc. and Hewlett Packard Enterprise in 2015
+---
+[merged from hp] Subject of the analyst call; divisions: PSG (Personal Computing Group), IPG (Imaging and Printing Group), ESG (Enterprise Systems Group), Services. [REVIEW]
+---
+[merged from hp-hewlett-packard] C110 and 712/100 Unix workstations benchmarked; HP J210 priced at $34,980 vs Alpha XL at $17,413
+---
+[merged from ent-hp] General Systems Division in Cupertino CA; merged with Compaq 2002; split into HP Inc and HPE 2015","64-bit-computing-59b60f"
+"intel","Intel Corporation","semiconductor","semiconductor / microprocessor","active","","1968-present","Kastner retained Intel as a retainer client during the 2003-2006 period when he stepped aside from Aberdeen leadership; returned to Aberdeen in 2006 to drive SOA research.
+---
+[merged from ENT-HP-005] DMTF steering committee member; DMI-compatible management software partner
+---
+[merged from ENT-I2O-002] I2O SIG steering committee member; primary I/O architecture platform
+---
+[merged from e3-08] HP co-developing IA-64 (Merced) with Intel; HP expected early chip access advantage.
+---
+[merged from intel-corp] Reported Q1 2003 earnings April 15 2003; stock ended week at $18.66
+---
+[merged from intel-corporation] AI hardware arc: Gaudi AI accelerator (2019) and Falcon Shores (2025); zero pre-2010 AI product claims in archive; enables AI rather than building it","64-bit-computing-59b60f"
+"microsoft","Microsoft Corporation","information-technology","Software / Operating Systems","active","","1975-present","Cited: Windows Vista OS halted in 2004; tens of millions of lines of code discarded to institute programming process change. Cited as 'bastion of technology brainpower.' Also cited: Microsoft Office as knowledge worker productivity tool. Use existing entity ID. | Source: Microsoft Corporation remains one of the largest technology companies globally. https://www.microsoft.com
+---
+[merged from ENT-BO-003] Partner in Microsoft Alliance for Data Warehousing; RDBMS provider (MS SQL Server)
+---
+[merged from ENT-DOT-003] Proponent of DCOM (Distributed Component Object Model) as competitor to CORBA
+---
+[merged from ENT-HP-006] DMTF steering committee member; OpenView partner; later developed WMI which superseded DMI
+---
+[merged from ENT-I2O-005] I2O SIG steering committee member; Windows NT I2O support was limited; WDM (Windows Driver Model) ultimately replaced I2O approach
+---
+[merged from ENT-KOD-005] Key alliance partner; Wang imaging technology embedded in Windows 95 and NT 4.0; HSM joint development agreements; CEO Bill Gates reaffirmed alliance with Kodak CEO George Fisher
+---
+[merged from ENT-LAP-002] Provider of Windows 95 Dial-Up Networking Client and Windows NT RAS; LapLink works with both; Microsoft later provided RDP as competing solution
+---
+[merged from ENT-MICROSOFT] VBX component technology referenced; evolved to ActiveX/COM.
+---
+[merged from ENT-MSFT-001] Windows NT developer. In 1995 signed business agreement with anonymous Fortune 100 company mandating total Microsoft adoption.
+---
+[merged from ENT-MSFT-NT] Windows NT Server identified as primary competitive threat to NetWare. NT ultimately won the enterprise server OS war.
+---
+[merged from ENT-MSFT-WIN95] Windows 95 beta program (400,000 beta users) used as ISV example of iterative development with early user involvement.
+---
+[merged from ENT-NOV-002] Primary competitive threat. Active Directory shipped with Windows 2000 (February 2000). AD ultimately displaced NDS as enterprise directory standard.
+---
+[merged from ENT-SB-008] Strategic alliance partner; Siebel built on MS Visual C++ and MS Foundation Classes; supports MS Office and MS BackOffice
+---
+[merged from MICROSOFT-SQL] Co-primary RDBMS for SmartStream DE alongside Sybase (MS SQL Server is based on Sybase code).
+---
+[merged from e3-03] HP co-announced Simplified Enterprise Computing with Bill Gates in March 1997. HP endorsed Exchange Server, IIS, Wolfpack clustering, ZAW initiative.
+---
+[merged from e91-04] Windows 3.0 cited as most frequently mentioned client software environment; OS/2 via IBM.
+---
+[merged from microsoft-corp] Competitor via NetMeeting; later Microsoft Teams dominates collaboration market
+---
+[merged from microsoft-corporation] role_in_study=technology-partner; status_notes=Microsoft remains independently active; OLE/COM evolved into COM+ and .NET component model.; hq_location=Redmond, WA; source_url=https://www.microsoft.com/; status_at_pub=active; status_current=active","64-bit-computing-59b60f"
+"peter-s-kastner","Peter S. Kastner","analyst","technology consulting / industry analysis","historical","[none]","1981-1987 (at Stratus)","Co-founder of Aberdeen Group; shifted role from direct client delivery to research strategy and analyst development; kept Intel as retainer during 2003-2006 transition; returned in 2006 to drive SOA research; departed mid-2007 after completing nine SOA studies.
+---
+[merged from analyst-kastner-peter] Fall for the Siren-Song Price of  Under-Powered Desktop PCs|Kastner, Peter|Impact|| |Sep-98|DataExecutives International: A unique Com
+---
+[merged from peter-kastner] Research VP and Co-Founder, Enterprise Technology Research, Aberdeen Group; 18 years at Aberdeen; founder of Transaction Processing Council; named top 5 sought analysts by MediaMap 2003; Aberdeen board member; 2H 2006 research focused on BPM and real-time operational decision-making","64-bit-computing-59b60f"

@@ -72,3 +72,21 @@ At Kastner's direction ("Bring the outside-only Auditor General and presentment 
 | `AG-13287_ocr.pdf` | 13287 | 80 | Same |
 
 The OCR text of the four August 11 reports is at `../../sources/auditor-general/<report>.md` (also off GitHub). The Leon County grand jury presentment's original scan was filed the same day at `../courts/Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf`.
+
+## Added December 24, 2026 (Kastner direction: "Look for FL auditor reports more recent than what we have and download and analyze any you find")
+
+Thirty freely published PDFs, downloaded December 24, 2026 from `https://flauditor.gov/pages/pdf_files/<report>.pdf` (Single Audit parts as `<report>%20report.pdf`, `%20sspaf.pdf`, `%20corrective%20action%20plan.pdf`). Born-digital; text layers used as is. Analysis: `FLORIDA/AG-RECENT-REPORTS-2010-2026-FINDINGS.md`.
+
+| Files | Report(s) | Issued |
+|---|---|---|
+| `AG-2010-066.pdf` | 2010-066, DCFS, FLORIDA System, IT operational audit | Jan 2010 |
+| `AG-2016-007.pdf` | 2016-007, DCF, FLORIDA System and AMS, IT operational audit | Aug 2015 |
+| `AG-2020-090.pdf` | 2020-090, DCF, Office of Public Benefits Integrity | Jan 2020 |
+| `AG-2020-054.pdf` | 2020-054, FSU, Northwest Regional Data Center, data center operations | Nov 2019 |
+| `AG-2020-149.pdf` | 2020-149, DMS, State Data Center operations | Mar 2020 |
+| `AG-2022-179.pdf` | 2022-179, DMS, State Data Center operations | Mar 2022 |
+| `AG-2027-003.pdf` | 2027-003, DCF, Medicaid eligibility determinations and prior audit follow-up | Jul 2026 |
+| `AG-2019-186-report.pdf`, `AG-2020-170-report.pdf`, `AG-2021-182-report.pdf`, `AG-2022-189-report.pdf`, `AG-2023-174-report.pdf`, `AG-2024-174-report.pdf`, `AG-2025-162-report.pdf`, `AG-2026-155-report.pdf` | State of Florida, Compliance and Internal Controls over Financial Reporting and Federal Awards (Single Audit), FYE 2018–2025 | Mar 2019 – Mar 2026 |
+| `AG-<report>-sspaf.pdf`, `AG-<report>-cap.pdf` for 2020-170, 2021-182, 2022-189, 2023-174, 2024-174, 2025-162, 2026-155 | Summary Schedule of Prior Audit Findings; Management's Corrective Action Plan | 2020 – 2026 |
+
+No dedicated FLORIDA System IT operational audit after 2019-022 was found. 2008-197 returned HTTP 404.

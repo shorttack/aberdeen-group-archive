@@ -1,0 +1,122 @@
+ AberdeenGroup
+
+
+
+
+                              InSight
+                                                                              September 17, 2001
+
+                Creating Order in HP/Compaq’s
+              High-End and Unix Platform Strategy
+            Can the new HP/Compaq develop a winning strategy for HP-UX, Tru64 UNIX,
+           OpenVMS, and NonStop Kernel? And, if so, can the combined forces produce a
+            streamlined product set with tools and services that provide its installed base
+                                 with attractive migration options?
+
+Server Product Roadmap                                 Digital had planned to migrate OpenVMS
+At the time of its Compaq acquisition                  users to Windows NT on Alpha, but that
+announcement, Hewlett-Packard (HP) has                 strategy was dropped when the Windows-
+HP-UX running on both its own PA-RISC                  on-Alpha product line was scrapped. The
+and Intel’s Itanium processors with plans to           combined installed base for OpenVMS
+phase out PA-RISC over the next several                and Tru64 UNIX is several hundred
+years. HP-UX is part of HP’s Multi-                    thousand systems — much smaller than
+Operating System (OS) strategy (along with             the installed based for HP-UX.
+Linux and Windows) for the Itanium                     NonStop Kernel is the OS for the MIPS-
+product family (IPF). From Aberdeen’s                  based NonStop Himalaya servers. These
+view, this Multi-OS strategy is a winner.              systems are high-end, low-volume, niche
+Compaq has Tru64 UNIX on the Alpha                     market systems with few, if any, competi-
+architecture; OpenVMS on the VAX and                   tors. They play primarily in markets like
+Alpha; and NonStop Kernel on the MIPS                  financial services that place the greatest
+processor. Compaq plans to port all three              premium on system availability.
+OSs to Itanium by about 2004.
+                                                       A Potential Strategy
+Tru64 UNIX development has remained                    No doubt HP’s existing Multi-OS strategy
+active, but has increasingly focused on                should remain intact. Its successful
+specific target markets, such as high-                 execution alone will position the company to
+performance computing and decision                     compete with IBM and Sun over the next
+support. OpenVMS has basically been in                 several years. However, the success of any
+maintenance mode for the past several                  strategy that the new HP/Compaq develops
+years — with a few new features added to               for its RISC-based OSs depends on the
+help retain the large installed base, some             success of Itanium in the marketplace.
+of which is still running on VAX hardware.
+
+
+
+
+© 2001 Aberdeen Group, Inc.                                                    Telephone: 617 723 7890
+One Boston Place                                                                     Fax: 617 723 7897
+Boston, Massachusetts 02108                                                         www.aberdeen.com
+                                                          Creating Order in HP/Compaq’s High-End and Unix Platform Strategy
+InSight                                                                                                                         Page 2
+
+
+
+If Itanium fails to proliferate as Intel and                             However, HP/Compaq should complete the
+other vendors expect, or if Itanium                                      port of NonStop Kernel to Itanium. This
+performance does not meet expectations,                                  technology, which has little credible
+then HP/Compaq’s OS strategy will most                                   competition now that Stratus is no longer a
+likely fail to realize its potential, and IBM                            serious player, cannot be replaced by HP-
+and Sun will dominate in the Unix and                                    UX. Without this port, the new HP/Compaq
+high-end markets with their RISC                                         will lose this market and the high margins
+architectures.                                                           that come with it to IBM — as well as
+                                                                         damage relationships established at
+However, according to Aberdeen research,
+                                                                         household name customers like Nasdaq.
+Itanium will be successful. So, what
+strategy should the new company develop
+that looks to the future — while attending
+                                                                         Aberdeen Conclusions
+                                                                         The new HP/Compaq has the components
+to the concerns of the installed base?
+                                                                         of a successful high-end/Unix OS strategy
+First, the port of Tru64 UNIX to Itanium                                 — based on Itanium’s likely acceptance in
+should not be completed. HP/Compaq                                       high-end platforms. But, the new company
+should quickly develop a plan to migrate                                 will have to make painful decisions that
+Tru64 UNIX users to HP-UX. Application                                   limit continued Tru64 UNIX and
+capture for Tru64 UNIX on Itanium would                                  OpenVMS development.
+be an ongoing source of pain for both
+                                                                         The HP marketing organization should
+HP/Compaq and the installed base — and
+                                                                         take the lead for the remaining server OSs
+the company has no sensible reason to
+                                                                         because it has focused on Itanium over the
+have two major Unix OSs (plus Linux).
+                                                                         past year and has functioning marketing
+Second, the port of OpenVMS to Itanium                                   programs in place. By contrast, Tru64
+should not be completed. The OpenVMS                                     UNIX and OpenVMS marketing has only
+installed base has traditionally been a very                             recently considered any strategy that looks
+loyal group for Digital and later Compaq,                                beyond Alpha.
+but it will be a hard sell to get that base to
+                                                                         The high-end/Unix OS strategy that
+port mature applications to HP-UX or
+                                                                         HP/Compaq develops should be formulated
+Windows NT/2000 on Itanium. Thus,
+                                                                         quickly in order to remove any confusion as
+HP/Compaq should focus on using its
+                                                                         to the direction the new company is moving.
+existing customer relationships and service
+                                                                         Any hesitation will only make it easier for
+capabilities to make the new company the
+                                                                         IBM and Sun to migrate users in the Tru64
+preferred platform vendor for OpenVMS
+                                                                         UNIX and OpenVMS installed bases to
+customers who want to jump to a more
+                                                                         their Unix platforms.
+contemporary platform.
+                                                                                              Bill Claybrook and Gordon Haff
+Analyst Names: Bill Claybrook and Gordon Haff                        AberdeenGroup is a leading market analysis and positioning
+Practice Area: Linux and Unix                                        services firm that helps Information Technology vendors establish
+                                                                     leadership in emerging markets. Steeped in technology and
+Aberdeen Group                                                       armed with end-user field research, Aberdeen analysts answer
+One Boston Place                                                     clients’ critical business and technology questions in the context
+Boston, MA 02108                                                     of the Internet economy and across the product lifecycle.
+www.aberdeen.com
+                                                                     Phone: (617) 854-5256; (617) 854-5227
+                                                                     email the authors: claybrook@aberdeen.com;
+                                                                     haff@aberdeen.com
+
+The information contained in this publication has been obtained from sources Aberdeen believes to be reliable, but is not warranted by
+Aberdeen. InSight opinions reflect the analyst’s judgment at the time and are subject to change without notice. Unless otherwise
+noted, the entire contents of this publication are copyrighted by Aberdeen Group, Inc., and may not be reproduced, stored in a retrieval
+system, or transmitted in any form or by any means without prior written consent by Aberdeen Group, Inc.
+

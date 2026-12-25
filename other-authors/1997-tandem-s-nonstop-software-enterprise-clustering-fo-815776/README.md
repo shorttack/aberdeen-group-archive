@@ -1,1 +1,93 @@
-IyBUYW5kZW0ncyBOb25TdG9wIFNvZnR3YXJlOiBFbnRlcnByaXNlIENsdXN0ZXJpbmcgRm9yIE5ULCBUb28KCioqQWJlcmRlZW4gR3JvdXAgUmVzZWFyY2ggQXJjaGl2ZSDigJQgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSoqCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IEF1dGhvciB8IEFiZXJkZWVuIEdyb3VwIHwKfCBEYXRlIHwgTWF5IDE0LCAxOTk3IHwKfCBUeXBlIHwgd2hpdGUtcGFwZXIgKGFubm91bmNlbWVudCBwcm9maWxlKSB8CnwgRG9tYWluIHwgaGlnaC1hdmFpbGFiaWxpdHktY2x1c3RlcmluZyB8CnwgTGljZW5zZSB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgU291cmNlIHwgW1dheWJhY2sgTWFjaGluZV0oaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcwNjA0MTEyNzU2L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS9wcm9maWxlcy8xOTk3L3RhbmRlbTEvYm9keS5odG0pIHwKfCBXb3JkIENvdW50IHwgMiw5NTIgfAoKLS0tCgojIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgZXZhbHVhdGVzIFRhbmRlbSdzIGFubm91bmNlbWVudCBvZiBOb25TdG9wIFNvZnR3YXJlIGZvciBDbHVzdGVyZWQgQ29tcHV0aW5nLCB3aGljaCBicmluZ3MgVGFuZGVtJ3MgMjIteWVhciBmYXVsdC10b2xlcmFudCBjb21wdXRpbmcgZXhwZXJ0aXNlIHRvIFdpbmRvd3MgTlQgc2VydmVyIGNsdXN0ZXJzLiBUaGUgc3R1ZHkgY29tcGFyZXMgTm9uU3RvcCBTUUwvTVgsIE5vblN0b3AgVHV4ZWRvLCBhbmQgTm9uU3RvcCBTZXJ2aWNlcyBhZ2FpbnN0IE1pY3Jvc29mdCdzIFdvbGZwYWNrIGNsdXN0ZXJpbmcsIGNvbmNsdWRpbmcgdGhhdCBXb2xmcGFjayBhbG9uZSBpcyBpbnN1ZmZpY2llbnQgZm9yIG1pc3Npb24tY3JpdGljYWwgYXBwbGljYXRpb25zIGFuZCB0aGF0IFRhbmRlbSdzIGFwcHJvYWNoIGVuYWJsZXMgMTYtbm9kZSBOVCBjbHVzdGVycyB3aXRoIGRyYW1hdGljYWxseSByZWR1Y2VkIGRvd250aW1lLiBBYmVyZGVlbiBwcmVkaWN0cyBUYW5kZW0gd2lsbCBiZWNvbWUgdGhlIGNsdXN0ZXJpbmcgbGVhZGVyIGZvciBidXNpbmVzcy1jcml0aWNhbCBOVCBjb21wdXRpbmcuCgotLS0KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfAp8IEltcG9ydGFuY2UgfCBoaWdoIHwKfCBSZWxldmFuY2UgfCBtZWRpdW0gfAp8IFByZXNjaWVuY2UgfCBoaWdoIHwKCi0tLQoKIyMgS2V5IEJlbmNobWFyazogUmVsYXRpdmUgRG93bnRpbWUgQ29tcGFyaXNvbgoKfCBDb25maWd1cmF0aW9uIHwgUmVsYXRpdmUgRG93bnRpbWUgfCBOb2RlcyB8CnwtLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tfAp8IE5vblN0b3AgSGltYWxheWEgfCAxWCAoYmFzZWxpbmUpIHwgTi9BIHwKfCBOb25TdG9wIFNvZnR3YXJlIG9uIE5UIHwgNlggfCB1cCB0byAxNiB8CnwgTlQgU2VydmVyICsgV29sZnBhY2sgUGhhc2UgMSB8IDIwWCB8IDIgfAp8IFBsYWluIE5UIFNlcnZlciB8IDUwWCB8IDEgfAoKKlNvdXJjZTogVGFuZGVtIENvbXB1dGVycyBtb2RlbCwgTWF5IDE5OTcqCgotLS0KCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBzdHVkaWVzIHwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIHJhdGluZ3MgfAp8IGVudGl0aWVzIHwgZGF0YS9lbnRpdGllcy5jc3YgfCA3IHwgTmFtZWQgb3JnYW5pemF0aW9ucyB3aXRoIGN1cnJlbnQgc3RhdHVzIHwKfCB0ZWNobm9sb2dpZXMgfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCA5IHwgVGVjaG5vbG9naWVzIHdpdGggbGlmZWN5Y2xlIHN0YXR1cyB8Cnwgb2JzZXJ2YXRpb25zIHwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMjAgfCBTdHJ1Y3R1cmVkIGFuYWx5dGljYWwgb2JzZXJ2YXRpb25zIHwKfCBjb2RlcyB8IGRhdGEvY29kZXMuY3N2IHwgMTggfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKLS0tCgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL3N0dWRpZXMuY3N2JykKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpCgojIFNob3cgYmVuY2htYXJrIHJlc3VsdHMKYmVuY2htYXJrcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYmVuY2htYXJrLXJlc3VsdCddCnByaW50KGJlbmNobWFya3NbWydtZXRyaWNfbmFtZScsICdtZXRyaWNfdmFsdWUnXV0udG9fc3RyaW5nKCkpCmBgYAoKLS0tCgojIyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cC4gKDE5OTcsIE1heSAxNCkuICpUYW5kZW0ncyBOb25TdG9wIFNvZnR3YXJlOiBFbnRlcnByaXNlIENsdXN0ZXJpbmcgRm9yIE5ULCBUb28qLiBBYmVyZGVlbiBHcm91cCBBbm5vdW5jZW1lbnQgUHJvZmlsZS4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMjc1Ni9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny90YW5kZW0xL2JvZHkuaHRtLiBQYWNrYWdlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzLCAyMDI2LiBET0k6IFtwZW5kaW5nXQoKLS0tCgojIyBNZXRob2RvbG9neQoKSW5kdXN0cnkgYW5hbHlzaXMsIGNvbXBldGl0aXZlIHByb2ZpbGluZyAoTm9uU3RvcCB2cyBXb2xmcGFjayksIGJlbmNobWFya2luZyAoVFBDLUMgc2NhbGFiaWxpdHk7IHJlbGF0aXZlIGRvd250aW1lIG1vZGVsKSwgYW5kIGV4cGVydCBvcGluaW9uLiBUaGlzIGFubm91bmNlbWVudCBwcm9maWxlIGV2YWx1YXRlcyBhIHNwZWNpZmljIHByb2R1Y3QgYW5ub3VuY2VtZW50IChNYXkgMTQsIDE5OTcpIGFuZCBpbmNsdWRlcyBxdWFudGl0YXRpdmUgcGVyZm9ybWFuY2UgY29tcGFyaXNvbnMgYW5kIGFyY2hpdGVjdHVyYWwgYW5hbHlzaXMgb2YgdGhyZWUgTm9uU3RvcCBTb2Z0d2FyZSBjb21wb25lbnRzLgo=
+# Tandem's NonStop Software: Enterprise Clustering For NT, Too
+
+**Aberdeen Group Research Archive — Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Author | Aberdeen Group |
+| Date | May 14, 1997 |
+| Type | white-paper (announcement profile) |
+| Domain | high-availability-clustering |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source | [Wayback Machine](https://web.archive.org/web/19970604112756/http://www.aberdeen.com:80/secure/profiles/1997/tandem1/body.htm) |
+| Word Count | 2,952 |
+
+---
+
+## Abstract
+
+Aberdeen Group evaluates Tandem's announcement of NonStop Software for Clustered Computing, which brings Tandem's 22-year fault-tolerant computing expertise to Windows NT server clusters. The study compares NonStop SQL/MX, NonStop Tuxedo, and NonStop Services against Microsoft's Wolfpack clustering, concluding that Wolfpack alone is insufficient for mission-critical applications and that Tandem's approach enables 16-node NT clusters with dramatically reduced downtime. Aberdeen predicts Tandem will become the clustering leader for business-critical NT computing.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | high |
+| Relevance | medium |
+| Prescience | high |
+
+---
+
+## Key Benchmark: Relative Downtime Comparison
+
+| Configuration | Relative Downtime | Nodes |
+|---------------|-------------------|-------|
+| NonStop Himalaya | 1X (baseline) | N/A |
+| NonStop Software on NT | 6X | up to 16 |
+| NT Server + Wolfpack Phase 1 | 20X | 2 |
+| Plain NT Server | 50X | 1 |
+
+*Source: Tandem Computers model, May 1997*
+
+---
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| studies | data/studies.csv | 1 | Study-level metadata with ratings |
+| entities | data/entities.csv | 7 | Named organizations with current status |
+| technologies | data/technologies.csv | 9 | Technologies with lifecycle status |
+| observations | data/observations.csv | 20 | Structured analytical observations |
+| codes | data/codes.csv | 18 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+
+# Show benchmark results
+benchmarks = observations[observations['observation_type'] == 'benchmark-result']
+print(benchmarks[['metric_name', 'metric_value']].to_string())
+```
+
+---
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. (1997, May 14). *Tandem's NonStop Software: Enterprise Clustering For NT, Too*. Aberdeen Group Announcement Profile. Archived: https://web.archive.org/web/19970604112756/http://www.aberdeen.com:80/secure/profiles/1997/tandem1/body.htm. Packaged by Archival Ingest Skill v13, 2026. DOI: [pending]
+
+---
+
+## Methodology
+
+Industry analysis, competitive profiling (NonStop vs Wolfpack), benchmarking (TPC-C scalability; relative downtime model), and expert opinion. This announcement profile evaluates a specific product announcement (May 14, 1997) and includes quantitative performance comparisons and architectural analysis of three NonStop Software components.

@@ -3,11 +3,11 @@ aberdeen-group,Aberdeen Group,firm,Market Research / IT Consulting,acquired,Aber
 andersen-consulting,Andersen Consulting,firm,IT-consulting,renamed,Accenture (2001),1989-2001,retail~1-d5de79,Leading systems integrator; retail IS implementation services.
 hewlett-packard,Hewlett-Packard (HP),company,Enterprise IT Hardware/Services,split,HP Inc./HPE (2015),1939-present,retail~1-d5de79,Retail IT hardware and services supplier; supplier abstract included.
 ibm,IBM,company,Enterprise IT Hardware/Services,active,,1911-present,retail~1-d5de79,Major retail IT supplier; supplier abstract included.
-ncr,NCR Corporation,company,computing,active,,1884-present,retail~1-d5de79,POS and retail systems specialist; supplier abstract included.
-sap,SAP,company,Enterprise Software,active,,1972-present,retail~1-d5de79,ERP/retail application vendor; SAP America supplier abstract included.
+ncr-corporation,NCR Corporation,company,computing,active,,1884-present,retail~1-d5de79,POS and retail systems specialist; supplier abstract included.
+sap-ag,SAP,company,Enterprise Software,active,,1972-present,retail~1-d5de79,ERP/retail application vendor; SAP America supplier abstract included.
 microsoft,Microsoft,company,Enterprise Software / OS,active,,1975-present,retail~1-d5de79,Supplier abstract included; Windows NT cited as growing OS choice for retail client-server.
 walmart,Wal-Mart Stores Inc.,company,Retail,active,,1962-present,retail~1-d5de79,Cited as exemplar of international retail expansion (Mexico); one-stop-shopping model.
-computer-sciences-corp,Computer Sciences Corp. (CSC),company,IT Services,active,,1959-present,retail~1-d5de79,Professional services firm; supplier abstract included.
+csc,Computer Sciences Corp. (CSC),company,IT Services,active,,1959-present,retail~1-d5de79,Professional services firm; supplier abstract included.
 jda-software,JDA Software Group Inc.,company,Retail / Supply Chain Software,unknown,unknown,1985-present,retail~1-d5de79,Retail planning and supply chain software; supplier abstract included.
 retek-information-systems,Retek Information Systems Inc.,company,Retail Software,unknown,unknown,1990s-2005,retail~1-d5de79,Retail-specific application software vendor; supplier abstract included. Later acquired by Oracle 2005.
 icl-retail-systems,ICL Retail Systems,company,Retail IT Systems,unknown,unknown,1990s,retail~1-d5de79,POS and retail IT systems provider; supplier abstract included.

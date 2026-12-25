@@ -1,1 +1,155 @@
-IyBCZXR0ZXIgUGVyZm9ybWFuY2UgYW5kIExvd2VyIFByaWNlcyBUaHJvdWdoIFRQQyBCZW5jaG1hcmtzDQoNCioqU3R1ZHkgSUQ6KiogYDE5OTItdHBjLWJlbmNobWFya3MtdnAtNzQ1ZmExYA0KKipBdXRob3I6KiogQWJlcmRlZW4gR3JvdXANCioqRGF0ZToqKiBNYXJjaCAxNSwgMTk5Mg0KKipUeXBlOioqIFZpZXdQb2ludCAoaW5kdXN0cnkgYW5hbHlzaXMpDQoqKkxpY2Vuc2U6KiogQ0MtQlktNC4wDQoNCi0tLQ0KDQojIyBPdmVydmlldw0KDQpUaGlzIHBhY2thZ2UgYXJjaGl2ZXMgYW4gQWJlcmRlZW4gR3JvdXAgVmlld1BvaW50IGZyb20gTWFyY2ggMTk5MiB0aGF0IHByb3ZpZGVzIHRoZSBmaXJzdCBjb21wcmVoZW5zaXZlIGluZGVwZW5kZW50IGFuYWx5c2lzIG9mIFRyYW5zYWN0aW9uIFByb2Nlc3NpbmcgQ291bmNpbCAoVFBDKSBiZW5jaG1hcmtzIGFuZCB0aGVpciBpbXBhY3Qgb24gY29tbWVyY2lhbCBjb21wdXRlciBidXllcnMuIFRoZSBkb2N1bWVudCBhY3R1YWxseSBjb250YWlucyB0aHJlZSBzZWN0aW9uczoNCg0KMS4gKioiQmV0dGVyIFBlcmZvcm1hbmNlIGFuZCBMb3dlciBQcmljZXMgVGhyb3VnaCBUUEMgQmVuY2htYXJrcyIqKiDigJQgVGhlIG1haW4gVmlld1BvaW50IGV4YW1pbmluZyBUUEMtQSwgVFBDLUIsIGFuZCBUUEMtQyBiZW5jaG1hcmtzIGFuZCBpbmR1c3RyeSBwcmljZS1wZXJmb3JtYW5jZSBjb21wZXRpdGlvbg0KMi4gKioiRGlnaXRhbCdzIFZBWDogQWxpdmUgYW5kIEtpY2tpbmcgV2l0aCBUUEMgQmVuY2htYXJrcyIqKiDigJQgQ29tcGFuaW9uIFZpZXdQb2ludCBvbiBEaWdpdGFsIEVxdWlwbWVudCBDb3Jwb3JhdGlvbidzIFZBWCBwcmljZS1wZXJmb3JtYW5jZSByZWFsaWdubWVudCAoYW5ub3VuY2VkIE1hcmNoIDE1LCAxOTkyKQ0KMy4gKioiSGV3bGV0dC1QYWNrYXJkOiBHYWluaW5nIFJlc3BlY3QiKiog4oCUIFNob3J0IHNlY3Rpb24gb24gSFAncyBUUEMgYmVuY2htYXJrIGltcHJvdmVtZW50cw0KDQpUaGUgc3R1ZHkgZG9jdW1lbnRzIGRyYW1hdGljIHByaWNlLXBlcmZvcm1hbmNlIGltcHJvdmVtZW50cyAoNzklIGRyb3AgaW4gSyQvVFBTLUEgc2luY2UgSmFudWFyeSAxOTkwKSwgcHJvZmlsZXMgc2l4IGNoYW5nZXMgaW4gVFBDLUEgcHJpY2UtcGVyZm9ybWFuY2UgbGVhZGVyc2hpcCBpbiB0aGUgZmlyc3QgMi41IG1vbnRocyBvZiAxOTkyIGFsb25lLCBhbmQgbWFrZXMgYSBub3RhYmx5IHByZXNjaWVudCBwcmVkaWN0aW9uIHRoYXQgVFBDLUMgd291bGQgYmVjb21lICJhIHZlcnkgaW1wb3J0YW50IGFuZCBjbG9zZWx5IHdhdGNoZWQgYmVuY2htYXJrIiDigJQgd2hpY2ggcHJvdmVkIGVudGlyZWx5IGNvcnJlY3QuDQoNCi0tLQ0KDQojIyBBc3Nlc3NtZW50IFJhdGluZ3MNCg0KfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfA0KfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfA0KfCAqKkltcG9ydGFuY2UqKiB8IEhpZ2ggfCBGaXJzdCBjb21wcmVoZW5zaXZlIGluZGVwZW5kZW50IGFuYWx5c2lzIG9mIFRQQyBiZW5jaG1hcmtzJyBpbXBhY3Qgb24gYnV5ZXIgdmFsdWU7IHNoYXBlZCBlbnRlcnByaXNlIHByb2N1cmVtZW50IHByYWN0aWNlcyB8DQp8ICoqUmVsZXZhbmNlKiogfCBNZWRpdW0gfCBCZW5jaG1hcmtpbmcgbWV0aG9kb2xvZ3kgcHJpbmNpcGxlcyB0cmFuc2ZlciB0byBtb2Rlcm4gY2xvdWQvZGF0YWJhc2UgYmVuY2htYXJraW5nOyBUUEMtQyBzdGlsbCBhY3RpdmU7IHNwZWNpZmljIGhhcmR3YXJlIGRhdGVkIHwNCnwgKipQcmVzY2llbmNlKiogfCBIaWdoIHwgUHJlZGljdGVkIFRQQy1DIGRvbWluYW5jZSAoY29ycmVjdCksIGNvbnRpbnVlZCBwcmljZS1wZXJmb3JtYW5jZSBpbXByb3ZlbWVudHMgdGhyb3VnaCAxOTkzIChjb3JyZWN0KSwgVW5peC9SREJNUyBjb250ZW5kZXJzIGdhaW5pbmcgKGNvcnJlY3QpIHwNCg0KLS0tDQoNCiMjIFBhY2thZ2UgQ29udGVudHMNCg0KYGBgDQoxOTkyLXRwYy1iZW5jaG1hcmtzLXZwLTc0NWZhMS8NCuKUnOKUgOKUgCBSRUFETUUubWQgICAgICAgICAgICAgICAgICAgICMgVGhpcyBmaWxlDQrilJzilIDilIAgZGF0YXBhY2thZ2UuanNvbiAgICAgICAgICAgICAjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgZGVzY3JpcHRvcg0K4pSc4pSA4pSAIGRhdGEvDQrilIIgICDilJzilIDilIAgc3R1ZGllcy5jc3YgICAgICAgICAgICAgICMgU3R1ZHkgbWV0YWRhdGEgd2l0aCBhc3Nlc3NtZW50IHJhdGluZ3MNCuKUgiAgIOKUnOKUgOKUgCBlbnRpdGllcy5jc3YgICAgICAgICAgICAgIyBPcmdhbml6YXRpb25zIGFuZCBjb21wYW5pZXMgKDExIGVudGl0aWVzKQ0K4pSCICAg4pSc4pSA4pSAIHRlY2hub2xvZ2llcy5jc3YgICAgICAgICAjIFRlY2hub2xvZ2llcyBhbmQgcGxhdGZvcm1zICgxNiB0ZWNobm9sb2dpZXMpDQrilIIgICDilJzilIDilIAgb2JzZXJ2YXRpb25zLmNzdiAgICAgICAgICMgRXh0cmFjdGVkIGRhdGEgcG9pbnRzICg0MCBvYnNlcnZhdGlvbnMpDQrilIIgICDilJTilIDilIAgY29kZXMuY3N2ICAgICAgICAgICAgICAgICMgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zDQrilJzilIDilIAgc2NoZW1hLw0K4pSCICAg4pSU4pSA4pSAIHNjaGVtYV9vcmcuanNvbiAgICAgICAgICAjIFNjaGVtYS5vcmcgSlNPTi1MRCBtZXRhZGF0YQ0K4pSc4pSA4pSAIHNjcmlwdHMvDQrilIIgICDilJTilIDilIAgZGVtb19hbmFseXNpcy5weSAgICAgICAgICMgVmFsaWRhdGlvbiBhbmQgZGVtb25zdHJhdGlvbiBzY3JpcHQNCuKUlOKUgOKUgCBzb3VyY2UvDQogICAg4pSU4pSA4pSAIG9yaWdpbmFsX3RleHQubWQgICAgICAgICAjIEZ1bGwgb3JpZ2luYWwgZG9jdW1lbnQgdGV4dA0KYGBgDQoNCi0tLQ0KDQojIyBEYXRhIEZpbGVzDQoNCiMjIyBzdHVkaWVzLmNzdg0KU2luZ2xlLXJvdyBtZXRhZGF0YSByZWNvcmQgZm9yIHRoZSBzdHVkeSB3aXRoIDE2IGZpZWxkcyBpbmNsdWRpbmcgdGl0bGUsIGF1dGhvciwgZGF0ZSwgbWV0aG9kb2xvZ3ksIGFic3RyYWN0LCBhbmQgYXNzZXNzbWVudCByYXRpbmdzIChpbXBvcnRhbmNlLCByZWxldmFuY2UsIHByZXNjaWVuY2UpIHdpdGggcmF0aW9uYWxlcy4NCg0KIyMjIGVudGl0aWVzLmNzdg0KMTEgZW50aXRpZXMgZXh0cmFjdGVkIGZyb20gdGhlIGRvY3VtZW50Og0KLSBUcmFuc2FjdGlvbiBQcm9jZXNzaW5nIENvdW5jaWwgKFRQQykg4oCUIGFjdGl2ZQ0KLSBBYmVyZGVlbiBHcm91cCDigJQgYWNxdWlyZWQgKFNwaWNld29ya3MgWmlmZiBEYXZpcykNCi0gRGlnaXRhbCBFcXVpcG1lbnQgQ29ycG9yYXRpb24gKERFQykg4oCUIGFjcXVpcmVkIGJ5IENvbXBhcSAxOTk4LCB0aGVuIEhQIDIwMDINCi0gSGV3bGV0dC1QYWNrYXJkIOKAlCBzcGxpdCBpbnRvIEhQIEluYy4gYW5kIEhQRSAyMDE1DQotIElCTSDigJQgYWN0aXZlDQotIFNlcXVlbnQgQ29tcHV0ZXIgU3lzdGVtcyDigJQgYWNxdWlyZWQgYnkgSUJNIDE5OTkNCi0gQnVsbCAoR3JvdXBlIEJ1bGwpIOKAlCBhY3F1aXJlZCBieSBBdG9zIDIwMTQNCi0gRGF0YSBHZW5lcmFsIOKAlCBhY3F1aXJlZCBieSBFTUMgMTk5OQ0KLSBTdW4gTWljcm9zeXN0ZW1zIOKAlCBhY3F1aXJlZCBieSBPcmFjbGUgMjAxMA0KLSBDb21wYXEg4oCUIG1lcmdlZCB3aXRoIEhQIDIwMDINCi0gSW50ZWwg4oCUIGFjdGl2ZQ0KDQojIyMgdGVjaG5vbG9naWVzLmNzdg0KMTYgdGVjaG5vbG9naWVzIGNvdmVyaW5nIGJlbmNobWFya3MgKFRQQy1BLCBUUEMtQiwgVFBDLUMpLCBwbGF0Zm9ybXMgKFZBWCwgTWljcm9WQVgsIEFTLzQwMCwgSFAgMzAwMCwgVW5peCBzZXJ2ZXJzKSwgZGF0YWJhc2VzIChSZGIvVk1TLCBBTExCQVNFKSwgb3BlcmF0aW5nIHN5c3RlbXMgKFZBWCBWTVMsIE1QRS9pWCwgSFAtVVgpLCBhbmQgc3RhbmRhcmRzIChQQ0kgYnVzLCBSREJNUykuIEVhY2ggcmVjb3JkIGluY2x1ZGVzIGxpZmVjeWNsZSBzdGF0dXMgYXQgdGltZSBvZiBzdHVkeSBhbmQgY3VycmVudCAoMjAyNikgbGlmZWN5Y2xlIHN0YXR1cy4NCg0KIyMjIG9ic2VydmF0aW9ucy5jc3YNCjQwIG9ic2VydmF0aW9ucyBjb3ZlcmluZzoNCi0gKipCZW5jaG1hcmsgcmVzdWx0cyoqOiBTcGVjaWZpYyBLJC9UUFMtQSBtZWFzdXJlbWVudHMgZm9yIEhQLCBEaWdpdGFsLCBJQk0sIEJ1bGwsIFN1biwgRGF0YSBHZW5lcmFsDQotICoqTWFya2V0IGRhdGEqKjogUHJpY2UtcGVyZm9ybWFuY2UgdHJlbmRzLCBpbXByb3ZlbWVudCByYXRlcywgY29tcGV0aXRpdmUgZHluYW1pY3MNCi0gKipUZWNobm9sb2d5IGFzc2Vzc21lbnRzKio6IEV2YWx1YXRpb25zIG9mIHBsYXRmb3JtIGNhcGFiaWxpdGllcyBhbmQgc3RyYXRlZ2ljIHBvc2l0aW9uaW5nDQotICoqVmlhYmlsaXR5IHByZWRpY3Rpb25zKio6IEFiZXJkZWVuIGZvcmVjYXN0cyBmb3IgVFBDLUMgYWRvcHRpb24gYW5kIHByaWNlLXBlcmZvcm1hbmNlIHRyYWplY3Rvcmllcw0KLSAqKlN0cmF0ZWd5IGNsYXNzaWZpY2F0aW9ucyoqOiBWZW5kb3Igc3RyYXRlZ2ljIG1vdmVzIChEaWdpdGFsIFZBWCBmaXJlIHNhbGUgYW5hbHlzaXMpDQotICoqRnJhbWV3b3JrIGZhY3RvcnMqKjogVFBDIG1ldGhvZG9sb2d5IGNvbnN0cmFpbnRzIGFuZCBiZW5jaG1hcmsgc3RydWN0dXJlDQotICoqRXhwZXJ0IG9waW5pb25zKio6IEFuYWx5c3QgY29uY2x1c2lvbnMgYW5kIHJlY29tbWVuZGF0aW9ucw0KDQojIyMgY29kZXMuY3N2DQpDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgZm9yOg0KLSA4IG9ic2VydmF0aW9uX3R5cGUgdmFsdWVzIChjYW5vbmljYWwgc2V0KQ0KLSAzIGNvbmZpZGVuY2UgbGV2ZWxzIChoaWdoLCBtZWRpdW0sIGxvdykNCi0gNCBtZXRob2RvbG9neSBjb2Rlcw0KDQotLS0NCg0KIyMgS2V5IEZpbmRpbmdzIGZyb20gdGhlIFN0dWR5DQoNCiMjIyBQcmljZS1QZXJmb3JtYW5jZSBUcmVuZHMgKFRQQy1BKQ0KLSBIUCA5NjAgZXN0YWJsaXNoZWQgZmlyc3QgVFBDLUEgcmVzdWx0IGF0ICoqJDM2LjVLL1RQUy1BKiogaW4gSmFudWFyeSAxOTkwDQotIEJlc3QgcmVzdWx0IGltcHJvdmVkIHRvICoqJDcuN0svVFBTLUEqKiBieSBRMSAxOTkyIOKAlCBhICoqNzklIGRyb3AqKiBpbiAyLjI1IHllYXJzDQotIFByaWNlLXBlcmZvcm1hbmNlIGltcHJvdmVkICoqNXggb3ZlciB0d28geWVhcnMqKiBhbmQgKiozNSUgaW4gUTEgMTk5MiBhbG9uZSoqDQotIFNpeCBjaGFuZ2VzIGluIFRQQy1BIGxlYWRlcnNoaXAgaW4gZmlyc3QgMi41IG1vbnRocyBvZiAxOTkyIChCdWxsLCBTdW4sIERhdGEgR2VuZXJhbCBhbW9uZyBuZXcgbGVhZGVycykNCi0gQWJlcmRlZW4gcHJlZGljdGVkIHJhdGUgb2YgaW1wcm92ZW1lbnQgd291bGQgc2xvdyBuZWFyICoqJDYuNUsvVFBTLUEqKiBhcm91bmQgMTk5NA0KDQojIyMgRGlnaXRhbCBFcXVpcG1lbnQgQ29ycG9yYXRpb24gKFZBWCkg4oCUIE1hcmNoIDE1LCAxOTkyIFJlYWxpZ25tZW50DQotIFZBWCA2MDAwLTY0MDogKio+MjAwIFRQUy1BKiogKHZzIDI3IFRQUyBvbiBWQVggODgzMCBpbiAxOTg4IOKAlCA3eCBpbXByb3ZlbWVudCkNCi0gTWljcm9WQVggMzEwMC04MDogKiokNy42OUsvVFBTLUEqKiDigJQgYmVzdCBpbmR1c3RyeSBwcmljZS1wZXJmb3JtYW5jZQ0KLSBGbGF0IHByaWNlLXBlcmZvcm1hbmNlIGN1cnZlOiBlbnRpcmUgVkFYIHByb2R1Y3QgbGluZSB3aXRoaW4gMjAlIG9mIGVhY2ggb3RoZXINCi0gQ29udHJhc3Q6IElCTSBBUy80MDAgd2FzIDc3JSBtb3JlIGV4cGVuc2l2ZSBhdCBoaWdoLWVuZCB2cyBlbnRyeS1sZXZlbA0KDQojIyMgSGV3bGV0dC1QYWNrYXJkIEltcHJvdmVtZW50cyAoc2luY2UgSmFudWFyeSAxOTkwKQ0KLSBIUCAzMDAwIG1pZHJhbmdlOiAqKjYxJSBwcmljZS1wZXJmb3JtYW5jZSBpbXByb3ZlbWVudCoqDQotIEhQIDMwMDAgbWlkcmFuZ2U6ICoqMTcxJSB0aHJvdWdocHV0IGltcHJvdmVtZW50KioNCi0gSFAgZXF1YWxpemVkIHByaWNlLXBlcmZvcm1hbmNlIGJldHdlZW4gTVBFL2lYIGFuZCBIUC1VWCAobm8gT1MtY2hvaWNlIHBlbmFsdHkpDQotIEFMTEJBU0UgUkRCTVMgaW1wcm92ZWQgZnJvbSBhbHNvLXJhbiB0byBzZXJpb3VzIGNvbnRlbmRlcg0KDQotLS0NCg0KIyMgUHJlc2NpZW50IFByZWRpY3Rpb25zDQoNCnwgUHJlZGljdGlvbiB8IE91dGNvbWUgfA0KfC0tLS0tLS0tLS0tfC0tLS0tLS0tLXwNCnwgVFBDLUMgd2lsbCBiZWNvbWUgInZlcnkgaW1wb3J0YW50IGFuZCBjbG9zZWx5IHdhdGNoZWQiIHwgQ29ycmVjdCDigJQgVFBDLUMgYmVjYW1lIHRoZSBkb21pbmFudCBPTFRQIGJlbmNobWFyayBmb3IgMzArIHllYXJzIHwNCnwgQnV5ZXJzIHdpbGwgc2VlIGNvbnRpbnVpbmcgcHJpY2UtcGVyZm9ybWFuY2UgaW1wcm92ZW1lbnRzIHRocm91Z2ggMTk5MyB8IENvcnJlY3Qg4oCUIGNvbXBldGl0aW9uIGludGVuc2lmaWVkIGZ1cnRoZXIgfA0KfCBVbml4L1JEQk1TIGNvbnRlbmRlcnMgd2lsbCBjb21wZXRlIG1vcmUgb2Z0ZW4gd2l0aCBUUEMtQSB8IENvcnJlY3Qg4oCUIFVuaXgvTGludXggdWx0aW1hdGVseSBkaXNwbGFjZWQgcHJvcHJpZXRhcnkgcGxhdGZvcm1zIHwNCnwgUHJpY2UtcGVyZm9ybWFuY2Ugd291bGQgc2xvdyBuZWFyICQ2LjVLL1RQUy1BIGFyb3VuZCAxOTk0IHwgQnJvYWRseSBjb3JyZWN0IOKAlCB0ZXJtaW5hbCBjb3N0IGZsb29yIHByb3ZlZCByZWFsIGNvbnN0cmFpbnQgfA0KDQotLS0NCg0KIyMgVXNhZ2UgTm90ZXMNCg0KVG8gdXNlIHRoaXMgZGF0YSBwYWNrYWdlIHByb2dyYW1tYXRpY2FsbHksIHJ1biB0aGUgZGVtbyBhbmFseXNpcyBzY3JpcHQ6DQoNCmBgYGJhc2gNCnB5dGhvbjMgc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5DQpgYGANCg0KVGhlIHNjcmlwdCB2YWxpZGF0ZXMgYWxsIENTViBmaWxlcywgY2hlY2tzIHJvdyBjb3VudHMsIGFuZCBwcmludHMgc3VtbWFyeSBzdGF0aXN0aWNzLg0KDQpGb3IgRnJpY3Rpb25sZXNzIERhdGEgdG9vbHM6DQpgYGBiYXNoDQpwaXAgaW5zdGFsbCBmcmljdGlvbmxlc3MNCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uDQpgYGANCg0KLS0tDQoNCiMjIFNvdXJjZSBEb2N1bWVudCBOb3Rlcw0KDQpUaGUgc291cmNlIGZpbGUgKGAxOTkyIFRQQyBCZW5jaG1hcmtzIFZQLnR4dGApIGNvbnRhaW5zIHRoZSBvcmlnaW5hbCBkb2N1bWVudCB0ZXh0IChsaW5lcyAxLTEwNSkgZm9sbG93ZWQgYnkgYSAiTWV0YWRhdGEgMjAyNCIgc2VjdGlvbiAobGluZXMgMTA2IG9ud2FyZCkgdGhhdCBpcyBhIHBvc3QtaG9jIGFuYWx5c2lzIGFwcGVuZGVkIGJ5IGEgbGF0ZXIgcHJvY2Vzc29yIOKAlCBOT1QgcGFydCBvZiB0aGUgb3JpZ2luYWwgQWJlcmRlZW4gR3JvdXAgZG9jdW1lbnQuIFRoZSBgc291cmNlL29yaWdpbmFsX3RleHQubWRgIGZpbGUgcHJlc2VydmVzIG9ubHkgdGhlIG9yaWdpbmFsIDE5OTIgdGV4dCBpbiBpdHMgIk9yaWdpbmFsIERvY3VtZW50IFRleHQiIHNlY3Rpb24gYW5kIG5vdGVzIHRoZSBhcHBlbmRlZCBtYXRlcmlhbCBzZXBhcmF0ZWx5Lg0KDQotLS0NCg0KIyMgQ2l0YXRpb24NCg0KQWJlcmRlZW4gR3JvdXAuICgxOTkyLCBNYXJjaCAxNSkuICpCZXR0ZXIgUGVyZm9ybWFuY2UgYW5kIExvd2VyIFByaWNlcyBUaHJvdWdoIFRQQyBCZW5jaG1hcmtzKiBbVmlld1BvaW50XS4gQWJlcmRlZW4gR3JvdXAuIEFyY2hpdmVkIGFzIHN0dWR5IGAxOTkyLXRwYy1iZW5jaG1hcmtzLXZwLTc0NWZhMWAsIGxpY2Vuc2VkIENDLUJZLTQuMC4NCg==
+# Better Performance and Lower Prices Through TPC Benchmarks
+
+**Study ID:** `1992-tpc-benchmarks-vp-745fa1`
+**Author:** Aberdeen Group
+**Date:** March 15, 1992
+**Type:** ViewPoint (industry analysis)
+**License:** CC-BY-4.0
+
+---
+
+## Overview
+
+This package archives an Aberdeen Group ViewPoint from March 1992 that provides the first comprehensive independent analysis of Transaction Processing Council (TPC) benchmarks and their impact on commercial computer buyers. The document actually contains three sections:
+
+1. **"Better Performance and Lower Prices Through TPC Benchmarks"** — The main ViewPoint examining TPC-A, TPC-B, and TPC-C benchmarks and industry price-performance competition
+2. **"Digital's VAX: Alive and Kicking With TPC Benchmarks"** — Companion ViewPoint on Digital Equipment Corporation's VAX price-performance realignment (announced March 15, 1992)
+3. **"Hewlett-Packard: Gaining Respect"** — Short section on HP's TPC benchmark improvements
+
+The study documents dramatic price-performance improvements (79% drop in K$/TPS-A since January 1990), profiles six changes in TPC-A price-performance leadership in the first 2.5 months of 1992 alone, and makes a notably prescient prediction that TPC-C would become "a very important and closely watched benchmark" — which proved entirely correct.
+
+---
+
+## Assessment Ratings
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | High | First comprehensive independent analysis of TPC benchmarks' impact on buyer value; shaped enterprise procurement practices |
+| **Relevance** | Medium | Benchmarking methodology principles transfer to modern cloud/database benchmarking; TPC-C still active; specific hardware dated |
+| **Prescience** | High | Predicted TPC-C dominance (correct), continued price-performance improvements through 1993 (correct), Unix/RDBMS contenders gaining (correct) |
+
+---
+
+## Package Contents
+
+```
+1992-tpc-benchmarks-vp-745fa1/
+├── README.md                    # This file
+├── datapackage.json             # Frictionless Data Package descriptor
+├── data/
+│   ├── studies.csv              # Study metadata with assessment ratings
+│   ├── entities.csv             # Organizations and companies (11 entities)
+│   ├── technologies.csv         # Technologies and platforms (16 technologies)
+│   ├── observations.csv         # Extracted data points (40 observations)
+│   └── codes.csv                # Controlled vocabulary definitions
+├── schema/
+│   └── schema_org.json          # Schema.org JSON-LD metadata
+├── scripts/
+│   └── demo_analysis.py         # Validation and demonstration script
+└── source/
+    └── original_text.md         # Full original document text
+```
+
+---
+
+## Data Files
+
+### studies.csv
+Single-row metadata record for the study with 16 fields including title, author, date, methodology, abstract, and assessment ratings (importance, relevance, prescience) with rationales.
+
+### entities.csv
+11 entities extracted from the document:
+- Transaction Processing Council (TPC) — active
+- Aberdeen Group — acquired (Spiceworks Ziff Davis)
+- Digital Equipment Corporation (DEC) — acquired by Compaq 1998, then HP 2002
+- Hewlett-Packard — split into HP Inc. and HPE 2015
+- IBM — active
+- Sequent Computer Systems — acquired by IBM 1999
+- Bull (Groupe Bull) — acquired by Atos 2014
+- Data General — acquired by EMC 1999
+- Sun Microsystems — acquired by Oracle 2010
+- Compaq — merged with HP 2002
+- Intel — active
+
+### technologies.csv
+16 technologies covering benchmarks (TPC-A, TPC-B, TPC-C), platforms (VAX, MicroVAX, AS/400, HP 3000, Unix servers), databases (Rdb/VMS, ALLBASE), operating systems (VAX VMS, MPE/iX, HP-UX), and standards (PCI bus, RDBMS). Each record includes lifecycle status at time of study and current (2026) lifecycle status.
+
+### observations.csv
+40 observations covering:
+- **Benchmark results**: Specific K$/TPS-A measurements for HP, Digital, IBM, Bull, Sun, Data General
+- **Market data**: Price-performance trends, improvement rates, competitive dynamics
+- **Technology assessments**: Evaluations of platform capabilities and strategic positioning
+- **Viability predictions**: Aberdeen forecasts for TPC-C adoption and price-performance trajectories
+- **Strategy classifications**: Vendor strategic moves (Digital VAX fire sale analysis)
+- **Framework factors**: TPC methodology constraints and benchmark structure
+- **Expert opinions**: Analyst conclusions and recommendations
+
+### codes.csv
+Controlled vocabulary definitions for:
+- 8 observation_type values (canonical set)
+- 3 confidence levels (high, medium, low)
+- 4 methodology codes
+
+---
+
+## Key Findings from the Study
+
+### Price-Performance Trends (TPC-A)
+- HP 960 established first TPC-A result at **$36.5K/TPS-A** in January 1990
+- Best result improved to **$7.7K/TPS-A** by Q1 1992 — a **79% drop** in 2.25 years
+- Price-performance improved **5x over two years** and **35% in Q1 1992 alone**
+- Six changes in TPC-A leadership in first 2.5 months of 1992 (Bull, Sun, Data General among new leaders)
+- Aberdeen predicted rate of improvement would slow near **$6.5K/TPS-A** around 1994
+
+### Digital Equipment Corporation (VAX) — March 15, 1992 Realignment
+- VAX 6000-640: **>200 TPS-A** (vs 27 TPS on VAX 8830 in 1988 — 7x improvement)
+- MicroVAX 3100-80: **$7.69K/TPS-A** — best industry price-performance
+- Flat price-performance curve: entire VAX product line within 20% of each other
+- Contrast: IBM AS/400 was 77% more expensive at high-end vs entry-level
+
+### Hewlett-Packard Improvements (since January 1990)
+- HP 3000 midrange: **61% price-performance improvement**
+- HP 3000 midrange: **171% throughput improvement**
+- HP equalized price-performance between MPE/iX and HP-UX (no OS-choice penalty)
+- ALLBASE RDBMS improved from also-ran to serious contender
+
+---
+
+## Prescient Predictions
+
+| Prediction | Outcome |
+|-----------|---------|
+| TPC-C will become "very important and closely watched" | Correct — TPC-C became the dominant OLTP benchmark for 30+ years |
+| Buyers will see continuing price-performance improvements through 1993 | Correct — competition intensified further |
+| Unix/RDBMS contenders will compete more often with TPC-A | Correct — Unix/Linux ultimately displaced proprietary platforms |
+| Price-performance would slow near $6.5K/TPS-A around 1994 | Broadly correct — terminal cost floor proved real constraint |
+
+---
+
+## Usage Notes
+
+To use this data package programmatically, run the demo analysis script:
+
+```bash
+python3 scripts/demo_analysis.py
+```
+
+The script validates all CSV files, checks row counts, and prints summary statistics.
+
+For Frictionless Data tools:
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+---
+
+## Source Document Notes
+
+The source file (`1992 TPC Benchmarks VP.txt`) contains the original document text (lines 1-105) followed by a "Metadata 2024" section (lines 106 onward) that is a post-hoc analysis appended by a later processor — NOT part of the original Aberdeen Group document. The `source/original_text.md` file preserves only the original 1992 text in its "Original Document Text" section and notes the appended material separately.
+
+---
+
+## Citation
+
+Aberdeen Group. (1992, March 15). *Better Performance and Lower Prices Through TPC Benchmarks* [ViewPoint]. Aberdeen Group. Archived as study `1992-tpc-benchmarks-vp-745fa1`, licensed CC-BY-4.0.

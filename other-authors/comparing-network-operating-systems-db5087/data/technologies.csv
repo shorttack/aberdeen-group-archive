@@ -1,0 +1,4 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-NOV-006","NetWare","Network Operating System","Novell","1983-2010","mature","legacy","Dominant enterprise NOS through mid-1990s. Lost market share to Windows NT and Windows 2000. Formally discontinued 2009.
+---
+[merged from TECH-I2O-006] Primary OS where I2O achieved some adoption; NetWare 5 included I2O support","comparing-network-operating-systems-db5087"

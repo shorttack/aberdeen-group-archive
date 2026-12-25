@@ -1,1 +1,85 @@
-IyBTZXF1ZW50J3MgTlVNQS1RIDIwMDAgU29sdXRpb25zOiBSQVMgUGx1cyBUZWNobm9sb2d5IEludmVzdG1lbnQgUHJvdGVjdGlvbgoKKipBcmNoaXZhbCBEYXRhc2V0IOKAlCBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCBTdHVkeSAoQXByaWwgMzAsIDE5OTcpKioKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgKipTdHVkeSBJRCoqIHwgc2VxdWVudC1zLW51bWEtcS0yMDAwLXNvbHV0aW9ucy03N2E3N2MgfAp8ICoqQXV0aG9yKiogfCBBYmVyZGVlbiBHcm91cCB8CnwgKipEYXRlKiogfCBBcHJpbCAzMCwgMTk5NyAoVm9sLiAxMCAvIE5vLiA1KSB8CnwgKipUeXBlKiogfCBQcm9kdWN0IFZpZXdwb2ludCAvIE1hcmtldCBTdHVkeSB8CnwgKipEb21haW4qKiB8IEVudGVycHJpc2UgU2VydmVyIEFyY2hpdGVjdHVyZXMgfAp8ICoqTGljZW5zZSoqIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCAqKlNvdXJjZSoqIHwgW1dheWJhY2sgTWFjaGluZV0oaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcwNjA0MTEyMjE3L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS92aWV3cG50cy8xOTk3L3YxMG41L2JvZHkuaHRtKSB8CnwgKipXb3JkIENvdW50KiogfCB+Miw5NjggfAoKLS0tCgojIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgZXZhbHVhdGVzIFNlcXVlbnQgQ29tcHV0ZXIgU3lzdGVtcycgTlVNQS1RIDIwMDAgc2VydmVyIGFyY2hpdGVjdHVyZSDigJQgYSBmdXNpb24gb2YgU01QL01QUCB0ZWNobm9sb2dpZXMgdXNpbmcgSW50ZWwgUGVudGl1bSBQcm8gcXVhZHMgY29ubmVjdGVkIGJ5IHRoZSAxIEdCL3NlYyBJUS1MaW5rIGludGVyY29ubmVjdCwgc2NhbGFibGUgdG8gMjUyIHByb2Nlc3NvcnMuIFJlcG9ydHMgb3JkZXItb2YtbWFnbml0dWRlIHBlcmZvcm1hbmNlIGltcHJvdmVtZW50cyBvdmVyIHByaW9yIFN5bW1ldHJ5IHN5c3RlbXMgYW5kIHVwIHRvIDEwLDAwMCBjb25jdXJyZW50IHVzZXIgc2Vzc2lvbnMuIFByZWRpY3RzIGFsbCBoYXJkd2FyZSBzdXBwbGllcnMgd2lsbCBhZG9wdCBmdXNpb24vTlVNQSB0ZWNobm9sb2d5IHdpdGhpbiAyLTUgeWVhcnMuIFNlcXVlbnQgd2FzIGFjcXVpcmVkIGJ5IElCTSBpbiAxOTk5IGZvciAkODEwTS4KCi0tLQoKIyMgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18CnwgSW1wb3J0YW5jZSB8IGhpZ2ggfAp8IFJlbGV2YW5jZSB8IGxvdyB8CnwgUHJlc2NpZW5jZSB8IG1lZGl1bSB8CgotLS0KCiMjIEtleSBQZXJmb3JtYW5jZSBEYXRhCgp8IE1ldHJpYyB8IFZhbHVlIHwKfC0tLS0tLS0tfC0tLS0tLS18CnwgTWF4IHByb2Nlc3NvcnMgKE5VTUEtUSAyMDAwKSB8IDI1MiAoNjMgcXVhZHMpIHwKfCBQZXJmb3JtYW5jZSB2cyBTeW1tZXRyeSB8IH4xMHggaW1wcm92ZW1lbnQgfAp8IEludGVybmV0IHNlc3Npb24gY2FwYWNpdHkgfCAxMCwwMDAgc2Vzc2lvbnMgQCAzNSUgQ1BVIHwKfCBCYWNrdXAgdGhyb3VnaHB1dCB8IDUwMCBHQi9ob3VyIHwKfCBNYXggUkFNIHwgNjQgR0IgfAp8IE1heCBzdG9yYWdlIHwgMTAwIHRlcmFieXRlcyB8CgotLS0KCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFN0dWRpZXMgfCBkYXRhL3N0dWRpZXMuY3N2IHwgMSB8CnwgRW50aXRpZXMgfCBkYXRhL2VudGl0aWVzLmNzdiB8IDEzIHwKfCBUZWNobm9sb2dpZXMgfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCAxMiB8CnwgT2JzZXJ2YXRpb25zIHwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMjMgfAp8IENvZGVzIHwgZGF0YS9jb2Rlcy5jc3YgfCAxOCB8CgotLS0KCiMjIFF1aWNrIExvYWQgKFB5dGhvbikKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCgpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdignZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykKcHJlZGljdGlvbnMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10uaXNpbihbJ3ZpYWJpbGl0eS1wcmVkaWN0aW9uJywgJ2FjdHVhbC1vdXRjb21lJ10pXQpwcmludChwcmVkaWN0aW9uc1tbJ29ic19pZCcsICdtZXRyaWNfbmFtZScsICdtZXRyaWNfdmFsdWUnLCAnY29uZmlkZW5jZSddXSkKYGBgCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cC4gKlNlcXVlbnQncyBOVU1BLVEgMjAwMCBTb2x1dGlvbnM6IFJlbGlhYmlsaXR5LCBBdmFpbGFiaWxpdHksIFNjYWxhYmlsaXR5IFBsdXMgVGVjaG5vbG9neSBJbnZlc3RtZW50IFByb3RlY3Rpb24qLiBBYmVyZGVlbiBHcm91cCBWb2wuIDEwL05vLiA1LCBBcHJpbCAzMCwgMTk5Ny4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMjIxNy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvdmlld3BudHMvMTk5Ny92MTBuNS9ib2R5Lmh0bS4gQXJjaGl2YWwgZGF0YXNldCBET0k6IFtQRU5ESU5HIOKAlCBhc3NpZ24gdmlhIFplbm9kb10uCg==
+# Sequent's NUMA-Q 2000 Solutions: RAS Plus Technology Investment Protection
+
+**Archival Dataset — Aberdeen Group Research Study (April 30, 1997)**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | sequent-s-numa-q-2000-solutions-77a77c |
+| **Author** | Aberdeen Group |
+| **Date** | April 30, 1997 (Vol. 10 / No. 5) |
+| **Type** | Product Viewpoint / Market Study |
+| **Domain** | Enterprise Server Architectures |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Source** | [Wayback Machine](https://web.archive.org/web/19970604112217/http://www.aberdeen.com:80/secure/viewpnts/1997/v10n5/body.htm) |
+| **Word Count** | ~2,968 |
+
+---
+
+## Abstract
+
+Aberdeen Group evaluates Sequent Computer Systems' NUMA-Q 2000 server architecture — a fusion of SMP/MPP technologies using Intel Pentium Pro quads connected by the 1 GB/sec IQ-Link interconnect, scalable to 252 processors. Reports order-of-magnitude performance improvements over prior Symmetry systems and up to 10,000 concurrent user sessions. Predicts all hardware suppliers will adopt fusion/NUMA technology within 2-5 years. Sequent was acquired by IBM in 1999 for $810M.
+
+---
+
+## Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | high |
+| Relevance | low |
+| Prescience | medium |
+
+---
+
+## Key Performance Data
+
+| Metric | Value |
+|--------|-------|
+| Max processors (NUMA-Q 2000) | 252 (63 quads) |
+| Performance vs Symmetry | ~10x improvement |
+| Internet session capacity | 10,000 sessions @ 35% CPU |
+| Backup throughput | 500 GB/hour |
+| Max RAM | 64 GB |
+| Max storage | 100 terabytes |
+
+---
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 13 |
+| Technologies | data/technologies.csv | 12 |
+| Observations | data/observations.csv | 23 |
+| Codes | data/codes.csv | 18 |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+observations = pd.read_csv('data/observations.csv')
+predictions = observations[observations['observation_type'].isin(['viability-prediction', 'actual-outcome'])]
+print(predictions[['obs_id', 'metric_name', 'metric_value', 'confidence']])
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. *Sequent's NUMA-Q 2000 Solutions: Reliability, Availability, Scalability Plus Technology Investment Protection*. Aberdeen Group Vol. 10/No. 5, April 30, 1997. Archived: https://web.archive.org/web/19970604112217/http://www.aberdeen.com:80/secure/viewpnts/1997/v10n5/body.htm. Archival dataset DOI: [PENDING — assign via Zenodo].

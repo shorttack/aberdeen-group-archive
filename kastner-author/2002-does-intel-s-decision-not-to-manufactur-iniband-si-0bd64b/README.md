@@ -1,1 +1,79 @@
-IyBEb2VzIEludGVsJ3MgRGVjaXNpb24gTm90IFRvIE1hbnVmYWN0dXJlIEluZmluaUJhbmQgU2lsaWNvbiBEYW1hZ2UgdGhlIEluaXRpYXRpdmU/CgpBYmVyZGVlbiBHcm91cCBJblNpZ2h0IHwgQXVndXN0IDIwMDIgfCBBdXRob3JzOiBSdXNzIENyYWlnLCBQZXRlciBTLiBLYXN0bmVyCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDIwMDItZG9lcy1pbnRlbC1zLWRlY2lzaW9uLW5vdC10by1tYW51ZmFjdHVyLWluaWJhbmQtc2ktMGJkNjRiIHwKfCAqKkF1dGhvcnMqKiB8IFJ1c3MgQ3JhaWcsIFBldGVyIFMuIEthc3RuZXIgfAp8ICoqRGF0ZSoqIHwgQXVndXN0IDIwMDIgfAp8ICoqVHlwZSoqIHwgSW5TaWdodCB8CnwgKipEb21haW4qKiB8IERhdGEgQ2VudGVyIE5ldHdvcmtpbmcgLyBJbnRlcmNvbm5lY3RzIHwKfCAqKk1ldGhvZG9sb2d5KiogfCBJbmR1c3RyeSBBbmFseXNpcywgQ29tcGV0aXRpdmUgUHJvZmlsaW5nLCBFeHBlcnQgT3BpbmlvbiB8CnwgKipMaWNlbnNlKiogfCBDQy1CWS00LjAgfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8CgotLS0KCiMjIEFic3RyYWN0CgpJbmZpbmlCYW5kIGZhY2VkIGEgbWFqb3IgY2hhbGxlbmdlIHdoZW4gc3Ryb25nIGJhY2tlciBJbnRlbCBjYW5jZWxlZCBwbGFucyB0byBzdXBwbHkgc2lsaWNvbiBmb3IgSW5maW5pQmFuZCBpbnRlcmZhY2UgYWRhcHRlcnMgaW4gMjAwMi4gQWJlcmRlZW4gYXJndWVkIGNvbnRyYXJpbHkgdGhhdCBJbnRlbCdzIHdpdGhkcmF3YWwgd2FzIHJhdGlvbmFsIGZvciBJbnRlbCBhbmQgYmVuZWZpY2lhbCBmb3IgdGhlIEluZmluaUJhbmQgZWNvc3lzdGVtLCBlbmFibGluZyBzcGVjaWFsaXplZCBzaWxpY29uIHZlbmRvcnMgdG8gZmlsbCB0aGUgZ2FwLiBUaGlzIHByZWRpY3Rpb24gcHJvdmVkIGhpZ2hseSBhY2N1cmF0ZTogTWVsbGFub3ggVGVjaG5vbG9naWVzIGRvbWluYXRlZCB0aGUgSUIgbWFya2V0IGFuZCB3YXMgYWNxdWlyZWQgYnkgTlZJRElBIGZvciAkNyBiaWxsaW9uIGluIDIwMjAuCgotLS0KCiMjIERhdGEgVGFibGVzIFN1bW1hcnkKCnwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18CnwgYGRhdGEvc3R1ZGllcy5jc3ZgIHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggaGlnaCBwcmVzY2llbmNlIHJhdGluZyB8CnwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IDUgfCBJbnRlbCwgSUJUQSwgTWVsbGFub3gsIEFiZXJkZWVuIEdyb3VwLCBOVklESUEgfAp8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgMyB8IEluZmluaUJhbmQsIFBDSWUsIEluZmluaUJhbmQgSENBIHwKfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDEzIHwgU3RydWN0dXJlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDE5IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCgpzdHVkaWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL3N0dWRpZXMuY3N2JykpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykpCgojIFNob3cgcHJlZGljdGlvbiB2cyBvdXRjb21lcwpwcmVkcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAndmlhYmlsaXR5LXByZWRpY3Rpb24nXQpvdXRjb21lcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYWN0dWFsLW91dGNvbWUnXQpwcmludChmIlByZWRpY3Rpb25zOiB7bGVuKHByZWRzKX0sIE91dGNvbWVzOiB7bGVuKG91dGNvbWVzKX0iKQpwcmludChmIlByZXNjaWVuY2U6IHtzdHVkaWVzWydwcmVzY2llbmNlJ10uaWxvY1swXX0iKQpgYGAKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIENpdGF0aW9uCgo+IENyYWlnLCBSLiAmIEthc3RuZXIsIFAuUy4gKDIwMDIpLiAqRG9lcyBJbnRlbCdzIERlY2lzaW9uIE5vdCBUbyBNYW51ZmFjdHVyZSBJbmZpbmlCYW5kIFNpbGljb24gRGFtYWdlIHRoZSBJbml0aWF0aXZlPyogQWJlcmRlZW4gR3JvdXAgSW5TaWdodCwgQXVndXN0IDIwMDIuCj4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTAxNjAzMzIxNy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wOC8wODAyMDAwOC5odG0KPiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCj4gTGljZW5zZTogQ0MtQlktNC4wIOKAlCBodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLwoKLS0tCgojIyBNZXRob2RvbG9neSBTdW1tYXJ5CgpBYmVyZGVlbiB0b29rIGEgY29udHJhcmlhbiBwb3NpdGlvbiBhZ2FpbnN0IGluZHVzdHJ5IGNvbnNlbnN1cywgYXJndWluZyB0aGF0IEludGVsJ3MgZXhpdCBmcm9tIEluZmluaUJhbmQgc2lsaWNvbiBtYW51ZmFjdHVyaW5nIHdvdWxkIHVsdGltYXRlbHkgYmVuZWZpdCB0aGUgZWNvc3lzdGVtIGJ5IG9wZW5pbmcgdGhlIG1hcmtldCB0byBzcGVjaWFsaXplZCB2ZW5kb3JzLiBUaGlzIGFuYWx5dGljYWwgYXBwcm9hY2gg4oCUIGV2YWx1YXRpbmcgdmVuZG9yIGV4aXRzIGFzIGVjb3N5c3RlbSBvcHBvcnR1bml0aWVzIHJhdGhlciB0aGFuIHNldGJhY2tzIOKAlCBwcm92ZWQgcHJlc2NpZW50IGFuZCByZW1haW5zIGEgdmFsdWFibGUgZnJhbWV3b3JrIGZvciBhbmFseXppbmcgbW9kZXJuIHNlbWljb25kdWN0b3IgYW5kIEFJIGFjY2VsZXJhdG9yIG1hcmtldCBkeW5hbWljcy4K
+# Does Intel's Decision Not To Manufacture InfiniBand Silicon Damage the Initiative?
+
+Aberdeen Group InSight | August 2002 | Authors: Russ Craig, Peter S. Kastner
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 2002-does-intel-s-decision-not-to-manufactur-iniband-si-0bd64b |
+| **Authors** | Russ Craig, Peter S. Kastner |
+| **Date** | August 2002 |
+| **Type** | InSight |
+| **Domain** | Data Center Networking / Interconnects |
+| **Methodology** | Industry Analysis, Competitive Profiling, Expert Opinion |
+| **License** | CC-BY-4.0 |
+| **Prescience** | high |
+
+---
+
+## Abstract
+
+InfiniBand faced a major challenge when strong backer Intel canceled plans to supply silicon for InfiniBand interface adapters in 2002. Aberdeen argued contrarily that Intel's withdrawal was rational for Intel and beneficial for the InfiniBand ecosystem, enabling specialized silicon vendors to fill the gap. This prediction proved highly accurate: Mellanox Technologies dominated the IB market and was acquired by NVIDIA for $7 billion in 2020.
+
+---
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with high prescience rating |
+| `data/entities.csv` | 5 | Intel, IBTA, Mellanox, Aberdeen Group, NVIDIA |
+| `data/technologies.csv` | 3 | InfiniBand, PCIe, InfiniBand HCA |
+| `data/observations.csv` | 13 | Structured analytical observations |
+| `data/codes.csv` | 19 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+# Show prediction vs outcomes
+preds = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(preds)}, Outcomes: {len(outcomes)}")
+print(f"Prescience: {studies['prescience'].iloc[0]}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Craig, R. & Kastner, P.S. (2002). *Does Intel's Decision Not To Manufacture InfiniBand Silicon Damage the Initiative?* Aberdeen Group InSight, August 2002.
+> Archived: https://web.archive.org/web/20021016033217/http://www.aberdeen.com:80/ab_abstracts/2002/08/08020008.htm
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+
+---
+
+## Methodology Summary
+
+Aberdeen took a contrarian position against industry consensus, arguing that Intel's exit from InfiniBand silicon manufacturing would ultimately benefit the ecosystem by opening the market to specialized vendors. This analytical approach — evaluating vendor exits as ecosystem opportunities rather than setbacks — proved prescient and remains a valuable framework for analyzing modern semiconductor and AI accelerator market dynamics.

@@ -1,1 +1,111 @@
-IyBUaGUgVG9wIDEwIFNlY3VyaXR5IFN1cHBsaWVycwoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwNDA0MDkyMDA5MDAvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDMvMDcvMDcwMzAwMjAuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMjAwMy0wNy0wMQo+IEF1dGhvcjogSmltIEh1cmxleQoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKlBlcnNwZWN0aXZlOioqCgoqKlRoZSBUb3AgMTAgU2VjdXJpdHkgU3VwcGxpZXJzKioKCkp1bHkgMjAwMwoKVGhlIHRvcCAxMCBzZWN1cml0eSBzdXBwbGllcnMgZWFybmVkIDU0JSBvZiBhbGwgc3BlbmRpbmcgKCQxNi4zIGJpbGxpb24pIG9uIHByb2R1Y3RzIGFuZCBzZXJ2aWNlcyBpbiAyMDAyLiBBbm90aGVyIDYwIHN1cHBsaWVycyBhY2NvdW50ZWQgZm9yIDM2JSBvZiBzcGVuZGluZywgd2hlcmVhcyB0aGUgcmVtYWluaW5nIDEwJSBvZiBzcGVuZGluZyB3YXMgc3ByZWFkIGFjcm9zcyBtb3JlIHRoYW4gMzUwIHByaXZhdGVseSBoZWxkIHN1cHBsaWVycy4KClRoZSBoZWFkeSBkYXlzIG9mIDE2JSBncm93dGggaW4gZXZlcnkgc29sdXRpb24gc2VjdG9yIGFyZSBvdmVyLiBBbHRob3VnaCB0aGVyZSBhcmUgc29sdXRpb24gc2VjdG9ycyB0aGF0IGFyZSBncm93aW5nIGF0IHR3aWNlIHRoaXMgcmF0ZSwgbm90IGFsbCBncm93dGggZGVwZW5kcyBvbiBoaXR0aW5nIGhvbWUgcnVucyB3aXRoIHdlbGwtdGltZWQgcHJvZHVjdHMgYW5kIHNlcnZpY2VzLiBHb2luZyBmb3J3YXJkLCBncm93dGggZm9yIHN1cHBsaWVycyB3aWxsIGNvbWUgZnJvbSBhIGNvbWJpbmF0aW9uIG9mIHNvbHV0aW9ucywgZ2VvZ3JhcGhpZXMsIGNoYW5uZWxzLCBpbmR1c3RyaWVzLCBhbmQgY2hhbm5lbHMtdG8tbWFya2V0LgoKSmltIEh1cmxleQoKKkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydCoKCi0tLQoKQWJlcmRlZW4gR3JvdXAsIDI2MCBGcmFua2xpbiBTdHJlZXQsIFN1aXRlIDE3MDAsIEJvc3RvbiwgTUEgMDIxMTAKQWxsIG1hdGVyaWFsIGNvcHlyaWdodCDCqSAxOTk2LTIwMDMgYnkgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KVW5hdXRob3JpemVkIHVzZSBvciByZXByb2R1Y3Rpb24gaXMgZm9yYmlkZGVuLgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAyMDAzLXRoZS10b3AtMTAtc2VjdXJpdHktc3VwcGxpZXJzLWZjMmIxYiB8CnwgdGl0bGUgfCBUaGUgVG9wIDEwIFNlY3VyaXR5IFN1cHBsaWVycyB8CnwgYXV0aG9yIHwgSmltIEh1cmxleSB8CnwgZGF0ZSB8IDIwMDMtMDctMDEgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgSVQtc2VjdXJpdHkgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXNcfGNvbXBldGl0aXZlLXByb2ZpbGluZ1x8c3RhdGlzdGljYWwtYW5hbHlzaXMgfAp8IHNvdXJjZV9maWxlIHwgMjAwMyBUaGUgVG9wIDEwIFNlY3VyaXR5IFN1cHBsaWVycy5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBhbmFseXN0IEppbSBIdXJsZXkgcXVhbnRpZmllcyB0aGUgSVQgc2VjdXJpdHkgbWFya2V0IGxhbmRzY2FwZSBpbiAyMDAyLCBmaW5kaW5nIHRoYXQgdGhlIHRvcCAxMCBzZWN1cml0eSBzdXBwbGllcnMgZWFybmVkIDU0JSBvZiB0b3RhbCBzcGVuZGluZyAoJDE2LjMgYmlsbGlvbikgd2hpbGUgNjAgYWRkaXRpb25hbCBzdXBwbGllcnMgY2FwdHVyZWQgMzYlIGFuZCBvdmVyIDM1MCBwcml2YXRlbHkgaGVsZCBzdXBwbGllcnMgc2hhcmVkIHRoZSByZW1haW5pbmcgMTAlLiBUaGUgc3R1ZHkgbm90ZXMgdGhlIGVyYSBvZiAxNiUgdW5pZm9ybSBncm93dGggYWNyb3NzIGFsbCBzb2x1dGlvbiBzZWN0b3JzIGhhcyBlbmRlZCwgYW5kIHByb2plY3RzIHRoYXQgZnV0dXJlIHN1cHBsaWVyIGdyb3d0aCB3aWxsIGNvbWUgZnJvbSBjb21iaW5hdGlvbnMgb2Ygc29sdXRpb25zLCBnZW9ncmFwaGllcywgY2hhbm5lbHMsIGluZHVzdHJpZXMsIGFuZCBjaGFubmVscy10by1tYXJrZXQgcmF0aGVyIHRoYW4gYnJvYWQgbWFya2V0IHRhaWx3aW5kcy4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBUaGlzIDIwMDMgc3R1ZHkgcHJvdmlkZXMgYSByYXJlIHF1YW50aXRhdGl2ZSBiYXNlbGluZSBvZiB0aGUgSVQgc2VjdXJpdHkgbWFya2V0IGF0ICQxNi4zQiBpbiAyMDAyIOKAlCBqdXN0IGFzIHRoZSBpbmR1c3RyeSB3YXMgdHJhbnNpdGlvbmluZyBmcm9tIHBvc3QtOS8xMSBzcGVuZGluZyBzdXJnZSB0byBub3JtYWxpemVkIGdyb3d0aCBwYXR0ZXJucy4gSmltIEh1cmxleSdzIEFiZXJkZWVuIHdvcmsgb24gc2VjdXJpdHkgc3VwcGxpZXIgY29uY2VudHJhdGlvbiBpcyBhIHByaW1hcnktc291cmNlIGJlbmNobWFyayBmb3IgdGhlIHByZS1jbG91ZCBzZWN1cml0eSBtYXJrZXQgc3RydWN0dXJlLiB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8IFRoZSBtYXJrZXQgY29uY2VudHJhdGlvbiBhbmFseXNpcyAodG9wIDEwID0gNTQlIG9mIHNwZW5kKSwgZ3Jvd3RoLWRyaXZlciBmcmFtZXdvcmsgKHNvbHV0aW9ucyArIGdlb2dyYXBoaWVzICsgY2hhbm5lbHMgKyBpbmR1c3RyaWVzKSwgYW5kIGZyYWdtZW50YXRpb24gbWV0cmljcyByZW1haW4gbWV0aG9kb2xvZ2ljYWxseSBhcHBsaWNhYmxlIHRvIG1vZGVybiBjeWJlcnNlY3VyaXR5IG1hcmtldCBhbmFseXNpcy4gU3BlY2lmaWMgdmVuZG9yIHJhbmtpbmdzIGFyZSBkYXRlZCBidXQgdGhlIGFuYWx5dGljYWwgc3RydWN0dXJlIHRyYW5zZmVycy4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbWVkaXVtIHwgSHVybGV5J3MgcHJlZGljdGlvbiB0aGF0IGdyb3d0aCB3b3VsZCBjb21lIGZyb20gbXVsdGktZGltZW5zaW9uYWwgc3RyYXRlZ2llcyBwcm92ZWQgYnJvYWRseSBjb3JyZWN0IOKAlCBtYWpvciBzZWN1cml0eSB2ZW5kb3JzIGxpa2UgU3ltYW50ZWMsIENpc2NvLCBhbmQgQ2hlY2sgUG9pbnQgYWxsIHB1cnN1ZWQgZXhhY3RseSB0aGlzIHBsYXlib29rLiBIb3dldmVyLCB0aGUgbWFzc2l2ZSAyMDA0LTIwMDYgY29uc29saWRhdGlvbiB3YXZlIGFuZCBjbG91ZC1uYXRpdmUgc2VjdXJpdHkgZGlzcnVwdGlvbiB3ZXJlIG5vdCBhbnRpY2lwYXRlZC4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiBGdXR1cmUgZ3Jvd3RoIGRyaXZlciBtb2RlbCBmb3Igc2VjdXJpdHkgc3VwcGxpZXJzCi0gKipDbGFpbWVkOioqIEdyb3d0aCB3aWxsIGNvbWUgZnJvbSBjb21iaW5hdGlvbiBvZiBzb2x1dGlvbnMsIGdlb2dyYXBoaWVzLCBjaGFubmVscywgaW5kdXN0cmllcywgYW5kIGNoYW5uZWxzLXRvLW1hcmtldAotICoqWWVhcjoqKiAyMDAzCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAxOioqIFN5bWFudGVjIG11bHRpLWRpbWVuc2lvbmFsIGdyb3d0aCBleGVjdXRpb24KLSAqKlJlc3VsdDoqKiBTeW1hbnRlYyBhY3F1aXJlZCBWZXJpdGFzIChzdG9yYWdlKSAyMDA1IGZvciAkMTMuNUI7IGV4cGFuZGVkIGludGVybmF0aW9uYWxseTsgcHVyc3VlZCBlbnRlcnByaXNlICsgY29uc3VtZXIgZHVhbC10cmFjazsgdWx0aW1hdGVseSBzcGxpdCBlbnRlcnByaXNlIGRpdmlzaW9uIHNvbGQgdG8gQnJvYWRjb20gMjAxOQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogU3ltYW50ZWMgZm9sbG93ZWQgSHVybGV5J3MgbXVsdGktZGltZW5zaW9uYWwgbW9kZWwgcHJlY2lzZWx5LiBTb3VyY2VzOiBbQ05FVCBTeW1hbnRlYy1WZXJpdGFzIDIwMDRdKGh0dHBzOi8vd3d3LmNuZXQuY29tL3RlY2gvdGVjaC1pbmR1c3RyeS9zeW1hbnRlY3MtYmlnLWJpZC1mb3ItY2xvdXQvKQoKKipQcmVkaWN0aW9uIDI6KiogU29tZSBzb2x1dGlvbiBzZWN0b3JzIGdyb3dpbmcgYXQgdHdpY2UgdGhlIGF2ZXJhZ2UgcmF0ZQotICoqQ2xhaW1lZDoqKiBBbHRob3VnaCAxNiUgdW5pdmVyc2FsIGdyb3d0aCBpcyBvdmVyLCBzb21lIHNlY3RvcnMgZ3JvdyBhdCAyeCByYXRlCi0gKipZZWFyOioqIDIwMDMKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDI6KiogTmV0d29yayBzZWN1cml0eSBhcHBsaWFuY2UgbWFya2V0IGdyb3d0aAotICoqUmVzdWx0OioqIFdvcmxkd2lkZSBuZXR3b3JrIHNlY3VyaXR5IGFwcGxpYW5jZSBhbmQgc29mdHdhcmUgcmV2ZW51ZSB0b3BwZWQgJDMuN0IgaW4gMjAwNCwgdXAgMzAlIGZyb20gMjAwMyDigJQgbmVhcmx5IGRvdWJsZSBwcmlvciBhdmVyYWdlCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBTb3VyY2VzOiBbWkROZXQvSURDIE1hcmNoIDIwMDVdKGh0dHBzOi8vd3d3LnpkbmV0LmNvbS9ob21lLWFuZC1vZmZpY2UvbmV0d29ya2luZy9uZXR3b3JrLXNlY3VyaXR5LWFwcGxpYW5jZS1hbmQtc29mdHdhcmUtbWFya2V0LWdlbmVyYXRlZC0zLTctYmxuLWluLTIwMDQtNjAwODAwMDcyMC8pCgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoOSkKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgU3ltYW50ZWMgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgbWVyZ2VkIHwgQnJvYWRjb20gfAp8IENpc2NvIFN5c3RlbXMgfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBDb21wdXRlciBBc3NvY2lhdGVzIChDQSBUZWNobm9sb2dpZXMpIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgQnJvYWRjb20gfAp8IENoZWNrIFBvaW50IFNvZnR3YXJlIFRlY2hub2xvZ2llcyB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IE5ldHdvcmsgQXNzb2NpYXRlcyAoTWNBZmVlKSB8IGNvbXBhbnkgfCBtZXJnZWQgfCBUcmVsbGl4IHwKfCBUcmVuZCBNaWNybyB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IElCTSAoU2VjdXJpdHkgRGl2aXNpb24pIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgSnVuaXBlciBOZXR3b3JrcyB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgSGFydGUtSGFua3Mg4oaSIEFiZXJkZWVuIChJbmZvcm1hKSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDQpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IEFudGl2aXJ1cyAvIEVuZHBvaW50IFNlY3VyaXR5IHwgYXBwbGljYXRpb24gfCBtdWx0aXBsZSB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgRmlyZXdhbGwgLyBOZXR3b3JrIFNlY3VyaXR5IHwgcGxhdGZvcm0gfCBtdWx0aXBsZSB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgRW50ZXJwcmlzZSBTZWN1cml0eSBTdWl0ZSB8IGFwcGxpY2F0aW9uIHwgbXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgTmV0d29yayBTZWN1cml0eSBBcHBsaWFuY2UgfCBwbGF0Zm9ybSB8IG11bHRpcGxlIHwgbWF0dXJlIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTUKLSBCeSB0eXBlOiBtYXJrZXQtZGF0YSAoNiksIGZyYW1ld29yay1mYWN0b3IgKDUpLCBhY3R1YWwtb3V0Y29tZSAoMiksIGV4cGVydC1vcGluaW9uICgxKSwgdGVjaG5vbG9neS1hc3Nlc3NtZW50ICgwKQo=
+# The Top 10 Security Suppliers
+
+> Archived from: https://web.archive.org/web/20040409200900/http://www.aberdeen.com:80/ab_abstracts/2003/07/07030020.htm
+> Original publication date: 2003-07-01
+> Author: Jim Hurley
+
+---
+
+## Original Document Text
+
+**Perspective:**
+
+**The Top 10 Security Suppliers**
+
+July 2003
+
+The top 10 security suppliers earned 54% of all spending ($16.3 billion) on products and services in 2002. Another 60 suppliers accounted for 36% of spending, whereas the remaining 10% of spending was spread across more than 350 privately held suppliers.
+
+The heady days of 16% growth in every solution sector are over. Although there are solution sectors that are growing at twice this rate, not all growth depends on hitting home runs with well-timed products and services. Going forward, growth for suppliers will come from a combination of solutions, geographies, channels, industries, and channels-to-market.
+
+Jim Hurley
+
+*Click here to read this report*
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2003 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2003-the-top-10-security-suppliers-fc2b1b |
+| title | The Top 10 Security Suppliers |
+| author | Jim Hurley |
+| date | 2003-07-01 |
+| type | market-study |
+| subject_domain | IT-security |
+| methodology | industry-analysis\|competitive-profiling\|statistical-analysis |
+| source_file | 2003 The Top 10 Security Suppliers.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group analyst Jim Hurley quantifies the IT security market landscape in 2002, finding that the top 10 security suppliers earned 54% of total spending ($16.3 billion) while 60 additional suppliers captured 36% and over 350 privately held suppliers shared the remaining 10%. The study notes the era of 16% uniform growth across all solution sectors has ended, and projects that future supplier growth will come from combinations of solutions, geographies, channels, industries, and channels-to-market rather than broad market tailwinds.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | This 2003 study provides a rare quantitative baseline of the IT security market at $16.3B in 2002 — just as the industry was transitioning from post-9/11 spending surge to normalized growth patterns. Jim Hurley's Aberdeen work on security supplier concentration is a primary-source benchmark for the pre-cloud security market structure. |
+| **Relevance** | medium | The market concentration analysis (top 10 = 54% of spend), growth-driver framework (solutions + geographies + channels + industries), and fragmentation metrics remain methodologically applicable to modern cybersecurity market analysis. Specific vendor rankings are dated but the analytical structure transfers. |
+| **Prescience** | medium | Hurley's prediction that growth would come from multi-dimensional strategies proved broadly correct — major security vendors like Symantec, Cisco, and Check Point all pursued exactly this playbook. However, the massive 2004-2006 consolidation wave and cloud-native security disruption were not anticipated. |
+
+### Prescience Detail
+
+**Prediction 1:** Future growth driver model for security suppliers
+- **Claimed:** Growth will come from combination of solutions, geographies, channels, industries, and channels-to-market
+- **Year:** 2003
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Symantec multi-dimensional growth execution
+- **Result:** Symantec acquired Veritas (storage) 2005 for $13.5B; expanded internationally; pursued enterprise + consumer dual-track; ultimately split enterprise division sold to Broadcom 2019
+- **Confidence:** verified
+- **Notes:** Symantec followed Hurley's multi-dimensional model precisely. Sources: [CNET Symantec-Veritas 2004](https://www.cnet.com/tech/tech-industry/symantecs-big-bid-for-clout/)
+
+**Prediction 2:** Some solution sectors growing at twice the average rate
+- **Claimed:** Although 16% universal growth is over, some sectors grow at 2x rate
+- **Year:** 2003
+- **Confidence at time:** high
+
+**Actual Outcome 2:** Network security appliance market growth
+- **Result:** Worldwide network security appliance and software revenue topped $3.7B in 2004, up 30% from 2003 — nearly double prior average
+- **Confidence:** verified
+- **Notes:** Sources: [ZDNet/IDC March 2005](https://www.zdnet.com/home-and-office/networking/network-security-appliance-and-software-market-generated-3-7-bln-in-2004-6008000720/)
+
+### Entities Referenced (9)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Symantec Corporation | company | merged | Broadcom |
+| Cisco Systems | company | active | — |
+| Computer Associates (CA Technologies) | company | acquired | Broadcom |
+| Check Point Software Technologies | company | active | — |
+| Network Associates (McAfee) | company | merged | Trellix |
+| Trend Micro | company | active | — |
+| IBM (Security Division) | company | active | — |
+| Juniper Networks | company | active | — |
+| Aberdeen Group | firm | acquired | Harte-Hanks → Aberdeen (Informa) |
+
+### Technologies Referenced (4)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Antivirus / Endpoint Security | application | multiple | mature | active |
+| Firewall / Network Security | platform | multiple | mature | active |
+| Enterprise Security Suite | application | multiple | emerging | active |
+| Network Security Appliance | platform | multiple | mature | active |
+
+### Observation Summary
+
+- Total observations: 15
+- By type: market-data (6), framework-factor (5), actual-outcome (2), expert-opinion (1), technology-assessment (0)

@@ -1,0 +1,413 @@
+The Wayback Machine - https://web.archive.org/web/19970604112217/http://www.aberdeen.com:80/secure/viewpnts/1997/v10n5/body.htm
+
+
+
+
+                                                                                                            Volume 10 / Number 5
+                                                  AberdeenGroup                                                    April 30, 1997
+
+
+
+                                                    Sequent’s NUMA-Q 2000 Solutions: Reliability,
+                                                       Availability, Scalability Plus Technology
+                                                                Investment Protection
+                                                  For today’s IS buyer, the server’s ability to deliver not only exceptional
+                                                  performance but also open ﬂexibility and robustness matters more than ever
+                                                  before.
+
+                                                  A key role of the server is enabling rapid deployment of IS initiatives in such
+                                                  areas as mission-critical OLTP and data warehousing. When users translate
+                                                  these initiatives into production systems, databases and/or processing loads
+                                                  will often grow by a factor of 6-7 times in an 18 month period. Moreover, these
+                                                  systems often deliver long-term competitive advantage. Thus, a server must
+                                                  handle not only the initial sprint but also the rapid long-term growth and
+                                                  incorporation of a continual stream of further technologies.
+
+                                                  Aberdeen recommends that IS buyers seek "tech-nology investment protection":
+                                                  a supplier with a proven record in high-performance open-systems technology
+                                                  and with a clear roadmap that allows the supplier to leverage technology
+                                                  advantages in the future. This Product Viewpoint describes Sequent's NUMA-
+                                                  Q-2000 solutions, an evolution of its SMP strengths into "fusion technology"
+                                                  that combines SMP and MPP technologies to deliver robust and ﬂexible
+                                                  scalability up to 252 processors.
+
+
+
+                                                  Executive Summary
+                                                  Today’s opportunities for IS to create competitive advantage also mean order-
+                                                  of-magnitude increases in IS challenges. Mission critical transaction-oriented
+                                                  systems often require availability approaching 99.99%. Large-scale decision-
+                                                  support applications such as data warehousing are growing at rates often
+                                                  exceeding 3 times per year and expanding into the terabyte-database range.
+                                                  Application servers continue to proliferate throughout corporations and must be
+                                                  incorporated in enterprise architectures.
+
+                                                  The key to IS management success in this environment is a new style of
+                                                  "technology investment protection": IS buyers require servers that can provide
+                                                  low-risk migration, support the new applications, and perform exceptionally
+                                                  over long time periods. This, in turn, means that server suppliers must have a
+                                                  ﬂexible architecture that can rapidly incorporate technology advances; must
+                                                  offer a clear, least-cost migration path; and must have insight and experience in
+                                                  real-world high-end open-systems projects.
+
+                                                  Sequent has delivered an architecture, along with solutions, that can meet these
+                                                  key challenges of the corporation – a combination of commodity servers, SMP,
+                                                  and MPP technologies that Aberdeen calls "fusion technology". Fusion
+                                                  technology allows Sequent to scale well beyond past SMP systems without the
+                                                  application rewrite and other difﬁculties of past MPP systems, and improve
+                                                  reliability and availability as well. Thus, Sequent can claim that the new
+                                                  generation of servers is "Data Center Ready", offering IS new opportunities to
+                                                  bring greater functionality into the data center.
+
+                                                  Sequent’s NUMA (Non-Uniform Memory Access) architecture is an evolution
+                                                  of Sequent's successful Symmetry line with its industry-leading SMP
+                                                  performance. NUMA-Q 2000 incorporates four-processor building blocks
+                                                  ("quads") using Intel’s Pentium Pro Server technology. NUMA-Q 2000
+                                                  connects the quads with an intelligent high-speed interconnect, the IQ Link,
+                                                  and adds enterprise-scale reliability, availability and manageability software
+                                                  and hardware. Thus, the NUMA-Q 2000 architecture can scale to hundreds of
+                                                  processors while maintaining binary compatibility with the current Symmetry
+                                                  product line.
+
+                                                  Sequent servers are complemented by Sequent's overall approach that
+                                                  emphasizes delivering a comprehensive and high-performance solution based
+                                                  on ﬁtting the right products and services to the customer’s requirements.
+                                                  Sequent combines its products and delivery services with ORACLE or
+                                                  Informix RDBMSs plus third-party applications, development toolsets, and
+                                                  utilities to deliver a broad solution to IS for high-performance enterprise-scale
+                                                  solutions.
+
+                                                  Sequent's NUMA-Q 2000 architecture, combined with its experience-driven
+                                                  services and solutions, can deliver beneﬁts across the spectrum of large-scale
+                                                  data-intensive applications, including Online Transaction Processing (OLTP),
+                                                  data warehousing, and "mixed" transaction-oriented/decision-support
+environments. Recent results indicate that the new Sequent systems can provide
+up to an order-of-magnitude high-end performance increase that exceeds data
+warehouse databases’ rapid growth rates over the next 2 years, and can handle
+the workload for tens of thousands of end users.
+
+Aberdeen believes that all hardware suppliers will move towards fusion
+technology within the next 2 to 5 years. The winners will provide not just a
+high-performance server but also the experience and insight to aid users in
+leveraging the new technologies most effectively. Sequent's strategy of driving
+the hardware technologies into the details and emphasizing experience-driven
+solutions thus not only leverages past Sequent strengths but is aimed at the
+right target. Sequent's solutions are worth a close look from IS buyers as an
+attractive new alternative for enterprise-class open-system purchases.
+
+
+
+User Challenges In Large-Scale Competitive-
+Advantage Systems
+Aberdeen research shows that IS needs more high-performance servers
+especially for:
+
+     Large-scale decision support; and
+     Large transaction-oriented applications requiring "Data Center Ready"
+     architectures.
+
+Decision support. Decision support has become a key corporate competitive
+weapon in the ‘90s. The rapid pace of implementation and growth in IS' data
+warehouses and data marts is likely to continue over the next few years.
+Aberdeen estimates that over the last 2 years, Fortune-1000 enterprises have
+implemented hundreds of databases 100 gigabytes or greater in size, growing in
+many cases at a rate of 6-7 times every 18 months. Users such as Mervyn’s
+department-store chain have production databases over a terabyte in size, and
+some of these will approach ten terabytes in the next year.
+
+Transaction-oriented applications. The result of the power of the RDBMS-
+server combination – and concerns such as Year 2000 support – is that
+consolidating backofﬁce mainframes and shifting applications to the servers is
+more attractive than ever before. By piggybacking on Year-2000-required
+application rewrites, IS can move legacy applications to open platforms much
+more cost-effectively. Year-2000 tools that "reverse engineer" to capture the
+design logic of hoary applications also allow IS to rearchitect older applications
+for better performance in client-server and Internet architectures. At the same
+time, IS needs robust, ﬂexible servers that reduce migration risks and costs to a
+fraction of Year-2000 risks and costs.
+
+
+
+Sequent's New NUMA-Q 2000 Architecture And
+Solutions
+Sequent’s architecture, referred to as NUMA (Non-Uniform Memory Access),
+is an effective "fusion" of commodity servers, SMP, and MPP technology that
+is a technology leader in the next generation of SMP systems. NUMA-Q 2000
+builds on Intel’s Standard High Volume (SHV) server, called a "quad", as its
+base building block. Each quad contains a 500MB/sec bus with 4X 200MHz
+Pentium Pro processors, up to 4GB of main memory and two PCI channels (7
+slots). Sequent takes this SHV quad and modiﬁes it with enhanced reliability,
+availability and manageability features for data-center-class capabilities.
+
+NUMA-Q 2000 interconnects quads via a Scalable Coherent Interface (SCI)
+bus. NUMA-Q 2000 uses sophisticated caching to reduce the need for quad-to-
+quad communications. As a result, NUMA-Q 2000 has demonstrated in-the-
+labs scalability up to 252 processors (63 quads).
+
+Further performance and scalability improvements come from the use of ﬁber
+channel technology to support disk subsystems. NUMA-Q 2000 employs full-
+speed ﬁber channel (100MB/sec) with multi-pathing capability built in. Multi-
+pathing insures equal access to all disk drives in the system, allowing automatic
+load balancing and redundancy -- if a PCI Fibre channel controller fails, the
+request will transparently be serviced by another controller. For high-
+performance communications, NUMA-Q 2000 uses high-quality controllers
+and adds Sequent’s Parallel Streams" software to allow parallelized handling of
+multiple communications.
+
+The NUMA-Q 2000 design emphasizes improving memory management,
+within and outside the quads, in order to increase scalability. Features of the
+processor-to-processor "intelligent interconnect" include high-speed gallium-
+arsenide drivers, customized request-queue and memory "coherency"
+management components, and unique system-management tools.
+
+NUMA-Q 2000 leaves plenty of room for expansion. The architecture allows
+users to scale to 252 processors, 32 GB/s (gigabytes per second) of bus
+bandwidth, 16 GB/s of I/O bandwidth, 64 GB of main memory, and 100
+terabytes of data storage -- clearly enough to handle most if not all user
+capacity requirements until the year 2000 even at present growth rates.
+Sequent, a pioneer in open-systems clustering with over 5 years of clustering
+experience, will introduce 8-way clustering on NUMA-Q 2000 in mid-1997.
+Clustering will allow scaling beyond 252 processors and robust failover and
+communications rerouting for mission-critical systems.
+
+With six months of user experience, the ﬁrst NUMA-Q 2000 solutions are
+showing up to order-of-magnitude performance increases over the previous
+high-end Symmetry systems and a straightforward evolution from Sequent's
+present architecture. The performance increases derive partly from the faster
+Pentium Pro processor and the increase in the number of processors at the high
+end, but equally from the architectural improvements. The architecture
+preserves binary compatibility with Sequent's DYNIX/ptx operating system,
+allowing developers to leverage parallelism effectively without application
+customization. See Table 1 below for a more detailed listing of the solutions’
+features.
+
+
+
+Leveraging Sequent Experience And Solutions
+To deliver value added in the data center, suppliers offering mission-critical
+transaction oriented, data warehouse, or application server systems must not
+only provide products that effectively implement these functions; they must
+also be a partner that is able to provide guidance, support, architecting skills,
+and insight driven by experience with these types of projects.
+
+Sequent continues to package today’s major parallel-scalable RDBMSs and its
+systems as part of an overall solution targeted directly at end-user demand. For
+example, Sequent's Decision Advantage program offers packaged decision-
+support solutions incorporating the customer’s choice of decision support tools
+and RDBMSs along with Sequent’s high-end servers. Sequent provides services
+and personnel in order to aid customers in designing and implementing these
+large-scale solutions.
+
+Sequent aims to bridge the gap between the strategic advice of "generalist"
+consultants and the low-level details of user client-server implementations. To
+this end, Sequent offers both design and implementation services such as
+architecture design, database schema design, recommendation of products and
+technologies, development of a pilot system, and project management during
+full solution implementation. Sequent's services stress the importance of
+architectural design and rapid development and deployment in the success of a
+solution.
+
+
+
+How Sequent’s Solutions Meet User Challenges
+The NUMA-Q 2000 architecture and solutions are directly aimed at giving
+users the means to meet the challenges upcoming in the next years and
+described above. The performance shown with the NUMA-Q 2000 architecture
+has the headroom to keep pace with today's rapid database-size and end-user-
+count increases for Fortune 100 or Global 1000 corporations. Moreover, the
+ability of the NUMA-Q 2000 architecture to scale cost-effectively, simply by
+adding quads, implies efﬁcient as well as effective scaling.
+
+Table 1: Sequent's NUMA-Q 2000 Solution Features
+
+     Component             Features
+     Processors, Quads     • Uses 8 (eventually 63) SHV Intel quads with
+                           up to 4GB memory and 7 PCI slots per quad,
+                           500 MBps quad bus
+
+                           • Pentium Pro processors
+
+                           • Each quad adds 500 MBps of backplane
+                           bandwidth and 266 MBps of I/O bandwidth
+     I/O, Storage          • Uses 100 MBps ﬁber channel to Clariion,
+                           PBAY disk systems, EMC
+
+                           • SCSI channels can be attached to Symmetry
+                           and NUMA-Q 2000
+
+                           • Multiple 16-port 1 GBps switches and
+                           arbitrated loops
+     IQ-Link, IQ-Plus      • Supports access to non-quad memory with 16
+                           ns latency and 1GBps bandwidth
+
+                           • 32 MB Level 3 cache
+
+                           • IQ-Plus uses IQ-Link to achieve a 1 GBps
+                           memory-access bus
+     Administration,       • GUI-based MDC (Management and Diagnostic
+     Availability          Controller) runs on Windows-NT remote console
+
+                           • Quads boot simultaneously for faster startup
+                          • Mirrored remoted disks
+
+                          • Redundant communications paths, power
+                          supplies, multipath I/O, ECC throughout data
+                          path
+
+                          • Reconﬁgures around failed quads while online
+     Operating System     • 64-bit capabilities; 1-terabyte ﬁles and
+                          ﬁlesystems; VLM
+
+                          • Improved page placement, process placement,
+                          process and processor-group-afﬁnity scheduling
+
+While NUMA-Q 2000 strengthens Sequent’s claim to a performance leadership
+role in data warehousing, Aberdeen believes that NUMA-Q 2000 can also be
+especially effective for long-term enterprise Internet architectures. High I/O
+and bus bandwidth decreases the overhead of node-to-node communication of
+multimedia data, and allows handling of greater numbers of end-user sessions.
+Initial tests indicate that NUMA-Q 2000 can handle simulation of up to 10,000
+user login sessions at 35% CPU utilization.
+
+
+
+Where Sequent's Solutions Should Be Most
+Effective
+Sequent's solutions will be particularly effective in large-scale data- or
+transaction-intensive situ-ations, e.g., mission-critical transaction-oriented
+applications, decision support such as data ware-houses and data marts, and
+"mixed" OLTP/decision-support environments.
+
+In large-scale decision support, the performance of NUMA-Q 2000 will be
+especially welcome. This level of performance will allow deeper data mining of
+information of broader scope. For example, RDBMSs’ relational online
+analytical processing capabilities allow relational data "slicing" and
+aggregation along a greater number of dimensions, but can require loading
+greater amounts of data into larger main memory and processing of more
+complex calculations with greater numbers of processors for adequate
+performance. For those enterprises that have not yet fully integrated their data
+into an overall data warehouse, download and backup performance (Sequent
+provides up to 500 GB per hour backup) will allow more data to be integrated,
+and thus give a more comprehensive picture of the "state of the enterprise".
+
+In "mixed" environments such as application servers, an architecture such as
+NUMA-Q 2000 will boost the effectiveness of today's key client-server
+solutions. For example, ﬁnancial applications can allow close to real-time
+processing (instead of batch) of key data such as monthly reports, giving ﬁeld
+ofﬁces immediate feedback on bottom-line indicators and the effect of
+strategies and tactics.
+
+
+
+The Competition
+Today’s high volume servers typically use symmetric multiprocessing to scale
+to 4-8 processors in real-world situations. The suppliers closest to Sequent in
+their approach to extending SMP scalability are Digital, HP, IBM, NCR,
+Tandem, Sun, and Data General.
+
+Digital’s TruClusters adds new clustering technology (i.e., not derived from
+VAXclusters) and MPP technology to its AlphaServer line. HP's EPS31
+connects up to 16 T600 servers via a ﬁber channel switch; it is not based on
+quads. IBM’s RS/6000 SP emphasizes MPP technology, and has recently
+completed porting of major RDBMSs to the platform. NCR's WorldMark line
+claims SMP scalability to 32 processors, with relatively painless migration to
+MPP servers.
+
+Sun via its Ultra Enterprise x000 line emphasizes using servers to scale big-bus
+SMP. Tandem’s ServerNet MPP technology Windows-NT systems focus on
+"downscaling" Tandem prices and target environments. Data General’s cc-
+NUMA approach emphasizes effective caching across Intel quads. Data
+General focuses especially on workstation-to-midrange IS buyers.
+
+Sequent's solutions, and its NUMA-Q 2000 product, clearly reestablish its
+leadership role among these competitors in performance scalability. Sequent’s
+decision to introduce fusion technology gives it the capability of delivering
+long-term SMP-based performance scalability beyond other approaches – e.g.,
+less-scalable clustering, slower-performing networks of servers, or MPP
+technologies that require rewriting major applications. Sequent is steadily using
+its effective ﬁt with parallel-scalable RDBMSs, open-solutions "best of breed"
+packaging, and architecture-led implementation services to differentiate itself
+as an experienced and quality supplier. Thus, Sequent's NUMA-Q 2000 will
+allow Sequent to continue to differentiate itself and deliver large-scale-user
+value added over the next few years.
+Conclusions
+Sequent's solutions are a fusion of SMP, clustering, and MPP technologies that
+delivers the advantages of each and provides order-of-magnitude improvements
+in scalability in the short term and outstanding expansion room in the medium
+term. The NUMA-Q 2000 thus can match the rapid pace of database-size and
+user-demand increases in large-scale, data-intensive, competitive-advantage
+applications.
+
+The NUMA-Q 2000 solutions also allow Sequent to leverage its present
+strengths in scalability, ﬂexibility, and rapid deployment in order to provide
+signiﬁcant value added in particular situations in transaction-oriented
+applications, decision support, application servers, and Web servers. Sequent's
+relative experience in parallel-scalable technologies and close working
+relationship with leading RDBMS suppliers puts it in a strong position in
+designing and customizing systems. Sequent's services group has demonstrated
+a strong focus on providing solutions rather than merely "hot boxes" for user
+needs and the ability to rapidly deploy an appropriate architecture in real-world
+hundreds-of-gigabytes production systems.
+
+Competing with the computer industry's largest suppliers, Sequent must
+continue to differentiate itself based on experience-driven core competencies in
+such areas as transaction-oriented applications, data warehousing, application
+servers, and datacenter servicing. It must also deliver proof points via TPC
+benchmarks and customer examples – initial indications are that Sequent will
+do just that in the near future.
+
+Aberdeen believes that IS buyers should continue to look to Sequent to provide
+the kinds of products and solutions at which it has been successful in the past,
+aggressively adapted to today's and tomorrow's user demands. The
+announcement of the NUMA-Q 2000 is an indication that Sequent is delivering
+as promised, re-establishing its traditional role as a high-end technology leader.
+As customers continue to move systems into production, Sequent will gain
+experience that will translate into even greater scalability in the medium and
+long term.
+
+The Sequent solutions also have a signiﬁcance beyond the advent of new
+options for IS. A change in degree of scalability can be a change in the kind of
+competitive-advantage solution that IS can create. Combined with new
+RDBMS technologies such as Universal Servers, NUMA-Q 2000 can allow
+users to embed complex calculations such as economic order quantity in core
+code for high performance and reuse in development, and can allow developers
+of competitive-advantage applications to operate at a higher level for more
+rapid delivery of instantly-scalable solutions. As the development process
+accelerates, enterprises can implement features previously unattainable, and
+adapt better to changes in technologies and markets. Solutions and architectures
+such as Sequent’s deserve a close look not only for the technology investment
+protection that they offer, but also because of their implications for IS and
+business strategies.
+
+
+
+
+  AberdeenGroup,
+                           Contact Information:
+  Inc.
+                           Susan Rinehart, Client Services Manager(direct #:
+  One Boston Place
+                           617.854.5212)
+  Boston,
+                           David Borde, Marketing Manager (direct #:
+  Massachusetts
+                           617.854.5226)
+  02108 USA
+                           Email: rinehart@aberdeen.com or
+  Tel: 617.723.7890
+                           borde@aberdeen.com
+  Fax: 617.723.7897
+
+
+
+
+    This Document is for Electronic Distribution
+                       Only
+      -- REPRODUCTION PROHIBITED --
+Copyright © 1997 Aberdeen Group, Inc., Boston, Massachussetts
+The trademarks and registered trademarks of the corporations mentioned in this
+publication are the property of their respective holders. Unless otherwise noted, the entire
+contents of this publication are copyrighted by Aberdeen Group, Inc. and may not be
+reproduced, stored in a retrieval system, or transmitted in any form or by any means
+without prior written consent of the publisher.
+

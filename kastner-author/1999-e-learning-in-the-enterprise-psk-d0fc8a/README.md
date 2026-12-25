@@ -1,1 +1,60 @@
-IyBlLUxlYXJuaW5nIGluIHRoZSBFbnRlcnByaXNlCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKlN0dWR5IElEKiogfCAxOTk5LWUtbGVhcm5pbmctaW4tdGhlLWVudGVycHJpc2UtcHNrLWQwZmM4YSB8CnwgKipBdXRob3IqKiB8IFBldGVyIFMuIEthc3RuZXIgfAp8ICoqRGF0ZSoqIHwgTm92ZW1iZXIgMTk5OSB8CnwgKipUeXBlKiogfCBtYXJrZXQtc3R1ZHkgfAp8ICoqRG9tYWluKiogfCBlLWxlYXJuaW5nIHwKfCAqKk1ldGhvZG9sb2d5KiogfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBtYXJrZXQtZGF0YSwgZmllbGQtcmVzZWFyY2gsIGV4cGVydC1vcGluaW9uIHwKfCAqKkxpY2Vuc2UqKiB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwKfCAqKlJlbGV2YW5jZSoqIHwgaGlnaCB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwKCiMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEdyb3VwIHN0dWR5IGJ5IFBldGVyIFMuIEthc3RuZXIgZXhhbWluZXMgdGhlIGVtZXJnaW5nIGUtTGVhcm5pbmcgbWFya2V0IGluIE5vdmVtYmVyIDE5OTksIGRlZmluaW5nIGUtTGVhcm5pbmcgYXMgYSBrbm93bGVkZ2UgYW5kIGluZm9ybWF0aW9uIGluZnJhc3RydWN0dXJlIGxldmVyYWdpbmcgSW50ZXJuZXQgcG93ZXIgdG8gcHJvdmlkZSB0aW1lbHkgdHJhaW5pbmcuIFRoZSByZXBvcnQgZm9yZWNhc3RzIHRoYXQgdGhlIHdvcmxkd2lkZSBlLUxlYXJuaW5nIG1hcmtldCB3aWxsIGdyb3cgZnJvbSBuZWFyIHplcm8gaW4gMTk5NiB0byBvdmVyICQxMCBiaWxsaW9uIGJ5IDIwMDIsIHRoYXQgY2xhc3Nyb29tIHRyYWluaW5nIHdpbGwgcmVhY2ggcGFyaXR5IHdpdGggdGVjaG5vbG9neS1iYXNlZCB0cmFpbmluZyAoVEJUKSBieSAyMDAyLCBhbmQgdGhhdCBlLUxlYXJuaW5nIHdpbGwgY2FwdHVyZSBhcHByb3hpbWF0ZWx5IG9uZS10aGlyZCBvZiB0aGUgdG90YWwgdHJhaW5pbmcgbWFya2V0LiBFbGV2ZW4gdmVuZG9yIHByb2ZpbGVzIGFyZSBwcm92aWRlZCBpbmNsdWRpbmcgU21hcnRGb3JjZSwgY2xpY2sybGVhcm4uY29tLCBMb3R1cyBEZXZlbG9wbWVudCwgTWFjcm9tZWRpYSwgQXJ0aHVyIEFuZGVyc2VuIFZpcnR1YWwgTGVhcm5pbmcgTmV0d29yaywgYW5kIG90aGVycy4KCiMjIERhdGEgVGFibGVzIFN1bW1hcnkKCnwgVGFibGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBzdHVkaWVzLmNzdiB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIGltcG9ydGFuY2UvcmVsZXZhbmNlL3ByZXNjaWVuY2UgcmF0aW5ncyB8CnwgZW50aXRpZXMuY3N2IHwgMTMgfCBDb21wYW5pZXMgYW5kIG9yZ2FuaXphdGlvbnMgcmVmZXJlbmNlZCBpbiB0aGUgc3R1ZHkgfAp8IHRlY2hub2xvZ2llcy5jc3YgfCA5IHwgVGVjaG5vbG9naWVzIGFuYWx5emVkIGluY2x1ZGluZyBsaWZlY3ljbGUgYXNzZXNzbWVudHMgfAp8IG9ic2VydmF0aW9ucy5jc3YgfCAzMCB8IEV4dHJhY3RlZCBmYWN0dWFsIGNsYWltcywgcHJlZGljdGlvbnMsIGFuZCBvdXRjb21lcyB8CnwgY29kZXMuY3N2IHwgMTkgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCmRhdGFfZGlyID0gb3MucGF0aC5qb2luKGJhc2UsICdkYXRhJykKCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihkYXRhX2RpciwgJ29ic2VydmF0aW9ucy5jc3YnKSkKcHJlZGljdGlvbnMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ3ZpYWJpbGl0eS1wcmVkaWN0aW9uJ10Kb3V0Y29tZXMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2FjdHVhbC1vdXRjb21lJ10KcHJpbnQoZiJQcmVkaWN0aW9uczoge2xlbihwcmVkaWN0aW9ucyl9LCBWZXJpZmllZCBvdXRjb21lczoge2xlbihvdXRjb21lcyl9IikKcHJpbnQocHJlZGljdGlvbnNbWydtZXRyaWNfbmFtZScsICdtZXRyaWNfdmFsdWUnXV0udG9fc3RyaW5nKCkpCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBNZXRob2RvbG9neSBTdW1tYXJ5CgpQZXRlciBTLiBLYXN0bmVyJ3MgZS1MZWFybmluZyBzdHVkeSBjb21iaW5lZCBxdWFudGl0YXRpdmUgbWFya2V0IGZvcmVjYXN0aW5nICh0cmFpbmluZyBtb2RhbGl0eSBzaGFyZSBwcm9qZWN0aW9ucyAxOTk14oCTMjAwMiksIGZpZWxkIHJlc2VhcmNoIChjb3Jwb3JhdGUgc3VydmV5IGRhdGEgb24gYWRvcHRpb24gcmF0ZXMpLCBjb21wZXRpdGl2ZSBwcm9maWxpbmcgKDExIHZlbmRvciBhc3Nlc3NtZW50cyksIGFuZCBleHBlcnQgZWRpdG9yaWFsIGFuYWx5c2lzLiBUaGUgc3R1ZHkgd2FzIHRoZSBmaXJzdCBBYmVyZGVlbiByZXBvcnQgdG8gZGVmaW5lIHRoZSBlLUxlYXJuaW5nIG1hcmtldCB0YXhvbm9teSB0aGF0IGJlY2FtZSBpbmR1c3RyeS1zdGFuZGFyZCBsYW5ndWFnZS4KCiMjIENpdGF0aW9uCgo+IEthc3RuZXIsIFAuUy4gKDE5OTksIE5vdmVtYmVyKS4gKmUtTGVhcm5pbmcgaW4gdGhlIEVudGVycHJpc2UqLiBBYmVyZGVlbiBHcm91cCwgSW5jLiwgQm9zdG9uLCBNQS4gQXJjaGl2ZWQgYXM6IDE5OTktZS1sZWFybmluZy1pbi10aGUtZW50ZXJwcmlzZS1wc2stZDBmYzhhLiBMaWNlbnNlOiBDQy1CWS00LjAuIERPSTogW3BlbmRpbmcgWmVub2RvIGFzc2lnbm1lbnRdLgo=
+# e-Learning in the Enterprise
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 1999-e-learning-in-the-enterprise-psk-d0fc8a |
+| **Author** | Peter S. Kastner |
+| **Date** | November 1999 |
+| **Type** | market-study |
+| **Domain** | e-learning |
+| **Methodology** | industry-analysis, competitive-profiling, market-data, field-research, expert-opinion |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Importance** | high |
+| **Relevance** | high |
+| **Prescience** | high |
+
+## Abstract
+
+This Aberdeen Group study by Peter S. Kastner examines the emerging e-Learning market in November 1999, defining e-Learning as a knowledge and information infrastructure leveraging Internet power to provide timely training. The report forecasts that the worldwide e-Learning market will grow from near zero in 1996 to over $10 billion by 2002, that classroom training will reach parity with technology-based training (TBT) by 2002, and that e-Learning will capture approximately one-third of the total training market. Eleven vendor profiles are provided including SmartForce, click2learn.com, Lotus Development, Macromedia, Arthur Andersen Virtual Learning Network, and others.
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata with importance/relevance/prescience ratings |
+| entities.csv | 13 | Companies and organizations referenced in the study |
+| technologies.csv | 9 | Technologies analyzed including lifecycle assessments |
+| observations.csv | 30 | Extracted factual claims, predictions, and outcomes |
+| codes.csv | 19 | Controlled vocabulary |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+data_dir = os.path.join(base, 'data')
+
+observations = pd.read_csv(os.path.join(data_dir, 'observations.csv'))
+predictions = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(predictions)}, Verified outcomes: {len(outcomes)}")
+print(predictions[['metric_name', 'metric_value']].to_string())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Methodology Summary
+
+Peter S. Kastner's e-Learning study combined quantitative market forecasting (training modality share projections 1995–2002), field research (corporate survey data on adoption rates), competitive profiling (11 vendor assessments), and expert editorial analysis. The study was the first Aberdeen report to define the e-Learning market taxonomy that became industry-standard language.
+
+## Citation
+
+> Kastner, P.S. (1999, November). *e-Learning in the Enterprise*. Aberdeen Group, Inc., Boston, MA. Archived as: 1999-e-learning-in-the-enterprise-psk-d0fc8a. License: CC-BY-4.0. DOI: [pending Zenodo assignment].

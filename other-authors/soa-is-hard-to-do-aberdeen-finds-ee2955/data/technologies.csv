@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"composite-applications","Composite Applications","application-architecture","vendor-neutral","2004-2012","emerging","legacy-supplanted","Most common SOA activity: building new composite applications across custom-built and/or third-party applications using general-purpose SOA development tools. Already in cache.","soa-is-hard-to-do-aberdeen-finds-ee2955"

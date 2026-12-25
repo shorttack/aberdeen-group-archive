@@ -1,1 +1,77 @@
-IyBJbnRlcm5ldCBTYWxlczogVmlydHVhbCBDb3Jwb3JhdGlvbnMsIFJlYWwgUHJvZml0CgoqKkZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UqKiB8IEFyY2hpdmFsIEluZ2VzdCB2MTMgfCBBcmNoaXZlLTIxIEJhdGNoIDIKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgKipBdXRob3IqKiB8IENocmlzIFN0ZXZlbnMgKEFiZXJkZWVuIEdyb3VwKSB8CnwgKipEYXRlKiogfCAxOTk4IHwKfCAqKlR5cGUqKiB8IE1hcmtldCBTdHVkeSB8CnwgKipEb21haW4qKiB8IEludGVybmV0IENvbW1lcmNlIFN0cmF0ZWd5IHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipTdHVkeSBJRCoqIHwgYDE5OTgtaW50ZXJuZXQtc2FsZXMtcmVwb3J0LTRjZGUzZmAgfAoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwJ3MgMTcwLXBhZ2UgcmVwb3J0IGJ5IENocmlzIFN0ZXZlbnMgYWR2aXNlcyBtYW5hZ2VycyBhbmQgZXhlY3V0aXZlcyBvbiBvcGVuaW5nIGFuIEludGVybmV0IHNhbGVzIGNoYW5uZWwsIGNvdmVyaW5nIG1hcmtldCBwb3RlbnRpYWwgYXNzZXNzbWVudCwgY29tbWVyY2UgYXBwbGljYXRpb24gcGxhdGZvcm0gc2VsZWN0aW9uLCBhbmQgZW1lcmdpbmcgb25saW5lIG1hcmtldGluZyBzdHJhdGVnaWVzLiBUaGUgc3R1ZHkgcmV2aWV3cyB0aGUgc3RhdGUgb2YgSW50ZXJuZXQgYnVzaW5lc3MgaW4gMTk5NywgY292ZXJzIG1haW5zdHJlYW0gY29uc3VtZXIgYWRvcHRpb24gcGF0dGVybnMsIGRpZ2l0YWwgcGF5bWVudCBzeXN0ZW1zLCBhbmQgQ29tbWVyY2UgQXBwbGljYXRpb24gUGxhdGZvcm1zIChDQVBzKSwgYW5kIGlkZW50aWZpZXMga2V5IHRlY2hub2xvZ3kgdHJlbmRzIGluY2x1ZGluZyBiYW5kd2lkdGggY29uc3RyYWludHMgYW5kIHNlY3VyaXR5IGltcGVyYXRpdmVzLiBJdCBzcGVjaWZpY2FsbHkgZXhjbHVkZXMgRURJIGFuZCBwcml2YXRlIGZpbmFuY2lhbCBuZXR3b3JrcywgcG9zaXRpb25pbmcgaXRzZWxmIGFzIGEgY29tcGFuaW9uIHRvIEFiZXJkZWVuJ3Mgc3VwcGx5LXNpZGUgZWxlY3Ryb25pYyBjb21tZXJjZSByZXBvcnQuCgojIyBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwKfCBJbXBvcnRhbmNlIHwgKipoaWdoKiogfAp8IFJlbGV2YW5jZSB8ICoqbWVkaXVtKiogfAp8IFByZXNjaWVuY2UgfCAqKm1lZGl1bSoqIHwKCiMjIERhdGEgVGFibGVzCgp8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IDEgfCBTdHVkeSByZWNvcmQgd2l0aCAxNiBtZXRhZGF0YSBmaWVsZHMgfAp8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCAxMCB8IE9yZ2FuaXphdGlvbnMgaW5jbHVkaW5nIEFtYXpvbiwgZUJheSwgWWFob28sIEFPTCwgTmV0c2NhcGUsIFZpYXdlYiB8CnwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCA3IHwgRS1jb21tZXJjZSB0ZWNobm9sb2dpZXMgaW5jbHVkaW5nIENBUHMsIFNTTCwgYnJvYWRiYW5kIHwKfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDIyIHwgTWFya2V0IGRhdGEsIHByZWRpY3Rpb25zLCBzdHJhdGVneSBjbGFzc2lmaWNhdGlvbnMsIHZlcmlmaWVkIG91dGNvbWVzIHwKfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMjMgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKIyMgUXVpY2sgTG9hZCAoUHl0aG9uKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCgpzdHVkaWVzID0gcGQucmVhZF9jc3YoZiJ7YmFzZX0vZGF0YS9zdHVkaWVzLmNzdiIpCmVudGl0aWVzID0gcGQucmVhZF9jc3YoZiJ7YmFzZX0vZGF0YS9lbnRpdGllcy5jc3YiKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2NzdihmIntiYXNlfS9kYXRhL3RlY2hub2xvZ2llcy5jc3YiKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdihmIntiYXNlfS9kYXRhL29ic2VydmF0aW9ucy5jc3YiKQpjb2RlcyA9IHBkLnJlYWRfY3N2KGYie2Jhc2V9L2RhdGEvY29kZXMuY3N2IikKCiMgU2hvdyBwcmVkaWN0aW9uIHZzIG91dGNvbWUgcGFpcnMKcHJlZHMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ3ZpYWJpbGl0eS1wcmVkaWN0aW9uJ10Kb3V0Y29tZXMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2FjdHVhbC1vdXRjb21lJ10KcHJpbnQoZiJQcmVkaWN0aW9uczoge2xlbihwcmVkcyl9LCBWZXJpZmllZCBvdXRjb21lczoge2xlbihvdXRjb21lcyl9IikKcHJpbnQoZW50aXRpZXNbWydlbnRpdHlfbmFtZScsICdzdGF0dXMnLCAnc3VjY2Vzc29yJ11dKQpgYGAKCiMjIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBDaXRhdGlvbgoKYGBgClN0ZXZlbnMsIENocmlzLiAoMTk5OCkuIEludGVybmV0IFNhbGVzOiBWaXJ0dWFsIENvcnBvcmF0aW9ucywgUmVhbCBQcm9maXQuCkFiZXJkZWVuIEdyb3VwLCBCb3N0b24sIE1BLgpEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIHJlZ2lzdHJhdGlvbl0KYGBgCgojIyBNZXRob2RvbG9neQoKSW5kdXN0cnkgYW5hbHlzaXMgY29tYmluaW5nIGNvbXBldGl0aXZlIHByb2ZpbGluZyBvZiBlYXJseSBlLWNvbW1lcmNlIHZlbmRvcnMsIGNvbnN1bWVyIGRlbWFuZCByZXNlYXJjaCAoSW50ZXJuZXQgbWFya2V0IHNpemluZyksIGFuZCB0ZWNobm9sb2d5IHRyZW5kIGFzc2Vzc21lbnQgKENBUCBldmFsdWF0aW9uIGZyYW1ld29yaywgYmFuZHdpZHRoIGFuYWx5c2lzLCBkaWdpdGFsIHBheW1lbnQgc3lzdGVtcykuIFRoZSByZXBvcnQgZXhwbGljaXRseSBiZW5jaG1hcmtzIENvbW1lcmNlIEFwcGxpY2F0aW9uIFBsYXRmb3JtcyBhbmQgcHJvdmlkZXMgYSB2ZW5kb3Igc2VsZWN0aW9uIGZyYW1ld29yayBmb3IgY29ycG9yYXRlIEludGVybmV0IGNoYW5uZWwgc3RyYXRlZ3kuIENvdmVyYWdlOiAxOTk3IGRhdGEgd2l0aCAxOTk4IGZvcndhcmQtbG9va2luZyBhbmFseXNpcy4K
+# Internet Sales: Virtual Corporations, Real Profit
+
+**Frictionless Data Package** | Archival Ingest v13 | Archive-21 Batch 2
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Author** | Chris Stevens (Aberdeen Group) |
+| **Date** | 1998 |
+| **Type** | Market Study |
+| **Domain** | Internet Commerce Strategy |
+| **License** | CC-BY-4.0 |
+| **Study ID** | `1998-internet-sales-report-4cde3f` |
+
+## Abstract
+
+Aberdeen Group's 170-page report by Chris Stevens advises managers and executives on opening an Internet sales channel, covering market potential assessment, commerce application platform selection, and emerging online marketing strategies. The study reviews the state of Internet business in 1997, covers mainstream consumer adoption patterns, digital payment systems, and Commerce Application Platforms (CAPs), and identifies key technology trends including bandwidth constraints and security imperatives. It specifically excludes EDI and private financial networks, positioning itself as a companion to Aberdeen's supply-side electronic commerce report.
+
+## Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | **high** |
+| Relevance | **medium** |
+| Prescience | **medium** |
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study record with 16 metadata fields |
+| `data/entities.csv` | 10 | Organizations including Amazon, eBay, Yahoo, AOL, Netscape, Viaweb |
+| `data/technologies.csv` | 7 | E-commerce technologies including CAPs, SSL, broadband |
+| `data/observations.csv` | 22 | Market data, predictions, strategy classifications, verified outcomes |
+| `data/codes.csv` | 23 | Controlled vocabulary definitions |
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(f"{base}/data/studies.csv")
+entities = pd.read_csv(f"{base}/data/entities.csv")
+technologies = pd.read_csv(f"{base}/data/technologies.csv")
+observations = pd.read_csv(f"{base}/data/observations.csv")
+codes = pd.read_csv(f"{base}/data/codes.csv")
+
+# Show prediction vs outcome pairs
+preds = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(preds)}, Verified outcomes: {len(outcomes)}")
+print(entities[['entity_name', 'status', 'successor']])
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+```
+Stevens, Chris. (1998). Internet Sales: Virtual Corporations, Real Profit.
+Aberdeen Group, Boston, MA.
+Dataset DOI: [pending Zenodo registration]
+```
+
+## Methodology
+
+Industry analysis combining competitive profiling of early e-commerce vendors, consumer demand research (Internet market sizing), and technology trend assessment (CAP evaluation framework, bandwidth analysis, digital payment systems). The report explicitly benchmarks Commerce Application Platforms and provides a vendor selection framework for corporate Internet channel strategy. Coverage: 1997 data with 1998 forward-looking analysis.

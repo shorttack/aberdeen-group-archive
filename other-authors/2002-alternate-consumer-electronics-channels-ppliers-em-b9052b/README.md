@@ -1,1 +1,93 @@
-IyBBbHRlcm5hdGUgQ29uc3VtZXIgRWxlY3Ryb25pY3MgQ2hhbm5lbHMgYW5kIFN1cHBsaWVycyBFbWVyZ2UsIFRocmVhdGVuaW5nIEluY3VtYmVudHMKCioqQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSB8IEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UqKgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBTdHVkeSBJRCB8IGAyMDAyLWFsdGVybmF0ZS1jb25zdW1lci1lbGVjdHJvbmljcy1jaGFubmVscy1wcGxpZXJzLWVtLWI5MDUyYmAgfAp8IEF1dGhvciB8IFJ1c3MgQ3JhaWcgfAp8IERhdGUgfCAyMDAyLTA3LTExIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBjb25zdW1lci1lbGVjdHJvbmljcyB8CnwgTWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBleHBlcnQtb3BpbmlvbiB8CnwgTGljZW5zZSB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgU291cmNlIHwgW1dheWJhY2sgTWFjaGluZV0oaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMDAzMTEwOTMwL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzA3LzA3MDIwMDA4Lmh0bSkgfAoKLS0tCgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBJblNpZ2h0LCBwdWJsaXNoZWQgSnVseSAyMDAyLCBleGFtaW5lcyBob3cgY2FibGUgb3BlcmF0b3JzLCB0ZWxlY29tIGNvbXBhbmllcywgYW5kIGRpcmVjdC1icm9hZGNhc3Qgc2F0ZWxsaXRlIHByb3ZpZGVycyB3ZXJlIGVtZXJnaW5nIGFzIGFsdGVybmF0aXZlIGNvbnN1bWVyIGVsZWN0cm9uaWNzIGNoYW5uZWxzLCB0aHJlYXRlbmluZyBpbmN1bWJlbnRzIGxpa2UgQmVzdCBCdXksIENpcmN1aXQgQ2l0eSwgU29ueSwgYW5kIFBhbmFzb25pYy4gVGhlIHN0dWR5IGFyZ3VlcyB0aGF0IHNlcnZpY2UgYW5kIGNvbnRlbnQgcHJvdmlkZXJzIHdlcmUgbGV2ZXJhZ2luZyBoYXJkd2FyZSBidW5kbGVzIHRvIGRlZXBlbiBjdXN0b21lciBsb2NrLWluLCBhbmQgcHJvamVjdHMgdGhhdCBlbWVyZ2luZyB0ZWNobm9sb2dpZXMgd291bGQgYW1wbGlmeSBsb25nLXRlcm0gZGlzcnVwdGlvbiBvZiB0cmFkaXRpb25hbCBDRSByZXRhaWwgY2hhbm5lbHMuCgotLS0KCiMjIEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgKipoaWdoKiogfCBQcmVzY2llbnRseSBpZGVudGlmaWVkIHRoZSBzZXJ2aWNlLXByb3ZpZGVyLWFzLWhhcmR3YXJlLWRpc3RyaWJ1dG9yIG1vZGVsIHRoYXQgYmVjYW1lIGRvbWluYW50IG92ZXIgdGhlIHN1YnNlcXVlbnQgdHdvIGRlY2FkZXMgdGhyb3VnaCBjYWJsZSBzZXQtdG9wIGJveGVzLCB0ZWxjbyBoYW5kc2V0IHN1YnNpZGllcywgYW5kIHN0cmVhbWluZyBkZXZpY2UgZWNvc3lzdGVtcy4gfAp8ICoqUmVsZXZhbmNlKiogfCAqKmhpZ2gqKiB8IFRoZSBzdHJ1Y3R1cmFsIGFuYWx5c2lzIG9mIHNlcnZpY2UvY29udGVudCBwcm92aWRlcnMgZGlzcGxhY2luZyB0cmFkaXRpb25hbCBDRSBjaGFubmVscyByZW1haW5zIGRpcmVjdGx5IGFwcGxpY2FibGUgdG8gY3VycmVudCBkZWJhdGVzIGFib3V0IEFwcGxlLCBBbWF6b24sIGFuZCBzdHJlYW1pbmcgc2VydmljZXMgYXMgaGFyZHdhcmUgZGlzdHJpYnV0aW9uIHBsYXRmb3Jtcy4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgKipoaWdoKiogfCBUaGUgcHJlZGljdGlvbiB0aGF0IFMmQyBwcm92aWRlcnMgd291bGQgdGhyZWF0ZW4gdHJhZGl0aW9uYWwgQ0UgaW5jdW1iZW50cyBwcm92ZWQgYWNjdXJhdGU6IENpcmN1aXQgQ2l0eSB3ZW50IGJhbmtydXB0IGluIDIwMDgsIEJlc3QgQnV5IHN1cnZpdmVkIG9ubHkgdGhyb3VnaCB0cmFuc2Zvcm1hdGlvbiwgd2hpbGUgY2FibGUvdGVsY28gaGFyZHdhcmUgYnVuZGxpbmcgYW5kIHN0cmVhbWluZyBkZXZpY2UgZWNvc3lzdGVtcyAoUm9rdSwgRmlyZSBUVikgYmVjYW1lIGRvbWluYW50IENFIGRpc3RyaWJ1dGlvbiBjaGFubmVscy4gfAoKLS0tCgojIyBEYXRhIFRhYmxlcwoKfCBUYWJsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIGFzc2Vzc21lbnRzIHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgNSB8IE9yZ2FuaXphdGlvbnMgYW5kIHBlcnNvbnMgcmVmZXJlbmNlZCB8CnwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCAzIHwgVGVjaG5vbG9naWVzIGFzc2Vzc2VkIHwKfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDEyIHwgQW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMgYW5kIHByZWRpY3Rpb25zIHwKfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMjUgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKLS0tCgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmJhc2UgPSBQYXRoKCIyMDAyLWFsdGVybmF0ZS1jb25zdW1lci1lbGVjdHJvbmljcy1jaGFubmVscy1wcGxpZXJzLWVtLWI5MDUyYiIpCgpzdHVkaWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL3N0dWRpZXMuY3N2IikKZW50aXRpZXMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvZW50aXRpZXMuY3N2IikKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL3RlY2hub2xvZ2llcy5jc3YiKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCmNvZGVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL2NvZGVzLmNzdiIpCgojIFNob3cgcHJlZGljdGlvbnMgdnMuIG91dGNvbWVzCnByZWRzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9ucy5vYnNlcnZhdGlvbl90eXBlID09ICJ2aWFiaWxpdHktcHJlZGljdGlvbiJdCm91dGNvbWVzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9ucy5vYnNlcnZhdGlvbl90eXBlID09ICJhY3R1YWwtb3V0Y29tZSJdCnByaW50KGYiUHJlZGljdGlvbnM6IHtsZW4ocHJlZHMpfSwgT3V0Y29tZXM6IHtsZW4ob3V0Y29tZXMpfSIpCmBgYAoKLS0tCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCj4gUnVzcyBDcmFpZy4gKkFsdGVybmF0ZSBDb25zdW1lciBFbGVjdHJvbmljcyBDaGFubmVscyBhbmQgU3VwcGxpZXJzIEVtZXJnZSwgVGhyZWF0ZW5pbmcgSW5jdW1iZW50cyouIEFiZXJkZWVuIEdyb3VwLCAyMDAyLTA3Lgo+IEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEwMDMxMTA5MzAvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMDcvMDcwMjAwMDguaHRtCj4gRGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQo+IExpY2Vuc2U6IENDLUJZLTQuMAoKLS0tCgojIyBNZXRob2RvbG9neQoKaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24KCipUaGlzIGRhdGFzZXQgd2FzIHByb2R1Y2VkIGJ5IHRoZSBBYmVyZGVlbiBHcm91cCBBcmNoaXZlIHByb2plY3QgdXNpbmcgdGhlIEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMuKgo=
+# Alternate Consumer Electronics Channels and Suppliers Emerge, Threatening Incumbents
+
+**Aberdeen Group Archive | Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2002-alternate-consumer-electronics-channels-ppliers-em-b9052b` |
+| Author | Russ Craig |
+| Date | 2002-07-11 |
+| Type | market-study |
+| Domain | consumer-electronics |
+| Methodology | industry-analysis, competitive-profiling, expert-opinion |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source | [Wayback Machine](https://web.archive.org/web/20021003110930/http://www.aberdeen.com:80/ab_abstracts/2002/07/07020008.htm) |
+
+---
+
+## Abstract
+
+This Aberdeen InSight, published July 2002, examines how cable operators, telecom companies, and direct-broadcast satellite providers were emerging as alternative consumer electronics channels, threatening incumbents like Best Buy, Circuit City, Sony, and Panasonic. The study argues that service and content providers were leveraging hardware bundles to deepen customer lock-in, and projects that emerging technologies would amplify long-term disruption of traditional CE retail channels.
+
+---
+
+## Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **high** | Presciently identified the service-provider-as-hardware-distributor model that became dominant over the subsequent two decades through cable set-top boxes, telco handset subsidies, and streaming device ecosystems. |
+| **Relevance** | **high** | The structural analysis of service/content providers displacing traditional CE channels remains directly applicable to current debates about Apple, Amazon, and streaming services as hardware distribution platforms. |
+| **Prescience** | **high** | The prediction that S&C providers would threaten traditional CE incumbents proved accurate: Circuit City went bankrupt in 2008, Best Buy survived only through transformation, while cable/telco hardware bundling and streaming device ecosystems (Roku, Fire TV) became dominant CE distribution channels. |
+
+---
+
+## Data Tables
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with assessments |
+| `data/entities.csv` | 5 | Organizations and persons referenced |
+| `data/technologies.csv` | 3 | Technologies assessed |
+| `data/observations.csv` | 12 | Analytical observations and predictions |
+| `data/codes.csv` | 25 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path("2002-alternate-consumer-electronics-channels-ppliers-em-b9052b")
+
+studies = pd.read_csv(base / "data/studies.csv")
+entities = pd.read_csv(base / "data/entities.csv")
+technologies = pd.read_csv(base / "data/technologies.csv")
+observations = pd.read_csv(base / "data/observations.csv")
+codes = pd.read_csv(base / "data/codes.csv")
+
+# Show predictions vs. outcomes
+preds = observations[observations.observation_type == "viability-prediction"]
+outcomes = observations[observations.observation_type == "actual-outcome"]
+print(f"Predictions: {len(preds)}, Outcomes: {len(outcomes)}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Russ Craig. *Alternate Consumer Electronics Channels and Suppliers Emerge, Threatening Incumbents*. Aberdeen Group, 2002-07.
+> Archived: https://web.archive.org/web/20021003110930/http://www.aberdeen.com:80/ab_abstracts/2002/07/07020008.htm
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0
+
+---
+
+## Methodology
+
+industry-analysis, competitive-profiling, expert-opinion
+
+*This dataset was produced by the Aberdeen Group Archive project using the Archival Ingest Skill v13.*

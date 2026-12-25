@@ -1,0 +1,103 @@
+AberdeenGroup
+
+
+                              Impact
+                                                                               May 4, 2000
+..............................................................................................
+
+
+         Avoiding the Children of ‘the Love Bug’ Requires
+            Event Triggers, Not Just Pattern Matching
+       On May 4, 2000, most businesses were assaulted by the most recent infection to
+          make its entry through e-mail. Trashing files on local PCs and network-
+       connected workgroup servers, the “Love Bug” is a combined virus/worm/Trojan
+            horse and the latest in a series of increasingly virulent cyber-attacks.
+          Unfortunately, the current state of anti-virus technology will not prevent
+                the children of the Love Bug from wreaking worse damage.
+
+Viruses Have Mutated                             In addition, most pictures in JPEG file
+The Love Bug is just one more indica-            format and audio files in MP2 and MP3
+tion that the authors of traditional             files were overwritten. Further, local PC
+viruses are becoming craftier — and              registry files were changed, and Web site
+their handiwork more lethal.                     registries were set to run the virus
+Sent as an attachment to e-mail, the             executable — a blank screen — for
+Love Bug appeared as a simple text file          visitors to the Web site.
+for most users. Hidden underneath the            The authors of viruses, once confining
+text file was a Visual Basic script that,        their work to simple macros and
+when clicked on, automatically:                  executables, are now using the underly-
+• Dropped an executable HTML                     ing technology businesses use to exploit
+    application onto the local disk;             the Internet to distribute new germs.
+• Replicated itself across the local             And, having moved beyond the simpler
+    network via the Internet Relay Chat          days when viruses were brought into an
+    network service to every e-mail              enterprise through floppies, the new,
+    address contained in the local PC’s          networked, executable scripts — similar
+    Outlook directory;                           to the Melissa mess last year — are now
+                                                 spreading around the globe in a single
+• Overwrote many other script files              work day.
+    residing on the local PC disk with the
+    virus itself; and                            Beyond the disturbance the Love Bug
+                                                 caused to affected businesses and users
+• Copied itself onto Microsoft                   is the question of whether current anti-
+    operating system directories to              virus (AV) solutions can be relied on to
+    rebirth itself every time the infected       inoculate an ever more interdependent
+    computer is rebooted.                        electronic world. Based on events of the
+
+
+© 2000 Aberdeen Group, Inc.                                            Telephone: 617 723 7890
+One Boston Place                                                             Fax: 617 723 7897
+Boston, Massachusetts 02108                                                 www.aberdeen.com
+AberdeenGroup
+                                                                                             Avoiding the Children
+                                         Impact                                                      of ‘the Love Bug’
+                                                                                                            May 4, 2000
+............................................................................................
+
+last year, it is obvious that current AV                          Modifying the underlying AV engine
+solutions are not up to the task.                                 from after-the-fact pattern matching to
+                                                                  real-time context event triggers will go a
+AV Pattern Recognition: Outdated!                                 long way toward bringing AV solutions
+Although AV suppliers are producing                               into the real world, where Internet
+more useful and valued products and                               distribution is understood by viral
+services today, the underlying technol-                           vermin. Adding context-sensitive event
+ogy implemented in traditional AV                                 triggers may not eliminate the need for
+products, pattern recognition, is a                               updated AV configuration files, but it
+technology and market failure in the age                          will be a big step forward from the
+of the Internet.                                                  current state of technology.
+Relying on a known database of patterns                           Suppliers currently capable of delivering
+or signatures, AV engines check bit                               context-sensitive triggers include
+patterns on disks and memory to                                   Computer Associates, Content Tech-
+determine whether a computer is                                   nologies, Finjan Security, Pelican
+infected. Once detected, AV solutions                             Security, and Tumbleweed (Worldtalk).
+inoculate the local computer from the                             In addition, some of the traditional AV
+virus.                                                            suppliers are developing similar
+Unfortunately, AV suppliers must know                             technology.
+what pattern to look for to inoculate a
+PC user from harm. Worse, the viral                               Can Microsoft Help?
+authors are disinclined to share their                            Microsoft shoulders some of the blame
+specialized creations with AV suppliers                           for the problems now afflicting PC users
+prior to unleashing virus bombs. As a                             throughout the world. Although it is not
+result, users are always at risk until new                        realistic to expect Microsoft to become a
+antidotes are available — after the                               supplier of AV solutions, it could
+infection — from AV suppliers.                                    provide users with default settings that
+                                                                  prevent script-based beasts from running
+New Technology Approach Needed                                    for specific applications and configura-
+Rather than pattern matching, it is time                          tions unless the user enables the scripts.
+for AV suppliers to introduce support
+for context-sensitive event triggers. For                         Aberdeen Conclusions
+example, the set of contexts for the                              AV suppliers and Microsoft need to
+recent Love Bug consisted of the tools                            cooperate to deliver the next generation
+the virus relied on, including Internet                           of context-event triggering technology —
+Chat Relay, Windows Scripting Host,                               before out-of-control and harmful
+and Visual Basic Script — among others.                           offspring of the Love Bug are
+The triggers for the Love Bug consisted                           unleashed!
+of writes to numerous file locations and                                                       — Jim Hurley
+directories in Windows 95, 98, and NT.
+
+
+
+
+Information contained in this publication has been obtained from sources Aberdeen believes to be reliable, but is not warranted
+by Aberdeen. Impact opinions reflect the analyst’s judgment at the time and are subject to change without notice. Unless
+otherwise noted, the entire contents of this publication are copyrighted by Aberdeen Group, Inc. and may not be reproduced,
+stored in a retrieval system, or transmitted in any form or by any means without prior written consent by Aberdeen Group, Inc.
+

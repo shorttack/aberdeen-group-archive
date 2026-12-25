@@ -1,1 +1,129 @@
-IyBNaWNyb3NvZnQgTlQvV2luZG93cyAyMDAwIE11bHRpLVVzZXIgQ29tcHV0aW5nCgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk5MTAwNTAyNTczMy9odHRwOi8vYWJlcmRlZW4uY29tOjgwL2FiX2NvbXBhbnkvaG90dG9waWNzL3dpbjIwMDBtdWx0aS93aW4yMDAwbXVsdGkuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMTk5OC0wNC0wMSAocmVwb3J0IHB1Ymxpc2hlZCBBcHJpbCAxOTk5LCBjb3ZlcmluZyAxOTk4IHJlc2VhcmNoKQo+IEF1dGhvcjogQWJlcmRlZW4gR3JvdXAKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKIyMjIE1pY3Jvc29mdCBOVC9XaW5kb3dzIDIwMDAgTXVsdGktVXNlciBDb21wdXRpbmcKCioqUHJpY2U6KiogJDg5NSB8ICoqUHVibGlzaGVkOioqIEFwcmlsIDE5OTkgfCAqKlBhZ2VzOioqIDkwCgpEdWUgdG8gc2lnbmlmaWNhbnQgdGVjaG5vbG9naWNhbCBpbXByb3ZlbWVudHMgbWFkZSBpbiBsYXRlIDE5OTcgYW5kIHRocm91Z2hvdXQgMTk5OCwgQWJlcmRlZW4gR3JvdXAgYmVsaWV2ZXMgdGhhdCAidGhpbi1jbGllbnQvc2VydmVyLWNlbnRyaWMiIG11bHRpLXVzZXIgYXJjaGl0ZWN0dXJlcyBhcmUgbm93IHBvaXNlZCB0byBiZWNvbWUgYnVzaW5lc3MtYWx0ZXJpbmcsIGNvbXBldGl0aXZlIHdlYXBvbnMuIERlc2lnbmVkIHRvIG1heGltaXplIG1hbmFnZW1lbnQgYW5kIGNvbnRyb2wgb2YgY2xpZW50IHBsYXRmb3JtcywgbXVsdGktdXNlciBhcmNoaXRlY3R1cmVzIGNhbiBlbmFibGUgYW4gb3JnYW5pemF0aW9uIHRvIG1hbmFnZSBpdHMgZW50aXJlIGVudGVycHJpc2UgZnJvbSBhIGNlbnRyYWwgc2VydmVyLCBvciBkZXBsb3kgc29tZSBhcHBsaWNhdGlvbnMgaW4gYSBtdWx0aS11c2VyIGNvbmZpZ3VyYXRpb24gYW5kIGFsbG93IG90aGVyIHByb2Nlc3Nvci1pbnRlbnNpdmUgYXBwbGljYXRpb25zIHJ1biBsb2NhbGx5IG9uIHRoZSBjbGllbnRzLiBXaXRoIHJlY2VudCBpbXByb3ZlbWVudHMgaW4gc2VydmVyIHBvd2VyLCBhbmQgaW1wcm92ZWQgV2luZG93cyB0ZXJtaW5hbCBoYW5kbGluZyBhcHBsaWNhdGlvbnMsIHRoaXMgYXJjaGl0ZWN0dXJlIGhhcyBiZWNvbWUgYSBmdWxseSB2aWFibGUgb3B0aW9uIGZvciBhZGRyZXNzaW5nIHRvZGF5J3MgYnVzaW5lc3MgYW5kIHRlY2hub2xvZ3kgbmVlZHMuCgpJbiBhIG5ldyA5MC1wYWdlIEFiZXJkZWVuIHJlcG9ydCBlbnRpdGxlZCAiTWljcm9zb2Z0IE5UL1dpbmRvd3MgMjAwMCBNdWx0aS1Vc2VyIENvbXB1dGluZyIsIEFiZXJkZWVuIEdyb3VwOgoKLSBEZWZpbmVzIG11bHRpLXVzZXIgY29tcHV0aW5nIHZpcy3DoC12aXMgTmV0d29yayBDb21wdXRpbmcsIFRoaW4tQ2xpZW50IENvbXB1dGluZywgYW5kIFNlcnZlci1DZW50cmljIENvbXB1dGluZzsKLSBBcnRpY3VsYXRlcyB0aGUgYmVuZWZpdHMgdGhhdCBJUyBtYW5hZ2VycyBzaG91bGQgZXhwZWN0IHRvIHJlY2VpdmUgZnJvbSB0aGlzIG1vZGUgb2YgY29tcHV0aW5nOwotIERlc2NyaWJlcyBtdWx0aS11c2VyIGNvbXB1dGluZyBmcm9tIGEgbWFya2V0LCB0ZWNobmljYWwsIGNvbXBldGl0aXZlLCBhbmQgcHJvZHVjdCBwZXJzcGVjdGl2ZTsKLSBFeGFtaW5lcyBhIHZhcmlldHkgb2YgcmVjZW50IHRlY2hub2xvZ3kgYW5kIG1hcmtldCBjaGFuZ2VzIHRoYXQgQWJlcmRlZW4gYmVsaWV2ZXMgd2lsbCBsZWFkIHRvIHNpZ25pZmljYW50bHkgaW5jcmVhc2VkIHJhdGVzIG9mIGFkb3B0aW9uIGZvciBtdWx0aS11c2VyIFdpbmRvd3MgMjAwMC1iYXNlZCBzZXJ2ZXJzIGluIHRoZSBmb3J0aGNvbWluZyB5ZWFyOwotIERpc2N1c3NlcyB3aGljaCB0eXBlcyBvZiBhcHBsaWNhdGlvbnMgYXJlIGJlc3Qgc3VpdGVkIGZvciBtdWx0aS11c2VyIE5ULWJhc2VkIGNvbXB1dGluZzsgYW5kLAotIFByb3ZpZGVzIGV2YWx1YXRpb24gY3JpdGVyaWEgdGhhdCBzaG91bGQgYXNzaXN0IElTIG1hbmFnZXJzIHRvIGRldGVybWluZSB3aGV0aGVyIG11bHRpLXVzZXIgTlQgY29tcHV0aW5nIGlzIGFwcHJvcHJpYXRlIGluIHRoZWlyIHJlc3BlY3RpdmUgZW50ZXJwcmlzZXMuCgpGdXJ0aGVyLCBBYmVyZGVlbiBoYXMgc3VydmV5ZWQgZG96ZW5zIG9mIElTIG1hbmFnZXJzIHRoYXQgbm93IHVzZSwgb3IgYXJlIGluIHRoZSBwcm9jZXNzIG9mIGV2YWx1YXRpbmcgTlQtYmFzZWQgbXVsdGktdXNlciBjb21wdXRpbmcgYXJjaGl0ZWN0dXJlIGZvciB1c2Ugd2l0aGluIHRoZWlyIGV4aXN0aW5nIGluZm9ybWF0aW9uIGluZnJhc3RydWN0dXJlLiBUaGVzZSBJUyBtYW5hZ2VycyBzaGFyZWQgc29tZSBvZiB0aGVpciBldmFsdWF0aW9uIGNyaXRlcmlhIHdpdGggQWJlcmRlZW4sIGFuZCBzdWdnZXN0ZWQgdGhhdCBuZXcgYWRvcHRlcnMgZXhhbWluZSBOVCBtdWx0aS11c2VyIGNvbXB1dGluZyBmcm9tIHNldmVyYWwgYW5nbGVzLCBzZWVraW5nIGFuc3dlcnMgdG8gdGhlIGZvbGxvd2luZyBxdWVzdGlvbnM6CgotIFdoYXQgYXJlIHRoZSB0ZWNobm9sb2dpY2FsIGFkdmFudGFnZXMgYW5kIGRpc2FkdmFudGFnZXMgb2YgYW4gTlQtYmFzZWQgbXVsdGktdXNlciBjb21wdXRpbmcgYXJjaGl0ZWN0dXJlIHZlcnN1cyBhIGNsaWVudC9zZXJ2ZXIgYXBwcm9hY2g/IChBIGNvbXBhcmF0aXZlIGFuYWx5c2lzIHJlZ2FyZGluZyBjbGllbnQvc2VydmVyIHZlcnN1cyB0aGluLWNsaWVudCBjb21wdXRpbmcgYXJjaGl0ZWN0dXJlcykuCi0gV2hhdCBhcmUgdGhlIGNvc3QtYWR2YW50YWdlcyBvciBkaXNhZHZhbnRhZ2VzIHJlbGF0ZWQgdG8gV2luZG93cyAyMDAwLWJhc2VkIG11bHRpLXVzZXIgY29tcHV0aW5nPwotIFdoYXQga2luZCBvZiBpbnZlc3RtZW50IHByb3RlY3Rpb24gaXMgb2ZmZXJlZCB1c2luZyB0aGlzIGFwcHJvYWNoPwotIEhvdyBzaG91bGQgYW4gSVMgYnV5ZXIgbWVhc3VyZSBUb3RhbC1Db3N0LW9mLU93bmVyc2hpcCAoVENPKSBpbiBhIG11bHRpLXVzZXIgY29tcHV0aW5nIGVudmlyb25tZW50PwotIFdoaWNoIGFwcGxpY2F0aW9uIHR5cGVzIGFyZSBjYW5kaWRhdGVzIGZvciBtdWx0aS11c2VyIGNvbmZpZ3VyYXRpb25zPwotIFdoYXQgYXJlIHRoZSBjdXJyZW50IHRlY2huaWNhbCBjYXBhYmlsaXRpZXMgb24gdGhlIGNsaWVudCBzaWRlIOKAlCBpbmNsdWRpbmcgYWR2YW50YWdlcyBhbmQgZGlzYWR2YW50YWdlcyBvZiB0aGluLWNsaWVudCB0ZWNobm9sb2dpZXMuIChOQ3MsIE5ldFBDcywgV0JUcywgc2VydmVycywgbmV0d29ya2luZyBoYXJkd2FyZSwgSmF2YSBhcHBsaWNhdGlvbnMsIHRoaW4tY2xpZW50IGVuYWJsaW5nIGNsaWVudC1zaWRlIGFuZCBzZXJ2ZXItc2lkZSBhcHBsaWNhdGlvbnMpPwotIFdoYXQgZG9lcyB0aGUgY29tcGV0aXRpdmUgZW52aXJvbm1lbnQgbG9vayBsaWtlPwotIFdobyBhcmUgdGhlIGtleSBhcHBsaWNhdGlvbiBzb2x1dGlvbnMgcHJvdmlkZXJzPwotIFdobyBhcmUgdGhlIGxlYWRpbmcgc3lzdGVtcyBzb2Z0d2FyZSBhbmQgaGFyZHdhcmUgc29sdXRpb25zIHByb3ZpZGVycz8KLSBXaG8gYXJlIHRoZSBsZWFkaW5nIHRoaW4tY2xpZW50IGRldmljZSBzdXBwbGllcnM/Ci0gSG93IGNhbiBtdWx0aS11c2VyIGNvbXB1dGluZyBmaXQgaW50byBhbiBleGlzdGluZyBpbmZvcm1hdGlvbiBpbmZyYXN0cnVjdHVyZT8gQXJlIHRoZXJlIGFueSBzeXN0ZW1zIGludGVncmF0aW9uIGlzc3Vlcywgb3IgYmFja3dhcmQgY29tcGF0aWJpbGl0eSBpc3N1ZXMgcmVsYXRlZCB0byBtdWx0aS11c2VyIHN5c3RlbSBkZXBsb3ltZW50PyBhbmQsCi0gV2hhdCBpcyB0aGUgcGFzdCwgcHJlc2VudCwgYW5kIGZ1dHVyZSBzdGF0dXMgb2YgdGhlIE5UIG9wZXJhdGluZyBlbnZpcm9ubWVudCBhcyByZWxhdGVkIHRvIFdpbmRvdyAyMDAwIG11bHRpLXVzZXIgY29tcHV0aW5nPwotIFdoYXQgYXJlIHRoZSByYW1pZmljYXRpb25zIG9mIGRlcGxveWluZyBXaW5kb3dzIDIwMDAtYmFzZWQgbXVsdGktdXNlciBjb21wdXRpbmcgdG8gdGhlIGV4aXN0aW5nIHN5c3RlbXMvbmV0d29ya2luZyBpbmZyYXN0cnVjdHVyZT8KLSBXaGF0IG5ldyBwcm9kdWN0cyBuZWVkIHRvIGJlIGV2YWx1YXRlZCAoaW5jbHVkaW5nIHNlcnZlcnMsIHRoaW4tY2xpZW50cyBhbmQgbXVsdGktdXNlciBzeXN0ZW1zIHNvZnR3YXJlIGFuZCBhcHBsaWNhdGlvbnMpPwotIFdobyBvZmZlcnMgd2hhdD8gKFdoaWNoIGNvbXBhbmllcyBzdXBwbHkgdGhlIHZhcmlvdXMgY29tcG9uZW50cyBuZWVkZWQgdG8gYXNzZW1ibGUgYSBXaW5kb3dzIDIwMDAtYmFzZWQgbXVsdGktdXNlciBlbnZpcm9ubWVudCk/Ci0gV2hpY2ggYXBwbGljYXRpb25zIGlkZWFsbHkgbGVuZCB0aGVtc2VsdmVzIHRvIHRoaXMgYXJjaGl0ZWN0dXJlPyBhbmQsCi0gV2hlcmUgYXJlIHRoZSBwb3RlbnRpYWwgY29zdCBzYXZpbmdzIGluIHRyYW5zaXRpb25pbmcgdG8gYSBXaW5kb3dzIDIwMDAtYmFzZWQgbXVsdGktdXNlciBjb25maWd1cmF0aW9uPwoKSW4gdGhpcyByZXBvcnQsIEFiZXJkZWVuIHByb3ZpZGVzIGJhY2tncm91bmQgZGF0YSB0aGF0IHdpbGwgc2VydmUgdG8gYXNzaXN0IElTIGRlY2lzaW9uLW1ha2VycyBpbiBhbnN3ZXJpbmcgdGhlIGFib3ZlIG1lbnRpb25lZCBxdWVzdGlvbnMuCgotLS0KCkFiZXJkZWVuIEdyb3VwLCBPbmUgQm9zdG9uIFBsYWNlLCBCb3N0b24sIE1BIDAyMTA4CkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0xOTk5IGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDE5OTgtbWljcm9zb2Z0LW50LXdpbmRvd3MtMjAwMC1tdWx0aS11c2VyLWNvbXB1dGluZy01ZjkxZTQgfAp8IHRpdGxlIHwgTWljcm9zb2Z0IE5UL1dpbmRvd3MgMjAwMCBNdWx0aS1Vc2VyIENvbXB1dGluZyB8CnwgYXV0aG9yIHwgQWJlcmRlZW4gR3JvdXAgfAp8IGRhdGUgfCAxOTk4LTA0LTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IHRoaW4tY2xpZW50LWNvbXB1dGluZyB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBmaWVsZC1yZXNlYXJjaCB8Cnwgc291cmNlX2ZpbGUgfCAxOTk4IE1pY3Jvc29mdCBOVDpXaW5kb3dzIDIwMDAgTXVsdGktVXNlciBDb21wdXRpbmcucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAncyAxOTk4LzE5OTkgcmVwb3J0IGV4YW1pbmVzIHRoZSBlbWVyZ2luZyBtYXJrZXQgZm9yIHRoaW4tY2xpZW50L3NlcnZlci1jZW50cmljIG11bHRpLXVzZXIgYXJjaGl0ZWN0dXJlcyBidWlsdCBvbiBNaWNyb3NvZnQgTlQgYW5kIFdpbmRvd3MgMjAwMC4gVGhlIHJlcG9ydCBhcmd1ZXMgdGhhdCB0ZWNobm9sb2dpY2FsIGltcHJvdmVtZW50cyBpbiBsYXRlIDE5OTcgYW5kIDE5OTggaGF2ZSBtYWRlIG11bHRpLXVzZXIgYXJjaGl0ZWN0dXJlcyB2aWFibGUgY29tcGV0aXRpdmUgd2VhcG9ucyBmb3IgZW50ZXJwcmlzZSBJUyBtYW5hZ2Vycy4gSXQgc3VydmV5cyBJUyBtYW5hZ2VycyBhbHJlYWR5IGV2YWx1YXRpbmcgTlQgbXVsdGktdXNlciBjb21wdXRpbmcgYW5kIHByb2ZpbGVzIHZlbmRvcnMgc3VwcGx5aW5nIGNvbXBvbmVudHMgZm9yIFdpbmRvd3MgMjAwMC1iYXNlZCBtdWx0aS11c2VyIGVudmlyb25tZW50cy4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IG1lZGl1bSB8IEFiZXJkZWVuIHdhcyBhbiBlYXJseSBhdXRob3JpdGF0aXZlIHZvaWNlIG9uIHRoaW4tY2xpZW50IGNvbXB1dGluZyBhdCBhIHBpdm90YWwgbW9tZW50OyB0aGlzIHJlcG9ydCBoZWxwZWQgSVMgZGVjaXNpb24tbWFrZXJzIGV2YWx1YXRlIGEgbmFzY2VudCBidXQgc3RyYXRlZ2ljYWxseSBpbXBvcnRhbnQgYXJjaGl0ZWN0dXJlIGJlZm9yZSBXaW5kb3dzIDIwMDAgc2hpcHBlZC4gfAp8ICoqUmVsZXZhbmNlKiogfCBtZWRpdW0gfCBUaGUgVENPIGFuYWx5c2lzIGZyYW1ld29yayBhbmQgbXVsdGktdXNlciB2cy4gY2xpZW50L3NlcnZlciB0cmFkZS1vZmYgbWV0aG9kb2xvZ3kgcmVtYWluIGluc3RydWN0aXZlOyBzcGVjaWZpYyB2ZW5kb3IgcHJvZmlsZXMgYW5kIFdpbmRvd3MgMjAwMCBkZXRhaWxzIGFyZSBoaXN0b3JpY2FsbHkgZGF0ZWQuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBBYmVyZGVlbidzIHByZWRpY3Rpb24gdGhhdCBtdWx0aS11c2VyIFdpbmRvd3MgTlQgYXJjaGl0ZWN0dXJlcyB3b3VsZCBiZWNvbWUgJ2J1c2luZXNzLWFsdGVyaW5nIGNvbXBldGl0aXZlIHdlYXBvbnMnIHByb3ZlZCBicm9hZGx5IGNvcnJlY3Qg4oCUIHRlcm1pbmFsIHNlcnZpY2VzIGFuZCBDaXRyaXggTWV0YUZyYW1lIGJlY2FtZSBtYWluc3RyZWFtIGVudGVycHJpc2UgdGVjaG5vbG9naWVzIGJ5IDIwMDAtMjAwMi4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiBNdWx0aS11c2VyIGFyY2hpdGVjdHVyZSBhZG9wdGlvbiBmb3JlY2FzdAotICoqQ2xhaW1lZDoqKiBTaWduaWZpY2FudGx5IGluY3JlYXNlZCByYXRlcyBvZiBhZG9wdGlvbiBmb3IgbXVsdGktdXNlciBXaW5kb3dzIDIwMDAtYmFzZWQgc2VydmVycyBleHBlY3RlZCBpbiBmb3J0aGNvbWluZyB5ZWFyCi0gKipZZWFyOioqIDE5OTgKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMToqKiBNdWx0aS11c2VyIFdpbmRvd3MgMjAwMCBhZG9wdGlvbgotICoqUmVzdWx0OioqIFdpbmRvd3MgMjAwMCBUZXJtaW5hbCBTZXJ2aWNlcyBhbmQgQ2l0cml4IE1ldGFGcmFtZSBhY2hpZXZlZCB3aWRlc3ByZWFkIGVudGVycHJpc2UgYWRvcHRpb24gMjAwMC0yMDAyCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBXaW5kb3dzIDIwMDAgc2hpcHBlZCBGZWJydWFyeSAxNywgMjAwMDsgVGVybWluYWwgU2VydmljZXMgYmVjYW1lIGEgc3RhbmRhcmQgV2luZG93cyBTZXJ2ZXIgZmVhdHVyZTsgQ2l0cml4IE1ldGFGcmFtZSBiZWNhbWUgdGhlIGRvbWluYW50IGVudGVycHJpc2UgdGhpbi1jbGllbnQgbWlkZGxld2FyZQoKKipQcmVkaWN0aW9uIDI6KiogV2luZG93cyAyMDAwIGFzIGZ1dHVyZSBvZiBOVCBtdWx0aS11c2VyIGNvbXB1dGluZwotICoqQ2xhaW1lZDoqKiBOVCA1LjAvV2luZG93cyAyMDAwIHdpbGwgZHJpdmUgc2lnbmlmaWNhbnRseSBpbmNyZWFzZWQgYWRvcHRpb24gb2YgbXVsdGktdXNlciBhcmNoaXRlY3R1cmVzCi0gKipZZWFyOioqIDE5OTgKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDI6KiogV2luZG93cyAyMDAwIHJlbGVhc2UgdGltaW5nCi0gKipSZXN1bHQ6KiogV2luZG93cyAyMDAwIHJlbGVhc2VkIHRvIG1hbnVmYWN0dXJpbmcgRGVjZW1iZXIgMTUsIDE5OTk7IGdlbmVyYWwgYXZhaWxhYmlsaXR5IEZlYnJ1YXJ5IDE3LCAyMDAwIOKAlCB3aXRoaW4gQWJlcmRlZW4ncyBwcm9qZWN0ZWQgdGltZWZyYW1lCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBTb3VyY2U6IE1pY3Jvc29mdCBwcmVzcyByZWxlYXNlLCBEZWNlbWJlciAxNSwgMTk5OSAoaHR0cHM6Ly9uZXdzLm1pY3Jvc29mdC5jb20vc291cmNlLzE5OTkvMTIvMTUvbWljcm9zb2Z0LXJlbGVhc2VzLXdpbmRvd3MtMjAwMC10by1tYW51ZmFjdHVyaW5nLykKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICgzKQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhDTCBUZWNobm9sb2dpZXMgKHZpYSBIYXJ0ZS1IYW5rcyAyMDAxKSB8CnwgTWljcm9zb2Z0IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgQ2l0cml4IFN5c3RlbXMgfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNikKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgV2luZG93cyBOVCA0LjAgfCBwbGF0Zm9ybSB8IE1pY3Jvc29mdCB8IG1hdHVyZSB8IG9ic29sZXRlIHwKfCBXaW5kb3dzIDIwMDAgKE5UIDUuMCkgfCBwbGF0Zm9ybSB8IE1pY3Jvc29mdCB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IENpdHJpeCBXaW5GcmFtZSAvIE1ldGFGcmFtZSB8IGFwcGxpY2F0aW9uIHwgQ2l0cml4IFN5c3RlbXMgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBXaW5kb3dzIFRlcm1pbmFsIFNlcnZpY2VzIHwgcGxhdGZvcm0gfCBNaWNyb3NvZnQgfCBlbWVyZ2luZyB8IGxlZ2FjeS1zdXBwb3J0ZWQgfAp8IFRoaW4gQ2xpZW50IERldmljZSAoV0JUL05DL05ldFBDKSB8IHBsYXRmb3JtIHwgTXVsdGlwbGUgfCBlbWVyZ2luZyB8IGxlZ2FjeS1zdXBwb3J0ZWQgfAp8IEphdmEgQ2xpZW50IEFwcGxpY2F0aW9ucyB8IGFwcGxpY2F0aW9uIHwgU3VuIE1pY3Jvc3lzdGVtcyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTUKLSBCeSB0eXBlOiB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDIpLCB2aWFiaWxpdHktcHJlZGljdGlvbiAoMiksIGFjdHVhbC1vdXRjb21lICgyKSwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDIpLCBmcmFtZXdvcmstZmFjdG9yICgzKSwgZXhwZXJ0LW9waW5pb24gKDEpLCBtYXJrZXQtZGF0YSAoMSksIGZpZWxkLXJlc2VhcmNoIGJhc2lzIG5vdGVkIGluIGV4cGVydC1vcGluaW9uIHJvdwo=
+# Microsoft NT/Windows 2000 Multi-User Computing
+
+> Archived from: https://web.archive.org/web/19991005025733/http://aberdeen.com:80/ab_company/hottopics/win2000multi/win2000multi.htm
+> Original publication date: 1998-04-01 (report published April 1999, covering 1998 research)
+> Author: Aberdeen Group
+
+---
+
+## Original Document Text
+
+### Microsoft NT/Windows 2000 Multi-User Computing
+
+**Price:** $895 | **Published:** April 1999 | **Pages:** 90
+
+Due to significant technological improvements made in late 1997 and throughout 1998, Aberdeen Group believes that "thin-client/server-centric" multi-user architectures are now poised to become business-altering, competitive weapons. Designed to maximize management and control of client platforms, multi-user architectures can enable an organization to manage its entire enterprise from a central server, or deploy some applications in a multi-user configuration and allow other processor-intensive applications run locally on the clients. With recent improvements in server power, and improved Windows terminal handling applications, this architecture has become a fully viable option for addressing today's business and technology needs.
+
+In a new 90-page Aberdeen report entitled "Microsoft NT/Windows 2000 Multi-User Computing", Aberdeen Group:
+
+- Defines multi-user computing vis-à-vis Network Computing, Thin-Client Computing, and Server-Centric Computing;
+- Articulates the benefits that IS managers should expect to receive from this mode of computing;
+- Describes multi-user computing from a market, technical, competitive, and product perspective;
+- Examines a variety of recent technology and market changes that Aberdeen believes will lead to significantly increased rates of adoption for multi-user Windows 2000-based servers in the forthcoming year;
+- Discusses which types of applications are best suited for multi-user NT-based computing; and,
+- Provides evaluation criteria that should assist IS managers to determine whether multi-user NT computing is appropriate in their respective enterprises.
+
+Further, Aberdeen has surveyed dozens of IS managers that now use, or are in the process of evaluating NT-based multi-user computing architecture for use within their existing information infrastructure. These IS managers shared some of their evaluation criteria with Aberdeen, and suggested that new adopters examine NT multi-user computing from several angles, seeking answers to the following questions:
+
+- What are the technological advantages and disadvantages of an NT-based multi-user computing architecture versus a client/server approach? (A comparative analysis regarding client/server versus thin-client computing architectures).
+- What are the cost-advantages or disadvantages related to Windows 2000-based multi-user computing?
+- What kind of investment protection is offered using this approach?
+- How should an IS buyer measure Total-Cost-of-Ownership (TCO) in a multi-user computing environment?
+- Which application types are candidates for multi-user configurations?
+- What are the current technical capabilities on the client side — including advantages and disadvantages of thin-client technologies. (NCs, NetPCs, WBTs, servers, networking hardware, Java applications, thin-client enabling client-side and server-side applications)?
+- What does the competitive environment look like?
+- Who are the key application solutions providers?
+- Who are the leading systems software and hardware solutions providers?
+- Who are the leading thin-client device suppliers?
+- How can multi-user computing fit into an existing information infrastructure? Are there any systems integration issues, or backward compatibility issues related to multi-user system deployment? and,
+- What is the past, present, and future status of the NT operating environment as related to Window 2000 multi-user computing?
+- What are the ramifications of deploying Windows 2000-based multi-user computing to the existing systems/networking infrastructure?
+- What new products need to be evaluated (including servers, thin-clients and multi-user systems software and applications)?
+- Who offers what? (Which companies supply the various components needed to assemble a Windows 2000-based multi-user environment)?
+- Which applications ideally lend themselves to this architecture? and,
+- Where are the potential cost savings in transitioning to a Windows 2000-based multi-user configuration?
+
+In this report, Aberdeen provides background data that will serve to assist IS decision-makers in answering the above mentioned questions.
+
+---
+
+Aberdeen Group, One Boston Place, Boston, MA 02108
+All material copyright © 1996-1999 by Aberdeen Group, Inc. All rights reserved.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 1998-microsoft-nt-windows-2000-multi-user-computing-5f91e4 |
+| title | Microsoft NT/Windows 2000 Multi-User Computing |
+| author | Aberdeen Group |
+| date | 1998-04-01 |
+| type | market-study |
+| subject_domain | thin-client-computing |
+| methodology | industry-analysis, competitive-profiling, field-research |
+| source_file | 1998 Microsoft NT:Windows 2000 Multi-User Computing.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group's 1998/1999 report examines the emerging market for thin-client/server-centric multi-user architectures built on Microsoft NT and Windows 2000. The report argues that technological improvements in late 1997 and 1998 have made multi-user architectures viable competitive weapons for enterprise IS managers. It surveys IS managers already evaluating NT multi-user computing and profiles vendors supplying components for Windows 2000-based multi-user environments.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Aberdeen was an early authoritative voice on thin-client computing at a pivotal moment; this report helped IS decision-makers evaluate a nascent but strategically important architecture before Windows 2000 shipped. |
+| **Relevance** | medium | The TCO analysis framework and multi-user vs. client/server trade-off methodology remain instructive; specific vendor profiles and Windows 2000 details are historically dated. |
+| **Prescience** | high | Aberdeen's prediction that multi-user Windows NT architectures would become 'business-altering competitive weapons' proved broadly correct — terminal services and Citrix MetaFrame became mainstream enterprise technologies by 2000-2002. |
+
+### Prescience Detail
+
+**Prediction 1:** Multi-user architecture adoption forecast
+- **Claimed:** Significantly increased rates of adoption for multi-user Windows 2000-based servers expected in forthcoming year
+- **Year:** 1998
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** Multi-user Windows 2000 adoption
+- **Result:** Windows 2000 Terminal Services and Citrix MetaFrame achieved widespread enterprise adoption 2000-2002
+- **Confidence:** verified
+- **Notes:** Windows 2000 shipped February 17, 2000; Terminal Services became a standard Windows Server feature; Citrix MetaFrame became the dominant enterprise thin-client middleware
+
+**Prediction 2:** Windows 2000 as future of NT multi-user computing
+- **Claimed:** NT 5.0/Windows 2000 will drive significantly increased adoption of multi-user architectures
+- **Year:** 1998
+- **Confidence at time:** high
+
+**Actual Outcome 2:** Windows 2000 release timing
+- **Result:** Windows 2000 released to manufacturing December 15, 1999; general availability February 17, 2000 — within Aberdeen's projected timeframe
+- **Confidence:** verified
+- **Notes:** Source: Microsoft press release, December 15, 1999 (https://news.microsoft.com/source/1999/12/15/microsoft-releases-windows-2000-to-manufacturing/)
+
+### Entities Referenced (3)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | HCL Technologies (via Harte-Hanks 2001) |
+| Microsoft Corporation | company | active | — |
+| Citrix Systems | company | active | — |
+
+### Technologies Referenced (6)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Windows NT 4.0 | platform | Microsoft | mature | obsolete |
+| Windows 2000 (NT 5.0) | platform | Microsoft | emerging | obsolete |
+| Citrix WinFrame / MetaFrame | application | Citrix Systems | emerging | obsolete |
+| Windows Terminal Services | platform | Microsoft | emerging | legacy-supported |
+| Thin Client Device (WBT/NC/NetPC) | platform | Multiple | emerging | legacy-supported |
+| Java Client Applications | application | Sun Microsystems | emerging | active |
+
+### Observation Summary
+
+- Total observations: 15
+- By type: technology-assessment (2), viability-prediction (2), actual-outcome (2), strategy-classification (2), framework-factor (3), expert-opinion (1), market-data (1), field-research basis noted in expert-opinion row

@@ -1,0 +1,395 @@
+Information Security:
+ Market and Supplier
+      Dynamics
+     Aberdeen Group, Inc.
+      One Boston Place
+     Boston, Mass. 02108
+       (617) 723-7890
+Aberdeen Group Services
+
+
+
+
+                  AberdeenGroup   2
+         Aberdeen’s
+       Network Services
+Application Development
+Strategic Data Management
+Internet Infrastructure
+Information Security
+Middleware
+Network Operating Systems
+Systems & Network Management
+
+
+
+                               AberdeenGroup   3
+            Aberdeen Group
+            Security Services
+Market and technology needs and trends analysis
+Market positioning and messaging
+Vertical and solution-segment market spending plans
+Business plans, due diligence and acquisitions
+Cost of ownership studies and evaluations
+Market research
+   Qualitative and quantititative, product, branding, testing, pricing,
+     distribution channels, users
+Seminars
+Sales force and channel training
+Competitive analysis
+                                                       AberdeenGroup   4
+                   Agenda
+
+Solution categories
+Spending
+Spending drivers
+New common infrastructure
+Managing risk, not technology
+Decision makers
+Supplier dynamics
+Consolidation
+Summary
+
+
+                                AberdeenGroup   5
+                 Current Security
+                Solution Categories
+     User and                                           User access and
+application access                                    transaction controls
+Customers, employees
+partners and suppliers
+
+
+
+                   Application
+                                                   Resource
+                  environments
+                                                      and
+                       and
+                                                  information
+                  access routes
+                                                access controls
+
+                                  Information
+
+                            Management controls
+
+
+             Risk management, recovery and business continuity tools
+
+
+                         Risk management tools                    AberdeenGroup   6
+       1997 Security Spending
+
+   $4,285 million                                       User access and
+                                                      transaction controls
+
+
+
+   Services
+6%, $264 million                                    72%
+
+                             Information         $3,071 million
+
+
+                         22%      $950 million
+
+          Risk management, recovery and business continuity
+                                                          AberdeenGroup   7
+       2000 Security Spending
+
+$10,005 million                                         User access and
+                                                      transaction controls
+CAGR: 24%, 1997-2000
+
+   Services
+7%, $700 million                                   72%
+
+                             Information        $7,204 million
+
+
+                         21%      $2,101 million
+
+          Risk management, recovery and business continuity
+                                                         AberdeenGroup   8
+      Drivers for Spending
+
+New processes driving security spending
+  Electronic business-process integration
+     Common Web and Net-based infrastructures
+Managing risk, not technology
+  Protecting the reputation of the enterprise
+     Less expensive than market re-branding
+  Protecting critical business relationships
+     Information exchanged with customers, suppliers and
+       partners
+  Protecting the core by managing risk
+     Strategic information and business advantage
+
+                                                AberdeenGroup   9
+       Common Infrastructure
+                       Flexibility                                    Lower cost
+Web is becoming the
+ common
+
+
+                          Business Partners   Suppliers   Customers        Employees
+
+
+
+
+    Security now
+ key for maintaining
+ business advantage
+                       Adaptability                              Interoperability
+                                                           AberdeenGroup     10
+                Managing Risk,
+                Not Technology
+
+Manage critical functions
+                                                     Monitor              Manage
+
+Monitor sensitive functions
+                         NonInformation
+                             critical   and proceduresCritical
+Ignore everything else
+                                                      Ignore               Monitor
+
+
+
+
+                                               Low                                    High
+                                                        Non-employee access
+                                                                 AberdeenGroup   11
+            Decision Makers:
+                 IS Executives
+Responsible for security decision
+  Avoiding
+     many technology components and suppliers
+     large retraining expense
+     long deployment cycles
+     personal risk
+  Willing to reward consolidation
+     and will over the next three years
+  Traditional production values are imperative
+     scalability, manageability, reliability, serviceability and
+       availability
+                                                     AberdeenGroup   12
+         Decision Makers:
+   Business Unit Executives
+Involved in security purchase decision
+  Protecting
+     core business advantages
+     key supplier and customer relationships
+  Controlling new application budgets
+     security cannot become an impediment to
+      business
+  Looking to IS for guidance
+     and challenging IS for alternatives
+
+                                           AberdeenGroup   13
+         Decision Makers:
+          Financial Officers
+Involved in security purchase decision
+  Motivated by
+     managing risk
+  Responsible for
+     audit practices and procedures
+  Looking to advice from
+     big 5 firms
+  Staff involved with
+     policies and procedures
+
+                                      AberdeenGroup   14
+       Supplier Dynamics
+
+Suppliers of Access Control Solutions
+Suppliers of Risk Management Solutions
+Cross Category Suppliers
+
+
+
+
+                                   AberdeenGroup   15
+                     Access Controls
+      Current solution
+        categories
+Identification and authentication
+Information access control for:
+    Applications              Identification credentials and
+                                 authentication systems                    Cryptography
+    Information                                                            tools and kits
+    Servers                                       Information
+                                                access controls
+Virtual private networks                                    Virtual private
+                                                                networks
+Firewalls and network access
+  controls
+                                         Firewalls and NW access controls
+Cryptography tools and kits
+
+
+
+                                                                  AberdeenGroup   16
+           Access Control Suppliers
+3Com, ActivCard, Ascend, ASG, Atalla, Aventail, Axent, Baltimore, Bay,
+Bull, BDM, BelSign, BrainTree, CertCo, Certicom, Checkpoint,
+Chrysalis, Cisco, Computer Associates, CryptoCard,
+CyberGuard, CyberSafe, Cylink, Dascom, Data Card, Data General,
+EagleEye, Entegrity, enCommerce, Entrust, Fortress, GemPlus,
+Gradient, GTE, Hewlett Packard, IBM, Internet Dynamics, KeyTronic,
+Knowledge Group, KyberPass, Microsoft, Memco, National Registry,
+nCipher, Netect, Netegrity, NetGuard, Netscape, Network-1,
+Network Associates, New Dimension, Novell, Norman, PassGo,
+Platinum, Racal, RSA, Sagus, Shumann, Schlumberger,
+Secure Computing,Security Dynamics, Sun Microsystems, Time Step,
+Tivoli, Trident, V-One, ValiCert, Vasco, Who?Vision, World Card,
+Xcert, VeriFone, VeriSign . . . . . .
+
+
+
+                                                     AberdeenGroup   17
+                        Which Supplier?
+
+
+
+3Com, ActivCard, Ascend, ASG, Atalla, Aventail, Axent, Baltimore, Bay,
+Bull, BDM, BelSign, BrainTree, CertCo, Certicom, Checkpoint,
+Chrysalis, Cisco, Computer Associates, CryptoCard,
+CyberGuard, CyberSafe, Cylink, Dascom, Data Card, Data General,
+EagleEye, Entegrity, enCommerce, Entrust, Fortress, GemPlus,
+Gradient, GTE, Hewlett Packard, IBM, Internet Dynamics, KeyTronic,
+Knowledge Group, KyberPass, Microsoft, Memco, National Registry,
+nCipher, Netect, Netegrity, NetGuard, Netscape, Network-1,
+Network Associates, New Dimension, Novell, Norman, PassGo,
+Platinum, Racal, RSA, Sagus, Shumann, Schlumberger,
+Secure Computing,Security Dynamics, Sun Microsystems, Time Step,
+Tivoli, Trident, V-One, ValiCert, Vasco, Who?Vision, World Card,
+Xcert, VeriFone, VeriSign . . . . . .
+
+                                                                         AberdeenGroup   18
+         Risk Management Tools
+Current solution categories
+Virus scanning and recovery
+Object and applet scanning and
+ containment
+Network, system and application
+  scanning and response
+Intrusion detection and response
+Vulnerability assessment and
+ response
+
+
+
+
+                   Network     Intrusion     Audit
+      Anti virus                                           Applet
+                   scanning    detection       &
+                                                          controls
+                                           accounting
+                                                        AberdeenGroup   19
+            Risk Management
+              Tool Suppliers
+
+
+
+Axent, Bull, Centrax, Cisco, Computer Associates, CytWare,
+Eliashim, e-Safe, Finjan, IBM, ISS, Memco,
+Network Associates, Norman, Security Dynamics, SAIC,
+Security-7, Symantec, Trend Micro . . .
+
+
+
+
+                                             AberdeenGroup   20
+                Which Supplier?
+
+
+Axent, Bull, Centrax, Cisco, Computer Associates,
+CytWare, Eliashim, e-Safe, Finjan, IBM, ISS, Memco,
+Network Associates, Norman, Security Dynamics,
+SAIC, Security-7, Symantec, Trend Micro . . .
+
+
+
+
+                                                      AberdeenGroup   21
+    Cross-category Suppliers
+                                    Access controls
+
+
+
+Axent, Bull, Cisco, Computer Associates, IBM, Memco,
+Network Associates, Norman, Security Dynamics
+
+
+
+
+               Risk management tools AberdeenGroup   22
+            Which Supplier?
+
+
+Axent, Bull, Cisco, Computer Associates,
+IBM, Memco, Network Associates, Norman,
+Security Dynamics
+
+
+
+
+                                           AberdeenGroup   23
+               Consolidation
+Supplier consolidation
+  The big get bigger
+     breadth of product line and depth of channels
+Solution category consolidation
+  Sub categories merge due to functionality-overlap
+     e.g., anti virus and applet scanning
+  Embedded solutions reduce market need for some
+   stand-alone solutions
+     e.g., firewalls into routers and operating systems
+  New stand-alone solutions are crowned
+     e.g., vulnerability/intrusion detection and response
+
+                                                          AberdeenGroup   24
+          Consolidation
+
+Sub-categories are redefined due to
+  Market dynamics
+  Supplier consolidation
+  Solution packaging
+
+ Results:
+  Some suppliers become road-kill
+     e.g., Dr. Solomon, Haystack Labs, etc
+  Others emerge as new category leaders
+     Internet Security Systems, VeriSign, etc
+
+
+                                                AberdeenGroup   25
+                Summary
+
+Spending CAGR: 24% through 2000
+                      but
+Far too many suppliers for IS to manage
+  IS executives reward suppliers that can meet the bulk
+    of their needs
+
+
+
+
+                                          AberdeenGroup   26
+                Summary
+
+Market share dramatically altered
+  Solutions for Web-transformation are rewarded
+  Sub-categories undergo dramatic redefinition
+
+Winners
+  MUST identify new solution categories
+  Respond rapidly to market shifts
+  Invest in brand-awareness
+
+
+
+                                          AberdeenGroup   27
+

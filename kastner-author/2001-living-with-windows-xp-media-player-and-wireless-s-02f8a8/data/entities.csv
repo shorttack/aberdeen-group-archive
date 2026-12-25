@@ -1,4 +1,4 @@
 "entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
-"microsoft-corporation","Microsoft Corporation","company","enterprise-software","active","","1975-present","2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8","Publisher of Windows XP; subject of study"
-"peter-kastner","Peter S. Kastner","person","IT-research","active","","1988-2005","2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8","Aberdeen Group Chief Research Officer; author; PSK initials in filename"
+"microsoft","Microsoft Corporation","company","enterprise-software","active","","1975-present","2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8","Publisher of Windows XP; subject of study"
+"peter-s-kastner","Peter S. Kastner","person","IT-research","active","","1988-2005","2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8","Aberdeen Group Chief Research Officer; author; PSK initials in filename"
 "aberdeen-group","Aberdeen Group","firm","IT-research","acquired","Aberdeen Strategy & Research (Harte-Hanks)","1988-2014","2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8","Publisher; 260 Franklin Street Boston MA"

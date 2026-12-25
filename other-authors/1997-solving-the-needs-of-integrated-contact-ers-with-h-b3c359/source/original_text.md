@@ -1,1 +1,88 @@
-IyBTb2x2aW5nIHRoZSBOZWVkcyBvZiBJbnRlZ3JhdGVkIENvbnRhY3QgQ2VudGVycyB3aXRoIEhld2xldHQtUGFja2FyZCBTbWFydCBDb250YWN0Cgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MTIwNTIzMjQxMy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9hYnN0cmFjdC85NzEwMDE5My5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAxOTk3Cj4gQXV0aG9yOiBIdWdoIEJpc2hvcCAoQWJlcmRlZW4gR3JvdXApCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCiMjIyBBYnN0cmFjdDogUHJvZmlsZQoKKipIZXdsZXR0LVBhY2thcmQgQ29tcGFueSDigJQgRWxlY3Ryb25pYyBCdXNpbmVzcyBTb2Z0d2FyZSBPcmdhbml6YXRpb24qKgoKKipTb2x2aW5nIHRoZSBOZWVkcyBvZiBJbnRlZ3JhdGVkIENvbnRhY3QgQ2VudGVycyB3aXRoIEhld2xldHQtUGFja2FyZCBTbWFydCBDb250YWN0KioKCk9yZ2FuaXphdGlvbnMgbG9va2luZyB0byBmb3JnZSBjbG9zZXIgcmVsYXRpb25zaGlwcyB3aXRoIHRoZWlyIGN1c3RvbWVycyByZWNvZ25pemUgdGhhdCB0aGV5IG11c3QgY29uc2lzdGVudGx5IHByb3ZpZGUgdGhlIGhpZ2hlc3QgbGV2ZWxzIG9mIHNlcnZpY2UgYW5kIHN1cHBvcnQuIEludGVncmF0ZWQgc29sdXRpb25zIGNlbnRlcnMgYXJlIGluY3JlYXNpbmdseSB2aWV3ZWQgYXMgYSBjcml0aWNhbCBwaWVjZSBpbiBtZWV0aW5nIHRoaXMgb2JqZWN0aXZlLiBIZXdsZXR0LVBhY2thcmQgaGFzIGEgY2xlYXIgdW5kZXJzdGFuZGluZyBvZiB0aGlzIG1hbmRhdGUgYW5kIGlzIGluIGFuIGV4Y2VsbGVudCBwb3NpdGlvbiB0byBjYXBpdGFsaXplIG9uIGl0IHdpdGggU21hcnQgQ29udGFjdC4KCkhQJ3MgU21hcnQgQ29udGFjdCBzb2x1dGlvbiBvZmZlcnMgYSB1bmlxdWUgY29tYmluYXRpb24gb2YgYWR2YW5jZWQgbWlkZGxld2FyZSwgZXh0ZW5zaXZlIHByb2Zlc3Npb25hbCBzZXJ2aWNlcywgaGFyZHdhcmUgYW5kIG5ldHdvcmtpbmcgZXF1aXBtZW50LiBNb3N0IGltcG9ydGFudCBpcyBIUCdzIGFiaWxpdHkgdG8gYnJpbmcgYSBjb21wbGV0ZSBzb2x1dGlvbiB0byBpdHMgY2xpZW50cyBhbmQgdG8gYWN0IGFzIGFuIHVtYnJlbGxhIG9yZ2FuaXphdGlvbiBieSBpbnRlZ3JhdGluZyB0aGUgbXVsdGlwbGUgc29mdHdhcmUgcHJvZHVjdHMgZnJvbSBzdXBwbGllcnMgdGhhdCBhcmUgcGFydCBvZiB0aGUgU21hcnQgQ29udGFjdCBwYXJ0bmVyc2hpcCBwcm9ncmFtIOKAlCBwcm92aWRpbmcgdXNlciBvcmdhbml6YXRpb25zIGEgc2luZ2xlIHBvaW50IG9mIGNvbnRhY3QgZm9yIGRlcGxveWluZyBDSVMuIFRoZSBmYWN0IHRoYXQgSGV3bGV0dC1QYWNrYXJkIHJlY29nbml6ZXMgdGhhdCBpdCBuZWVkcyBwYXJ0bmVycyB0byBkZWxpdmVyIGEgY29tcGxldGUgc29sdXRpb24gaXMgYSBjcml0aWNhbCBlbGVtZW50IG9mIFNtYXJ0IENvbnRhY3QuIEhld2xldHQtUGFja2FyZCB0YWtlcyBhIGNvbGxhYm9yYXRpdmUgYXBwcm9hY2ggaW4gY29tYmluaW5nIGJlc3Qtb2YtYnJlZWQgc29mdHdhcmUgYW5kIHNlcnZpY2VzIGZyb20gaXRzIHBhcnRuZXJzIHdpdGggaXRzIG93biBhZHZhbmNlZCBDdXN0b21lciBDb250YWN0IE1pZGRsZXdhcmUgKENDTSkuIEl0IGlzIGJlY2F1c2UgU21hcnQgQ29udGFjdCBpcyBzbyBjb21wcmVoZW5zaXZlIHRoYXQgdXNlciBvcmdhbml6YXRpb25zIGFyZSB0dXJuaW5nIHRvIEhQIHdoZW4gYnVpbGRpbmcgY3VzdG9tZXItZm9jdXNlZCBjb250YWN0IGNlbnRlcnMgZm9yIGNvbXBldGl0aXZlIGFkdmFudGFnZS4KCipSZXF1ZXN0IGEgY29weSBvZiB0aGlzIEFiZXJkZWVuIHB1YmxpY2F0aW9uKgoKKkh1Z2ggQmlzaG9wKgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCBocC1zbWFydC1jb250YWN0LWIzYzM1OSB8CnwgdGl0bGUgfCBTb2x2aW5nIHRoZSBOZWVkcyBvZiBJbnRlZ3JhdGVkIENvbnRhY3QgQ2VudGVycyB3aXRoIEhld2xldHQtUGFja2FyZCBTbWFydCBDb250YWN0IHwKfCBhdXRob3IgfCBIdWdoIEJpc2hvcCAoQWJlcmRlZW4gR3JvdXApIHwKfCBkYXRlIHwgMTk5Ny0wMS0wMSB8CnwgdHlwZSB8IG1hcmtldC1zdHVkeSB8Cnwgc3ViamVjdF9kb21haW4gfCBjb250YWN0LWNlbnRlci10ZWNobm9sb2d5IHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBleHBlcnQtb3BpbmlvbiwgY29tcGV0aXRpdmUtcHJvZmlsaW5nIHwKfCBzb3VyY2VfZmlsZSB8IDE5OTcgU29sdmluZyB0aGUgTmVlZHMgb2YgSW50ZWdyYXRlZCBDb250YWN0Li4uZXJzIHdpdGggSGV3bGV0dC1QYWNrYXJkIFNtYXJ0IENvbnRhY3QgcHJhLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwIHByb2ZpbGVzIEhQJ3MgU21hcnQgQ29udGFjdCBzb2x1dGlvbiBmb3IgaW50ZWdyYXRlZCBjb250YWN0IGNlbnRlcnMsIGFzc2Vzc2luZyBpdHMgcG9zaXRpb24gaW4gYSBuYXNjZW50IGJ1dCBzdHJhdGVnaWNhbGx5IGltcG9ydGFudCBtYXJrZXQuIEhQIFNtYXJ0IENvbnRhY3QgY29tYmluZWQgYWR2YW5jZWQgQ3VzdG9tZXIgQ29udGFjdCBNaWRkbGV3YXJlIChDQ00pIHdpdGggcHJvZmVzc2lvbmFsIHNlcnZpY2VzLCBoYXJkd2FyZSwgbmV0d29ya2luZywgYW5kIGEgcGFydG5lciBlY29zeXN0ZW0gdG8gZGVsaXZlciBhIGNvbXBsZXRlIGNvbnRhY3QgY2VudGVyIHNvbHV0aW9uLiBBYmVyZGVlbidzIEh1Z2ggQmlzaG9wIGFyZ3VlcyBIUCdzIGNvbGxhYm9yYXRpdmUgYmVzdC1vZi1icmVlZCBhcHByb2FjaCBhbmQgYWJpbGl0eSB0byBwcm92aWRlIGEgc2luZ2xlIHBvaW50IG9mIGNvbnRhY3QgZm9yIGRlcGxveWluZyBDdXN0b21lciBJbnRlcmFjdGlvbiBTb2x1dGlvbnMgKENJUykgZGlmZmVyZW50aWF0ZWQgaXQgZnJvbSBwb2ludC1wcm9kdWN0IGNvbXBldGl0b3JzLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgbWVkaXVtIHwgUHVibGlzaGVkIGF0IHRoZSBlbWVyZ2VuY2Ugb2YgdGhlIGludGVncmF0ZWQgY29udGFjdCBjZW50ZXIgbWFya2V0OyBIUCB3YXMgYSBtYWpvciB2ZW5kb3IgYW5kIHRoaXMgQWJlcmRlZW4gcHJvZmlsZSBzaGFwZWQgZW50ZXJwcmlzZSBwdXJjaGFzZSBkZWNpc2lvbnMgYXQgYSBwaXZvdGFsIG1vbWVudCBpbiBDUk0gdGVjaG5vbG9neSBoaXN0b3J5LiB8CnwgKipSZWxldmFuY2UqKiB8IGxvdyB8IEhQIGRpdmVzdGVkIGl0cyBzb2Z0d2FyZSBidXNpbmVzc2VzOyBTbWFydCBDb250YWN0IGFzIGEgcHJvZHVjdCBsaW5lIGRpZCBub3Qgc3Vydml2ZTsgSFAgRW50ZXJwcmlzZSBzZXBhcmF0ZWQgZnJvbSBIUCBJbmMuIGluIDIwMTUuIFRoZSBjb250YWN0IGNlbnRlciBtYXJrZXQgbWF0dXJlZCBhcm91bmQgQXZheWEsIEdlbmVzeXMsIENpc2NvIOKAlCBub3QgSFAuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGxvdyB8IEFiZXJkZWVuIHByZWRpY3RlZCBIUCBTbWFydCBDb250YWN0IHdvdWxkIGJlIGEgbGVhZGluZyBpbnRlZ3JhdGVkIGNvbnRhY3QgY2VudGVyIHNvbHV0aW9uOyBIUCBzdWJzZXF1ZW50bHkgZXhpdGVkIHRoZSBjb250YWN0IGNlbnRlciBzb2Z0d2FyZSBtYXJrZXQgYW5kIHRoZSBwcm9kdWN0IGRpZCBub3QgYWNoaWV2ZSBkb21pbmFudCBtYXJrZXQgcG9zaXRpb24uIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogSFAgU21hcnQgQ29udGFjdCBtYXJrZXQgdmlhYmlsaXR5Ci0gKipDbGFpbWVkOioqIFVzZXIgb3JnYW5pemF0aW9ucyB0dXJuaW5nIHRvIEhQIHdoZW4gYnVpbGRpbmcgY3VzdG9tZXItZm9jdXNlZCBjb250YWN0IGNlbnRlcnMgZm9yIGNvbXBldGl0aXZlIGFkdmFudGFnZQotICoqWWVhcjoqKiAxOTk3Ci0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogSFAgU21hcnQgQ29udGFjdCBwcm9kdWN0IG91dGNvbWUKLSAqKlJlc3VsdDoqKiBIUCBleGl0ZWQgY29udGFjdCBjZW50ZXIgc29mdHdhcmUgbWFya2V0IGluIGVhcmx5IDIwMDBzOyBTbWFydCBDb250YWN0IGRpc2NvbnRpbnVlZDsgSFAgcmVzdHJ1Y3R1cmVkIGFuZCBkaXZlc3RlZCBzb2Z0d2FyZSB1bml0cwotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogVGhlIGNvbnRhY3QgY2VudGVyIG1hcmtldCBjb25zb2xpZGF0ZWQgYXJvdW5kIEF2YXlhLCBHZW5lc3lzLCBhbmQgQ2lzY28g4oCUIG5vdCBIUC4gSFAncyBFbGVjdHJvbmljIEJ1c2luZXNzIFNvZnR3YXJlIE9yZ2FuaXphdGlvbiB3YXMgZGlzc29sdmVkIGR1cmluZyBIUCdzIG1ham9yIHN0cmF0ZWdpYyByZWFsaWdubWVudHMuCgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoMykKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgSGV3bGV0dC1QYWNrYXJkIENvbXBhbnkgfCBjb21wYW55IHwgc3BsaXQgfCBIUCBJbmMuIC8gSFBFICgyMDE1KSB8CnwgSFAgRWxlY3Ryb25pYyBCdXNpbmVzcyBTb2Z0d2FyZSBPcmdhbml6YXRpb24gfCBjb21wYW55IHwgZGlzc29sdmVkIHwg4oCUIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhmUyBSZXNlYXJjaCAvIEFiZXJkZWVuIChIYXJ0ZS1IYW5rcykgfAoKIyMjIFRlY2hub2xvZ2llcyBSZWZlcmVuY2VkICgzKQoKfCBUZWNobm9sb2d5IHwgQ2F0ZWdvcnkgfCBWZW5kb3IgfCBMaWZlY3ljbGUgKGF0IHN0dWR5KSB8IExpZmVjeWNsZSAoY3VycmVudCkgfAp8LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBIUCBTbWFydCBDb250YWN0IHwgYXBwbGljYXRpb24gfCBIZXdsZXR0LVBhY2thcmQgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBIUCBDdXN0b21lciBDb250YWN0IE1pZGRsZXdhcmUgKENDTSkgfCBmcmFtZXdvcmsgfCBIZXdsZXR0LVBhY2thcmQgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBJbnRlZ3JhdGVkIENvbnRhY3QgQ2VudGVyIFBsYXRmb3JtIHwgZnJhbWV3b3JrIHwgdmFyaW91cyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTAKLSBCeSB0eXBlOiBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMiksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoMiksIGV4cGVydC1vcGluaW9uICgzKSwgbWFya2V0LWRhdGEgKDEpLCB2aWFiaWxpdHktcHJlZGljdGlvbiAoMSksIGFjdHVhbC1vdXRjb21lICgyKQo=
+# Solving the Needs of Integrated Contact Centers with Hewlett-Packard Smart Contact
+
+> Archived from: https://web.archive.org/web/19981205232413/http://www.aberdeen.com:80/research/abstract/97100193.htm
+> Original publication date: 1997
+> Author: Hugh Bishop (Aberdeen Group)
+
+---
+
+## Original Document Text
+
+### Abstract: Profile
+
+**Hewlett-Packard Company — Electronic Business Software Organization**
+
+**Solving the Needs of Integrated Contact Centers with Hewlett-Packard Smart Contact**
+
+Organizations looking to forge closer relationships with their customers recognize that they must consistently provide the highest levels of service and support. Integrated solutions centers are increasingly viewed as a critical piece in meeting this objective. Hewlett-Packard has a clear understanding of this mandate and is in an excellent position to capitalize on it with Smart Contact.
+
+HP's Smart Contact solution offers a unique combination of advanced middleware, extensive professional services, hardware and networking equipment. Most important is HP's ability to bring a complete solution to its clients and to act as an umbrella organization by integrating the multiple software products from suppliers that are part of the Smart Contact partnership program — providing user organizations a single point of contact for deploying CIS. The fact that Hewlett-Packard recognizes that it needs partners to deliver a complete solution is a critical element of Smart Contact. Hewlett-Packard takes a collaborative approach in combining best-of-breed software and services from its partners with its own advanced Customer Contact Middleware (CCM). It is because Smart Contact is so comprehensive that user organizations are turning to HP when building customer-focused contact centers for competitive advantage.
+
+*Request a copy of this Aberdeen publication*
+
+*Hugh Bishop*
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | hp-smart-contact-b3c359 |
+| title | Solving the Needs of Integrated Contact Centers with Hewlett-Packard Smart Contact |
+| author | Hugh Bishop (Aberdeen Group) |
+| date | 1997-01-01 |
+| type | market-study |
+| subject_domain | contact-center-technology |
+| methodology | industry-analysis, expert-opinion, competitive-profiling |
+| source_file | 1997 Solving the Needs of Integrated Contact...ers with Hewlett-Packard Smart Contact pra.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group profiles HP's Smart Contact solution for integrated contact centers, assessing its position in a nascent but strategically important market. HP Smart Contact combined advanced Customer Contact Middleware (CCM) with professional services, hardware, networking, and a partner ecosystem to deliver a complete contact center solution. Aberdeen's Hugh Bishop argues HP's collaborative best-of-breed approach and ability to provide a single point of contact for deploying Customer Interaction Solutions (CIS) differentiated it from point-product competitors.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Published at the emergence of the integrated contact center market; HP was a major vendor and this Aberdeen profile shaped enterprise purchase decisions at a pivotal moment in CRM technology history. |
+| **Relevance** | low | HP divested its software businesses; Smart Contact as a product line did not survive; HP Enterprise separated from HP Inc. in 2015. The contact center market matured around Avaya, Genesys, Cisco — not HP. |
+| **Prescience** | low | Aberdeen predicted HP Smart Contact would be a leading integrated contact center solution; HP subsequently exited the contact center software market and the product did not achieve dominant market position. |
+
+### Prescience Detail
+
+**Prediction 1:** HP Smart Contact market viability
+- **Claimed:** User organizations turning to HP when building customer-focused contact centers for competitive advantage
+- **Year:** 1997
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** HP Smart Contact product outcome
+- **Result:** HP exited contact center software market in early 2000s; Smart Contact discontinued; HP restructured and divested software units
+- **Confidence:** verified
+- **Notes:** The contact center market consolidated around Avaya, Genesys, and Cisco — not HP. HP's Electronic Business Software Organization was dissolved during HP's major strategic realignments.
+
+### Entities Referenced (3)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Hewlett-Packard Company | company | split | HP Inc. / HPE (2015) |
+| HP Electronic Business Software Organization | company | dissolved | — |
+| Aberdeen Group | firm | acquired | HfS Research / Aberdeen (Harte-Hanks) |
+
+### Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| HP Smart Contact | application | Hewlett-Packard | emerging | obsolete |
+| HP Customer Contact Middleware (CCM) | framework | Hewlett-Packard | emerging | obsolete |
+| Integrated Contact Center Platform | framework | various | emerging | active |
+
+### Observation Summary
+
+- Total observations: 10
+- By type: strategy-classification (2), technology-assessment (2), expert-opinion (3), market-data (1), viability-prediction (1), actual-outcome (2)

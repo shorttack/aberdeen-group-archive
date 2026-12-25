@@ -1,1 +1,70 @@
-IyBTZWNvbmQtR2VuZXJhdGlvbiBQREFzOiBJdCdzIEhpZ2ggVGltZSBmb3IgV2lyZWxlc3MKCioqQWJlcmRlZW4gR3JvdXAgSW5TaWdodCB8IE1hcmNoIDI1LCAyMDAyKioKCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IFN0dWR5IElEIHwgMjAwMi1zZWNvbmQtZ2VuZXJhdGlvbi1wZGFzLWl0LXMtaGlnaC10aW1lLWZvci13aXJlbGVzcy1jNjU2M2YgfAp8IEF1dGhvcihzKSB8IElzYWFjIFJvIHwKfCBEYXRlIHwgMjAwMi0wMy0yNSB8CnwgVHlwZSB8IG1hcmtldC1zdHVkeSB8CnwgRG9tYWluIHwgbW9iaWxlLWNvbXB1dGluZyB8CnwgTWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcyB8CnwgTGljZW5zZSB8IENDLUJZLTQuMCB8CnwgSW1wb3J0YW5jZSB8IGhpZ2ggfAp8IFJlbGV2YW5jZSB8IGhpZ2ggfAp8IFByZXNjaWVuY2UgfCBoaWdoIHwKCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBhc3Nlc3NlZCB0aGUgUERBIG1hcmtldCBpbiBlYXJseSAyMDAyIGFuZCBhcmd1ZWQgdGhhdCBmaXJzdC1nZW5lcmF0aW9uIGRldmljZXMgKGZvY3VzZWQgb24gcGVyc29uYWwgaW5mb3JtYXRpb24gbWFuYWdlbWVudCkgd2VyZSBpbnN1ZmZpY2llbnQgYW1pZCB0aGUgSVQgc3BlbmRpbmcgZG93bnR1cm4uIFRoZSBzdHVkeSBwcmVkaWN0cyB0aGF0IDIwMDIgd2lsbCBiZSB0aGUgeWVhciB2ZW5kb3JzIGRlbGl2ZXIgaW50ZWdyYXRlZCB3aXJlbGVzcyBQSU0gYW5kIGUtbWFpbCBmdW5jdGlvbmFsaXR5IGluIGEgc2VjdXJlIGVudGVycHJpc2UgbWFubmVyLiBBYmVyZGVlbiByZXZpZXdzIHdpcmVsZXNzIFBEQSBkZXZpY2VzIGZyb20gUGFsbSwgSGFuZHNwcmluZywgYW5kIE1pY3Jvc29mdCBhbmQgaGlnaGxpZ2h0cyB0aGUgaW1wZW5kaW5nIGFycml2YWwgb2YgcGFja2FnZWQgZW50ZXJwcmlzZSBtb2JpbGl0eSBzb2x1dGlvbnMuCgojIyBEYXRhIFRhYmxlcyBTdW1tYXJ5Cgp8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCBhc3Nlc3NtZW50cyB8CnwgZGF0YS9lbnRpdGllcy5jc3YgfCA1IHwgT3JnYW5pemF0aW9uczogUGFsbSwgSGFuZHNwcmluZywgTW90aWVudCwgTWljcm9zb2Z0LCBBYmVyZGVlbiB8CnwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgNiB8IFRlY2hub2xvZ2llczogUGFsbSBPUywgUG9ja2V0IFBDLCBQREEsIFBJTSwgRW50ZXJwcmlzZSBNb2JpbGl0eSwgV2lyZWxlc3MgRW1haWwgfAp8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDE0IHwgRnJhbWV3b3JrIGZhY3RvcnMsIHByZWRpY3Rpb25zLCBhbmQgdmVyaWZpZWQgb3V0Y29tZXMgfAp8IGRhdGEvY29kZXMuY3N2IHwgMTggfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCgpzdHVkaWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL3N0dWRpZXMuY3N2JykpCmVudGl0aWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL2VudGl0aWVzLmNzdicpKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvdGVjaG5vbG9naWVzLmNzdicpKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpKQpjb2RlcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9jb2Rlcy5jc3YnKSkKCnByaW50KGYiU3R1ZHk6IHtzdHVkaWVzWyd0aXRsZSddLmlsb2NbMF19IikKcHJpbnQoZiJQcmVzY2llbmNlOiB7c3R1ZGllc1sncHJlc2NpZW5jZSddLmlsb2NbMF19IikKCiMgRW50aXR5IHN0YXR1cyBicmVha2Rvd24KcHJpbnQoZW50aXRpZXNbWydlbnRpdHlfbmFtZScsICdzdGF0dXMnLCAnc3VjY2Vzc29yJ11dLnRvX3N0cmluZygpKQpgYGAKCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgTWV0aG9kb2xvZ3kKClRoaXMgSW5TaWdodCBpcyBhbiBhYnN0cmFjdC9zdW1tYXJ5IG9mIGEgZnVsbCBBYmVyZGVlbiByZXBvcnQgcmV2aWV3aW5nIHRoZSB3aXJlbGVzcyBQREEgbWFya2V0IGFzIG9mIE1hcmNoIDIwMDIuIE1ldGhvZG9sb2d5IGlzIGluZHVzdHJ5IGFuYWx5c2lzIGNvdmVyaW5nIGNvbXBldGl0aXZlIGRldmljZSBsYW5kc2NhcGUsIGVudGVycHJpc2UgcmVxdWlyZW1lbnRzIChST0ksIHNlY3VyaXR5KSwgYW5kIGVtZXJnaW5nIHdpcmVsZXNzIGludGVncmF0aW9uIGNhcGFiaWxpdGllcy4KCiMjIENpdGF0aW9uCgo+IFJvLCBJLiAoMjAwMiwgTWFyY2ggMjUpLiAqU2Vjb25kLUdlbmVyYXRpb24gUERBczogSXQncyBIaWdoIFRpbWUgZm9yIFdpcmVsZXNzKi4gQWJlcmRlZW4gR3JvdXAgSW5TaWdodC4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAzMDIxMjE3NTIyMS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wMy8wMzAyMDAxMy5odG0KPgo+IERhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KPiBMaWNlbnNlOiBDQy1CWS00LjAg4oCUIGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvCg==
+# Second-Generation PDAs: It's High Time for Wireless
+
+**Aberdeen Group InSight | March 25, 2002**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2002-second-generation-pdas-it-s-high-time-for-wireless-c6563f |
+| Author(s) | Isaac Ro |
+| Date | 2002-03-25 |
+| Type | market-study |
+| Domain | mobile-computing |
+| Methodology | industry-analysis |
+| License | CC-BY-4.0 |
+| Importance | high |
+| Relevance | high |
+| Prescience | high |
+
+## Abstract
+
+Aberdeen Group assessed the PDA market in early 2002 and argued that first-generation devices (focused on personal information management) were insufficient amid the IT spending downturn. The study predicts that 2002 will be the year vendors deliver integrated wireless PIM and e-mail functionality in a secure enterprise manner. Aberdeen reviews wireless PDA devices from Palm, Handspring, and Microsoft and highlights the impending arrival of packaged enterprise mobility solutions.
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| data/studies.csv | 1 | Study-level metadata with assessments |
+| data/entities.csv | 5 | Organizations: Palm, Handspring, Motient, Microsoft, Aberdeen |
+| data/technologies.csv | 6 | Technologies: Palm OS, Pocket PC, PDA, PIM, Enterprise Mobility, Wireless Email |
+| data/observations.csv | 14 | Framework factors, predictions, and verified outcomes |
+| data/codes.csv | 18 | Controlled vocabulary |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Prescience: {studies['prescience'].iloc[0]}")
+
+# Entity status breakdown
+print(entities[['entity_name', 'status', 'successor']].to_string())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Methodology
+
+This InSight is an abstract/summary of a full Aberdeen report reviewing the wireless PDA market as of March 2002. Methodology is industry analysis covering competitive device landscape, enterprise requirements (ROI, security), and emerging wireless integration capabilities.
+
+## Citation
+
+> Ro, I. (2002, March 25). *Second-Generation PDAs: It's High Time for Wireless*. Aberdeen Group InSight. Archived: https://web.archive.org/web/20030212175221/http://www.aberdeen.com:80/ab_abstracts/2002/03/03020013.htm
+>
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/

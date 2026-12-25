@@ -1,1 +1,35 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJRQUNlbnRlcjogQXV0b21hdGVkIFNvZnR3YXJlIFF1YWxpdHkgRnJvbSBTdGFydCB0byBGaW5pc2giLAogICJkZXNjcmlwdGlvbiI6ICJBYmVyZGVlbiBHcm91cCBwcm9maWxlcyBDb21wdXdhcmUncyBRQUNlbnRlciBhdXRvbWF0ZWQgc29mdHdhcmUgdGVzdGluZyBzdWl0ZS4gRG9jdW1lbnRzIFFBUnVuLCBRQVN0cmVzcywgUUFMb2FkLCBRQURpcmVjdG9yLCBRQVRyYWNrLCBRQUhpcGVyc3RhdGlvbiBhbmQgUUFQbGF5YmFjayBjb21wb25lbnRzLiBJbmNsdWRlcyBjb21wZXRpdGl2ZSBhbmFseXNpcyB2cyBNZXJjdXJ5IEludGVyYWN0aXZlLCBTUUEsIGFuZCBTZWd1ZS4gQ29udGFpbnMgQWJlcmRlZW4gcmVzZWFyY2ggc2hvd2luZyA1MC03NSUgdGVzdGluZyBjb3N0IHJlZHVjdGlvbiBmcm9tIGF1dG9tYXRlZCB0ZXN0aW5nLiIsCiAgImNyZWF0b3IiOiB7CiAgICAiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwKICAgICJuYW1lIjogIkFiZXJkZWVuIEdyb3VwIgogIH0sCiAgInB1Ymxpc2hlciI6IHsKICAgICJAdHlwZSI6ICJPcmdhbml6YXRpb24iLAogICAgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAiCiAgfSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIxOTk3LTAxLTAxIiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgInVybCI6ICJodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTMxMjUvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvY3FhL2JvZHkuaHRtIiwKICAiZGlzdHJpYnV0aW9uIjogWwogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgImNvbnRlbnRVcmwiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IgogICAgfQogIF0sCiAgImtleXdvcmRzIjogWyJhdXRvbWF0ZWQgc29mdHdhcmUgdGVzdGluZyIsICJRQUNlbnRlciIsICJDb21wdXdhcmUiLCAiTWVyY3VyeSBJbnRlcmFjdGl2ZSIsICJZMksgdGVzdGluZyIsICJjbGllbnQtc2VydmVyIHRlc3RpbmciLCAibWFpbmZyYW1lIHRlc3RpbmciLCAic29mdHdhcmUgcXVhbGl0eSBhc3N1cmFuY2UiLCAiMTk5NyJdLAogICJ0ZW1wb3JhbENvdmVyYWdlIjogIjE5OTciLAogICJ2YXJpYWJsZU1lYXN1cmVkIjogWwogICAgInN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uIiwKICAgICJ2aWFiaWxpdHktcHJlZGljdGlvbiIsCiAgICAidGVjaG5vbG9neS1hc3Nlc3NtZW50IiwKICAgICJiZW5jaG1hcmstcmVzdWx0IiwKICAgICJtYXJrZXQtZGF0YSIsCiAgICAiZnJhbWV3b3JrLWZhY3RvciIsCiAgICAiZXhwZXJ0LW9waW5pb24iCiAgXQp9Cg==
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "QACenter: Automated Software Quality From Start to Finish",
+  "description": "Aberdeen Group profiles Compuware's QACenter automated software testing suite. Documents QARun, QAStress, QALoad, QADirector, QATrack, QAHiperstation and QAPlayback components. Includes competitive analysis vs Mercury Interactive, SQA, and Segue. Contains Aberdeen research showing 50-75% testing cost reduction from automated testing.",
+  "creator": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "datePublished": "1997-01-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://web.archive.org/web/19970604113125/http://www.aberdeen.com:80/secure/profiles/1997/cqa/body.htm",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": ["automated software testing", "QACenter", "Compuware", "Mercury Interactive", "Y2K testing", "client-server testing", "mainframe testing", "software quality assurance", "1997"],
+  "temporalCoverage": "1997",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "benchmark-result",
+    "market-data",
+    "framework-factor",
+    "expert-opinion"
+  ]
+}

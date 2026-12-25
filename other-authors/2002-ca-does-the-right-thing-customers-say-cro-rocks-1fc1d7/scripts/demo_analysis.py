@@ -1,1 +1,102 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKRGVtbyBBbmFseXNpcyBTY3JpcHQKU3R1ZHk6IENBIERvZXMgdGhlIFJpZ2h0IFRoaW5nOyBDdXN0b21lcnMgU2F5IENSTyBSb2NrcwpBYmVyZGVlbiBHcm91cCBJblNpZ2h0LCBOb3ZlbWJlciAyMDAxCkF1dGhvcjogVmFsZXJpZSBPJ0Nvbm5lbGwKRGF0YXNldCBJRDogMjAwMi1jYS1kb2VzLXRoZS1yaWdodC10aGluZy1jdXN0b21lcnMtc2F5LWNyby1yb2Nrcy0xZmMxZDcKIiIiCmltcG9ydCBvcwppbXBvcnQgY3N2CmltcG9ydCBzeXMKZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgZGVmYXVsdGRpY3QKCkJBU0VfRElSID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCkRBVEFfRElSID0gb3MucGF0aC5qb2luKEJBU0VfRElSLCAnLi4nLCAnZGF0YScpCgoKZGVmIGxvYWRfY3N2KGZpbGVuYW1lKToKICAgIHBhdGggPSBvcy5wYXRoLmpvaW4oREFUQV9ESVIsIGZpbGVuYW1lKQogICAgd2l0aCBvcGVuKHBhdGgsIG5ld2xpbmU9JycsIGVuY29kaW5nPSd1dGYtOCcpIGFzIGY6CiAgICAgICAgcmV0dXJuIGxpc3QoY3N2LkRpY3RSZWFkZXIoZikpCgoKZGVmIG1haW4oKToKICAgIHByaW50KCI9IiAqIDYwKQogICAgcHJpbnQoIkRFTU8gQU5BTFlTSVM6IENBIERvZXMgdGhlIFJpZ2h0IFRoaW5nOyBDdXN0b21lcnMgU2F5IENSTyBSb2NrcyIpCiAgICBwcmludCgiQWJlcmRlZW4gR3JvdXAgSW5TaWdodCwgTm92ZW1iZXIgMjAwMSIpCiAgICBwcmludCgiPSIgKiA2MCkKCiAgICBzdHVkaWVzID0gbG9hZF9jc3YoJ3N0dWRpZXMuY3N2JykKICAgIGVudGl0aWVzID0gbG9hZF9jc3YoJ2VudGl0aWVzLmNzdicpCiAgICB0ZWNobm9sb2dpZXMgPSBsb2FkX2NzdigndGVjaG5vbG9naWVzLmNzdicpCiAgICBvYnNlcnZhdGlvbnMgPSBsb2FkX2Nzdignb2JzZXJ2YXRpb25zLmNzdicpCiAgICBjb2RlcyA9IGxvYWRfY3N2KCdjb2Rlcy5jc3YnKQoKICAgICMgU3R1ZHkgc3VtbWFyeQogICAgc3R1ZHkgPSBzdHVkaWVzWzBdCiAgICBwcmludChmIlxuU3R1ZHk6IHtzdHVkeVsndGl0bGUnXX0iKQogICAgcHJpbnQoZiJBdXRob3I6IHtzdHVkeVsnYXV0aG9yJ119IikKICAgIHByaW50KGYiRGF0ZToge3N0dWR5WydkYXRlJ119IikKICAgIHByaW50KGYiRG9tYWluOiB7c3R1ZHlbJ3N1YmplY3RfZG9tYWluJ119IikKICAgIHByaW50KGYiSW1wb3J0YW5jZToge3N0dWR5WydpbXBvcnRhbmNlJ119IOKAlCB7c3R1ZHlbJ2ltcG9ydGFuY2VfcmF0aW9uYWxlJ11bOjgwXX0uLi4iKQogICAgcHJpbnQoZiJSZWxldmFuY2U6IHtzdHVkeVsncmVsZXZhbmNlJ119IOKAlCB7c3R1ZHlbJ3JlbGV2YW5jZV9yYXRpb25hbGUnXVs6ODBdfS4uLiIpCiAgICBwcmludChmIlByZXNjaWVuY2U6IHtzdHVkeVsncHJlc2NpZW5jZSddfSDigJQge3N0dWR5WydwcmVzY2llbmNlX3JhdGlvbmFsZSddWzo4MF19Li4uIikKCiAgICBwcmludChmIlxuRW50aXRpZXMgKHtsZW4oZW50aXRpZXMpfSk6IikKICAgIGZvciBlIGluIGVudGl0aWVzOgogICAgICAgIHByaW50KGYiICB7ZVsnZW50aXR5X25hbWUnXX0gW3tlWydlbnRpdHlfdHlwZSddfV0g4oCUIHN0YXR1czoge2VbJ3N0YXR1cyddfSIpCgogICAgcHJpbnQoZiJcblRlY2hub2xvZ2llcyAoe2xlbih0ZWNobm9sb2dpZXMpfSk6IikKICAgIGZvciB0IGluIHRlY2hub2xvZ2llczoKICAgICAgICBwcmludChmIiAge3RbJ3RlY2hfbmFtZSddfSBbe3RbJ2NhdGVnb3J5J119XSDigJQge3RbJ2xpZmVjeWNsZV9hdF9zdHVkeSddfSAtPiB7dFsnbGlmZWN5Y2xlX2N1cnJlbnQnXX0iKQoKICAgICMgT2JzZXJ2YXRpb24gYnJlYWtkb3duCiAgICBwcmludChmIlxuT2JzZXJ2YXRpb25zICh7bGVuKG9ic2VydmF0aW9ucyl9KToiKQogICAgb2JzX3R5cGVzID0gZGVmYXVsdGRpY3QoaW50KQogICAgZm9yIG8gaW4gb2JzZXJ2YXRpb25zOgogICAgICAgIG9ic190eXBlc1tvWydvYnNlcnZhdGlvbl90eXBlJ11dICs9IDEKICAgIGZvciBvdHlwZSwgY291bnQgaW4gc29ydGVkKG9ic190eXBlcy5pdGVtcygpLCBrZXk9bGFtYmRhIHg6IC14WzFdKToKICAgICAgICBwcmludChmIiAge290eXBlfToge2NvdW50fSIpCgogICAgIyBSZWZlcmVudGlhbCBpbnRlZ3JpdHkKICAgIHByaW50KCJcbi0tLSBSZWZlcmVudGlhbCBJbnRlZ3JpdHkgQ2hlY2sgLS0tIikKICAgIGVudGl0eV9pZHMgPSB7ZVsnZW50aXR5X2lkJ10gZm9yIGUgaW4gZW50aXRpZXN9CiAgICB0ZWNoX2lkcyA9IHt0Wyd0ZWNoX2lkJ10gZm9yIHQgaW4gdGVjaG5vbG9naWVzfQogICAgY29kZV9pZHMgPSB7Y1snY29kZV9pZCddIGZvciBjIGluIGNvZGVzfQogICAgZXJyb3JzID0gMAoKICAgIGZvciBvIGluIG9ic2VydmF0aW9uczoKICAgICAgICBpZiBvWydlbnRpdHlfaWQnXSBhbmQgb1snZW50aXR5X2lkJ10gbm90IGluIGVudGl0eV9pZHM6CiAgICAgICAgICAgIHByaW50KGYiICBbRVJST1JdIGVudGl0eV9pZCAne29bJ2VudGl0eV9pZCddfScgaW4gb2JzIHtvWydvYnNfaWQnXX0gbm90IGluIGVudGl0aWVzLmNzdiIpCiAgICAgICAgICAgIGVycm9ycyArPSAxCiAgICAgICAgaWYgb1sndGVjaF9pZCddIGFuZCBvWyd0ZWNoX2lkJ10gbm90IGluIHRlY2hfaWRzOgogICAgICAgICAgICBwcmludChmIiAgW0VSUk9SXSB0ZWNoX2lkICd7b1sndGVjaF9pZCddfScgaW4gb2JzIHtvWydvYnNfaWQnXX0gbm90IGluIHRlY2hub2xvZ2llcy5jc3YiKQogICAgICAgICAgICBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bJ29ic2VydmF0aW9uX3R5cGUnXSBub3QgaW4gY29kZV9pZHM6CiAgICAgICAgICAgIHByaW50KGYiICBbRVJST1JdIG9icyB0eXBlICd7b1snb2JzZXJ2YXRpb25fdHlwZSddfScgbm90IGluIGNvZGVzLmNzdiIpCiAgICAgICAgICAgIGVycm9ycyArPSAxCiAgICAgICAgaWYgb1snbWV0aG9kb2xvZ3lfY29kZSddIGFuZCBvWydtZXRob2RvbG9neV9jb2RlJ10gbm90IGluIGNvZGVfaWRzOgogICAgICAgICAgICBwcmludChmIiAgW0VSUk9SXSBtZXRob2QgY29kZSAne29bJ21ldGhvZG9sb2d5X2NvZGUnXX0nIG5vdCBpbiBjb2Rlcy5jc3YiKQogICAgICAgICAgICBlcnJvcnMgKz0gMQoKICAgIGlmIGVycm9ycyA9PSAwOgogICAgICAgIHByaW50KCIgIEFsbCByZWZlcmVudGlhbCBpbnRlZ3JpdHkgY2hlY2tzIFBBU1NFRC4iKQogICAgZWxzZToKICAgICAgICBwcmludChmIiAge2Vycm9yc30gaW50ZWdyaXR5IGVycm9yKHMpIGZvdW5kLiIpCgogICAgIyBQcmVkaWN0aW9uIGFjY3VyYWN5CiAgICBwcmludCgiXG4tLS0gUHJlZGljdGlvbiBBY2N1cmFjeSAtLS0iKQogICAgcHJlZGljdGlvbnMgPSBbbyBmb3IgbyBpbiBvYnNlcnZhdGlvbnMgaWYgb1snb2JzZXJ2YXRpb25fdHlwZSddID09ICd2aWFiaWxpdHktcHJlZGljdGlvbiddCiAgICBvdXRjb21lcyA9IFtvIGZvciBvIGluIG9ic2VydmF0aW9ucyBpZiBvWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2FjdHVhbC1vdXRjb21lJ10KICAgIHByaW50KGYiICBQcmVkaWN0aW9ucyBtYWRlOiB7bGVuKHByZWRpY3Rpb25zKX0iKQogICAgcHJpbnQoZiIgIEFjdHVhbCBvdXRjb21lcyByZWNvcmRlZDoge2xlbihvdXRjb21lcyl9IikKICAgIHByaW50KGYiICBTdHVkeSBwcmVzY2llbmNlIHJhdGluZzoge3N0dWR5WydwcmVzY2llbmNlJ119IikKCiAgICBwcmludCgiXG4iICsgIj0iICogNjApCiAgICBwcmludCgiVmFsaWRhdGlvbiBjb21wbGV0ZS4iKQogICAgcmV0dXJuIDAgaWYgZXJyb3JzID09IDAgZWxzZSAxCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""
+Demo Analysis Script
+Study: CA Does the Right Thing; Customers Say CRO Rocks
+Aberdeen Group InSight, November 2001
+Author: Valerie O'Connell
+Dataset ID: 2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7
+"""
+import os
+import csv
+import sys
+from collections import defaultdict
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(BASE_DIR, '..', 'data')
+
+
+def load_csv(filename):
+    path = os.path.join(DATA_DIR, filename)
+    with open(path, newline='', encoding='utf-8') as f:
+        return list(csv.DictReader(f))
+
+
+def main():
+    print("=" * 60)
+    print("DEMO ANALYSIS: CA Does the Right Thing; Customers Say CRO Rocks")
+    print("Aberdeen Group InSight, November 2001")
+    print("=" * 60)
+
+    studies = load_csv('studies.csv')
+    entities = load_csv('entities.csv')
+    technologies = load_csv('technologies.csv')
+    observations = load_csv('observations.csv')
+    codes = load_csv('codes.csv')
+
+    # Study summary
+    study = studies[0]
+    print(f"\nStudy: {study['title']}")
+    print(f"Author: {study['author']}")
+    print(f"Date: {study['date']}")
+    print(f"Domain: {study['subject_domain']}")
+    print(f"Importance: {study['importance']} — {study['importance_rationale'][:80]}...")
+    print(f"Relevance: {study['relevance']} — {study['relevance_rationale'][:80]}...")
+    print(f"Prescience: {study['prescience']} — {study['prescience_rationale'][:80]}...")
+
+    print(f"\nEntities ({len(entities)}):")
+    for e in entities:
+        print(f"  {e['entity_name']} [{e['entity_type']}] — status: {e['status']}")
+
+    print(f"\nTechnologies ({len(technologies)}):")
+    for t in technologies:
+        print(f"  {t['tech_name']} [{t['category']}] — {t['lifecycle_at_study']} -> {t['lifecycle_current']}")
+
+    # Observation breakdown
+    print(f"\nObservations ({len(observations)}):")
+    obs_types = defaultdict(int)
+    for o in observations:
+        obs_types[o['observation_type']] += 1
+    for otype, count in sorted(obs_types.items(), key=lambda x: -x[1]):
+        print(f"  {otype}: {count}")
+
+    # Referential integrity
+    print("\n--- Referential Integrity Check ---")
+    entity_ids = {e['entity_id'] for e in entities}
+    tech_ids = {t['tech_id'] for t in technologies}
+    code_ids = {c['code_id'] for c in codes}
+    errors = 0
+
+    for o in observations:
+        if o['entity_id'] and o['entity_id'] not in entity_ids:
+            print(f"  [ERROR] entity_id '{o['entity_id']}' in obs {o['obs_id']} not in entities.csv")
+            errors += 1
+        if o['tech_id'] and o['tech_id'] not in tech_ids:
+            print(f"  [ERROR] tech_id '{o['tech_id']}' in obs {o['obs_id']} not in technologies.csv")
+            errors += 1
+        if o['observation_type'] not in code_ids:
+            print(f"  [ERROR] obs type '{o['observation_type']}' not in codes.csv")
+            errors += 1
+        if o['methodology_code'] and o['methodology_code'] not in code_ids:
+            print(f"  [ERROR] method code '{o['methodology_code']}' not in codes.csv")
+            errors += 1
+
+    if errors == 0:
+        print("  All referential integrity checks PASSED.")
+    else:
+        print(f"  {errors} integrity error(s) found.")
+
+    # Prediction accuracy
+    print("\n--- Prediction Accuracy ---")
+    predictions = [o for o in observations if o['observation_type'] == 'viability-prediction']
+    outcomes = [o for o in observations if o['observation_type'] == 'actual-outcome']
+    print(f"  Predictions made: {len(predictions)}")
+    print(f"  Actual outcomes recorded: {len(outcomes)}")
+    print(f"  Study prescience rating: {study['prescience']}")
+
+    print("\n" + "=" * 60)
+    print("Validation complete.")
+    return 0 if errors == 0 else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

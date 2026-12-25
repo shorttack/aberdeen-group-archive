@@ -1,0 +1,379 @@
+The Wayback Machine - https://web.archive.org/web/19970604113025/http://www.aberdeen.com:80/secure/proﬁles/1997/sap/sap.htm
+
+
+
+
+                                                               SAP R/3 on Wintel Servers:
+                                                         To NT or Not to NT…That is the Question
+                                               Many mid-sized organizations are currently struggling with choice-of-platform issues
+                                               as they plan for the next generation of their core business applications. The siren song
+                                               of Wintel (Windows NT on Intel processors) is everywhere, offering price-performance
+                                               leadership and a promise of steadily improving absolute performance. The question
+                                               which many are asking is: How robust is NT today and can I run my business on it?
+
+                                               SAP AG has turned its considerable resources towards optimizing the performance of
+                                               its R/3 family of integrated, industry-leading enterprise business solutions for this red
+                                               hot Wintel server marketplace. A number of benchmarks have been recently released
+                                               by SAP‘s technology partners which reﬂect the increasingly-industrial-strength nature
+                                               of Wintel servers when paired with Oracle or Microsoft SQL Server. The SAP
+                                               benchmark results indicate that Wintel servers have reached performance objectives
+                                               which make them suitable platforms for core business applications — such as R/3 —
+                                               in medium sized enterprises today. These benchmarks demonstrate a rate of
+                                               performance improvement which suggests a likely readiness for larger organizations in
+                                               the next twelve to eighteen months.
+
+                                               At the time of publication, the SAP Benchmark Council has issued reports ontwenty-
+                                               seven Standard Application Benchmarks. Six of these benchmarks utilize Wintel server
+                                               environments, including four benchmarks employing 4-way SMP servers built with
+                                               200 MHz Intel Pentium Pro processors. While greater absolute performance in SAP
+                                               benchmark tests has been achieved on larger SMP systems — systems utilizing
+                                               between 6 and 30 processors — this scalabilty is achieved at a signiﬁcant cost. The
+                                               comparative price-performance advantage of the Wintel alternatives is signiﬁcant. This
+                                               Performance Proﬁle will explore the growing capability of Wintel servers to meet core
+                                               corporate application requirements in the mid-range market, and the commitment of
+                                               SAP AG to fully exploit this capability.
+
+                                               A Standards-based Approach to Application Performance
+                                               Benchmarking
+
+                                               User organizations seek a consistent frame of reference by which they can evaluate
+                                               absolute performance and price-performance of hardware, software and
+                                               hardware/software combinations. Evaluators have always sought standardization of
+                                               methods and reproducibility of results as necessary conditions for comparison of
+                                               systems and products. Ideally, methods and results are conducted and audited by an
+                                               independent third party. Today, cross-supplier standard metrics — e.g., SPEC,
+                                               Dhrystone, Whetstone — have been established to measure combined hardware and
+                                               operating system performance. Similarly, combined hardware, OS and relational
+                                               database management system (RDBMS) performance metrics are available based on
+                                               the Transaction Processing Council (TPC) standard benchmarks.
+
+                                               The TPC benchmarks provide good insight into issues of relative throughput and price
+                                               performance for Online Transaction Processing (OLTP) and Decision Support System
+                                               (DSS) processing for speciﬁc platform environments. However, the TPC benchmarks
+                                               do not consider the impact of the application on performance. The introduction of the
+                                               application software layer, combined with the enterprise’s unique combination of
+                                               application conﬁguration, application customization, and usage proﬁles, can result in
+                                               widely varying performance outcomes. This limits the conﬁdence one can place solely
+                                               in TPC-C benchmarks as a predictive tool for capacity planning for enterprise
+                                               solutions. (See Figure 1.) Ultimately, it is this fully integrated solution which provides
+                                               value to the business. As a result, many organizations seek to conﬁrm performance
+                                               claims of suppliers through expensive prototyping acceptance tests or even more
+                                               expensive multi-supplier competitive benchmarks which focus, in part, on issues of
+                                               absolute and price performance. Because of the price-performance variance between
+                                               NT and Unix platforms, absolute performance and capacity are signiﬁcant issues.
+
+                                               The SAP Benchmark Methodology
+
+                                               SAP Standard Application Benchmarks have been available since R/3 Release 1.1H
+                                               (April 1993). The benchmarking suite was originally developed by the R/3
+                                               development organization as a tool for quality assurance, system and application
+                                               tuning, and to provide input into system sizing recommendations by platform partners
+                                               to R/3 customers and prospects.
+
+                                               The current R/3 benchmark suite includes standardized tests for its Financial,
+                                               Manufacturing, Sales and Distribution, Human Resources, Production Planning,
+                                               Project System, and Warehouse Management applications. All of these benchmarks,
+with the exception of Human Resources, are dialogue-driven (i.e., they reﬂect OLTP
+usage). End-user activity is simulated on the client system to reﬂect representative and
+complete business processes, i.e., fully process an order or fully process a purchase
+requisition.
+
+For example, the simulated end-user activity for the Sales & Distribution (SD)
+benchmark includes the following steps:
+
+     create an order;
+     create delivery note for this order;
+     display the order and change delivery;
+     post goods issue;
+     list orders; and
+     create invoice.
+
+The hardware architecture for the benchmark is conﬁgured in one of two forms:
+
+     a dedicated server simulating variable volumes of representative end user input;
+     multiple, dedicated application servers; and a single, dedicated data server; or
+     a dedicated server simulating variable volumes of representative end user input;
+     and a single, dedicated server providing both application server and data server
+     functions on a single system.
+
+Figure 1: Key Factors Inﬂuencing Application Performance
+
+
+
+
+                                                 Source: AberdeenGroup, March 1997
+
+The ﬁrst conﬁguration (three physical tiers — representing client, application, and
+database) is the primary benchmarking environment for Windows NT and most of the
+recent SAP R/3 benchmarks. These three-tier conﬁgurations include a single 4-way
+Wintel database server surrounded by eight to nine 4-way Wintel application servers.
+This partitioning conﬁguration optimizes throughput performance for a single R/3
+database server on Wintel platforms. Similar conﬁgurations are commonly used in
+production R/3 sites with Wintel platforms.
+
+An end-user performance standard of less than two seconds average response time has
+been established for these benchmarks. To simulate increasing numbers of concurrent
+users, the system under test is progressively loaded (i.e., the client simulator increases
+the dialogue/transaction rate) to identify the maximum number of users which may be
+supported without violating the two-second performance constraint. The benchmark
+team may also vary the number of application servers in order to optimize the
+utilization of the database server. Throughput measures are then obtained.
+
+The key metrics of this benchmark process are:
+
+     number of concurrent users supported — a dependent variable which is
+     parametrically increased until the average response time limit of two seconds
+     and/or full data server CPU utilization is encountered;
+
+     average response time — an output which is constrained at less than two seconds;
+
+     dialogue steps processed per hour — where a dialogue step represents a screen
+     change;
+
+     SAPS (Standard Application Benchmark Performance Standard) — a normalized
+     throughput metric which is deﬁned separately for each benchmark; and
+
+     the percentage CPU utilization of the application and data server(s).
+
+For the SD Benchmark, 100 SAPS equals the full processing of 2000 order line items
+per hour; this is achieved by processing 6,000 dialogue steps (screen changes) and
+2,400 actual SAP transactions per hour. These measures conﬁrm the ability of a stated
+hardware, operating system, RDBMS, and application conﬁguration to sustain a
+speciﬁed level of work — no. of users and transaction throughput — with a known and
+generally acceptable level of performance.
+
+SAP and its platform partners have conducted a substantial number of benchmark tests
+to identify the relative level of CPU resource consumption for each of the seven
+application test suites and publishes the results. As a result, there exists a basis to
+extrapolate the results for a single application benchmark (e.g., the SD benchmark) to
+gain some understanding of the number of users which could be supported in a multi-
+application (e.g. SD and Financial) environment.
+
+SAP R/3 benchmarks are monitored by the SAP Benchmark Council, which consists of
+SAP and its Technology Partners (hardware suppliers, OS suppliers, and database
+suppliers). SAP acts as the "certifying agent" for benchmark results. To date, more than
+thirty benchmarks have been certiﬁed. Aberdeen believes that this methodology is
+fundamentally sound and provides important information for understanding the
+performance characteristics of R/3 on Wintel servers.
+
+SAP R/3 Benchmark Results on NT Servers
+
+SAP has recently certiﬁed three benchmarks for similarly conﬁgured, Wintel systems.
+These benchmarks share certain common attributes:
+
+     Windows NT 3.51 (or v.3.51/4.0 hybrid between AppServer and DataServer);
+
+     One 4-Way SMP (Pentium Pro 200 MHz) data server;
+
+     Eight or nine 4-Way SMP (Pentium Pro 200 MHz) application servers, one of
+     which is dedicated to simulation of the end user activity;
+
+     Oracle (v7.2 or v7.2.2.4) or Microsoft SQL Server v.6.5;
+
+     R/3 Release 3.0C or 3.0D;
+
+     The same SAP "SD" benchmark.
+
+Two recent Wintel/Oracle7 benchmarks conducted by Data General and Hewlett
+Packard are notable for the consistency of their results, although the database server for
+one of these benchmarks was conﬁgured with four times the memory of the other
+database server. These benchmarks report support for 900 or more users with sub-2
+second average response time; each processed more than 270,000 dialogue steps per
+hour — which corresponds to fully processing more than 1500 order entry line items
+per minute. See Figure 2.
+
+Figure 2: SAP R/3 SD Benchmark Results on Wintel Platforms
+
+Platform Data         Data   OS      DBMS R/3        Application No. SAPS
+Partner Server        Server Release Release Release Server(s) of      (dialogue
+(date)   Model        Memory                                     Users steps
+                                                                       /hour)
+Data    Avion         512 MB WinNT Oracle 3.0D             Avion      936      4,717
+General 4900 4-              3.51  7.2.2.4                 4900: 9 x           SAPS
+(11/96) way                                                4-way, 1 x
+        SMP,                                               2-way               (283,000
+        Pentium                                            SMP                 dialogue
+        Pro                                                Pentium             steps)
+        @200                                               Pro @ 200
+        MHz                                                MHz
+HP      NetServer 2,048         WinNT Oracle 3.0C          NetServer 900       4,544
+(05/96) LX Pro, MB              3.51  7.2                  LX Pro: 9           SAPS
+        4-way                                              x 4-way
+        SMP                                                SMP                 (272,667
+        Pentium                                            Pentium             dialogue
+        Pro                                                Pro @ 200           steps)
+        @200                                               MHz
+        MHz
+HP      NetServer 2,048         WinNT SQL    3.0C          NetServer 774       3,900
+(08/96) LX Pro, MB              4.0   Server               LX Pro: 9           SAPS
+        4-way                         6.5                  x 4-way
+        SMP                                                SMP                 (234,000
+        Pentium                                            Pentium             dialogue
+        Pro                                                Pro @ 200           steps)
+        @200                                               MHz
+        MHz
+
+   Source: AberdeenGroup , Hewlett Packard, Data General, and SAP AG, March
+                                                                       1997
+
+The third NT benchmark, also with a large memory conﬁguration, varied the database;
+substituting Microsoft SQL Server v.6.5 for Oracle7 resulted in a decrease in absolute
+performance (measured by number of users and throughput) of less than 20%. These
+results suggest that Microsoft SQL Server has gained sufﬁcient scalabilty into the mid-
+range to be considered a viable alternative for many medium-sized R/3-for-NT
+implementations.
+
+The throughput and performance measures for the NT benchmarks, using either
+Oracle7 or Microsoft SQLServer, reﬂect rapidly improving performance and suggest
+impressive price-performance.
+
+Consistency with TPC-C Results
+
+Recent Wintel TPC-C benchmarks show transaction throughput rates which appear
+signiﬁcantly higher than the SAP benchmark results. TPC-C is a sales/order entry
+simulation benchmark which shares many similarities to SAP’s SD benchmark but
+without the full application layer of software. However, the ratio of the throughput
+measures for Wintel systems relative to Unix systems is similar in both benchmarks.
+
+The TPC-C benchmarks document the costs of benchmark system-under-test
+conﬁgurations. (Disclosure of cost is not required by the SAP benchmark standards.
+Only one SAP SD benchmark on Wintel platforms discloses a cost-per-user metric.)
+The TCP-C benchmarks document price-performance by Wintel platforms using
+Microsoft SQL Server v.6.5 which is signiﬁcantly better than larger — 8-way to 20-
+way SMP — Unix conﬁgurations with Oracle, Informix, Sybase, or DB2 as the
+RDBMS. The absolute throughput demonstrated by these Wintel TPC-C benchmarks is
+roughly 35-50% of that attained by these larger Unix SMP servers; however the Unix
+systems-under-test cost four to ten times as much.
+
+Aberdeen observes that the rate of improvement over the past year of Wintel
+benchmarks is signiﬁcantly greater than the rate of improvement of Unix benchmarks
+for both the SAP-SD and TCP-C tests. And the rate of improvement (on a percentage
+basis) of the NT benchmarks is similar for SAP-SD and TPC-C. Both benchmarks
+demonstrate performance levels which suggest that NT is now able to compete with
+Unix to meet mid-range enterprise computing requirements and will challenge at all
+levels of performance in the next twelve to eighteen months.
+
+NT or Unix for R/3?
+
+SAP management indicates that there are now more than two thousand SAP systems
+installed in NT environments, and additional systems in heterogeneous NT application
+server with Unix data server environments. This would constitute more than 24% of
+the SAP installed base. Forty percent (40%) of all new R/3 licenses shipped in Q4’96
+were NT. This installed base is dominated by NT application server/NT database server
+sites, ﬂaunting conventional wisdom that the best price-performer will be the mixed
+(NT application server and Unix data server) environment. Equally important,
+Microsoft SQL Server is now the database preferred by new licensees of R/3 on NT.
+
+In Aberdeen’s view, individual NT systems are more easily administered than
+individual Unix systems; however, the complexity of administering and managing the
+multiple NT systems in a single implementation creates its own complexity.
+
+The absolute through-put measurements — number of users supported, number of
+dialogue steps and SAPS processed per hour — for the SD benchmarks on Windows
+NT platforms and published by SAP are well below the through-put measures obtained
+in benchmarks with larger (8 to 20-way) Unix SMP platforms and Oracle7. The SAP
+SD benchmark champion for absolute performance is currently a 20-way Sun
+UltraES6000 SMP data server with 167MHz processors and 5632 MB of memory
+(approximately 2.5 times the data server memory of the "large memory" NT systems
+discussed earlier.) and Oracle7, surrounded by nine 8-way
+UltraSparc application servers. This Sun conﬁguration supported 1800 users —
+approximately twice the number of users as the NT/Oracle benchmarks — with 20%
+faster average response time and more than twice the throughput (dialogue steps and
+SAPS). However, this was accomplished with a hardware, OS, and RDBMS
+conﬁguration that Aberdeen estimates to costs four to six times as much as the NT
+benchmark conﬁgurations.
+
+Aberdeen also notes that the SAP SD benchmarks are fundamentally different than real
+world processing environments in a number of ways:
+
+     they reﬂect only OLTP and do not test a mixture of OLTP, reporting, and DSS
+     processing which is characteristic of real world enterprises;
+     they reﬂect a single R/3 application, in contrast to real world organizations who
+     are always implementing multiple R/3 applications, and make important
+     assumptions about the "average user" — e.g., the "average think time" between
+     dialogue steps;
+     unique system loading characteristics — e.g., system loading by time-of-day for
+     each type of processing and end-of-month processing — are not effectively
+     simulated by these benchmarks; and
+     site-speciﬁc application customization, application partitioning, and user behavior
+     also have signiﬁcant impacts on performance;
+
+There are signiﬁcant differences between enterprises which impact system resource
+requirements, response times, the number of users supported at a given level of
+response, and the trade-off between these performance variables. Aberdeen cautions
+user organizations to be careful about directly extrapolating individual standardized
+benchmarks to determine the exact number of users which may be supported by a
+given conﬁguration. Your mileage will vary.
+
+Aberdeen has interviewed several R/3 NT licensees at various stages of
+implementation. It has conﬁrmed production sites using 4-way SMP Wintel data
+servers — running Oracle7 or ADABAS and a mixture of transactions for the major
+R/3 application modules — supporting 300-400 concurrent R/3 users with acceptable
+response times. SAP’s performance benchmarking team expressed conﬁdence that a
+single 4-way Wintel SMP data server, with four or ﬁve 4-way Wintel application
+servers, can support 400-500 active users under a set of assumptions which reﬂect a
+prototypical organizational proﬁle.
+
+SAP provides a set of system sizing tools to its platform partners and administers a
+comprehensive questionnaire to prospective customers to gain the data necessary to
+accurately conﬁgure systems. It also has a service offering — the Early Watch Service
+— dedicated to providing R/3 customers with assistance in system and application
+tuning.
+
+Who will dominate the Wintel Enterprise Application Marketplace?
+
+The availability of a robust NT version of R/3 sets the stage for increasing trench
+warfare in the mid-range integrated business application software marketplace. SAP,
+the Goliath of the high-end enterprise solution suppliers, is moving down the food
+chain; Baan, Oracle and PeopleSoft have also made serious commitments to this
+market. This poses a fundamental challenge to existing mid-range suppliers with roots
+in the AS/400 market — including SSA, JBA and J.D. Edwards — some of whom have
+been slow to make a no-holds-barred commitment to NT.
+
+SAP R/3-for-NT is a premium product — both functionally and price-wise. End-user
+organizations of all sizes are the real winners in this scenario; they are already
+beneﬁting from R/3 availability and SAP’s unequivocal commitment to the Wintel
+market.
+
+Aberdeen Recommendations
+
+Aberdeen believes that recent R/3 performance benchmarks from SAP conﬁrm a
+rapidly evolving level of Wintel and database management maturity. It is clear that
+Windows NT currently has the performance strength to manage medium sized
+organizations — i.e., organizations with as many as 250-500 concurrent users per data
+server. See Figure 3. This ﬁgure should steadily and rapidly increase due to advances
+in processor speed, and new releases of NT, the RDBMS(s), and R/3. Oracle is
+currently the performance- leading database for R/3-for-NT, but MS SQL Server is
+rapidly narrowing that gap. Aberdeen has observed MS SQL Server in R/3 production
+for organizations with up to 150 concurrent users; organizations planning for larger
+concurrent user populations should work closely with their platform vendor and SAP
+to determine which RDBMS is appropriate based on their implementation schedule
+and requirements.
+
+Figure 3: R/3 Data Server Transaction Ranges (Q1, 1997)
+
+
+
+
+  AberdeenGroup,
+  Inc.                        Contact Information:
+  One Boston Place            Susan Rinehart, Client Services Manager(direct #:
+  Boston,                     617.854.5212)
+  Massachusetts               David Borde, Marketing Manager (direct #:
+  02108 USA                   617.854.5226)
+  Tel: 617.723.7890           Email: rinehart@aberdeen.com or borde@aberdeen.com
+  Fax: 617.723.7897
+
+
+
+
+    This Document is for Electronic Distribution Only
+         -- REPRODUCTION PROHIBITED --
+Copyright 1997 Aberdeen Group, Inc., Boston, Massachusetts
+
+The trademarks and registered trademarks of the corporations mentioned in this publication are
+the property of their respective holders. Unless otherwise noted, the entire contents of this
+publication are copyrighted by Aberdeen Group, Inc. and may not be reproduced, stored in a
+retrieval system, or transmitted in any form or by any means without prior written consent of the
+publisher.
+

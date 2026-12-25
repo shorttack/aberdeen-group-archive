@@ -1,1 +1,31 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJJVCBQdXJjaGFzaW5nOiBUaGUgVmlldyBGcm9tIHRoZSBFbmQgb2YgdGhlIFR1bm5lbCIsCiAgImRlc2NyaXB0aW9uIjogIkFiZXJkZWVuIEluU2lnaHQgYnkgUGV0ZXIgUy4gS2FzdG5lciBhbmFseXppbmcgVG9wIDIwIElUIGNvbXBhbnkgUTIgMjAwMiByZXZlbnVlcyB0byBkZXRlcm1pbmUgd2hldGhlciBJVCBzcGVuZGluZyB3YXMgYXQgaXRzIHJlY2Vzc2lvbiB0cm91Z2gsIGlkZW50aWZ5aW5nIHN0cnVjdHVyYWwgSVQgbWFuYWdlbWVudCBjaGFuZ2VzIChFQUksIFNlY3VyaXR5LCBDUk0pIHRoYXQgd291bGQgc2hhcGUgdGhlIHJlY292ZXJ5LiBQdWJsaXNoZWQgQXVndXN0IDIwMDIuIiwKICAiY3JlYXRvciI6IHsiQHR5cGUiOiAiUGVyc29uIiwgIm5hbWUiOiAiUGV0ZXIgUy4gS2FzdG5lciJ9LAogICJwdWJsaXNoZXIiOiB7IkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsICJuYW1lIjogIkFiZXJkZWVuIEdyb3VwIn0sCiAgImRhdGVQdWJsaXNoZWQiOiAiMjAwMi0wOC0wMSIsCiAgImxpY2Vuc2UiOiAiaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8iLAogICJkaXN0cmlidXRpb24iOiBbCiAgICB7CiAgICAgICJAdHlwZSI6ICJEYXRhRG93bmxvYWQiLAogICAgICAiZW5jb2RpbmdGb3JtYXQiOiAidGV4dC9jc3YiLAogICAgICAiY29udGVudFVybCI6ICJkYXRhL29ic2VydmF0aW9ucy5jc3YiCiAgICB9CiAgXSwKICAia2V5d29yZHMiOiBbIklUIHNwZW5kaW5nIiwgIklUIHJlY2Vzc2lvbiIsICJFQUkiLCAic2VjdXJpdHkiLCAiQ1JNIiwgIklUIHB1cmNoYXNpbmciLCAiaW5mcmFzdHJ1Y3R1cmUiLCAiZm9yZWNhc3RpbmciLCAiQWJlcmRlZW4gR3JvdXAiLCAiMjAwMiIsICJzcGVuZGluZyByZWNvdmVyeSJdLAogICJ0ZW1wb3JhbENvdmVyYWdlIjogIjIwMDIvMjAwMyIsCiAgInZhcmlhYmxlTWVhc3VyZWQiOiBbCiAgICAibWFya2V0LWRhdGEiLAogICAgInZpYWJpbGl0eS1wcmVkaWN0aW9uIiwKICAgICJhY3R1YWwtb3V0Y29tZSIsCiAgICAidGVjaG5vbG9neS1hc3Nlc3NtZW50IiwKICAgICJmcmFtZXdvcmstZmFjdG9yIiwKICAgICJzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiIKICBdLAogICJpc1BhcnRPZiI6IHsKICAgICJAdHlwZSI6ICJEYXRhQ2F0YWxvZyIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCBBcmNoaXZlIC0gQTI2IEJhdGNoIDIiCiAgfQp9Cg==
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "IT Purchasing: The View From the End of the Tunnel",
+  "description": "Aberdeen InSight by Peter S. Kastner analyzing Top 20 IT company Q2 2002 revenues to determine whether IT spending was at its recession trough, identifying structural IT management changes (EAI, Security, CRM) that would shape the recovery. Published August 2002.",
+  "creator": {"@type": "Person", "name": "Peter S. Kastner"},
+  "publisher": {"@type": "Organization", "name": "Aberdeen Group"},
+  "datePublished": "2002-08-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": ["IT spending", "IT recession", "EAI", "security", "CRM", "IT purchasing", "infrastructure", "forecasting", "Aberdeen Group", "2002", "spending recovery"],
+  "temporalCoverage": "2002/2003",
+  "variableMeasured": [
+    "market-data",
+    "viability-prediction",
+    "actual-outcome",
+    "technology-assessment",
+    "framework-factor",
+    "strategy-classification"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Aberdeen Group Archive - A26 Batch 2"
+  }
+}

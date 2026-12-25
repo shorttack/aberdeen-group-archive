@@ -1,7 +1,7 @@
 entity_id,entity_name,entity_type,sector,status,successor,years_active,study_id,notes
 aberdeen-group,Aberdeen Group,company,IT-research-and-advisory,acquired,Harte-Hanks (2001),1988-2013,1999pr~2-cd0049,Institutional author and subject of memo; document is internal Aberdeen workflow artifact
 wayne-kernochan,Wayne Kernochan,person,IT-research-and-advisory,active,[none],1990s-present,1999pr~2-cd0049,Aberdeen analyst; author of memo; NOS and NT/Intel server practice area lead
-peter-kastner,Peter Kastner,person,IT-research-and-advisory,active,[none],1990s-present,1999pr~2-cd0049,Aberdeen analyst/executive; recipient of memo; Kastner archive subject
+peter-s-kastner,Peter Kastner,person,IT-research-and-advisory,active,[none],1990s-present,1999pr~2-cd0049,Aberdeen analyst/executive; recipient of memo; Kastner archive subject
 hugh-bishop,Hugh Bishop,person,IT-research-and-advisory,unknown,unknown,1990s,1999pr~2-cd0049,CC'd on memo; Aberdeen Group colleague; role not specified
 microsoft,Microsoft,company,software,active,[none],1975-present,1999pr~2-cd0049,Dominant NOS supplier (NT Server); central to NOS and NT/Intel server practice examples in memo
 novell,Novell Inc.,company,software,unknown,Micro Focus (2011),1979-2011,1999pr~2-cd0049,"NOS supplier (NetWare/IntranetWare); Aberdeen finds not dead despite NT pressure; Eric Schmidt led Novell, 801-429-7000, Orem UT"

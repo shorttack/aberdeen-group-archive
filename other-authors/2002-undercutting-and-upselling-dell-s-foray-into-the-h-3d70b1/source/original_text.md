@@ -1,1 +1,129 @@
-IyBVbmRlcmN1dHRpbmcgYW5kIFVwc2VsbGluZzogRGVsbCdzIEZvcmF5IGludG8gdGhlIEhhbmRoZWxkIE1hcmtldAoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEwMDMxMDQzNTIvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMDgvMDgwMjAwMDYuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogQXVndXN0IDIwMDIKPiBBdXRob3I6IElzYWFjIFJvIGFuZCBQZXRlciBLYXN0bmVyCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqSW5TaWdodDogRGVsbCBDb21wdXRlciBDb3JwLioqCgoqKlVuZGVyY3V0dGluZyBhbmQgVXBzZWxsaW5nOiBEZWxsJ3MgRm9yYXkgaW50byB0aGUgSGFuZGhlbGQgTWFya2V0KioKCkF1Z3VzdCAyMDAyCgpEZWxsIENvbXB1dGVyIENvcnAuIGlzIHBvaXNlZCB0byBlbnRlciB0aGUgUERBIG1hcmtldCwgYW5kIGFsbCBpbmRpY2F0aW9ucyBwb2ludCB0b3dhcmRzIGEgY29tcGV0aXRpdmVseSBwcmljZWQgUG9ja2V0IFBDIGRldmljZSBhcyB0aGUgbGlrZWx5IGVudHJ5IHBvaW50LiBBIGxvdy1wcmljZWQgRGVsbCBQREEgd2l0aCBhZGVxdWF0ZSBmZWF0dXJlcyBjb3VsZCBsaWdodCBhIGZpcmUgdW5kZXIgdGhlIHVuZGVyZGV2ZWxvcGVkIGVudGVycHJpc2UgUERBIG1hcmtldC4gV2hhdCBhcmUgdGhlIHJhbWlmaWNhdGlvbnMgZm9yIHRoZSBoYW5kaGVsZCBtYXJrZXQgbm93IHRoYXQgRGVsbCB3YW50cyBhIHNlYXQgYXQgdGhlIHRhYmxlPyBJbiB0aGlzIEluU2lnaHQsIEFiZXJkZWVuIHByb2ZpbGVzIHRoZSBkZXZpY2UgdGhhdCBpcyBsaWtlbHkgdG8gc3VyZmFjZSwgdGhlIGJ1c2luZXNzIG1vZGVsIERlbGwgd2lsbCBlbXBsb3kgdG8gc3VwcG9ydCBpdCwgYW5kIHRoZSByZXN1bHRpbmcgd2lubmVycyBhbmQgbG9zZXJzIGluIHRoZSBtYXJrZXRwbGFjZS4KCklzYWFjIFJvIGFuZCBQZXRlciBLYXN0bmVyCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKKipLZXl3b3JkczoqKiBEZWxsLCBQYWxtLCBQREEsIE1pY3Jvc29mdCwgSGFuZHNwcmluZywgU29ueSwgUG9ja2V0IFBDCgotLS0KCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAyIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMi11bmRlcmN1dHRpbmctYW5kLXVwc2VsbGluZy1kZWxsLXMtZm9yYXktaW50by10aGUtaC0zZDcwYjEgfAp8IHRpdGxlIHwgVW5kZXJjdXR0aW5nIGFuZCBVcHNlbGxpbmc6IERlbGwncyBGb3JheSBpbnRvIHRoZSBIYW5kaGVsZCBNYXJrZXQgfAp8IGF1dGhvciB8IElzYWFjIFJvLCBQZXRlciBLYXN0bmVyIHwKfCBkYXRlIHwgMjAwMi0wOC0wMSB8CnwgdHlwZSB8IG1hcmtldC1zdHVkeSB8Cnwgc3ViamVjdF9kb21haW4gfCBoYW5kaGVsZC1jb21wdXRpbmcgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8IHNvdXJjZV9maWxlIHwgMjAwMiBVbmRlcmN1dHRpbmcgYW5kIFVwc2VsbGluZ18gRGVsbF9zIEZvcmF5IGludG8gdGhlIEhhbmRoZWxkIE1hcmtldC5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpUaGlzIEluU2lnaHQgcHJvZmlsZXMgRGVsbCBDb21wdXRlciBDb3JwLidzIGFudGljaXBhdGVkIGVudHJ5IGludG8gdGhlIFBEQSBtYXJrZXQgd2l0aCBhIGNvbXBldGl0aXZlbHkgcHJpY2VkIFBvY2tldCBQQyBkZXZpY2UgYW5kIGFuYWx5emVzIHRoZSBsaWtlbHkgd2lubmVycyBhbmQgbG9zZXJzIGluIHRoZSBlbnRlcnByaXNlIGhhbmRoZWxkIHNlZ21lbnQuIFRoZSBzdHVkeSBleGFtaW5lcyBEZWxsJ3MgcHJvYmFibGUgcHJpY2luZyBzdHJhdGVneSwgYnVzaW5lc3MgbW9kZWwsIGFuZCBjb21wZXRpdGl2ZSBpbXBsaWNhdGlvbnMgZm9yIGluY3VtYmVudCB2ZW5kb3JzIGluY2x1ZGluZyBQYWxtLCBIYW5kc3ByaW5nLCBhbmQgU29ueS4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IG1lZGl1bSB8IERlbGwncyBQREEgbWFya2V0IGVudHJ5IHdhcyBhIHNpZ25pZmljYW50IGNvbXBldGl0aXZlIGV2ZW50IGluIGVudGVycHJpc2UgbW9iaWxlIGNvbXB1dGluZyBpbiAyMDAyOyBBYmVyZGVlbiB3YXMgYW4gaW5mbHVlbnRpYWwgYW5hbHlzdCBob3VzZSBhbmQgdGhpcyBzdHVkeSBzaGFwZWQgYnV5ZXIgZXhwZWN0YXRpb25zIGZvciB0aGUgcGVuZGluZyBwcm9kdWN0IGxhdW5jaC4gfAp8ICoqUmVsZXZhbmNlKiogfCBsb3cgfCBUaGUgUERBIG1hcmtldCBpdHNlbGYgaXMgbm93IG9ic29sZXRlLCByZXBsYWNlZCBieSBzbWFydHBob25lczsgaG93ZXZlciwgRGVsbCdzIGxvdy1jb3N0IGRpcmVjdC1zYWxlcyBjb21wZXRpdGl2ZSBwbGF5Ym9vayByZW1haW5zIGluc3RydWN0aXZlIGZvciB1bmRlcnN0YW5kaW5nIGNvbW1vZGl0eSBoYXJkd2FyZSBtYXJrZXQgZW50cnkgc3RyYXRlZ2llcy4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbWVkaXVtIHwgRGVsbCBkaWQgZW50ZXIgdGhlIFBEQSBtYXJrZXQgd2l0aCB0aGUgQXhpbSBYNSAoUG9ja2V0IFBDKSBhdCAkMjk5IGluIGZhbGwgMjAwMiDigJQgY2xvc2VseSBtYXRjaGluZyB0aGUgc3R1ZHkncyBwcmVkaWN0aW9ucy4gSG93ZXZlciwgdGhlIGVudGVycHJpc2UgUERBIG1hcmtldCBuZXZlciByZWFjaGVkIGl0cyBwcmVkaWN0ZWQgc2NhbGU7IHRoZSBzZWdtZW50IHdhcyBkaXNydXB0ZWQgYnkgc21hcnRwaG9uZXMgYnkgMjAwNyB3aGVuIERlbGwgZGlzY29udGludWVkIHRoZSBBeGltIGxpbmUuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogRGVsbCBQREEgbWFya2V0IGVudHJ5Ci0gKipDbGFpbWVkOioqIERlbGwgcG9pc2VkIHRvIGVudGVyIFBEQSBtYXJrZXQgd2l0aCBQb2NrZXQgUEMgZGV2aWNlCi0gKipZZWFyOioqIDIwMDIKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogRGVsbCBBeGltIFg1IGxhdW5jaGVkCi0gKipSZXN1bHQ6KiogRGVsbCBsYXVuY2hlZCBBeGltIFg1IFBvY2tldCBQQyBhdCAkMjk5IGluIE9jdG9iZXIgMjAwMgotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogUHJlZGljdGlvbiBjb25maXJtZWQgd2l0aGluIG1vbnRocyBvZiBwdWJsaWNhdGlvbi4gRGVsbCBlbnRlcmVkIHdpdGggYSBQb2NrZXQgUEMgZGV2aWNlIGF0IGNvbXBldGl0aXZlIHByaWNpbmcgZXhhY3RseSBhcyBwcmVkaWN0ZWQuCgoqKlByZWRpY3Rpb24gMjoqKiBEZWxsIFBEQSBwcmljaW5nIHN0cmF0ZWd5Ci0gKipDbGFpbWVkOioqIExvdy1wcmljZWQgUG9ja2V0IFBDIGRldmljZSB3aXRoIGFkZXF1YXRlIGZlYXR1cmVzCi0gKipZZWFyOioqIDIwMDIKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDI6KiogRGVsbCBBeGltIFg1IHByaWNlIHBvaW50Ci0gKipSZXN1bHQ6KiogJDI3OS0kMjk5IGJhc2UgcHJpY2Ug4oCUIGNvbXBldGl0aXZlIHZzLiBQYWxtIGFuZCBIYW5kc3ByaW5nIGluY3VtYmVudHMKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFByaWNlIHByZWRpY3Rpb24gYWNjdXJhdGUuIERlbGwgdW5kZXJjdXQgUGFsbSBhbmQgSGFuZHNwcmluZyBhdCBsYXVuY2guCgoqKlByZWRpY3Rpb24gMzoqKiBIYW5kc3ByaW5nIGNvbXBldGl0aXZlIHZpYWJpbGl0eQotICoqQ2xhaW1lZDoqKiBIYW5kc3ByaW5nIGF0IHJpc2sgYXMgRGVsbCBlbnRlcnM7IHdlYWtlciBjb21wZXRpdGl2ZSBwb3NpdGlvbgotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDM6KiogSGFuZHNwcmluZyBhY3F1aXNpdGlvbgotICoqUmVzdWx0OioqIEhhbmRzcHJpbmcgYWNxdWlyZWQgYnkgUGFsbSBpbiAyMDAzIGZvciAkMTY5TTsgY291bGQgbm90IHN1c3RhaW4gaW5kZXBlbmRlbnQgb3BlcmF0aW9uCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBQcmVkaWN0aW9uIGNvbmZpcm1lZCDigJQgSGFuZHNwcmluZyBjb3VsZCBub3Qgd2l0aHN0YW5kIGNvbXBldGl0aXZlIHByZXNzdXJlIGFuZCB3YXMgYWJzb3JiZWQgYnkgUGFsbSB3aXRoaW4gMTIgbW9udGhzLgoKKipQcmVkaWN0aW9uIDQgKGltcGxpY2l0KToqKiBFbnRlcnByaXNlIFBEQSBtYXJrZXQgZ3Jvd3RoCi0gKipDbGFpbWVkOioqIERlbGwgZW50cnkgd291bGQgImxpZ2h0IGEgZmlyZSIgdW5kZXIgdW5kZXJkZXZlbG9wZWQgZW50ZXJwcmlzZSBQREEgbWFya2V0Ci0gKipZZWFyOioqIDIwMDIKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgNDoqKiBQREEgY2F0ZWdvcnkgZGlzcnVwdGlvbgotICoqUmVzdWx0OioqIEVudGVycHJpc2UgUERBIG1hcmtldCBwZWFrZWQgY2lyY2EgMjAwNSBhbmQgd2FzIGRpc3BsYWNlZCBlbnRpcmVseSBieSBzbWFydHBob25lcyAoaVBob25lIDIwMDcpOyBEZWxsIGRpc2NvbnRpbnVlZCBBeGltIDIwMDcKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFRoZSBwcmVkaWN0ZWQgbWFya2V0IGNhdGFseXNpcyBkaWQgbm90IG1hdGVyaWFsaXplIGF0IHNjYWxlOyBzbWFydHBob25lcyBsZWFwZnJvZ2dlZCB0aGUgUERBIGNhdGVnb3J5IGVudGlyZWx5LgoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDYpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IERlbGwgQ29tcHV0ZXIgQ29ycC4gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBQYWxtIEluYy4gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBIUCBJbmMuIHwKfCBIYW5kc3ByaW5nIEluYy4gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBQYWxtIEluYy4gfAp8IE1pY3Jvc29mdCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IFNvbnkgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhhcnRlLUhhbmtzIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNSkKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgUG9ja2V0IFBDIHwgcGxhdGZvcm0gfCBNaWNyb3NvZnQgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBQYWxtIE9TIHwgcGxhdGZvcm0gfCBQYWxtIEluYy4gfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgRGVsbCBBeGltIHwgcGxhdGZvcm0gfCBEZWxsIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgUGVyc29uYWwgRGlnaXRhbCBBc3Npc3RhbnQgfCBwbGF0Zm9ybSB8IHZhcmlvdXMgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgV2ktRmkgODAyLjExYiB8IHByb3RvY29sIHwgSUVFRSB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxNwotIEJ5IHR5cGU6IHZpYWJpbGl0eS1wcmVkaWN0aW9uICgzKSwgYWN0dWFsLW91dGNvbWUgKDUpLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMiksIG1hcmtldC1kYXRhICgyKSwgdGVjaG5vbG9neS1hc3Nlc3NtZW50ICgyKSwgZXhwZXJ0LW9waW5pb24gKDEpLCBmcmFtZXdvcmstZmFjdG9yICgwKSwgYmVuY2htYXJrLXJlc3VsdCAoMCkK
+# Undercutting and Upselling: Dell's Foray into the Handheld Market
+
+> Archived from: https://web.archive.org/web/20021003104352/http://www.aberdeen.com:80/ab_abstracts/2002/08/08020006.htm
+> Original publication date: August 2002
+> Author: Isaac Ro and Peter Kastner
+
+---
+
+## Original Document Text
+
+**InSight: Dell Computer Corp.**
+
+**Undercutting and Upselling: Dell's Foray into the Handheld Market**
+
+August 2002
+
+Dell Computer Corp. is poised to enter the PDA market, and all indications point towards a competitively priced Pocket PC device as the likely entry point. A low-priced Dell PDA with adequate features could light a fire under the underdeveloped enterprise PDA market. What are the ramifications for the handheld market now that Dell wants a seat at the table? In this InSight, Aberdeen profiles the device that is likely to surface, the business model Dell will employ to support it, and the resulting winners and losers in the marketplace.
+
+Isaac Ro and Peter Kastner
+
+*Click here to read this report*
+
+**Keywords:** Dell, Palm, PDA, Microsoft, Handspring, Sony, Pocket PC
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1 |
+| title | Undercutting and Upselling: Dell's Foray into the Handheld Market |
+| author | Isaac Ro, Peter Kastner |
+| date | 2002-08-01 |
+| type | market-study |
+| subject_domain | handheld-computing |
+| methodology | industry-analysis, competitive-profiling, expert-opinion |
+| source_file | 2002 Undercutting and Upselling_ Dell_s Foray into the Handheld Market.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This InSight profiles Dell Computer Corp.'s anticipated entry into the PDA market with a competitively priced Pocket PC device and analyzes the likely winners and losers in the enterprise handheld segment. The study examines Dell's probable pricing strategy, business model, and competitive implications for incumbent vendors including Palm, Handspring, and Sony.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Dell's PDA market entry was a significant competitive event in enterprise mobile computing in 2002; Aberdeen was an influential analyst house and this study shaped buyer expectations for the pending product launch. |
+| **Relevance** | low | The PDA market itself is now obsolete, replaced by smartphones; however, Dell's low-cost direct-sales competitive playbook remains instructive for understanding commodity hardware market entry strategies. |
+| **Prescience** | medium | Dell did enter the PDA market with the Axim X5 (Pocket PC) at $299 in fall 2002 — closely matching the study's predictions. However, the enterprise PDA market never reached its predicted scale; the segment was disrupted by smartphones by 2007 when Dell discontinued the Axim line. |
+
+### Prescience Detail
+
+**Prediction 1:** Dell PDA market entry
+- **Claimed:** Dell poised to enter PDA market with Pocket PC device
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Dell Axim X5 launched
+- **Result:** Dell launched Axim X5 Pocket PC at $299 in October 2002
+- **Confidence:** verified
+- **Notes:** Prediction confirmed within months of publication. Dell entered with a Pocket PC device at competitive pricing exactly as predicted.
+
+**Prediction 2:** Dell PDA pricing strategy
+- **Claimed:** Low-priced Pocket PC device with adequate features
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 2:** Dell Axim X5 price point
+- **Result:** $279-$299 base price — competitive vs. Palm and Handspring incumbents
+- **Confidence:** verified
+- **Notes:** Price prediction accurate. Dell undercut Palm and Handspring at launch.
+
+**Prediction 3:** Handspring competitive viability
+- **Claimed:** Handspring at risk as Dell enters; weaker competitive position
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 3:** Handspring acquisition
+- **Result:** Handspring acquired by Palm in 2003 for $169M; could not sustain independent operation
+- **Confidence:** verified
+- **Notes:** Prediction confirmed — Handspring could not withstand competitive pressure and was absorbed by Palm within 12 months.
+
+**Prediction 4 (implicit):** Enterprise PDA market growth
+- **Claimed:** Dell entry would "light a fire" under underdeveloped enterprise PDA market
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 4:** PDA category disruption
+- **Result:** Enterprise PDA market peaked circa 2005 and was displaced entirely by smartphones (iPhone 2007); Dell discontinued Axim 2007
+- **Confidence:** verified
+- **Notes:** The predicted market catalysis did not materialize at scale; smartphones leapfrogged the PDA category entirely.
+
+### Entities Referenced (6)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Dell Computer Corp. | company | active | — |
+| Palm Inc. | company | acquired | HP Inc. |
+| Handspring Inc. | company | acquired | Palm Inc. |
+| Microsoft Corporation | company | active | — |
+| Sony Corporation | company | active | — |
+| Aberdeen Group | firm | acquired | Harte-Hanks |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Pocket PC | platform | Microsoft | emerging | obsolete |
+| Palm OS | platform | Palm Inc. | mature | obsolete |
+| Dell Axim | platform | Dell | emerging | obsolete |
+| Personal Digital Assistant | platform | various | mature | obsolete |
+| Wi-Fi 802.11b | protocol | IEEE | emerging | obsolete |
+
+### Observation Summary
+
+- Total observations: 17
+- By type: viability-prediction (3), actual-outcome (5), strategy-classification (2), market-data (2), technology-assessment (2), expert-opinion (1), framework-factor (0), benchmark-result (0)

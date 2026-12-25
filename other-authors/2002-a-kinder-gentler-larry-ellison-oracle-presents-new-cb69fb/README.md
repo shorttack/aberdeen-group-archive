@@ -1,1 +1,93 @@
-IyBBIEtpbmRlciwgR2VudGxlciBMYXJyeSBFbGxpc29uPyBPcmFjbGUgUHJlc2VudHMgTmV3IEZhY2UgdG8gSXRzIFVzZXIgQ29tbXVuaXR5CgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUgfCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlKioKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCBgMjAwMi1hLWtpbmRlci1nZW50bGVyLWxhcnJ5LWVsbGlzb24tb3JhY2xlLXByZXNlbnRzLW5ldy1jYjY5ZmJgIHwKfCBBdXRob3IgfCBLYXRoZXJpbmUgSm9uZXMgfAp8IERhdGUgfCAyMDAyLTA1LTAxIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBlbnRlcnByaXNlLXNvZnR3YXJlIHwKfCBNZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBleHBlcnQtb3BpbmlvbiwgZG9jdW1lbnQtcmV2aWV3IHwKfCBMaWNlbnNlIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCBTb3VyY2UgfCBbV2F5YmFjayBNYWNoaW5lXShodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMzAyMTAwNTAzNDAvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMDUvMDUwMjAwMDkuaHRtKSB8CgotLS0KCiMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEluU2lnaHQsIHB1Ymxpc2hlZCBNYXkgMjAwMiwgcmV2aWV3cyB0aGUgT3JhY2xlIEFwcHMgV29ybGQgY29uZmVyZW5jZSBoZWxkIGluIFNhbiBEaWVnby4gVGhlIHN0dWR5IG9ic2VydmVzIGEgbm90YWJsZSBzaGlmdCBpbiBPcmFjbGUncyBwb3N0dXJlIHRvd2FyZCBpdHMgaW5zdGFsbGVkIGJhc2U6IGZld2VyIG5ldyBwcm9kdWN0IGFubm91bmNlbWVudHMsIGhlaWdodGVuZWQgZW1waGFzaXMgb24gY3VzdG9tZXIgc2F0aXNmYWN0aW9uLCBhbmQgYSBzdHJhdGVnaWMgZm9jdXMgb24gbWlncmF0aW5nIGN1c3RvbWVycyB0byB0aGUgd2ViLWJhc2VkIGUtQnVzaW5lc3MgU3VpdGUgKE9yYWNsZSAxMWkpLiBUaGUgcGllY2UgY29udGV4dHVhbGl6ZXMgdGhpcyBzaGlmdCB3aXRoaW4gdGhlIHN0YXJrIHJlYWxpdGllcyBvZiB0aGUgcG9zdC1kb3QtY29tIGVudGVycHJpc2Ugc29mdHdhcmUgbWFya2V0LgoKLS0tCgojIyBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8ICoqbWVkaXVtKiogfCBEb2N1bWVudHMgT3JhY2xlJ3Mgc3RyYXRlZ2ljIHBpdm90IHRvIGluc3RhbGxlZC1iYXNlIHJldGVudGlvbiBhdCBhIGNyaXRpY2FsIHBvc3QtZG90LWNvbSBtb21lbnQ7IHJlZmxlY3RzIGJyb2FkZXIgRVJQIGluZHVzdHJ5IGR5bmFtaWNzIHRoYXQgc2hhcGVkIHZlbmRvciBzdHJhdGVnaWVzIGZvciBhIGRlY2FkZS4gfAp8ICoqUmVsZXZhbmNlKiogfCAqKm1lZGl1bSoqIHwgT3JhY2xlJ3MgcmVjdXJyaW5nIGNoYWxsZW5nZSBvZiBtaWdyYXRpbmcgY3VzdG9tZXJzIGZyb20gbGVnYWN5IHZlcnNpb25zIHRvIG5ld2VyIHBsYXRmb3JtcyBpcyBwZXJlbm5pYWxseSByZWxldmFudDsgdGhlIGluc3RhbGxlZC1iYXNlIG1vbmV0aXphdGlvbiBzdHJhdGVneSBkZXNjcmliZWQgaGVyZSByZW1haW5zIGEgY29yZSBTYWFTL0VSUCBpbmR1c3RyeSBkeW5hbWljLiB8CnwgKipQcmVzY2llbmNlKiogfCAqKmhpZ2gqKiB8IFRoZSBwcmVkaWN0aW9uIHRoYXQgT3JhY2xlIHdvdWxkIGZvY3VzIG9uIGluc3RhbGxlZC1iYXNlIHVwZ3JhZGVzIGFzIGl0cyBwcmltYXJ5IHJldmVudWUgb3Bwb3J0dW5pdHkgcHJvdmVkIGNvcnJlY3Q7IE9yYWNsZSAxMWkgc3VwcG9ydCBleHRlbmRlZCB0aHJvdWdoIDIwMTMrIGFuZCB0aGUgY29tcGFueSBzdWNjZXNzZnVsbHkgdHJhbnNpdGlvbmVkIHRvIGNsb3VkIEVSUCAoT3JhY2xlIEZ1c2lvbikgb3ZlciB0aGUgc3Vic2VxdWVudCBkZWNhZGUuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCBhc3Nlc3NtZW50cyB8CnwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IDQgfCBPcmdhbml6YXRpb25zIGFuZCBwZXJzb25zIHJlZmVyZW5jZWQgfAp8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgMiB8IFRlY2hub2xvZ2llcyBhc3Nlc3NlZCB8CnwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAxMSB8IEFuYWx5dGljYWwgb2JzZXJ2YXRpb25zIGFuZCBwcmVkaWN0aW9ucyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDI1IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpiYXNlID0gUGF0aCgiMjAwMi1hLWtpbmRlci1nZW50bGVyLWxhcnJ5LWVsbGlzb24tb3JhY2xlLXByZXNlbnRzLW5ldy1jYjY5ZmIiKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9zdHVkaWVzLmNzdiIpCmVudGl0aWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL2VudGl0aWVzLmNzdiIpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS90ZWNobm9sb2dpZXMuY3N2IikKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL29ic2VydmF0aW9ucy5jc3YiKQpjb2RlcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9jb2Rlcy5jc3YiKQoKIyBTaG93IHByZWRpY3Rpb25zIHZzLiBvdXRjb21lcwpwcmVkcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnMub2JzZXJ2YXRpb25fdHlwZSA9PSAidmlhYmlsaXR5LXByZWRpY3Rpb24iXQpvdXRjb21lcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnMub2JzZXJ2YXRpb25fdHlwZSA9PSAiYWN0dWFsLW91dGNvbWUiXQpwcmludChmIlByZWRpY3Rpb25zOiB7bGVuKHByZWRzKX0sIE91dGNvbWVzOiB7bGVuKG91dGNvbWVzKX0iKQpgYGAKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIENpdGF0aW9uCgo+IEthdGhlcmluZSBKb25lcy4gKkEgS2luZGVyLCBHZW50bGVyIExhcnJ5IEVsbGlzb24/IE9yYWNsZSBQcmVzZW50cyBOZXcgRmFjZSB0byBJdHMgVXNlciBDb21tdW5pdHkqLiBBYmVyZGVlbiBHcm91cCwgMjAwMi0wNS4KPiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDMwMjEwMDUwMzQwL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzA1LzA1MDIwMDA5Lmh0bQo+IERhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KPiBMaWNlbnNlOiBDQy1CWS00LjAKCi0tLQoKIyMgTWV0aG9kb2xvZ3kKCmluZHVzdHJ5LWFuYWx5c2lzLCBleHBlcnQtb3BpbmlvbiwgZG9jdW1lbnQtcmV2aWV3CgoqVGhpcyBkYXRhc2V0IHdhcyBwcm9kdWNlZCBieSB0aGUgQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSBwcm9qZWN0IHVzaW5nIHRoZSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzLioK
+# A Kinder, Gentler Larry Ellison? Oracle Presents New Face to Its User Community
+
+**Aberdeen Group Archive | Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2002-a-kinder-gentler-larry-ellison-oracle-presents-new-cb69fb` |
+| Author | Katherine Jones |
+| Date | 2002-05-01 |
+| Type | market-study |
+| Domain | enterprise-software |
+| Methodology | industry-analysis, expert-opinion, document-review |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source | [Wayback Machine](https://web.archive.org/web/20030210050340/http://www.aberdeen.com:80/ab_abstracts/2002/05/05020009.htm) |
+
+---
+
+## Abstract
+
+This Aberdeen InSight, published May 2002, reviews the Oracle Apps World conference held in San Diego. The study observes a notable shift in Oracle's posture toward its installed base: fewer new product announcements, heightened emphasis on customer satisfaction, and a strategic focus on migrating customers to the web-based e-Business Suite (Oracle 11i). The piece contextualizes this shift within the stark realities of the post-dot-com enterprise software market.
+
+---
+
+## Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **medium** | Documents Oracle's strategic pivot to installed-base retention at a critical post-dot-com moment; reflects broader ERP industry dynamics that shaped vendor strategies for a decade. |
+| **Relevance** | **medium** | Oracle's recurring challenge of migrating customers from legacy versions to newer platforms is perennially relevant; the installed-base monetization strategy described here remains a core SaaS/ERP industry dynamic. |
+| **Prescience** | **high** | The prediction that Oracle would focus on installed-base upgrades as its primary revenue opportunity proved correct; Oracle 11i support extended through 2013+ and the company successfully transitioned to cloud ERP (Oracle Fusion) over the subsequent decade. |
+
+---
+
+## Data Tables
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with assessments |
+| `data/entities.csv` | 4 | Organizations and persons referenced |
+| `data/technologies.csv` | 2 | Technologies assessed |
+| `data/observations.csv` | 11 | Analytical observations and predictions |
+| `data/codes.csv` | 25 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path("2002-a-kinder-gentler-larry-ellison-oracle-presents-new-cb69fb")
+
+studies = pd.read_csv(base / "data/studies.csv")
+entities = pd.read_csv(base / "data/entities.csv")
+technologies = pd.read_csv(base / "data/technologies.csv")
+observations = pd.read_csv(base / "data/observations.csv")
+codes = pd.read_csv(base / "data/codes.csv")
+
+# Show predictions vs. outcomes
+preds = observations[observations.observation_type == "viability-prediction"]
+outcomes = observations[observations.observation_type == "actual-outcome"]
+print(f"Predictions: {len(preds)}, Outcomes: {len(outcomes)}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Katherine Jones. *A Kinder, Gentler Larry Ellison? Oracle Presents New Face to Its User Community*. Aberdeen Group, 2002-05.
+> Archived: https://web.archive.org/web/20030210050340/http://www.aberdeen.com:80/ab_abstracts/2002/05/05020009.htm
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0
+
+---
+
+## Methodology
+
+industry-analysis, expert-opinion, document-review
+
+*This dataset was produced by the Aberdeen Group Archive project using the Archival Ingest Skill v13.*

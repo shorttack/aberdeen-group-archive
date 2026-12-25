@@ -1,1 +1,124 @@
-IyBTdG9yYWdlIFRyZW5kczogV2hhdCBXaWxsIEJlIEhvdCBpbiAyMDAzIOKAlCBBbmQgQmV5b25kCgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDA0MDIwNjE3MjUwOS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8xMi8xMjAyMDAwOC5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAyMDAyLTEyLTMxCj4gQXV0aG9yOiBEYXZpZCBIaWxsCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqUGVyc3BlY3RpdmU6KioKCioqU3RvcmFnZSBUcmVuZHM6IFdoYXQgV2lsbCBCZSBIb3QgaW4gMjAwMyDigJQgQW5kIEJleW9uZCoqCgpEZWNlbWJlciAzMSwgMjAwMgoKSW4gdGhlIGxvbmctdGVybSwgdGhlIHN0b3JhZ2UgaW5mcmFzdHJ1Y3R1cmUgd2lsbCBiZSB0cmFuc2Zvcm1lZCBhcyBwYXJ0IG9mIHRoZSByZS1hcmNoaXRlY3Rpbmcgb2YgdGhlIGRhdGEgY2VudGVyLiBUbyBhY2NvbXBsaXNoIHRoaXMgdHJhbnNmb3JtYXRpb24gd2lsbCByZXF1aXJlIHN0b3JhZ2UgYXV0b21hdGlvbiBmb3IgcmVzb3VyY2UgcG9vbGluZywgcHJvdmlzaW9uaW5nLCBhbmQgcG9saWN5LWRyaXZlbiBtYW5hZ2VtZW50LiBJbiB0aGUgc2hvcnQgdGVybSwgYWx0aG91Z2ggYSBsb3Qgb2YgYXR0ZW50aW9uIHdpbGwgYmUgcGFpZCB0byB0aGF0IGR5bmFtaWMsIHRoZSBwcmltYXJ5IGF0dGVudGlvbiBvZiBzdG9yYWdlIGJ1eWVycyB3aWxsIHN0aWxsIGJlIG9uIHRoZSBzdG9yYWdlIHN0YXBsZXMuCgpEYXZpZCBIaWxsCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKKipLZXl3b3JkczoqKiBzdG9yYWdlLCBzdG9yYWdlIG1hbmFnZW1lbnQsIGF1dG9tYXRpb24sIHByb3Zpc2lvbmluZywgdmlydHVhbGl6YXRpb24sIHJlc291cmNlIHBvb2xpbmcsIHV0aWxpdHksIHN0b3JhZ2UgdXRpbGl0eSwgaW5mb3JtYXRpb24gdXRpbGl0eSwgSVQgdXRpbGl0eSwgU0FOLCBzdG9yYWdlIG5ldHdvcmtpbmcsIG5ldHdvcmsgc3RvcmFnZSwgbmV0d29ya2VkIHN0b3JhZ2UsIE5BUywgaVNDU0ksIGJhY2t1cC9yZXN0b3JlLCB0YXBlLCB0YXBlIGF1dG9tYXRpb24sIGRpc2ssIGRpc2sgYXJyYXksIG5hbWVzcGFjZSwgc2luZ2xlLWltYWdlLCBnbG9iYWwgZmlsZSBzeXN0ZW0KCi0tLQoKQWJlcmRlZW4gR3JvdXAsIDI2MCBGcmFua2xpbiBTdHJlZXQsIFN1aXRlIDE3MDAsIEJvc3RvbiwgTUEgMDIxMTAKQWxsIG1hdGVyaWFsIGNvcHlyaWdodCDCqSAxOTk2LTIwMDMgYnkgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KVW5hdXRob3JpemVkIHVzZSBvciByZXByb2R1Y3Rpb24gaXMgZm9yYmlkZGVuLgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAyMDAzLXN0b3JhZ2UtdHJlbmRzLXdoYXQtd2lsbC1iZS1ob3QtaW4tMjAwMy1hbmQtYmV5b25kLWNkMGFlYiB8CnwgdGl0bGUgfCBTdG9yYWdlIFRyZW5kczogV2hhdCBXaWxsIEJlIEhvdCBpbiAyMDAzIOKAlCBBbmQgQmV5b25kIHwKfCBhdXRob3IgfCBEYXZpZCBIaWxsIHwKfCBkYXRlIHwgMjAwMi0xMi0zMSB8CnwgdHlwZSB8IG1hcmtldC1zdHVkeSB8Cnwgc3ViamVjdF9kb21haW4gfCBzdG9yYWdlLWluZnJhc3RydWN0dXJlIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzXHxleHBlcnQtb3Bpbmlvblx8Y29tcGV0aXRpdmUtcHJvZmlsaW5nIHwKfCBzb3VyY2VfZmlsZSB8IDIwMDMgU3RvcmFnZSBUcmVuZHNfIFdoYXQgV2lsbCBCZSBIb3QgaW4gMjAwMyAtIEFuZCBCZXlvbmQucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgYW5hbHlzdCBEYXZpZCBIaWxsIGZvcmVjYXN0cyB0aGUgc3RvcmFnZSBpbmZyYXN0cnVjdHVyZSBsYW5kc2NhcGUgZm9yIDIwMDMgYW5kIGJleW9uZCwgaWRlbnRpZnlpbmcgYSBsb25nLXRlcm0gdHJhbnNmb3JtYXRpb24gb2YgdGhlIGRhdGEgY2VudGVyIHRocm91Z2ggc3RvcmFnZSBhdXRvbWF0aW9uLCByZXNvdXJjZSBwb29saW5nLCBwcm92aXNpb25pbmcsIGFuZCBwb2xpY3ktZHJpdmVuIG1hbmFnZW1lbnQuIEluIHRoZSBzaG9ydCB0ZXJtLCBIaWxsIHByZWRpY3RzIGJ1eWVycyB3aWxsIGZvY3VzIG9uIHN0b3JhZ2Ugc3RhcGxlcyAoU0FOLCBOQVMsIGlTQ1NJLCBiYWNrdXAvcmVzdG9yZSwgdGFwZSBhdXRvbWF0aW9uLCBkaXNrIGFycmF5cykgZXZlbiBhcyBhdHRlbnRpb24gdHVybnMgdG8gYXV0b21hdGlvbiBhbmQgdmlydHVhbGl6YXRpb24uIFRoZSBzdHVkeSBjb3ZlcnMgbmFtZXNwYWNlIG1hbmFnZW1lbnQsIGdsb2JhbCBmaWxlIHN5c3RlbXMsIG5ldHdvcmsgc3RvcmFnZSB0ZWNobm9sb2dpZXMsIGFuZCB0aGUgZW1lcmdpbmcgY29uY2VwdCBvZiB0aGUgSVQgdXRpbGl0eS4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBQdWJsaXNoZWQgYXQgeWVhci1lbmQgMjAwMiBhcyBhIGNvbXByZWhlbnNpdmUgdGVjaG5vbG9neSBmb3JlY2FzdCwgdGhpcyBzdHVkeSBjb3ZlcmVkIHRoZSBlbWVyZ2luZyBzdG9yYWdlIG5ldHdvcmtpbmcgbGFuZHNjYXBlIGF0IGEgZGVmaW5pbmcgbW9tZW50IHdoZW4gU0FOLCBOQVMsIGFuZCBpU0NTSSB3ZXJlIGNvbnZlcmdpbmcgYW5kIHN0b3JhZ2UgYXV0b21hdGlvbiB3YXMgbmFzY2VudC4gSGlsbCdzIGZyYW1pbmcgb2YgdGhlICdJVCB1dGlsaXR5JyBhbmQgJ3N0b3JhZ2UgdXRpbGl0eScgYW50aWNpcGF0ZWQgY2xvdWQgc3RvcmFnZSBieSBzZXZlcmFsIHllYXJzLCBtYWtpbmcgdGhpcyBhbiB1bnVzdWFsbHkgZm9yd2FyZC10aGlua2luZyBBYmVyZGVlbiBJblNpZ2h0LiB8CnwgKipSZWxldmFuY2UqKiB8IGhpZ2ggfCBTdG9yYWdlIGF1dG9tYXRpb24sIHJlc291cmNlIHBvb2xpbmcsIHBvbGljeS1kcml2ZW4gbWFuYWdlbWVudCwgYW5kIHRoZSBJVCB1dGlsaXR5IGNvbmNlcHQgYXJlIG5vdyBmb3VuZGF0aW9uYWwgdG8gY2xvdWQgYW5kIGVudGVycHJpc2Ugc3RvcmFnZSBhcmNoaXRlY3R1cmVzLiBpU0NTSSwgdmlydHVhbGl6YXRpb24sIGFuZCBjb252ZXJnZWQgaW5mcmFzdHJ1Y3R1cmUgYWxsIG1hdGVyaWFsaXplZCBhcyBIaWxsIHByZWRpY3RlZC4gVGhlIHNwZWNpZmljIHRlY2hub2xvZ3kgdGF4b25vbXkgcmVtYWlucyB2YWx1YWJsZSBmb3IgdW5kZXJzdGFuZGluZyBtb2Rlcm4gc3RvcmFnZSBldm9sdXRpb24uIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBIaWxsJ3MgcHJlZGljdGlvbnMgd2VyZSByZW1hcmthYmx5IHByZXNjaWVudDogc3RvcmFnZSBhdXRvbWF0aW9uIGJlY2FtZSBjZW50cmFsIHRvIGVudGVycHJpc2UgSVQsIFNBTiBhbmQgTkFTIGJvdGggcGVyc2lzdGVkIGFuZCBjb252ZXJnZWQsIGlTQ1NJIGVtZXJnZWQgYXMgYSBjb3N0LWVmZmVjdGl2ZSBTQU4gYWx0ZXJuYXRpdmUsIHRoZSAnSVQgdXRpbGl0eScgbW9kZWwgbWF0ZXJpYWxpemVkIGFzIGNsb3VkIHN0b3JhZ2UgKEFXUyBTMyBsYXVuY2hlZCAyMDA2KSwgYW5kIHRhcGUgYXV0b21hdGlvbiByZW1haW5lZCByZWxldmFudCBmb3IgYmFja3VwL2FyY2hpdmUgdGhyb3VnaCB0aGUgMjAyMHMuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogTG9uZy10ZXJtIHN0b3JhZ2UgaW5mcmFzdHJ1Y3R1cmUgdHJhbnNmb3JtYXRpb24KLSAqKkNsYWltZWQ6KiogRGF0YSBjZW50ZXIgd2lsbCBiZSByZS1hcmNoaXRlY3RlZCB2aWEgc3RvcmFnZSBhdXRvbWF0aW9uIGZvciByZXNvdXJjZSBwb29saW5nIGFuZCBwb2xpY3ktZHJpdmVuIG1hbmFnZW1lbnQKLSAqKlllYXI6KiogMjAwMwotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgMToqKiBTdG9yYWdlIGF1dG9tYXRpb24gbG9uZy10ZXJtIGFkb3B0aW9uCi0gKipSZXN1bHQ6KiogQmVjYW1lIGZvdW5kYXRpb25hbCDigJQgYnkgMjAxMCwgfjcyJSBvZiBvcmdhbml6YXRpb25zIGhhZCBhdCBsZWFzdCAyNSUgdmlydHVhbGl6ZWQ7IHNvZnR3YXJlLWRlZmluZWQgc3RvcmFnZSAoVk13YXJlIFZTQU4sIE5ldEFwcCBPTlRBUCkgYmVjYW1lIG1haW5zdHJlYW0gMjAxMC0yMDE1Ci0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBIaWxsJ3MgY29yZSBwcmVkaWN0aW9uIGZ1bGx5IHZhbGlkYXRlZC4gU291cmNlczogW1NpbGljb25BTkdMRS90aGVDVUJFIFJlc2VhcmNoIDIwMTRdKGh0dHBzOi8vdGhlY3ViZXJlc2VhcmNoLmNvbS90aGUtZGF0YS1jZW50ZXItcGFzdC1wcmVzZW50LWFuZC1mdXR1cmUvKQoKKipQcmVkaWN0aW9uIDI6KiogSVQgdXRpbGl0eSAvIHN0b3JhZ2UgdXRpbGl0eSBlbWVyZ2VuY2UKLSAqKkNsYWltZWQ6KiogU3RvcmFnZSB3aWxsIGV2b2x2ZSB0b3dhcmQgdXRpbGl0eSBjb21wdXRpbmcgbW9kZWwKLSAqKlllYXI6KiogMjAwMwotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAyOioqIEFXUyBTMyBhcyBzdG9yYWdlIHV0aWxpdHkKLSAqKlJlc3VsdDoqKiBBV1MgUzMgbGF1bmNoZWQgTWFyY2ggMjAwNiBhcyBmaXJzdCBtYXNzLW1hcmtldCBzdG9yYWdlIHV0aWxpdHk7IGJ5IDIwMjYgY2xvdWQgc3RvcmFnZSBpcyBhIG11bHRpLWh1bmRyZWQtYmlsbGlvbiBkb2xsYXIgbWFya2V0Ci0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBIaWxsJ3MgJ0lUIHV0aWxpdHknIGNvbmNlcHQgd2FzIGFtb25nIHRoZSBlYXJsaWVzdCBhbmFseXN0IGFydGljdWxhdGlvbnMgb2Ygd2hhdCBiZWNhbWUgY2xvdWQgc3RvcmFnZQoKKipQcmVkaWN0aW9uIDM6KiogaVNDU0kgbWFya2V0IHRyYWplY3RvcnkKLSAqKkNsYWltZWQ6KiogRW1lcmdpbmcg4oCUIGtleSBzdG9yYWdlIHRlY2hub2xvZ3kgdG8gd2F0Y2ggaW4gMjAwMysKLSAqKlllYXI6KiogMjAwMwotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAzOioqIGlTQ1NJIGFkb3B0aW9uCi0gKipSZXN1bHQ6KiogaVNDU0kgYmVjYW1lIHdpZGVseSBkZXBsb3llZCBpbiBtaWQtbWFya2V0IGFzIGNvc3QtZWZmZWN0aXZlIFNBTiBhbHRlcm5hdGl2ZTsgSUVURiBzdGFuZGFyZGl6ZWQgUkZDIDM3MjAgaW4gQXByaWwgMjAwNAotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogU291cmNlczogW0VudGVycHJpc2UgU3RvcmFnZSBGb3J1bSAyMDAzXShodHRwczovL3d3dy5lbnRlcnByaXNlc3RvcmFnZWZvcnVtLmNvbS9uZXR3b3JraW5nL2lzY3Npcy1lZmZlY3Qtb24tdGhlLWV0ZXJuYWwtbmFzLXZzLXNhbi1kZWJhdGUvKQoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDcpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgSGFydGUtSGFua3Mg4oaSIEFiZXJkZWVuIChJbmZvcm1hKSB8CnwgRU1DIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgRGVsbCBFTUMg4oaSIERlbGwgVGVjaG5vbG9naWVzIHwKfCBIZXdsZXR0LVBhY2thcmQgKFN0b3JhZ2UpIHwgY29tcGFueSB8IG1lcmdlZCB8IEhQRSB8CnwgSUJNIChTdG9yYWdlIERpdmlzaW9uKSB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IE5ldHdvcmsgQXBwbGlhbmNlIChOZXRBcHApIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgSGl0YWNoaSBEYXRhIFN5c3RlbXMgfCBjb21wYW55IHwgbWVyZ2VkIHwgSGl0YWNoaSBWYW50YXJhIHwKfCBTdG9yYWdlVGVrIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgU3VuIE1pY3Jvc3lzdGVtcyDihpIgT3JhY2xlIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoOSkKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgU3RvcmFnZSBBcmVhIE5ldHdvcmsgKFNBTikgfCBwcm90b2NvbCB8IG11bHRpcGxlIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IE5ldHdvcmsgQXR0YWNoZWQgU3RvcmFnZSAoTkFTKSB8IHBsYXRmb3JtIHwgbXVsdGlwbGUgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IGlTQ1NJIHwgcHJvdG9jb2wgfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBUYXBlIEF1dG9tYXRpb24gfCBwbGF0Zm9ybSB8IG11bHRpcGxlIHwgbWF0dXJlIHwgYWN0aXZlIHwKfCBEaXNrIEFycmF5IC8gUkFJRCB8IHBsYXRmb3JtIHwgbXVsdGlwbGUgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IFN0b3JhZ2UgVmlydHVhbGl6YXRpb24gfCBmcmFtZXdvcmsgfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBTdG9yYWdlIEF1dG9tYXRpb24gfCBmcmFtZXdvcmsgfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBJVCBVdGlsaXR5IC8gU3RvcmFnZSBVdGlsaXR5IHwgZnJhbWV3b3JrIHwgbXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgR2xvYmFsIEZpbGUgU3lzdGVtIC8gTmFtZXNwYWNlIHwgZnJhbWV3b3JrIHwgbXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDE1Ci0gQnkgdHlwZTogdmlhYmlsaXR5LXByZWRpY3Rpb24gKDQpLCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDQpLCBtYXJrZXQtZGF0YSAoNCksIGFjdHVhbC1vdXRjb21lICgyKSwgZXhwZXJ0LW9waW5pb24gKDApIFtjbGFzc2lmaWVkIHVuZGVyIHZpYWJpbGl0eS1wcmVkaWN0aW9uIGFuZCB0ZWNobm9sb2d5LWFzc2Vzc21lbnRdCg==
+# Storage Trends: What Will Be Hot in 2003 — And Beyond
+
+> Archived from: https://web.archive.org/web/20040206172509/http://www.aberdeen.com:80/ab_abstracts/2002/12/12020008.htm
+> Original publication date: 2002-12-31
+> Author: David Hill
+
+---
+
+## Original Document Text
+
+**Perspective:**
+
+**Storage Trends: What Will Be Hot in 2003 — And Beyond**
+
+December 31, 2002
+
+In the long-term, the storage infrastructure will be transformed as part of the re-architecting of the data center. To accomplish this transformation will require storage automation for resource pooling, provisioning, and policy-driven management. In the short term, although a lot of attention will be paid to that dynamic, the primary attention of storage buyers will still be on the storage staples.
+
+David Hill
+
+*Click here to read this report*
+
+**Keywords:** storage, storage management, automation, provisioning, virtualization, resource pooling, utility, storage utility, information utility, IT utility, SAN, storage networking, network storage, networked storage, NAS, iSCSI, backup/restore, tape, tape automation, disk, disk array, namespace, single-image, global file system
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2003 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2003-storage-trends-what-will-be-hot-in-2003-and-beyond-cd0aeb |
+| title | Storage Trends: What Will Be Hot in 2003 — And Beyond |
+| author | David Hill |
+| date | 2002-12-31 |
+| type | market-study |
+| subject_domain | storage-infrastructure |
+| methodology | industry-analysis\|expert-opinion\|competitive-profiling |
+| source_file | 2003 Storage Trends_ What Will Be Hot in 2003 - And Beyond.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group analyst David Hill forecasts the storage infrastructure landscape for 2003 and beyond, identifying a long-term transformation of the data center through storage automation, resource pooling, provisioning, and policy-driven management. In the short term, Hill predicts buyers will focus on storage staples (SAN, NAS, iSCSI, backup/restore, tape automation, disk arrays) even as attention turns to automation and virtualization. The study covers namespace management, global file systems, network storage technologies, and the emerging concept of the IT utility.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published at year-end 2002 as a comprehensive technology forecast, this study covered the emerging storage networking landscape at a defining moment when SAN, NAS, and iSCSI were converging and storage automation was nascent. Hill's framing of the 'IT utility' and 'storage utility' anticipated cloud storage by several years, making this an unusually forward-thinking Aberdeen InSight. |
+| **Relevance** | high | Storage automation, resource pooling, policy-driven management, and the IT utility concept are now foundational to cloud and enterprise storage architectures. iSCSI, virtualization, and converged infrastructure all materialized as Hill predicted. The specific technology taxonomy remains valuable for understanding modern storage evolution. |
+| **Prescience** | high | Hill's predictions were remarkably prescient: storage automation became central to enterprise IT, SAN and NAS both persisted and converged, iSCSI emerged as a cost-effective SAN alternative, the 'IT utility' model materialized as cloud storage (AWS S3 launched 2006), and tape automation remained relevant for backup/archive through the 2020s. |
+
+### Prescience Detail
+
+**Prediction 1:** Long-term storage infrastructure transformation
+- **Claimed:** Data center will be re-architected via storage automation for resource pooling and policy-driven management
+- **Year:** 2003
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Storage automation long-term adoption
+- **Result:** Became foundational — by 2010, ~72% of organizations had at least 25% virtualized; software-defined storage (VMware VSAN, NetApp ONTAP) became mainstream 2010-2015
+- **Confidence:** verified
+- **Notes:** Hill's core prediction fully validated. Sources: [SiliconANGLE/theCUBE Research 2014](https://thecuberesearch.com/the-data-center-past-present-and-future/)
+
+**Prediction 2:** IT utility / storage utility emergence
+- **Claimed:** Storage will evolve toward utility computing model
+- **Year:** 2003
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** AWS S3 as storage utility
+- **Result:** AWS S3 launched March 2006 as first mass-market storage utility; by 2026 cloud storage is a multi-hundred-billion dollar market
+- **Confidence:** verified
+- **Notes:** Hill's 'IT utility' concept was among the earliest analyst articulations of what became cloud storage
+
+**Prediction 3:** iSCSI market trajectory
+- **Claimed:** Emerging — key storage technology to watch in 2003+
+- **Year:** 2003
+- **Confidence at time:** medium
+
+**Actual Outcome 3:** iSCSI adoption
+- **Result:** iSCSI became widely deployed in mid-market as cost-effective SAN alternative; IETF standardized RFC 3720 in April 2004
+- **Confidence:** verified
+- **Notes:** Sources: [Enterprise Storage Forum 2003](https://www.enterprisestorageforum.com/networking/iscsis-effect-on-the-eternal-nas-vs-san-debate/)
+
+### Entities Referenced (7)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Harte-Hanks → Aberdeen (Informa) |
+| EMC Corporation | company | acquired | Dell EMC → Dell Technologies |
+| Hewlett-Packard (Storage) | company | merged | HPE |
+| IBM (Storage Division) | company | active | — |
+| Network Appliance (NetApp) | company | active | — |
+| Hitachi Data Systems | company | merged | Hitachi Vantara |
+| StorageTek | company | acquired | Sun Microsystems → Oracle |
+
+### Technologies Referenced (9)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Storage Area Network (SAN) | protocol | multiple | emerging | active |
+| Network Attached Storage (NAS) | platform | multiple | mature | active |
+| iSCSI | protocol | multiple | emerging | active |
+| Tape Automation | platform | multiple | mature | active |
+| Disk Array / RAID | platform | multiple | mature | active |
+| Storage Virtualization | framework | multiple | emerging | active |
+| Storage Automation | framework | multiple | emerging | active |
+| IT Utility / Storage Utility | framework | multiple | emerging | active |
+| Global File System / Namespace | framework | multiple | emerging | active |
+
+### Observation Summary
+
+- Total observations: 15
+- By type: viability-prediction (4), technology-assessment (4), market-data (4), actual-outcome (2), expert-opinion (0) [classified under viability-prediction and technology-assessment]

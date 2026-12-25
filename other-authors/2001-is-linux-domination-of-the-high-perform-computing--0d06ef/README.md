@@ -1,1 +1,113 @@
-IyBJcyBMaW51eCBEb21pbmF0aW9uIG9mIHRoZSBIaWdoLVBlcmZvcm1hbmNlLUNvbXB1dGluZyAoSFBDKSBNYXJrZXRwbGFjZSBJbW1pbmVudD8KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IFN0dWR5IElEIHwgYDIwMDEtaXMtbGludXgtZG9taW5hdGlvbi1vZi10aGUtaGlnaC1wZXJmb3JtLWNvbXB1dGluZy0tMGQwNmVmYCB8CnwgQXV0aG9yIHwgQmlsbCBDbGF5YnJvb2sgfAp8IERhdGUgfCAyMDAxLTEwLTAxIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBoaWdoLXBlcmZvcm1hbmNlLWNvbXB1dGluZyB8CnwgTGljZW5zZSB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgU291cmNlIHwgMjAwMSBJcyBMaW51eCBEb21pbmF0aW9uIG9mIHRoZSBIaWdoLVBlcmZvcm0uLi4tQ29tcHV0aW5nIChIUEMpIE1hcmtldHBsYWNlIEltbWluZW50Xy5wZGYgfAoKIyMgQWJzdHJhY3QKClRoaXMgQWJlcmRlZW4gSW5TaWdodCBleGFtaW5lcyB0aGUgcHJpY2UvcGVyZm9ybWFuY2UgYWR2YW50YWdlcyBvZiBMaW51eCBjbHVzdGVycyBvdmVyIGNvbXBldGluZyBIUEMgY29tcHV0ZXIgc3lzdGVtcyBhbmQgYXJndWVzIHRoYXQgTGludXggaXMgcG9zaXRpb25lZCB0byBkb21pbmF0ZSBoaWdoLXBlcmZvcm1hbmNlIGNvbXB1dGluZyB3aXRoaW4gdGhyZWUgeWVhcnMuIFRoZSBzdHVkeSBvdXRsaW5lcyBtdWx0aXBsZSByZWFzb25zIHdoeSBMaW51eCB3aWxsIHN1Y2Nlc3NmdWxseSByZXBsYWNlIHByb3ByaWV0YXJ5IHN5c3RlbXMgaW4gSFBDIGVudmlyb25tZW50cywgY2l0aW5nIExpbnV4J3MgcmFwaWQgZGV2ZWxvcG1lbnQgcGFjZSBhbmQgY29zdCBhZHZhbnRhZ2VzLgoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCAqKk1FRElVTSoqIHwgUHVibGlzaGVkIGluIE9jdG9iZXIgMjAwMSwgdGhpcyBzdHVkeSBjYXB0dXJlZCBhIHBpdm90YWwgZWFybHktYWRvcHRpb24gbW9tZW50IGluIEhQQyBMaW51eCBoaXN0b3J5IHdoZW4gdGhlIFRvcDUwMCBsaXN0IHdhcyBiZWdpbm5pbmcgdG8gc2hvdyBMaW51eCBjbHVzdGVyIGdyb3d0aC4gQWJlcmRlZW4ncyBhbmFseXN0IGFzc2Vzc21lbnQgaGVscGVkIHZhbGlkYXRlIExpbnV4IGFzIGEgc2VyaW91cyBIUEMgcGxhdGZvcm0gZm9yIGVudGVycHJpc2UgZGVjaXNpb24tbWFrZXJzLiB8CnwgKipSZWxldmFuY2UqKiB8ICoqTUVESVVNKiogfCBUaGUgTGludXgtZm9yLUhQQyB0cmFuc2l0aW9uIGl0IHByZWRpY3RlZCBpcyBub3cgY29tcGxldGUgYW5kIHdlbGwtZG9jdW1lbnRlZCwgbWFraW5nIHRoZSBzdHVkeSB2YWx1YWJsZSBhcyBoaXN0b3JpY2FsIHJlY29yZCBvZiB0aGUgYW5hbHl0aWMgY29uc2Vuc3VzIGF0IHRoYXQgdGltZS4gVGhlIG1ldGhvZG9sb2dpY2FsIGZyYW1ld29ya3MgZm9yIGV2YWx1YXRpbmcgT1MgcHJpY2UvcGVyZm9ybWFuY2UgaW4gSFBDIHJlbWFpbiB0cmFuc2ZlcmFibGUuIHwKfCAqKlByZXNjaWVuY2UqKiB8ICoqSElHSCoqIHwgVGhlIHByZWRpY3Rpb24gdGhhdCBMaW51eCB3b3VsZCBkb21pbmF0ZSBIUEMgd2l0aGluIHRocmVlIHllYXJzIHByb3ZlZCBzdWJzdGFudGlhbGx5IGFjY3VyYXRlOiBieSAyMDA0IExpbnV4LWJhc2VkIGNsdXN0ZXJzIGhhZCBiZWNvbWUgdGhlIGRvbWluYW50IEhQQyBwbGF0Zm9ybSBvbiB0aGUgVG9wNTAwIGxpc3QsIGFuZCBieSAyMDE3IExpbnV4IHJhbiAxMDAlIG9mIFRvcDUwMCBzeXN0ZW1zLiBUaGUgdGhyZWUteWVhciB0aW1lZnJhbWUgd2FzIHNsaWdodGx5IG9wdGltaXN0aWMgYnV0IGRpcmVjdGlvbmFsbHkgY29ycmVjdC4gfAoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18CnwgU3R1ZGllcyB8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSBhbmQgYXNzZXNzbWVudHMgfAp8IEVudGl0aWVzIHwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IDMgfCBPcmdhbml6YXRpb25zIGFuZCBwZXJzb25zIHJlZmVyZW5jZWQgfAp8IFRlY2hub2xvZ2llcyB8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgNCB8IFRlY2hub2xvZ2llcyBtZW50aW9uZWQgYW5kIGFzc2Vzc2VkIHwKfCBPYnNlcnZhdGlvbnMgfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDEwIHwgQW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMgYW5kIHByZWRpY3Rpb25zIHwKfCBDb2RlcyB8IGBkYXRhL2NvZGVzLmNzdmAgfCAyNCB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSB8CgojIyMgT2JzZXJ2YXRpb24gQnJlYWtkb3duCgp8IE9ic2VydmF0aW9uIFR5cGUgfCBDb3VudCB8CnwtLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tfAp8IGFjdHVhbC1vdXRjb21lIHwgMyB8CnwgZXhwZXJ0LW9waW5pb24gfCAxIHwKfCBtYXJrZXQtZGF0YSB8IDIgfAp8IHRlY2hub2xvZ3ktYXNzZXNzbWVudCB8IDMgfAp8IHZpYWJpbGl0eS1wcmVkaWN0aW9uIHwgMSB8CgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmJhc2UgPSBQYXRoKCIyMDAxLWlzLWxpbnV4LWRvbWluYXRpb24tb2YtdGhlLWhpZ2gtcGVyZm9ybS1jb21wdXRpbmctLTBkMDZlZiIpCgpzdHVkaWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL3N0dWRpZXMuY3N2IikKZW50aXRpZXMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvZW50aXRpZXMuY3N2IikKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL3RlY2hub2xvZ2llcy5jc3YiKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCmNvZGVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL2NvZGVzLmNzdiIpCgojIFNob3cgYWxsIHByZWRpY3Rpb25zIGFuZCB0aGVpciBvdXRjb21lcwpwcmVkaWN0aW9ucyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAidmlhYmlsaXR5LXByZWRpY3Rpb24iXQpvdXRjb21lcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAiYWN0dWFsLW91dGNvbWUiXQpwcmludChmIlByZWRpY3Rpb25zIG1hZGU6IHtsZW4ocHJlZGljdGlvbnMpfSIpCnByaW50KGYiT3V0Y29tZXMgcmVjb3JkZWQ6IHtsZW4ob3V0Y29tZXMpfSIpCgojIEZpbHRlciBieSBlbnRpdHkKcHJpbnQob2JzZXJ2YXRpb25zLmdyb3VwYnkoIm9ic2VydmF0aW9uX3R5cGUiKS5zaXplKCkpCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKcGlwIGluc3RhbGwgZnJpY3Rpb25sZXNzCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgUnVubmluZyBEZW1vIEFuYWx5c2lzCgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgojIyBDaXRhdGlvbgoKPiBCaWxsIENsYXlicm9vay4gKklzIExpbnV4IERvbWluYXRpb24gb2YgdGhlIEhpZ2gtUGVyZm9ybWFuY2UtQ29tcHV0aW5nIChIUEMpIE1hcmtldHBsYWNlIEltbWluZW50PyouIEFiZXJkZWVuIEdyb3VwLCAyMDAxLTEwLgo+IEFyY2hpdmVkOiA8aHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIqL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tLz4KPiBBcmNoaXZlIGRhdGFzZXQ6IEFiZXJkZWVuIEdyb3VwIEFyY2hpdmUgUHJvamVjdCwgdjEzLiBDQy1CWS00LjAuCj4gRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KCiMjIE1ldGhvZG9sb2d5CgppbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBleHBlcnQtb3BpbmlvbgoKIyMgRGlyZWN0b3J5IFN0cnVjdHVyZQoKYGBgCjIwMDEtaXMtbGludXgtZG9taW5hdGlvbi1vZi10aGUtaGlnaC1wZXJmb3JtLWNvbXB1dGluZy0tMGQwNmVmLwogIFJFQURNRS5tZCAgICAgICAgICAgICAgIOKGkCBUaGlzIGZpbGUKICBkYXRhcGFja2FnZS5qc29uICAgICAgICDihpAgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBkZXNjcmlwdG9yCiAgZGF0YS8KICAgIHN0dWRpZXMuY3N2ICAgICAgICAgICDihpAgU3R1ZHkgbWV0YWRhdGEKICAgIGVudGl0aWVzLmNzdiAgICAgICAgICDihpAgT3JnYW5pemF0aW9ucyBhbmQgcGVyc29ucwogICAgdGVjaG5vbG9naWVzLmNzdiAgICAgIOKGkCBUZWNobm9sb2dpZXMgcmVmZXJlbmNlZAogICAgb2JzZXJ2YXRpb25zLmNzdiAgICAgIOKGkCBBbmFseXRpY2FsIG9ic2VydmF0aW9ucwogICAgY29kZXMuY3N2ICAgICAgICAgICAgIOKGkCBDb250cm9sbGVkIHZvY2FidWxhcnkKICBzY2hlbWEvCiAgICBzY2hlbWFfb3JnLmpzb24gICAgICAg4oaQIFNjaGVtYS5vcmcvRGF0YXNldCBKU09OLUxECiAgc291cmNlLwogICAgb3JpZ2luYWxfdGV4dC5tZCAgICAgIOKGkCBGdWxsIG9yaWdpbmFsIHRleHQgKyBhcmNoaXZhbCBtZXRhZGF0YQogIHNjcmlwdHMvCiAgICBkZW1vX2FuYWx5c2lzLnB5ICAgICAg4oaQIFN0YW5kYWxvbmUgdmFsaWRhdGlvbiBzY3JpcHQKYGBgCg==
+# Is Linux Domination of the High-Performance-Computing (HPC) Marketplace Imminent?
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2001-is-linux-domination-of-the-high-perform-computing--0d06ef` |
+| Author | Bill Claybrook |
+| Date | 2001-10-01 |
+| Type | market-study |
+| Domain | high-performance-computing |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source | 2001 Is Linux Domination of the High-Perform...-Computing (HPC) Marketplace Imminent_.pdf |
+
+## Abstract
+
+This Aberdeen InSight examines the price/performance advantages of Linux clusters over competing HPC computer systems and argues that Linux is positioned to dominate high-performance computing within three years. The study outlines multiple reasons why Linux will successfully replace proprietary systems in HPC environments, citing Linux's rapid development pace and cost advantages.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **MEDIUM** | Published in October 2001, this study captured a pivotal early-adoption moment in HPC Linux history when the Top500 list was beginning to show Linux cluster growth. Aberdeen's analyst assessment helped validate Linux as a serious HPC platform for enterprise decision-makers. |
+| **Relevance** | **MEDIUM** | The Linux-for-HPC transition it predicted is now complete and well-documented, making the study valuable as historical record of the analytic consensus at that time. The methodological frameworks for evaluating OS price/performance in HPC remain transferable. |
+| **Prescience** | **HIGH** | The prediction that Linux would dominate HPC within three years proved substantially accurate: by 2004 Linux-based clusters had become the dominant HPC platform on the Top500 list, and by 2017 Linux ran 100% of Top500 systems. The three-year timeframe was slightly optimistic but directionally correct. |
+
+## Data Tables Summary
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | `data/studies.csv` | 1 | Study-level metadata and assessments |
+| Entities | `data/entities.csv` | 3 | Organizations and persons referenced |
+| Technologies | `data/technologies.csv` | 4 | Technologies mentioned and assessed |
+| Observations | `data/observations.csv` | 10 | Analytical observations and predictions |
+| Codes | `data/codes.csv` | 24 | Controlled vocabulary |
+
+### Observation Breakdown
+
+| Observation Type | Count |
+|-----------------|-------|
+| actual-outcome | 3 |
+| expert-opinion | 1 |
+| market-data | 2 |
+| technology-assessment | 3 |
+| viability-prediction | 1 |
+
+## Python Load Example
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path("2001-is-linux-domination-of-the-high-perform-computing--0d06ef")
+
+studies = pd.read_csv(base / "data/studies.csv")
+entities = pd.read_csv(base / "data/entities.csv")
+technologies = pd.read_csv(base / "data/technologies.csv")
+observations = pd.read_csv(base / "data/observations.csv")
+codes = pd.read_csv(base / "data/codes.csv")
+
+# Show all predictions and their outcomes
+predictions = observations[observations["observation_type"] == "viability-prediction"]
+outcomes = observations[observations["observation_type"] == "actual-outcome"]
+print(f"Predictions made: {len(predictions)}")
+print(f"Outcomes recorded: {len(outcomes)}")
+
+# Filter by entity
+print(observations.groupby("observation_type").size())
+```
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+## Running Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Bill Claybrook. *Is Linux Domination of the High-Performance-Computing (HPC) Marketplace Imminent?*. Aberdeen Group, 2001-10.
+> Archived: <https://web.archive.org/web/2002*/http://www.aberdeen.com/>
+> Archive dataset: Aberdeen Group Archive Project, v13. CC-BY-4.0.
+> DOI: [pending Zenodo deposit]
+
+## Methodology
+
+industry-analysis, competitive-profiling, expert-opinion
+
+## Directory Structure
+
+```
+2001-is-linux-domination-of-the-high-perform-computing--0d06ef/
+  README.md               ← This file
+  datapackage.json        ← Frictionless Data Package descriptor
+  data/
+    studies.csv           ← Study metadata
+    entities.csv          ← Organizations and persons
+    technologies.csv      ← Technologies referenced
+    observations.csv      ← Analytical observations
+    codes.csv             ← Controlled vocabulary
+  schema/
+    schema_org.json       ← Schema.org/Dataset JSON-LD
+  source/
+    original_text.md      ← Full original text + archival metadata
+  scripts/
+    demo_analysis.py      ← Standalone validation script
+```

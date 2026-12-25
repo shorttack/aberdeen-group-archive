@@ -1,5 +1,5 @@
 "entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
-"peter-kastner","Peter S. Kastner","person","market-research","living","","1969-present","dct-gateway-acquires-emachines-2004-03","Author"
+"peter-s-kastner","Peter S. Kastner","person","market-research","living","","1969-present","dct-gateway-acquires-emachines-2004-03","Author"
 "aberdeen-group","Aberdeen Group","firm","market-research","dissolved","Harte-Hanks (2005)","1988-2010","dct-gateway-acquires-emachines-2004-03","Publisher"
 "gateway-inc","Gateway, Inc.","company","PC-manufacturing","acquired","Acer (2007)","1985-2007","dct-gateway-acquires-emachines-2004-03","Acquirer"
 "emachines","eMachines","company","PC-manufacturing","acquired","Gateway (2004); brand retired 2013","1998-2013","dct-gateway-acquires-emachines-2004-03","Target; #2 retail-store brand in 2004"

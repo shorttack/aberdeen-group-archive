@@ -1,1 +1,86 @@
-IyBPTFRQIE1hcmtldCBUcmFuc2FjdGlvbiBQcm9jZXNzaW5nIE5lZWRzOiBBIFZlcnRpY2FsIE1hcmtldCBBbmFseXNpcyBmb3IgRW5jb3JlIENvbXB1dGVyCgoqKlN0dWR5IElEOioqIGAxOTg4LWVuY29yZS1vbHRwLW1hcmtldC10cHMtbmVlZHMtZGVlZTQ1YCAgCioqQXV0aG9yOioqIFBldGVyIFMuIEthc3RuZXIgLyBBYmVyZGVlbiBHcm91cCAgCioqRGF0ZToqKiAxOTg4LTAxLTAxICAKKipUeXBlOioqIG1hcmtldC1zdHVkeSAgCioqRG9tYWluOioqIE9MVFAtdHJhbnNhY3Rpb24tcHJvY2Vzc2luZyAgCioqTWV0aG9kb2xvZ3k6KiogaW5kdXN0cnktYW5hbHlzaXMsdmVydGljYWwtbWFya2V0LXJlc2VhcmNoLGV4cGVydC1vcGluaW9uLGJlbmNobWFya2luZyAgCioqU291cmNlIEZpbGU6KiogMTk4OCBFbmNvcmUgT0xUUCBtYXJrZXQgdHBzIG5lZWRzLnBkZiAgCioqTGljZW5zZToqKiBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykKCi0tLQoKIyMgQWJzdHJhY3QKClRoaXMgMTk4OCBBYmVyZGVlbiBHcm91cCByZXBvcnQgZm9yIEVuY29yZSBDb21wdXRlciBhbmFseXplcyBPTFRQIG1hcmtldCBUUFMgcmVxdWlyZW1lbnRzIGFjcm9zcyB0ZW4gaW5kdXN0cnkgdmVydGljYWxzIGFuZCBzaXplcyB0aGUgaGlnaC1lbmQgT0xUUCBtYXJrZXQgYXQgJDEuNEIgKD4yNSBUUFMpIGFuZCAkNjMwTSAoPjEwMCBUUFMpIGluIDE5ODktMTk5MC4KCi0tLQoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgRmlyc3Qgc3lzdGVtYXRpYyBzaXppbmcgb2YgaGlnaC1lbmQgT0xUUCBieSB2ZXJ0aWNhbCBzZWdtZW50LiB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8IEhpc3RvcmljYWwgYmFzZWxpbmU7IFRQUyBiZW5jaG1hcmtpbmcgZnJhbWV3b3JrIHN0aWxsIGFwcGxpY2FibGUuIHwKfCAqKlByZXNjaWVuY2UqKiB8IG1lZGl1bSB8IENvcnJlY3RseSBpZGVudGlmaWVkIGdyb3d0aCB2ZXJ0aWNhbHM7IEVuY29yZSBmYWlsZWQgY29tbWVyY2lhbGx5LiB8CgotLS0KCiMjIERhdGEgVGFibGVzIFN1bW1hcnkKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgU3R1ZGllcyB8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwKfCBFbnRpdGllcyB8IGRhdGEvZW50aXRpZXMuY3N2IHwgMTIgfAp8IFRlY2hub2xvZ2llcyB8IGRhdGEvdGVjaG5vbG9naWVzLmNzdiB8IDggfAp8IE9ic2VydmF0aW9ucyB8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDIwIHwKfCBDb2RlcyB8IGRhdGEvY29kZXMuY3N2IHwgMTkgfAoKLS0tCgojIyBRdWljayBMb2FkIChQeXRob24gLyBwYW5kYXMpCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmJhc2UgPSBQYXRoKCIxOTg4LWVuY29yZS1vbHRwLW1hcmtldC10cHMtbmVlZHMtZGVlZTQ1IikKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9zdHVkaWVzLmNzdiIpCmVudGl0aWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL2VudGl0aWVzLmNzdiIpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS90ZWNobm9sb2dpZXMuY3N2IikKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL29ic2VydmF0aW9ucy5jc3YiKQpjb2RlcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9jb2Rlcy5jc3YiKQoKcHJpbnQoZiJPYnNlcnZhdGlvbnM6IHtsZW4ob2JzZXJ2YXRpb25zKX0iKQpwcmludChvYnNlcnZhdGlvbnMuZ3JvdXBieSgib2JzZXJ2YXRpb25fdHlwZSIpLnNpemUoKSkKYGBgCgotLS0KCiMjIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIENpdGF0aW9uCgpgYGAKUGV0ZXIgUy4gS2FzdG5lciAvIEFiZXJkZWVuIEdyb3VwICgxOTg4KS4gT0xUUCBNYXJrZXQgVHJhbnNhY3Rpb24gUHJvY2Vzc2luZyBOZWVkczogQSBWZXJ0aWNhbCBNYXJrZXQgQW5hbHlzaXMgZm9yIEVuY29yZSBDb21wdXRlci4KQXJjaGl2YWwgZGF0YXNldCBwcm9jZXNzZWQgdW5kZXIgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMy4KTGljZW5zZTogQ0MtQlktNC4wLiBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQpTb3VyY2U6IDE5ODggRW5jb3JlIE9MVFAgbWFya2V0IHRwcyBuZWVkcy5wZGYKYGBgCgotLS0KCiMjIE1ldGhvZG9sb2d5CgppbmR1c3RyeS1hbmFseXNpcywgdmVydGljYWwtbWFya2V0LXJlc2VhcmNoLCBleHBlcnQtb3BpbmlvbiwgYmVuY2htYXJraW5nCgotLS0KCipQcm9jZXNzZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMyBvbiAyMDI2LTAzLTE1Kgo=
+# OLTP Market Transaction Processing Needs: A Vertical Market Analysis for Encore Computer
+
+**Study ID:** `1988-encore-oltp-market-tps-needs-deee45`  
+**Author:** Peter S. Kastner / Aberdeen Group  
+**Date:** 1988-01-01  
+**Type:** market-study  
+**Domain:** OLTP-transaction-processing  
+**Methodology:** industry-analysis,vertical-market-research,expert-opinion,benchmarking  
+**Source File:** 1988 Encore OLTP market tps needs.pdf  
+**License:** [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+
+---
+
+## Abstract
+
+This 1988 Aberdeen Group report for Encore Computer analyzes OLTP market TPS requirements across ten industry verticals and sizes the high-end OLTP market at $1.4B (>25 TPS) and $630M (>100 TPS) in 1989-1990.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | First systematic sizing of high-end OLTP by vertical segment. |
+| **Relevance** | medium | Historical baseline; TPS benchmarking framework still applicable. |
+| **Prescience** | medium | Correctly identified growth verticals; Encore failed commercially. |
+
+---
+
+## Data Tables Summary
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 12 |
+| Technologies | data/technologies.csv | 8 |
+| Observations | data/observations.csv | 20 |
+| Codes | data/codes.csv | 19 |
+
+---
+
+## Quick Load (Python / pandas)
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path("1988-encore-oltp-market-tps-needs-deee45")
+studies = pd.read_csv(base / "data/studies.csv")
+entities = pd.read_csv(base / "data/entities.csv")
+technologies = pd.read_csv(base / "data/technologies.csv")
+observations = pd.read_csv(base / "data/observations.csv")
+codes = pd.read_csv(base / "data/codes.csv")
+
+print(f"Observations: {len(observations)}")
+print(observations.groupby("observation_type").size())
+```
+
+---
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+```
+Peter S. Kastner / Aberdeen Group (1988). OLTP Market Transaction Processing Needs: A Vertical Market Analysis for Encore Computer.
+Archival dataset processed under Archival Ingest Skill v13.
+License: CC-BY-4.0. DOI: [pending Zenodo deposit]
+Source: 1988 Encore OLTP market tps needs.pdf
+```
+
+---
+
+## Methodology
+
+industry-analysis, vertical-market-research, expert-opinion, benchmarking
+
+---
+
+*Processed by Archival Ingest Skill v13 on 2026-03-15*

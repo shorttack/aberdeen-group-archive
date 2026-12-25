@@ -1,1 +1,111 @@
-ewogICJuYW1lIjogIjE5OTgtaW5mb3JtYXRpb24tdGVjaG5vbG9neS1pbi10aGUtcmV0YWlsLXNlY3Rvci10aGUtaW4tMzNkYzU0IiwKICAidGl0bGUiOiAiSW5mb3JtYXRpb24gVGVjaG5vbG9neSBpbiB0aGUgUmV0YWlsIFNlY3RvcjogVGhlIEludGVncmF0aW9uIEltcGVyYXRpdmUiLAogICJkZXNjcmlwdGlvbiI6ICJBYmVyZGVlbiBHcm91cCdzIDEyMC1wYWdlIHJlcG9ydCBleGFtaW5lcyBob3cgVS5TLiByZXRhaWwgb3JnYW5pemF0aW9ucyBjYW4gdHJhbnNmb3JtIElUIGludmVzdG1lbnQgZnJvbSBhIGNvc3QgY2VudGVyIGludG8gYSBzdHJhdGVnaWMgY29tcGV0aXRpdmUgYXNzZXQsIGVzdGltYXRpbmcgdGhlIHJldGFpbCBzZWN0b3Igc3BlbnQgJDExLjEgYmlsbGlvbiBvbiBJVCBpbiAxOTk3LiBUaGUgc3R1ZHkgbWFwcyBJVCBzcGVuZGluZyBhY3Jvc3MgdGhlIGZpdmUgZGl2aXNpb25zIG9mIHJldGFpbCBvcGVyYXRpb25zIGFuZCBiZW5jaG1hcmtzIGFwcGxpY2F0aW9uIGFkb3B0aW9uIGJ5IHJldGFpbGVyIGNhdGVnb3J5LCBpbnRyb2R1Y2luZyB0aGUgJ2ludGVncmF0aW9uIGltcGVyYXRpdmUnIHRoZXNpcy4iLAogICJ2ZXJzaW9uIjogIjEuMC4wIiwKICAiY3JlYXRlZCI6ICIyMDI2LTAzLTE1IiwKICAibGljZW5zZXMiOiBbeyJuYW1lIjogIkNDLUJZLTQuMCIsICJwYXRoIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIn1dLAogICJjb250cmlidXRvcnMiOiBbCiAgICB7InRpdGxlIjogIlN1c2FuIFJpbmVoYXJ0IiwgInJvbGUiOiAiYXV0aG9yIn0sCiAgICB7InRpdGxlIjogIkRvbmFsZCBCZWxsb215IiwgInJvbGUiOiAiYXV0aG9yIn0sCiAgICB7InRpdGxlIjogIkFiZXJkZWVuIEdyb3VwIiwgInJvbGUiOiAicHVibGlzaGVyIn0KICBdLAogICJzb3VyY2VzIjogWwogICAgewogICAgICAidGl0bGUiOiAiV2F5YmFjayBNYWNoaW5lIGFyY2hpdmVkIHNvdXJjZSIsCiAgICAgICJwYXRoIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk5MTAwODAwMTMzMS9odHRwOi8vYWJlcmRlZW4uY29tOjgwL2FiX3JlcG9ydHMvcmV0YWlsLmh0bSIKICAgIH0KICBdLAogICJyZXNvdXJjZXMiOiBbCiAgICB7CiAgICAgICJuYW1lIjogInN0dWRpZXMiLAogICAgICAicGF0aCI6ICJkYXRhL3N0dWRpZXMuY3N2IiwKICAgICAgInNjaGVtYSI6IHsKICAgICAgICAiZmllbGRzIjogWwogICAgICAgICAgeyJuYW1lIjogInN0dWR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAidGl0bGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJhdXRob3IiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJkYXRlIiwgInR5cGUiOiAiZGF0ZSJ9LAogICAgICAgICAgeyJuYW1lIjogInR5cGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzdWJqZWN0X2RvbWFpbiIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm1ldGhvZG9sb2d5IiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic291cmNlX2ZpbGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJhYnN0cmFjdCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImxpY2Vuc2UiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJpbXBvcnRhbmNlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiaW1wb3J0YW5jZV9yYXRpb25hbGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJyZWxldmFuY2UiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJyZWxldmFuY2VfcmF0aW9uYWxlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAicHJlc2NpZW5jZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInByZXNjaWVuY2VfcmF0aW9uYWxlIiwgInR5cGUiOiAic3RyaW5nIn0KICAgICAgICBdCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogImVudGl0aWVzIiwKICAgICAgInBhdGgiOiAiZGF0YS9lbnRpdGllcy5jc3YiLAogICAgICAic2NoZW1hIjogewogICAgICAgICJmaWVsZHMiOiBbCiAgICAgICAgICB7Im5hbWUiOiAiZW50aXR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiZW50aXR5X25hbWUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJlbnRpdHlfdHlwZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInNlY3RvciIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN0YXR1cyIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN1Y2Nlc3NvciIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInllYXJzX2FjdGl2ZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN0dWR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibm90ZXMiLCAidHlwZSI6ICJzdHJpbmcifQogICAgICAgIF0KICAgICAgfQogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAidGVjaG5vbG9naWVzIiwKICAgICAgInBhdGgiOiAiZGF0YS90ZWNobm9sb2dpZXMuY3N2IiwKICAgICAgInNjaGVtYSI6IHsKICAgICAgICAiZmllbGRzIjogWwogICAgICAgICAgeyJuYW1lIjogInRlY2hfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ0ZWNoX25hbWUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJjYXRlZ29yeSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInZlbmRvciIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImVyYSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImxpZmVjeWNsZV9hdF9zdHVkeSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImxpZmVjeWNsZV9jdXJyZW50IiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic3R1ZHlfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJub3RlcyIsICJ0eXBlIjogInN0cmluZyJ9CiAgICAgICAgXQogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJvYnNlcnZhdGlvbnMiLAogICAgICAicGF0aCI6ICJkYXRhL29ic2VydmF0aW9ucy5jc3YiLAogICAgICAic2NoZW1hIjogewogICAgICAgICJmaWVsZHMiOiBbCiAgICAgICAgICB7Im5hbWUiOiAib2JzX2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic3R1ZHlfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJlbnRpdHlfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ0ZWNoX2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAib2JzZXJ2YXRpb25fdHlwZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInllYXJfb2JzZXJ2ZWQiLCAidHlwZSI6ICJ5ZWFyIn0sCiAgICAgICAgICB7Im5hbWUiOiAibWV0cmljX25hbWUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJtZXRyaWNfdmFsdWUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJjb25maWRlbmNlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibWV0aG9kb2xvZ3lfY29kZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInNvdXJjZV9wYWdlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibm90ZXMiLCAidHlwZSI6ICJzdHJpbmcifQogICAgICAgIF0KICAgICAgfQogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAiY29kZXMiLAogICAgICAicGF0aCI6ICJkYXRhL2NvZGVzLmNzdiIsCiAgICAgICJzY2hlbWEiOiB7CiAgICAgICAgImZpZWxkcyI6IFsKICAgICAgICAgIHsibmFtZSI6ICJjb2RlX2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiY29kZV90eXBlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibGFiZWwiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJkZWZpbml0aW9uIiwgInR5cGUiOiAic3RyaW5nIn0KICAgICAgICBdCiAgICAgIH0KICAgIH0KICBdCn0K
+{
+  "name": "1998-information-technology-in-the-retail-sector-the-in-33dc54",
+  "title": "Information Technology in the Retail Sector: The Integration Imperative",
+  "description": "Aberdeen Group's 120-page report examines how U.S. retail organizations can transform IT investment from a cost center into a strategic competitive asset, estimating the retail sector spent $11.1 billion on IT in 1997. The study maps IT spending across the five divisions of retail operations and benchmarks application adoption by retailer category, introducing the 'integration imperative' thesis.",
+  "version": "1.0.0",
+  "created": "2026-03-15",
+  "licenses": [{"name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/"}],
+  "contributors": [
+    {"title": "Susan Rinehart", "role": "author"},
+    {"title": "Donald Bellomy", "role": "author"},
+    {"title": "Aberdeen Group", "role": "publisher"}
+  ],
+  "sources": [
+    {
+      "title": "Wayback Machine archived source",
+      "path": "https://web.archive.org/web/19991008001331/http://aberdeen.com:80/ab_reports/retail.htm"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv",
+      "schema": {
+        "fields": [
+          {"name": "study_id", "type": "string"},
+          {"name": "title", "type": "string"},
+          {"name": "author", "type": "string"},
+          {"name": "date", "type": "date"},
+          {"name": "type", "type": "string"},
+          {"name": "subject_domain", "type": "string"},
+          {"name": "methodology", "type": "string"},
+          {"name": "source_file", "type": "string"},
+          {"name": "abstract", "type": "string"},
+          {"name": "license", "type": "string"},
+          {"name": "importance", "type": "string"},
+          {"name": "importance_rationale", "type": "string"},
+          {"name": "relevance", "type": "string"},
+          {"name": "relevance_rationale", "type": "string"},
+          {"name": "prescience", "type": "string"},
+          {"name": "prescience_rationale", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv",
+      "schema": {
+        "fields": [
+          {"name": "entity_id", "type": "string"},
+          {"name": "entity_name", "type": "string"},
+          {"name": "entity_type", "type": "string"},
+          {"name": "sector", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "successor", "type": "string"},
+          {"name": "years_active", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv",
+      "schema": {
+        "fields": [
+          {"name": "tech_id", "type": "string"},
+          {"name": "tech_name", "type": "string"},
+          {"name": "category", "type": "string"},
+          {"name": "vendor", "type": "string"},
+          {"name": "era", "type": "string"},
+          {"name": "lifecycle_at_study", "type": "string"},
+          {"name": "lifecycle_current", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv",
+      "schema": {
+        "fields": [
+          {"name": "obs_id", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "entity_id", "type": "string"},
+          {"name": "tech_id", "type": "string"},
+          {"name": "observation_type", "type": "string"},
+          {"name": "year_observed", "type": "year"},
+          {"name": "metric_name", "type": "string"},
+          {"name": "metric_value", "type": "string"},
+          {"name": "confidence", "type": "string"},
+          {"name": "methodology_code", "type": "string"},
+          {"name": "source_page", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "codes",
+      "path": "data/codes.csv",
+      "schema": {
+        "fields": [
+          {"name": "code_id", "type": "string"},
+          {"name": "code_type", "type": "string"},
+          {"name": "label", "type": "string"},
+          {"name": "definition", "type": "string"}
+        ]
+      }
+    }
+  ]
+}

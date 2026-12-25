@@ -1,5 +1,5 @@
 "entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
-"advanced-micro-devices","Advanced Micro Devices (AMD)","company","semiconductors","unknown","","1969-present","2006-amd-ati-acquisition-cf19ff","Acquirer in the $5.4B ATI deal; pursuing integration with graphics via HyperChannel. [REVIEW]"
+"amd","Advanced Micro Devices (AMD)","company","semiconductors","unknown","","1969-present","2006-amd-ati-acquisition-cf19ff","Acquirer in the $5.4B ATI deal; pursuing integration with graphics via HyperChannel. [REVIEW]"
 "ati-technologies","ATI Technologies","company","semiconductors","acquired","AMD (acquired 2006)","1985-2006","2006-amd-ati-acquisition-cf19ff","Canadian GPU maker; leader in discrete notebook graphics; strong #2 to nVidia in discrete desktop GPUs; makes chipsets and silicon for Microsoft Xbox 360."
 "intel","Intel Corporation","company","semiconductors","active","","1968-present","2006-amd-ati-acquisition-cf19ff","x86 microprocessor market leader across servers, desktops, notebooks; also supplies integrated graphics."
 "nvidia","nVidia","company","semiconductors","active","","1993-present","2006-amd-ati-acquisition-cf19ff","Discrete GPU maker; nForce brand powers 40% high-end AMD desktops and 75% recent AMD Opteron servers."

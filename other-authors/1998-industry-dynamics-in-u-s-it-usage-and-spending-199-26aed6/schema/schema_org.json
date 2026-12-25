@@ -1,1 +1,56 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJJbmR1c3RyeSBEeW5hbWljcyBpbiBVLlMuIElUIFVzYWdlIGFuZCBTcGVuZGluZywgMTk5OCIsCiAgImRlc2NyaXB0aW9uIjogIkFiZXJkZWVuIEdyb3VwJ3MgMTA2LXBhZ2Ugc3R1ZHkgYW5hbHl6ZXMgaW5mb3JtYXRpb24gdGVjaG5vbG9neSBzcGVuZGluZyBhbmQgdXNhZ2UgcGF0dGVybnMgYWNyb3NzIGVsZXZlbiBVLlMuIHZlcnRpY2FsIGluZHVzdHJpZXMgaW4gMTk5OCwgY29tYmluaW5nIHByaW1hcnkgc3VydmV5IGRhdGEgd2l0aCBzZWNvbmRhcnkgc291cmNlcy4gVGhlIHJlcG9ydCBpbnRyb2R1Y2VzIHByb3ByaWV0YXJ5IEFiZXJkZWVuIGJhcm9tZXRlcnMgdHJhY2tpbmcgSW50ZXJuZXQgYWRvcHRpb24sIG1haW5mcmFtZSB1c2FnZSwgYW5kIG91dHNvdXJjaW5nIHRyZW5kcyBhY3Jvc3MgZmluYW5jaWFsIHNlcnZpY2VzLCBtYW51ZmFjdHVyaW5nLCByZXRhaWwsIGhlYWx0aGNhcmUsIGFuZCBvdGhlciBjb21tZXJjaWFsIHNlY3RvcnMuIiwKICAiY3JlYXRvciI6IHsiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAifSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIxOTk4LTEyLTAxIiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgInVybCI6ICJodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5OTEwMDQwNDM0MDMvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9jb21wYW55L2hvdHRvcGljcy9pdHVzYWdlL2l0dXNhZ2UuaHRtIiwKICAiZGlzdHJpYnV0aW9uIjogWwogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgImNvbnRlbnRVcmwiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IgogICAgfSwKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvc3R1ZGllcy5jc3YiCiAgICB9CiAgXSwKICAia2V5d29yZHMiOiBbCiAgICAiSVQgc3BlbmRpbmciLAogICAgInZlcnRpY2FsIGluZHVzdHJ5IGFuYWx5c2lzIiwKICAgICJpbmZvcm1hdGlvbiB0ZWNobm9sb2d5IiwKICAgICJtYXJrZXQgcmVzZWFyY2giLAogICAgIkFiZXJkZWVuIEdyb3VwIiwKICAgICIxOTk4IiwKICAgICJmaW5hbmNpYWwgc2VydmljZXMgSVQiLAogICAgInJldGFpbCBJVCIsCiAgICAiaGVhbHRoY2FyZSBJVCIsCiAgICAibWFudWZhY3R1cmluZyBJVCIsCiAgICAiSVQgb3V0c291cmNpbmciLAogICAgIm1haW5mcmFtZSBjb21wdXRpbmciLAogICAgImludGVybmV0IGFkb3B0aW9uIgogIF0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMTk5OC8xOTk4IiwKICAic3BhdGlhbENvdmVyYWdlIjogIlVuaXRlZCBTdGF0ZXMiLAogICJwdWJsaXNoZXIiOiB7CiAgICAiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwKICAgICJuYW1lIjogIkFiZXJkZWVuIEdyb3VwIiwKICAgICJhZGRyZXNzIjogIk9uZSBCb3N0b24gUGxhY2UsIEJvc3RvbiwgTUEgMDIxMDgiCiAgfSwKICAidmFyaWFibGVNZWFzdXJlZCI6IFsKICAgICJJVCBzcGVuZGluZyBhcyBwZXJjZW50IG9mIHJldmVudWUgYnkgdmVydGljYWwgaW5kdXN0cnkiLAogICAgIkludGVybmV0IGFkb3B0aW9uIHJhdGUiLAogICAgIk1haW5mcmFtZSB1c2FnZSByYXRlIiwKICAgICJJVCBvdXRzb3VyY2luZyBhZG9wdGlvbiByYXRlIiwKICAgICJIYXJkd2FyZSB2cy4gc29mdHdhcmUgc3BlbmRpbmcgcmF0aW8iLAogICAgIklUIHNwZW5kaW5nIGJ5IGVudGVycHJpc2Ugc2l6ZSIKICBdLAogICJpc0Jhc2VkT24iOiB7CiAgICAiQHR5cGUiOiAiQ3JlYXRpdmVXb3JrIiwKICAgICJuYW1lIjogIjE5OTggSW5kdXN0cnkgRHluYW1pY3MgaW4gVS5TLiBJVCBVc2FnZSBhbmQgU3BlbmRpbmcsIDE5OTggcnB0LnBkZiIKICB9Cn0K
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Industry Dynamics in U.S. IT Usage and Spending, 1998",
+  "description": "Aberdeen Group's 106-page study analyzes information technology spending and usage patterns across eleven U.S. vertical industries in 1998, combining primary survey data with secondary sources. The report introduces proprietary Aberdeen barometers tracking Internet adoption, mainframe usage, and outsourcing trends across financial services, manufacturing, retail, healthcare, and other commercial sectors.",
+  "creator": {"@type": "Organization", "name": "Aberdeen Group"},
+  "datePublished": "1998-12-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://web.archive.org/web/19991004043403/http://aberdeen.com:80/ab_company/hottopics/itusage/itusage.htm",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/studies.csv"
+    }
+  ],
+  "keywords": [
+    "IT spending",
+    "vertical industry analysis",
+    "information technology",
+    "market research",
+    "Aberdeen Group",
+    "1998",
+    "financial services IT",
+    "retail IT",
+    "healthcare IT",
+    "manufacturing IT",
+    "IT outsourcing",
+    "mainframe computing",
+    "internet adoption"
+  ],
+  "temporalCoverage": "1998/1998",
+  "spatialCoverage": "United States",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aberdeen Group",
+    "address": "One Boston Place, Boston, MA 02108"
+  },
+  "variableMeasured": [
+    "IT spending as percent of revenue by vertical industry",
+    "Internet adoption rate",
+    "Mainframe usage rate",
+    "IT outsourcing adoption rate",
+    "Hardware vs. software spending ratio",
+    "IT spending by enterprise size"
+  ],
+  "isBasedOn": {
+    "@type": "CreativeWork",
+    "name": "1998 Industry Dynamics in U.S. IT Usage and Spending, 1998 rpt.pdf"
+  }
+}

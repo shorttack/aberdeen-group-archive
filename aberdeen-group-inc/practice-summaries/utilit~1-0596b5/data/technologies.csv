@@ -1,6 +1,6 @@
 tech_id,tech_name,category,vendor,era,lifecycle_at_study,lifecycle_current,study_id,notes
 scada,SCADA (Supervisory Control and Data Acquisition),platform,various,1960-present,mature,active,utilit~1-0596b5,Real-time control of generation delivery and transmission; U.S. market cited as mature; new versions linking to ERP
-ems-utility,Energy Management Systems (EMS),application,various,1970-present,mature,active,utilit~1-0596b5,Online/offline control modeling and analysis for utilities; being replaced with next-gen real-time software
+energy-management-systems,Energy Management Systems (EMS),application,various,1970-present,mature,active,utilit~1-0596b5,Online/offline control modeling and analysis for utilities; being replaced with next-gen real-time software
 cis-utility,Customer Information Systems (CIS),application,various,1985-present,early-widespread,active,utilit~1-0596b5,Essential for deregulated utility marketing and billing; cited as urgent spend area
 amr,Automated Meter Reading (AMR),platform,various,1988-present,early-commercial,mainstream,utilit~1-0596b5,Remote metering networks; feed operational and customer loading data; foundation for competitive retail electricity
 gis,Geographic Information Systems (GIS),application,various,1980-present,early-widespread,active,utilit~1-0596b5,Spatial/map-based data for network modeling asset management and outage management; Smallworld cited as leader

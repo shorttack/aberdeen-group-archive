@@ -1,0 +1,43 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"ibm","IBM (International Business Machines)","information-technology","Enterprise IT Hardware/Software/Services","active","","1911-present","Primary competitive target; Mercury acquisition takes HP 'a giant step closer to competing on a level playing field with IBM'; IBM's positive growth/financial performance in SOA area cited; IBM Tivoli is ESM competitor; IBM Rational in governance; IBM System z mainframe relevant to large enterprises. | Source: IBM (International Business Machines) remains a major publicly traded technology company (NYSE: IBM).
+---
+[merged from ENT-BO-009] Data Mining Initiative partner (Intelligent Miner product)
+---
+[merged from ENT-IBM] Referenced as competitor in commercial Unix server market.
+---
+[merged from ENT-IBM-001] Original OS/2 developer. The Company had 12,000 IBM OS/2-based call center clients replaced by NT under the 1995 mandate.
+---
+[merged from ENT-IBM-002] Cited as competitor in enterprise networking market.
+---
+[merged from ENT-IBM-OS2] OS/2 Warp Server mentioned as secondary competitive threat to NetWare; OS/2 ultimately lost to NT.
+---
+[merged from ENT-MC-002] Acquired Informix Software database division in 2001; continued Informix product line
+---
+[merged from ENT-NOV-004] Maker of DCE Directory and Security Server; competitor to NDS. Also partnered with Novell on ManageWise/Unicenter integration.
+---
+[merged from ENT-O2-003] Acquired Informix Software (including O2 lineage) for $1B in 2001. DB2 became the consolidated IBM database platform.
+---
+[merged from e2-04] RS/6000 SP cited as competitive MPP option; IBM mainframe Parallel Sysplex compared to EPS40.
+---
+[merged from e3-05] $76B revenue in 1997. Cited as competing with HP for enterprise NT; also offered Lotus Notes/Domino as Exchange alternative.
+---
+[merged from e4-01] $76B revenue in 1997. VisualAge IDE family eventually discontinued 2007; Eclipse framework derived from VisualAge ME.
+---
+[merged from e5-01] Business Intelligence Family products evolved through various transitions. Cognos acquired 2007 became IBM Analytics. Intelligent Miner discontinued ~2010.
+---
+[merged from e89-03] AS/400 launched June 1988; RAMP-C benchmark used to compare with HP.
+---
+[merged from e91-03] Dominant enterprise PC platform; IBM PS/2 and IBM PC architecture cited by >80% of MIS as standard.
+---
+[merged from enc-03] IBM 3090 mainframe was the dominant OLTP platform in 1988 at high-end; Series 3090-180J cited at ~40 TPS.
+---
+[merged from ibm-corp] ....................................................... 112 IBM Corporation ...........................................................
+---
+[merged from ibm-corporation] Cited in multiple practice definitions: EAS (OEM with Big-5-rivaling business strategic planning services), Platform Infrastructure (AS/400 and mainframe coverage), Platforms Group supplier
+---
+[merged from ibm-linux] Major Linux adopter and contributor; Unix/AIX platform also referenced as displacement target","numero-230-16-settembre-2004-3e292e"
+"peter-s-kastner","Peter S. Kastner","analyst","technology consulting / industry analysis","historical","[none]","1981-1987 (at Stratus)","Co-founder of Aberdeen Group; shifted role from direct client delivery to research strategy and analyst development; kept Intel as retainer during 2003-2006 transition; returned in 2006 to drive SOA research; departed mid-2007 after completing nine SOA studies.
+---
+[merged from analyst-kastner-peter] Fall for the Siren-Song Price of  Under-Powered Desktop PCs|Kastner, Peter|Impact|| |Sep-98|DataExecutives International: A unique Com
+---
+[merged from peter-kastner] Research VP and Co-Founder, Enterprise Technology Research, Aberdeen Group; 18 years at Aberdeen; founder of Transaction Processing Council; named top 5 sought analysts by MediaMap 2003; Aberdeen board member; 2H 2006 research focused on BPM and real-time operational decision-making","numero-230-16-settembre-2004-3e292e"

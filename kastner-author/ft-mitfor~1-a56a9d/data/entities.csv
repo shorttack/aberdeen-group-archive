@@ -3,4 +3,4 @@
 "peter-s-kastner","Peter S. Kastner","person","IT-research","active","","1969-","ft-mitfor~1-a56a9d","Vice President, Aberdeen Group at time of presentation"
 "stratus-computer","Stratus Computer","company","fault-tolerant-computing","active","Stratus Technologies (Penguin Solutions)","1980-","ft-mitfor~1-a56a9d","Mentioned as exemplar of hardware self-checking failover architecture"
 "tandem-computers","Tandem Computers","company","fault-tolerant-computing","acquired","Compaq (1997) -> HP (2002)","1974-1997","ft-mitfor~1-a56a9d","Mentioned as N+1 failover architecture exemplar"
-"digital-equipment","Digital Equipment Corporation","company","computing","dissolved","Compaq (1998) -> HP (2002)","1957-1998","ft-mitfor~1-a56a9d","Mentioned as shared-disk failover architecture exemplar; also referenced as DEC"
+"digital-equipment-corporation","Digital Equipment Corporation","company","computing","dissolved","Compaq (1998) -> HP (2002)","1957-1998","ft-mitfor~1-a56a9d","Mentioned as shared-disk failover architecture exemplar; also referenced as DEC"

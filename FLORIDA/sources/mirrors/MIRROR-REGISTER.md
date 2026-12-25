@@ -131,6 +131,16 @@ GAO, Congress.gov, Justia, FindLaw, IBM Docs, HHS and mass.gov refuse plain down
 | M81 | [Tennessee TEDS](https://healthlaw.org/wp-content/uploads/2024/09/AMC-Case-Explainer.pdf) | `tennessee-teds-amc-v-smith-case-explainer-2024.txt` | Original PDF, 1,108 words | [new, Dec. 21, 2026](https://web.archive.org/web/20261221144507/https://healthlaw.org/wp-content/uploads/2024/09/AMC-Case-Explainer.pdf) | 2 | — |
 | M82 | [§ 205.38](https://www.govregs.com/regulations/expand/title45_chapterII_part205_section205.50) | `45-cfr-205-govregs-adp-planning.txt` | Live page, 5,306 words | [new, Dec. 21, 2026](https://web.archive.org/web/20261221144536/https://www.govregs.com/regulations/expand/title45_chapterII_part205_section205.50) | 2 | — |
 
+### Added after the December 21 pass
+
+Captured by hand, not by the scripts above. A rerun of `build_florida_mirror_register_v2.py` will drop this section, and `MIRROR-CAPTURES-MANIFEST_v3.csv` has no row for these captures.
+
+| ID | Source | Why kept | Retention text | Wayback | Files (SHA-256) |
+|---|---|---|---|---|---|
+| M83 | [DCF, *ACCESS Community Partner Resource Guide* (cover March 2008, footers July 2008, PDF created Oct. 15, 2008)](http://cdsgvl.org/manual/links_publ/res_guide/CommunityPartnerResourceGuide.pdf) | Not cited in SOURCES.md. Lead from PENDING-CHANGES row 207. Pp. 5–6 define FLORIDA's drivers (ASIS for applications, ASRE for redeterminations), IMS and AMS. | Original PDF, 121 pp., 19,748 words (text layer via PyMuPDF). Retrieved Dec. 25, 2026. | [new, Dec. 25, 2026](https://web.archive.org/web/20261225153151/http://cdsgvl.org/manual/links_publ/res_guide/CommunityPartnerResourceGuide.pdf) | `original.pdf` `751b1755…18dde16`; `article.txt` `d54cde64…036110a0`; `headers.txt` `ce6bad10…c6b0` |
+
+OPPAGA 08-13, the other row 207 lead, was already captured as M79 on December 21. A fresh download on December 25, 2026 was byte-identical (`17e27154…fe72fb83`).
+
 ## Quotation check
 
 The check took every quotation in the same paragraph as each source link and compared it with all the captured text for that source. The match is exact, or near when at least 85 percent of the words match.

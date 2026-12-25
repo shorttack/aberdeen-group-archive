@@ -5,5 +5,5 @@
 "oracle-nca","Oracle Network Computing Architecture","framework","Oracle","1997-2002","emerging","obsolete","1997-oracle-designer-2000-3201a7","Oracle's three-tier architecture strategy; superseded by J2EE and web services"
 "visual-basic","Microsoft Visual Basic","language","Microsoft","1991-present","mature","legacy-supported","1997-oracle-designer-2000-3201a7","Designer/2000 generated VB code; VB still exists as VB.NET"
 "powerbuilder","PowerBuilder","application","Powersoft/Sybase","1990-present","mature","legacy-supported","1997-oracle-designer-2000-3201a7","Competing CADE; still maintained by Appeon"
-"java","Java","language","Sun Microsystems","1995-present","emerging","active","1997-oracle-designer-2000-3201a7","Referenced as thin client deployment target; became dominant enterprise language"
+"java-platform","Java","language","Sun Microsystems","1995-present","emerging","active","1997-oracle-designer-2000-3201a7","Referenced as thin client deployment target; became dominant enterprise language"
 "windows-nt","Windows NT","platform","Microsoft","1993-2000","mature","obsolete","1997-oracle-designer-2000-3201a7","Designer/2000 front-end ran on Windows NT"

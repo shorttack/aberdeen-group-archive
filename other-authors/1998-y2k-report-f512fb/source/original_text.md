@@ -1,1 +1,173 @@
-IyBZMksgU29mdHdhcmUgVG9vbHMgUHJvdmlkZXJzIDE5OTgKCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTgxMjA1MDExNjUxL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3Jlc2VhcmNoL3JlcG9ydHMveWVhcjJrcnB0Lmh0bQo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IDE5OTgtMDctMDEKPiBBdXRob3I6IEFuZHJldyBCb2NobWFuOyBNYW5hZ2VtZW50IFN1cHBvcnQgVGVjaG5vbG9neSwgSW5jLgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgpNYXJrZXQgUmVzZWFyY2ggUmVwb3J0cwpZMksgU29mdHdhcmUgVG9vbHMgUHJvdmlkZXJzLCAxOTk4ClJlcG9ydApieSBBbmRyZXcgQm9jaG1hbiBhbmQgTWFuYWdlbWVudCBTdXBwb3J0IFRlY2hub2xvZ3ksIEluYy4KCk9yZGVyIHRoaXMgNTctcGFnZSByZXBvcnQgbm93IGZvciAkNDk1LgoKIyMjIEV4ZWN1dGl2ZSBTdW1tYXJ5CgpXaGlsZSB0aGUgdmFzdCBtYWpvcml0eSBvZiBsYXJnZSBVUyBlbnRlcnByaXNlcyBoYXZlIGJlZW4gd29ya2luZyB0aGVpciBZMksgcmVtZWRpYXRpb24gcHJvamVjdHMgZm9yIGF0IGxlYXN0IG9uZSB5ZWFyLCBpZiBub3QgdHdvIG9yIHRocmVlLCBtYW55IG1lZGl1bS1zaXplZCBhbmQgc21hbGxlciBlbnRlcnByaXNlcyBoYXZlIHdhaXRlZCB1bnRpbCAxOTk4IHRvIGJlZ2luIGluIGVhcm5lc3QuIE9mIGNvdXJzZSB0aGV5IHdhaXRlZCBiZWNhdXNlIHRoZXkgZmVsdCBsZXNzIG9mIGFuIGltbWluZW50IHRocmVhdC4gV2VsbCwgaXQgaXMgbm93IGhpZ2ggdGltZSB0aGF0IGV2ZXJ5IGVudGVycHJpc2UgaW4gdGhlIFVTIOKAlCByZWdhcmRsZXNzIG9mIHNpemUg4oCUIHNoaWZ0IGl0cyBZMksgcHJvamVjdHMgaW50byBvdmVyZHJpdmUuIEFzIGZvciBlbnRlcnByaXNlcyBpbiBFdXJvcGUsIEFzaWEsIGFuZCBlbHNld2hlcmUsIHRoYXQgaGF2ZSBsZWZ0IFkySyB3b3JrIGZvciAxOTk5LCBBYmVyZGVlbiB3YXJucyB0aGV5IGFyZSBpbnZpdGluZyBjZXJ0YWluIGRpc2FzdGVyLCBhbmQgdGhhdCBZMkstcmVsYXRlZCBJVCBmYWlsdXJlcyB3aWxsIGJlIGFmZmVjdGluZyB0aGVtIGFzIHNvb24gYXMgbGF0ZSAxOTk4LgoKVGhlIFllYXIgMjAwMCBUb29scyBQcm92aWRlcnMgUmVwb3J0IGRlc2NyaWJlcyB0aGUgbGF5IG9mIHRoZSBsYW5kIGluIG1pZCAxOTk4IGluIHRlcm1zIG9mIFllYXIgMjAwMCBJVCBjaGFsbGVuZ2VzLCByZW1lZGlhdGlvbiBtZXRob2Qgb3B0aW9ucywgYW5kIHRydXN0ZWQgdG9vbHMgcHJvdmlkZXJzLgoKWWVhciAyMDAwIHRvb2xzIHByb3ZpZGVycyBoYXZlIGhhZCBwcm9kdWN0cyBvbiB0aGUgbWFya2V0IGFuZCBpbiBJVCBzaG9wcyBmb3Igc2V2ZXJhbCB5ZWFycyBub3csIGFuZCBmcm9tIHRoZWlyIGV4cGVyaWVuY2VzIGhhdmUgbGVhcm5lZCBhIGdyZWF0IGRlYWwgYWJvdXQgaG93IHRvIHJlZmluZSB0aGVpciBwcm9kdWN0cyBhbmQgdGhlIG1ldGhvZG9sb2dpZXMgdGhlc2UgcHJvZHVjdHMgZm9sbG93LiBCYXNlZCBvbiBpdHMgb3duIHllYXJzIG9mIGV4cGVyaWVuY2UgaW4gdGhlIFllYXIgMjAwMCBhcmVhLCBpbmNsdWRpbmcgWWVhciAyMDAwIEJ1c2luZXNzIEFzc2Vzc21lbnQgYW5kIEFkdmlzZW1lbnQgKEJBJkEpIHNlcnZpY2VzLCBodW5kcmVkcyBvZiBzdXBwbGllciBpbnRlcnZpZXdzLCBhbmQgbnVtZXJvdXMgcHVibGljYXRpb25zIG9uIFllYXIgMjAwMCB0b29scywgc2VydmljZXMgcHJvdmlkZXJzLCBhbmQgY2hhbGxlbmdlcywgQWJlcmRlZW4gcHJlc2VudHMgYSBzaG9ydCBsaXN0IG9mIHRvb2xzIHByb3ZpZGVycyB3aXRoIGNvbnNpc3RlbnRseSBzdHJvbmcgdHJhY2sgcmVjb3Jkcy4gRnVydGhlciwgdGhlIHJlcG9ydCBjb250YWlucyBjdXN0b21lciByZXNwb25zZXMgZnJvbSBTZW5pb3IgSVMgbWFuYWdlcnMgd2hvJ3ZlIHdvcmtlZCB3aXRoIHRoZSBwcm9kdWN0cyBoYW5kcy1vbi4KCkFiZXJkZWVuIGJlbGlldmVzIHRoYXQgZW50ZXJwcmlzZXMgd2hvIHR1cm4gdG8gdGhlIHRvb2xzIGRlc2NyaWJlZCBpbiB0aGUgcHJvZmlsZSBzZWN0aW9uIG9mIHRoaXMgcmVwb3J0IHdpbGwgZmluZCBjb25zaXN0ZW50bHkgaGlnaCBxdWFsaXR5IGFuZCBtYXR1cmUgb2ZmZXJpbmdzIHRoYXQgd2lsbCBnaXZlIHRoZW0gdGhlaXIgYmVzdCBjaGFuY2UgZm9yIHJhcGlkIGFuZCBzdWNjZXNzZnVsIFllYXIgMjAwMCByZW1lZGlhdGlvbiBwcm9qZWN0cy4KCiMjIyBUYWJsZSBvZiBDb250ZW50cwoKKipDaGFwdGVyIDE6IEV4ZWN1dGl2ZSBTdW1tYXJ5KioKLSBUaGUgSWNlYmVyZyBpcyBpbiBTaWdodAotIFkySyBpcyBKdXN0IExpa2UgQW55IFNvZnR3YXJlIERldmVsb3BtZW50IFByb2plY3QKLSBLZXkgRmluZGluZ3MKCioqQ2hhcHRlciAyOiBBbmF0b215IG9mIHRoZSBQcm9ibGVtKioKLSBFbmFibGluZyBvciBEaXNhYmxpbmcgVGVjaG5vbG9neT8KLSBCbGVzc2luZyBpbiBEaXNndWlzZQotIFRoZSBZZWFyIDIwMDAgUHJvYmxlbSBEZXNjcmliZWQKLSBQb3RlbnRpYWwgQ29zdHMKCioqQ2hhcHRlciAzOiBTb2x1dGlvbnMgdG8gdGhlIFkySyBQcm9ibGVtOiBUaGUgUm9sZSBvZiBUb29scyoqCi0gVGhlIEluaXRpYWwgRGVjaXNpb24KLSBTb2x1dGlvbiBNZXRob2RvbG9neQotIFdoZXJlIFkySyBUb29scyBGaXQgaW4gdGhlIFJlbWVkaWF0aW9uIFByb2Nlc3MKLSBQcmVwYXJhdGlvbiBhbmQgSW52ZW50b3J5IFRvb2xzOiBDdXR0aW5nIERvd24gb24gQ29tcGxleGl0eQotIEltcGFjdCBBbmFseXNpcyBUb29sczogQXZvaWRpbmcgVGhlIFRyYXAKLSBGaW5kaW5nIFllYXIgMjAwMCBwcm9ibGVtcwotIENvbnZlcnNpb24gVG9vbHM6IE1ha2luZyB0aGUgRml4IExvbmdlci1UZXJtCi0gQ29udmVyc2lvbiBTY2hlbWVzCi0gVGVzdGluZyBUb29sczogVGhlIExhc3QgQ2hhbmNlCi0gUmVpbnRlZ3JhdGluZwotIFRvb2xzIGZvciBUaGUgT3ZlcmFsbCBQcm9jZXNzCgoqKkNoYXB0ZXIgNDogRGVjaXNpb24gTWFraW5nIENyaXRlcmlhKioKLSBJbmZvcm1hdGlvbiBvbiB0aGUgVG9vbCBQcm92aWRlcgotIFNlbGVjdGlvbiBDcml0ZXJpYSBGb3IgU3BlY2lmaWMgVG9vbHMKLSBDcml0aXF1aW5nIEFuYWx5c2lzIFRvb2xzCi0gQ3JpdGlxdWluZyBDb252ZXJzaW9uIFRvb2xzCi0gQ3JpdGlxdWluZyBUZXN0aW5nIFRvb2xzCi0gQ3JpdGlxdWluZyBJbXBsZW1lbnRhdGlvbiBUb29scwoKKipDaGFwdGVyIDU6IElzc3VlcyBhbmQgQ2hhbGxlbmdlcyoqCi0gTGFjayBPZiBQcm9qZWN0IFRvb2xzCi0gTGFjayBPZiBTdXBwb3J0IEZvciBOb24tSUJNIFllYXItMjAwMCBSZW1lZGlhdGlvbgotIExhY2sgT2YgVGVzdGluZyBUb29sIEJyZWFkdGgKLSBMYWNrIE9mIENvbXByZWhlbnNpdmVuZXNzCgoqKkNoYXB0ZXIgNjogU3VwcGxpZXIgUHJvZmlsZXMqKgotIEJyaWRnaW5nIERhdGEgVGVjaG5vbG9neSwgSW5jLgotIENhcCBHZW1pbmkgQW1lcmljYQotIENPR05JQ0FTRSwgSW5jLgotIENvbXB1dGVyIEFzc29jaWF0ZXMsIEluYy4KLSBDb21wdXRlciBIb3Jpem9ucyBDb3JwLgotIENvbXB1d2FyZSBDb3JwLgotIERhdGEgSW50ZWdyaXR5LCBJbmMuCi0gSU5URVJTT0xWLCBJbmMuCi0gSU5UTyAyMDAwLCBJbmMuCi0gTWNDYWJlICYgQXNzb2NpYXRlcywgSW5jLgotIE1pY3JvIEZvY3VzLCBJbmMuCi0gUGVyaXR1cyBTb2Z0d2FyZSBTZXJ2aWNlcywgSW5jLgotIFZpYVNvZnQgSW5jLgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAxOTk4LXkyay1yZXBvcnQtZjUxMmZiIHwKfCB0aXRsZSB8IFkySyBTb2Z0d2FyZSBUb29scyBQcm92aWRlcnMgMTk5OCB8CnwgYXV0aG9yIHwgQW5kcmV3IEJvY2htYW47IE1hbmFnZW1lbnQgU3VwcG9ydCBUZWNobm9sb2d5LCBJbmMuIHwKfCBkYXRlIHwgMTk5OC0wNy0wMSB8CnwgdHlwZSB8IG1hcmtldC1zdHVkeSB8Cnwgc3ViamVjdF9kb21haW4gfCBZMkstcmVtZWRpYXRpb24gfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMgfAp8IHNvdXJjZV9maWxlIHwgMTk5OCBZMksgcmVwb3J0LnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKClRoaXMgNTctcGFnZSBBYmVyZGVlbiBHcm91cCBtYXJrZXQgcmVwb3J0IGV2YWx1YXRlcyBZZWFyIDIwMDAgcmVtZWRpYXRpb24gdG9vbHMgYW5kIHByb3ZpZGVycyBhcyBlbnRlcnByaXNlcyBmYWNlIHRoZSBsb29taW5nIFkySyBkZWFkbGluZS4gRHJhd2luZyBvbiBodW5kcmVkcyBvZiBzdXBwbGllciBpbnRlcnZpZXdzIGFuZCBCQSZBIHNlcnZpY2UgZXhwZXJpZW5jZSwgdGhlIHJlcG9ydCBwcm9maWxlcyAxMyB0b29scyB2ZW5kb3JzIHdpdGggcHJvdmVuIHRyYWNrIHJlY29yZHMgYWNyb3NzIHByZXBhcmF0aW9uLCBpbXBhY3QgYW5hbHlzaXMsIGNvbnZlcnNpb24sIGFuZCB0ZXN0aW5nIHBoYXNlcy4gQWJlcmRlZW4gd2FybnMgdGhhdCBlbnRlcnByaXNlcyBkZWxheWluZyByZW1lZGlhdGlvbiDigJQgcGFydGljdWxhcmx5IHRob3NlIGluIEV1cm9wZSBhbmQgQXNpYSBwbGFubmluZyB0byBiZWdpbiBpbiAxOTk5IOKAlCByaXNrIGNlcnRhaW4gSVQgZmFpbHVyZXMgYXMgZWFybHkgYXMgbGF0ZSAxOTk4LgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFB1Ymxpc2hlZCBpbiBtaWQtMTk5OCBhdCB0aGUgcGVhayBvZiBZMksgYW54aWV0eSwgdGhpcyByZXBvcnQgcHJvdmlkZWQgY3JpdGljYWwgdmVuZG9yIHNlbGVjdGlvbiBndWlkYW5jZSBhdCBhIG1vbWVudCB3aGVuIGVudGVycHJpc2VzIHdlcmUgcmFwaWRseSBhY2NlbGVyYXRpbmcgcmVtZWRpYXRpb24gcHJvamVjdHM7IEFiZXJkZWVuJ3MgZW5kb3JzZW1lbnQgb2Ygc3BlY2lmaWMgdG9vbHMgcHJvdmlkZXJzIGNhcnJpZWQgc2lnbmlmaWNhbnQgbWFya2V0IGluZmx1ZW5jZS4gfAp8ICoqUmVsZXZhbmNlKiogfCBsb3cgfCBUaGUgWTJLIHByb2JsZW0gaXMgcmVzb2x2ZWQgYW5kIHRoZSBzcGVjaWZpYyB0b29sIHZlbmRvcnMgcHJvZmlsZWQgYXJlIGxhcmdlbHkgZGlzc29sdmVkIG9yIGFic29yYmVkOyBwcmltYXJ5IHZhbHVlIGlzIG5vdyBoaXN0b3JpY2FsIOKAlCBpbGx1c3RyYXRpbmcgdGhlIHNoYXBlIG9mIGFuIElUIGluZHVzdHJ5IGNyaXNpcy1yZXNwb25zZSBtYXJrZXQuIHwKfCAqKlByZXNjaWVuY2UqKiB8IG1lZGl1bSB8IEFiZXJkZWVuJ3Mgd2FybmluZyB0aGF0IFkySy1kZWxheWluZyBlbnRlcnByaXNlcyBvdXRzaWRlIHRoZSBVLlMuIHdvdWxkIGZhY2UgZmFpbHVyZXMgJ2FzIHNvb24gYXMgbGF0ZSAxOTk4JyBwcm92ZWQgcGFydGlhbGx5IGNvcnJlY3Q7IHRoZSBhY3R1YWwgZ2xvYmFsIHJvbGxvdmVyIG9uIEphbiAxIDIwMDAgd2FzIGxhcmdlbHkgZGlzcnVwdGlvbi1mcmVlIGR1ZSB0byB0aGUgcmVtZWRpYXRpb24gZWZmb3J0cyB0aGlzIHJlcG9ydCBlbmNvdXJhZ2VkLCB2YWxpZGF0aW5nIHRoZSB1cmdlbmN5IEFiZXJkZWVuIHByZXNjcmliZWQuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogWTJLLXJlbGF0ZWQgSVQgZmFpbHVyZXMgb3V0c2lkZSBVUwotICoqQ2xhaW1lZDoqKiBXaWxsIGJlZ2luIGFmZmVjdGluZyBub24tVVMgZW50ZXJwcmlzZXMgYXMgc29vbiBhcyBsYXRlIDE5OTgKLSAqKlllYXI6KiogMTk5OQotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAxOioqIFkySyBhY3R1YWwgZ2xvYmFsIGRpc3J1cHRpb24gbGV2ZWwKLSAqKlJlc3VsdDoqKiBNaW5vciBkaXNydXB0aW9ucyBvbmx5OyBubyBtYWpvciBmYWlsdXJlcyBhdCBZMksgcm9sbG92ZXIKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFdpa2lwZWRpYSAoWWVhciAyMDAwIHByb2JsZW0gYXJ0aWNsZSkgYW5kIHRoZSBTbWl0aHNvbmlhbidzIE5hdGlvbmFsIE11c2V1bSBvZiBBbWVyaWNhbiBIaXN0b3J5IGNvbmZpcm0gbm8gc2lnbmlmaWNhbnQgZ2xvYmFsIGZhaWx1cmVzIG9jY3VycmVkIG9uIEphbnVhcnkgMSwgMjAwMC4gVGhlIHVyZ2VuY3kgQWJlcmRlZW4gcHJlc2NyaWJlZCBjb250cmlidXRlZCB0byB0aGUgc3VjY2Vzc2Z1bCBvdXRjb21lLgoKKipQcmVkaWN0aW9uIDI6KiogWTJLIHRvb2xzIGluZHVzdHJ5IHBvc3QtMjAwMCBzdXJ2aXZhbAotICoqQ2xhaW1lZDoqKiBZMksgdG9vbHMgdmVuZG9ycyB3aWxsIGZhY2UgYnVzaW5lc3Mgd2luZC1kb3duIGFmdGVyIEphbnVhcnkgMjAwMAotICoqWWVhcjoqKiAxOTk4Ci0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAyOioqIFkySyB0b29scyBpbmR1c3RyeSBmYXRlIHBvc3Qtcm9sbG92ZXIKLSAqKlJlc3VsdDoqKiBNYWpvcml0eSBkaXNzb2x2ZWQgb3IgYWJzb3JiZWQ7IGNhdGVnb3J5IGJlY2FtZSBvYnNvbGV0ZQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogQ29tcHV0ZXIgSG9yaXpvbnMgd291bmQgZG93biBieSAyMDA3OyBJTlRPIDIwMDAvQnJpZGdpbmcgRGF0YSBkaXNzb2x2ZWQ7IFBlcml0dXMgZGlzc29sdmVkOyBjYXRlZ29yeSBkaXNhcHBlYXJlZCBlbnRpcmVseS4gSU5URVJTT0xWIHdhcyBhY3F1aXJlZCBieSBNaWNybyBGb2N1cyBpbiBKdW5lIDE5OTggKHNhbWUgeWVhciBhcyByZXBvcnQpLgoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDE1KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhDTCBUZWNobm9sb2dpZXMgKDIwMTApIHwKfCBNYW5hZ2VtZW50IFN1cHBvcnQgVGVjaG5vbG9neSBJbmMuIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgQnJpZGdpbmcgRGF0YSBUZWNobm9sb2d5IEluYy4gfCBjb21wYW55IHwgZGlzc29sdmVkIHwg4oCUIHwKfCBDYXAgR2VtaW5pIEFtZXJpY2EgfCBjb21wYW55IHwgbWVyZ2VkIHwgQ2FwZ2VtaW5pIFNFIHwKfCBDT0dOSUNBU0UgSW5jLiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IOKAlCB8CnwgQ29tcHV0ZXIgQXNzb2NpYXRlcyBJbmMuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgQ0EgVGVjaG5vbG9naWVzIC0+IEJyb2FkY29tIHwKfCBDb21wdXRlciBIb3Jpem9ucyBDb3JwLiB8IGNvbXBhbnkgfCBkaXNzb2x2ZWQgfCDigJQgfAp8IENvbXB1d2FyZSBDb3JwLiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFRob21hIEJyYXZvIChwcml2YXRlKSB8CnwgRGF0YSBJbnRlZ3JpdHkgSW5jLiB8IGNvbXBhbnkgfCBkaXNzb2x2ZWQgfCDigJQgfAp8IElOVEVSU09MViBJbmMuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgTWljcm8gRm9jdXMgKDE5OTgpIHwKfCBJTlRPIDIwMDAgSW5jLiB8IGNvbXBhbnkgfCBkaXNzb2x2ZWQgfCDigJQgfAp8IE1jQ2FiZSAmIEFzc29jaWF0ZXMgSW5jLiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IOKAlCB8CnwgTWljcm8gRm9jdXMgSW5jLiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IFBlcml0dXMgU29mdHdhcmUgU2VydmljZXMgSW5jLiB8IGNvbXBhbnkgfCBkaXNzb2x2ZWQgfCDigJQgfAp8IFZpYVNvZnQgSW5jLiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IOKAlCB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDgpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFkySyBSZW1lZGlhdGlvbiBUb29scyAoZ2VuZXJhbCkgfCBmcmFtZXdvcmsgfCB2YXJpb3VzIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgQ09CT0wgTGVnYWN5IFN5c3RlbXMgfCBwbGF0Zm9ybSB8IElCTS92YXJpb3VzIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgSUJNIE1haW5mcmFtZSB8IHBsYXRmb3JtIHwgSUJNIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgWTJLIEltcGFjdCBBbmFseXNpcyBUb29scyB8IGFwcGxpY2F0aW9uIHwgdmFyaW91cyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFkySyBDb252ZXJzaW9uIC8gRml4IFRvb2xzIHwgYXBwbGljYXRpb24gfCB2YXJpb3VzIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgWTJLIFRlc3RpbmcgVG9vbHMgfCBhcHBsaWNhdGlvbiB8IHZhcmlvdXMgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBXaW5kb3dzIDk1IHwgcGxhdGZvcm0gfCBNaWNyb3NvZnQgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgSVQgUHJvamVjdCBNYW5hZ2VtZW50IFRvb2xzIHwgZnJhbWV3b3JrIHwgdmFyaW91cyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMjgKLSBCeSB0eXBlOiB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDgpLCBmcmFtZXdvcmstZmFjdG9yICg1KSwgZXhwZXJ0LW9waW5pb24gKDMpLCBtYXJrZXQtZGF0YSAoMyksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgyKSwgYWN0dWFsLW91dGNvbWUgKDIpLCBiZW5jaG1hcmstcmVzdWx0ICgwKSwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDApCg==
+# Y2K Software Tools Providers 1998
+
+> Archived from: https://web.archive.org/web/19981205011651/http://www.aberdeen.com:80/research/reports/year2krpt.htm
+> Original publication date: 1998-07-01
+> Author: Andrew Bochman; Management Support Technology, Inc.
+
+---
+
+## Original Document Text
+
+Market Research Reports
+Y2K Software Tools Providers, 1998
+Report
+by Andrew Bochman and Management Support Technology, Inc.
+
+Order this 57-page report now for $495.
+
+### Executive Summary
+
+While the vast majority of large US enterprises have been working their Y2K remediation projects for at least one year, if not two or three, many medium-sized and smaller enterprises have waited until 1998 to begin in earnest. Of course they waited because they felt less of an imminent threat. Well, it is now high time that every enterprise in the US — regardless of size — shift its Y2K projects into overdrive. As for enterprises in Europe, Asia, and elsewhere, that have left Y2K work for 1999, Aberdeen warns they are inviting certain disaster, and that Y2K-related IT failures will be affecting them as soon as late 1998.
+
+The Year 2000 Tools Providers Report describes the lay of the land in mid 1998 in terms of Year 2000 IT challenges, remediation method options, and trusted tools providers.
+
+Year 2000 tools providers have had products on the market and in IT shops for several years now, and from their experiences have learned a great deal about how to refine their products and the methodologies these products follow. Based on its own years of experience in the Year 2000 area, including Year 2000 Business Assessment and Advisement (BA&A) services, hundreds of supplier interviews, and numerous publications on Year 2000 tools, services providers, and challenges, Aberdeen presents a short list of tools providers with consistently strong track records. Further, the report contains customer responses from Senior IS managers who've worked with the products hands-on.
+
+Aberdeen believes that enterprises who turn to the tools described in the profile section of this report will find consistently high quality and mature offerings that will give them their best chance for rapid and successful Year 2000 remediation projects.
+
+### Table of Contents
+
+**Chapter 1: Executive Summary**
+- The Iceberg is in Sight
+- Y2K is Just Like Any Software Development Project
+- Key Findings
+
+**Chapter 2: Anatomy of the Problem**
+- Enabling or Disabling Technology?
+- Blessing in Disguise
+- The Year 2000 Problem Described
+- Potential Costs
+
+**Chapter 3: Solutions to the Y2K Problem: The Role of Tools**
+- The Initial Decision
+- Solution Methodology
+- Where Y2K Tools Fit in the Remediation Process
+- Preparation and Inventory Tools: Cutting Down on Complexity
+- Impact Analysis Tools: Avoiding The Trap
+- Finding Year 2000 problems
+- Conversion Tools: Making the Fix Longer-Term
+- Conversion Schemes
+- Testing Tools: The Last Chance
+- Reintegrating
+- Tools for The Overall Process
+
+**Chapter 4: Decision Making Criteria**
+- Information on the Tool Provider
+- Selection Criteria For Specific Tools
+- Critiquing Analysis Tools
+- Critiquing Conversion Tools
+- Critiquing Testing Tools
+- Critiquing Implementation Tools
+
+**Chapter 5: Issues and Challenges**
+- Lack Of Project Tools
+- Lack Of Support For Non-IBM Year-2000 Remediation
+- Lack Of Testing Tool Breadth
+- Lack Of Comprehensiveness
+
+**Chapter 6: Supplier Profiles**
+- Bridging Data Technology, Inc.
+- Cap Gemini America
+- COGNICASE, Inc.
+- Computer Associates, Inc.
+- Computer Horizons Corp.
+- Compuware Corp.
+- Data Integrity, Inc.
+- INTERSOLV, Inc.
+- INTO 2000, Inc.
+- McCabe & Associates, Inc.
+- Micro Focus, Inc.
+- Peritus Software Services, Inc.
+- ViaSoft Inc.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 1998-y2k-report-f512fb |
+| title | Y2K Software Tools Providers 1998 |
+| author | Andrew Bochman; Management Support Technology, Inc. |
+| date | 1998-07-01 |
+| type | market-study |
+| subject_domain | Y2K-remediation |
+| methodology | industry-analysis |
+| source_file | 1998 Y2K report.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This 57-page Aberdeen Group market report evaluates Year 2000 remediation tools and providers as enterprises face the looming Y2K deadline. Drawing on hundreds of supplier interviews and BA&A service experience, the report profiles 13 tools vendors with proven track records across preparation, impact analysis, conversion, and testing phases. Aberdeen warns that enterprises delaying remediation — particularly those in Europe and Asia planning to begin in 1999 — risk certain IT failures as early as late 1998.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published in mid-1998 at the peak of Y2K anxiety, this report provided critical vendor selection guidance at a moment when enterprises were rapidly accelerating remediation projects; Aberdeen's endorsement of specific tools providers carried significant market influence. |
+| **Relevance** | low | The Y2K problem is resolved and the specific tool vendors profiled are largely dissolved or absorbed; primary value is now historical — illustrating the shape of an IT industry crisis-response market. |
+| **Prescience** | medium | Aberdeen's warning that Y2K-delaying enterprises outside the U.S. would face failures 'as soon as late 1998' proved partially correct; the actual global rollover on Jan 1 2000 was largely disruption-free due to the remediation efforts this report encouraged, validating the urgency Aberdeen prescribed. |
+
+### Prescience Detail
+
+**Prediction 1:** Y2K-related IT failures outside US
+- **Claimed:** Will begin affecting non-US enterprises as soon as late 1998
+- **Year:** 1999
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** Y2K actual global disruption level
+- **Result:** Minor disruptions only; no major failures at Y2K rollover
+- **Confidence:** verified
+- **Notes:** Wikipedia (Year 2000 problem article) and the Smithsonian's National Museum of American History confirm no significant global failures occurred on January 1, 2000. The urgency Aberdeen prescribed contributed to the successful outcome.
+
+**Prediction 2:** Y2K tools industry post-2000 survival
+- **Claimed:** Y2K tools vendors will face business wind-down after January 2000
+- **Year:** 1998
+- **Confidence at time:** high
+
+**Actual Outcome 2:** Y2K tools industry fate post-rollover
+- **Result:** Majority dissolved or absorbed; category became obsolete
+- **Confidence:** verified
+- **Notes:** Computer Horizons wound down by 2007; INTO 2000/Bridging Data dissolved; Peritus dissolved; category disappeared entirely. INTERSOLV was acquired by Micro Focus in June 1998 (same year as report).
+
+### Entities Referenced (15)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | HCL Technologies (2010) |
+| Management Support Technology Inc. | company | active | — |
+| Bridging Data Technology Inc. | company | dissolved | — |
+| Cap Gemini America | company | merged | Capgemini SE |
+| COGNICASE Inc. | company | acquired | — |
+| Computer Associates Inc. | company | acquired | CA Technologies -> Broadcom |
+| Computer Horizons Corp. | company | dissolved | — |
+| Compuware Corp. | company | acquired | Thoma Bravo (private) |
+| Data Integrity Inc. | company | dissolved | — |
+| INTERSOLV Inc. | company | acquired | Micro Focus (1998) |
+| INTO 2000 Inc. | company | dissolved | — |
+| McCabe & Associates Inc. | company | acquired | — |
+| Micro Focus Inc. | company | active | — |
+| Peritus Software Services Inc. | company | dissolved | — |
+| ViaSoft Inc. | company | acquired | — |
+
+### Technologies Referenced (8)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Y2K Remediation Tools (general) | framework | various | emerging | obsolete |
+| COBOL Legacy Systems | platform | IBM/various | mature | legacy-supported |
+| IBM Mainframe | platform | IBM | mature | legacy-supported |
+| Y2K Impact Analysis Tools | application | various | emerging | obsolete |
+| Y2K Conversion / Fix Tools | application | various | emerging | obsolete |
+| Y2K Testing Tools | application | various | emerging | obsolete |
+| Windows 95 | platform | Microsoft | mature | obsolete |
+| IT Project Management Tools | framework | various | emerging | active |
+
+### Observation Summary
+
+- Total observations: 28
+- By type: technology-assessment (8), framework-factor (5), expert-opinion (3), market-data (3), viability-prediction (2), actual-outcome (2), benchmark-result (0), strategy-classification (0)

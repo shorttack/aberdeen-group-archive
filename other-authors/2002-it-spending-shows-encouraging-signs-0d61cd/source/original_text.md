@@ -1,1 +1,101 @@
-IyBJVCBTcGVuZGluZyBTaG93cyBFbmNvdXJhZ2luZyBTaWducwoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEyMDUxNTE5MzYvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8xMS8xMTAyMDAwNy5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAyMDAyLTExLTE0Cj4gQXV0aG9yOiBIdWdoIEJpc2hvcCBhbmQgSmFtZXMgVHNhaQoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKkluU2lnaHQ6IElUIFNwZW5kaW5nIFNob3dzIEVuY291cmFnaW5nIFNpZ25zKioKCipOb3ZlbWJlciAxNCwgMjAwMioKCkNhdXRpb3VzIG9wdGltaXNtIGlzIHRoZSBjdXJyZW50IHNlbnRpbWVudCB3aXRoIHJlc3BlY3QgdG8gY2FwaXRhbCBvdXRsYXlzIGZvciBJVCBwcm9kdWN0cyBhbmQgc2VydmljZXMsIGFjY29yZGluZyB0byBBYmVyZGVlbidzIGluaXRpYWwgYW5hbHlzaXMgb2YgdGhlIFEzIDIwMDIgZmluYW5jaWFsIHJlc3VsdHMgZm9yIHRoZSB0b3AgMjAgSVQgc3VwcGxpZXJzLiBBbHRob3VnaCB0aGUgcmVzdWx0cyBmcm9tIGFsbCBzdXBwbGllcnMgYXJlIG5vdCB5ZXQgaW4sIHJldmVudWVzIHJlcG9ydGVkIGJ5IGEgYmVuY2htYXJrIGdyb3VwIG9mIElUIHN1cHBsaWVycyB3ZXJlIDMuNCUgaGlnaGVyIHRoYW4gUTMgb2YgbGFzdCB5ZWFyLiBBYmVyZGVlbiBpcyBvcHRpbWlzdGljIHRoYXQgSVQgcHVyY2hhc2luZyBoYXMgc3RvcHBlZCBjb250cmFjdGluZywgd2l0aCBtb2Rlc3QgZ3Jvd3RoIGZvcnRoY29taW5nLgoKKipIdWdoIEJpc2hvcCBhbmQgSmFtZXMgVHNhaSoqCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKKipLZXl3b3JkczoqKiBJVCwgc3BlbmRpbmcsIGFwcGxpY2F0aW9ucywgTWljcm9zb2Z0LCBIUCwgQ29tcGFxLCBRMiwgUTMsIGluY3JlbWVudGFsLCBzZWN1cml0eSwgZW50ZXJwcmlzZSBhcHBsaWNhdGlvbiBpbnRlZ3JhdGlvbiwgRUFJLCB5ZWFyLW92ZXIteWVhciwgY3VzdG9tZXIgcmVsYXRpb25zaGlwIG1hbmFnZW1lbnQsIENSTQoKLS0tCgpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMiBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLiBVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDItaXQtc3BlbmRpbmctc2hvd3MtZW5jb3VyYWdpbmctc2lnbnMtMGQ2MWNkIHwKfCB0aXRsZSB8IElUIFNwZW5kaW5nIFNob3dzIEVuY291cmFnaW5nIFNpZ25zIHwKfCBhdXRob3IgfCBIdWdoIEJpc2hvcCwgSmFtZXMgVHNhaSB8CnwgZGF0ZSB8IDIwMDItMTEtMTQgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgSVQtc3BlbmRpbmcgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMgfAp8IHNvdXJjZV9maWxlIHwgMjAwMiBJVCBTcGVuZGluZyBTaG93cyBFbmNvdXJhZ2luZyBTaWducy5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBhbmFseXplZCBRMyAyMDAyIGZpbmFuY2lhbCByZXN1bHRzIGZvciB0aGUgdG9wIDIwIElUIHN1cHBsaWVycyBhbmQgZm91bmQgcmV2ZW51ZXMgMy40JSBoaWdoZXIgdGhhbiBRMyAyMDAxLCBzdWdnZXN0aW5nIHRoZSBJVCBzcGVuZGluZyBjb250cmFjdGlvbiB3YXMgZW5kaW5nLiBUaGUgc3R1ZHkgaWRlbnRpZmllcyBNaWNyb3NvZnQsIEhQL0NvbXBhcSwgYW5kIHNlY3VyaXR5L0VBSS9DUk0gc2VnbWVudHMgYXMgZWFybHkgZ3Jvd3RoIGluZGljYXRvcnMuIEFiZXJkZWVuIGV4cHJlc3NlZCBjYXV0aW91cyBvcHRpbWlzbSB0aGF0IG1vZGVzdCBJVCBwdXJjaGFzaW5nIGdyb3d0aCB3YXMgZm9ydGhjb21pbmcuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBUaW1lbHkgc25hcHNob3Qgb2YgSVQgbWFya2V0IGluZmxlY3Rpb24gcG9pbnQgYXQgYm90dG9tIG9mIHBvc3QtZG90LWNvbSByZWNlc3Npb247IG9uZSBvZiB0aGUgZmlyc3QgYW5hbHlzdCB0YWtlcyBjYWxsaW5nIGEgcmVjb3ZlcnkgaW4gbGF0ZSAyMDAyLiB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8IFRoZSBiZW5jaG1hcmsgbWV0aG9kb2xvZ3kgb2YgdHJhY2tpbmcgdG9wLTIwIHN1cHBsaWVyIHJldmVudWVzIGFzIGFuIElUIHNwZW5kaW5nIHByb3h5IGlzIHN0aWxsIHVzZWQgYnkgYW5hbHlzdHMgdG9kYXksIHRob3VnaCB0aGUgc3BlY2lmaWMgc3VwcGxpZXIgY29ob3J0IGlzIGRhdGVkLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgVGhlIHByZWRpY3Rpb24gb2YgbW9kZXN0IElUIHNwZW5kaW5nIGdyb3d0aCBwcm92ZWQgY29ycmVjdDsgSVQgc3BlbmRpbmcgcmVjb3ZlcmVkIHRocm91Z2ggMjAwMy0yMDA0IGFuZCBncmV3IHN1YnN0YW50aWFsbHksIHZhbGlkYXRpbmcgQWJlcmRlZW4ncyBjYXV0aW91cyBvcHRpbWlzbSBhdCB0aGUgdHJvdWdoLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIElUIHNwZW5kaW5nIGNvbnRyYWN0aW9uIHN0YXR1cwotICoqQ2xhaW1lZDoqKiBDb250cmFjdGluZyBoYXMgc3RvcHBlZAotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogSVQgc3BlbmRpbmcgcmVjb3ZlcnkgdmVyaWZpY2F0aW9uCi0gKipSZXN1bHQ6KiogSVQgc3BlbmRpbmcgZ3JldyB0aHJvdWdoIDIwMDMtMjAwNCBhcyBwcmVkaWN0ZWQKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIEdhcnRuZXIgYW5kIElEQyBkYXRhIGNvbmZpcm0gSVQgc3BlbmRpbmcgcmVzdW1lZCBncm93dGggaW4gMjAwMzsgQWJlcmRlZW4ncyBjYXV0aW91cyBvcHRpbWlzbSB2YWxpZGF0ZWQKCioqUHJlZGljdGlvbiAyOioqIElUIHNwZW5kaW5nIGdyb3d0aCBvdXRsb29rCi0gKipDbGFpbWVkOioqIE1vZGVzdCBncm93dGggZm9ydGhjb21pbmcKLSAqKlllYXI6KiogMjAwMgotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAyOioqIElUIHNwZW5kaW5nIHJlY292ZXJ5IHRyYWplY3RvcnkKLSAqKlJlc3VsdDoqKiBJVCBzcGVuZGluZyBncmV3IGF0IDMtNiUgYW5udWFsbHkgdGhyb3VnaCAyMDAzLTIwMDUKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFRoZSByZWNvdmVyeSB3YXMgaW5kZWVkIG1vZGVzdCBpbml0aWFsbHksIGNvbnNpc3RlbnQgd2l0aCBBYmVyZGVlbidzIGZyYW1pbmcKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICgzKQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IFNwaWNld29ya3MgWmlmZiBEYXZpcyAoMjAyMCkgfAp8IE1pY3Jvc29mdCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEhld2xldHQtUGFja2FyZCAvIENvbXBhcSB8IGNvbXBhbnkgfCBtZXJnZWQgfCBIUCBJbmMuICsgSFBFICgyMDE1IHNwbGl0KSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDMpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IEVudGVycHJpc2UgQXBwbGljYXRpb24gSW50ZWdyYXRpb24gKEVBSSkgfCBmcmFtZXdvcmsgfCB2YXJpb3VzIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgQ3VzdG9tZXIgUmVsYXRpb25zaGlwIE1hbmFnZW1lbnQgKENSTSkgc29mdHdhcmUgfCBhcHBsaWNhdGlvbiB8IHZhcmlvdXMgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgRW50ZXJwcmlzZSBTZWN1cml0eSBTb2Z0d2FyZSB8IGFwcGxpY2F0aW9uIHwgdmFyaW91cyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTIKLSBCeSB0eXBlOiBtYXJrZXQtZGF0YSAoMyksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgyKSwgYWN0dWFsLW91dGNvbWUgKDIpLCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDMpLCBmcmFtZXdvcmstZmFjdG9yICgxKSwgZXhwZXJ0LW9waW5pb24gKDEpCg==
+# IT Spending Shows Encouraging Signs
+
+> Archived from: https://web.archive.org/web/20021205151936/http://aberdeen.com:80/ab_abstracts/2002/11/11020007.htm
+> Original publication date: 2002-11-14
+> Author: Hugh Bishop and James Tsai
+
+---
+
+## Original Document Text
+
+**InSight: IT Spending Shows Encouraging Signs**
+
+*November 14, 2002*
+
+Cautious optimism is the current sentiment with respect to capital outlays for IT products and services, according to Aberdeen's initial analysis of the Q3 2002 financial results for the top 20 IT suppliers. Although the results from all suppliers are not yet in, revenues reported by a benchmark group of IT suppliers were 3.4% higher than Q3 of last year. Aberdeen is optimistic that IT purchasing has stopped contracting, with modest growth forthcoming.
+
+**Hugh Bishop and James Tsai**
+
+*Click here to read this report*
+
+**Keywords:** IT, spending, applications, Microsoft, HP, Compaq, Q2, Q3, incremental, security, enterprise application integration, EAI, year-over-year, customer relationship management, CRM
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved. Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-it-spending-shows-encouraging-signs-0d61cd |
+| title | IT Spending Shows Encouraging Signs |
+| author | Hugh Bishop, James Tsai |
+| date | 2002-11-14 |
+| type | market-study |
+| subject_domain | IT-spending |
+| methodology | industry-analysis |
+| source_file | 2002 IT Spending Shows Encouraging Signs.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group analyzed Q3 2002 financial results for the top 20 IT suppliers and found revenues 3.4% higher than Q3 2001, suggesting the IT spending contraction was ending. The study identifies Microsoft, HP/Compaq, and security/EAI/CRM segments as early growth indicators. Aberdeen expressed cautious optimism that modest IT purchasing growth was forthcoming.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Timely snapshot of IT market inflection point at bottom of post-dot-com recession; one of the first analyst takes calling a recovery in late 2002. |
+| **Relevance** | medium | The benchmark methodology of tracking top-20 supplier revenues as an IT spending proxy is still used by analysts today, though the specific supplier cohort is dated. |
+| **Prescience** | high | The prediction of modest IT spending growth proved correct; IT spending recovered through 2003-2004 and grew substantially, validating Aberdeen's cautious optimism at the trough. |
+
+### Prescience Detail
+
+**Prediction 1:** IT spending contraction status
+- **Claimed:** Contracting has stopped
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** IT spending recovery verification
+- **Result:** IT spending grew through 2003-2004 as predicted
+- **Confidence:** verified
+- **Notes:** Gartner and IDC data confirm IT spending resumed growth in 2003; Aberdeen's cautious optimism validated
+
+**Prediction 2:** IT spending growth outlook
+- **Claimed:** Modest growth forthcoming
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** IT spending recovery trajectory
+- **Result:** IT spending grew at 3-6% annually through 2003-2005
+- **Confidence:** verified
+- **Notes:** The recovery was indeed modest initially, consistent with Aberdeen's framing
+
+### Entities Referenced (3)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Spiceworks Ziff Davis (2020) |
+| Microsoft Corporation | company | active | — |
+| Hewlett-Packard / Compaq | company | merged | HP Inc. + HPE (2015 split) |
+
+### Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Enterprise Application Integration (EAI) | framework | various | emerging | obsolete |
+| Customer Relationship Management (CRM) software | application | various | emerging | active |
+| Enterprise Security Software | application | various | emerging | active |
+
+### Observation Summary
+
+- Total observations: 12
+- By type: market-data (3), viability-prediction (2), actual-outcome (2), technology-assessment (3), framework-factor (1), expert-opinion (1)

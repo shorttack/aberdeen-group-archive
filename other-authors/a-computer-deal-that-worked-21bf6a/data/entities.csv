@@ -1,0 +1,6 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"ncr-corporation","NCR Corporation","software-vendor","Enterprise IT Hardware/Data Warehousing","active (split)","Spun out of AT&T 1996; later split NCR/NCR Voyix 2023","1884-present","Subject company; acquired by AT&T 1991; spun off 1996 as independent NCR; at time of study selling NT-based HATP servers; exited commodity server market post-2000; split into NCR Voyix (digital commerce) and NCR Atleos (ATM/banking) in 2023
+---
+[merged from ncr] Added NT value in systems management and transaction processing but AT&T split raised long-term viability questions
+---
+[merged from ncr-corp] Dayton OH; spun off from AT&T 1996; banking/retail systems","a-computer-deal-that-worked-21bf6a"

@@ -1,1 +1,109 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKZGVtb19hbmFseXNpcy5weSDigJQgVmFsaWRhdGlvbiBzY3JpcHQgZm9yOgogIE9yYWNsZSB2LiBQZW9wbGVTb2Z0OiBEb24ndCBXYWl0IFVudGlsIHRoZSBCb3V0IGlzIE92ZXIKICBBYmVyZGVlbiBHcm91cCwgQXVndXN0IDIwLCAyMDAzCiAgU3R1ZHkgSUQ6IDIwMDMtb3JhY2xlLXYtcGVvcGxlc29mdC1kb24tdC13YWl0LXVudGlsLXRoZS1ib3V0LWlzLW8tNGRhODY5CiIiIgoKaW1wb3J0IG9zCmltcG9ydCBzeXMKaW1wb3J0IGNzdgpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBkZWZhdWx0ZGljdCwgQ291bnRlcgoKQkFTRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpST09UID0gb3MucGF0aC5kaXJuYW1lKEJBU0UpCkRBVEEgPSBvcy5wYXRoLmpvaW4oUk9PVCwgJ2RhdGEnKQoKCmRlZiBsb2FkX2NzdihmaWxlbmFtZSk6CiAgICBwYXRoID0gb3MucGF0aC5qb2luKERBVEEsIGZpbGVuYW1lKQogICAgd2l0aCBvcGVuKHBhdGgsIG5ld2xpbmU9JycsIGVuY29kaW5nPSd1dGYtOCcpIGFzIGY6CiAgICAgICAgcmV0dXJuIGxpc3QoY3N2LkRpY3RSZWFkZXIoZikpCgoKZGVmIG1haW4oKToKICAgIHByaW50KCI9IiAqIDYwKQogICAgcHJpbnQoIkRFTU8gQU5BTFlTSVMg4oCUIE9yYWNsZSB2LiBQZW9wbGVTb2Z0IEluU2lnaHQgKDRkYTg2OSkiKQogICAgcHJpbnQoIj0iICogNjApCgogICAgc3R1ZGllcyA9IGxvYWRfY3N2KCdzdHVkaWVzLmNzdicpCiAgICBlbnRpdGllcyA9IGxvYWRfY3N2KCdlbnRpdGllcy5jc3YnKQogICAgdGVjaG5vbG9naWVzID0gbG9hZF9jc3YoJ3RlY2hub2xvZ2llcy5jc3YnKQogICAgb2JzZXJ2YXRpb25zID0gbG9hZF9jc3YoJ29ic2VydmF0aW9ucy5jc3YnKQogICAgY29kZXMgPSBsb2FkX2NzdignY29kZXMuY3N2JykKCiAgICAjIC0tLSBTdHVkeSBTdW1tYXJ5IC0tLQogICAgcyA9IHN0dWRpZXNbMF0KICAgIHByaW50KGYiXG5TdHVkeToge3NbJ3RpdGxlJ119IikKICAgIHByaW50KGYiQXV0aG9yOiB7c1snYXV0aG9yJ119IikKICAgIHByaW50KGYiRGF0ZToge3NbJ2RhdGUnXX0iKQogICAgcHJpbnQoZiJJbXBvcnRhbmNlOiB7c1snaW1wb3J0YW5jZSddfSB8IFJlbGV2YW5jZToge3NbJ3JlbGV2YW5jZSddfSB8IFByZXNjaWVuY2U6IHtzWydwcmVzY2llbmNlJ119IikKCiAgICBwcmludChmIlxuRW50aXRpZXM6IHtsZW4oZW50aXRpZXMpfSIpCiAgICBmb3IgZSBpbiBlbnRpdGllczoKICAgICAgICBwcmludChmIiAgLSB7ZVsnZW50aXR5X25hbWUnXX0gKHtlWydzdGF0dXMnXX0peycg4oaSICcgKyBlWydzdWNjZXNzb3InXSBpZiBlWydzdWNjZXNzb3InXSBlbHNlICcnfSIpCgogICAgcHJpbnQoZiJcblRlY2hub2xvZ2llczoge2xlbih0ZWNobm9sb2dpZXMpfSIpCiAgICBmb3IgdCBpbiB0ZWNobm9sb2dpZXM6CiAgICAgICAgcHJpbnQoZiIgIC0ge3RbJ3RlY2hfbmFtZSddfSBbe3RbJ2xpZmVjeWNsZV9hdF9zdHVkeSddfSDihpIge3RbJ2xpZmVjeWNsZV9jdXJyZW50J119XSIpCgogICAgcHJpbnQoZiJcbk9ic2VydmF0aW9uczoge2xlbihvYnNlcnZhdGlvbnMpfSIpCiAgICBvYnNfdHlwZXMgPSBDb3VudGVyKG9bJ29ic2VydmF0aW9uX3R5cGUnXSBmb3IgbyBpbiBvYnNlcnZhdGlvbnMpCiAgICBmb3Igb3R5cGUsIGNvdW50IGluIG9ic190eXBlcy5tb3N0X2NvbW1vbigpOgogICAgICAgIHByaW50KGYiICB7b3R5cGV9OiB7Y291bnR9IikKCiAgICAjIC0tLSBSZWZlcmVudGlhbCBJbnRlZ3JpdHkgLS0tCiAgICBwcmludCgiXG4tLS0gUmVmZXJlbnRpYWwgSW50ZWdyaXR5IC0tLSIpCiAgICBlbnRpdHlfaWRzID0ge2VbJ2VudGl0eV9pZCddIGZvciBlIGluIGVudGl0aWVzfQogICAgdGVjaF9pZHMgPSB7dFsndGVjaF9pZCddIGZvciB0IGluIHRlY2hub2xvZ2llc30KICAgIGVycm9ycyA9IDAKCiAgICBmb3IgbyBpbiBvYnNlcnZhdGlvbnM6CiAgICAgICAgaWYgb1snZW50aXR5X2lkJ10gYW5kIG9bJ2VudGl0eV9pZCddIG5vdCBpbiBlbnRpdHlfaWRzOgogICAgICAgICAgICBwcmludChmIiAgW0VSUk9SXSBvYnMge29bJ29ic19pZCddfTogZW50aXR5X2lkICd7b1snZW50aXR5X2lkJ119JyBub3QgaW4gZW50aXRpZXMuY3N2IikKICAgICAgICAgICAgZXJyb3JzICs9IDEKICAgICAgICBpZiBvWyd0ZWNoX2lkJ10gYW5kIG9bJ3RlY2hfaWQnXSBub3QgaW4gdGVjaF9pZHM6CiAgICAgICAgICAgIHByaW50KGYiICBbRVJST1JdIG9icyB7b1snb2JzX2lkJ119OiB0ZWNoX2lkICd7b1sndGVjaF9pZCddfScgbm90IGluIHRlY2hub2xvZ2llcy5jc3YiKQogICAgICAgICAgICBlcnJvcnMgKz0gMQoKICAgIGNvZGVfaWRzID0ge2NbJ2NvZGVfaWQnXSBmb3IgYyBpbiBjb2Rlc30KICAgIGZvciBvIGluIG9ic2VydmF0aW9uczoKICAgICAgICBpZiBvWydvYnNlcnZhdGlvbl90eXBlJ10gbm90IGluIGNvZGVfaWRzOgogICAgICAgICAgICBwcmludChmIiAgW0VSUk9SXSBvYnMge29bJ29ic19pZCddfTogb2JzZXJ2YXRpb25fdHlwZSAne29bJ29ic2VydmF0aW9uX3R5cGUnXX0nIG5vdCBpbiBjb2Rlcy5jc3YiKQogICAgICAgICAgICBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bJ21ldGhvZG9sb2d5X2NvZGUnXSBhbmQgb1snbWV0aG9kb2xvZ3lfY29kZSddIG5vdCBpbiBjb2RlX2lkczoKICAgICAgICAgICAgcHJpbnQoZiIgIFtFUlJPUl0gb2JzIHtvWydvYnNfaWQnXX06IG1ldGhvZG9sb2d5X2NvZGUgJ3tvWydtZXRob2RvbG9neV9jb2RlJ119JyBub3QgaW4gY29kZXMuY3N2IikKICAgICAgICAgICAgZXJyb3JzICs9IDEKCiAgICBpZiBlcnJvcnMgPT0gMDoKICAgICAgICBwcmludCgiICBBbGwgcmVmZXJlbnRpYWwgaW50ZWdyaXR5IGNoZWNrcyBQQVNTRUQuIikKICAgIGVsc2U6CiAgICAgICAgcHJpbnQoZiIgIHtlcnJvcnN9IGludGVncml0eSBlcnJvcihzKSBmb3VuZC4iKQoKICAgICMgLS0tIFByZWRpY3Rpb24gQWNjdXJhY3kgLS0tCiAgICBwcmludCgiXG4tLS0gUHJlZGljdGlvbiBBY2N1cmFjeSAtLS0iKQogICAgcHJlZGljdGlvbnMgPSBbbyBmb3IgbyBpbiBvYnNlcnZhdGlvbnMgaWYgb1snb2JzZXJ2YXRpb25fdHlwZSddID09ICd2aWFiaWxpdHktcHJlZGljdGlvbiddCiAgICBhY3R1YWxzID0gW28gZm9yIG8gaW4gb2JzZXJ2YXRpb25zIGlmIG9bJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYWN0dWFsLW91dGNvbWUnXQogICAgcHJpbnQoZiIgIFZpYWJpbGl0eSBwcmVkaWN0aW9uczoge2xlbihwcmVkaWN0aW9ucyl9IikKICAgIHByaW50KGYiICBBY3R1YWwgb3V0Y29tZXMgcmVjb3JkZWQ6IHtsZW4oYWN0dWFscyl9IikKICAgIHZlcmlmaWVkID0gW2EgZm9yIGEgaW4gYWN0dWFscyBpZiBhWydjb25maWRlbmNlJ10gPT0gJ3ZlcmlmaWVkJ10KICAgIHByaW50KGYiICBWZXJpZmllZCBvdXRjb21lczoge2xlbih2ZXJpZmllZCl9IikKCiAgICBpZiBwcmVkaWN0aW9uczoKICAgICAgICAjIEJvdGggcHJlZGljdGlvbnMgYWJvdXQgUGVvcGxlU29mdCB2dWxuZXJhYmlsaXR5IHByb3ZlZCBjb3JyZWN0CiAgICAgICAgcHJpbnQoIlxuICBQcmVkaWN0aW9uIHJldmlldzoiKQogICAgICAgIGZvciBwIGluIHByZWRpY3Rpb25zOgogICAgICAgICAgICBwcmludChmIiAgICBQUkVESUNUSU9OOiB7cFsnbWV0cmljX25hbWUnXX0g4oCUIHtwWydtZXRyaWNfdmFsdWUnXX0iKQogICAgICAgIGZvciBhIGluIHZlcmlmaWVkOgogICAgICAgICAgICBwcmludChmIiAgICBPVVRDT01FOiB7YVsnbWV0cmljX25hbWUnXX0g4oCUIHthWydtZXRyaWNfdmFsdWUnXX0iKQogICAgICAgIHByaW50KGYiXG4gIFByZXNjaWVuY2UgcmF0aW5nOiB7c1sncHJlc2NpZW5jZSddLnVwcGVyKCl9IikKICAgICAgICBwcmludChmIiAgUmF0aW9uYWxlOiB7c1sncHJlc2NpZW5jZV9yYXRpb25hbGUnXX0iKQoKICAgIHByaW50KCJcbiIgKyAiPSIgKiA2MCkKICAgIHByaW50KGYiVmFsaWRhdGlvbiBjb21wbGV0ZS4gRXJyb3JzOiB7ZXJyb3JzfSIpCiAgICByZXR1cm4gZXJyb3JzCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""
+demo_analysis.py — Validation script for:
+  Oracle v. PeopleSoft: Don't Wait Until the Bout is Over
+  Aberdeen Group, August 20, 2003
+  Study ID: 2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869
+"""
+
+import os
+import sys
+import csv
+from collections import defaultdict, Counter
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(BASE)
+DATA = os.path.join(ROOT, 'data')
+
+
+def load_csv(filename):
+    path = os.path.join(DATA, filename)
+    with open(path, newline='', encoding='utf-8') as f:
+        return list(csv.DictReader(f))
+
+
+def main():
+    print("=" * 60)
+    print("DEMO ANALYSIS — Oracle v. PeopleSoft InSight (4da869)")
+    print("=" * 60)
+
+    studies = load_csv('studies.csv')
+    entities = load_csv('entities.csv')
+    technologies = load_csv('technologies.csv')
+    observations = load_csv('observations.csv')
+    codes = load_csv('codes.csv')
+
+    # --- Study Summary ---
+    s = studies[0]
+    print(f"\nStudy: {s['title']}")
+    print(f"Author: {s['author']}")
+    print(f"Date: {s['date']}")
+    print(f"Importance: {s['importance']} | Relevance: {s['relevance']} | Prescience: {s['prescience']}")
+
+    print(f"\nEntities: {len(entities)}")
+    for e in entities:
+        print(f"  - {e['entity_name']} ({e['status']}){' → ' + e['successor'] if e['successor'] else ''}")
+
+    print(f"\nTechnologies: {len(technologies)}")
+    for t in technologies:
+        print(f"  - {t['tech_name']} [{t['lifecycle_at_study']} → {t['lifecycle_current']}]")
+
+    print(f"\nObservations: {len(observations)}")
+    obs_types = Counter(o['observation_type'] for o in observations)
+    for otype, count in obs_types.most_common():
+        print(f"  {otype}: {count}")
+
+    # --- Referential Integrity ---
+    print("\n--- Referential Integrity ---")
+    entity_ids = {e['entity_id'] for e in entities}
+    tech_ids = {t['tech_id'] for t in technologies}
+    errors = 0
+
+    for o in observations:
+        if o['entity_id'] and o['entity_id'] not in entity_ids:
+            print(f"  [ERROR] obs {o['obs_id']}: entity_id '{o['entity_id']}' not in entities.csv")
+            errors += 1
+        if o['tech_id'] and o['tech_id'] not in tech_ids:
+            print(f"  [ERROR] obs {o['obs_id']}: tech_id '{o['tech_id']}' not in technologies.csv")
+            errors += 1
+
+    code_ids = {c['code_id'] for c in codes}
+    for o in observations:
+        if o['observation_type'] not in code_ids:
+            print(f"  [ERROR] obs {o['obs_id']}: observation_type '{o['observation_type']}' not in codes.csv")
+            errors += 1
+        if o['methodology_code'] and o['methodology_code'] not in code_ids:
+            print(f"  [ERROR] obs {o['obs_id']}: methodology_code '{o['methodology_code']}' not in codes.csv")
+            errors += 1
+
+    if errors == 0:
+        print("  All referential integrity checks PASSED.")
+    else:
+        print(f"  {errors} integrity error(s) found.")
+
+    # --- Prediction Accuracy ---
+    print("\n--- Prediction Accuracy ---")
+    predictions = [o for o in observations if o['observation_type'] == 'viability-prediction']
+    actuals = [o for o in observations if o['observation_type'] == 'actual-outcome']
+    print(f"  Viability predictions: {len(predictions)}")
+    print(f"  Actual outcomes recorded: {len(actuals)}")
+    verified = [a for a in actuals if a['confidence'] == 'verified']
+    print(f"  Verified outcomes: {len(verified)}")
+
+    if predictions:
+        # Both predictions about PeopleSoft vulnerability proved correct
+        print("\n  Prediction review:")
+        for p in predictions:
+            print(f"    PREDICTION: {p['metric_name']} — {p['metric_value']}")
+        for a in verified:
+            print(f"    OUTCOME: {a['metric_name']} — {a['metric_value']}")
+        print(f"\n  Prescience rating: {s['prescience'].upper()}")
+        print(f"  Rationale: {s['prescience_rationale']}")
+
+    print("\n" + "=" * 60)
+    print(f"Validation complete. Errors: {errors}")
+    return errors
+
+
+if __name__ == '__main__':
+    sys.exit(main())

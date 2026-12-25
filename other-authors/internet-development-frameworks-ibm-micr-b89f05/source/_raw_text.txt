@@ -1,0 +1,393 @@
+    Internet Development
+         Frameworks
+
+ IBM, Microsoft, Netscape & Sun —
+Bringing the Internet to the Enterprise
+        Tim Sloane
+        Director, Internet Infrastructure
+        Aberdeen Group
+        Boston, MA
+                                            sloane@aberdeen.com
+                                            617-854-5224
+                                            www.aberdeen.com
+Agenda
+ Review Competing Architectures
+ Review Vendor’s Implementations
+ Appraise Implementations
+      Internet Object Computing
+      Application Services
+                               Object Request
+                                  Broker
+                     HTTP                        Mail
+                                   Apps
+
+                                   Apps
+Standard API’s
+                    Security                    Directory
+ JavaMail                          Apps
+ JavaSecurity
+ JDBC
+ JNDI                           Database &
+                                Transactions
+ JavaCryptography
+ Java Servlet API
+ Enterprise Java                                  Services
+                               SERVER              JVM
+IOC Platforms
+
+Sun        Sparc, Solaris
+IBM        NT, AS400, AIX, MF, Domino, OS/2
+Netscape   NT, Sun, AIX, HP-UX, Digital, SGI,
+            Win95
+Oracle     HP-UX, NT, Sun, RS6000, S/390,
+            AS/400, Sequent, Novell, Compaq
+Novell     Netware
+The (undelivered?) Promise
+
+
+Vendor A EJB System                 Vendor B EJB System
+   Enterprise JavaBean Server           Enterprise JavaBean Server
+
+         Abstracted Services                  Abstracted Services
+
+        Enterprise JB Container              Enterprise JB Container
+              JavaBean                             JavaBean
+              Applet                               Applet
+
+
+
+
+                         Portable Applications
+ORB Use Can Offer Independence
+From Deployment Details
+           App                          ORB         App
+      Browser                                                         HTML
+      or NC
+                                                                     Browser
+
+
+
+
+                                            ORB
+            App App App App
+                                        App App App App               ORB
+
+
+
+                 HTML         HTML        HTML             ORB                  ORB
+  HTML                                                     App                  App
+
+ Browser         Browser      Browser     Browser
+ or NC           or NC        or NC       or NC           Browser/             Browser/
+                                                          NC/PC                NC/PC
+  The Promise We Want,
+  (But Can’t Get)
+
+Vendor A EJB System               Vendor B EJB System
+   Enterprise JavaBean Server         Enterprise JavaBean Server
+
+         Abstracted Services
+                                             Abstracted Services
+        Enterprise JB Container            Enterprise JB Container
+              JavaBean                           JavaBean
+              Applet                             Applet
+
+
+
+
+Interoperability of EJB Services BETWEEN
+         multiple vendor domains
+DNA       Microsoft — Distributed interNet
+          Applications Architecture
+                  Microsoft NT Services
+                                                      DNA Services
+                                                      Externally
+                                   Active Directory   Exposed as
+
+             Active ActiveX           Exchange
+             Server         Apps
+                                                      LDAP
+             Pages                   SQL Server
+Browser            DCOM                               SMTP
+ HTML                                   MTS
+                                                       SQL
+                                       Security
+                                                       SSL3
+                               Windows Networking
+
+                             Win95       Apps
+   Promise of DNA
+
+                              Microsoft NT Services            Externally
+                                                               Exposed as
+                                           Active Directory
+                              ActiveX                          LDAP
+Browser              Active                    Exchange
+                     Server             Apps                    SMTP
+                     Pages                     SQL Server
+   DCOM                       DCOM                MTS            SQL
+   Apps    Apps
+                                                Security
+                                                               CORBA
+
+                   MVS                          Windows         SSL3
+    DCOM                                        Networking
+                   Solaris
+    Apps    Apps
+                   HP-UX                        Apps   Win95
+Microsoft Architecture - Objects
+
+ DNA    Windows Distributed interNet
+            Applications Architecture
+ COM/ Component Object Model
+  COM+ & Container Specification
+ DCOM Networked COM
+ ActiveX Specification for exposing COM
+        objects for Visual Development
+DNA Bottleneck 1
+
+   NT                     Browser
+     COM                  COM
+
+
+
+              NT
+            COM Service
+              Provider
+
+
+  MainCOM                 COM
+                            Unix
+  frame
+     DNA Bottleneck 2
+
+                           NT              ActiveX
+           HTML
+Browser    DHTML   Apps
+                                             Apps
+
+
+           HTML                            Win95
+                   Apps
+           DHTML
+Browser
+           HTML    Apps
+           DHTML
+Browser                      COM
+                          Data Source
+
+          Desktop (COM/ActiveX) Applications
+          can only be Deployed to Win95 Clients
+ Microsoft Services
+
+                                           Microsoft
+Services              Interface            Product
+Web server            HTML                 IIS
+Transaction service   OLE Transactions     MTS
+Message queuing       “Falcon” API         MMQS
+Database              ODBC, OLE DB         SQL Server™
+Mail                  MAPI, POP3           Exchange
+Java                  Java                 MS JVM
+Data access           ADO, OLE DB, ODBC    Various
+Directory             ADSI                 Active Directory
+Security              NT                   NT Windows
+Components            COM, DCOM, ActiveX   NT Windows
+Microsoft - Aberdeen Position
+
+
+ The Choice For Departmental Intranet Solutions
+ When NT Everywhere - Excellent Web Server
+ DNA Architecture is Limiting In Extranets
+    DNA Architecture Demands NT As The Hub
+    Server Side Limited
+ Largest Community of Active Developers
+ Not Ready For Enterprise Extranet Deployment (Yet)
+IBM Architecture
+                               Object Request
+                                  Broker
+                  HTTP
+                                                   Mail
+
+
+
+
+       Security
+                                  Apps                    Directory
+
+
+
+                                  Apps
+       News &
+        Chat                                          Database &
+                                                      Transactions
+                                  Apps
+
+            Calendaring &                        CICS &
+           Group Scheduling                      MQ Series
+                               Replication &
+                              Notes @Functions
+ IBM Services
+
+
+Services               Interface          Product
+Web server             HTML               GoWebserver
+Transaction Service*   CICS               CICS
+Message queuing        MQ API             MQ Series
+Database               DB2                DB2
+Mail                   IMAP               Domino
+Java                   Java               OS Specific
+Directory         *    JNDI               NC Framework
+Security          *    SSL, X.509 certs   NC Framework
+Components             Java & JavaBeans   NC Framework
+
+  * Component Broker Services
+IBM Implementation Questions
+
+   NC Framework can not be ordered. How is
+    Product Acquired?
+   Domino V5 will be NCF Compatible
+   What other embodiments exist (AS400, RS600?)
+   Will all implementations share a single
+    implementation of services (security, directory, etc.)
+   Will Services be guaranteed across platforms
+     (add user in Domino, user recognized on 390)
+IBM - Aberdeen Position
+
+
+  Leading the Java and Integrated IOC Charge
+  Level of Interoperability Between Implementations is
+    Unknown
+  IBM Distracted by Rich Legacy (Notes, CICS)
+  Leader in Professional Services — Both Depth & Breadth
+  Aberdeen Recommends Against Enterprise Deployment
+  IBM Global Services is THE partner for those looking for
+    products, development help and support
+Netscape Architecture
+
+                                Object Request
+                                   Broker
+                   HTTP
+                                                    Mail
+
+
+
+
+        Security
+                                   Apps                    Directory
+
+
+
+                                   Apps
+        News &
+         Chat                                          Database &
+                                                       Transactions
+                                   Apps
+
+             Calendaring &                        CICS &
+            Group Scheduling                      MQ Series
+                                Replication &
+                               Notes @Functions
+ Netscape Services Interaction
+
+
+
+           HTTP       Mail/Calendar
+                      News          Proxy
+
+Security                                         Manageme
+                      Directory
+           User Info        Server Config Info
+           Application Info    Security Certs
+Netscape Architecture - Services
+
+
+Services       Interface                Product
+Web server     HTML                     Fastrack/Enterprise
+Transactions   Kiva & EJB               Kiva (AppServer)
+Database       Oracle/Sybase/Informix   SQL/ODBC/JDBC
+Mail           IMAP, POP, SMTP          Messaging Server
+Calendar       vCalendar                Calendar Server
+Directory      JNDI                     Directory Server
+Security       SSL, X.509 certs         Certificate Server
+Components     Java & JavaBeans         Any Native JVM
+ORB            IIOP                     Visigenic ORB
+Netscape ONE - Aberdeen Position
+
+   THE platform for Integrating Multiple
+     Datasources and application servers to the
+     Web
+   The Leader in Leveraging Standards for
+     OPEN Integrated IOC Environments
+   Slow Integrating Java to Environment
+   Distracted by Desktop Battle
+   Resources Are Spread Too Thin
+Sun - Aberdeen Position
+
+   The Proud Owner of Java
+   Focused on Java as Embedded System
+   Behind Others In JVM Implementation
+   No Middleware Strategy AT ALL
+   Great low cost/high performance systems
+   Great OEM
+   Poor IOC Development & Deployment
+     Environment
+Underpinnings Of Java Alliance
+
+   Java
+   JavaBeans / Enterprise JavaBeans
+   Public Certificates / SSL3 / X.509
+   IIOP / CORBA Services
+   ORB
+                             Role Not Well Defined
+
+
+
+    Note the lack of end-to-end services like
+           messaging or transactions
+ Underpinning Of Microsoft
+
+                                           Microsoft
+Services              Interface            Product
+Web server            HTML                 IIS
+Transaction service   OLE Transactions     MTS
+Message queuing       “Falcon” API         MMQS
+Database              ODBC, OLE DB         SQL Server™
+Mail                  MAPI, POP3           Exchange
+Java                  Java                 MS JVM
+Data access           ADO, OLE DB, ODBC    Various
+Directory             ADSI                 Active Directory
+Security              NT                   NT Windows
+Components            COM, DCOM, ActiveX   NT Windows
+ Current Developer Options
+
+   Java Alliance             Microsoft / NT
+Evolving Tools            Dominant Tool Supplier -
+Evolving Platforms          DCOM still a spec
+Evolving Services         Dominant Platform Provider,
+Incompatibility Exists       but Only NT
+Admin & Mgmnt Immature    Administration &
+  but Intrinsic             Management In Place
+IBM, Sun, & Netscape      Dominant Software Market
+  Now, Promise of Huge    Largest ISV support
+  Cross Platform Market
+  Soon
+Aberdeen User Recommendations
+
+   Stay the Course If possible
+      Stay With Current Platforms — Microsoft or Unix
+   Begin to Use Java Language
+   Use HTML, unless Java needed for scaleability
+   Learn Object Programming, COM or CORBA
+   Keep Development Options Open
+   Track Java Environments For Your Platforms
+   Look For Vendors That Offer You the Tools You
+     Need — Not Religious Wars
+Aberdeen Research Findings
+
+  Significant Markets Will Exist For Both
+    the Microsoft COM and the Java/ORB
+    Environments.
+
+  Development Environments Will
+   Progressively Support Either
+

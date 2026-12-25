@@ -1,1 +1,96 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKRGVtbyBBbmFseXNpcyBTY3JpcHQKU3R1ZHk6IENhYmxlIGFuZCBUZWxjbyBDb21wYW5pZXMgQmF0dGxlIGZvciBIb21lIEludGVybmV0IEdhdGV3YXkgYW5kIE5ldHdvcmsKQWJlcmRlZW4gR3JvdXAgSW5TaWdodCwgSnVuZSAxMywgMjAwMgpBdXRob3JzOiBSdXNzIENyYWlnLCBQZXRlciBLYXN0bmVyCkRhdGFzZXQgSUQ6IDIwMDItY2FibGUtYW5kLXRlbGNvLWNvbXBhbmllcy1iYXR0bGUtZm9yLWhvbWUtaW50ZXJuZXQtMmJhYTBiCiIiIgppbXBvcnQgb3MKaW1wb3J0IGNzdgppbXBvcnQgc3lzCmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IGRlZmF1bHRkaWN0CgpCQVNFX0RJUiA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpEQVRBX0RJUiA9IG9zLnBhdGguam9pbihCQVNFX0RJUiwgJy4uJywgJ2RhdGEnKQoKCmRlZiBsb2FkX2NzdihmaWxlbmFtZSk6CiAgICBwYXRoID0gb3MucGF0aC5qb2luKERBVEFfRElSLCBmaWxlbmFtZSkKICAgIHdpdGggb3BlbihwYXRoLCBuZXdsaW5lPScnLCBlbmNvZGluZz0ndXRmLTgnKSBhcyBmOgogICAgICAgIHJldHVybiBsaXN0KGNzdi5EaWN0UmVhZGVyKGYpKQoKCmRlZiBtYWluKCk6CiAgICBwcmludCgiPSIgKiA3MCkKICAgIHByaW50KCJERU1PIEFOQUxZU0lTOiBDYWJsZSBhbmQgVGVsY28gQ29tcGFuaWVzIEJhdHRsZSBmb3IgSG9tZSBJbnRlcm5ldCIpCiAgICBwcmludCgiQWJlcmRlZW4gR3JvdXAgSW5TaWdodCwgSnVuZSAxMywgMjAwMiIpCiAgICBwcmludCgiPSIgKiA3MCkKCiAgICBzdHVkaWVzID0gbG9hZF9jc3YoJ3N0dWRpZXMuY3N2JykKICAgIGVudGl0aWVzID0gbG9hZF9jc3YoJ2VudGl0aWVzLmNzdicpCiAgICB0ZWNobm9sb2dpZXMgPSBsb2FkX2NzdigndGVjaG5vbG9naWVzLmNzdicpCiAgICBvYnNlcnZhdGlvbnMgPSBsb2FkX2Nzdignb2JzZXJ2YXRpb25zLmNzdicpCiAgICBjb2RlcyA9IGxvYWRfY3N2KCdjb2Rlcy5jc3YnKQoKICAgIHN0dWR5ID0gc3R1ZGllc1swXQogICAgcHJpbnQoZiJcblN0dWR5OiB7c3R1ZHlbJ3RpdGxlJ119IikKICAgIHByaW50KGYiQXV0aG9yczoge3N0dWR5WydhdXRob3InXX0iKQogICAgcHJpbnQoZiJEYXRlOiB7c3R1ZHlbJ2RhdGUnXX0iKQogICAgcHJpbnQoZiJJbXBvcnRhbmNlOiB7c3R1ZHlbJ2ltcG9ydGFuY2UnXX0gfCBSZWxldmFuY2U6IHtzdHVkeVsncmVsZXZhbmNlJ119IHwgUHJlc2NpZW5jZToge3N0dWR5WydwcmVzY2llbmNlJ119IikKCiAgICBwcmludChmIlxuRW50aXRpZXMgKHtsZW4oZW50aXRpZXMpfSk6IikKICAgIGZvciBlIGluIGVudGl0aWVzOgogICAgICAgIHByaW50KGYiICB7ZVsnZW50aXR5X25hbWUnXX0gW3tlWydzdGF0dXMnXX1dIikKCiAgICBwcmludChmIlxuVGVjaG5vbG9naWVzICh7bGVuKHRlY2hub2xvZ2llcyl9KToiKQogICAgZm9yIHQgaW4gdGVjaG5vbG9naWVzOgogICAgICAgIHByaW50KGYiICB7dFsndGVjaF9uYW1lJ119OiB7dFsnbGlmZWN5Y2xlX2F0X3N0dWR5J119IC0+IHt0WydsaWZlY3ljbGVfY3VycmVudCddfSIpCgogICAgcHJpbnQoZiJcbk9ic2VydmF0aW9ucyAoe2xlbihvYnNlcnZhdGlvbnMpfSk6IikKICAgIG9ic190eXBlcyA9IGRlZmF1bHRkaWN0KGludCkKICAgIGZvciBvIGluIG9ic2VydmF0aW9uczoKICAgICAgICBvYnNfdHlwZXNbb1snb2JzZXJ2YXRpb25fdHlwZSddXSArPSAxCiAgICBmb3Igb3R5cGUsIGNvdW50IGluIHNvcnRlZChvYnNfdHlwZXMuaXRlbXMoKSwga2V5PWxhbWJkYSB4OiAteFsxXSk6CiAgICAgICAgcHJpbnQoZiIgIHtvdHlwZX06IHtjb3VudH0iKQoKICAgICMgUmVmZXJlbnRpYWwgaW50ZWdyaXR5CiAgICBwcmludCgiXG4tLS0gUmVmZXJlbnRpYWwgSW50ZWdyaXR5IENoZWNrIC0tLSIpCiAgICBlbnRpdHlfaWRzID0ge2VbJ2VudGl0eV9pZCddIGZvciBlIGluIGVudGl0aWVzfQogICAgdGVjaF9pZHMgPSB7dFsndGVjaF9pZCddIGZvciB0IGluIHRlY2hub2xvZ2llc30KICAgIGNvZGVfaWRzID0ge2NbJ2NvZGVfaWQnXSBmb3IgYyBpbiBjb2Rlc30KICAgIGVycm9ycyA9IDAKCiAgICBmb3IgbyBpbiBvYnNlcnZhdGlvbnM6CiAgICAgICAgaWYgb1snZW50aXR5X2lkJ10gYW5kIG9bJ2VudGl0eV9pZCddIG5vdCBpbiBlbnRpdHlfaWRzOgogICAgICAgICAgICBwcmludChmIiAgW0VSUk9SXSBlbnRpdHlfaWQgJ3tvWydlbnRpdHlfaWQnXX0nIGluIHtvWydvYnNfaWQnXX0gbm90IGluIGVudGl0aWVzLmNzdiIpCiAgICAgICAgICAgIGVycm9ycyArPSAxCiAgICAgICAgaWYgb1sndGVjaF9pZCddIGFuZCBvWyd0ZWNoX2lkJ10gbm90IGluIHRlY2hfaWRzOgogICAgICAgICAgICBwcmludChmIiAgW0VSUk9SXSB0ZWNoX2lkICd7b1sndGVjaF9pZCddfScgaW4ge29bJ29ic19pZCddfSBub3QgaW4gdGVjaG5vbG9naWVzLmNzdiIpCiAgICAgICAgICAgIGVycm9ycyArPSAxCiAgICAgICAgaWYgb1snb2JzZXJ2YXRpb25fdHlwZSddIG5vdCBpbiBjb2RlX2lkczoKICAgICAgICAgICAgcHJpbnQoZiIgIFtFUlJPUl0gb2JzIHR5cGUgJ3tvWydvYnNlcnZhdGlvbl90eXBlJ119JyBub3QgaW4gY29kZXMuY3N2IikKICAgICAgICAgICAgZXJyb3JzICs9IDEKICAgICAgICBpZiBvWydtZXRob2RvbG9neV9jb2RlJ10gYW5kIG9bJ21ldGhvZG9sb2d5X2NvZGUnXSBub3QgaW4gY29kZV9pZHM6CiAgICAgICAgICAgIHByaW50KGYiICBbRVJST1JdIG1ldGhvZCBjb2RlICd7b1snbWV0aG9kb2xvZ3lfY29kZSddfScgbm90IGluIGNvZGVzLmNzdiIpCiAgICAgICAgICAgIGVycm9ycyArPSAxCgogICAgaWYgZXJyb3JzID09IDA6CiAgICAgICAgcHJpbnQoIiAgQWxsIHJlZmVyZW50aWFsIGludGVncml0eSBjaGVja3MgUEFTU0VELiIpCgogICAgIyBQcmVkaWN0aW9uIGFjY3VyYWN5CiAgICBwcmVkaWN0aW9ucyA9IFtvIGZvciBvIGluIG9ic2VydmF0aW9ucyBpZiBvWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ3ZpYWJpbGl0eS1wcmVkaWN0aW9uJ10KICAgIG91dGNvbWVzID0gW28gZm9yIG8gaW4gb2JzZXJ2YXRpb25zIGlmIG9bJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYWN0dWFsLW91dGNvbWUnXQogICAgcHJpbnQoZiJcbi0tLSBQcmVkaWN0aW9uIEFjY3VyYWN5IC0tLSIpCiAgICBwcmludChmIiAgUHJlZGljdGlvbnM6IHtsZW4ocHJlZGljdGlvbnMpfSwgQWN0dWFsIG91dGNvbWVzOiB7bGVuKG91dGNvbWVzKX0iKQogICAgcHJpbnQoZiIgIFByZXNjaWVuY2UgcmF0aW5nOiB7c3R1ZHlbJ3ByZXNjaWVuY2UnXX0iKQogICAgdmVyaWZpZWQgPSBbbyBmb3IgbyBpbiBvdXRjb21lcyBpZiBvWydjb25maWRlbmNlJ10gPT0gJ3ZlcmlmaWVkJ10KICAgIHByaW50KGYiICBWZXJpZmllZCBvdXRjb21lczoge2xlbih2ZXJpZmllZCl9L3tsZW4ob3V0Y29tZXMpfSIpCgogICAgcHJpbnQoIlxuIiArICI9IiAqIDcwKQogICAgcHJpbnQoIlZhbGlkYXRpb24gY29tcGxldGUuIikKICAgIHJldHVybiAwIGlmIGVycm9ycyA9PSAwIGVsc2UgMQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBzeXMuZXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+"""
+Demo Analysis Script
+Study: Cable and Telco Companies Battle for Home Internet Gateway and Network
+Aberdeen Group InSight, June 13, 2002
+Authors: Russ Craig, Peter Kastner
+Dataset ID: 2002-cable-and-telco-companies-battle-for-home-internet-2baa0b
+"""
+import os
+import csv
+import sys
+from collections import defaultdict
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(BASE_DIR, '..', 'data')
+
+
+def load_csv(filename):
+    path = os.path.join(DATA_DIR, filename)
+    with open(path, newline='', encoding='utf-8') as f:
+        return list(csv.DictReader(f))
+
+
+def main():
+    print("=" * 70)
+    print("DEMO ANALYSIS: Cable and Telco Companies Battle for Home Internet")
+    print("Aberdeen Group InSight, June 13, 2002")
+    print("=" * 70)
+
+    studies = load_csv('studies.csv')
+    entities = load_csv('entities.csv')
+    technologies = load_csv('technologies.csv')
+    observations = load_csv('observations.csv')
+    codes = load_csv('codes.csv')
+
+    study = studies[0]
+    print(f"\nStudy: {study['title']}")
+    print(f"Authors: {study['author']}")
+    print(f"Date: {study['date']}")
+    print(f"Importance: {study['importance']} | Relevance: {study['relevance']} | Prescience: {study['prescience']}")
+
+    print(f"\nEntities ({len(entities)}):")
+    for e in entities:
+        print(f"  {e['entity_name']} [{e['status']}]")
+
+    print(f"\nTechnologies ({len(technologies)}):")
+    for t in technologies:
+        print(f"  {t['tech_name']}: {t['lifecycle_at_study']} -> {t['lifecycle_current']}")
+
+    print(f"\nObservations ({len(observations)}):")
+    obs_types = defaultdict(int)
+    for o in observations:
+        obs_types[o['observation_type']] += 1
+    for otype, count in sorted(obs_types.items(), key=lambda x: -x[1]):
+        print(f"  {otype}: {count}")
+
+    # Referential integrity
+    print("\n--- Referential Integrity Check ---")
+    entity_ids = {e['entity_id'] for e in entities}
+    tech_ids = {t['tech_id'] for t in technologies}
+    code_ids = {c['code_id'] for c in codes}
+    errors = 0
+
+    for o in observations:
+        if o['entity_id'] and o['entity_id'] not in entity_ids:
+            print(f"  [ERROR] entity_id '{o['entity_id']}' in {o['obs_id']} not in entities.csv")
+            errors += 1
+        if o['tech_id'] and o['tech_id'] not in tech_ids:
+            print(f"  [ERROR] tech_id '{o['tech_id']}' in {o['obs_id']} not in technologies.csv")
+            errors += 1
+        if o['observation_type'] not in code_ids:
+            print(f"  [ERROR] obs type '{o['observation_type']}' not in codes.csv")
+            errors += 1
+        if o['methodology_code'] and o['methodology_code'] not in code_ids:
+            print(f"  [ERROR] method code '{o['methodology_code']}' not in codes.csv")
+            errors += 1
+
+    if errors == 0:
+        print("  All referential integrity checks PASSED.")
+
+    # Prediction accuracy
+    predictions = [o for o in observations if o['observation_type'] == 'viability-prediction']
+    outcomes = [o for o in observations if o['observation_type'] == 'actual-outcome']
+    print(f"\n--- Prediction Accuracy ---")
+    print(f"  Predictions: {len(predictions)}, Actual outcomes: {len(outcomes)}")
+    print(f"  Prescience rating: {study['prescience']}")
+    verified = [o for o in outcomes if o['confidence'] == 'verified']
+    print(f"  Verified outcomes: {len(verified)}/{len(outcomes)}")
+
+    print("\n" + "=" * 70)
+    print("Validation complete.")
+    return 0 if errors == 0 else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

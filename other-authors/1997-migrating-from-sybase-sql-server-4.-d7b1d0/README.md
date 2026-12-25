@@ -1,1 +1,43 @@
-IyBNaWdyYXRpbmcgRnJvbSBTeWJhc2UgU1FMIFNlcnZlciA0LjkgVG8gSW5mb3JtaXg6IEFuIEF0dHJhY3RpdmUgQWx0ZXJuYXRpdmUKCioqU3R1ZHkgSUQ6KiogMTk5Ny1taWdyYXRpbmctZnJvbS1zeWJhc2Utc3FsLXNlcnZlci00Li1kN2IxZDAgIAoqKlB1Ymxpc2hlcjoqKiBBYmVyZGVlbiBHcm91cCwgSW5jLiAgCioqRGF0ZToqKiAxOTk3ICAKKipUeXBlOioqIFZlbmRvciBQcm9maWxlIC8gVGVjaG5vbG9neSBBc3Nlc3NtZW50ICAKKipTdWJqZWN0IERvbWFpbjoqKiBEYXRhYmFzZSBNYW5hZ2VtZW50IFN5c3RlbXMgIAoqKkxpY2Vuc2U6KiogQ0MtQlktNC4wICAKCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCByZWNvbW1lbmRzIHRoYXQgU3liYXNlIFNRTCBTZXJ2ZXIgNC45IHVzZXJzIGNvbnNpZGVyIG1pZ3JhdGluZyB0byBJbmZvcm1peCBhcyBhIHZpYWJsZSBhbHRlcm5hdGl2ZSB0byB1cGdyYWRpbmcgdG8gU3liYXNlIFN5c3RlbSAxMS4gVGhlIHN0dWR5IGV4YW1pbmVzIHRoZSBjaGFsbGVuZ2VzIG9mIHRoZSBTeWJhc2UtdG8tU3lzdGVtLTExIHVwZ3JhZGUgcGF0aCDigJQgaW5jbHVkaW5nIGhhcmR3YXJlIHJlcXVpcmVtZW50cywgc3RvcmVkLXByb2NlZHVyZSByZXdyaXRlcywgYW5kIGFkbWluaXN0cmF0b3IgcmV0cmFpbmluZyDigJQgdmVyc3VzIHRoZSBJbmZvcm1peCB1cGdyYWRlIHNvbHV0aW9uLCB3aGljaCBwcm92aWRlcyBTUUwgU2VydmVyIDQuOSBjb21wYXRpYmlsaXR5IHNoaW1zLCBhIHN0b3JlZC1wcm9jZWR1cmUgcGFyc2VyLCBhbmQgYSBEQi1MaWIgY29udmVydGVyLiBBYmVyZGVlbiBoaWdobGlnaHRzIEluZm9ybWl4LU9uTGluZSdzIFNNUCBzY2FsYWJpbGl0eSwgb2JqZWN0LXJlbGF0aW9uYWwgVW5pdmVyc2FsIFNlcnZlciBjYXBhYmlsaXRpZXMgdmlhIERhdGFCbGFkZXMsIHJvdy1sZXZlbCBsb2NraW5nIChlbmFibGluZyBTQVAgc3VwcG9ydCksIGFuZCBWQVIgcmVsYXRpb25zaGlwcyBhcyBrZXkgYWR2YW50YWdlcy4gVGhlIHN0dWR5IHdhcyBzcG9uc29yZWQgYnkgSW5mb3JtaXggU29mdHdhcmUsIEluYy4sIGFuZCByZWZsZWN0cyBBYmVyZGVlbidzIHBvc2l0aW9uIGFzIGEgY29uc3VsdGFudCBhZHZvY2F0ZSBmb3IgbWlncmF0aW9uIGF3YXkgZnJvbSBTeWJhc2UgNC45LgoKIyMgQ29udGVudHMKCnwgRmlsZSB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIGFuZCBhc3Nlc3NtZW50IHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgT3JnYW5pemF0aW9ucyBhbmQgcHJvZHVjdHMgcmVmZXJlbmNlZCB8CnwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCBUZWNobm9sb2dpZXMgYXNzZXNzZWQgfAp8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgU3RydWN0dXJlZCBvYnNlcnZhdGlvbnMgZnJvbSB0aGUgc3R1ZHkgfAp8IGBkYXRhL2NvZGVzLmNzdmAgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgY29kZXMgfAp8IGBzY2hlbWEvc2NoZW1hX29yZy5qc29uYCB8IFNjaGVtYS5vcmcgc3RydWN0dXJlZCBkYXRhIHwKfCBgc291cmNlL29yaWdpbmFsX3RleHQubWRgIHwgRnVsbCBvcmlnaW5hbCBkb2N1bWVudCB0ZXh0IHdpdGggbWV0YWRhdGEgYXBwZW5kaXggfAp8IGBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHlgIHwgUHl0aG9uIGFuYWx5c2lzIGRlbW9uc3RyYXRpb24gfAoKIyMgS2V5IEZpbmRpbmdzCgotIEFiZXJkZWVuIHByZWRpY3RzIFN5YmFzZSB3aWxsIGVuZCBzdXBwb3J0IGZvciB2ZXJzaW9uIDQuOSB3aXRoaW4gMTggbW9udGhzIChmcm9tIDE5OTcpCi0gU3liYXNlIFN5c3RlbSAxMSBsYWNrcyByb3ctbGV2ZWwgbG9ja2luZywgcHJldmVudGluZyBTQVAgc3VwcG9ydCAoYXQgdGltZSBvZiBzdHVkeSkKLSBJbmZvcm1peCBwcm92aWRlcyBjb21wYXRpYmlsaXR5IHRvb2xpbmc6IHN0b3JlZC1wcm9jZWR1cmUgcGFyc2VyLCBEYXRhQmxhZGUgQVBJIHNoaW1zLCBEQi1MaWIgY29udmVydGVyCi0gSW5mb3JtaXgtT25MaW5lIGhhcyBTTVAgc2NhbGFiaWxpdHkgYWR2YW50YWdlcyBhbmQgVW5pdmVyc2FsIFNlcnZlciBvYmplY3QtcmVsYXRpb25hbCBjYXBhYmlsaXRpZXMKLSBTeWJhc2UncyBmaW5hbmNpYWwgZGlmZmljdWx0aWVzIGluIDE5OTcgcmFpc2UgbG9uZy10ZXJtIHZpYWJpbGl0eSBjb25jZXJucwoKIyMgQWN0dWFsIE91dGNvbWVzIChQb3N0LVB1YmxpY2F0aW9uKQoKLSAqKkluZm9ybWl4OioqIEluIDE5OTcsIEluZm9ybWl4IHdhcyByb2NrZWQgYnkgYW4gYWNjb3VudGluZyBmcmF1ZCBzY2FuZGFsOyBDRU8gUGhpbGxpcCBXaGl0ZSBsYXRlciBwbGVhZGVkIGd1aWx0eS4gSW5mb3JtaXggc29sZCBpdHMgZGF0YWJhc2Ugc3Vic2lkaWFyeSB0byBJQk0gZm9yICQxIGJpbGxpb24gaW4gMjAwMS4gVGhlIHJlbWFpbmluZyBlbnRpdHkgYmVjYW1lIEFzY2VudGlhbCBTb2Z0d2FyZSwgYWNxdWlyZWQgYnkgSUJNIGluIDIwMDUuIFRvZGF5IEluZm9ybWl4IGNvbnRpbnVlcyBhcyBJQk0gSW5mb3JtaXgsIGFjdGl2ZWx5IGRldmVsb3BlZCBieSBIQ0xTb2Z0d2FyZSB1bmRlciBhIDIwMTcgbGljZW5zZSBhZ3JlZW1lbnQuCi0gKipTeWJhc2U6KiogU3liYXNlIHN1cnZpdmVkLCBwaXZvdGluZyB0byBtb2JpbGUgZW50ZXJwcmlzZSBpbiB0aGUgMjAwMHMsIGFuZCB3YXMgYWNxdWlyZWQgYnkgU0FQIGZvciAkNS44IGJpbGxpb24gaW4gMjAxMC4gU0FQIHJldGlyZWQgdGhlIFN5YmFzZSBicmFuZCBpbiAyMDE0LiBTeWJhc2UgU1FMIFNlcnZlciA0Ljkgd2FzIGxvbmcgZGlzY29udGludWVkOyBTeXN0ZW0gMTEgd2FzIGl0c2VsZiBzdXBlcnNlZGVkIGJ5IEFkYXB0aXZlIFNlcnZlciBFbnRlcnByaXNlLgotICoqSW5mb3JtaXgncyAibG9uZy10ZXJtIHBsYXllciIgcHJlZGljdGlvbjoqKiBQYXJ0aWFsbHkgY29ycmVjdCDigJQgSW5mb3JtaXggc3Vydml2ZWQgYnV0IG5vdCBpbmRlcGVuZGVudGx5OyB0aGUgUkRCTVMgbWFya2V0IGNvbnNvbGlkYXRlZCB0byBPcmFjbGUsIE1pY3Jvc29mdCBTUUwgU2VydmVyLCBhbmQgSUJNIERCMiBhcyB0aGUgZG9taW5hbnQgcGxheWVycywgbm90IEluZm9ybWl4LgoKIyMgU291cmNlCgpPcmlnaW5hbCBkb2N1bWVudCBhcmNoaXZlZCBhdDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcxMDA3MTU1OTM4L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS9wcm9maWxlcy8xOTk3L2luZm9ybWl4L2JvZHkuaHRtCg==
+# Migrating From Sybase SQL Server 4.9 To Informix: An Attractive Alternative
+
+**Study ID:** 1997-migrating-from-sybase-sql-server-4.-d7b1d0  
+**Publisher:** Aberdeen Group, Inc.  
+**Date:** 1997  
+**Type:** Vendor Profile / Technology Assessment  
+**Subject Domain:** Database Management Systems  
+**License:** CC-BY-4.0  
+
+## Abstract
+
+Aberdeen Group recommends that Sybase SQL Server 4.9 users consider migrating to Informix as a viable alternative to upgrading to Sybase System 11. The study examines the challenges of the Sybase-to-System-11 upgrade path — including hardware requirements, stored-procedure rewrites, and administrator retraining — versus the Informix upgrade solution, which provides SQL Server 4.9 compatibility shims, a stored-procedure parser, and a DB-Lib converter. Aberdeen highlights Informix-OnLine's SMP scalability, object-relational Universal Server capabilities via DataBlades, row-level locking (enabling SAP support), and VAR relationships as key advantages. The study was sponsored by Informix Software, Inc., and reflects Aberdeen's position as a consultant advocate for migration away from Sybase 4.9.
+
+## Contents
+
+| File | Description |
+|------|-------------|
+| `data/studies.csv` | Study-level metadata and assessment |
+| `data/entities.csv` | Organizations and products referenced |
+| `data/technologies.csv` | Technologies assessed |
+| `data/observations.csv` | Structured observations from the study |
+| `data/codes.csv` | Controlled vocabulary codes |
+| `schema/schema_org.json` | Schema.org structured data |
+| `source/original_text.md` | Full original document text with metadata appendix |
+| `scripts/demo_analysis.py` | Python analysis demonstration |
+
+## Key Findings
+
+- Aberdeen predicts Sybase will end support for version 4.9 within 18 months (from 1997)
+- Sybase System 11 lacks row-level locking, preventing SAP support (at time of study)
+- Informix provides compatibility tooling: stored-procedure parser, DataBlade API shims, DB-Lib converter
+- Informix-OnLine has SMP scalability advantages and Universal Server object-relational capabilities
+- Sybase's financial difficulties in 1997 raise long-term viability concerns
+
+## Actual Outcomes (Post-Publication)
+
+- **Informix:** In 1997, Informix was rocked by an accounting fraud scandal; CEO Phillip White later pleaded guilty. Informix sold its database subsidiary to IBM for $1 billion in 2001. The remaining entity became Ascential Software, acquired by IBM in 2005. Today Informix continues as IBM Informix, actively developed by HCLSoftware under a 2017 license agreement.
+- **Sybase:** Sybase survived, pivoting to mobile enterprise in the 2000s, and was acquired by SAP for $5.8 billion in 2010. SAP retired the Sybase brand in 2014. Sybase SQL Server 4.9 was long discontinued; System 11 was itself superseded by Adaptive Server Enterprise.
+- **Informix's "long-term player" prediction:** Partially correct — Informix survived but not independently; the RDBMS market consolidated to Oracle, Microsoft SQL Server, and IBM DB2 as the dominant players, not Informix.
+
+## Source
+
+Original document archived at: https://web.archive.org/web/19971007155938/http://www.aberdeen.com:80/secure/profiles/1997/informix/body.htm

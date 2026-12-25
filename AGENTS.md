@@ -46,7 +46,7 @@ any committed file, commit message or log.
 
 ```bash
 cd ~/Desktop/Archive/aberdeen-group-archive
-/usr/local/bin/python3 scripts/audit_master_integrity_v3.py --archive . \
+/usr/local/bin/python3 scripts/audit_master_integrity_v4.py --archive . \
   --baseline scripts/ci/master_integrity_baseline_v1.json \
   --out ../Perplexity_Only/audits/master_integrity_$(date -u +%Y%m%dT%H%M%SZ)
 /usr/local/bin/python3 scripts/check_commit_refs_v1.py --repo aberdeen-group-archive=. \
@@ -59,9 +59,16 @@ on regression against the frozen baseline; re-freeze with `--write-baseline` aft
 
 ## Pipeline
 
-After a masters edit: `bash ~/Desktop/Archive/scripts/pipeline_canonical_v4.sh --commit --only 1,2`
+After a masters edit: `bash ~/Desktop/Archive/scripts/pipeline_canonical_v7.sh --commit --only 1,2`
 (Phase 1+2). Phases 3–6 (pages, indices, embeddings, scaffolding) only when `kw ask` or README counts
 must change; see the `kastner-archive-pipeline` skill in `_skills/`. Shape-audit before and after.
+
+## Local models
+
+`scripts/local_models_v1.py` says which local model does which job (sorting, source checks, `kw ask`, wiki summaries,
+voice, search). Import it; do not hard-code a model name. Run it to check the models are installed. Picks are frozen until
+2027-03-24. No local model is approved for prescience scoring. Ollama needs `"think": false` at the top level of a request;
+nested under `options` it is ignored and the answer can come back blank.
 
 ## FLORIDA
 
@@ -71,10 +78,17 @@ check against the page image before they are printed.
 
 ## Worklist
 
-The worklist is moving from `in-process/WORKLIST.md` to `_master_worklist.csv` +
-`_master_sessions.csv` (v2.2, decision of 2026-07-30). Until Pete approves the migration the Markdown
-file remains canonical. Tools: `scripts/wl_v1.py`, `scripts/render_worklist_v1.py`,
-`scripts/migrate_worklist_to_csv_v1.py`.
+`_master_worklist.csv` and `_master_sessions.csv` are canonical. `in-process/WORKLIST.md` is a rendered view: never edit it by
+hand. Use `scripts/wl_v1.py` (`show`, `add`, `edit`, `close`, `defer`, `drop`), then `scripts/render_worklist_v1.py --write`.
+
+## Which scripts folder
+
+| Folder | Holds |
+|---|---|
+| `scripts/build/` | The numbered pipeline phases (01 to 07) and their helpers |
+| `scripts/` | Everything else: the pipeline runner, apply scripts, audits, ingest, worklist |
+| `~/Archive/scripts/` | The copy Pete runs from. Copy a new pipeline script there and here in the same session |
+| `~/Repos/kastner-aberdeen-wiki/scripts/` | What the `kw` command calls: `kw_ask.py`, `kw_note.py`, `verify.py` |
 
 ## Skills
 

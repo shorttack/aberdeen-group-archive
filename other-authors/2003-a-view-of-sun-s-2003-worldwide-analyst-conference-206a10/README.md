@@ -1,1 +1,70 @@
-IyBBIFZpZXcgb2YgU3VuJ3MgMjAwMyBXb3JsZHdpZGUgQW5hbHlzdCBDb25mZXJlbmNlCgpBYmVyZGVlbiBHcm91cCBBcmNoaXZlIOKAlCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIHYxMwoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCBgMjAwMy1hLXZpZXctb2Ytc3VuLXMtMjAwMy13b3JsZHdpZGUtYW5hbHlzdC1jb25mZXJlbmNlLTIwNmExMGAgfAp8IGF1dGhvciB8IEJpbGwgQ2xheWJyb29rOyBEYW4gVGFubmVyIHwKfCBkYXRlIHwgMjAwMy0wMy0wMSB8CnwgdHlwZSB8IHBlcnNwZWN0aXZlIHwKfCBzdWJqZWN0X2RvbWFpbiB8IGVudGVycHJpc2UtY29tcHV0aW5nLCBVbml4LCBMaW51eCB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgZXhwZXJ0LW9waW5pb24gfAp8IGxpY2Vuc2UgfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAp8IGltcG9ydGFuY2UgfCBtZWRpdW0gfAp8IHJlbGV2YW5jZSB8IG1lZGl1bSB8CnwgcHJlc2NpZW5jZSB8IGxvdyB8CgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBHcm91cCBQZXJzcGVjdGl2ZSBzdW1tYXJpemVzIFN1biBNaWNyb3N5c3RlbXMnIDIwMDMgV29ybGR3aWRlIEFuYWx5c3QgQ29uZmVyZW5jZSAoV1dBQykgaW4gU2FuIEZyYW5jaXNjby4gU3VuIGNvbW11bmljYXRlZCB0aGF0IGN1c3RvbWVyIGRlbWFuZCBjZW50ZXJzIG9uIHJlZHVjaW5nIGRhdGEgY2VudGVyIGNvc3RzIGFuZCBjb21wbGV4aXR5LCBkcml2aW5nIGludmVzdG1lbnQgaW4gUHJvamVjdCBPcmlvbiwgTjEgZ3JpZCBhcmNoaXRlY3R1cmUsIGFuZCBuZXcgc3RvcmFnZSBwcm9kdWN0cy4gTm90YWJseSwgU3VuIGFmZmlybWVkIHRoYXQgU29sYXJpcyBvbiBTUEFSQyB3b3VsZCByZW1haW4gaXRzIGZsYWdzaGlwIG9wZXJhdGluZyBzeXN0ZW0gZm9yIHRoZSBmb3Jlc2VlYWJsZSBmdXR1cmUgZGVzcGl0ZSBhbiBldm9sdmluZyBMaW51eCBzdHJhdGVneS4KCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IHN0dWRpZXMgfCBkYXRhL3N0dWRpZXMuY3N2IHwgMSB8CnwgZW50aXRpZXMgfCBkYXRhL2VudGl0aWVzLmNzdiB8IDIgfAp8IHRlY2hub2xvZ2llcyB8IGRhdGEvdGVjaG5vbG9naWVzLmNzdiB8IDQgfAp8IG9ic2VydmF0aW9ucyB8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDEwIHwKfCBjb2RlcyB8IGRhdGEvY29kZXMuY3N2IHwgMjMgfAoKKipPYnNlcnZhdGlvbiB0eXBlczoqKiBhY3R1YWwtb3V0Y29tZTogMywgZXhwZXJ0LW9waW5pb246IDEsIG1hcmtldC1kYXRhOiAxLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbjogMiwgdGVjaG5vbG9neS1hc3Nlc3NtZW50OiAyLCB2aWFiaWxpdHktcHJlZGljdGlvbjogMQoKIyMgTG9hZCB3aXRoIFB5dGhvbgoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQsIHBhdGhsaWIKCnBrZyA9IHBhdGhsaWIuUGF0aChfX2ZpbGVfXykucGFyZW50CnN0dWRpZXMgICAgICA9IHBkLnJlYWRfY3N2KHBrZyAvICJkYXRhL3N0dWRpZXMuY3N2IikKZW50aXRpZXMgICAgID0gcGQucmVhZF9jc3YocGtnIC8gImRhdGEvZW50aXRpZXMuY3N2IikKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3YocGtnIC8gImRhdGEvdGVjaG5vbG9naWVzLmNzdiIpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KHBrZyAvICJkYXRhL29ic2VydmF0aW9ucy5jc3YiKQpjb2RlcyAgICAgICAgPSBwZC5yZWFkX2Nzdihwa2cgLyAiZGF0YS9jb2Rlcy5jc3YiKQoKcHJpbnQoZiJPYnNlcnZhdGlvbnM6IHtsZW4ob2JzZXJ2YXRpb25zKX0iKQpwcmludChvYnNlcnZhdGlvbnMuZ3JvdXBieSgnb2JzZXJ2YXRpb25fdHlwZScpLnNpemUoKSkKYGBgCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApwaXAgaW5zdGFsbCBmcmljdGlvbmxlc3MKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBDaXRhdGlvbgoKPiBCaWxsIENsYXlicm9vazsgRGFuIFRhbm5lciAoMjAwMykuICpBIFZpZXcgb2YgU3VuJ3MgMjAwMyBXb3JsZHdpZGUgQW5hbHlzdCBDb25mZXJlbmNlKi4gQWJlcmRlZW4gR3JvdXAuCj4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDA0MDQwOTIxMTQ0OS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMy8wMy8wMzAzMDAxNy5odG0KPiBSZXBhY2thZ2VkOiBBYmVyZGVlbiBHcm91cCBBcmNoaXZlLCBDQy1CWS00LjAuIGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvCj4gRE9JOiBbUEVORElORyDigJQgYXNzaWduIHZpYSBaZW5vZG9dCgojIyBBc3Nlc3NtZW50IFJhdGlvbmFsZQoKLSAqKkltcG9ydGFuY2UgKG1lZGl1bSk6KiogQ2FwdHVyZXMgU3VuJ3Mgc3RyYXRlZ2ljIHBvc2l0aW9uaW5nIGF0IGEgcGl2b3RhbCBtb21lbnQgd2hlbiBMaW51eCB3YXMgdGhyZWF0ZW5pbmcgaXRzIFVuaXggZnJhbmNoaXNlOyB1c2VmdWwgYXMgYSBjb250ZW1wb3JhbmVvdXMgcmVjb3JkIG9mIFN1bidzIHB1YmxpYyBjb21taXRtZW50cyBhbmQgcm9hZG1hcCBjbGFpbXMuCi0gKipSZWxldmFuY2UgKG1lZGl1bSk6KiogVGhlIE4xIGdyaWQgdmlzaW9uIGZvcmVzaGFkb3dlZCBtb2Rlcm4gY2xvdWQgYXV0b21hdGlvbjsgc3BlY2lmaWMgU1BBUkMvU29sYXJpcyBmb3JlY2FzdHMgYXJlIGRhdGVkIGJ1dCB0aGUgZGF0YS1jZW50ZXIgY29zdC1yZWR1Y3Rpb24gaW1wZXJhdGl2ZSByZW1haW5zIGEgbGl2ZSB0aGVtZSBpbiAyMDI2LgotICoqUHJlc2NpZW5jZSAobG93KToqKiBTdW4ncyBwcmVkaWN0aW9uIHRoYXQgU29sYXJpcyBvbiBTUEFSQyB3b3VsZCBjb250aW51ZSBhcyBpdHMgZmxhZ3NoaXAgcHJvdmVkIGluY29ycmVjdDogU3VuIHdhcyBhY3F1aXJlZCBieSBPcmFjbGUgaW4gMjAxMCBhbmQgU1BBUkMvU29sYXJpcyBpcyBub3cgYSBsZWdhY3ktb25seSBwcm9kdWN0IHdpdGggc3VwcG9ydCBleHRlbmRlZCBvbmx5IHRvIDIwMzcuCg==
+# A View of Sun's 2003 Worldwide Analyst Conference
+
+Aberdeen Group Archive — Frictionless Data Package v13
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| study_id | `2003-a-view-of-sun-s-2003-worldwide-analyst-conference-206a10` |
+| author | Bill Claybrook; Dan Tanner |
+| date | 2003-03-01 |
+| type | perspective |
+| subject_domain | enterprise-computing, Unix, Linux |
+| methodology | industry-analysis, expert-opinion |
+| license | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| importance | medium |
+| relevance | medium |
+| prescience | low |
+
+## Abstract
+
+This Aberdeen Group Perspective summarizes Sun Microsystems' 2003 Worldwide Analyst Conference (WWAC) in San Francisco. Sun communicated that customer demand centers on reducing data center costs and complexity, driving investment in Project Orion, N1 grid architecture, and new storage products. Notably, Sun affirmed that Solaris on SPARC would remain its flagship operating system for the foreseeable future despite an evolving Linux strategy.
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| studies | data/studies.csv | 1 |
+| entities | data/entities.csv | 2 |
+| technologies | data/technologies.csv | 4 |
+| observations | data/observations.csv | 10 |
+| codes | data/codes.csv | 23 |
+
+**Observation types:** actual-outcome: 3, expert-opinion: 1, market-data: 1, strategy-classification: 2, technology-assessment: 2, viability-prediction: 1
+
+## Load with Python
+
+```python
+import pandas as pd, pathlib
+
+pkg = pathlib.Path(__file__).parent
+studies      = pd.read_csv(pkg / "data/studies.csv")
+entities     = pd.read_csv(pkg / "data/entities.csv")
+technologies = pd.read_csv(pkg / "data/technologies.csv")
+observations = pd.read_csv(pkg / "data/observations.csv")
+codes        = pd.read_csv(pkg / "data/codes.csv")
+
+print(f"Observations: {len(observations)}")
+print(observations.groupby('observation_type').size())
+```
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Bill Claybrook; Dan Tanner (2003). *A View of Sun's 2003 Worldwide Analyst Conference*. Aberdeen Group.
+> Archived: https://web.archive.org/web/20040409211449/http://www.aberdeen.com:80/ab_abstracts/2003/03/03030017.htm
+> Repackaged: Aberdeen Group Archive, CC-BY-4.0. https://creativecommons.org/licenses/by/4.0/
+> DOI: [PENDING — assign via Zenodo]
+
+## Assessment Rationale
+
+- **Importance (medium):** Captures Sun's strategic positioning at a pivotal moment when Linux was threatening its Unix franchise; useful as a contemporaneous record of Sun's public commitments and roadmap claims.
+- **Relevance (medium):** The N1 grid vision foreshadowed modern cloud automation; specific SPARC/Solaris forecasts are dated but the data-center cost-reduction imperative remains a live theme in 2026.
+- **Prescience (low):** Sun's prediction that Solaris on SPARC would continue as its flagship proved incorrect: Sun was acquired by Oracle in 2010 and SPARC/Solaris is now a legacy-only product with support extended only to 2037.

@@ -1,1 +1,77 @@
-IyBVdGlsaXRpZXMgVHJhbnNmb3JtZWQ6IFRoZSBSb2xlIG9mIElUIGluIFJlc2hhcGluZyB0aGUgRW5lcmd5IEJ1c2luZXNzLCAxOTk4IEVkaXRpb24KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IHV0aWxpdGllcy10cmFuc2Zvcm1lZC1pdC02OTZmZmIgfAp8ICoqQXV0aG9yKiogfCBBYmVyZGVlbiBHcm91cCAoQmFydG9uIFRheWxvcikgfAp8ICoqRGF0ZSoqIHwgMTk5OCB8CnwgKipUeXBlKiogfCBNYXJrZXQgU3R1ZHkgfAp8ICoqRG9tYWluKiogfCBFbmVyZ3kgLyBVdGlsaXRpZXMgSVQgfAp8ICoqTGljZW5zZSoqIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCAqKlNvdXJjZSBBcmNoaXZlKiogfCBbV2F5YmFjayBNYWNoaW5lXShodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5OTEwMDgwMTAzNTkvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9yZXBvcnRzL3V0aWxpdGllcy5odG0pIHwKCiMjIEFic3RyYWN0CgpUaGlzIDEwMi1wYWdlIEFiZXJkZWVuIEdyb3VwIHJlcG9ydCBieSBhbmFseXN0IEJhcnRvbiBUYXlsb3IgZXhhbWluZXMgdGhlIHJvbGUgb2YgaW5mb3JtYXRpb24gdGVjaG5vbG9neSBpbiB0aGUgZGVyZWd1bGF0aW5nIFUuUy4gdXRpbGl0eSBpbmR1c3RyeSwgY292ZXJpbmcgZWxlY3RyaWNpdHkgYW5kIG5hdHVyYWwgZ2FzIG1hcmtldHMuIFRoZSBzdHVkeSBhbmFseXplcyBJVCBhcHBsaWNhdGlvbnMgYWNyb3NzIGdlbmVyYXRpb24sIHRyYW5zbWlzc2lvbiwgZGlzdHJpYnV0aW9uLCBhbmQgcG93ZXIgbWFya2V0aW5nIHNlZ21lbnRzLCB3aXRoIHBhcnRpY3VsYXIgZm9jdXMgb24gT0FTSVMsIFNDQURBL0VNUywgQU1SIG5ldHdvcmtzLCBhbmQgdGhlIGludGVybmV0IGFzIGEgcGxhdGZvcm0gZm9yIGNvbXBldGl0aXZlIGVuZXJneSBtYXJrZXRzLiBQcm9maWxlcyAxOSB2ZW5kb3Igb3JnYW5pemF0aW9ucyBhbmQgcHJlZGljdHMgdGhhdCB1bHRpbWF0ZSB3aW5uZXJzIGluIGVuZXJneSB3aWxsIGJlIGNvbXBhbmllcyB0aGF0IGxldmVyYWdlIElUIGFzIGEgY29tcGV0aXRpdmUgd2VhcG9uLgoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgUHVibGlzaGVkIGF0IHRoZSBpbmNlcHRpb24gb2YgVS5TLiBlbGVjdHJpY2l0eSBkZXJlZ3VsYXRpb247IG9uZSBvZiB0aGUgZmlyc3QgY29tcHJlaGVuc2l2ZSBhbmFseXNlcyBvZiBJVCdzIHJvbGUgaW4gcmVzaGFwaW5nIGNvbXBldGl0aXZlIGVuZXJneSBtYXJrZXRzOyBBYmVyZGVlbidzIE9BU0lTLCBBTVIsIGFuZCBpbnRlcm5ldC1iYXNlZCBlbmVyZ3kgc2VydmljZXMgZmluZGluZ3MgcHJvdmVkIHByZXNjaWVudC4gfAp8ICoqUmVsZXZhbmNlKiogfCBoaWdoIHwgQU1SL0FNSSwgU0NBREEsIGFuZCBpbnRlcm5ldC1iYXNlZCBlbmVyZ3kgc2VydmljZXMgYXJlIGRpcmVjdGx5IHJlbGV2YW50IHRvIGN1cnJlbnQgZ3JpZCBtb2Rlcm5pemF0aW9uLCBlbmVyZ3kgdHJhbnNpdGlvbiwgYW5kIHNtYXJ0IGdyaWQgaW5pdGlhdGl2ZXM7IHRoZSBmcmFtZXdvcmsgb2YgSVQtZW5hYmxlZCBjb21wZXRpdGlvbiBpbiBlbmVyZ3kgcmVtYWlucyBhIGxpdmUgaXNzdWUgaW4gMjAyNi4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IEFNUiBwcmVkaWN0ZWQgdG8gZXZvbHZlIGludG8gaW50ZXJuZXQtYWNjZXNzaWJsZSBtZXRlciBkYXRhIOKAlCBjb25maXJtZWQgYXMgQU1JL3NtYXJ0IG1ldGVycyBieSAyMDIwOyBJVC1sZXZlcmFnaW5nIGNvbXBhbmllcyB2cy4gbG93LWNvc3QgcHJvZHVjZXJzIHByZWRpY3Rpb24gdmFsaWRhdGVkOyBlbmVyZ3kgZGF0YS1vbmx5IGJ1c2luZXNzIG1vZGVscyBBYmVyZGVlbiBkZXNjcmliZWQgZW1lcmdlZCBjb21tZXJjaWFsbHkuIHwKCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBTdHVkaWVzIHwgYGRhdGEvc3R1ZGllcy5jc3ZgIHwgMSB8IFN0dWR5IG1ldGFkYXRhIHdpdGggYXNzZXNzbWVudHMgfAp8IEVudGl0aWVzIHwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IDIxIHwgT3JnYW5pemF0aW9ucyBtZW50aW9uZWQgfAp8IFRlY2hub2xvZ2llcyB8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgMTEgfCBUZWNobm9sb2dpZXMgYW5hbHl6ZWQgfAp8IE9ic2VydmF0aW9ucyB8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgMzAgfCBFeHRyYWN0ZWQgYW5hbHl0aWNhbCBjbGFpbXMgfAp8IENvZGVzIHwgYGRhdGEvY29kZXMuY3N2YCB8IDE4IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IHwKCiMjIExvYWQgRXhhbXBsZSAoUHl0aG9uKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKCnN0dWRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9zdHVkaWVzLmNzdicpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KCdkYXRhL29ic2VydmF0aW9ucy5jc3YnKQoKcHJpbnQoZiJTdHVkeToge3N0dWRpZXMuaWxvY1swXVsndGl0bGUnXX0iKQpwcmludChmIlByZXNjaWVuY2U6IHtzdHVkaWVzLmlsb2NbMF1bJ3ByZXNjaWVuY2UnXX0iKQpwcmludChvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXS52YWx1ZV9jb3VudHMoKSkKCiMgRmlsdGVyIHByZWRpY3Rpb25zIGFuZCBvdXRjb21lcwpwcmVkaWN0aW9ucyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAndmlhYmlsaXR5LXByZWRpY3Rpb24nXQpwcmludChmIlxuUHJlZGljdGlvbnM6IHtsZW4ocHJlZGljdGlvbnMpfSIpCmBgYAoKIyMgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIFJ1biBEZW1vIEFuYWx5c2lzCgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgojIyBDaXRhdGlvbgoKYGBgClRheWxvciwgQi4gLyBBYmVyZGVlbiBHcm91cC4gKDE5OTgpLiBVdGlsaXRpZXMgVHJhbnNmb3JtZWQ6IFRoZSBSb2xlIG9mIElUIGluIFJlc2hhcGluZwp0aGUgRW5lcmd5IEJ1c2luZXNzLCAxOTk4IEVkaXRpb24uIEFiZXJkZWVuIEdyb3VwLCBPbmUgQm9zdG9uIFBsYWNlLCBCb3N0b24sIE1BIDAyMTA4LgpBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDA4MDEwMzU5L2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfcmVwb3J0cy91dGlsaXRpZXMuaHRtCkRhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KYGBgCgojIyBNZXRob2RvbG9neQoKUHJpbWFyeSBmaWVsZCByZXNlYXJjaCB2aWEgaW50ZXJ2aWV3cyB3aXRoIHV0aWxpdHkgSVQgZGVjaXNpb24tbWFrZXJzIGFuZCAxOSB2ZW5kb3Igb3JnYW5pemF0aW9uczsgaW5kdXN0cnkgYW5hbHlzaXMgb2YgZGVyZWd1bGF0aW5nIGVsZWN0cmljaXR5IGFuZCBuYXR1cmFsIGdhcyBtYXJrZXRzOyBjb21wZXRpdGl2ZSBwcm9maWxpbmcgb2YgZW5lcmd5IHNvZnR3YXJlIGFuZCBzZXJ2aWNlcyB2ZW5kb3JzOyBzdHJ1Y3R1cmFsIGFuYWx5c2lzIG9mIHV0aWxpdHkgaW5kdXN0cnkgc2VnbWVudHMgKEdFTkNvcywgVFJBTlNDb3MsIERJU0NvcywgcG93ZXIgbWFya2V0ZXJzKS4K
+# Utilities Transformed: The Role of IT in Reshaping the Energy Business, 1998 Edition
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | utilities-transformed-it-696ffb |
+| **Author** | Aberdeen Group (Barton Taylor) |
+| **Date** | 1998 |
+| **Type** | Market Study |
+| **Domain** | Energy / Utilities IT |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Source Archive** | [Wayback Machine](https://web.archive.org/web/19991008010359/http://aberdeen.com:80/ab_reports/utilities.htm) |
+
+## Abstract
+
+This 102-page Aberdeen Group report by analyst Barton Taylor examines the role of information technology in the deregulating U.S. utility industry, covering electricity and natural gas markets. The study analyzes IT applications across generation, transmission, distribution, and power marketing segments, with particular focus on OASIS, SCADA/EMS, AMR networks, and the internet as a platform for competitive energy markets. Profiles 19 vendor organizations and predicts that ultimate winners in energy will be companies that leverage IT as a competitive weapon.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published at the inception of U.S. electricity deregulation; one of the first comprehensive analyses of IT's role in reshaping competitive energy markets; Aberdeen's OASIS, AMR, and internet-based energy services findings proved prescient. |
+| **Relevance** | high | AMR/AMI, SCADA, and internet-based energy services are directly relevant to current grid modernization, energy transition, and smart grid initiatives; the framework of IT-enabled competition in energy remains a live issue in 2026. |
+| **Prescience** | high | AMR predicted to evolve into internet-accessible meter data — confirmed as AMI/smart meters by 2020; IT-leveraging companies vs. low-cost producers prediction validated; energy data-only business models Aberdeen described emerged commercially. |
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | `data/studies.csv` | 1 | Study metadata with assessments |
+| Entities | `data/entities.csv` | 21 | Organizations mentioned |
+| Technologies | `data/technologies.csv` | 11 | Technologies analyzed |
+| Observations | `data/observations.csv` | 30 | Extracted analytical claims |
+| Codes | `data/codes.csv` | 18 | Controlled vocabulary |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+
+print(f"Study: {studies.iloc[0]['title']}")
+print(f"Prescience: {studies.iloc[0]['prescience']}")
+print(observations['observation_type'].value_counts())
+
+# Filter predictions and outcomes
+predictions = observations[observations['observation_type'] == 'viability-prediction']
+print(f"\nPredictions: {len(predictions)}")
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+```
+Taylor, B. / Aberdeen Group. (1998). Utilities Transformed: The Role of IT in Reshaping
+the Energy Business, 1998 Edition. Aberdeen Group, One Boston Place, Boston, MA 02108.
+Archived: https://web.archive.org/web/19991008010359/http://aberdeen.com:80/ab_reports/utilities.htm
+Dataset DOI: [pending Zenodo deposit]
+```
+
+## Methodology
+
+Primary field research via interviews with utility IT decision-makers and 19 vendor organizations; industry analysis of deregulating electricity and natural gas markets; competitive profiling of energy software and services vendors; structural analysis of utility industry segments (GENCos, TRANSCos, DISCos, power marketers).

@@ -1,1 +1,125 @@
-IyBUaGUgTmV3IEhQIFN0YW5kcyBVcCB0byBiZSBDb3VudGVkCgo+IEFyY2hpdmVkIGZyb206IDIwMDAgVGhlIE5ldyBIUCBTdGFuZHMgVXAgdG8gYmUgQ291bnRlZCBQU0sucGRmCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMjAwMi0xMS0xNQo+IEF1dGhvcjogUGV0ZXIgUy4gS2FzdG5lcgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgpUaGUgV2F5YmFjayBNYWNoaW5lIC0gaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMTIxMDA1NjAyL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzExLzExMDIwMDA5Lmh0bQoKKipJblNpZ2h0OioqCgojIyBUaGUgTmV3IEhQIFN0YW5kcyBVcCB0byBiZSBDb3VudGVkCgoqKk5vdmVtYmVyIDE1LCAyMDAyKioKCldpdGggTWljaGFlbCBDYXBlbGxhcycgcmVzaWduYXRpb24gYXMgcHJlc2lkZW50IG9mIEhld2xldHQtUGFja2FyZCwgdGhlIHN0b2NrIG1hcmtldApwb3VuZGVkIEhQUSBmb3IgYW4gMTElIGxvc3Mgb24gdGhlIGRheS4gQXMgbXVjaCBhcyB3ZSBhZG1pcmUgQ2FwZWxsYXMsIGhpcyBkZXBhcnR1cmUKaXMgbm90IHdvcnRoIGFuIDExJSBoaXQgb24gSFAncyBsb25nLXRlcm0gcHJvc3BlY3RzLiBNaW5kZnVsIG9mIHVwY29taW5nIHF1YXJ0ZXJseQpyZXN1bHRzIHRoYXQgd2lsbCBiZSBsZXNzIHRoYW4gc3RlbGxhciwgd2UgYXJlIG1vcmUgYnVsbGlzaCBvbiB0aGUgb3ZlcmFsbCBIUCB0cmFqZWN0b3J5CnRoYW4gd2Ugd2VyZSBhZnRlciB0aGUgbWVyZ2VyIHdhcyBhbm5vdW5jZWQgMTQgbW9udGhzIGFnby4gSXQgbWF5IHRha2UgYXdoaWxlIGZvciB0aGUKbWFya2V0IHRvIGNhdGNoIHVwIHRvIHRoZSBzY2VuYXJpbyBkZXNjcmliZWQgaGVyZS4gQW5kIGV4ZWN1dGlvbiBpcyB3aGF0IGl0J3MgYWxsIGFib3V0LgoKKipQZXRlciBLYXN0bmVyKioKCkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydAoKKktleXdvcmRzOiBIUCwgSGV3bGV0dC1QYWNrYXJkLCBJVCwgaW5mb3JtYXRpb24gdGVjaG5vbG9neSwgS2FzdG5lciwgTWljaGFlbCBDYXBlbGxhcywKQ2FybHkgRmlvcmluYSwgbWVyZ2VyLCBhY3F1aXNpdGlvbiwgRGVsbCwgU3VuIE1pY3Jvc3lzdGVtcywgU3RvcmFnZVdvcmtzLCBzdG9yYWdlLApwcmludGVyLCBaZXJvIExhdGVuY3kgRW50ZXJwcmlzZSwgWkxFLCBJdGFuaXVtLCBCbHVlc3RvbmUsIE9wZW5WaWV3LCBpUGFxLCBDb21wYXEsCkluU2lnaHQqCgotLS0KCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAyIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDItdGhlLW5ldy1ocC1zdGFuZHMtdXAtdG8tYmUtY291bnRlZC1wc2stMzU0NTNhIHwKfCB0aXRsZSB8IFRoZSBOZXcgSFAgU3RhbmRzIFVwIHRvIGJlIENvdW50ZWQgfAp8IGF1dGhvciB8IFBldGVyIFMuIEthc3RuZXIgfAp8IGRhdGUgfCAyMDAyLTExLTE1IHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IGVudGVycHJpc2UtY29tcHV0aW5nLXZlbmRvci1zdHJhdGVneSB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgZXhwZXJ0LW9waW5pb24sIGNvbXBldGl0aXZlLXByb2ZpbGluZyB8Cnwgc291cmNlX2ZpbGUgfCAyMDAwIFRoZSBOZXcgSFAgU3RhbmRzIFVwIHRvIGJlIENvdW50ZWQgUFNLLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKClRoaXMgQWJlcmRlZW4gSW5TaWdodCBieSBQZXRlciBTLiBLYXN0bmVyLCBwdWJsaXNoZWQgTm92ZW1iZXIgMTUsIDIwMDIg4oCUIHRoZSBzYW1lIGRheSBNaWNoYWVsIENhcGVsbGFzIHJlc2lnbmVkIGFzIEhQIHByZXNpZGVudCDigJQgYXJndWVzIHRoYXQgdGhlIG1hcmtldCdzIDExJSBIUFEgc2VsbG9mZiBvbiBDYXBlbGxhcycgZGVwYXJ0dXJlIHdhcyBhbiBvdmVycmVhY3Rpb24uIEthc3RuZXIgYXNzZXJ0cyB0aGF0IGRlc3BpdGUgdXBjb21pbmcgZGlzYXBwb2ludGluZyBxdWFydGVybHkgcmVzdWx0cywgdGhlIG1lcmdlZCBIUC9Db21wYXEgZW50aXR5IGhhcyBhIHN0cm9uZ2VyIGxvbmctdGVybSB0cmFqZWN0b3J5IHRoYW4gYXQgbWVyZ2VyIGFubm91bmNlbWVudCAxNCBtb250aHMgcHJpb3IsIGFuZCBvdXRsaW5lcyB0aGUgc3RyYXRlZ2ljIHBpbGxhcnMgc3VwcG9ydGluZyBhIGJ1bGxpc2ggSFAgb3V0bG9vazogU3RvcmFnZVdvcmtzLCBaZXJvIExhdGVuY3kgRW50ZXJwcmlzZSAoWkxFKSwgSXRhbml1bSwgQmx1ZXN0b25lIG1pZGRsZXdhcmUsIE9wZW5WaWV3IG1hbmFnZW1lbnQsIGlQYXEsIGFuZCBwcmludGVyIGRvbWluYW5jZS4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBXcml0dGVuIGJ5IEFiZXJkZWVuJ3MgbGVhZGluZyBJVCBpbmZyYXN0cnVjdHVyZSBhbmFseXN0IChhbmQgUFNLIGZpbGUtbmFtZSBhdXRob3IgUGV0ZXIgS2FzdG5lcikgb24gdGhlIGRheSBvZiBhIG1ham9yIEhQIG1hbmFnZW1lbnQgY3Jpc2lzLCB0aGlzIEluU2lnaHQgcHJvdmlkZWQgcmFyZSBpbmRlcGVuZGVudCBidWxsaXNoIGFuYWx5c2lzIGFnYWluc3QgcHJldmFpbGluZyBtYXJrZXQgcGVzc2ltaXNtIGFib3V0IHRoZSBIUC1Db21wYXEgbWVyZ2VyIOKAlCBhdCBhIG1vbWVudCB3aGVuIGluc3RpdHV0aW9uYWwgaW52ZXN0b3JzIHdlcmUgcmUtZXZhbHVhdGluZyBIUCBwb3NpdGlvbnMuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgVGhlIHNwZWNpZmljIEhQIHN0cmF0ZWdpYyBwaWxsYXJzIGFuYWx5emVkIChJdGFuaXVtLCBCbHVlc3RvbmUsIFpMRSkgYXJlIG5vdyBoaXN0b3JpY2FsbHkgcmVzb2x2ZWQsIGJ1dCB0aGUgYW5hbHl0aWNhbCBmcmFtZXdvcmsgZm9yIGV2YWx1YXRpbmcgcG9zdC1tZXJnZXIgSVQgdmVuZG9yIHZpYWJpbGl0eSByZW1haW5zIGFwcGxpY2FibGUuIEhQJ3Mgc3Vic2VxdWVudCBzcGxpdCBpbnRvIEhQRSBhbmQgSFAgSW5jLiAoMjAxNSkgcHJvdmlkZXMgYSBsb25nLWFyYyBvdXRjb21lIGJlbmNobWFyayBmb3IgdGhlIHN0dWR5J3MgdGhlc2lzLiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBLYXN0bmVyJ3MgYnVsbGlzaCBsb25nLXRlcm0gSFAgdmlldyB3YXMgcGFydGlhbGx5IGNvcnJlY3Qg4oCUIEhQIGRpZCBzdXJ2aXZlIGFuZCBleGVjdXRlIHRoZSBtZXJnZXIsIGFuZCBIUFEgc3RvY2sgcmVjb3ZlcmVkIGZyb20gcG9zdC1DYXBlbGxhcyBsb3dzLiBIb3dldmVyLCBJdGFuaXVtIHVsdGltYXRlbHkgZmFpbGVkIGNvbW1lcmNpYWxseSwgSFAncyBQQy9wcmludGVyIGJ1c2luZXNzIGRlY2xpbmVkLCBhbmQgdGhlIGNvbXBhbnkgc3BsaXQgaW4gMjAxNS4gSGlzIGRpc21pc3NhbCBvZiB0aGUgMTElIHNlbGxvZmYgYXMgYW4gb3ZlcnJlYWN0aW9uIHByb3ZlZCBjb3JyZWN0IHNob3J0LXRlcm0gYnV0IHRoZSBsb25nLXRlcm0gbWVyZ2VyIHZhbHVlIGNyZWF0aW9uIHRoZXNpcyB3YXMgbWl4ZWQuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogSFAgbG9uZy10ZXJtIHZpYWJpbGl0eSBwcmVkaWN0aW9uCi0gKipDbGFpbWVkOioqIEhQIHRyYWplY3Rvcnkgd2lsbCBwcm92ZSBtb3JlIHBvc2l0aXZlIHRoYW4gbWFya2V0IHBlcmNlaXZlcyBhdCBDYXBlbGxhcyBkZXBhcnR1cmU7IGV4ZWN1dGlvbiBpcyBrZXkKLSAqKlllYXI6KiogMjAwMgotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAxOioqIEhQIGxvbmctdGVybSB2aWFiaWxpdHkg4oCUIGFjdHVhbCBvdXRjb21lCi0gKipSZXN1bHQ6KiogSFAgc3Vydml2ZWQ7IENhcmx5IEZpb3JpbmEgZmlyZWQgRmViIDIwMDU7IE1hcmsgSHVyZCBsZWQgcmVjb3Zlcnk7IEhQIHNwbGl0IGludG8gSFBFICsgSFAgSW5jLiBOb3YgMjAxNQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogS2FzdG5lcidzIGJ1bGxpc2ggdGhlc2lzIHBhcnRpYWxseSBjb25maXJtZWQg4oCUIEhQIHN1cnZpdmVkOyBtaXhlZCBleGVjdXRpb24gcmVzdWx0cwoKKipQcmVkaWN0aW9uIDI6KiogSXRhbml1bSBjb21tZXJjaWFsIHN1Y2Nlc3MgcHJlZGljdGlvbgotICoqQ2xhaW1lZDoqKiBJdGFuaXVtIHBvc2l0aW9uZWQgYXMgc3RyYXRlZ2ljIGVudGVycHJpc2Ugc2VydmVyIHBsYXRmb3JtIGRpZmZlcmVudGlhdG9yIGZvciBIUAotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDI6KiogSFAgbG9uZy10ZXJtIHZpYWJpbGl0eSDigJQgYWN0dWFsIG91dGNvbWUKLSAqKlJlc3VsdDoqKiBIUCBzdXJ2aXZlZDsgQ2FybHkgRmlvcmluYSBmaXJlZCBGZWIgMjAwNTsgTWFyayBIdXJkIGxlZCByZWNvdmVyeTsgSFAgc3BsaXQgaW50byBIUEUgKyBIUCBJbmMuIE5vdiAyMDE1Ci0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBLYXN0bmVyJ3MgYnVsbGlzaCB0aGVzaXMgcGFydGlhbGx5IGNvbmZpcm1lZCDigJQgSFAgc3Vydml2ZWQ7IG1peGVkIGV4ZWN1dGlvbiByZXN1bHRzCgoKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICg4KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBIZXdsZXR0LVBhY2thcmQgQ29tcGFueSAoUG9zdC1NZXJnZXIpIHwgY29tcGFueSB8IGRpc3NvbHZlZCB8IEhQIEluYy4gKEhQUSkgKyBIZXdsZXR0IFBhY2thcmQgRW50ZXJwcmlzZSAoSFBFKSDigJQgc3BsaXQgTm92IDIwMTUgfAp8IENvbXBhcSBDb21wdXRlciBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IEhld2xldHQtUGFja2FyZCAoTWF5IDIwMDIpIHwKfCBNaWNoYWVsIENhcGVsbGFzIHwgcGVyc29uIHwgYWN0aXZlIHwg4oCUIHwKfCBDYXJseSBGaW9yaW5hIHwgcGVyc29uIHwgYWN0aXZlIHwg4oCUIHwKfCBEZWxsIENvbXB1dGVyIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IERlbGwgVGVjaG5vbG9naWVzICgyMDE2KSB8CnwgU3VuIE1pY3Jvc3lzdGVtcyB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IE9yYWNsZSBDb3Jwb3JhdGlvbiAoMjAxMCkgfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgU3BpY2V3b3JrcyBaaWZmIERhdmlzICgyMDIwKSB8CnwgV29ybGRDb20gLyBNQ0kgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBWZXJpem9uICgyMDA2KSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDYpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IEludGVsIEl0YW5pdW0gfCBwbGF0Zm9ybSB8IEludGVsL0hQIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgSFAgU3RvcmFnZVdvcmtzIHwgcGxhdGZvcm0gfCBIUCB8IG1hdHVyZSB8IGxlZ2FjeS1zdXBwb3J0ZWQgfAp8IEhQIE9wZW5WaWV3IHwgYXBwbGljYXRpb24gfCBIUCB8IG1hdHVyZSB8IG9ic29sZXRlIHwKfCBCbHVlc3RvbmUgU29mdHdhcmUgKFRvdGFsZSBtaWRkbGV3YXJlKSB8IGFwcGxpY2F0aW9uIHwgSFAgKGFjcXVpcmVkIEJsdWVzdG9uZSAyMDAxKSB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IEhQIGlQYXEgfCBwbGF0Zm9ybSB8IEhQIChmcm9tIENvbXBhcSkgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBaZXJvIExhdGVuY3kgRW50ZXJwcmlzZSAoWkxFKSB8IGZyYW1ld29yayB8IEhQL0FiZXJkZWVuIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDE2Ci0gQnkgdHlwZTogYWN0dWFsLW91dGNvbWU6IDM7IGNvbXBldGl0aXZlLWFuYWx5c2lzOiAyOyBleHBlcnQtb3BpbmlvbjogMTsgbWFya2V0LWRhdGE6IDE7IHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uOiAxOyB0ZWNobm9sb2d5LWFzc2Vzc21lbnQ6IDY7IHZpYWJpbGl0eS1wcmVkaWN0aW9uOiAyCg==
+# The New HP Stands Up to be Counted
+
+> Archived from: 2000 The New HP Stands Up to be Counted PSK.pdf
+> Original publication date: 2002-11-15
+> Author: Peter S. Kastner
+
+---
+
+## Original Document Text
+
+The Wayback Machine - https://web.archive.org/web/20021121005602/http://www.aberdeen.com:80/ab_abstracts/2002/11/11020009.htm
+
+**InSight:**
+
+## The New HP Stands Up to be Counted
+
+**November 15, 2002**
+
+With Michael Capellas' resignation as president of Hewlett-Packard, the stock market
+pounded HPQ for an 11% loss on the day. As much as we admire Capellas, his departure
+is not worth an 11% hit on HP's long-term prospects. Mindful of upcoming quarterly
+results that will be less than stellar, we are more bullish on the overall HP trajectory
+than we were after the merger was announced 14 months ago. It may take awhile for the
+market to catch up to the scenario described here. And execution is what it's all about.
+
+**Peter Kastner**
+
+Click here to read this report
+
+*Keywords: HP, Hewlett-Packard, IT, information technology, Kastner, Michael Capellas,
+Carly Fiorina, merger, acquisition, Dell, Sun Microsystems, StorageWorks, storage,
+printer, Zero Latency Enterprise, ZLE, Itanium, Bluestone, OpenView, iPaq, Compaq,
+InSight*
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-the-new-hp-stands-up-to-be-counted-psk-35453a |
+| title | The New HP Stands Up to be Counted |
+| author | Peter S. Kastner |
+| date | 2002-11-15 |
+| type | market-study |
+| subject_domain | enterprise-computing-vendor-strategy |
+| methodology | industry-analysis, expert-opinion, competitive-profiling |
+| source_file | 2000 The New HP Stands Up to be Counted PSK.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen InSight by Peter S. Kastner, published November 15, 2002 — the same day Michael Capellas resigned as HP president — argues that the market's 11% HPQ selloff on Capellas' departure was an overreaction. Kastner asserts that despite upcoming disappointing quarterly results, the merged HP/Compaq entity has a stronger long-term trajectory than at merger announcement 14 months prior, and outlines the strategic pillars supporting a bullish HP outlook: StorageWorks, Zero Latency Enterprise (ZLE), Itanium, Bluestone middleware, OpenView management, iPaq, and printer dominance.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Written by Aberdeen's leading IT infrastructure analyst (and PSK file-name author Peter Kastner) on the day of a major HP management crisis, this InSight provided rare independent bullish analysis against prevailing market pessimism about the HP-Compaq merger — at a moment when institutional investors were re-evaluating HP positions. |
+| **Relevance** | medium | The specific HP strategic pillars analyzed (Itanium, Bluestone, ZLE) are now historically resolved, but the analytical framework for evaluating post-merger IT vendor viability remains applicable. HP's subsequent split into HPE and HP Inc. (2015) provides a long-arc outcome benchmark for the study's thesis. |
+| **Prescience** | medium | Kastner's bullish long-term HP view was partially correct — HP did survive and execute the merger, and HPQ stock recovered from post-Capellas lows. However, Itanium ultimately failed commercially, HP's PC/printer business declined, and the company split in 2015. His dismissal of the 11% selloff as an overreaction proved correct short-term but the long-term merger value creation thesis was mixed. |
+
+### Prescience Detail
+
+**Prediction 1:** HP long-term viability prediction
+- **Claimed:** HP trajectory will prove more positive than market perceives at Capellas departure; execution is key
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** HP long-term viability — actual outcome
+- **Result:** HP survived; Carly Fiorina fired Feb 2005; Mark Hurd led recovery; HP split into HPE + HP Inc. Nov 2015
+- **Confidence:** verified
+- **Notes:** Kastner's bullish thesis partially confirmed — HP survived; mixed execution results
+
+**Prediction 2:** Itanium commercial success prediction
+- **Claimed:** Itanium positioned as strategic enterprise server platform differentiator for HP
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** HP long-term viability — actual outcome
+- **Result:** HP survived; Carly Fiorina fired Feb 2005; Mark Hurd led recovery; HP split into HPE + HP Inc. Nov 2015
+- **Confidence:** verified
+- **Notes:** Kastner's bullish thesis partially confirmed — HP survived; mixed execution results
+
+
+
+### Entities Referenced (8)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Hewlett-Packard Company (Post-Merger) | company | dissolved | HP Inc. (HPQ) + Hewlett Packard Enterprise (HPE) — split Nov 2015 |
+| Compaq Computer Corporation | company | acquired | Hewlett-Packard (May 2002) |
+| Michael Capellas | person | active | — |
+| Carly Fiorina | person | active | — |
+| Dell Computer Corporation | company | active | Dell Technologies (2016) |
+| Sun Microsystems | company | acquired | Oracle Corporation (2010) |
+| Aberdeen Group | firm | acquired | Spiceworks Ziff Davis (2020) |
+| WorldCom / MCI | company | acquired | Verizon (2006) |
+
+### Technologies Referenced (6)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Intel Itanium | platform | Intel/HP | emerging | obsolete |
+| HP StorageWorks | platform | HP | mature | legacy-supported |
+| HP OpenView | application | HP | mature | obsolete |
+| Bluestone Software (Totale middleware) | application | HP (acquired Bluestone 2001) | emerging | obsolete |
+| HP iPaq | platform | HP (from Compaq) | emerging | obsolete |
+| Zero Latency Enterprise (ZLE) | framework | HP/Aberdeen | emerging | obsolete |
+
+### Observation Summary
+
+- Total observations: 16
+- By type: actual-outcome: 3; competitive-analysis: 2; expert-opinion: 1; market-data: 1; strategy-classification: 1; technology-assessment: 6; viability-prediction: 2

@@ -1,1 +1,85 @@
-IiIiCmRlbW9fYW5hbHlzaXMucHkg4oCUIFZhbGlkYXRpb24gYW5kIGFuYWx5c2lzIHNjcmlwdCBmb3I6CkNBJ3MgSVQgUmVzb3VyY2UgTWFuYWdlbWVudCBTb2x1dGlvbnMgKDA4NTViOCkKQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSB2MTMKIiIiCgppbXBvcnQgb3MKaW1wb3J0IGNzdgpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBDb3VudGVyCgpTQ1JJUFRfRElSID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCkJBU0VfRElSID0gb3MucGF0aC5kaXJuYW1lKFNDUklQVF9ESVIpCkRBVEFfRElSID0gb3MucGF0aC5qb2luKEJBU0VfRElSLCAiZGF0YSIpCgoKZGVmIGxvYWRfY3N2KGZpbGVuYW1lKToKICAgIHBhdGggPSBvcy5wYXRoLmpvaW4oREFUQV9ESVIsIGZpbGVuYW1lKQogICAgd2l0aCBvcGVuKHBhdGgsIG5ld2xpbmU9IiIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgcmV0dXJuIGxpc3QoY3N2LkRpY3RSZWFkZXIoZikpCgoKZGVmIG1haW4oKToKICAgIHByaW50KCI9IiAqIDY1KQogICAgcHJpbnQoIkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUg4oCUIERlbW8gQW5hbHlzaXMiKQogICAgcHJpbnQoIlN0dWR5OiBDQSBJVCBSZXNvdXJjZSBNYW5hZ2VtZW50IFNvbHV0aW9ucyAoMDg1NWI4KSIpCiAgICBwcmludCgiPSIgKiA2NSkKCiAgICBzdHVkaWVzID0gbG9hZF9jc3YoInN0dWRpZXMuY3N2IikKICAgIGVudGl0aWVzID0gbG9hZF9jc3YoImVudGl0aWVzLmNzdiIpCiAgICB0ZWNobm9sb2dpZXMgPSBsb2FkX2NzdigidGVjaG5vbG9naWVzLmNzdiIpCiAgICBvYnNlcnZhdGlvbnMgPSBsb2FkX2Nzdigib2JzZXJ2YXRpb25zLmNzdiIpCiAgICBjb2RlcyA9IGxvYWRfY3N2KCJjb2Rlcy5jc3YiKQoKICAgIHMgPSBzdHVkaWVzWzBdCiAgICBwcmludChmIlxuU3R1ZHkgSUQ6ICAgIHtzWydzdHVkeV9pZCddfSIpCiAgICBwcmludChmIlRpdGxlOiAgICAgICB7c1sndGl0bGUnXVs6NzBdfS4uLiIpCiAgICBwcmludChmIkF1dGhvcjogICAgICB7c1snYXV0aG9yJ119IikKICAgIHByaW50KGYiRGF0ZTogICAgICAgIHtzWydkYXRlJ119IikKICAgIHByaW50KGYiSW1wb3J0YW5jZTogIHtzWydpbXBvcnRhbmNlJ119IikKICAgIHByaW50KGYiUmVsZXZhbmNlOiAgIHtzWydyZWxldmFuY2UnXX0iKQogICAgcHJpbnQoZiJQcmVzY2llbmNlOiAge3NbJ3ByZXNjaWVuY2UnXX0iKQoKICAgIHByaW50KGYiXG5FbnRpdGllczogICAge2xlbihlbnRpdGllcyl9IikKICAgIHByaW50KGYiVGVjaG5vbG9naWVzOntsZW4odGVjaG5vbG9naWVzKX0iKQogICAgcHJpbnQoZiJPYnNlcnZhdGlvbnM6e2xlbihvYnNlcnZhdGlvbnMpfSIpCgogICAgcHJpbnQoIlxuT2JzZXJ2YXRpb25zIGJ5IHR5cGU6IikKICAgIG9ic190eXBlcyA9IENvdW50ZXIob1sib2JzZXJ2YXRpb25fdHlwZSJdIGZvciBvIGluIG9ic2VydmF0aW9ucykKICAgIGZvciBvdCwgY250IGluIHNvcnRlZChvYnNfdHlwZXMuaXRlbXMoKSk6CiAgICAgICAgcHJpbnQoZiIgIHtvdDozNXN9OiB7Y250fSIpCgogICAgIyBSZWZlcmVudGlhbCBpbnRlZ3JpdHkKICAgIHByaW50KCJcbi0tLSBSZWZlcmVudGlhbCBJbnRlZ3JpdHkgQ2hlY2tzIC0tLSIpCiAgICBlbnRpdHlfaWRzID0ge2VbImVudGl0eV9pZCJdIGZvciBlIGluIGVudGl0aWVzfSB8IHsiIn0KICAgIHRlY2hfaWRzID0ge3RbInRlY2hfaWQiXSBmb3IgdCBpbiB0ZWNobm9sb2dpZXN9IHwgeyIifQogICAgY29kZV9pZHMgPSB7Y1siY29kZV9pZCJdIGZvciBjIGluIGNvZGVzfQoKICAgIGVycm9ycyA9IDAKICAgIGZvciBvIGluIG9ic2VydmF0aW9uczoKICAgICAgICBpZiBvWyJlbnRpdHlfaWQiXSBub3QgaW4gZW50aXR5X2lkczoKICAgICAgICAgICAgcHJpbnQoZiIgIFtFUlJPUl0ge29bJ29ic19pZCddfTogZW50aXR5X2lkICd7b1snZW50aXR5X2lkJ119JyBub3QgZm91bmQiKQogICAgICAgICAgICBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bInRlY2hfaWQiXSBub3QgaW4gdGVjaF9pZHM6CiAgICAgICAgICAgIHByaW50KGYiICBbRVJST1JdIHtvWydvYnNfaWQnXX06IHRlY2hfaWQgJ3tvWyd0ZWNoX2lkJ119JyBub3QgZm91bmQiKQogICAgICAgICAgICBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bIm9ic2VydmF0aW9uX3R5cGUiXSBub3QgaW4gY29kZV9pZHM6CiAgICAgICAgICAgIHByaW50KGYiICBbRVJST1JdIHtvWydvYnNfaWQnXX06IG9ic2VydmF0aW9uX3R5cGUgJ3tvWydvYnNlcnZhdGlvbl90eXBlJ119JyBub3QgZm91bmQiKQogICAgICAgICAgICBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bIm1ldGhvZG9sb2d5X2NvZGUiXSBub3QgaW4gY29kZV9pZHM6CiAgICAgICAgICAgIHByaW50KGYiICBbRVJST1JdIHtvWydvYnNfaWQnXX06IG1ldGhvZG9sb2d5X2NvZGUgJ3tvWydtZXRob2RvbG9neV9jb2RlJ119JyBub3QgZm91bmQiKQogICAgICAgICAgICBlcnJvcnMgKz0gMQoKICAgIGlmIGVycm9ycyA9PSAwOgogICAgICAgIHByaW50KCIgIEFsbCByZWZlcmVudGlhbCBpbnRlZ3JpdHkgY2hlY2tzIFBBU1NFRC4iKQoKICAgIHByaW50KGYiXG4tLS0gUHJlc2NpZW5jZSBTdW1tYXJ5IC0tLSIpCiAgICBwcmludChmIiAgUmF0aW5nOiB7c1sncHJlc2NpZW5jZSddfSIpCiAgICBwcmludChmIiAge3NbJ3ByZXNjaWVuY2VfcmF0aW9uYWxlJ119IikKCiAgICBwcmludCgiXG4iICsgIj0iICogNjUpCiAgICBwcmludChmIlZhbGlkYXRpb24gY29tcGxldGUuIHtlcnJvcnN9IGVycm9ycyBmb3VuZC4iKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+"""
+demo_analysis.py — Validation and analysis script for:
+CA's IT Resource Management Solutions (0855b8)
+Aberdeen Group Archive v13
+"""
+
+import os
+import csv
+from collections import Counter
+
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(SCRIPT_DIR)
+DATA_DIR = os.path.join(BASE_DIR, "data")
+
+
+def load_csv(filename):
+    path = os.path.join(DATA_DIR, filename)
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def main():
+    print("=" * 65)
+    print("Aberdeen Group Archive — Demo Analysis")
+    print("Study: CA IT Resource Management Solutions (0855b8)")
+    print("=" * 65)
+
+    studies = load_csv("studies.csv")
+    entities = load_csv("entities.csv")
+    technologies = load_csv("technologies.csv")
+    observations = load_csv("observations.csv")
+    codes = load_csv("codes.csv")
+
+    s = studies[0]
+    print(f"\nStudy ID:    {s['study_id']}")
+    print(f"Title:       {s['title'][:70]}...")
+    print(f"Author:      {s['author']}")
+    print(f"Date:        {s['date']}")
+    print(f"Importance:  {s['importance']}")
+    print(f"Relevance:   {s['relevance']}")
+    print(f"Prescience:  {s['prescience']}")
+
+    print(f"\nEntities:    {len(entities)}")
+    print(f"Technologies:{len(technologies)}")
+    print(f"Observations:{len(observations)}")
+
+    print("\nObservations by type:")
+    obs_types = Counter(o["observation_type"] for o in observations)
+    for ot, cnt in sorted(obs_types.items()):
+        print(f"  {ot:35s}: {cnt}")
+
+    # Referential integrity
+    print("\n--- Referential Integrity Checks ---")
+    entity_ids = {e["entity_id"] for e in entities} | {""}
+    tech_ids = {t["tech_id"] for t in technologies} | {""}
+    code_ids = {c["code_id"] for c in codes}
+
+    errors = 0
+    for o in observations:
+        if o["entity_id"] not in entity_ids:
+            print(f"  [ERROR] {o['obs_id']}: entity_id '{o['entity_id']}' not found")
+            errors += 1
+        if o["tech_id"] not in tech_ids:
+            print(f"  [ERROR] {o['obs_id']}: tech_id '{o['tech_id']}' not found")
+            errors += 1
+        if o["observation_type"] not in code_ids:
+            print(f"  [ERROR] {o['obs_id']}: observation_type '{o['observation_type']}' not found")
+            errors += 1
+        if o["methodology_code"] not in code_ids:
+            print(f"  [ERROR] {o['obs_id']}: methodology_code '{o['methodology_code']}' not found")
+            errors += 1
+
+    if errors == 0:
+        print("  All referential integrity checks PASSED.")
+
+    print(f"\n--- Prescience Summary ---")
+    print(f"  Rating: {s['prescience']}")
+    print(f"  {s['prescience_rationale']}")
+
+    print("\n" + "=" * 65)
+    print(f"Validation complete. {errors} errors found.")
+
+
+if __name__ == "__main__":
+    main()

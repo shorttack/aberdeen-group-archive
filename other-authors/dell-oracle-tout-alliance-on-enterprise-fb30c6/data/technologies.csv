@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"oracle9i","Oracle9i","platform","Oracle","1999-2004","mature","superseded","RDBMS at center of the 2001 Compaq Tru64 recommendation and the 2004 Dell RAC win","dell-oracle-tout-alliance-on-enterprise-fb30c6"
+"red-hat","Red Hat (IBM acquisition)","vendor","Red Hat/IBM","1993-present","emerging","active-under-ibm","IBM acquired Red Hat 2019 for $34B (largest software acquisition ever at time); RHEL and OpenShift primary assets","dell-oracle-tout-alliance-on-enterprise-fb30c6"

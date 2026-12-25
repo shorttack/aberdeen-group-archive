@@ -1,1 +1,121 @@
-ewogICJuYW1lIjogIjE5OTctbm92ZWxsLWRpcmVjdG9yeS10by10aGUtbmV0d29yay1zdHItMDQ4YjA1IiwKICAidGl0bGUiOiAiRGlyZWN0b3J5IHRvIHRoZSBOZXR3b3JrIOKAlCBBYmVyZGVlbiBHcm91cCBTdHJhdGVnaWMgUHJvZmlsZSAoMTk5NykiLAogICJkZXNjcmlwdGlvbiI6ICJGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIGFyY2hpdmluZyB0aGUgQWJlcmRlZW4gR3JvdXAgMTk5NyBzdHJhdGVnaWMgcHJvZmlsZSBvZiBOb3ZlbGwncyBkaXJlY3Rvcnkgc2VydmljZXMgc3RyYXRlZ3kuIENvdmVycyBORFMgcG9zaXRpb25pbmcsIGNvbXBldGl0aXZlIGxhbmRzY2FwZSB2cyBNaWNyb3NvZnQgQWN0aXZlIERpcmVjdG9yeSwgTERBUCBzdGFuZGFyZHMsIGFuZCByZWxhdGVkIE5vdmVsbCBwcm9kdWN0cy4iLAogICJpZCI6ICIxOTk3LW5vdmVsbC1kaXJlY3RvcnktdG8tdGhlLW5ldHdvcmstc3RyLTA0OGIwNSIsCiAgImxpY2Vuc2VzIjogW3sibmFtZSI6ICJDQy1CWS00LjAiLCAidGl0bGUiOiAiQ3JlYXRpdmUgQ29tbW9ucyBBdHRyaWJ1dGlvbiA0LjAiLCAicGF0aCI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyJ9XSwKICAidmVyc2lvbiI6ICIxLjAuMCIsCiAgImNyZWF0ZWQiOiAiMjAyNi0wMy0xNSIsCiAgInNvdXJjZXMiOiBbCiAgICB7CiAgICAgICJ0aXRsZSI6ICJBYmVyZGVlbiBHcm91cCBTdHJhdGVnaWMgUHJvZmlsZTogTm92ZWxsIERpcmVjdG9yeSB0byB0aGUgTmV0d29yayIsCiAgICAgICJwYXRoIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MTIxMDIxMTk0NS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny9ub3ZlbGwxL2JvZHkuaHRtIgogICAgfQogIF0sCiAgImNvbnRyaWJ1dG9ycyI6IFt7InRpdGxlIjogIkFiZXJkZWVuIEdyb3VwIiwgInJvbGUiOiAiYXV0aG9yIn1dLAogICJrZXl3b3JkcyI6IFsiTm92ZWxsIiwgIk5EUyIsICJkaXJlY3Rvcnkgc2VydmljZXMiLCAiTERBUCIsICJOZXRXYXJlIiwgIkFjdGl2ZSBEaXJlY3RvcnkiLCAiMTk5NyJdLAogICJyZXNvdXJjZXMiOiBbCiAgICB7CiAgICAgICJuYW1lIjogInN0dWRpZXMiLAogICAgICAicGF0aCI6ICJkYXRhL3N0dWRpZXMuY3N2IiwKICAgICAgImRlc2NyaXB0aW9uIjogIlN0dWR5LWxldmVsIG1ldGFkYXRhIGluY2x1ZGluZyByYXRpbmdzIGZvciBpbXBvcnRhbmNlLCByZWxldmFuY2UsIGFuZCBwcmVzY2llbmNlLiIsCiAgICAgICJzY2hlbWEiOiB7CiAgICAgICAgImZpZWxkcyI6IFsKICAgICAgICAgIHsibmFtZSI6ICJzdHVkeV9pZCIsICJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICJVbmlxdWUgc3R1ZHkgaWRlbnRpZmllciJ9LAogICAgICAgICAgeyJuYW1lIjogInRpdGxlIiwgInR5cGUiOiAic3RyaW5nIiwgImRlc2NyaXB0aW9uIjogIlN0dWR5IHRpdGxlIn0sCiAgICAgICAgICB7Im5hbWUiOiAiYXV0aG9yIiwgInR5cGUiOiAic3RyaW5nIiwgImRlc2NyaXB0aW9uIjogIkF1dGhvciBvciBhdXRob3Jpbmcgb3JnYW5pemF0aW9uIn0sCiAgICAgICAgICB7Im5hbWUiOiAiZGF0ZSIsICJ0eXBlIjogImRhdGUiLCAiZGVzY3JpcHRpb24iOiAiUHVibGljYXRpb24gZGF0ZSAoWVlZWS1NTS1ERCkifSwKICAgICAgICAgIHsibmFtZSI6ICJ0eXBlIiwgInR5cGUiOiAic3RyaW5nIiwgImRlc2NyaXB0aW9uIjogIkRvY3VtZW50IHR5cGUgKGUuZy4gU3RyYXRlZ2ljIFByb2ZpbGUsIFdoaXRlIFBhcGVyKSJ9LAogICAgICAgICAgeyJuYW1lIjogInN1YmplY3RfZG9tYWluIiwgInR5cGUiOiAic3RyaW5nIiwgImRlc2NyaXB0aW9uIjogIlByaW1hcnkgc3ViamVjdCBkb21haW4ifSwKICAgICAgICAgIHsibmFtZSI6ICJtZXRob2RvbG9neSIsICJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICJSZXNlYXJjaCBtZXRob2RvbG9neSB1c2VkIn0sCiAgICAgICAgICB7Im5hbWUiOiAic291cmNlX2ZpbGUiLCAidHlwZSI6ICJzdHJpbmciLCAiZGVzY3JpcHRpb24iOiAiT3JpZ2luYWwgc291cmNlIGZpbGVuYW1lIn0sCiAgICAgICAgICB7Im5hbWUiOiAiYWJzdHJhY3QiLCAidHlwZSI6ICJzdHJpbmciLCAiZGVzY3JpcHRpb24iOiAiU3R1ZHkgYWJzdHJhY3QifSwKICAgICAgICAgIHsibmFtZSI6ICJsaWNlbnNlIiwgInR5cGUiOiAic3RyaW5nIiwgImRlc2NyaXB0aW9uIjogIkxpY2Vuc2UgaWRlbnRpZmllciJ9LAogICAgICAgICAgeyJuYW1lIjogImltcG9ydGFuY2UiLCAidHlwZSI6ICJpbnRlZ2VyIiwgImRlc2NyaXB0aW9uIjogIkhpc3RvcmljYWwgaW1wb3J0YW5jZSBzY29yZSAxLTUifSwKICAgICAgICAgIHsibmFtZSI6ICJpbXBvcnRhbmNlX3JhdGlvbmFsZSIsICJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICJSYXRpb25hbGUgZm9yIGltcG9ydGFuY2Ugc2NvcmUifSwKICAgICAgICAgIHsibmFtZSI6ICJyZWxldmFuY2UiLCAidHlwZSI6ICJpbnRlZ2VyIiwgImRlc2NyaXB0aW9uIjogIkNvbnRlbXBvcmFyeSByZWxldmFuY2Ugc2NvcmUgMS01In0sCiAgICAgICAgICB7Im5hbWUiOiAicmVsZXZhbmNlX3JhdGlvbmFsZSIsICJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICJSYXRpb25hbGUgZm9yIHJlbGV2YW5jZSBzY29yZSJ9LAogICAgICAgICAgeyJuYW1lIjogInByZXNjaWVuY2UiLCAidHlwZSI6ICJpbnRlZ2VyIiwgImRlc2NyaXB0aW9uIjogIlByZXNjaWVuY2UvZm9yZXNpZ2h0IHNjb3JlIDEtNSJ9LAogICAgICAgICAgeyJuYW1lIjogInByZXNjaWVuY2VfcmF0aW9uYWxlIiwgInR5cGUiOiAic3RyaW5nIiwgImRlc2NyaXB0aW9uIjogIlJhdGlvbmFsZSBmb3IgcHJlc2NpZW5jZSBzY29yZSJ9CiAgICAgICAgXQogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJlbnRpdGllcyIsCiAgICAgICJwYXRoIjogImRhdGEvZW50aXRpZXMuY3N2IiwKICAgICAgImRlc2NyaXB0aW9uIjogIk9yZ2FuaXphdGlvbnMgYW5kIGNvbXBhbmllcyBtZW50aW9uZWQgb3IgYXNzZXNzZWQgaW4gdGhlIHN0dWR5LiIsCiAgICAgICJzY2hlbWEiOiB7CiAgICAgICAgImZpZWxkcyI6IFsKICAgICAgICAgIHsibmFtZSI6ICJlbnRpdHlfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJlbnRpdHlfbmFtZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImVudGl0eV90eXBlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic2VjdG9yIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic3RhdHVzIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic3VjY2Vzc29yIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAieWVhcnNfYWN0aXZlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic3R1ZHlfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJub3RlcyIsICJ0eXBlIjogInN0cmluZyJ9CiAgICAgICAgXQogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJ0ZWNobm9sb2dpZXMiLAogICAgICAicGF0aCI6ICJkYXRhL3RlY2hub2xvZ2llcy5jc3YiLAogICAgICAiZGVzY3JpcHRpb24iOiAiVGVjaG5vbG9naWVzIGFuZCBwcm9kdWN0cyBhc3Nlc3NlZCBpbiB0aGUgc3R1ZHkuIiwKICAgICAgInNjaGVtYSI6IHsKICAgICAgICAiZmllbGRzIjogWwogICAgICAgICAgeyJuYW1lIjogInRlY2hfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ0ZWNoX25hbWUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJjYXRlZ29yeSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInZlbmRvciIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImVyYSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImxpZmVjeWNsZV9hdF9zdHVkeSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImxpZmVjeWNsZV9jdXJyZW50IiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic3R1ZHlfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJub3RlcyIsICJ0eXBlIjogInN0cmluZyJ9CiAgICAgICAgXQogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJvYnNlcnZhdGlvbnMiLAogICAgICAicGF0aCI6ICJkYXRhL29ic2VydmF0aW9ucy5jc3YiLAogICAgICAiZGVzY3JpcHRpb24iOiAiSW5kaXZpZHVhbCBvYnNlcnZhdGlvbnMsIHByZWRpY3Rpb25zLCBhbmQgdmVyaWZpZWQgb3V0Y29tZXMuIiwKICAgICAgInNjaGVtYSI6IHsKICAgICAgICAiZmllbGRzIjogWwogICAgICAgICAgeyJuYW1lIjogIm9ic19pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN0dWR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiZW50aXR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAidGVjaF9pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm9ic2VydmF0aW9uX3R5cGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ5ZWFyX29ic2VydmVkIiwgInR5cGUiOiAiaW50ZWdlciJ9LAogICAgICAgICAgeyJuYW1lIjogIm1ldHJpY19uYW1lIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibWV0cmljX3ZhbHVlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiY29uZmlkZW5jZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm1ldGhvZG9sb2d5X2NvZGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzb3VyY2VfcGFnZSIsICJ0eXBlIjogImludGVnZXIifSwKICAgICAgICAgIHsibmFtZSI6ICJub3RlcyIsICJ0eXBlIjogInN0cmluZyJ9CiAgICAgICAgXQogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJjb2RlcyIsCiAgICAgICJwYXRoIjogImRhdGEvY29kZXMuY3N2IiwKICAgICAgImRlc2NyaXB0aW9uIjogIlJlZmVyZW5jZSBjb2RlcyBmb3IgbWV0aG9kb2xvZ3kgYW5kIG9ic2VydmF0aW9uIHR5cGVzLiIKICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogInNjaGVtYV9vcmciLAogICAgICAicGF0aCI6ICJzY2hlbWEvc2NoZW1hX29yZy5qc29uIiwKICAgICAgImRlc2NyaXB0aW9uIjogIlNjaGVtYS5vcmcgRGF0YXNldCBtZXRhZGF0YSBmb3IgdGhpcyBwYWNrYWdlLiIKICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogIm9yaWdpbmFsX3RleHQiLAogICAgICAicGF0aCI6ICJzb3VyY2Uvb3JpZ2luYWxfdGV4dC5tZCIsCiAgICAgICJkZXNjcmlwdGlvbiI6ICJGdWxsIG9yaWdpbmFsIGRvY3VtZW50IHRleHQgd2l0aCBhcHBlbmRlZCBhcmNoaXZhbCBtZXRhZGF0YS4iCiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJkZW1vX2FuYWx5c2lzIiwKICAgICAgInBhdGgiOiAic2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5IiwKICAgICAgImRlc2NyaXB0aW9uIjogIlB5dGhvbiBkZW1vbnN0cmF0aW9uIGFuYWx5c2lzIHNjcmlwdC4iCiAgICB9CiAgXQp9Cg==
+{
+  "name": "1997-novell-directory-to-the-network-str-048b05",
+  "title": "Directory to the Network — Aberdeen Group Strategic Profile (1997)",
+  "description": "Frictionless Data Package archiving the Aberdeen Group 1997 strategic profile of Novell's directory services strategy. Covers NDS positioning, competitive landscape vs Microsoft Active Directory, LDAP standards, and related Novell products.",
+  "id": "1997-novell-directory-to-the-network-str-048b05",
+  "licenses": [{"name": "CC-BY-4.0", "title": "Creative Commons Attribution 4.0", "path": "https://creativecommons.org/licenses/by/4.0/"}],
+  "version": "1.0.0",
+  "created": "2026-03-15",
+  "sources": [
+    {
+      "title": "Aberdeen Group Strategic Profile: Novell Directory to the Network",
+      "path": "https://web.archive.org/web/19971210211945/http://www.aberdeen.com:80/secure/profiles/1997/novell1/body.htm"
+    }
+  ],
+  "contributors": [{"title": "Aberdeen Group", "role": "author"}],
+  "keywords": ["Novell", "NDS", "directory services", "LDAP", "NetWare", "Active Directory", "1997"],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv",
+      "description": "Study-level metadata including ratings for importance, relevance, and prescience.",
+      "schema": {
+        "fields": [
+          {"name": "study_id", "type": "string", "description": "Unique study identifier"},
+          {"name": "title", "type": "string", "description": "Study title"},
+          {"name": "author", "type": "string", "description": "Author or authoring organization"},
+          {"name": "date", "type": "date", "description": "Publication date (YYYY-MM-DD)"},
+          {"name": "type", "type": "string", "description": "Document type (e.g. Strategic Profile, White Paper)"},
+          {"name": "subject_domain", "type": "string", "description": "Primary subject domain"},
+          {"name": "methodology", "type": "string", "description": "Research methodology used"},
+          {"name": "source_file", "type": "string", "description": "Original source filename"},
+          {"name": "abstract", "type": "string", "description": "Study abstract"},
+          {"name": "license", "type": "string", "description": "License identifier"},
+          {"name": "importance", "type": "integer", "description": "Historical importance score 1-5"},
+          {"name": "importance_rationale", "type": "string", "description": "Rationale for importance score"},
+          {"name": "relevance", "type": "integer", "description": "Contemporary relevance score 1-5"},
+          {"name": "relevance_rationale", "type": "string", "description": "Rationale for relevance score"},
+          {"name": "prescience", "type": "integer", "description": "Prescience/foresight score 1-5"},
+          {"name": "prescience_rationale", "type": "string", "description": "Rationale for prescience score"}
+        ]
+      }
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv",
+      "description": "Organizations and companies mentioned or assessed in the study.",
+      "schema": {
+        "fields": [
+          {"name": "entity_id", "type": "string"},
+          {"name": "entity_name", "type": "string"},
+          {"name": "entity_type", "type": "string"},
+          {"name": "sector", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "successor", "type": "string"},
+          {"name": "years_active", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv",
+      "description": "Technologies and products assessed in the study.",
+      "schema": {
+        "fields": [
+          {"name": "tech_id", "type": "string"},
+          {"name": "tech_name", "type": "string"},
+          {"name": "category", "type": "string"},
+          {"name": "vendor", "type": "string"},
+          {"name": "era", "type": "string"},
+          {"name": "lifecycle_at_study", "type": "string"},
+          {"name": "lifecycle_current", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv",
+      "description": "Individual observations, predictions, and verified outcomes.",
+      "schema": {
+        "fields": [
+          {"name": "obs_id", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "entity_id", "type": "string"},
+          {"name": "tech_id", "type": "string"},
+          {"name": "observation_type", "type": "string"},
+          {"name": "year_observed", "type": "integer"},
+          {"name": "metric_name", "type": "string"},
+          {"name": "metric_value", "type": "string"},
+          {"name": "confidence", "type": "string"},
+          {"name": "methodology_code", "type": "string"},
+          {"name": "source_page", "type": "integer"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "codes",
+      "path": "data/codes.csv",
+      "description": "Reference codes for methodology and observation types."
+    },
+    {
+      "name": "schema_org",
+      "path": "schema/schema_org.json",
+      "description": "Schema.org Dataset metadata for this package."
+    },
+    {
+      "name": "original_text",
+      "path": "source/original_text.md",
+      "description": "Full original document text with appended archival metadata."
+    },
+    {
+      "name": "demo_analysis",
+      "path": "scripts/demo_analysis.py",
+      "description": "Python demonstration analysis script."
+    }
+  ]
+}

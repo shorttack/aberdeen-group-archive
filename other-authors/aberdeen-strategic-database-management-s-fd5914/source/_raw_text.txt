@@ -1,0 +1,355 @@
+     Aberdeen
+ Strategic Database
+Management Systems
+      Practice
+          Philip M. Sutherland
+   Senior Analyst, Data Management
+         Aberdeen Group, Inc.
+           One Boston Place
+         Boston, Mass. 02108
+             (617) 723-7890
+                 Agenda
+
+
+Why Users Care About Databases
+Major Types of DBMSs
+Database Architectures
+DBMS Business Benefits
+Key New DBMS Technologies
+DBMS Market Trends
+User Success Factors
+Key RDBMS and ORDBMS Suppliers
+Aberdeen Conclusions
+
+
+
+
+                                 AberdeenGroup   2
+  Why Users Care About
+        DBMSs
+
+The “Information Enterprise”
+     Critical enterprise operations increasingly depend on
+        DBMSs
+     Data-driven applications are a primary source of
+        competitive advantage
+
+Information “Hubs”
+     Store Data - DBMSs are Safe Havens
+     Manage and Process Data
+     Share/Distribute Data
+
+Scaling packaged applications
+     DBMSs provide scalable infrastructure
+
+The Internet changes enterprise data needs
+     New types of data, exploding usage
+
+
+
+
+                                       AberdeenGroup   3
+ Major Types of DBMSs
+
+
+Mainframe File Management
+
+Hierarchical DBMS
+
+Network DBMS
+
+Inverted List DBMS
+
+Relational DBMS (RDBMS)
+
+Object DBMS (ODBMS)
+
+Object-Relational DBMS (ORDBMS)
+
+Desktop DBMS
+
+
+
+
+                                  AberdeenGroup   4
+ Today’s Strategic DBMS
+          Uses
+
+DBMSs are cornerstones for new mission-critical and
+  business-critical applications:
+    Enterprise Resource Planning (ERP)
+    Decision Support (“business intelligence”)
+    On-Line Transaction Processing (OLTP)
+    Electronic Commerce
+    Web-based publishing and content management
+    Customer Interaction Software (CIS)
+
+
+
+
+                                     AberdeenGroup    5
+Database Architectures For
+  Effective Development
+
+
+
+
+                Source: Aberdeen Group
+
+
+
+
+                AberdeenGroup       6
+ DBMS Business Benefits
+
+
+DBMSs ultimately help enterprises:
+    Operate more efficiently and quickly
+    Make better and faster decisions
+    Achieve competitive advantage through shared and
+       synchronized information
+    Support different and flexible organizational structures
+
+
+
+
+                                       AberdeenGroup   7
+          Key New DBMS
+           Technologies
+
+Scalable High-end Databases
+     More data, more users, more transactions
+     Support ERP, OLTP, decision support
+     New parallel processing technologies
+     Complementing emerging hardware clustering
+          Scalability means DBMSs can grow flexibly
+
+Internet Technologies
+     Web clients increase transaction volume
+     Java - major emerging database programming language
+     Multimedia for Web sites
+
+
+
+
+                                     AberdeenGroup    8
+     Key New DBMS
+   Technologies (cont’d)
+
+Windows NT
+   Dominates departments, branch offices, small-to-mid-
+      sized (SMB) markets
+   Becoming more scalable, driving commoditization
+
+
+
+Distributed DBMS Technologies
+     Centralized management of multiple, displaced DBMSs
+     Replication for business intelligence and mobile user
+        applications
+
+
+
+
+                                     AberdeenGroup   9
+     Key New DBMS
+   Technologies (cont’d)
+
+Object and Object-Relational DBMSs
+    Market wants object capabilities
+          sometimes wants more than it needs
+    Object technologies used primarily within object-
+        relational databases - now dominate DBMS market
+    Vital for certain key tasks:
+          Complex data (telecommunications, finance)
+          Multimedia
+
+
+
+
+                                    AberdeenGroup   10
+Revenue Share by DBMS
+        “Type”
+
+
+
+
+            1998 (est.)
+
+            MAINFRAME
+     DESKTOP (non-OR)
+         10%    4%
+    ODBMS
+     3%
+
+
+
+   RDBMS                  ORDBMS
+    24%                    59%
+
+
+
+
+                              AberdeenGroup   11
+     DBMS Market Trends
+
+
+DBMSs: Dead or “Just Resting”?
+Unix-based DBMS market has stalled - for now
+Per-seat revenues in most market segments are falling
+BUT
+There’s more data, more widely distributed than ever
+Multi-tier Web applications need databases
+ERP applications need databases
+New mobile and low-end PC applications need sophisticated
+   databases
+SO
+Moderate overall DBMS growth, with a few hot spots.
+
+
+
+
+                                      AberdeenGroup     12
+            DBMS Market
+            Segmentation
+
+
+                 HOT SEGMENTS
+Enterprise Decision Support (business intelligence)
+Mobile/occasionally-connected user (such as sales force
+   automation)
+Web/content management
+
+
+
+
+                                      AberdeenGroup   13
+Other Big DBMS Trends
+
+
+
+Packaged applications drive DBMS sales
+    Buy the solution, not the DBMS architecture
+    This may ultimately increase DBMS licenses sold
+    BUT… it is decreasing per-seat revenues and profits
+
+Commoditization
+   Driven by Windows NT/Microsoft business models and by
+      packaged enterprise apps
+   Exploding unit volumes in some segments, shrinking per-
+      unit revenues and profits
+
+Consulting & Services are booming
+    Shortage of database-knowledgeable programmers
+    Shrinking/flat IS budgets
+    Technology is complex!
+
+
+
+
+                                      AberdeenGroup   14
+Other Big DBMS Trends
+        (cont’d)
+
+Microsoft’s reach will broaden
+    Windows NT becomes more scalable
+    SQL Server 7 - 1998?
+    Beginning to penetrate the enterprise...
+
+
+
+
+                                      AberdeenGroup   15
+     User Success Factors
+
+
+
+Task-specific (solutions) perspective
+    How well does the DBMS support your application?
+    Packaged-application-specific benchmarks
+
+Get a good VAR
+     VARs and system integrators will play a bigger role in
+        your DBMS choice
+
+Aberdeen criteria:
+    Scalability
+    Flexibility
+    Programmer Productivity
+    New-Technology Support
+         Distributed databases
+         Object technology
+
+
+
+                                       AberdeenGroup   16
+     Key RDBMS AND
+     ORDBMS Suppliers
+
+Oracle (Oracle8)
+    Gorilla in Unix-based servers
+    Good technology available everywhere
+    Targetting DBMSs within enterprise Internet
+        architectures
+
+IBM (DB2 Universal Server V. 5.0)
+    Gorilla on the mainframe
+    Pushing hard in business intelligence, e-commerce
+
+Microsoft (SQL Server 6.5)
+    Emerging gorilla on PC servers, owns
+       department/workgroup
+    Pushing further into enterprise with Windows NT
+    Volume product strategy
+
+
+
+
+                                     AberdeenGroup   17
+      Key RDBMS AND
+      ORDBMS Suppliers
+           (cont’d)
+Informix (Dynamic Server 7.3)
+     Continues to be technology leader
+     On the rebound and making progress
+
+Sybase (Adaptive Server family)
+    Good DBMS but tied to slumping Unix segment
+    Market leader in mobile user market
+
+Computer Associates (Ingres/Jasmine)
+   Good DBMS selling mainly in Unix segment
+   New Harmony strategy emphasizes enterprise
+      information management
+
+Progress (Progress Enterprise Server)
+    Smaller vendor succeeding through embedded (indirect)
+       channels
+    Focuses on SMB market
+
+
+                                    AberdeenGroup   18
+  Aberdeen Conclusions
+
+
+
+DBMS Market is Subdividing - “mini-markets”
+LOB is Hot; Enterprise is Not
+Embedded DBMSs rule
+Gorillas in major segments...
+     Mainframe - IBM
+     Unix server - Oracle
+     PC server - Microsoft (Oracle a major presence)
+          BUT volatility creates new opportunities
+A wonderful time to be a VAR or ISV
+Two tracks of object DBMS technology
+     Object-relational model
+     Separate Object and Relational DBMSs
+Internet Technologies Transform the DBMS
+Costs Go Down, Expenditures Go Up
+
+
+
+
+                                      AberdeenGroup    19
+

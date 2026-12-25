@@ -79,7 +79,7 @@ Decision rule:
 
 ## Canonical paths & constants
 
-- Device: Mac mini (2) M4 Pro — `2B7787DE-86A2-5702-AD55-2FFA28AB9D56` (run `pc device use ...` first; `api_credentials=["pc"]` on every pc call).
+- Device: Mac mini, M5 Pro, 64 GB — `2B7787DE-86A2-5702-AD55-2FFA28AB9D56` (run `pc device use ...` first; `api_credentials=["pc"]` on every pc call).
 - DuckDB: `/Users/scott/Repos/kastner-aberdeen-wiki/db/kastner.duckdb` (27 views)
 - duckdb CLI: `/opt/homebrew/bin/duckdb` (open with `-readonly`)
 - venv python w/ duckdb 1.5.4: `/Users/scott/Repos/mac_mcp_bridge/.venv/bin/python`
@@ -196,7 +196,7 @@ from a real Mac terminal. For the immediate query, use path 2 (CLI) meanwhile.
 
 ## kw ask flag quick-ref
 
-`--k N` (sources, default 6) · `--model NAME` (default qwen3.5:27b-mlx) ·
+`--k N` (sources, default 6) · `--model NAME` (default qwen3.6:27b-mlx) ·
 `--cloud` (Claude via pplx) · `--type study|entity|technology|theme|chapter|note` ·
 `--no-notes` (archive only) · `--only-notes` (Pete's interpretive layer) ·
 `--no-llm` (retrieval hits only) · `--no-stream` · `--temperature F` · `--max-tokens N`.

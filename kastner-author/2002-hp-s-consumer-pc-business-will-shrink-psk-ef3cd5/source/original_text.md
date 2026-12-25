@@ -1,1 +1,112 @@
-IyBIUCdzIENvbnN1bWVyIFBDIEJ1c2luZXNzIFdpbGwgU2hyaW5rCgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTIxNTE5MjkwMi9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wNC8wNDAyMDAwMi5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiBNYXJjaCAyOSwgMjAwMgo+IEF1dGhvcjogUGV0ZXIgUy4gS2FzdG5lcgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKkluU2lnaHQ6KioKKipIZXdsZXR0LVBhY2thcmQqKgoKKipIUCdzIENvbnN1bWVyIFBDIEJ1c2luZXNzIFdpbGwgU2hyaW5rKioKCipNYXJjaCAyOSwgMjAwMioKCk9uZSBvZiB0aGUgc3RhdGVkIHJlYXNvbnMgZm9yIG1lcmdpbmcgQ29tcGFxIHdpdGggSFAgaXMgdGhhdCB0aGUgY29tYmluZWQgY29tcGFueSdzIFBDIGJ1c2luZXNzIHdpbGwgaGF2ZSBiZXR0ZXIgbWFyZ2lucyBiZWNhdXNlIGNvc3RzIGNhbiBkZWNyZWFzZSB3aXRoIHRoZSBidXlpbmcgcG93ZXIgb2YgZ3JlYXRlciB2b2x1bWUuCgpDb250cmFyeSB0byBtYW55IGFzc3VtcHRpb25zLCBBYmVyZGVlbiByZXNlYXJjaCBzdWdnZXN0cyB0aGF0IHVuaXQgdm9sdW1lcyBvZiB0aGUgbWVyZ2VkIGNvbXBhbnkgd2lsbCBhY3R1YWxseSBiZSBsZXNzIHRoYW4gdGhlIHN1bSBvZiB0aGUgY3VycmVudCBDb21wYXEgYW5kIEhQIGxldmVscy4KClRoaXMgQWJlcmRlZW4gSW5TaWdodCBleGFtaW5lcyBob3cgcG9zdC1tZXJnZXIgSFAgaXMgbGlrZWx5IHRvIGZhcmUgaW4gdGhlIGJ1c2luZXNzIGFuZCByZXRhaWwvY29uc3VtZXIgUEMgbWFya2V0LgoKKlBldGVyIEthc3RuZXIqCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKSGV3bGV0dCBQYWNrYXJkLCBDb21wYXEsIERlbGwsIHBlcnNvbmFsIGNvbXB1dGVycywgUENzLCBJbnRlbCwgcmV0YWlsLCBtYXJrZXQgdHJlbmRzLCBQZXJzb25hbCBJbmZvcm1hdGlvbiBUZWNobm9sb2d5CgotLS0KCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAyIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMi1ocC1zLWNvbnN1bWVyLXBjLWJ1c2luZXNzLXdpbGwtc2hyaW5rLXBzay1lZjNjZDUgfAp8IHRpdGxlIHwgSFAncyBDb25zdW1lciBQQyBCdXNpbmVzcyBXaWxsIFNocmluayB8CnwgYXV0aG9yIHwgUGV0ZXIgUy4gS2FzdG5lciB8CnwgZGF0ZSB8IDIwMDItMDMtMjkgfAp8IHR5cGUgfCBpbnNpZ2h0IHwKfCBzdWJqZWN0X2RvbWFpbiB8IFBDLW1hcmtldCB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nIHwKfCBzb3VyY2VfZmlsZSB8IDIwMDIgSFBfcyBDb25zdW1lciBQQyBCdXNpbmVzcyBXaWxsIFNocmluayBQU0sucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKRm9sbG93aW5nIHRoZSBIUC1Db21wYXEgbWVyZ2VyIHJhdGlvbmFsZSB0aGF0IGNvbWJpbmVkIHZvbHVtZSB3b3VsZCB5aWVsZCBiZXR0ZXIgUEMgbWFyZ2lucywgQWJlcmRlZW4gcmVzZWFyY2ggY2hhbGxlbmdlcyB0aGlzIGFzc3VtcHRpb24gZGlyZWN0bHk6IHBvc3QtbWVyZ2VyIEhQJ3MgUEMgdW5pdCB2b2x1bWVzIHdpbGwgYWN0dWFsbHkgYmUgbGVzcyB0aGFuIHRoZSBzdW0gb2Ygc2VwYXJhdGUgQ29tcGFxIGFuZCBIUCBsZXZlbHMuIFRoaXMgSW5TaWdodCBleGFtaW5lcyBob3cgSFAgaXMgbGlrZWx5IHRvIGZhcmUgaW4gYnVzaW5lc3MgYW5kIHJldGFpbC9jb25zdW1lciBQQyBtYXJrZXRzIGZvbGxvd2luZyB0aGUgbWVyZ2VyLCBwcmVkaWN0aW5nIGNvbnN1bWVyIFBDIGJ1c2luZXNzIGNvbnRyYWN0aW9uIHJhdGhlciB0aGFuIHRoZSBleHBhbnNpb24gcHJvbWlzZWQgYnkgSFAgbWFuYWdlbWVudC4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBXcml0dGVuIHByZWNpc2VseSBhdCB0aGUgdGltZSBvZiB0aGUgSFAtQ29tcGFxIG1lcmdlciBjbG9zaW5nLCB0aGlzIGNvbnRyYXJpYW4gQWJlcmRlZW4gdmlldyBkaXJlY3RseSBjaGFsbGVuZ2VkIEhQJ3Mgc3RhdGVkIG1lcmdlciByYXRpb25hbGUuIEl0IHdhcyBhIG5vdGFibGUgcGllY2Ugb2YgaW5kZXBlbmRlbnQgYW5hbHlzaXMgb24gdGhlIG1vc3QgY29udHJvdmVyc2lhbCB0ZWNoIG1lcmdlciBvZiAyMDAyLiB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8IFRoZSBzcGVjaWZpYyBIUC1Db21wYXEgbWVyZ2VyIGlzIGhpc3RvcmljYWwsIGJ1dCB0aGUgYW5hbHl0aWNhbCBmcmFtZXdvcmsg4oCUIHF1ZXN0aW9uaW5nIG1lcmdlciB2b2x1bWUgc3luZXJneSBhc3N1bXB0aW9ucyBpbiBjb21tb2RpdHkgaGFyZHdhcmUgbWFya2V0cyDigJQgcmVtYWlucyBhcHBsaWNhYmxlIHRvIGN1cnJlbnQgTSZBIGFuYWx5c2lzLiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBBYmVyZGVlbiBjb3JyZWN0bHkgaWRlbnRpZmllZCBzaG9ydC10ZXJtIGNvbnN1bWVyIFBDIHZvbHVtZSBjaGFsbGVuZ2VzOiBEZWxsIG92ZXJ0b29rIEhQK0NvbXBhcSBhcyBQQyBtYXJrZXQgbGVhZGVyIGluIFExIDIwMDMuIEhvd2V2ZXIsIEhQIHJlY292ZXJlZCBtYXJrZXQgbGVhZGVyc2hpcCBieSAyMDA0IHVuZGVyIEh1cmQsIG1ha2luZyB0aGUgcHJlZGljdGlvbiBhY2N1cmF0ZSBpbiB0aGUgbmVhciB0ZXJtIGJ1dCBub3QgdGhlIGxvbmcgdGVybS4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiBQb3N0LW1lcmdlciBIUCBjb25zdW1lciBQQyB2b2x1bWUgcHJlZGljdGlvbgotICoqQ2xhaW1lZDoqKiBQb3N0LW1lcmdlciBIUCB1bml0IHZvbHVtZXMgd2lsbCBiZSBsZXNzIHRoYW4gc3VtIG9mIGN1cnJlbnQgQ29tcGFxIGFuZCBIUCBsZXZlbHMKLSAqKlllYXI6KiogMjAwMgotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgMToqKiBIUCBwb3N0LW1lcmdlciBRMyAyMDAyIGZpbmFuY2lhbCByZXN1bHRzCi0gKipSZXN1bHQ6KiogSFAgcmVwb3J0ZWQgJDIuMDMgYmlsbGlvbiBuZXQgbG9zcyBpbiBmaXJzdCBjb21iaW5lZCByZXN1bHRzIGZvbGxvd2luZyBDb21wYXEgYWNxdWlzaXRpb24gKFEzIEZZMjAwMikKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIEluaXRpYWwgbWVyZ2VyIGludGVncmF0aW9uIGNvc3RzIGRyb3ZlIGxhcmdlIGxvc3NlczsgcHJvIGZvcm1hIEVQUyB3YXMgb25seSAxNCBjZW50cwoKKipBY3R1YWwgT3V0Y29tZSAyOioqIERlbGwgb3ZlcnRvb2sgSFArQ29tcGFxIGFzIFBDIG1hcmtldCBsZWFkZXIKLSAqKlJlc3VsdDoqKiBEZWxsIHVuc2VhdGVkIEhQIGFzIFBDIG1hcmtldCBsZWFkZXIgaW4gUTEgMjAwMywgc2hvcnRseSBhZnRlciBtZXJnZXIgY2xvc2VkCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBBYmVyZGVlbidzIHByZWRpY3Rpb24gcHJvdmVkIGRpcmVjdGlvbmFsbHkgY29ycmVjdCBpbiB0aGUgbmVhciB0ZXJtCgoqKkFjdHVhbCBPdXRjb21lIDM6KiogSFAgUEMgbWFya2V0IHNoYXJlIHJlY292ZXJ5Ci0gKipSZXN1bHQ6KiogSFAgYW5udWFsIFBDIG1hcmtldCBzaGFyZSByZWNvdmVyZWQgdG8gMTYuNCUgaW4gMjAwMywgYmFjayBvbiB0b3AgZ2xvYmFsbHkKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFJlY292ZXJ5IHdhcyBmYXN0ZXIgdGhhbiBBYmVyZGVlbidzIHByZWRpY3Rpb24gaW1wbGllZDsgQ2FybHkgRmlvcmluYSBhbmQgbGF0ZXIgTWFyayBIdXJkIGRyb3ZlIHR1cm5hcm91bmQKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICg2KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBIZXdsZXR0LVBhY2thcmQgQ29tcGFueSB8IGNvbXBhbnkgfCBhY3RpdmUgfCBIUCBJbmMuIC8gSFBFIChzcGxpdCAyMDE1KSB8CnwgQ29tcGFxIENvbXB1dGVyIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSFAgKDIwMDIpIHwKfCBEZWxsIFRlY2hub2xvZ2llcyB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEludGVsIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIYXJ0ZS1IYW5rcyDihpIgU3BpcmUgUmVzZWFyY2ggfAp8IEhQIEluYy4gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoMykKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tfAp8IENvbnN1bWVyIFBlcnNvbmFsIENvbXB1dGVyIHwgcGxhdGZvcm0gfCBtdWx0aXBsZSB8IG1hdHVyZSB8IG1hdHVyZSB8CnwgQnVzaW5lc3MgUGVyc29uYWwgQ29tcHV0ZXIgfCBwbGF0Zm9ybSB8IG11bHRpcGxlIHwgbWF0dXJlIHwgbWF0dXJlIHwKfCBJbnRlbCB4ODYgUHJvY2Vzc29yIHwgcGxhdGZvcm0gfCBJbnRlbCB8IG1hdHVyZSB8IGFjdGl2ZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDEzCi0gQnkgdHlwZTogYWN0dWFsLW91dGNvbWUgKDQpLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMyksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgzKSwgbWFya2V0LWRhdGEgKDEpLCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDEpLCBleHBlcnQtb3BpbmlvbiAoMCksIGZyYW1ld29yay1mYWN0b3IgKDApLCBiZW5jaG1hcmstcmVzdWx0ICgwKQo=
+# HP's Consumer PC Business Will Shrink
+
+> Archived from: https://web.archive.org/web/20021215192902/http://www.aberdeen.com:80/ab_abstracts/2002/04/04020002.htm
+> Original publication date: March 29, 2002
+> Author: Peter S. Kastner
+
+---
+
+## Original Document Text
+
+**InSight:**
+**Hewlett-Packard**
+
+**HP's Consumer PC Business Will Shrink**
+
+*March 29, 2002*
+
+One of the stated reasons for merging Compaq with HP is that the combined company's PC business will have better margins because costs can decrease with the buying power of greater volume.
+
+Contrary to many assumptions, Aberdeen research suggests that unit volumes of the merged company will actually be less than the sum of the current Compaq and HP levels.
+
+This Aberdeen InSight examines how post-merger HP is likely to fare in the business and retail/consumer PC market.
+
+*Peter Kastner*
+
+*Click here to read this report*
+
+Hewlett Packard, Compaq, Dell, personal computers, PCs, Intel, retail, market trends, Personal Information Technology
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-hp-s-consumer-pc-business-will-shrink-psk-ef3cd5 |
+| title | HP's Consumer PC Business Will Shrink |
+| author | Peter S. Kastner |
+| date | 2002-03-29 |
+| type | insight |
+| subject_domain | PC-market |
+| methodology | industry-analysis, competitive-profiling |
+| source_file | 2002 HP_s Consumer PC Business Will Shrink PSK.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Following the HP-Compaq merger rationale that combined volume would yield better PC margins, Aberdeen research challenges this assumption directly: post-merger HP's PC unit volumes will actually be less than the sum of separate Compaq and HP levels. This InSight examines how HP is likely to fare in business and retail/consumer PC markets following the merger, predicting consumer PC business contraction rather than the expansion promised by HP management.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Written precisely at the time of the HP-Compaq merger closing, this contrarian Aberdeen view directly challenged HP's stated merger rationale. It was a notable piece of independent analysis on the most controversial tech merger of 2002. |
+| **Relevance** | medium | The specific HP-Compaq merger is historical, but the analytical framework — questioning merger volume synergy assumptions in commodity hardware markets — remains applicable to current M&A analysis. |
+| **Prescience** | medium | Aberdeen correctly identified short-term consumer PC volume challenges: Dell overtook HP+Compaq as PC market leader in Q1 2003. However, HP recovered market leadership by 2004 under Hurd, making the prediction accurate in the near term but not the long term. |
+
+### Prescience Detail
+
+**Prediction 1:** Post-merger HP consumer PC volume prediction
+- **Claimed:** Post-merger HP unit volumes will be less than sum of current Compaq and HP levels
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** HP post-merger Q3 2002 financial results
+- **Result:** HP reported $2.03 billion net loss in first combined results following Compaq acquisition (Q3 FY2002)
+- **Confidence:** verified
+- **Notes:** Initial merger integration costs drove large losses; pro forma EPS was only 14 cents
+
+**Actual Outcome 2:** Dell overtook HP+Compaq as PC market leader
+- **Result:** Dell unseated HP as PC market leader in Q1 2003, shortly after merger closed
+- **Confidence:** verified
+- **Notes:** Aberdeen's prediction proved directionally correct in the near term
+
+**Actual Outcome 3:** HP PC market share recovery
+- **Result:** HP annual PC market share recovered to 16.4% in 2003, back on top globally
+- **Confidence:** verified
+- **Notes:** Recovery was faster than Aberdeen's prediction implied; Carly Fiorina and later Mark Hurd drove turnaround
+
+### Entities Referenced (6)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Hewlett-Packard Company | company | active | HP Inc. / HPE (split 2015) |
+| Compaq Computer Corporation | company | acquired | HP (2002) |
+| Dell Technologies | company | active | — |
+| Intel Corporation | company | active | — |
+| Aberdeen Group | firm | acquired | Harte-Hanks → Spire Research |
+| HP Inc. | company | active | — |
+
+### Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|-------------------|
+| Consumer Personal Computer | platform | multiple | mature | mature |
+| Business Personal Computer | platform | multiple | mature | mature |
+| Intel x86 Processor | platform | Intel | mature | active |
+
+### Observation Summary
+
+- Total observations: 13
+- By type: actual-outcome (4), strategy-classification (3), viability-prediction (3), market-data (1), technology-assessment (1), expert-opinion (0), framework-factor (0), benchmark-result (0)

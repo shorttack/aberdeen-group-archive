@@ -1,1 +1,36 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJPcmFjbGUgdi4gUGVvcGxlU29mdDogRG9uJ3QgV2FpdCBVbnRpbCB0aGUgQm91dCBpcyBPdmVyIiwKICAiZGVzY3JpcHRpb24iOiAiQWJlcmRlZW4gR3JvdXAgZXhhbWluZXMgT3JhY2xlJ3MgaG9zdGlsZSB0YWtlb3ZlciBwdXJzdWl0IG9mIFBlb3BsZVNvZnQgaW4gaXRzIHRoaXJkIG1vbnRoIGFzIG9mIEF1Z3VzdCAyMDAzLCBmcmFtaW5nIGl0IGFzIGEgY29tcGV0aXRpdmUgcHJpemVmaWdodCB3aXRoIGJvdGggcGFydGllcyBhYnNvcmJpbmcgZGFtYWdlLiBUaGUgc3R1ZHkgYWR2aXNlcyBQZW9wbGVTb2Z0IGN1c3RvbWVycyBhbmQgcHJvc3BlY3RzIG5vdCB0byB3YWl0IGZvciB0aGUgYmF0dGxlJ3MgcmVzb2x1dGlvbiwgaW1wbHlpbmcgYSBzdHJhdGVnaWMgcG9zdHVyZSBmb3IgRVJQIGFjcXVpc2l0aW9uIGRlY2lzaW9ucyBhbWlkIHVuY2VydGFpbnR5LiIsCiAgImNyZWF0b3IiOiB7CiAgICAiQHR5cGUiOiAiUGVyc29uIiwKICAgICJuYW1lIjogIkRhdmlkIEFsc2NodWxlciBhbmQgVGltIE1pbmFoYW4iCiAgfSwKICAicHVibGlzaGVyIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIsCiAgICAiYWRkcmVzcyI6ICIyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwIgogIH0sCiAgImRhdGVQdWJsaXNoZWQiOiAiMjAwMy0wOC0yMCIsCiAgImxpY2Vuc2UiOiAiaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8iLAogICJ1cmwiOiAiaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDQwNDExMTg0MTU3L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAzLzA4LzA4MDMwMDE5Lmh0bSIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsKICAgICJPcmFjbGUiLCAiUGVvcGxlU29mdCIsICJKLkQuIEVkd2FyZHMiLCAiaG9zdGlsZSB0YWtlb3ZlciIsICJFUlAiLCAiZW50ZXJwcmlzZSBzb2Z0d2FyZSIsICJNJkEiLCAiQ1JNIiwgIkFiZXJkZWVuIEdyb3VwIgogIF0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMjAwMy8yMDA0IiwKICAidmFyaWFibGVNZWFzdXJlZCI6IFsKICAgICJzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiIsCiAgICAidmlhYmlsaXR5LXByZWRpY3Rpb24iLAogICAgImFjdHVhbC1vdXRjb21lIiwKICAgICJtYXJrZXQtZGF0YSIsCiAgICAiZXhwZXJ0LW9waW5pb24iCiAgXQp9Cg==
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Oracle v. PeopleSoft: Don't Wait Until the Bout is Over",
+  "description": "Aberdeen Group examines Oracle's hostile takeover pursuit of PeopleSoft in its third month as of August 2003, framing it as a competitive prizefight with both parties absorbing damage. The study advises PeopleSoft customers and prospects not to wait for the battle's resolution, implying a strategic posture for ERP acquisition decisions amid uncertainty.",
+  "creator": {
+    "@type": "Person",
+    "name": "David Alschuler and Tim Minahan"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aberdeen Group",
+    "address": "260 Franklin Street, Suite 1700, Boston, MA 02110"
+  },
+  "datePublished": "2003-08-20",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://web.archive.org/web/20040411184157/http://www.aberdeen.com:80/ab_abstracts/2003/08/08030019.htm",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": [
+    "Oracle", "PeopleSoft", "J.D. Edwards", "hostile takeover", "ERP", "enterprise software", "M&A", "CRM", "Aberdeen Group"
+  ],
+  "temporalCoverage": "2003/2004",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "actual-outcome",
+    "market-data",
+    "expert-opinion"
+  ]
+}

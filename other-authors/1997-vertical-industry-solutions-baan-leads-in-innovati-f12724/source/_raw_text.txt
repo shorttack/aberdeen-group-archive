@@ -1,0 +1,467 @@
+The Wayback Machine - https://web.archive.org/web/19971007154415/http://www.aberdeen.com:80/secure/viewpnts/1997/v10n8/v10n8.htm
+
+
+
+
+                                                                                                      Volume 10 / Number 8
+                                                 AberdeenGroup                                                 July 1, 1997
+
+
+
+                                                      Vertical Industry Solutions: Baan Leads In
+                                                                      Innovation
+                                                 The competition among the leading Enterprise Business Application (EBA)
+                                                 suppliers is becoming more ó not less ó intense. Aberdeen ﬁnds that EBA
+                                                 suppliers are developing new strategies and avenues to pursue: market
+                                                 differentiation; competitive advantage; and signiﬁcant increases in customer
+                                                 value. This pursuit manifests in multiple forms, from functionality, to
+                                                 technology, to product and service partnerships, to focusing on the distinct
+                                                 needs of key vertical markets and industries.
+
+                                                 This Viewpoint examines recent research in this highly competitive arena
+                                                 across multiple dimensions, emphasizing the vertical industry strategies and
+                                                 capabilities of the big three suppliers capable of delivering enterprise resource
+                                                 planning (ERP) solutions ó Baan, Oracle and SAP.
+
+
+
+                                                 Executive Summary
+                                                 Letís understand the ultimate benchmark for success. Enterprises within a given
+                                                 industry naturally desire to have business systems available that are tailored to
+                                                 the unique requirements of their industry and enhanced speciﬁcally to their own
+                                                 operational practices. The ﬁrst criteria provides the enterprise with a rich set of
+                                                 industry best practices, and the second provides a means to achieve competitive
+                                                 advantage. The bar is further raised when those same criteria are applied
+                                                 against an enterprise in the context of its extended chain of supply, demand and
+                                                 value. Then, issues like best practice and differentiable value need to occur
+                                                 across organizations and very likely across industries. This is the customer
+                                                 evaluation context against which the leading EBA suppliers develop, position
+                                                 and compete ó it is also beyond any one supplierís ability to fully attain today.
+
+                                                 Given that the perfect solution is not acquirable, the question then becomes by
+                                                 which criteria should these suppliers and solutions be evaluated. Aberdeen
+                                                 research suggests that client evaluations of EBA solutions should encompass
+                                                 three dimensions of business practice ó availability, integration and
+                                                 extensibility.
+
+                                                 Expressed another way, the solutions ability to effectively interface, integrate
+                                                 and support innovation ó the three Iís:
+
+                                                      Interface refers to implementation of industry speciﬁc business practices
+                                                      to better operate with customers and suppliers;
+
+                                                      Integration reﬂects on the cost effective and timely manner by which the
+                                                      enterpriseís business processes are cross functional; and
+
+                                                      Innovation means the ability to rapidly adapt and leverage cross-industry
+                                                      business practices to speciﬁc enterprise requirements.
+
+                                                 Aberdeen research reveals that the capacity to innovate is what provides the
+                                                 greatest differentiation among vertical market enterprises Likewise, the ability
+                                                 to support innovation is among the key differentiating characteristics of the
+                                                 EBA suppliers studied. The means by which each supplier addresses the
+                                                 innovation requirement center around their business and process modeling
+                                                 facilities and the manner in which those models interact and affect the
+                                                 executable applications.
+
+                                                 When it comes to the three Iís, especially in the area of Innovation, Aberdeen
+                                                 ﬁnds Baan ahead of its competition in delivering the ﬂexible, accessible and
+                                                 near-realtime continuous improvement environment required to support key
+                                                 vertical industry concerns and cross-industry proliferation of best practices.
+
+
+
+                                                 Selection Criteria
+                                                 When determining which suppliers to include in this study, the following
+                                                 measures were used. The Supplier needed to minimally provide: a client-server-
+                                                 based architecture; a full suite of integrated ERP functionality ó Finance and
+                                                 Accounting, Manufacturing and Logistics; a global reach and presence; and a
+                                                 demonstrable installed base of production customers within a majority of their
+                                                 stated vertical markets. Baan, Oracle and SAP passed this measure. Not
+                                                 included at this time were PeopleSoft and SSA. PeopleSoft while having
+                                                 vertical initiatives, has yet to deﬁne or develop initiatives from its ERP
+                                                 positioning that includes its recently available manufacturing products. SSA has
+not articulated nor demonstrated the same vertical market focus, intent or
+functional equivalence with BPCS Client/Server as is present in its AS/400-
+based BPCS solution.
+
+
+
+Comparing Vertical Industry Focus
+As enterprises commence their evaluation of EBA suppliers for vertical
+industry expertise and ﬁt, they ﬁrst encounter the issue that there is little
+commonality of vertical market description among the suppliers. Table 1
+alphabetically lists the primary vertical markets for each of the suppliers.
+Customerís initial segmentations therefore usually occur ﬁrst at the gross level
+of manufacturing orientation (i.e., project, discrete, process, and hybrid).
+Secondarily, within those categories, support for manufacturing type is assessed
+(e.g., make-to-stock, assemble-to-order, make-to-order, and engineer-to-order).
+From this perspective, inquiries may then be ordered and particular supplier
+capabilities identiﬁed as they pertain to the prospective customerís particular
+industry requirements.
+
+Table 1: Target Vertical Markets
+
+              Baan                     Oracle                    SAP
+     Aerospace & Defense        Consumer Packaged            Automotive
+                                     Goods
+          Automotive                   Energy                 Chemicals
+           Electronics           Financial Services           Consumer
+                                                              Products
+         Engineering &                Industrial         Engineer To Order
+          Construction
+       Food & Beverage             Healthcare &           High Technology
+                                  Pharmaceuticals                &
+                                                            Electronics
+       Heavy Equipment             Public Sector &         Pharmaceuticals
+                                    Government
+       Primary Metals &         Telecommunications         Steel & Metals
+      Specialty Chemicals
+
+
+
+Interface Capabilities: Building Supply-Chain
+Partnerships
+Aberdeen research shows that the understanding and exploitation of the inter-
+process relationship between companies, as they exist in a chain of supply and
+demand, has now become the driving management imperative across all
+industry sectors. Academically understood factors such as the reduction of
+cycle times and work-in-process inventory, as well as efﬁcient consumer
+response (ECR) mechanisms may individually or in combination yield order of
+magnitude proﬁtability gains for the successful implementing enterprise. The
+gating factors to successful implementations of such practices to date have been
+lack of technology requisite to deliver the desired functionality and the
+recognition that implementation is only possible in concert with collegial
+supply-chain partners.
+
+The bellwether cross-company technology has been electronic data interchange
+(EDI). Only now, and after nearly a decade, has EDI technology become
+available that can propel it to a widely spread means of electronic commerce ó
+up from its current 5% market penetration, concentrated in the Fortune 500
+sphere of inﬂuence. The point is that for any one enterprise to gain from EDI
+advantages, the majority of its trading partners must also participate ó and any
+EBA supplier that seeks to add value to that given market should incorporate
+strong support for EDI-to-ERP functional integration within its solution.
+
+So too with vertical industry practices. Industry clients should expect that the
+EBA solution they evaluate has inherent process and practice support for their
+industry-speciﬁc operational requirements, such as in Table 2, and that the
+requisite interfaces and support for open communications exist with which to
+incorporate external partners into what has to become cross-enterprise
+processes.
+
+Table 2: Industry-Speciﬁc Practices
+
+         Aerospace &              Automotive               Electronics
+           Defense
+     Breakdown Structures Release Accounting          Conﬁgure to order
+     Earned Value           Evaluated Receipts        Rules & constraint
+     Reporting                                        conﬁgurations
+     Model/Unit Effectivty Electronic                 Outside processing
+                           KANBAN/JIT
+     Full Pegging           Returnable Container      Drop Shipment
+                            Management
+     Group Requirements NAFTA Reporting               Integrated Product
+     Planning                                         Data Mgt
+     Borrow / Payback        Outside Processing       Channels Returns &
+                                                      Volume Mgt
+     Actual Costing          Advanced Shipment        Supply Web Modeling
+                             Notiﬁcation
+     Moving Average Unit Automotive EDI               Contract
+     Costing                                          Manufacturing
+     MMAS and DoD Far                                 Integrated Constraint-
+     Compliance                                       based
+                                                      planning &
+                                                      optimization
+     C/SCSC Reporting                                 Available & Capable
+                                                      to Promise
+
+As Aberdeen examined the software suppliers, it was found that each had a
+competitive availability of vertically-oriented best practices within their
+solutions. The ability to communicate with supply-chain partners in the
+language of the vertical, based on those available practices, is :
+
+     greatest when each supply-chain partner operated with a consistent
+     supplier EBA environment ó the EBA supplier holy grail;
+
+     state-of-the-market with customized cross-enterprise integrations, usually
+     implemented with a focus on either the supply-side or demand-side of the
+     business; and
+
+     least found in the tertiary and lower tiers of the supply-chain, where the
+     greatest numbers of mid-to-small, many unautomated, trading partner
+     companies exist.
+
+The best practice competition is in large part a feature/function race. If software
+supplier X doesnít have it today, theyíll have it in six months, the next revision,
+etc. State-of-the-art multi-company practice and process interface capabilities
+await the further development of each software supplierís object-oriented,
+Internet-enabled, network-centric architected, next-generation solutions to
+move from todayís initial self-service/broadcast forays to true inter-business
+operation status. Aberdeen estimates that time to be in the range of two-and-a-
+half to ﬁve years. In the interim, solution evaluators should therefore seek to
+understand the length of time active in the vertical, composition and breadth of
+installed base, extent of installed customers operating the full ERP solution or a
+component (e.g., ﬁnance); and extent of supply-chain interoperability in force.
+Prospective customers can have a reasonable level of assurance as to inherent
+solution best practice especially when it comes to supplier power verticals:
+Baan in Aerospace and Defense, and Automotive; Oracle in Energy and
+Telecommunications; and SAP in Chemicals and Pharmaceuticals.
+
+Also note that with:
+
+     Baan, the company pursues the addition of speciﬁc vertical best practice
+     processes directly within its fully integrated architecture;
+
+     Oracle, best practice availability can vary from vertical to vertical
+     depending on whether the vertical implementation is provided solely by
+     Oracle (Energy) or is a result of multi-supplier partnership (CPG); and
+
+     SAP, with the vastest array of general-business best practices deﬁnitions
+     from which to conﬁgure R/3 systems, provides for specialized vertical
+     needs on an exception basis.
+
+
+
+Integrating Cross-Functional Processes
+Enterprise requirements continue to modulate between the poles of fully-
+integrated and best-of-breed Enterprise Business Application (EBA) solutions.
+Regardless, Aberdeen research shows that prospective customers no longer
+pursue single-function, stovepiped applications nor inﬂexible total-solution
+alternatives with implementation timeframes so lengthy as to forestall
+achieving the near-term beneﬁts of reengineered business processes. Moreover,
+the high-value lesson learned from business process reengineering (BPR)
+exercises is that business operations are cross-functional activities and that
+enterprise business applications need to be designed and deployable across that
+operational landscape. Enterprises now increasingly seek to implement
+solutions ó like procurement, sales order processing, and inventory
+management ó that directly address critical business needs, recognize the cross-
+organizational nature of the activity, and provide for ease of integration into
+other existing or planned applications.
+
+Given this circumstance, and as reﬂected in the market place, forward-looking
+enterprises are planning for and acquiring solutions that provide high levels of
+functional and information integration. Suppliers are responding in multiple
+ways. Those that would offer fully integrated ERP capabilities are doing so
+either from a process-architected application basis or from a consistent
+database-driven foundation.
+Best-of-breed suppliers, delivering core-business or point-product add-on
+solutions must be able to integrate into the customerís environment in either of
+those fully-integrated approaches so as to meet the clientís requirement for
+maximum EBA compatibility and integration. Refer to Figure 1.
+
+Figure 1: Cross-Functional Business Processes
+
+
+
+
+Source: Aberdeen Group, July 1997
+
+In Aberdeenís analysis, the Baan and SAP solutions are architected on an
+application-centric basis. That is, designed for portability across various
+relational database platforms while maintaining a consistent application-
+speciﬁc information model. Conversely, Oracle is architected on a database-
+centric model to operate on only one relational platform, Oracleís, and to
+exploit database services to achieve or deliver application and simulated
+process functionality (e.g., use of stored procedures and triggers). All three,
+supplier-developed, core application solutions can provide a common,
+consistent and integrated view of stored information from across their own
+application suites. As customers add-on or seek to integrate third-party
+applications or embedded functionality (e.g., demand planning, product data
+management (PDM)) to their EBA solutions ó and even as reﬂected in the
+initial releases of Oracleís multi-supplier partnership offerings ó common data
+deﬁnitions and interpretations (e.g., customer, account, invoice) become
+obstacles to maintaining and achieving that whole enterprise view to vital
+information. This circumstance, Aberdeen believes to be the primary impetus
+for the fully integrated EBA suppliers to continually expand their applicationís
+functional breadth.
+
+From the business and application process perspective, Baan and SAP, driven
+and conﬁgured based on process modeling methods, provide mechanisms to
+determine repeatable and deployable, commonly deﬁned, cross-functional
+business practices. Oracle, with its different architectural application basis, in
+most part still operates from a functional data module orientation, where cross-
+functional navigation or communication is triggered via some database event.
+For Baan and SAP, business process ﬂows are integral components of the
+complete application architecture and for Oracle something that, at present,
+needs to be manually architected and simulated.
+
+
+
+Innovation Through Modeling Best Practices
+With a selection of EBA solutions that can potentially meet a given vertical
+industryís concerns in the areas of the ability to effectively interface in a
+common process language across its supply chain, and with an integrated,
+process-driven enterprise management environment likewise achievable, the
+question becomes from what source arises the ability for enterprises to gain
+competitive differentiation or advantage in their markets? Aberdeen believes
+that the best leverage an enterprise can exert in regard to its EBA portfolio is
+the capacity that that solution set can support business innovation ó for strategic
+purposes and in response to competitive initiatives.
+
+For EBA solutions innovation works in two dimensions ó adoption of best
+practices, regardless of industry source and ﬂexible business process modeling.
+The ﬁrst provides the means for industry-speciﬁc enterprises to beneﬁt from a
+wide spectrum of best practice advances or efﬁciencies and do it quickly. An
+example would be in the Aerospace and Defense market, where to remake
+themselves for next-century competition and changing government-to-
+contractor relationships, companies across that supply chain need rapid access
+to commercial best practices to supplement or replace the government-oriented
+defense-sector practices upon which they have been operating until now. Refer
+to Figure 2 for other examples.
+
+Figure 2: Exploiting Cross-Industry Practices
+Source: Aberdeen Group, July 1997
+
+As applies to the second dimension of innovation, Aberdeen has concluded that
+business process modeling and the development of industry-based templates or
+reference models of best practices within or as readily-available adjuncts to
+EBA solutions is one of the key value-added technologies that will allow
+enterprises to achieve their next-century manufacturing and competitive goals.
+What is more important, this modeling capability needs to be inherently
+dynamic in nature. To be classiﬁed as such, the model requires the ability to:
+
+     encompass a continually changing business model (new, reconﬁgured or
+     time-phased);
+
+     completely re-generate and link the underlying business objects that
+     encompass application logic ﬂow as well as technological advancements;
+     and
+
+     generate a customized executable system without the need to manually set
+     any system parameters, authorization codes or deﬁne user interfaces.
+
+Given these abilities, the beneﬁt and focus of management, business analysts
+and even system implementers may now be on the elevated plane of functions,
+best practices and processes ó not on the technological intricacies of system
+parameter management, data models or highly complex product conﬁguration
+issues.
+
+
+
+Supplier Comparison: Innovation Breakaway
+The capacity to innovate is what provides the greatest differentiation among
+vertical market enterprises. As Aberdeen research has revealed, the ability to
+support innovation is among the key differentiating characteristics of the EBA
+suppliers studied. The means by which each supplier addresses the innovation
+requirement center around their business and process modeling facilities and
+the manner in which those models interact and affect the executable
+applications. The products to support these activities are Business Engineer
+(BE) from SAP, Designer 2000 from Oracle and Orgware from Baan. Matched
+head-to-head, on what is available to enterprises today, Aberdeen ﬁnds that
+Orgware in combination with the Baan IV applications provides the most
+robust and ﬂexible environment with which enterprises can pursue their
+continuous-improvement objectives.
+
+Orgware, from Baan, is a suite of customer-driven modeling and knowledge
+tools, management methodologies, and available business reference models to
+enable rapid, efﬁcient implementation and ongoing business improvement
+through the use of reconﬁgurable business objects and processes. Orgware's
+unique ability to model an enterprise's business processes and organizational
+requirements and practices, and then automatically generate a fully conﬁgured
+application system, allows customers to rapidly deploy new systems and easily
+bring forward the business information locked within their older software
+systems to BAAN IV. With a process-approach to migration and using
+packaged Orgware components, enterprises can create hundreds of customer-
+speciﬁc production-ready BAAN IV business objects, functions and workﬂows.
+Key service partners are also developing vertical industry speciﬁc reference
+models to complement Baanís efforts. These capabilities translate into shorter
+implementation times and reduced implementation costs.
+
+Evolving over the past three years, SAPís modeling and conﬁguration abilities
+have progressed signiﬁcantly. Todayís version, the Business Engineer (BE),
+provides a comprehensive set of tools for the well-trained, information
+technology or independent services professional to conﬁgure an R/3 system.
+Comprised of what can be a confusing array of interconnected data, company,
+object and process models, scenarios and frameworks, the BE as its end product
+produces what the company refers to as the Implementation Guide. The Guide
+is in fact the multitude of R/3 table deﬁnitions that deﬁne the systemís function,
+thus SAP has been able to affect the executable environment from its modeling
+facilities. However, evaluators will have to manage around some inﬂexible
+system constraints: not all the BE models are currently integrated within the
+product; new processes or practices may not be created independently of the
+supplied R/3 processes; modiﬁcation or customization of supplied R/3
+processes is not supported; and if a business process extends outside the R/3
+environment it is not able to be included in the enterprise business model.
+Oracle ERP and Vertical Applications have the least robust capabilities in this
+area. At this time, the majority of processes are embedded in the applications
+themselves. The company is engaged in an intensive effort to capture the
+process models of its core ERP and vertical partner applications within its
+Oracle Designer 2000 CASE product. For their ﬁrst-to-market CPG multi-
+partner application, Oracle can graphically represent the business process ﬂows
+across the solution. However, areas of impact or change need to be
+intellectually identiﬁed and manual changes then affected on the systems.
+Oracle does paint a compelling future-vision for its abilities in this area based
+on the exploitation of coming Oracle base technologies such as, the object-
+oriented Sedona development environment, network computing architecture
+and future Designer 2000 auto-generation functionality.
+
+
+
+Conclusions
+Aberdeen clientís are actively evaluating EBA solutions and their applicability
+to their respective vertical markets based on the criteria of the three Iís ó
+Interface, Integration, and Innovation. The push on an enterpriseís requirements
+up the scale from Interface to Innovate, is a reﬂection of an organizationís
+seeking to expand its ERP horizons to accept supply-chain realities. The
+progression would be: managing the business; managing business relationships;
+to cooperatively managing cross-enterprise endeavors. Across this requirement
+spectrum, Baan, Oracle and SAP each has particular strengths ó they all have
+similar stated directions. The question is no longer one of just the availability of
+straight-on, single enterprise ERP (Interface). The software supplier test and
+technology differentiation starts with the issues of attaining true cross-
+functional, business processes (Integration) and dramatically appears when
+attempting to address the most demanding cross-enterprise process-driven
+practice objectives (Innovation).
+
+A comparative analysis of each supplierís vertical market practice/process
+strength exceeds the bounds of this report. It is noted that as a baseline, all
+suppliers provide competitive general discrete manufacturing functionality.
+Baan exhibits strong project-based facilities and hybridity with its unique
+ﬂexible customer order-decoupling point and counts Aerospace and Defense
+and Automotive as leading verticals. SAP has demonstrated well in the
+Electronics and Chemical industries. And Oracle is broadly used in the Energy
+and Telecommunications markets.
+
+When it comes to the three Iís, especially in the area of Innovation, Aberdeen
+ﬁnds Baan ahead of its competition in delivering the ﬂexible, accessible and
+near-realtime continuous improvement environment required to support key
+vertical industry concerns and cross-industry proliferation of best practices.
+More-over, Baan has not only maintained, but extended its technology and
+market position. When it comes to the ability to support enterprise innovation
+with Orgware, Aberdeen estimates Baan enjoys a lead of 12 to 18 months
+versus SAP, and fully 18 to 24 months versus Oracle.
+
+A decade from now, when the universe of production EBA applications ó
+across all enterprises, market segments, and vertical industries ó is fully based
+on object-oriented component technologies, network-centric architectures and
+ubiquitous Internet connectivity the ranks of leading suppliers could well be
+radically different than constituted today. There is no certainty that todayís
+market leaders will all successfully make that transition. However, if Baan
+continues to distinguish itself by delivering focused customer-value, based on
+creative exploitation of technology, ahead of its current competition, Aberdeen
+fully expects to ﬁnd them still accounted for among the market leaders for
+vertical industry solutions.
+
+
+
+
+  AberdeenGroup,
+  Inc.
+  One Boston Place          Contact Information:
+  Boston,                   For further information on AberdeenGroup's
+  Massachusetts             products and services please contact us at
+  02108 USA                 info@aberdeen.com
+  Tel: 617.723.7890
+  Fax: 617.723.7897
+    This Document is for Electronic Distribution
+                       Only
+      -- REPRODUCTION PROHIBITED --
+Copyright 1997 Aberdeen Group, Inc., Boston, Massachusetts
+
+The trademarks and registered trademarks of the corporations mentioned in this
+publication are the property of their respective holders. Unless otherwise noted, the entire
+contents of this publication are copyrighted by Aberdeen Group, Inc. and may not be
+reproduced, stored in a retrieval system, or transmitted in any form or by any means
+without prior written consent of the publisher.
+

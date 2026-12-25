@@ -1,1 +1,30 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJIUCdzIENvbnN1bWVyIFBDIEJ1c2luZXNzIFdpbGwgU2hyaW5rIiwKICAiZGVzY3JpcHRpb24iOiAiQWJlcmRlZW4gSW5TaWdodCBieSBQZXRlciBTLiBLYXN0bmVyIGNoYWxsZW5naW5nIHRoZSBIUC1Db21wYXEgbWVyZ2VyIHJhdGlvbmFsZSBhbmQgcHJlZGljdGluZyBwb3N0LW1lcmdlciBIUCB1bml0IHZvbHVtZXMgd291bGQgYmUgbGVzcyB0aGFuIHRoZSBzdW0gb2Ygc2VwYXJhdGUgSFAgYW5kIENvbXBhcSBsZXZlbHMsIHdpdGggY29uc3VtZXIgUEMgYnVzaW5lc3MgbGlrZWx5IHRvIHNocmluay4gUHVibGlzaGVkIE1hcmNoIDI5LCAyMDAyIGF0IHRoZSB0aW1lIG9mIHRoZSBtZXJnZXIgY2xvc2luZy4iLAogICJjcmVhdG9yIjogeyJAdHlwZSI6ICJQZXJzb24iLCAibmFtZSI6ICJQZXRlciBTLiBLYXN0bmVyIn0sCiAgInB1Ymxpc2hlciI6IHsiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAifSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIyMDAyLTAzLTI5IiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsiSGV3bGV0dC1QYWNrYXJkIiwgIkhQIiwgIkNvbXBhcSIsICJEZWxsIiwgIkludGVsIiwgInBlcnNvbmFsIGNvbXB1dGVycyIsICJQQyIsICJjb25zdW1lciBQQyIsICJtZXJnZXIiLCAibWFya2V0IHNoYXJlIiwgIkFiZXJkZWVuIEdyb3VwIiwgIjIwMDIiXSwKICAidGVtcG9yYWxDb3ZlcmFnZSI6ICIyMDAyLzIwMDIiLAogICJ2YXJpYWJsZU1lYXN1cmVkIjogWwogICAgInN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uIiwKICAgICJ2aWFiaWxpdHktcHJlZGljdGlvbiIsCiAgICAiYWN0dWFsLW91dGNvbWUiLAogICAgIm1hcmtldC1kYXRhIiwKICAgICJ0ZWNobm9sb2d5LWFzc2Vzc21lbnQiCiAgXSwKICAiaXNQYXJ0T2YiOiB7CiAgICAiQHR5cGUiOiAiRGF0YUNhdGFsb2ciLAogICAgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSAtIEEyNiBCYXRjaCAyIgogIH0KfQo=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "HP's Consumer PC Business Will Shrink",
+  "description": "Aberdeen InSight by Peter S. Kastner challenging the HP-Compaq merger rationale and predicting post-merger HP unit volumes would be less than the sum of separate HP and Compaq levels, with consumer PC business likely to shrink. Published March 29, 2002 at the time of the merger closing.",
+  "creator": {"@type": "Person", "name": "Peter S. Kastner"},
+  "publisher": {"@type": "Organization", "name": "Aberdeen Group"},
+  "datePublished": "2002-03-29",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": ["Hewlett-Packard", "HP", "Compaq", "Dell", "Intel", "personal computers", "PC", "consumer PC", "merger", "market share", "Aberdeen Group", "2002"],
+  "temporalCoverage": "2002/2002",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "actual-outcome",
+    "market-data",
+    "technology-assessment"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Aberdeen Group Archive - A26 Batch 2"
+  }
+}

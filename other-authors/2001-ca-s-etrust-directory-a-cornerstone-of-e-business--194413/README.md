@@ -1,1 +1,73 @@
-IyBDQSdzIGVUcnVzdCBEaXJlY3Rvcnk6IEEgQ29ybmVyc3RvbmUgb2YgZS1CdXNpbmVzcyBJbmZyYXN0cnVjdHVyZQoKKipBYmVyZGVlbiBHcm91cCBQcm9maWxlIHwgSnVuZSAyMDAxKioKCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IFN0dWR5IElEIHwgYDIwMDEtY2Etcy1ldHJ1c3QtZGlyZWN0b3J5LWEtY29ybmVyc3RvbmUtb2YtZS1idXNpbmVzcy0tMTk0NDEzYCB8CnwgQXV0aG9yIHwgSmltIEh1cmxleSB8CnwgRGF0ZSB8IDIwMDEtMDYtMDEgfAp8IFR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IERvbWFpbiB8IGluZm9ybWF0aW9uLXNlY3VyaXR5IHwKfCBNZXRob2RvbG9neSB8IGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8IExpY2Vuc2UgfCBDQy1CWS00LjAgfAp8IEltcG9ydGFuY2UgfCAqKm1lZGl1bSoqIHwKfCBSZWxldmFuY2UgfCAqKmxvdyoqIHwKfCBQcmVzY2llbmNlIHwgKiptZWRpdW0qKiB8CgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBQcm9maWxlIGV4YW1pbmVzIENvbXB1dGVyIEFzc29jaWF0ZXMnIGVUcnVzdCBzZWN1cml0eSBzb2x1dGlvbiBzdWl0ZSwgYXJndWluZyB0aGF0IENBIGlzIG9uZSBvZiB0aGUgb25seSBzdXBwbGllcnMgdGhhdCBjYW4gcmVhbGlzdGljYWxseSBiZSBjb25zaWRlcmVkIGEgdHJ1c3RlZCwgb25lLXN0b3AgZW50ZXJwcmlzZS1jbGFzcyBzdXBwbGllciBvZiBzZWN1cml0eSBzb2x1dGlvbnMuIEppbSBIdXJsZXkgYXJndWVzIHRoYXQgQ0EncyBlVHJ1c3QgZW5hYmxlcyBJUyBleGVjdXRpdmVzIHRvIHRyYW5zZm9ybSBzZWN1cml0eSBmcm9tIGRpc2Nvbm5lY3RlZCBwaWVjZS1wYXJ0cyBpbnRvIGEgcHJvZHVjdGlvbi1ncmFkZSByaXNrIG1hbmFnZW1lbnQgd2hvbGUgZm9yIEludGVybmV0LWNlbnRyaWMgZW50ZXJwcmlzZXMuCgojIyBEYXRhIFRhYmxlcwoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgYW5kIGFzc2Vzc21lbnRzIHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgMiB8IENvbXBhbmllcyBhbmQgb3JnYW5pemF0aW9ucyByZWZlcmVuY2VkIHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDcgfCBUZWNobm9sb2dpZXMgZGlzY3Vzc2VkIHwKfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDEyIHwgQW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMsIHByZWRpY3Rpb25zLCBvdXRjb21lcyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDE4IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCiMjIEtleSBGaW5kaW5nOiBQcmVzY2llbmNlIEFzc2Vzc21lbnQKCnwgQ2xhaW0gfCBPdXRjb21lIHwKfC0tLS0tLS18LS0tLS0tLS0tfAp8IEludGVncmF0ZWQgc2VjdXJpdHkgc3VpdGVzIHdpbGwgYmVhdCBwb2ludCBzb2x1dGlvbnMgfCBDT1JSRUNUIOKAlCBQYWxvIEFsdG8sIENyb3dkU3RyaWtlLCBNaWNyb3NvZnQgRGVmZW5kZXIgYWxsIHVzZSBpbnRlZ3JhdGVkLXN1aXRlIGFwcHJvYWNoIHwKfCBDQSBlVHJ1c3Qgd2lsbCBiZSB0aGUgZG9taW5hbnQgZW50ZXJwcmlzZSBzZWN1cml0eSBwbGF0Zm9ybSB8IElOQ09SUkVDVCDigJQgQ0EgYWNxdWlyZWQgYnkgQnJvYWRjb20gMjAxODsgbmV4dC1nZW4gdmVuZG9ycyBwcmV2YWlsZWQgfAoKIyMgTG9hZCBFeGFtcGxlIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCJkYXRhL3N0dWRpZXMuY3N2IikKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCnByaW50KGYiU3R1ZHk6IHtzdHVkaWVzWyd0aXRsZSddLmlsb2NbMF19IikKcHJpbnQob2JzZXJ2YXRpb25zW1snb2JzZXJ2YXRpb25fdHlwZScsJ21ldHJpY19uYW1lJ11dLnRvX3N0cmluZygpKQpgYGAKCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgRGVtbyBBbmFseXNpcwoKYGBgYmFzaApweXRob24gc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5CmBgYAoKIyMgQ2l0YXRpb24KCj4gSHVybGV5LCBKaW0uICJDQSdzIGVUcnVzdCBEaXJlY3Rvcnk6IEEgQ29ybmVyc3RvbmUgb2YgZS1CdXNpbmVzcyBJbmZyYXN0cnVjdHVyZS4iIEFiZXJkZWVuIEdyb3VwIFByb2ZpbGUsIEp1bmUgMjAwMS4KPiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMDEyMTMyMzM4L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAxLzA2LzA2MDEyNTg5Lmh0bQo+IERhdGFzZXQgYXJjaGl2ZWQgYnkgQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSBwcm9qZWN0LCAyMDI2LiBMaWNlbnNlOiBDQy1CWS00LjAuCj4gRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KCiMjIENvbnRleHQgTm90ZQoKQWJlcmRlZW4gUHJvZmlsZSBmb3JtYXQ6IGEgdmVuZG9yIHNwb3RsaWdodCBhbmFseXppbmcgYSBzcGVjaWZpYyBwcm9kdWN0L3NvbHV0aW9uLiBUaGlzIHByb2ZpbGUgd2FzIGFsc28gcmVmZXJlbmNlZCBpbiB0aGUgUFNLIHB1YmxpY2F0aW9uIGNhdGFsb2cgKHN0dWR5IDJiZTU0ZCkuIFRoZSBzZWN1cml0eSBpbnRlZ3JhdGlvbiBhcmd1bWVudCDigJQgdGhhdCBlbnRlcnByaXNlIHNlY3VyaXR5IHBsYXRmb3JtcyBzaG91bGQgcHJvdmlkZSB1bmlmaWVkIGNvdmVyYWdlIHJhdGhlciB0aGFuIHBvaW50IHNvbHV0aW9ucyDigJQgYW50aWNpcGF0ZXMgemVyby10cnVzdCBhbmQgWERSIGFyY2hpdGVjdHVyZXMgdGhhdCBlbWVyZ2VkIDIwMTAtMjAyMC4K
+# CA's eTrust Directory: A Cornerstone of e-Business Infrastructure
+
+**Aberdeen Group Profile | June 2001**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413` |
+| Author | Jim Hurley |
+| Date | 2001-06-01 |
+| Type | market-study |
+| Domain | information-security |
+| Methodology | competitive-profiling, expert-opinion |
+| License | CC-BY-4.0 |
+| Importance | **medium** |
+| Relevance | **low** |
+| Prescience | **medium** |
+
+## Abstract
+
+This Aberdeen Profile examines Computer Associates' eTrust security solution suite, arguing that CA is one of the only suppliers that can realistically be considered a trusted, one-stop enterprise-class supplier of security solutions. Jim Hurley argues that CA's eTrust enables IS executives to transform security from disconnected piece-parts into a production-grade risk management whole for Internet-centric enterprises.
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata and assessments |
+| `data/entities.csv` | 2 | Companies and organizations referenced |
+| `data/technologies.csv` | 7 | Technologies discussed |
+| `data/observations.csv` | 12 | Analytical observations, predictions, outcomes |
+| `data/codes.csv` | 18 | Controlled vocabulary definitions |
+
+## Key Finding: Prescience Assessment
+
+| Claim | Outcome |
+|-------|---------|
+| Integrated security suites will beat point solutions | CORRECT — Palo Alto, CrowdStrike, Microsoft Defender all use integrated-suite approach |
+| CA eTrust will be the dominant enterprise security platform | INCORRECT — CA acquired by Broadcom 2018; next-gen vendors prevailed |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv("data/studies.csv")
+observations = pd.read_csv("data/observations.csv")
+print(f"Study: {studies['title'].iloc[0]}")
+print(observations[['observation_type','metric_name']].to_string())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Hurley, Jim. "CA's eTrust Directory: A Cornerstone of e-Business Infrastructure." Aberdeen Group Profile, June 2001.
+> Archived: https://web.archive.org/web/20021012132338/http://www.aberdeen.com:80/ab_abstracts/2001/06/06012589.htm
+> Dataset archived by Aberdeen Group Archive project, 2026. License: CC-BY-4.0.
+> DOI: [pending Zenodo deposit]
+
+## Context Note
+
+Aberdeen Profile format: a vendor spotlight analyzing a specific product/solution. This profile was also referenced in the PSK publication catalog (study 2be54d). The security integration argument — that enterprise security platforms should provide unified coverage rather than point solutions — anticipates zero-trust and XDR architectures that emerged 2010-2020.

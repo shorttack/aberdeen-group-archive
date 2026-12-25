@@ -5,6 +5,6 @@
 "oracle-graphics","Oracle Graphics","application","Oracle","1990-2006","mature","obsolete","1997-oracle-developer-2000-client-server-development-en-5f98ce","Chart/graphics component; discontinued"
 "oracle7","Oracle7 Database","platform","Oracle","1992-1997","mature","obsolete","1997-oracle-developer-2000-client-server-development-en-5f98ce","Backend RDBMS; succeeded by Oracle8"
 "oracle-nca","Oracle Network Computing Architecture","framework","Oracle","1997-2002","emerging","obsolete","1997-oracle-developer-2000-client-server-development-en-5f98ce","Three-tier cartridge architecture"
-"java","Java","language","Sun Microsystems","1995-present","emerging","active","1997-oracle-developer-2000-client-server-development-en-5f98ce","Referenced as thin client interface option"
+"java-platform","Java","language","Sun Microsystems","1995-present","emerging","active","1997-oracle-developer-2000-client-server-development-en-5f98ce","Referenced as thin client interface option"
 "visual-basic","Microsoft Visual Basic","language","Microsoft","1991-present","mature","legacy-supported","1997-oracle-developer-2000-client-server-development-en-5f98ce","Competing CADE at low end"
 "powerbuilder","PowerBuilder","application","Powersoft/Sybase","1990-present","mature","legacy-supported","1997-oracle-developer-2000-client-server-development-en-5f98ce","Competing enterprise CADE"

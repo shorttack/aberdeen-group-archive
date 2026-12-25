@@ -1,0 +1,286 @@
+The Wayback Machine - https://web.archive.org/web/19991008010359/http://aberdeen.com:80/ab_reports/utilities.htm
+
+
+
+
+Order this
+                   Utilities Transformed: The Role
+102 page           of IT in Reshaping the Energy
+report now                     Business,
+for $895.
+                              1998 Edition
+This report
+includes 10                              by Barton Taylor
+explanatory
+illustrations.
+                 Overview
+                 Because this book is intended for users and providers of
+                 information technology (IT), it portrays the changing nature
+                 of the U.S. utility industry, in the light of radical changes in
+                 the way information can be used to make industry
+                 participants more competitive.
+
+                 Electricity and natural gas represent the largest market yet to
+                 be deregulated. The effects will be gradual, but will include
+                 significant reductions in the costs of doing business — a
+                 compelling enough benefit to drive change over the long
+                 term. Over time, the simple incentive of cost savings will be
+                 realized in stages, but this can not happen without
+                 substantial changes in the way the market works.
+
+                 Regulators and industry participants are pinning their hopes
+                 on plans to leverage IT in dramatic new ways. In some
+                 cases, these strategies reflect the adaptation of proven
+                 technologies to a vertical market that has been relatively
+                 slow, in some respects, to adopt the techniques found in
+                 other competitive business segments. In other cases, the
+                 energy sector is proving to be a testing ground for entirely
+                 new and extremely challenging IT applications — this book
+                 will devote some attention to these utterly novel adaptations
+                 of IT, which are new and evolving rapidly.
+
+                 Most important is the role IT is playing. Based on the
+                 precedent of BBS-based trading systems used to deregulate
+                 natural gas, regulators have deemed technology to be well
+                 cast as a prime mover in power markets for electricity.
+                 Information technology is therefore the means for an
+                 evolution, from existing but very conservatively oriented
+                 market structures, to a radical proposition: competitive
+                 markets for both transmission and power.
+
+                 As of this writing, there are many questions remaining about
+                 the ultimate shape or reliability of the competitive market for
+                 electricity. Deregulation appears halting at times, and it isn’t
+                 occurring uniformly on a state-by-state basis. But market
+                 structures are being developed around working data models
+                 that must take into account a myriad of needs, including
+                 regional and inter-regional market dynamics for the sale of
+                 electricity, traders, large customers, power marketers, small
+                 custom-ers and the requirement of reliability. There have
+                 already been delays in further implementations, but the IT
+                 mechanism is already undeniably underway. Moves by many
+                 large utilities to restructure in preparation for competition, for
+                 example, signal that the process of deregulation is
+                 committed.
+
+                 IT plays a role tempered by the nature of the utility industry
+                 itself — which is to say, very asset intensive and focused on
+                 a core business that requires attention to the behavior of
+                 power plants and the unique needs of maintaining the
+                 balanced, reliable operation of high voltage electrical
+                 systems. As power marketers establish themselves as
+                 facilities-based competitors, they will find themselves
+                 encumbered with similar needs, though with different
+                 economic features to those needs, and new tools for
+                 distributed management.
+
+                 Some needs of this vertical segment are universal. For
+                 example, call centers for energy companies resemble call
+                 centers from other industries, though they will clearly require
+                 unique functions, with a set of common needs to integrate to
+                 other systems.
+
+                 In addition, the details will always relate to utility-specific
+                 needs. To glibly say the successful energy companies will be
+                 those to integrate data sources across the enterprise, and
+                 ultimately to perform enterprise resource planning and risk
+                 management across elements of a supply chain fails to
+                 describe the unique and complex needs of the task. It is this
+                 characterization of being complex that makes IT for energy
+                 and utility companies a "vertical" market, often served by a
+specialized set of vendors who wield influence
+disproportionate with their size.
+
+The appearance and role of remote metering networks
+provides a useful proof that the use of IT in the energy
+industry is and will remain unique. Although AMR networks
+have been possible to create for years, deregulation has
+prompted their appearance. Why? The reasons are complex,
+and relate to the definition of gas and electricity as products.
+But the role of IT is to create a more open medium for price
+discovery and the delivery of services across a medium that
+allows buyers, sellers and intermediaries to interact.
+
+Larger customers can now use the internet to access meter
+data and analyze their uses of these products. This analysis
+capability helps them lower costs and track payments, such
+as billing for multiple sites. In response, energy service
+companies and incumbent utilities have begun providing
+meter data and analysis software. Competing power
+marketers are doing the same, with the added benefit of
+having usage data for their own demand forecasting
+purposes. Some companies are even abandoning the need
+to even sell their own power commodities, and are selling
+meter network data service to customers who want to use
+internet access to reach the lowest-priced seller.
+
+These examples of "pure IT" strategies within the energy
+industry demonstrate that IT can both cater to and alter the
+very market dynamic it serves. Customers will increasingly
+expect that, as products, electricity and natural gas will
+include an information component. Suppliers will compete
+with one another on the basis of their efficiency in capturing
+and using information about their customers and their supply
+chains. Companies who can manage this shift to
+information-based competition will be able to exercise
+advantages out of proportion to the physical and marketing
+resources of their competitors.
+
+Therefore, the ultimate winners in the energy and utilities
+industries will not just be low-cost producers; they will be the
+companies with the ability to harness information technology
+and the drive to leverage this advantage.
+
+
+
+Table of Contents
+Preface
+
+Chapter One
+
+     Introduction
+
+          Aberdeen Industry Services - Utilities
+          Why This Report is About Electricity
+          Market Size
+          Business Conditions in the Utility Market
+          Restructuring Decisions
+          Audience for this Report
+
+Chapter Two
+
+     Industry Portrait
+
+          Market Participants
+          Generation Firms (GENCos)
+          Transmission Companies (TRANSCos)
+          Distribution Companies (DISCos)
+          Power Marketers
+          Other Entities
+          Other Market Participants
+          Energy Service Companies
+          Meter Data Companies
+
+Chapter Three
+
+     Key Aberdeen Findings
+
+Chapter Four
+
+     Software Applications and IT Infrastructures
+
+          The Role of Information Technology in
+          Utilities
+          External Factors Remain Influential on
+          IT
+          Categories of Applications
+          Explanation of Categories
+          Converging IT Decisions and Goals
+          Core Utility-Specific Applications
+          High-Power Electrical Systems
+          Operational Requirements for IT
+          Regional Reliability Councils
+Chapter Five
+
+    Energy Management Systems
+
+          SCADA
+          Distributed Generation in the Future
+
+Chapter Six
+
+    Transaction Management Systems
+
+          Forward Trading
+          Financial Market Models are Driving
+          Deregulation
+          The Effects of New Commodity Markets
+          Transactions for Transmission
+          Current Trends in Electricity Trading
+          OASIS Electricity Transmission
+          Reservation Management
+          OASIS as a Trade Enabling System
+          Operational Challenges for OASIS
+          The "ISO" and "PX"
+
+Chapter Seven
+
+    Extensively Used Technologies
+
+          Facilities Management
+          Geographic Information Systems
+          Object Technology
+          Customer Information Systems
+          Call Centers, Billing and Customer
+          Information Billing
+          Automatic Meter Reading Networks
+          Near-Term Market Opportunities
+          Created by AMR
+          Long-term Opportunities From AMR
+
+Chapter Eight
+
+    Use and Customization of Business Applications
+
+          The Utility Supply Chain
+          Existing IT Infrastructure
+          Technical Computing
+          Business Systems
+          Communications
+          Telecommunications
+          New Business
+          Impact of Major IT Trends
+          The Internet
+          Year 2000
+          Transition to Open Systems
+
+Chapter Nine
+
+    Vendor Profiles
+
+          ABB Systems Control Division
+          Altra Energy Technologies, L.L.C.
+          Andersen Consulting L.L.P.
+          Bentley Systems, Inc.
+          CellNet Data Systems, Inc.
+          EnergyVision
+          EnerLink Information Services
+          Hewlett-Packard Telecommunications &
+          Utilities
+          IBM Utility and Energy Services
+          Indus International
+          J.D. Edwards World Solutions Company
+          Logica Inc. Energy & Utilities
+          Science Applications International
+          Corporation
+          SAP America, Inc.
+          SCT Utility Systems
+          Smallworld Systems Inc.
+          TransEnergy Management, Inc.
+          Unisys Corporation
+          Valmet Automation
+
+
+FIGURES
+
+Figure 1: Industry Structure
+Figure 2: Application Categories
+Figure 3: Integration and Tighter Time Cycles
+Figure 4: Transmission and Distribution
+Figure 5: NERC Regional Council Map
+Figure 6: Transactions and Delivery
+Figure 7: Basic Model for an OASIS Node
+Figure 8: The New Market Model for Electricity
+Figure 9: Call Centers Serving Traditional Utility Needs
+Figure 10: New Possibilities for IT-Based Energy
+Services
+                      Click here to order Utilities Transformed: The Role
+                      of IT in Reshaping the Energy Business 1998
+                      Edition
+
+
+
+Aberdeen Group, One Boston Place, Boston, MA 02108
+All material copyright © 1996-1999 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+

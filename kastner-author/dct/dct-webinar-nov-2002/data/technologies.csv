@@ -11,7 +11,7 @@
 "sony-cocoon","Sony CoCoon","platform","Sony","2003-2006","emerging","discontinued","dct-webinar-nov-2002","Japan-market network-connected PVR"
 "fair-use-drm","Fair Use DRM","framework","multi-vendor","2002-present","emerging","active","dct-webinar-nov-2002","Media Center requirement"
 "802-11a","IEEE 802.11a","protocol","Wi-Fi Alliance","2001-2010","emerging","legacy-supported","dct-webinar-nov-2002","Recommended 5GHz spectrum of choice"
-"802-11b","IEEE 802.11b","protocol","Wi-Fi Alliance","1999-2010","mature","legacy","dct-webinar-nov-2002","Existing 2.4GHz standard"
+"wifi-802-11b","IEEE 802.11b","protocol","Wi-Fi Alliance","1999-2010","mature","legacy","dct-webinar-nov-2002","Existing 2.4GHz standard"
 "802-11g","IEEE 802.11g","protocol","Wi-Fi Alliance","2003-2015","emerging","legacy-supported","dct-webinar-nov-2002","Emerging 2.4GHz 54 Mbps"
 "bluetooth","Bluetooth","protocol","Bluetooth SIG","2000-present","emerging","active","dct-webinar-nov-2002","PAN wireless"
 "home-pna","HomePNA","protocol","HomePNA Alliance","1999-2007","mature","legacy","dct-webinar-nov-2002","Phone-line networking"

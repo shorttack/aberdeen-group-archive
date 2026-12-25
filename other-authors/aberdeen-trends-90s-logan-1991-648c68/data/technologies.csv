@@ -8,7 +8,7 @@
 "ace-consortium","Advanced Computing Environment (ACE) consortium","industry-consortium","MIPS et al.","1991-1992","emerging","defunct","aberdeen-trends-90s-logan-1991-648c68","MIPS/Compaq/DEC/SCO consortium for RISC reference platform; 1991 Aberdeen deck context"
 "ibm-big-pink","IBM 'Big Pink' / Workplace OS / Pink","operating-system","IBM/Apple","1991-1996","vaporware","defunct","aberdeen-trends-90s-logan-1991-648c68","Taligent OS effort; 1991 Aberdeen deck cites as ACE counter-platform"
 "sun-solaris","Sun Solaris (SunOS 5)","operating-system","Sun Microsystems","1992-present","emerging","legacy-still-shipping","aberdeen-trends-90s-logan-1991-648c68","1991 Aberdeen deck forecasts Solaris by 1994 desktop position"
-"microsoft-nt","Microsoft Windows NT","operating-system","Microsoft","1993-2000s","emerging","evolved-into-modern-windows","aberdeen-trends-90s-logan-1991-648c68","1991 Aberdeen Logan deck forecasts MS-NT by 1994"
+"microsoft-windows-nt","Microsoft Windows NT","operating-system","Microsoft","1993-2000s","emerging","evolved-into-modern-windows","aberdeen-trends-90s-logan-1991-648c68","1991 Aberdeen Logan deck forecasts MS-NT by 1994"
 "ms-dos","MS-DOS","operating-system","Microsoft","1981-2000","shipping","legacy","aberdeen-trends-90s-logan-1991-648c68","1991 Aberdeen deck baseline desktop OS"
 "os-2","OS/2","operating-system","IBM/Microsoft","1987-2006","shipping","legacy","aberdeen-trends-90s-logan-1991-648c68","1991 Aberdeen deck mid-functionality desktop OS option"
 "object-oriented-technology","Object-oriented technology (general)","software-paradigm","industry-standard","1980s-2000s","emerging","shipping","aberdeen-trends-90s-logan-1991-648c68","1993 Aberdeen MFA deck — 'requirement 3-5 years out'"

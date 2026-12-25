@@ -10,7 +10,7 @@
 "uniface","UNIFACE","framework","Compuware","1985-2015","mature","legacy-supported","qacenter-automated-software-quality-from-start-to--b7003b","Compuware's application development environment; part of Build-Test-Implement-Manage cycle with QACenter"
 "ecotools","EcoTOOLS","application","Compuware","1993-2005","mature","obsolete","qacenter-automated-software-quality-from-start-to--b7003b","Application and database management environment; part of Compuware lifecycle suite"
 "windows-nt","Windows NT","platform","Microsoft","1993-2000","emerging","obsolete","qacenter-automated-software-quality-from-start-to--b7003b","Referenced as supported platform for QACenter tools"
-"java","Java","language","Sun Microsystems","1995-present","emerging","active","qacenter-automated-software-quality-from-start-to--b7003b","Referenced as Internet/Web testing target for QACenter"
+"java-platform","Java","language","Sun Microsystems","1995-present","emerging","active","qacenter-automated-software-quality-from-start-to--b7003b","Referenced as Internet/Web testing target for QACenter"
 "oracle-developer-2000","Oracle Developer/2000","framework","Oracle","1994-2003","mature","obsolete","qacenter-automated-software-quality-from-start-to--b7003b","Client-server application development tool; tight QACenter integration cited as future requirement"
 "powerbuilder","PowerBuilder","framework","Sybase","1991-present","mature","legacy-supported","qacenter-automated-software-quality-from-start-to--b7003b","Supported ADE for QACenter testing; now owned by SAP"
 "visual-basic","Microsoft Visual Basic","language","Microsoft","1991-2008","mature","legacy-supported","qacenter-automated-software-quality-from-start-to--b7003b","Supported ADE for QACenter testing"

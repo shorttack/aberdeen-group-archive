@@ -1,1 +1,12 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJPcmFjbGUgRGV2ZWxvcGVyLzIwMDAgQ2xpZW50LVNlcnZlciBEZXZlbG9wbWVudCBFbnZpcm9ubWVudCIsCiAgImRlc2NyaXB0aW9uIjogIjE5OTcgQWJlcmRlZW4gR3JvdXAgZXZhbHVhdGlvbiBvZiBPcmFjbGUgRGV2ZWxvcGVyLzIwMDAgQ0FERSBpbmNsdWRpbmcgRm9ybXMsIFJlcG9ydHMsIGFuZCBHcmFwaGljcyBjb21wb25lbnRzIGFuZCBJbnRlcm5ldCBkZXBsb3ltZW50IGNhcGFiaWxpdGllcy4iLAogICJjcmVhdG9yIjogeyJAdHlwZSI6ICJPcmdhbml6YXRpb24iLCAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCJ9LAogICJkYXRlUHVibGlzaGVkIjogIjE5OTctMDYtMDQiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAidXJsIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMzA0NS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny9vcmFjbGUzL2JvZHkuaHRtIiwKICAia2V5d29yZHMiOiBbIk9yYWNsZSBEZXZlbG9wZXIvMjAwMCIsICJDQURFIiwgIk9yYWNsZSBGb3JtcyIsICJjbGllbnQtc2VydmVyIiwgImFwcGxpY2F0aW9uIGRldmVsb3BtZW50IiwgIkFiZXJkZWVuIEdyb3VwIiwgIjE5OTciXSwKICAidGVtcG9yYWxDb3ZlcmFnZSI6ICIxOTk3Igp9Cg==
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Oracle Developer/2000 Client-Server Development Environment",
+  "description": "1997 Aberdeen Group evaluation of Oracle Developer/2000 CADE including Forms, Reports, and Graphics components and Internet deployment capabilities.",
+  "creator": {"@type": "Organization", "name": "Aberdeen Group"},
+  "datePublished": "1997-06-04",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://web.archive.org/web/19970604113045/http://www.aberdeen.com:80/secure/profiles/1997/oracle3/body.htm",
+  "keywords": ["Oracle Developer/2000", "CADE", "Oracle Forms", "client-server", "application development", "Aberdeen Group", "1997"],
+  "temporalCoverage": "1997"
+}

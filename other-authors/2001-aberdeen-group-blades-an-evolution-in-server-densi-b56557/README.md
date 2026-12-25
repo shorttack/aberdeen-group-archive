@@ -1,1 +1,71 @@
-IyBCbGFkZXM6IEFuIEV2b2x1dGlvbiBpbiBTZXJ2ZXIgRGVuc2l0eQoKKipBYmVyZGVlbiBHcm91cCBJblNpZ2h0IHwgTm92ZW1iZXIgMjAwMSoqCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBTdHVkeSBJRCB8IGAyMDAxLWFiZXJkZWVuLWdyb3VwLWJsYWRlcy1hbi1ldm9sdXRpb24taW4tc2VydmVyLWRlbnNpLWI1NjU1N2AgfAp8IEF1dGhvciB8IFRvbSBNYW50ZXIgfAp8IERhdGUgfCAyMDAxLTExLTAxIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBzZXJ2ZXItaGFyZHdhcmUgfAp8IE1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGV4cGVydC1vcGluaW9uIHwKfCBMaWNlbnNlIHwgQ0MtQlktNC4wIHwKfCBJbXBvcnRhbmNlIHwgKipoaWdoKiogfAp8IFJlbGV2YW5jZSB8ICoqbWVkaXVtKiogfAp8IFByZXNjaWVuY2UgfCAqKmhpZ2gqKiB8CgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBJblNpZ2h0IGV4YW1pbmVzIGJsYWRlIHNlcnZlcnMgYXMgYW4gZW1lcmdpbmcgZm9ybSBmYWN0b3Igb2ZmZXJpbmcgMzAtNTAlIGNvc3Qgc2F2aW5ncyBvdmVyIGNvbnZlbnRpb25hbCByYWNrIGRlc2lnbnMgd2hlbiBkZXBsb3llZCBhcyBlZGdlIHNvbHV0aW9ucy4gVGhlIHN0dWR5IGV2YWx1YXRlcyB0aGUgYmxhZGUgc2VydmVyIHBhcmFkaWdtIGFuZCBhc3NlcnRzIHRoYXQgbG9uZy10ZXJtIHN1Y2Nlc3Mgd2lsbCBkZXBlbmQgb24gaG93IGVmZmVjdGl2ZWx5IHN1cHBsaWVycyBhbmQgSVMgYnV5ZXJzIGRlc2lnbiBibGFkZS1zZXJ2ZXIgYW5kIGJhY2stZW5kIHN0b3JhZ2UgYXJjaGl0ZWN0dXJlcy4gUHVibGlzaGVkIE5vdmVtYmVyIDIwMDEsIGl0IGlzIGFtb25nIHRoZSBlYXJsaWVzdCBhbmFseXN0IGFzc2Vzc21lbnRzIG9mIHRoZSBibGFkZSBzZXJ2ZXIgY2F0ZWdvcnkuCgojIyBEYXRhIFRhYmxlcwoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgYW5kIGFzc2Vzc21lbnRzIHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgNiB8IENvbXBhbmllcyBhbmQgb3JnYW5pemF0aW9ucyByZWZlcmVuY2VkIHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDUgfCBUZWNobm9sb2dpZXMgZGlzY3Vzc2VkIHwKfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDEwIHwgQW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMsIHByZWRpY3Rpb25zLCBvdXRjb21lcyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDE4IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCiMjIExvYWQgRXhhbXBsZSAoUHl0aG9uKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKCnN0dWRpZXMgPSBwZC5yZWFkX2NzdigiZGF0YS9zdHVkaWVzLmNzdiIpCmVudGl0aWVzID0gcGQucmVhZF9jc3YoImRhdGEvZW50aXRpZXMuY3N2IikKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3YoImRhdGEvdGVjaG5vbG9naWVzLmNzdiIpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KCJkYXRhL29ic2VydmF0aW9ucy5jc3YiKQpjb2RlcyA9IHBkLnJlYWRfY3N2KCJkYXRhL2NvZGVzLmNzdiIpCgpwcmludChmIlN0dWR5OiB7c3R1ZGllc1sndGl0bGUnXS5pbG9jWzBdfSIpCnByaW50KGYiT2JzZXJ2YXRpb25zOiB7bGVuKG9ic2VydmF0aW9ucyl9IikKcHJpbnQob2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10udmFsdWVfY291bnRzKCkpCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBEZW1vIEFuYWx5c2lzCgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgojIyBDaXRhdGlvbgoKPiBNYW50ZXIsIFRvbS4gIkJsYWRlczogQW4gRXZvbHV0aW9uIGluIFNlcnZlciBEZW5zaXR5LiIgQWJlcmRlZW4gR3JvdXAgSW5TaWdodCwgTm92ZW1iZXIgMjAwMS4KPiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMjA1MTM0ODQyL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2NvbXBhbnkvaG90dG9waWNzL2JsYWRlcy9ibGFkZXMyLmh0bQo+IERhdGFzZXQgYXJjaGl2ZWQgYnkgQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSBwcm9qZWN0LCAyMDI2LiBMaWNlbnNlOiBDQy1CWS00LjAuCj4gRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KCiMjIE1ldGhvZG9sb2d5CgpUaGlzIEFiZXJkZWVuIEluU2lnaHQgdXNlZCBpbmR1c3RyeSBhbmFseXNpcyBhbmQgZXhwZXJ0IG9waW5pb24gdG8gZXZhbHVhdGUgZmlyc3QtZ2VuZXJhdGlvbiBibGFkZSBzZXJ2ZXIgdGVjaG5vbG9neSBhdCB0aGUgdGltZSBvZiBpdHMgY29tbWVyY2lhbCBpbnRyb2R1Y3Rpb24uIFRoZSBzdHVkeSBhc3Nlc3NlZCBjb3N0IHNhdmluZ3MgcG90ZW50aWFsLCBhcmNoaXRlY3R1cmFsIHJlcXVpcmVtZW50cywgYW5kIGxvbmctdGVybSBhZG9wdGlvbiBmYWN0b3JzLiBBYmVyZGVlbiBlbXBsb3llZCBpdHMgSW5TaWdodCBmb3JtYXQg4oCUIGEgY29uY2lzZSAofjEsNTAwIHdvcmQpIHRvcGljYWwgYW5hbHlzaXMg4oCUIGZvciByYXBpZCBtYXJrZXQgY29tbWVudGFyeS4K
+# Blades: An Evolution in Server Density
+
+**Aberdeen Group InSight | November 2001**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557` |
+| Author | Tom Manter |
+| Date | 2001-11-01 |
+| Type | market-study |
+| Domain | server-hardware |
+| Methodology | industry-analysis, expert-opinion |
+| License | CC-BY-4.0 |
+| Importance | **high** |
+| Relevance | **medium** |
+| Prescience | **high** |
+
+## Abstract
+
+This Aberdeen InSight examines blade servers as an emerging form factor offering 30-50% cost savings over conventional rack designs when deployed as edge solutions. The study evaluates the blade server paradigm and asserts that long-term success will depend on how effectively suppliers and IS buyers design blade-server and back-end storage architectures. Published November 2001, it is among the earliest analyst assessments of the blade server category.
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata and assessments |
+| `data/entities.csv` | 6 | Companies and organizations referenced |
+| `data/technologies.csv` | 5 | Technologies discussed |
+| `data/observations.csv` | 10 | Analytical observations, predictions, outcomes |
+| `data/codes.csv` | 18 | Controlled vocabulary definitions |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv("data/studies.csv")
+entities = pd.read_csv("data/entities.csv")
+technologies = pd.read_csv("data/technologies.csv")
+observations = pd.read_csv("data/observations.csv")
+codes = pd.read_csv("data/codes.csv")
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Observations: {len(observations)}")
+print(observations['observation_type'].value_counts())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Manter, Tom. "Blades: An Evolution in Server Density." Aberdeen Group InSight, November 2001.
+> Archived: https://web.archive.org/web/20021205134842/http://www.aberdeen.com:80/ab_company/hottopics/blades/blades2.htm
+> Dataset archived by Aberdeen Group Archive project, 2026. License: CC-BY-4.0.
+> DOI: [pending Zenodo deposit]
+
+## Methodology
+
+This Aberdeen InSight used industry analysis and expert opinion to evaluate first-generation blade server technology at the time of its commercial introduction. The study assessed cost savings potential, architectural requirements, and long-term adoption factors. Aberdeen employed its InSight format — a concise (~1,500 word) topical analysis — for rapid market commentary.

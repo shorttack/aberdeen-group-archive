@@ -1,0 +1,46 @@
+The Wayback Machine - https://web.archive.org/web/19981206130756/http://www.aberdeen.com:80/research/abstract/97090159.htm
+
+                                                     Abstract: Proﬁle
+
+                Progress Software Corp.
+
+                Progress Version 8.2 Development
+                Environment
+                Aberdeen research has shown that scalability in data-intensive
+                applications, ﬂexibility in integrating multiple supplier's
+                technologies, and the ability to leverage existing systems and
+                expertise while still incorporating new technology
+                "components" at a reasonable pace are key factors inﬂuencing
+                application development and database technology buyers
+                today.
+
+                Thus, serious considerations for IS buyers in assessing useful
+                application development environments (ADE) include
+                standard scalability, ﬂexibility, and performance
+                measurements as well as new issues, such as legacy and new
+                technology integration, support for application "components",
+                a multitiered architecture, and strong OLTP support. The
+                successful ADE should also provide long-term beneﬁts such
+                as comprehensive software-lifecycle support and effective
+                programmer-productivity techniques.
+
+                Progress Software's Progress Version 8.2 ADE, a client-server
+                development toolset, and the Progress relational database
+                engine, drive effective development and performance features
+                deep into the details. Version 8.2 provides numerous database
+                performance, high-availability, and maintainability
+                enhancements, as well as a suite of powerful new reporting
+                tools and extended application deployment options, such as
+                interoperability with Visual basic applications. Aberdeen's
+                conclusion is that Progress 8.2 brings new performance and
+                scalability improvements to users that allow them to scale
+                proven applications up into the enterprise and at the same
+                time exploit innovative technology and platforms, such as
+                Java and the Web, for building new applications.
+
+                         Request a copy of this Aberdeen publication
+
+                                                             Karen D. Moser
+
+                                                              Contact Aberdeen
+

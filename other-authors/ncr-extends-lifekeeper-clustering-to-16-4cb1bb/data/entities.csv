@@ -1,0 +1,20 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"idc","IDC (International Data Corporation)","company","technology research and advisory","unknown","International Data Corporation remains division of IDG; IDG taken private by Blackstone 2021","1964-present","Founded 1964. Dominated market sizing and forecasting; owned quantitative shipment/revenue/market-share data. Tom Willmott came from IDC.
+---
+[merged from e89-09] Described as 'official numbers keeper of the industry'; Aberdeen frequently uses IDC data.
+---
+[merged from idc-corp] Framingham MA IT market research firm; IDG sister company
+---
+[merged from idc-corporation] Source of Asian server market data: $1.3B Q1 2002 (excl. Japan), -7% YoY
+---
+[merged from idc-research] IT market intelligence firm; cited in 1995 AT&T WorldMark ad","ncr-extends-lifekeeper-clustering-to-16-4cb1bb"
+"ncr-corporation","NCR Corporation","software-vendor","Enterprise IT Hardware/Data Warehousing","active (split)","Spun out of AT&T 1996; later split NCR/NCR Voyix 2023","1884-present","Subject company; acquired by AT&T 1991; spun off 1996 as independent NCR; at time of study selling NT-based HATP servers; exited commodity server market post-2000; split into NCR Voyix (digital commerce) and NCR Atleos (ATM/banking) in 2023
+---
+[merged from ncr] Added NT value in systems management and transaction processing but AT&T split raised long-term viability questions
+---
+[merged from ncr-corp] Dayton OH; spun off from AT&T 1996; banking/retail systems","ncr-extends-lifekeeper-clustering-to-16-4cb1bb"
+"peter-s-kastner","Peter S. Kastner","analyst","technology consulting / industry analysis","historical","[none]","1981-1987 (at Stratus)","Co-founder of Aberdeen Group; shifted role from direct client delivery to research strategy and analyst development; kept Intel as retainer during 2003-2006 transition; returned in 2006 to drive SOA research; departed mid-2007 after completing nine SOA studies.
+---
+[merged from analyst-kastner-peter] Fall for the Siren-Song Price of  Under-Powered Desktop PCs|Kastner, Peter|Impact|| |Sep-98|DataExecutives International: A unique Com
+---
+[merged from peter-kastner] Research VP and Co-Founder, Enterprise Technology Research, Aberdeen Group; 18 years at Aberdeen; founder of Transaction Processing Council; named top 5 sought analysts by MediaMap 2003; Aberdeen board member; 2H 2006 research focused on BPM and real-time operational decision-making","ncr-extends-lifekeeper-clustering-to-16-4cb1bb"

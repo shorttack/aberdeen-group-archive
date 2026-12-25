@@ -1,1 +1,80 @@
-IyBDQSBEb2VzIHRoZSBSaWdodCBUaGluZzsgQ3VzdG9tZXJzIFNheSBDUk8gUm9ja3MKCkFiZXJkZWVuIEdyb3VwIEluU2lnaHQgfCBOb3ZlbWJlciAyMDAxIHwgQXV0aG9yOiBWYWxlcmllIE8nQ29ubmVsbAoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKlN0dWR5IElEKiogfCAyMDAyLWNhLWRvZXMtdGhlLXJpZ2h0LXRoaW5nLWN1c3RvbWVycy1zYXktY3JvLXJvY2tzLTFmYzFkNyB8CnwgKipBdXRob3IqKiB8IFZhbGVyaWUgTydDb25uZWxsIHwKfCAqKkRhdGUqKiB8IE5vdmVtYmVyIDIwMDEgfAp8ICoqVHlwZSoqIHwgSW5TaWdodCAoQWJlcmRlZW4gSW1wYWN0KSB8CnwgKipEb21haW4qKiB8IEVudGVycHJpc2UgU29mdHdhcmUgLyBDUk0gfAp8ICoqTWV0aG9kb2xvZ3kqKiB8IEluZHVzdHJ5IEFuYWx5c2lzLCBGaWVsZCBSZXNlYXJjaCB8CnwgKipMaWNlbnNlKiogfCBDQy1CWS00LjAgfAp8ICoqU291cmNlKiogfCBBYmVyZGVlbiBHcm91cCBBcmNoaXZlIHwKCi0tLQoKIyMgQWJzdHJhY3QKCkNvbXB1dGVyIEFzc29jaWF0ZXMgKENBKSB1bmRlcnRvb2sgYSBtYWpvciBpbnRlcm5hbCByZWZvcm0gcHJvZ3JhbSBiZWdpbm5pbmcgaW4gMTk5OSB0byBhZGRyZXNzIHN5c3RlbWljIHdlYWtuZXNzZXMgaW4gaXRzIHByb2R1Y3RzLCBwcm9jZXNzZXMsIGFuZCBjdXN0b21lciByZWxhdGlvbnMuIFRoZSBjZW50ZXJwaWVjZSBvZiB0aGlzIHRyYW5zZm9ybWF0aW9uIHdhcyB0aGUgQ2xpZW50IFJlbGF0aW9ucyBPcmdhbml6YXRpb24gKENSTyksIGEgbm9uLXF1b3RhLWNhcnJ5aW5nIHNlcnZpY2UgdW5pdCBmb2N1c2VkIG9uIGFjaGlldmluZyBjdXN0b21lciBzYXRpc2ZhY3Rpb24gYW5kIHRydXN0LiBUaGlzIEFiZXJkZWVuIEluU2lnaHQgZG9jdW1lbnRzIHRoZSBDUk8gaW5pdGlhdGl2ZSB3aXRoIGN1c3RvbWVyIHRlc3RpbW9uaWFscyBhbmQgcG9zaXRpb25zIENBIGFzIGEgc3Vic3RhbnRpYWxseSByZWZvcm1lZCBlbnRlcnByaXNlIHNvZnR3YXJlIHZlbmRvci4KCi0tLQoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgYW5kIGFzc2Vzc21lbnQgcmF0aW5ncyB8CnwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IDMgfCBPcmdhbml6YXRpb25zIHJlZmVyZW5jZWQgKENBLCBBYmVyZGVlbiBHcm91cCwgQ1JPKSB8CnwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCAyIHwgVGVjaG5vbG9naWVzIHJlZmVyZW5jZWQgfAp8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgMTMgfCBTdHJ1Y3R1cmVkIGFuYWx5dGljYWwgb2JzZXJ2YXRpb25zIHwKfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMTggfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKLS0tCgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvc3R1ZGllcy5jc3YnKSkKZW50aXRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvZW50aXRpZXMuY3N2JykpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS90ZWNobm9sb2dpZXMuY3N2JykpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykpCmNvZGVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL2NvZGVzLmNzdicpKQoKcHJpbnQoZiJTdHVkeToge3N0dWRpZXNbJ3RpdGxlJ10uaWxvY1swXX0iKQpwcmludChmIk9ic2VydmF0aW9uczoge2xlbihvYnNlcnZhdGlvbnMpfSIpCnByaW50KG9ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddLnZhbHVlX2NvdW50cygpKQpgYGAKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIENpdGF0aW9uCgo+IE8nQ29ubmVsbCwgVi4gKDIwMDEpLiAqQ0EgRG9lcyB0aGUgUmlnaHQgVGhpbmc7IEN1c3RvbWVycyBTYXkgQ1JPIFJvY2tzKi4gQWJlcmRlZW4gR3JvdXAgSW5TaWdodCwgTm92ZW1iZXIgMjAwMS4KPiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMjE3MDMyNjMxL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAxLzExLzExMDEwMDIwLmh0bQo+IERhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KPiBMaWNlbnNlOiBDQy1CWS00LjAg4oCUIGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvCgotLS0KCiMjIE1ldGhvZG9sb2d5IFN1bW1hcnkKClRoaXMgSW5TaWdodCBlbXBsb3llZCBpbmR1c3RyeSBhbmFseXNpcyBvZiBDQSdzIGludGVybmFsIHJlZm9ybSBwcm9ncmFtIGFuZCBmaWVsZCByZXNlYXJjaCB2aWEgY3VzdG9tZXIgdGVzdGltb25pYWxzIHRvIGFzc2VzcyB0aGUgZWZmZWN0aXZlbmVzcyBvZiB0aGUgQ2xpZW50IFJlbGF0aW9ucyBPcmdhbml6YXRpb24gKENSTykuIFRoZSBzdHVkeSBpcyBub3RhYmxlIGZvciBkb2N1bWVudGluZyB0aGUgbm9uLXF1b3RhIGN1c3RvbWVyIHN1Y2Nlc3MgbW9kZWwgYXMgYW4gb3JnYW5pemF0aW9uYWwgaW5ub3ZhdGlvbiwgYW50aWNpcGF0aW5nIG1vZGVybiBDdXN0b21lciBTdWNjZXNzIE1hbmFnZW1lbnQgKENTTSkgcHJhY3RpY2VzIGJ5IG92ZXIgYSBkZWNhZGUuCg==
+# CA Does the Right Thing; Customers Say CRO Rocks
+
+Aberdeen Group InSight | November 2001 | Author: Valerie O'Connell
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7 |
+| **Author** | Valerie O'Connell |
+| **Date** | November 2001 |
+| **Type** | InSight (Aberdeen Impact) |
+| **Domain** | Enterprise Software / CRM |
+| **Methodology** | Industry Analysis, Field Research |
+| **License** | CC-BY-4.0 |
+| **Source** | Aberdeen Group Archive |
+
+---
+
+## Abstract
+
+Computer Associates (CA) undertook a major internal reform program beginning in 1999 to address systemic weaknesses in its products, processes, and customer relations. The centerpiece of this transformation was the Client Relations Organization (CRO), a non-quota-carrying service unit focused on achieving customer satisfaction and trust. This Aberdeen InSight documents the CRO initiative with customer testimonials and positions CA as a substantially reformed enterprise software vendor.
+
+---
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata and assessment ratings |
+| `data/entities.csv` | 3 | Organizations referenced (CA, Aberdeen Group, CRO) |
+| `data/technologies.csv` | 2 | Technologies referenced |
+| `data/observations.csv` | 13 | Structured analytical observations |
+| `data/codes.csv` | 18 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Observations: {len(observations)}")
+print(observations['observation_type'].value_counts())
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> O'Connell, V. (2001). *CA Does the Right Thing; Customers Say CRO Rocks*. Aberdeen Group InSight, November 2001.
+> Archived: https://web.archive.org/web/20021217032631/http://www.aberdeen.com:80/ab_abstracts/2001/11/11010020.htm
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+
+---
+
+## Methodology Summary
+
+This InSight employed industry analysis of CA's internal reform program and field research via customer testimonials to assess the effectiveness of the Client Relations Organization (CRO). The study is notable for documenting the non-quota customer success model as an organizational innovation, anticipating modern Customer Success Management (CSM) practices by over a decade.

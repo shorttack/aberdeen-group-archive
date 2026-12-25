@@ -1,0 +1,6 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
+"eai","Enterprise Application Integration (EAI)","application","various (webMethods/TIBCO/Vitria/SeeBeyond)","1990s-2000s","emerging","displaced-by-api-economy","2026-kastner-erp-beyond-sap",""
+"erp","Enterprise Resource Planning (ERP)","application","Various (SAP Oracle PeopleSoft Baan)","1990s-present","current","dominant","2026-kastner-erp-beyond-sap",""
+"peoplesoft-crm","PeopleSoft CRM","application","PeopleSoft -> Oracle","2001-2010","emerging","legacy-supported","2026-kastner-erp-beyond-sap",""
+"sap-r3","SAP R/3 (mixed applications)","enterprise-suite","SAP AG","1992-present","mainstream","evolved-to-SAP-S4HANA","2026-kastner-erp-beyond-sap",""
+"service-oriented-architecture","Service-Oriented Architecture (SOA)","architecture-framework","industry-standard","2000-present","emerging","legacy-supplanted","2026-kastner-erp-beyond-sap",""

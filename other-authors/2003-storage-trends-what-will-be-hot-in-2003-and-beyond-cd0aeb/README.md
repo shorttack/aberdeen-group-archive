@@ -1,1 +1,62 @@
-IyBTdG9yYWdlIFRyZW5kczogV2hhdCBXaWxsIEJlIEhvdCBpbiAyMDAzIOKAlCBBbmQgQmV5b25kCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUg4oCUIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgdjEzKioKCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IFN0dWR5IElEIHwgMjAwMy1zdG9yYWdlLXRyZW5kcy13aGF0LXdpbGwtYmUtaG90LWluLTIwMDMtYW5kLWJleW9uZC1jZDBhZWIgfAp8IEF1dGhvciB8IERhdmlkIEhpbGwgfAp8IERhdGUgfCAyMDAyLTEyLTMxIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBzdG9yYWdlLWluZnJhc3RydWN0dXJlIHwKfCBNZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBleHBlcnQtb3BpbmlvbiwgY29tcGV0aXRpdmUtcHJvZmlsaW5nIHwKfCBMaWNlbnNlIHwgQ0MtQlktNC4wIHwKfCBJbXBvcnRhbmNlIHwgKipoaWdoKiogfAp8IFJlbGV2YW5jZSB8ICoqaGlnaCoqIHwKfCBQcmVzY2llbmNlIHwgKipoaWdoKiogfAoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwIGFuYWx5c3QgRGF2aWQgSGlsbCBmb3JlY2FzdHMgdGhlIHN0b3JhZ2UgaW5mcmFzdHJ1Y3R1cmUgbGFuZHNjYXBlIGZvciAyMDAzIGFuZCBiZXlvbmQsIGlkZW50aWZ5aW5nIGEgbG9uZy10ZXJtIHRyYW5zZm9ybWF0aW9uIG9mIHRoZSBkYXRhIGNlbnRlciB0aHJvdWdoIHN0b3JhZ2UgYXV0b21hdGlvbiwgcmVzb3VyY2UgcG9vbGluZywgcHJvdmlzaW9uaW5nLCBhbmQgcG9saWN5LWRyaXZlbiBtYW5hZ2VtZW50LiBJbiB0aGUgc2hvcnQgdGVybSwgSGlsbCBwcmVkaWN0cyBidXllcnMgd2lsbCBmb2N1cyBvbiBzdG9yYWdlIHN0YXBsZXMgKFNBTiwgTkFTLCBpU0NTSSwgYmFja3VwL3Jlc3RvcmUsIHRhcGUgYXV0b21hdGlvbiwgZGlzayBhcnJheXMpLiBUaGUgc3R1ZHkgaW50cm9kdWNlcyB0aGUgIklUIHV0aWxpdHkiIGFuZCAic3RvcmFnZSB1dGlsaXR5IiBjb25jZXB0LCBhbnRpY2lwYXRpbmcgY2xvdWQgc3RvcmFnZSBieSBzZXZlcmFsIHllYXJzLgoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBTdHVkaWVzIHwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfAp8IEVudGl0aWVzIHwgZGF0YS9lbnRpdGllcy5jc3YgfCA3IHwKfCBUZWNobm9sb2dpZXMgfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCA5IHwKfCBPYnNlcnZhdGlvbnMgfCBkYXRhL29ic2VydmF0aW9ucy5jc3YgfCAxNSB8CnwgQ29kZXMgfCBkYXRhL2NvZGVzLmNzdiB8IDE4IHwKCiMjIFB5dGhvbiBMb2FkIEV4YW1wbGUKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmltcG9ydCBvcwoKYmFzZSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9zdHVkaWVzLmNzdicpKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpKQoKcHJpbnQoZiJTdHVkeToge3N0dWRpZXNbJ3RpdGxlJ10uaWxvY1swXX0iKQpwcmludChmIlByZXNjaWVuY2U6IHtzdHVkaWVzWydwcmVzY2llbmNlJ10uaWxvY1swXX0iKQpwcmludChmIlxuT2JzZXJ2YXRpb24gdHlwZXM6XG57b2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10udmFsdWVfY291bnRzKCl9IikKYGBgCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIENpdGF0aW9uCgo+IEhpbGwsIERhdmlkLiAiU3RvcmFnZSBUcmVuZHM6IFdoYXQgV2lsbCBCZSBIb3QgaW4gMjAwMyDigJQgQW5kIEJleW9uZC4iIEFiZXJkZWVuIEdyb3VwIEluU2lnaHQsIERlY2VtYmVyIDMxLCAyMDAyLiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDQwMjA2MTcyNTA5L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzEyLzEyMDIwMDA4Lmh0bS4gUGFja2FnZWQgdW5kZXIgQ0MtQlktNC4wLiBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQoKIyMgUHJlc2NpZW5jZSBOb3RlCgpUaGlzIHN0dWR5IHJlY2VpdmVkIGEgSElHSCBwcmVzY2llbmNlIHJhdGluZy4gSGlsbCdzIDIwMDIgcHJlZGljdGlvbnMgYWJvdXQgc3RvcmFnZSBhdXRvbWF0aW9uLCB0aGUgSVQgdXRpbGl0eSBtb2RlbCwgaVNDU0kgYWRvcHRpb24sIGFuZCBkYXRhIGNlbnRlciByZS1hcmNoaXRlY3R1cmUgYWxsIHByb3ZlZCBjb3JyZWN0LiBUaGUgIklUIHV0aWxpdHkiIGNvbmNlcHQgZGlyZWN0bHkgcHJlZmlndXJlZCBjbG91ZCBzdG9yYWdlIChBV1MgUzMgbGF1bmNoZWQgMjAwNikuIFRoZSB3b3JsZHdpZGUgZXh0ZXJuYWwgZGlzayBzdG9yYWdlIG1hcmtldCBncmV3IDYlIHRvICQxMi44OUIgaW4gMjAwMyBhbmQgYWNjZWxlcmF0ZWQgdG8gNy45JSBncm93dGggaW4gMjAwNCwgY29uc2lzdGVudCB3aXRoIEhpbGwncyBvcHRpbWlzdGljIG5lYXItdGVybSBvdXRsb29rLgo=
+# Storage Trends: What Will Be Hot in 2003 — And Beyond
+
+**Aberdeen Group Archive — Frictionless Data Package v13**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2003-storage-trends-what-will-be-hot-in-2003-and-beyond-cd0aeb |
+| Author | David Hill |
+| Date | 2002-12-31 |
+| Type | market-study |
+| Domain | storage-infrastructure |
+| Methodology | industry-analysis, expert-opinion, competitive-profiling |
+| License | CC-BY-4.0 |
+| Importance | **high** |
+| Relevance | **high** |
+| Prescience | **high** |
+
+## Abstract
+
+Aberdeen Group analyst David Hill forecasts the storage infrastructure landscape for 2003 and beyond, identifying a long-term transformation of the data center through storage automation, resource pooling, provisioning, and policy-driven management. In the short term, Hill predicts buyers will focus on storage staples (SAN, NAS, iSCSI, backup/restore, tape automation, disk arrays). The study introduces the "IT utility" and "storage utility" concept, anticipating cloud storage by several years.
+
+## Data Tables Summary
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 7 |
+| Technologies | data/technologies.csv | 9 |
+| Observations | data/observations.csv | 15 |
+| Codes | data/codes.csv | 18 |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Prescience: {studies['prescience'].iloc[0]}")
+print(f"\nObservation types:\n{observations['observation_type'].value_counts()}")
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Hill, David. "Storage Trends: What Will Be Hot in 2003 — And Beyond." Aberdeen Group InSight, December 31, 2002. Archived: https://web.archive.org/web/20040206172509/http://www.aberdeen.com:80/ab_abstracts/2002/12/12020008.htm. Packaged under CC-BY-4.0. DOI: [pending Zenodo deposit]
+
+## Prescience Note
+
+This study received a HIGH prescience rating. Hill's 2002 predictions about storage automation, the IT utility model, iSCSI adoption, and data center re-architecture all proved correct. The "IT utility" concept directly prefigured cloud storage (AWS S3 launched 2006). The worldwide external disk storage market grew 6% to $12.89B in 2003 and accelerated to 7.9% growth in 2004, consistent with Hill's optimistic near-term outlook.

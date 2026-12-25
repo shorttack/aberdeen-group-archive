@@ -1,1 +1,44 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJCZXlvbmQgV2luZG93cyA4LVdheSBTZXJ2ZXJzOiBXaHkgQnVzaW5lc3NlcyBBcmUgRGVwbG95aW5nIHRoZSBVbmlzeXMgRVM3MDAwIiwKICAiZGVzY3JpcHRpb24iOiAiVGhpcyBBYmVyZGVlbiBFeGVjdXRpdmUgV2hpdGUgUGFwZXIgYnkgUGV0ZXIgS2FzdG5lciwgcHVibGlzaGVkIEp1bHkgMjAwMiwgZXhhbWluZXMgdGhlIGJ1c2luZXNzIGNhc2UgZm9yIHNlcnZlciByZS1jZW50cmFsaXphdGlvbiBvbnRvIGxhcmdlLCByZWxpYWJsZSBzeXN0ZW1zLCB3aXRoIHNwZWNpZmljIGZvY3VzIG9uIHRoZSBVbmlzeXMgRVM3MDAwIDMyLXdheSBDTVAgc2VydmVyIHJ1bm5pbmcgV2luZG93cyAyMDAwIERhdGFjZW50ZXIgU2VydmVyLiBUaGUgcGFwZXIgYXJndWVzIHRoYXQgcHJvbGlmZXJhdGluZyB1bmRlcnV0aWxpemVkIHNtYWxsIHNlcnZlcnMgY3JlYXRlIG1hbmFnZW1lbnQgY29tcGxleGl0eSB0aGF0IGRyaXZlcyBlbnRlcnByaXNlcyB0byBjb25zb2xpZGF0ZSBvbnRvIGZld2VyLCBsYXJnZXIgbWFjaGluZXMsIGFuZCBwb3NpdGlvbnMgdGhlIEVTNzAwMCBhcyB0aGUgbGVhZGluZyBwbGF0Zm9ybSBmb3IgV2luZG93cy1iYXNlZCBjb25zb2xpZGF0aW9uLiIsCiAgImNyZWF0b3IiOiB7CiAgICAiQHR5cGUiOiAiUGVyc29uIiwKICAgICJuYW1lIjogIlBldGVyIEthc3RuZXIiCiAgfSwKICAicHVibGlzaGVyIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIKICB9LAogICJkYXRlUHVibGlzaGVkIjogIjIwMDItMDctMDEiLAogICJkYXRlTW9kaWZpZWQiOiAiMjAyNi0wMy0xNSIsCiAgImxpY2Vuc2UiOiAiaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8iLAogICJpc0FjY2Vzc2libGVGb3JGcmVlIjogdHJ1ZSwKICAiZGlzdHJpYnV0aW9uIjogWwogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgImNvbnRlbnRVcmwiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IgogICAgfSwKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvc3R1ZGllcy5jc3YiCiAgICB9CiAgXSwKICAia2V5d29yZHMiOiBbCiAgICAiZW50ZXJwcmlzZS1zZXJ2ZXJzIiwKICAgICJVbmlzeXMgRVM3MDAwIiwKICAgICJXaW5kb3dzIDIwMDAgRGF0YWNlbnRlciBTZXJ2ZXIiLAogICAgIkludGVsIElBLTMyIFNNUCBBcmNoaXRlY3R1cmUiCiAgXSwKICAidGVtcG9yYWxDb3ZlcmFnZSI6ICIyMDAyIiwKICAidmFyaWFibGVNZWFzdXJlZCI6IFsKICAgICJzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiIsCiAgICAidmlhYmlsaXR5LXByZWRpY3Rpb24iLAogICAgInRlY2hub2xvZ3ktYXNzZXNzbWVudCIsCiAgICAiYmVuY2htYXJrLXJlc3VsdCIKICBdLAogICJ1cmwiOiAiaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMDE2MDMyMzU3L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzA3LzA3MDIyNTYxLmh0bSIKfQ==
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Beyond Windows 8-Way Servers: Why Businesses Are Deploying the Unisys ES7000",
+  "description": "This Aberdeen Executive White Paper by Peter Kastner, published July 2002, examines the business case for server re-centralization onto large, reliable systems, with specific focus on the Unisys ES7000 32-way CMP server running Windows 2000 Datacenter Server. The paper argues that proliferating underutilized small servers create management complexity that drives enterprises to consolidate onto fewer, larger machines, and positions the ES7000 as the leading platform for Windows-based consolidation.",
+  "creator": {
+    "@type": "Person",
+    "name": "Peter Kastner"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "datePublished": "2002-07-01",
+  "dateModified": "2026-03-15",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/studies.csv"
+    }
+  ],
+  "keywords": [
+    "enterprise-servers",
+    "Unisys ES7000",
+    "Windows 2000 Datacenter Server",
+    "Intel IA-32 SMP Architecture"
+  ],
+  "temporalCoverage": "2002",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "benchmark-result"
+  ],
+  "url": "https://web.archive.org/web/20021016032357/http://www.aberdeen.com:80/ab_abstracts/2002/07/07022561.htm"
+}

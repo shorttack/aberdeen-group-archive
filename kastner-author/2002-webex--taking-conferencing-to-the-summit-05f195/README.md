@@ -1,1 +1,178 @@
-IyBXZWJFeDogVGFraW5nIENvbmZlcmVuY2luZyB0byB0aGUgQnVzaW5lc3MgQ29tbXVuaWNhdGlvbnMgU3VtbWl0DQoNCioqU3R1ZHkgSUQ6KiogYDIwMDItd2ViZXgtLXRha2luZy1jb25mZXJlbmNpbmctdG8tdGhlLXN1bW1pdC0wNWYxOTVgDQoqKkF1dGhvcjoqKiBBYmVyZGVlbiBHcm91cA0KKipEYXRlOioqIEFwcmlsIDIwMDINCioqVHlwZToqKiBQcm9maWxlDQoqKkxpY2Vuc2U6KiogQ0MtQlktNC4wDQoqKlByb2Nlc3NlZCBieToqKiBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzIG9uIDIwMjYtMDMtMTUNCg0KLS0tDQoNCiMjIE92ZXJ2aWV3DQoNClRoaXMgcGFja2FnZSBjb250YWlucyB0aGUgc3RydWN0dXJlZCBhcmNoaXZhbCBpbmdlc3Qgb2YgYW4gQWJlcmRlZW4gR3JvdXAgcHJvZmlsZSBvZiBXZWJFeCBDb21tdW5pY2F0aW9ucywgcHVibGlzaGVkIGluIEFwcmlsIDIwMDIuIFRoZSBzdHVkeSBkb2N1bWVudHMgV2ViRXggYXQgYSBwaXZvdGFsIG1vbWVudDogdGhlIGNvbXBhbnkgaGFkIHJlY2VudGx5IGxhdW5jaGVkIGl0cyB0aGlyZC1nZW5lcmF0aW9uIE1lZGlhdG9uZSBuZXR3b3JrIGluZnJhc3RydWN0dXJlLCB3YXMgYWRkaW5nIG92ZXIgODAwIGVudGVycHJpc2UgY3VzdG9tZXJzIHBlciBxdWFydGVyLCBhbmQgd2FzIHB1bGxpbmcgZGVjaXNpdmVseSBhaGVhZCBvZiByb3VnaGx5IDQwIGNvbXBldGl0b3JzIGluIHRoZSBuYXNjZW50IHdlYiBjb25mZXJlbmNpbmcgbWFya2V0Lg0KDQpUaGUgaGlzdG9yaWNhbCBjb250ZXh0IG1hdHRlcnMuIFB1Ymxpc2hlZCBzZXZlbiBtb250aHMgYWZ0ZXIgU2VwdGVtYmVyIDExLCAyMDAxLCBhbmQgZHVyaW5nIHRoZSAyMDAxIHRlY2hub2xvZ3kgcmVjZXNzaW9uLCB0aGUgc3R1ZHkgY2FwdHVyZXMgdGhlIGluZmxlY3Rpb24gcG9pbnQgd2hlbiB3ZWIgY29uZmVyZW5jaW5nIHNoaWZ0ZWQgZnJvbSBuaWNoZSB0ZWNobm9sb2d5IHRvIG1haW5zdHJlYW0gYnVzaW5lc3MgdG9vbC4gQWJlcmRlZW4ncyBwcmVkaWN0aW9uIG9mIGEgInRlY3RvbmljIHNoaWZ0IiBmcm9tIGZhY2UtdG8tZmFjZSB0byB2aXJ0dWFsIG1lZXRpbmdzIHByb3ZlZCBzcGVjdGFjdWxhcmx5IGFjY3VyYXRlIOKAlCBjb25maXJtZWQgZGVmaW5pdGl2ZWx5IGJ5IHRoZSBDT1ZJRC0xOSBwYW5kZW1pYyBpbiAyMDIwLg0KDQpXZWJFeCB3YXMgYWNxdWlyZWQgYnkgQ2lzY28gU3lzdGVtcyBmb3IgJDMuMiBiaWxsaW9uIGluIDIwMDcgYW5kIGNvbnRpbnVlcyB0b2RheSBhcyBDaXNjbyBXZWJleCwgb25lIG9mIHRoZSB0aHJlZSBkb21pbmFudCBjb2xsYWJvcmF0aW9uIHBsYXRmb3JtcyBhbG9uZ3NpZGUgWm9vbSBhbmQgTWljcm9zb2Z0IFRlYW1zLg0KDQotLS0NCg0KIyMgQXNzZXNzbWVudCBSYXRpbmdzDQoNCnwgRGltZW5zaW9uICAgIHwgUmF0aW5nIHwgUmF0aW9uYWxlICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfA0KfC0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS18DQp8IEltcG9ydGFuY2UgICB8IEhpZ2ggICB8IEVhcmx5IGNvbXByZWhlbnNpdmUgcHJvZmlsZSBvZiBXZWJFeCBhcyBjYXRlZ29yeSBsZWFkZXI7IGRvY3VtZW50ZWQgdGhlIHBvc3QtOS8xMSBjb21tdW5pY2F0aW9ucyBzaGlmdCB0aGF0IHByb3ZlZCB0cmFuc2Zvcm1hdGl2ZSB8DQp8IFJlbGV2YW5jZSAgICB8IE1lZGl1bSB8IFdlYiBjb25mZXJlbmNpbmcgaXMgbm93IHViaXF1aXRvdXM7IE1lZGlhdG9uZSBhcmNoaXRlY3R1cmUgaXMgZGF0ZWQgYnV0IHRoZSBjYXRlZ29yeSBpdCBkZWZpbmVkIGlzIGNlbnRyYWwgdG8gbW9kZXJuIHdvcmsgfA0KfCBQcmVzY2llbmNlICAgfCBIaWdoICAgfCBUaGUgInRlY3RvbmljIHNoaWZ0IiBwcmVkaWN0aW9uIHByb3ZlZCBzcGVjdGFjdWxhcmx5IGNvcnJlY3Q7IENpc2NvIGFjcXVpc2l0aW9uIGNvbmZpcm1lZCBXZWJFeCdzIG1hcmtldCBwb3NpdGlvbiB8DQoNCi0tLQ0KDQojIyBQYWNrYWdlIENvbnRlbnRzDQoNCmBgYA0KMjAwMi13ZWJleC0tdGFraW5nLWNvbmZlcmVuY2luZy10by10aGUtc3VtbWl0LTA1ZjE5NS8NCuKUnOKUgOKUgCBSRUFETUUubWQgICAgICAgICAgICAgICAgICAgICAgICAgIFRoaXMgZmlsZQ0K4pSc4pSA4pSAIGRhdGFwYWNrYWdlLmpzb24gICAgICAgICAgICAgICAgICAgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBkZXNjcmlwdG9yDQrilJzilIDilIAgZGF0YS8NCuKUgiAgIOKUnOKUgOKUgCBzdHVkaWVzLmNzdiAgICAgICAgICAgICAgICAgICAgU3R1ZHkgbWV0YWRhdGEgYW5kIGFzc2Vzc21lbnQgcmF0aW5ncyAoMSByb3cpDQrilIIgICDilJzilIDilIAgZW50aXRpZXMuY3N2ICAgICAgICAgICAgICAgICAgIE9yZ2FuaXphdGlvbnMgYW5kIHBlcnNvbnMgKDUgcmVjb3JkcykNCuKUgiAgIOKUnOKUgOKUgCB0ZWNobm9sb2dpZXMuY3N2ICAgICAgICAgICAgICAgVGVjaG5vbG9naWVzIGFuZCBwbGF0Zm9ybXMgKDE1IHJlY29yZHMpDQrilIIgICDilJzilIDilIAgb2JzZXJ2YXRpb25zLmNzdiAgICAgICAgICAgICAgIEV4dHJhY3RlZCBvYnNlcnZhdGlvbnMgKDM2IHJlY29yZHMpDQrilIIgICDilJTilIDilIAgY29kZXMuY3N2ICAgICAgICAgICAgICAgICAgICAgIENvbnRyb2xsZWQgdm9jYWJ1bGFyeSBkZWZpbml0aW9ucyAoMzIgY29kZXMpDQrilJzilIDilIAgc2NoZW1hLw0K4pSCICAg4pSU4pSA4pSAIHNjaGVtYV9vcmcuanNvbiAgICAgICAgICAgICAgICBTY2hlbWEub3JnIEpTT04tTEQgZGF0YXNldCBkZXNjcmlwdG9yDQrilJzilIDilIAgc2NyaXB0cy8NCuKUgiAgIOKUlOKUgOKUgCBkZW1vX2FuYWx5c2lzLnB5ICAgICAgICAgICAgICAgVmFsaWRhdGlvbiBhbmQgc3VtbWFyeSBhbmFseXNpcyBzY3JpcHQNCuKUlOKUgOKUgCBzb3VyY2UvDQogICAg4pSU4pSA4pSAIG9yaWdpbmFsX3RleHQubWQgICAgICAgICAgICAgICBGdWxsIG9yaWdpbmFsIGRvY3VtZW50IHRleHQNCmBgYA0KDQotLS0NCg0KIyMgRGF0YSBGaWxlcw0KDQojIyMgc3R1ZGllcy5jc3YNClNpbmdsZSByb3cgZGVzY3JpYmluZyB0aGUgc3R1ZHkuIEtleSBmaWVsZHM6DQotIGBzdHVkeV9pZGAg4oCUIHVuaXF1ZSBpZGVudGlmaWVyIGZvciBjcm9zcy1maWxlIGpvaW5zDQotIGBhYnN0cmFjdGAg4oCUIG5hcnJhdGl2ZSBzdW1tYXJ5IG9mIHRoZSBzdHVkeQ0KLSBgaW1wb3J0YW5jZWAsIGByZWxldmFuY2VgLCBgcHJlc2NpZW5jZWAg4oCUIGFzc2Vzc21lbnQgcmF0aW5ncyB3aXRoIHJhdGlvbmFsZQ0KDQojIyMgZW50aXRpZXMuY3N2ICg1IHJlY29yZHMpDQp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfA0KfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwNCnwgV2ViRXggQ29tbXVuaWNhdGlvbnMgfCBjb21wYW55IHwgQWNxdWlyZWQgYnkgQ2lzY28gMjAwNyB8DQp8IEFiZXJkZWVuIEdyb3VwIHwgcmVzZWFyY2gtZmlybSB8IEFjcXVpcmVkIGJ5IEhhcnRlLUhhbmtzIDIwMDg7IG5vdyBTcGljZXdvcmtzIFppZmYgRGF2aXMgfA0KfCBDaXNjbyBTeXN0ZW1zIHwgY29tcGFueSB8IEFjdGl2ZSB8DQp8IE1pY3Jvc29mdCB8IGNvbXBhbnkgfCBBY3RpdmUgfA0KfCBNYXJzaGFsbCBNY0x1aGFuIHwgcGVyc29uIHwgRGVjZWFzZWQgMTk4MCB8DQoNCiMjIyB0ZWNobm9sb2dpZXMuY3N2ICgxNSByZWNvcmRzKQ0KQ292ZXJzIFdlYkV4IHByb2R1Y3RzIChNZWV0aW5nIENlbnRlciwgTWVkaWF0b25lLCBUcmFpbmluZyBDZW50ZXIsIFN1cHBvcnQgQ2VudGVyLCBFdmVudCBDZW50ZXIpLCB1bmRlcmx5aW5nIHRlY2hub2xvZ2llcyAoVm9JUCwgSVNETiwgRmxhc2gsIFVDRiwgU0NPUk0sIFBvd2VyUG9pbnQpLCBhbmQgZGV2aWNlIGNhdGVnb3JpZXMgKFBEQSkuIEVhY2ggcmVjb3JkIGluY2x1ZGVzIGxpZmVjeWNsZSBhc3Nlc3NtZW50IGF0IHN0dWR5IHRpbWUgYW5kIGN1cnJlbnQgbGlmZWN5Y2xlIHN0YXR1cy4NCg0KTm90YWJsZSBsaWZlY3ljbGUgY2hhbmdlcyBzaW5jZSAyMDAyOg0KLSBGbGFzaDogZGlzY29udGludWVkIDIwMjANCi0gSVNETjogb2Jzb2xldGUsIGRlY29tbWlzc2lvbmVkIGluIG1vc3QgbWFya2V0cw0KLSBQREFzOiBvYnNvbGV0ZSwgcmVwbGFjZWQgYnkgc21hcnRwaG9uZXMNCi0gVm9JUDogZXZvbHZlZCBmcm9tIGVtZXJnaW5nIHRvIGRvbWluYW50DQotIFdlYiBjb25mZXJlbmNpbmc6IGV2b2x2ZWQgZnJvbSBncm93dGggdG8gZG9taW5hbnQNCg0KIyMjIG9ic2VydmF0aW9ucy5jc3YgKDM2IHJlY29yZHMpDQpEaXNjcmV0ZSBvYnNlcnZhdGlvbnMgZXh0cmFjdGVkIGZyb20gdGhlIHN0dWR5LCBvcmdhbml6ZWQgYnkgdHlwZToNCg0KfCBvYnNlcnZhdGlvbl90eXBlIHwgQ291bnQgfCBEZXNjcmlwdGlvbiB8DQp8LS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLXwtLS0tLS0tLS0tLS0tfA0KfCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgfCAxMSB8IENhcGFiaWxpdGllcyBhbmQgYXJjaGl0ZWN0dXJlIG9mIFdlYkV4IE1lZGlhdG9uZSwgVUNGLCBUcmFpbmluZyBDZW50ZXIsIGV0Yy4gfA0KfCBtYXJrZXQtZGF0YSB8IDYgfCBDdXN0b21lciBjb3VudHMsIGdyb3d0aCByYXRlcywgY29tcGV0aXRvciBjb3VudHMsIG1hcmtldCBwb3NpdGlvbiB8DQp8IGFjdHVhbC1vdXRjb21lIHwgOSB8IERvY3VtZW50ZWQgcG9zdC1wdWJsaWNhdGlvbiBldmVudHMgKENpc2NvIGFjcXVpc2l0aW9uLCBab29tIGRpc3J1cHRpb24sIENPVklELTE5LCBldGMuKSB8DQp8IGZyYW1ld29yay1mYWN0b3IgfCA1IHwgVGhlIGZpdmUgbGV2ZWxzIG9mIEFiZXJkZWVuJ3MgcmVhbC10aW1lIGJ1c2luZXNzIGNvbW11bmljYXRpb25zIG1vZGVsIHwNCnwgZXhwZXJ0LW9waW5pb24gfCAzIHwgQW5hbHlzdCBpbnRlcnByZXRpdmUgc3RhdGVtZW50cyB8DQp8IHZpYWJpbGl0eS1wcmVkaWN0aW9uIHwgMiB8IEZvcndhcmQtbG9va2luZyBwcmVkaWN0aW9ucyBtYWRlIGluIDIwMDIgfA0KfCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiB8IDEgfCAiVGVsZXBob25lIHV0aWxpdHkgbm90IHNvZnR3YXJlIGNvbXBhbnkiIGNsYXNzaWZpY2F0aW9uIHwNCg0KIyMjIGNvZGVzLmNzdiAoMzIgcmVjb3JkcykNCkNvbnRyb2xsZWQgdm9jYWJ1bGFyeSBkZWZpbml0aW9ucyBjb3ZlcmluZyBhbGwgY29kZWQgZmllbGRzOiBvYnNlcnZhdGlvbl90eXBlLCBsaWZlY3ljbGUgdmFsdWVzLCBpbXBvcnRhbmNlL3JlbGV2YW5jZS9wcmVzY2llbmNlIHJhdGluZ3MsIG1ldGhvZG9sb2d5IGNvZGVzLCBhbmQgZW50aXR5IHR5cGVzLg0KDQotLS0NCg0KIyMgS2V5IEZpbmRpbmdzDQoNCioqVGhlIEZpdmUgTGV2ZWxzIG9mIFJlYWwtVGltZSBCdXNpbmVzcyBDb21tdW5pY2F0aW9ucyAoQWJlcmRlZW4gTW9kZWwsIDIwMDIpOioqDQoxLiBGYWNlLXRvLWZhY2Ug4oCUIGJlc3QgaHVtYW4gaW50ZXJhY3Rpb247IGhpZ2ggdHJhdmVsIGNvc3QgYW5kIHRpbWUNCjIuIFRlbGVwaG9uZSBjYWxsIOKAlCBjaGVhcCBhbmQgZmFzdDsgdHdvLXBhcnR5IG9ubHk7IHRlbGVwaG9uZSB0YWcNCjMuIEF1ZGlvIGNvbmZlcmVuY2luZyDigJQgbG93LWNvc3QgbXVsdGktcGFydHk7IG5vIHZpc3VhbCBhaWRzIHdpdGhvdXQgY29vcmRpbmF0aW9uDQo0LiBWaWRlbyBjb25mZXJlbmNpbmcg4oCUIHZpc3VhbCB3aXRob3V0IHRyYXZlbDsgaGlnaCBjb3N0OyBmaXhlZCBsb2NhdGlvbnM7IElQIHNlY3VyaXR5IGlzc3Vlcw0KNS4gV2ViIGNvbmZlcmVuY2luZyDigJQgYnJvd3NlciArIGF1ZGlvOyBtb2RlcmF0ZSBjb3N0OyBhY2Nlc3NpYmxlIGFueXdoZXJlOyBRb1Mvc2VjdXJpdHkgY29uY2VybnMgKHNvbHZlZCBieSBXZWJFeCkNCg0KKipXZWJFeCBkaWZmZXJlbnRpYXRpb24gY2lyY2EgMjAwMjoqKg0KLSBQcml2YXRlIHN3aXRjaGVkIFdBTiBkZWxpdmVyaW5nIFFvUyBhbmQgc2VjdXJpdHkgdGhlIHB1YmxpYyBJbnRlcm5ldCBjYW5ub3QgbWF0Y2gNCi0gTWVkaWF0b25lIHRoaXJkLWdlbmVyYXRpb24gaW5mcmFzdHJ1Y3R1cmUgd2l0aCBtdWx0aW1lZGlhIHN3aXRjaGluZw0KLSBVQ0YgZW5hYmxpbmcgZnVsbCBQb3dlclBvaW50IGFuaW1hdGlvbiBzdXBwb3J0IChjcml0aWNhbCBlbmQtdXNlciBkZW1hbmQpDQotIEFjY2VzcyBBbnl3aGVyZSBmb3Igc2VjdXJlIHJlbW90ZSBkZXNrdG9wIHNoYXJpbmcNCi0gTXVsdGlwb2ludCB2aWRlbyBjb25mZXJlbmNpbmcgd2l0aCBqdXN0IGJyb3dzZXIgYW5kIHdlYmNhbQ0KLSBUcmFpbmluZyBDZW50ZXIgd2l0aCBTQ09STSBzdXBwb3J0IGZvciBlLWxlYXJuaW5nDQoNCioqTWFya2V0IG1ldHJpY3MgYXQgcHVibGljYXRpb246KioNCi0gNSwwMDArIGVudGVycHJpc2UgY3VzdG9tZXJzDQotIDgwMCsgbmV3IGN1c3RvbWVycyBwZXIgcXVhcnRlcg0KLSA0MCUgb2YgbmV3IGN1c3RvbWVycyByZWZlcnJlZCBieSBleGlzdGluZyBiYXNlDQotIH40MCBjb21wZXRpdG9ycyBpbiAxOTk5IHJlZHVjZWQgdG8gV2ViRXggY2xlYXIgbGVhZGVyc2hpcCBieSAyMDAyDQoNCi0tLQ0KDQojIyBSZXRyb3NwZWN0aXZlOiBIb3cgdGhlIFByZWRpY3Rpb25zIEFnZWQNCg0KVGhlIHN0dWR5J3MgY2VudHJhbCBjbGFpbSDigJQgdGhhdCB0aGUgImZ1bmRhbWVudGFsIHNoaWZ0IGF3YXkgZnJvbSBtYW5kYXRvcnkgZmFjZS10by1mYWNlIG1lZXRpbmdzIGFuZCB0b3dhcmQgV2ViIGNvbmZlcmVuY2VzIGlzIHRlY3RvbmljIiDigJQgcHJvdmVkIHRvIGJlIG9uZSBvZiB0aGUgbW9yZSBhY2N1cmF0ZSB0ZWNobm9sb2d5IHByZWRpY3Rpb25zIG9mIHRoZSBlYXJseSAyMDAwcy4NCg0KKipDb25maXJtZWQgb3V0Y29tZXM6KioNCi0gQ2lzY28gYWNxdWlyZWQgV2ViRXggZm9yICQzLjJCIGluIDIwMDcsIHZhbGlkYXRpbmcgbWFya2V0IGxlYWRlcnNoaXANCi0gV2ViIGNvbmZlcmVuY2luZyBiZWNhbWUgZXNzZW50aWFsIGJ1c2luZXNzIGluZnJhc3RydWN0dXJlDQotIENPVklELTE5IHBhbmRlbWljIGluIDIwMjAgcGVybWFuZW50bHkgYWNjZWxlcmF0ZWQgYWRvcHRpb24gYmV5b25kIGFueSAyMDAyIGZvcmVjYXN0DQotIE1pY3Jvc29mdCBUZWFtcyAoMjAxNykgYW5kIFpvb20gKH4yMDEzKSBleHRlbmRlZCB0aGUgbWFya2V0IHJhdGhlciB0aGFuIGVuZGluZyBpdA0KLSBWb0lQIGJlY2FtZSB0aGUgZG9taW5hbnQgZ2xvYmFsIHRlbGVjb21tdW5pY2F0aW9ucyBwcm90b2NvbA0KLSBUaGUgRmxhc2gtZGVwZW5kZW50IFVDRiBjYXBhYmlsaXRpZXMgYmVjYW1lIG9ic29sZXRlIChGbGFzaCBkaXNjb250aW51ZWQgMjAyMCkNCi0gUERBcyB3ZXJlIHJlcGxhY2VkIGJ5IHNtYXJ0cGhvbmVzOyBXZWJFeCBtb2JpbGUgc3RyYXRlZ3kgc2hpZnRlZCBhY2NvcmRpbmdseQ0KDQoqKlRoZSBvbmUgYXJlYSB3aGVyZSByZWFsaXR5IGV4Y2VlZGVkIHByZWRpY3Rpb246KiogVGhlIHNjYWxlIG9mIGFkb3B0aW9uLiBBYmVyZGVlbiBjYWxsZWQgaXQgInRlY3RvbmljIiDigJQgYnV0IG5laXRoZXIgdGhleSBub3IgYW55b25lIGluIDIwMDIgY291bGQgaGF2ZSBhbnRpY2lwYXRlZCB0aGF0IHdpdGhpbiAyMCB5ZWFycywgcmVtb3RlIHZpZGVvIG1lZXRpbmdzIHdvdWxkIGJlIHRoZSBkZWZhdWx0IG1vZGUgb2Ygd29yayBmb3IgaHVuZHJlZHMgb2YgbWlsbGlvbnMgb2Yga25vd2xlZGdlIHdvcmtlcnMgZ2xvYmFsbHkuDQoNCi0tLQ0KDQojIyBVc2FnZQ0KDQojIyMgTG9hZGluZyB0aGUgZGF0YSAoUHl0aG9uKQ0KYGBgcHl0aG9uDQppbXBvcnQgcGFuZGFzIGFzIHBkDQoNCmJhc2UgPSAiZGF0YS8iDQpzdHVkaWVzID0gcGQucmVhZF9jc3YoYmFzZSArICJzdHVkaWVzLmNzdiIpDQplbnRpdGllcyA9IHBkLnJlYWRfY3N2KGJhc2UgKyAiZW50aXRpZXMuY3N2IikNCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KGJhc2UgKyAidGVjaG5vbG9naWVzLmNzdiIpDQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdihiYXNlICsgIm9ic2VydmF0aW9ucy5jc3YiKQ0KY29kZXMgPSBwZC5yZWFkX2NzdihiYXNlICsgImNvZGVzLmNzdiIpDQpgYGANCg0KIyMjIFJ1bm5pbmcgdGhlIHZhbGlkYXRpb24gc2NyaXB0DQpgYGBiYXNoDQpweXRob24gc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5DQpgYGANCg0KIyMjIEZyaWN0aW9ubGVzcyB2YWxpZGF0aW9uDQpgYGBiYXNoDQpwaXAgaW5zdGFsbCBmcmljdGlvbmxlc3MNCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uDQpgYGANCg0KLS0tDQoNCiMjIFNvdXJjZQ0KDQpPcmlnaW5hbCBkb2N1bWVudDogYHNvdXJjZS9vcmlnaW5hbF90ZXh0Lm1kYA0KDQpUaGUgb3JpZ2luYWwgQWJlcmRlZW4gR3JvdXAgcHJvZmlsZSB0ZXh0IGlzIHJlcHJvZHVjZWQgaW4gZnVsbCAobGluZXMgMS04NSBvZiB0aGUgc291cmNlIGZpbGUpLiBMaW5lcyA4Nysgb2YgdGhlIHNvdXJjZSBmaWxlIGNvbnRhaW4gYW4gYXBwZW5kZWQgbWV0YWRhdGEgc2VjdGlvbiBhbmQgZm9vdGVyIGJvaWxlcnBsYXRlIHRoYXQgYXJlIG5vdCBwYXJ0IG9mIHRoZSBvcmlnaW5hbCBwdWJsaXNoZWQgZG9jdW1lbnQgYW5kIGFyZSBub3QgaW5jbHVkZWQgaW4gdGhlIG9yaWdpbmFsIHRleHQgcmVwcm9kdWN0aW9uLg0KDQotLS0NCg0KIyMgQ2l0YXRpb24NCg0KPiBBYmVyZGVlbiBHcm91cC4gKDIwMDIsIEFwcmlsKS4gKldlYkV4OiBUYWtpbmcgQ29uZmVyZW5jaW5nIHRvIHRoZSBCdXNpbmVzcyBDb21tdW5pY2F0aW9ucyBTdW1taXQqLiBBYmVyZGVlbiBHcm91cC4gW0FyY2hpdmFsIGluZ2VzdCBwYWNrYWdlOiAyMDAyLXdlYmV4LS10YWtpbmctY29uZmVyZW5jaW5nLXRvLXRoZS1zdW1taXQtMDVmMTk1LCBDQy1CWS00LjBdDQo=
+# WebEx: Taking Conferencing to the Business Communications Summit
+
+**Study ID:** `2002-webex--taking-conferencing-to-the-summit-05f195`
+**Author:** Aberdeen Group
+**Date:** April 2002
+**Type:** Profile
+**License:** CC-BY-4.0
+**Processed by:** Archival Ingest Skill v13 on 2026-03-15
+
+---
+
+## Overview
+
+This package contains the structured archival ingest of an Aberdeen Group profile of WebEx Communications, published in April 2002. The study documents WebEx at a pivotal moment: the company had recently launched its third-generation Mediatone network infrastructure, was adding over 800 enterprise customers per quarter, and was pulling decisively ahead of roughly 40 competitors in the nascent web conferencing market.
+
+The historical context matters. Published seven months after September 11, 2001, and during the 2001 technology recession, the study captures the inflection point when web conferencing shifted from niche technology to mainstream business tool. Aberdeen's prediction of a "tectonic shift" from face-to-face to virtual meetings proved spectacularly accurate — confirmed definitively by the COVID-19 pandemic in 2020.
+
+WebEx was acquired by Cisco Systems for $3.2 billion in 2007 and continues today as Cisco Webex, one of the three dominant collaboration platforms alongside Zoom and Microsoft Teams.
+
+---
+
+## Assessment Ratings
+
+| Dimension    | Rating | Rationale                                                                                       |
+|--------------|--------|-------------------------------------------------------------------------------------------------|
+| Importance   | High   | Early comprehensive profile of WebEx as category leader; documented the post-9/11 communications shift that proved transformative |
+| Relevance    | Medium | Web conferencing is now ubiquitous; Mediatone architecture is dated but the category it defined is central to modern work |
+| Prescience   | High   | The "tectonic shift" prediction proved spectacularly correct; Cisco acquisition confirmed WebEx's market position |
+
+---
+
+## Package Contents
+
+```
+2002-webex--taking-conferencing-to-the-summit-05f195/
+├── README.md                          This file
+├── datapackage.json                   Frictionless Data Package descriptor
+├── data/
+│   ├── studies.csv                    Study metadata and assessment ratings (1 row)
+│   ├── entities.csv                   Organizations and persons (5 records)
+│   ├── technologies.csv               Technologies and platforms (15 records)
+│   ├── observations.csv               Extracted observations (36 records)
+│   └── codes.csv                      Controlled vocabulary definitions (32 codes)
+├── schema/
+│   └── schema_org.json                Schema.org JSON-LD dataset descriptor
+├── scripts/
+│   └── demo_analysis.py               Validation and summary analysis script
+└── source/
+    └── original_text.md               Full original document text
+```
+
+---
+
+## Data Files
+
+### studies.csv
+Single row describing the study. Key fields:
+- `study_id` — unique identifier for cross-file joins
+- `abstract` — narrative summary of the study
+- `importance`, `relevance`, `prescience` — assessment ratings with rationale
+
+### entities.csv (5 records)
+| Entity | Type | Status |
+|--------|------|--------|
+| WebEx Communications | company | Acquired by Cisco 2007 |
+| Aberdeen Group | research-firm | Acquired by Harte-Hanks 2008; now Spiceworks Ziff Davis |
+| Cisco Systems | company | Active |
+| Microsoft | company | Active |
+| Marshall McLuhan | person | Deceased 1980 |
+
+### technologies.csv (15 records)
+Covers WebEx products (Meeting Center, Mediatone, Training Center, Support Center, Event Center), underlying technologies (VoIP, ISDN, Flash, UCF, SCORM, PowerPoint), and device categories (PDA). Each record includes lifecycle assessment at study time and current lifecycle status.
+
+Notable lifecycle changes since 2002:
+- Flash: discontinued 2020
+- ISDN: obsolete, decommissioned in most markets
+- PDAs: obsolete, replaced by smartphones
+- VoIP: evolved from emerging to dominant
+- Web conferencing: evolved from growth to dominant
+
+### observations.csv (36 records)
+Discrete observations extracted from the study, organized by type:
+
+| observation_type | Count | Description |
+|-----------------|-------|-------------|
+| technology-assessment | 11 | Capabilities and architecture of WebEx Mediatone, UCF, Training Center, etc. |
+| market-data | 6 | Customer counts, growth rates, competitor counts, market position |
+| actual-outcome | 9 | Documented post-publication events (Cisco acquisition, Zoom disruption, COVID-19, etc.) |
+| framework-factor | 5 | The five levels of Aberdeen's real-time business communications model |
+| expert-opinion | 3 | Analyst interpretive statements |
+| viability-prediction | 2 | Forward-looking predictions made in 2002 |
+| strategy-classification | 1 | "Telephone utility not software company" classification |
+
+### codes.csv (32 records)
+Controlled vocabulary definitions covering all coded fields: observation_type, lifecycle values, importance/relevance/prescience ratings, methodology codes, and entity types.
+
+---
+
+## Key Findings
+
+**The Five Levels of Real-Time Business Communications (Aberdeen Model, 2002):**
+1. Face-to-face — best human interaction; high travel cost and time
+2. Telephone call — cheap and fast; two-party only; telephone tag
+3. Audio conferencing — low-cost multi-party; no visual aids without coordination
+4. Video conferencing — visual without travel; high cost; fixed locations; IP security issues
+5. Web conferencing — browser + audio; moderate cost; accessible anywhere; QoS/security concerns (solved by WebEx)
+
+**WebEx differentiation circa 2002:**
+- Private switched WAN delivering QoS and security the public Internet cannot match
+- Mediatone third-generation infrastructure with multimedia switching
+- UCF enabling full PowerPoint animation support (critical end-user demand)
+- Access Anywhere for secure remote desktop sharing
+- Multipoint video conferencing with just browser and webcam
+- Training Center with SCORM support for e-learning
+
+**Market metrics at publication:**
+- 5,000+ enterprise customers
+- 800+ new customers per quarter
+- 40% of new customers referred by existing base
+- ~40 competitors in 1999 reduced to WebEx clear leadership by 2002
+
+---
+
+## Retrospective: How the Predictions Aged
+
+The study's central claim — that the "fundamental shift away from mandatory face-to-face meetings and toward Web conferences is tectonic" — proved to be one of the more accurate technology predictions of the early 2000s.
+
+**Confirmed outcomes:**
+- Cisco acquired WebEx for $3.2B in 2007, validating market leadership
+- Web conferencing became essential business infrastructure
+- COVID-19 pandemic in 2020 permanently accelerated adoption beyond any 2002 forecast
+- Microsoft Teams (2017) and Zoom (~2013) extended the market rather than ending it
+- VoIP became the dominant global telecommunications protocol
+- The Flash-dependent UCF capabilities became obsolete (Flash discontinued 2020)
+- PDAs were replaced by smartphones; WebEx mobile strategy shifted accordingly
+
+**The one area where reality exceeded prediction:** The scale of adoption. Aberdeen called it "tectonic" — but neither they nor anyone in 2002 could have anticipated that within 20 years, remote video meetings would be the default mode of work for hundreds of millions of knowledge workers globally.
+
+---
+
+## Usage
+
+### Loading the data (Python)
+```python
+import pandas as pd
+
+base = "data/"
+studies = pd.read_csv(base + "studies.csv")
+entities = pd.read_csv(base + "entities.csv")
+technologies = pd.read_csv(base + "technologies.csv")
+observations = pd.read_csv(base + "observations.csv")
+codes = pd.read_csv(base + "codes.csv")
+```
+
+### Running the validation script
+```bash
+python scripts/demo_analysis.py
+```
+
+### Frictionless validation
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+---
+
+## Source
+
+Original document: `source/original_text.md`
+
+The original Aberdeen Group profile text is reproduced in full (lines 1-85 of the source file). Lines 87+ of the source file contain an appended metadata section and footer boilerplate that are not part of the original published document and are not included in the original text reproduction.
+
+---
+
+## Citation
+
+> Aberdeen Group. (2002, April). *WebEx: Taking Conferencing to the Business Communications Summit*. Aberdeen Group. [Archival ingest package: 2002-webex--taking-conferencing-to-the-summit-05f195, CC-BY-4.0]

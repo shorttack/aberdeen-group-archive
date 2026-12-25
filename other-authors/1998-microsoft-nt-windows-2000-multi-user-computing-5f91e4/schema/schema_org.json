@@ -1,1 +1,41 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJNaWNyb3NvZnQgTlQvV2luZG93cyAyMDAwIE11bHRpLVVzZXIgQ29tcHV0aW5nIiwKICAiZGVzY3JpcHRpb24iOiAiQWJlcmRlZW4gR3JvdXAncyAxOTk4LzE5OTkgcmVwb3J0IGV4YW1pbmVzIHRoZSBlbWVyZ2luZyBtYXJrZXQgZm9yIHRoaW4tY2xpZW50L3NlcnZlci1jZW50cmljIG11bHRpLXVzZXIgYXJjaGl0ZWN0dXJlcyBidWlsdCBvbiBNaWNyb3NvZnQgTlQgYW5kIFdpbmRvd3MgMjAwMC4gVGhlIHJlcG9ydCBhcmd1ZXMgdGhhdCB0ZWNobm9sb2dpY2FsIGltcHJvdmVtZW50cyBpbiBsYXRlIDE5OTcgYW5kIDE5OTggaGF2ZSBtYWRlIG11bHRpLXVzZXIgYXJjaGl0ZWN0dXJlcyB2aWFibGUgY29tcGV0aXRpdmUgd2VhcG9ucyBmb3IgZW50ZXJwcmlzZSBJUyBtYW5hZ2Vycy4iLAogICJjcmVhdG9yIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIKICB9LAogICJkYXRlUHVibGlzaGVkIjogIjE5OTgtMDQtMDEiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAiZGlzdHJpYnV0aW9uIjogWwogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgImNvbnRlbnRVcmwiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IgogICAgfQogIF0sCiAgImtleXdvcmRzIjogWwogICAgInRoaW4tY2xpZW50IGNvbXB1dGluZyIsCiAgICAiV2luZG93cyBOVCIsCiAgICAiV2luZG93cyAyMDAwIiwKICAgICJtdWx0aS11c2VyIGNvbXB1dGluZyIsCiAgICAidGVybWluYWwgc2VydmljZXMiLAogICAgIkNpdHJpeCIsCiAgICAiVENPIiwKICAgICJzZXJ2ZXItY2VudHJpYyBjb21wdXRpbmciLAogICAgIkFiZXJkZWVuIEdyb3VwIiwKICAgICIxOTk4IgogIF0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMTk5Ny8xOTk5IiwKICAidmFyaWFibGVNZWFzdXJlZCI6IFsKICAgICJzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiIsCiAgICAidmlhYmlsaXR5LXByZWRpY3Rpb24iLAogICAgInRlY2hub2xvZ3ktYXNzZXNzbWVudCIsCiAgICAiYWN0dWFsLW91dGNvbWUiLAogICAgImZyYW1ld29yay1mYWN0b3IiLAogICAgImV4cGVydC1vcGluaW9uIiwKICAgICJtYXJrZXQtZGF0YSIKICBdCn0K
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Microsoft NT/Windows 2000 Multi-User Computing",
+  "description": "Aberdeen Group's 1998/1999 report examines the emerging market for thin-client/server-centric multi-user architectures built on Microsoft NT and Windows 2000. The report argues that technological improvements in late 1997 and 1998 have made multi-user architectures viable competitive weapons for enterprise IS managers.",
+  "creator": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "datePublished": "1998-04-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": [
+    "thin-client computing",
+    "Windows NT",
+    "Windows 2000",
+    "multi-user computing",
+    "terminal services",
+    "Citrix",
+    "TCO",
+    "server-centric computing",
+    "Aberdeen Group",
+    "1998"
+  ],
+  "temporalCoverage": "1997/1999",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "actual-outcome",
+    "framework-factor",
+    "expert-opinion",
+    "market-data"
+  ]
+}

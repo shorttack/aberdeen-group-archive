@@ -14,7 +14,7 @@ At Digital Equipment Corporation from 1987 to 1988 he led the DECtp initiative, 
 
 In 1988 he co-founded Aberdeen Group in Boston with two Prime colleagues, Chuck Casale, John Logan, and Tom Willmott. Over eighteen years as Chief Research Officer, he built the firm's research practice from a four-person partnership to a 150-analyst organization, pioneering the model of publishing research findings as lead generation for advisory engagements — a practice now called content marketing. Aberdeen's benchmark research methodology, TCO modeling frameworks, and Best Practices databases defined the gold standard for enterprise technology research through the 1990s and early 2000s. The firm was acquired by Harte-Hanks in October 2006.
 
-Alongside his Aberdeen career, Kastner maintained an active expert witness practice for more than twenty years, testifying and advising in a half-dozen commercial technology disputes involving database licensing, software project failures, storage market antitrust claims, and computer forensics.
+Alongside his Aberdeen career, Kastner maintained an active expert witness practice for more than twenty years, testifying and advising in a half-dozen commercial technology disputes involving database licensing, software project failures, data warehouse damages, and computer forensics.
 
 He lives in Savannah, Georgia.
 

@@ -1,0 +1,314 @@
+The Wayback Machine - https://web.archive.org/web/19970112011753/http://www.aberdeen.com:80/secure/proﬁles/bull_sag/bull_sag.htm
+
+
+
+
+Bull Enterprise Information Systems
+Rue Jean-Jaurès
+78340 Les Clayes-sous-Bois
+France
+33 (1) 30 80 37 73
+
+
+          Bull's Sagister: Datacenter-Disciplined UNIX for Business-Critical Applications
+Bull Enterprise Information Systems division knows both datacenter operations and UNIX. With over 15 years of experience in implementing UNIX systems in its customers' operations,
+Bull has learned the strengths and weaknesses of UNIX-based applications running in conjunction with mainframe applications and the best practices required for prudently and effectively
+operating and managing a state-of-the-science datacenter. Bull has now packaged its hard-earned knowledge in a new product — Sagister. Aberdeen believes that after evaluating the beneﬁts
+and functionality of Sagister, both senior information systems (IS) executives and their non-technical executive managers will agree that this is a "must-have" product for running production,
+bet-the-business, UNIX-based applications in the datacenter.
+
+Executive Summary
+Datacenter managers are continuously being asked to meet two conﬂicting requirements by their enterprise managers and users. The ﬁrst demand is that the datacenter must provide the
+enterprise with a new-generation of client-server, process-integrated applications to make the entire organization — whether it be a government agency, bank, manufacturing operation,
+service provider, university, or whatever — both more effective and efﬁcient. The second is an insistence that the datacenter continue to follow mainframe-developed operational disciplines
+such as 7X24X365 availability, back-up of all data, security (only authorized individuals having access to designated data and programs), reliability (applications work as described and data
+does not become lost or corrupted), and low-operational costs. In the real world however, developers (both in-house and independent software vendors) of client-server applications typically
+do not have the time, resources, tools, and/or culture required to build mainframe-discipline functionality into their systems.
+
+Bull has identiﬁed the need to bridge the gap between UNIX-based client-server applications and mainframe-discipline practices. More importantly, with its history of servicing datacenter
+needs for both mainframe and UNIX systems, and its leading-edge UNIX-technology competency, Bull believes that it is uniquely qualiﬁed to provide the products and support that can
+allow UNIX operations to have the same robustness that enterprise users have come to expect from mainframe-operating environments.
+
+Bull is packaging the RISC/UNIX hardware, systems software, and support services that it has developed for mainframe-class datacenter UNIX operations under the product name Sagister.
+Sagister is packaged in 3 base conﬁgurations consisting of single or multi-node SMP (symmetric multiprocessing) systems based upon PowerPC technology and PowerScale architecture, and
+the Sagister Operations Base software. Key for enterprise users is the additional value-added Sagister software modules, called Function Sets, that allow IS managers to customize their
+UNIX-based datacenter operations. Bull has developed Sagister's optional Function Set modules for supporting back-ofﬁce computing operations, production applications, mainframe
+interoperability, and application integration.
+
+Bull is investing in and positioning Sagister to signiﬁcantly differentiate itself from IBM, Hewlett-Packard, Sun Microsystems, Digital Equipment Corporation, ICL/Fujitsu, Siemens, and
+NCR (formerly AT&T GIS) in the UNIX marketplace. Bull's commitment level to Sagister is high — it has assigned approximately 200 individuals to the project effort. As Bull continues to
+increase its proﬁtability and standing within the IS community, it is counting on Sagister to win market share and user conﬁdence with its UNIX offerings.
+
+Sagister: Packaging Best Practices For Enterprise Datacenters
+The name Sagister is a combination of Sage, for wise, and Magister, the Latin word for teacher. The Sagister nomenclature is meant to convey the design philosophy embodied in Bull's
+efforts to provide its customers with the knowledge and tools for running UNIX operations following best-practice principles based upon mainframe-learned disciplines.
+
+Bull frequently describes Sagister as "the UNIX Multiframe." The Multiframe slogan describes the multiple operating environments, software applications, and systems that can be managed
+with Sagister using main frame best practices. It is also a naming convention to help rally mainframe devotees and UNIX apostles within an enterprise around a common operating
+environment that provides the advantages, functionality, and beneﬁts each group is so proud of.
+
+Bull has designed Sagister to offer a completely open software system that customers and professional service organizations (including Bull's ﬁeld support groups) can customize to meet
+speciﬁc datacenter application and best-practice requirements. The architectural philosophy has been to take industry-standard, open systems components and add value to them from a
+systems basis while avoiding the invention of new, proprietary technology.
+Sagister Architecture
+Sagister is built on a base of the following four major technology components:
+
+  1. Escala — Bull's industry-leading SMP, redundant and scalable clustered systems, incorporating the PowerPC RISC processor. Sagister hardware nodes consist of 6-8 processor systems
+     based upon technology currently used within Escala;
+
+  2. AIX 4.1 — the commercial UNIX operating system jointly developed by Bull and IBM that allows 10,000+ packaged applications to run on Sagister now;
+
+  3. HACMP — UNIX clustering technology developed by CLAM Associates, Cambridge, MA, USA, for high availability and load balancing with AIX-based systems. HACMP is used
+     extensively by both IBM RS/6000 and Bull Escala users today. Sagister incorporates the High Availability Subsystem (HAS) and Common Resource Manager (CRM) components of
+     HACMP;
+
+  4. ISM/OpenMaster — Bull's standard network and system management framework has been tailored speciﬁcally to meet the demanding requirements of commercial datacenter managers.
+     It is a modular solution that provides administration, operation, and security features for heterogeneous systems and networks.
+
+Speciﬁc Functional Sets — software modules with speciﬁc application capabilities — can be plugged into Sagister's Operations Base to create the integrated and comprehensive functionality
+required for each enterprise's unique datacenter.
+
+Sagister — The Base-level Product
+The three standard Sagister conﬁgurations are:
+
+  1. M1 — a base-level model consisting of a single 6-8 node system and the Sagister Operations Base software. While the M1 can support up to 2,000 PC-based client users, it will
+     typically be used primarily for application prototyping, as an entry-level system and IS testing and development. It is upgradeable on-site to the model M2 with its higher availability
+     characteristics;
+
+  2. M2 — a two-node system that also includes HAS. The M2, with its high availability and 12-16 processors for supporting up to 3,000 PC-based client users, would be Aberdeen's
+     recommended resilient production system. It is upgradeable on-site to the model M3 for users that need more power;
+
+  3. M3 — the four-node version of M2 using a high-speed FDDI interconnect that can incorporate up to 32 PowerPC processors and support up to 5,000 users. The M3 is designed to
+     support very large databases with the highest level of availability possible.
+
+Note that Bull will conﬁgure up to eight 8-processor nodes within a cluster for enterprises that need that much computing power today. In addition, Sagister supports EMC's industry-leading
+line of storage array disk sub-systems for both high performance and high capacity application requirements.
+
+The Sagister Operations Base software, incorporating ISM/OpenMaster functions, has the following four major components:
+
+  1. The Operational Graphic Interface (OGI) provides an icon representation of all the applications within the Sagister system that is presented to the system administrator on one screen —
+     the Dashboard. From a single console, a systems administrator can manage all Sagister's operations with mainframe-level robustness.
+
+  2. The Command Wrapper & Execution (CWE) tool is used to create icons to represent systems and applications commands. The power of CWE is that systems administrators do not need
+     to learn either archaic UNIX commands or application-speciﬁc commands.
+
+  3. The Event Manager both monitors selected messages and launches corrective actions and/or alarms when pre-deﬁned conditions occur.
+
+  4. The following set of mainframe-class operational Tools, including:
+
+    Accounting: Tracks use of system resources by users and projects and calculates charge backs
+
+    Alarm: Identiﬁes problems and their causes, no matter what the source
+
+    Distributed Printing Facility: Manages access to and administers printer pools
+
+    EpochBackup: Provides high-performance backup of very large disk capacities
+
+    Extended Remote Service Facility: Launches corrective actions on remote systems when faults occur
+
+    IP Discovery: Maps networks and records changes as they occur
+     MIB Inventory: Management Information Base (MIB) Inventory records and tracks all hardware and software components of the Sagister system
+
+     Monitor: Manages systems and network components with a single, graphical tool
+
+     OS Manager: Consists of monitoring and control facilities for managing the entire system to run at its most efﬁcient level
+
+     Pager: Automatically sends calls to the appropriate individual(s) when problems occur
+
+     Pilot: Automates responses to systems queries from Bull and IBM mainframes and any UNIX servers, even non-Bull systems. Helps support unattended operations
+
+     QueryBuilder: Builds complex operational systems status report requests
+
+     Remote Operation: Allows a Sagister operator to use administrative tools residing on mainframes, non-Bull UNIX systems, and PC LANs
+
+     Scheduler: Launches jobs automatically
+
+     Script: Allows the system administrator to customize Sagister to implement the enterprise's best practices
+
+     Software Distribution: Installs software and updates on all components of the network, including PCs on LANs
+
+     System Performance: Monitors performance levels and sets alarms for when out-of-bound conditions occur
+
+     Trouble/ARS: Establishes workﬂows to be followed by operators for problem resolution and reporting
+
+     User Management: Manages the granting of user privileges
+
+The Sagister product alone with its extensive Operations Base offers greater functionality and capability than most other UNIX systems can — even with the use of third-party systems
+utilities. Very importantly, many of the above Tool functions are based upon best-in-class software from independent software vendors that Bull has licensed for use in Sagister — it has not
+attempted to develop each mainframe-discipline function on its own. Since Bull has already acquired and integrated these disparate operational applications together and with AIX, the user
+enterprise is relieved of numerous tedious and error-prone operational tasks.
+
+Bull believes, and Aberdeen agrees, that the use of the Operations Base will lower a datacenter's required support costs signiﬁcantly while increasing systems overhead by less than 7%. And
+on this basis alone Sagister can be cost justiﬁed for running UNIX operations with a greater than 50% return on investment (ROI) compared to alternative systems with their third-party add-
+on requirements.
+
+Function Sets
+The optional Function Sets fall into one of four major categories — 1) Production Facilities, 2) Operational Facilities, 3) Integrated Applications, and 4) Mainframe Support. Bull's
+development efforts are focusing on increasing the number of Functional Sets — this is one of the ways in which Sagister will help its users enhance their capabilities over time. In addition,
+if a user has a requirement for support of an application that is not already included in the Function Sets, the tools in the Operations Base have the power to allow Bull's professional service
+organization in the ﬁeld or the user's IS department to integrate the application with Sagister.
+
+Production Facilities
+     The RDBMS Function Set enhances Oracle 7.2 with value-added functions such as Bull's DB*Monitor, DBA Expert administrative tools, and Oracle Troubleshooting, a graphical user
+     interface for supervising Oracle objects and taking corrective actions when there is a problem. With these tools, Bull has integrated Oracle's existing administrative tools with Sagister's
+     mainframe-class operations functions. In addition, using the Operations Base in conjunction with Oracle signiﬁcantly increases Oracle's performance for running batch applications,
+     such as billing, general ledger consolidation, etc., on multiple servers simultaneously by spreading tasks across all the available systems, for example all 4 nodes in an M3 conﬁguration.
+
+     The TP Function Set includes Tuxedo Manager, MicroFocus COBOL, Tuxedo Commands, and Tuxedo Troubleshooting — the last two applications developed by Bull speciﬁcally for
+     Sagister. Sagister's value-added features include high-availability scripts to automate the process of changing servers in case of a failure, monitoring of systems resources, automatically
+     starting a new occurrence when user demands exceed pre-determined resource availability levels, and graphical display of management commands, abnormal events, and corrective
+     action scripts.
+
+Operations Facilities
+     The Security Function Set includes ISM/AccessMaster applications which provide centralized security management for PCs, LANs, distributed client/server applications, and
+     mainframes connected to Sagister. It also includes:
+
+
+
+          IP Firewall which allows authorized IP packets to enter the Sagister system but rejects unauthorized packets while logging and routing all; and
+
+          Application Firewall, an enhancement of software from Trusted Information Systems, providing remote access security at the application level.
+
+     The Multi-Server Function Set identiﬁes, analyzes, and controls network activity and provides UNIX statistics.
+
+     The LAN Management Function Set, built upon Transcend Enterprise Manager and Transcend NetBuilder, allows a Sagister system administrator to manage hub subsystems from a
+     central location and maintain the router backbone. The functionality and usability of these products is increased signiﬁcantly through the use of the IP Discovery application in the
+     Operations Base.
+
+     The Automation Function Set uses EpochMigration to automatically move non-used data from online to off-line storage. This Function Set complements the automated systems
+     automation functions in the Operations Base with full archiving features and hierarchical storage management (HSM) capability.
+
+     The Clustering Function Set provides concurrent resource management functions for Sagister model M2 — a feature that is integrated in model M3.
+
+Integrated Applications
+     One of the ﬁrst application Function Sets being integrated into Sagister at this time is SAP R/3 — it is the most important for the majority of datacenter users today. Sagister adds value
+     to R/3, the industry's leading client-server, integrated-process, UNIX-based application, in the areas of security, automated systems operations, high-availability, backup/restore, event
+     management, more efﬁcient AIX operations, and icon-command representation consistent with other applications for the system administrator. The SAP R/3 Function Set is available as
+     a special order now and is planned to be in general availability the third quarter of 1996.
+
+Mainframe Support
+     The GCOS and MVS Link Function Sets are based on a fast connection (Stella) between GCOS 7, GCOS 8, or IBM MVS mainframes and Sagister's UNIX systems. Systems software is
+     available for building application-to-application cooperative processing, data access by applications on the other operating environment, and data warehouse solutions. Additional
+     features, available now for GCOS and shortly for MVS — include mainframe interoperability and information brokerage. The information brokerage function is based upon FlowBus, a
+     software tool that allows applications to communicate with each other through the exchange of messages, either synchronous or asynchronous.
+
+Sagister's Future
+The current release of Sagister is version 1. A version 2 release is scheduled for the third quarter of 1996. Afterwards, Bull plans to release two versions of Sagister per year. The objective is
+to integrate and test all new application updates, for example the projected mid-1997 release of Oracle 8.0, as soon as possible and make the interfaces available in the next-planned release of
+Sagister. As a result, Sagister will be a valuable upgrade tool for IS professionals as it eases the efforts required to administer the release management process but still provides the option to
+upgrade their applications when they want to.
+
+Future Sagister enhancements could and should include:
+
+     Support for more clustered systems. The current M3 product offering of 4-clustered systems is a market positioning decision by Bull. CLAM Associates' HACMP software is capable of
+     supporting 8 systems today and Bull is anticipating that this will increase to 16 shortly and be followed by 32 systems supported by the end of 1997.
+
+     Support for more CPUs per system. Today, Sagister can incorporate up to 8 PowerPC processors in a symmetric multiprocessing (SMP) conﬁguration. Bull states that it will support up
+     to 16 CPUs by the end of 1997.
+
+     Incorporation of Motorola's forthcoming 64-bit PowerPC 620 processor. Bull fully intends to implement this next-generation, powerful processor in the fall of 1996. Operating system
+     support will be dependent upon IBM's and Bull's efforts to enhance AIX with such 64-bit features as the ability to address more than 4 GB of memory to support capabilities like
+     Oracle's Very Large Memory (VLM), planned for 1997.
+
+     Function Set support for Encina.
+
+     RDBMS Function Sets for Informix and Sybase.
+
+     Additional Function Sets for applications from BAAN, PeopleSoft, SAS, and Oracle's application division.
+
+     Potential Sagister software support on IBM RS/6000 and HP 9000 systems through partnering relationships with IBM, HP, or very large and technically adept professional services
+     ﬁrms.
+
+The key point is that Bull is committed to enhancing Sagister with state-of-the science technology components faster, less expensively, and at far lower risk than any enterprises' in-house IS
+staff could.
+
+Bull Enterprise Information Systems Organization
+Bull had 1995 revenues of FF 26,656m and a net proﬁt of FF 306m. This proﬁt, the ﬁrst since 1988, is evidence of Bull's continued seriousness about meeting its objective to become a
+ﬁnancially stable information technology supplier.
+
+Bull Enterprise Information Systems Division is part of Groupe Bull. The sales divisions of Groupe Bull include Bull S.A. and Bull Information Systems. The senior executives of these
+organizations are:
+
+     Khaled Marrei, President, Enterprise Information Systems, Les Clayes-sous-Bois, France
+
+     Alain Bron, Vice-President, Enterprise Information Systems, Les Clayes-sous-Bois, France
+
+     Felix Levy, Vice-President, Enterprise Information Systems, Les Clayes-sous-Bois, France
+
+     Donald P. Zereski, President & CEO, Bull North & South America, Billerica, MA, USA
+
+     J. Patrick Mansﬁeld, President, United States Systems & Services, Billerica, MA, USA
+
+Where To Use Sagister
+If you are using or planning to use Bull's UNIX systems to run business-critical applications, you would be remiss not to implement Sagister as soon as possible. Sagister provides the
+capabilities that IS professionals want and need to fulﬁll their obligations to the enterprise to do everything humanly and technically possible to maintain reliable, available, and secure
+production system. In addition, Sagister can lower current support costs through the consolidation of UNIX-based applications running on separate, usually LAN connected, systems. Finally,
+Sagister can be a very scalable and reliable platform for establishing the data warehousing, mining, and analysis functions that the majority of enterprises are seeking to implement today.
+
+If you are charged with evaluating alternative UNIX systems as part of your enterprise's adoption of client-server computing, you should analyze the functionality and support cost
+advantages that Sagister provides compared to competitive UNIX offerings. If you are new to the UNIX operating environment and trained in the mainframe world, do not overlook the issue
+that the mainframe-discipline functionality provided by Sagister is not available from other UNIX system suppliers, such as IBM, Hewlett-Packard and Sun Microsystems, and must be
+acquired in the form of add-on technology components from independent third-party software vendors. Even though many traditional mainframe suppliers offer UNIX systems, this does not
+mean that they have ported their mainframe-operations tools to UNIX. Merely evaluating Sagister compared to alternative offering will be a tremendously valuable educational experience
+for most mainframe-trained IS professionals.
+
+Competitive Positioning
+The Sagister hardware, software, and support offering from Bull is unique. Sagister embodies Bull's strategy to offer customers open systems that conform to industry standards while also
+adding unique value from its extensive knowledge of what is required to run production applications to the high standards required within an enterprise datacenter. However, other products
+from other suppliers are also attempting to participate in this product space.
+
+Sagister's Operations Base software provides similar operations functionality to Computer Associates' CA-Unicenter products. But, CA-Unicenter does not provide the event management,
+high-availability functions, or common graphical interface command icons that Sagister does. Nor does CA offer the Function Sets or products with similar integration functionality.
+However, Aberdeen would suggest that IS decision makers would be remiss if they did not add CA-Unicenter onto any alternative UNIX offering they are comparing to Sagister.
+
+The next most likely competitor to Sagister will be IBM's RS/6000 SP. IBM is positioning its massively parallel processing (MPP) RS/6000 SP for many prospects in the commercial market
+space as its UNIX-mainframe alternative. However, upon evaluation, IS decision makers will quickly discover that the RS/6000 SP does not have the reliability, manageability, load
+balancing, availability, backup/restore, ease-of-administration, or security features available with Sagister. In other words, the RS/6000 SP may be able to harness numerous systems together
+and their activities may be viewable from a single console, but Sagister-like functionality was never envisioned by IBM as part of the RS/6000 SP's design center.
+
+Hewlett-Packard offers MC/ServiceGuard to provide clustering capability (that may well be better in many aspects than CLAM Associates' HACMP) and OpenView as a network and
+systems management framework. While HP has developed Operations Center to run under OpenView, it has not undertaken the ambitious efforts required to create Sagister's mainframe-class
+operational functionality. HP's philosophy is to let its partners identify IS operational requirements and deliver products to meet these needs using its OpenView framework.
+Digital TruCluster, conﬁgured in conjunction with Oracle 7.3, may provide the highest throughput of any UNIX-based platform offering today, including Sagister, but Digital has not
+developed the datacenter-demanded operational capabilities for its Digital UNIX operating environment as Bull has.
+
+Aberdeen Conclusions and Observations
+Bull's design philosophy and objectives for Sagister are on target for meeting enterprises' datacenter and production requirements for UNIX systems. The current functionality is correct and
+the future enhancements — especially MVS interoperability — promise to make Sagister a very viable UNIX platform for enterprises that are not currently Bull customers. Remember,
+Sagister is not intended to be break- through new technology but rather the packaging of leading-edge, proven technology components to meet IS professionals' datacenter-level operational
+requirements within the UNIX operating environment.
+
+The sales and marketing challenge that Bull faces with Sagister is two-fold. First, it must communicate to even experienced UNIX users that Sagister's functionality will lower their annual
+operating and support costs while increasing the availability and reliability of their UNIX systems. In other words, Sagister can increase both the efﬁciency and effectiveness of existing
+UNIX-based operations. The second challenge is to convince inexperienced UNIX users that the operational problems Sagister solves are very real issues within the UNIX operating world.
+IS professionals consistently and accurately state that the UNIX operating environment is a step down from GCOS, MVS, VMS, VM, OS/400, MPE/iX and other proprietary operating
+environments in terms of manageability, reliability, availability and security. What Sagister does is provide IS professionals with the mainframe-discipline tools they need to maintain and
+operate UNIX-based application to meet end-users' production-quality expectations that have already been established by proprietary operating environments.
+
+Sagister is not a replacement for Bull's GCOS systems. Rather it provides a means to leverage and make more valuable existing GCOS applications that can beneﬁt from interoperability with
+UNIX-based client-server applications. The bottom line is that Bull wants its current customers to remain its customers forever — no matter what operating environment their applications
+run on. Sagister shows that their faith in Bull to deliver a datacenter-quality UNIX operating environment with interoperability links to GCOS has not been misplaced.
+
+For sophisticated, forward-thinking senior-level line and IS managers seeking to prudently manage and grow their enterprise's information infrastructure through the use of best practices,
+mainframe disciplines, and datacenter operations integration, Bull's Sagister is an important product introduction that deserves very serious consideration.
+
+                                                                               Aberdeen Group Registration and HTML Market Research
+                                                                                Home Page || General Information || Aberdeen Abstracts
+                                                                                  Aberdeen Group Publications||Custom Consulting
+
+Aberdeen Group
+One Boston Place
+Boston, Massachusetts
+02108
+
+Telephone: 617-723-7890
+FAX: 617-723-7897
+
+
+The trademarks and registered trademarks of the corporations mentioned in this publication are the property of their respective holders. Unless otherwise noted, the entire contents of this publication are copyrighted by Aberdeen
+Group, Inc. and may not be reproduced, stored in a retrieval system, or transmitted in any form or by any means without prour written consent of the publisher.
+
+Copyright © 1996 Aberdeen Group, Inc., Boston, Massachussetts
+
+                                                This Document is for Electronic Distribution Only -- DO NOT COPY
+

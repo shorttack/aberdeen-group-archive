@@ -1,1 +1,83 @@
-IyBRQUNlbnRlcjogQXV0b21hdGVkIFNvZnR3YXJlIFF1YWxpdHkgRnJvbSBTdGFydCB0byBGaW5pc2gKCioqQXJjaGl2YWwgRGF0YXNldCDigJQgQWJlcmRlZW4gR3JvdXAgUmVzZWFyY2ggU3R1ZHkgKDE5OTcpKioKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgKipTdHVkeSBJRCoqIHwgcWFjZW50ZXItYXV0b21hdGVkLXNvZnR3YXJlLXF1YWxpdHktZnJvbS1zdGFydC10by0tYjcwMDNiIHwKfCAqKkF1dGhvcioqIHwgQWJlcmRlZW4gR3JvdXAgfAp8ICoqRGF0ZSoqIHwgSmFudWFyeSAxOTk3IHwKfCAqKlR5cGUqKiB8IE1hcmtldCBTdHVkeSAvIFByb2R1Y3QgUHJvZmlsZSB8CnwgKipEb21haW4qKiB8IEF1dG9tYXRlZCBTb2Z0d2FyZSBUZXN0aW5nIHwKfCAqKkxpY2Vuc2UqKiB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgKipTb3VyY2UqKiB8IFtXYXliYWNrIE1hY2hpbmVdKGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMzEyNS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny9jcWEvYm9keS5odG0pIHwKfCAqKldvcmQgQ291bnQqKiB8IH4zLDkxMSB8CgotLS0KCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBwcm9maWxlcyBDb21wdXdhcmUncyBRQUNlbnRlciwgYSBjb21wcmVoZW5zaXZlIGF1dG9tYXRlZCBzb2Z0d2FyZSB0ZXN0aW5nIHN1aXRlIHNwYW5uaW5nIGNsaWVudC1zZXJ2ZXIgYW5kIG1haW5mcmFtZSBwbGF0Zm9ybXMuIFRoZSBzdHVkeSBkb2N1bWVudHMgUUFDZW50ZXIncyBjb21wb25lbnQgdG9vbHMgKFFBUnVuLCBRQVN0cmVzcywgUUFMb2FkLCBRQURpcmVjdG9yLCBRQVRyYWNrLCBRQUhpcGVyc3RhdGlvbiwgUUFQbGF5YmFjayksIGV2YWx1YXRlcyBjb21wZXRpdGl2ZSBwb3NpdGlvbiBhZ2FpbnN0IE1lcmN1cnkgSW50ZXJhY3RpdmUgYW5kIFNRQS9TZWd1ZSwgYW5kIHByZXNlbnRzIEFiZXJkZWVuIHJlc2VhcmNoIHNob3dpbmcgYXV0b21hdGVkIHRlc3RpbmcgY2FuIHJlZHVjZSB0ZXN0aW5nIGN5Y2xlcyBhbmQgY29zdHMgYnkgNTAtNzUlLgoKLS0tCgojIyBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwKfCBJbXBvcnRhbmNlIHwgaGlnaCB8CnwgUmVsZXZhbmNlIHwgbWVkaXVtIHwKfCBQcmVzY2llbmNlIHwgbWVkaXVtIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgU3R1ZGllcyB8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwKfCBFbnRpdGllcyB8IGRhdGEvZW50aXRpZXMuY3N2IHwgNiB8CnwgVGVjaG5vbG9naWVzIHwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgMTUgfAp8IE9ic2VydmF0aW9ucyB8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDI1IHwKfCBDb2RlcyB8IGRhdGEvY29kZXMuY3N2IHwgMTggfAoKLS0tCgojIyBRdWljayBMb2FkIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL3N0dWRpZXMuY3N2JykKZW50aXRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9lbnRpdGllcy5jc3YnKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2NzdignZGF0YS90ZWNobm9sb2dpZXMuY3N2JykKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpCmNvZGVzID0gcGQucmVhZF9jc3YoJ2RhdGEvY29kZXMuY3N2JykKCnByaW50KHN0dWRpZXNbWyd0aXRsZScsICdhdXRob3InLCAnZGF0ZScsICdpbXBvcnRhbmNlJywgJ3JlbGV2YW5jZScsICdwcmVzY2llbmNlJ11dKQpwcmludChmIlxuT2JzZXJ2YXRpb25zIGJ5IHR5cGU6XG57b2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10udmFsdWVfY291bnRzKCl9IikKYGBgCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cC4gKlFBQ2VudGVyOiBBdXRvbWF0ZWQgU29mdHdhcmUgUXVhbGl0eSBGcm9tIFN0YXJ0IHRvIEZpbmlzaCouIEFiZXJkZWVuIEdyb3VwLCBKYW51YXJ5IDE5OTcuIEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTMxMjUvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvY3FhL2JvZHkuaHRtLiBBcmNoaXZhbCBkYXRhc2V0IERPSTogW1BFTkRJTkcg4oCUIGFzc2lnbiB2aWEgWmVub2RvXS4KCi0tLQoKIyMgTWV0aG9kb2xvZ3kKClRoaXMgc3R1ZHkgdXNlcyAqKmluZHVzdHJ5IGFuYWx5c2lzKiogYW5kICoqY29tcGV0aXRpdmUgcHJvZmlsaW5nKiogbWV0aG9kb2xvZ3kuIEFiZXJkZWVuIEdyb3VwIGV2YWx1YXRlZCBDb21wdXdhcmUgUUFDZW50ZXIgYWdhaW5zdCBhIGZyYW1ld29yayBvZiBhdXRvbWF0ZWQgdGVzdGluZyBjcml0ZXJpYSBhbmQgY29tcGFyZWQgaXQgYWdhaW5zdCBNZXJjdXJ5IEludGVyYWN0aXZlLCBTUUEsIGFuZCBTZWd1ZS4gU3R1ZHkgaW5jbHVkZXMgcXVhbnRpZmllZCBBYmVyZGVlbiByZXNlYXJjaCBmaW5kaW5ncyAoNTAtNzUlIGNvc3QgcmVkdWN0aW9uLCAxLzMgb2YgZGV2ZWxvcG1lbnQgYnVkZ2V0IGZvciB0ZXN0aW5nKS4K
+# QACenter: Automated Software Quality From Start to Finish
+
+**Archival Dataset — Aberdeen Group Research Study (1997)**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | qacenter-automated-software-quality-from-start-to--b7003b |
+| **Author** | Aberdeen Group |
+| **Date** | January 1997 |
+| **Type** | Market Study / Product Profile |
+| **Domain** | Automated Software Testing |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Source** | [Wayback Machine](https://web.archive.org/web/19970604113125/http://www.aberdeen.com:80/secure/profiles/1997/cqa/body.htm) |
+| **Word Count** | ~3,911 |
+
+---
+
+## Abstract
+
+Aberdeen Group profiles Compuware's QACenter, a comprehensive automated software testing suite spanning client-server and mainframe platforms. The study documents QACenter's component tools (QARun, QAStress, QALoad, QADirector, QATrack, QAHiperstation, QAPlayback), evaluates competitive position against Mercury Interactive and SQA/Segue, and presents Aberdeen research showing automated testing can reduce testing cycles and costs by 50-75%.
+
+---
+
+## Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | high |
+| Relevance | medium |
+| Prescience | medium |
+
+---
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 6 |
+| Technologies | data/technologies.csv | 15 |
+| Observations | data/observations.csv | 25 |
+| Codes | data/codes.csv | 18 |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+entities = pd.read_csv('data/entities.csv')
+technologies = pd.read_csv('data/technologies.csv')
+observations = pd.read_csv('data/observations.csv')
+codes = pd.read_csv('data/codes.csv')
+
+print(studies[['title', 'author', 'date', 'importance', 'relevance', 'prescience']])
+print(f"\nObservations by type:\n{observations['observation_type'].value_counts()}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. *QACenter: Automated Software Quality From Start to Finish*. Aberdeen Group, January 1997. Archived: https://web.archive.org/web/19970604113125/http://www.aberdeen.com:80/secure/profiles/1997/cqa/body.htm. Archival dataset DOI: [PENDING — assign via Zenodo].
+
+---
+
+## Methodology
+
+This study uses **industry analysis** and **competitive profiling** methodology. Aberdeen Group evaluated Compuware QACenter against a framework of automated testing criteria and compared it against Mercury Interactive, SQA, and Segue. Study includes quantified Aberdeen research findings (50-75% cost reduction, 1/3 of development budget for testing).

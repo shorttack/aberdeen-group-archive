@@ -1,1 +1,132 @@
-IyBUaGUgRGVjaXNpb24tTWFrZXIncyBHdWlkZSB0byBQcm9mZXNzaW9uYWwgU2VydmljZXMgU3VwcG9ydCBmb3IgRVJQIEltcGxlbWVudGF0aW9ucwoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5OTEwMTIxMTI2NTgvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9jb21wYW55L2hvdHRvcGljcy9lcnAvZXJwLmh0bQo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IDE5OTgtMDEtMDEKPiBBdXRob3I6IEFiZXJkZWVuIEdyb3VwCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKClRoZSBEZWNpc2lvbi1NYWtlcidzIEd1aWRlIHRvIFByb2Zlc3Npb25hbCBTZXJ2aWNlcyBTdXBwb3J0IGZvciBFUlAgSW1wbGVtZW50YXRpb25zCgpFbnRlcnByaXNlcyBmcm9tIHRoZSBtaWRkbGUgbWFya2V0IHVwIGFyZSBpbXBsZW1lbnRpbmcgRW50ZXJwcmlzZSBSZXNvdXJjZSBQbGFubmluZyAoRVJQKSBTb2x1dGlvbnMgZnJvbSBzb2Z0d2FyZSB2ZW5kb3JzIFNBUCwgT3JhY2xlLCBKLkQuIEVkd2FyZHMsIFBlb3BsZVNvZnQgYW5kIEJhYW4uIEJ1dCB0byBpbXBsZW1lbnQgdGhlc2Ugc29sdXRpb25zLCBJbmZvcm1hdGlvbiBUZWNobm9sb2d5IChJVCkgZGVjaXNpb24tbWFrZXJzIG11c3QgdXRpbGl6ZSB0aGUgc2tpbGxzIGFuZCByZXNvdXJjZXMgb2YgRVJQIHByb2Zlc3Npb25hbCBzZXJ2aWNlcyBwcm92aWRlcnMuCgpCZWZvcmUgY29udHJhY3RpbmcgYSBmaXJtIHRvIGltcGxlbWVudCB0aGUgc29sdXRpb25zLCBhIG51bWJlciBvZiBrZXkgcXVlc3Rpb25zIG11c3QgYmUgYW5zd2VyZWQ6CgotIEFyZSB0aGVzZSBzZXJ2aWNlcyByZWFsbHkgbmVlZGVkPwotIFdoaWNoIGZpcm1zIHByb3ZpZGUgdGhlc2Ugc2VydmljZXM/Ci0gV2hhdCBhcmUgdGhlIGRpZmZlcmVudCB0eXBlcyBvZiBzZXJ2aWNlcyByZXF1aXJlZCBpbiB0aGUgZGVwbG95bWVudCBvZiBhbiBFUlAgc29sdXRpb24/Ci0gV2hhdCB0eXBlcyBvZiBzdXBwb3J0aW5nIHNlcnZpY2VzIGFyZSBvZmZlcmVkIHRvIGdvIHdpdGggdGhlIGRlcGxveW1lbnQ/Ci0gSG93IGV4cGVuc2l2ZSBhcmUgdGhlc2Ugc2VydmljZXM/Ci0gV2hhdCBkaWZmZXJlbnRpYXRlcyBvbmUgZmlybSBmcm9tIGFub3RoZXI/IEVzcGVjaWFsbHkgd2hlbiBvbmUgY29tZXMgZnJvbSBhIGJhY2tncm91bmQgb2YgaGFyZHdhcmUsIHNvZnR3YXJlIG9yIG1hbmFnZW1lbnQgY29uc3VsdGluZz8KLSBXaGljaCBmaXJtcyBhcmUgYmV0dGVyIGZvciBhIHBhcnRpY3VsYXIgaW5kdXN0cnk/Ci0gV2hhdCB0eXBlcyBvZiB0b29scyBhbmQgbWV0aG9kb2xvZ2llcyBkbyB0aGVzZSBmaXJtcyB1c2UgdG8gc3BlZWQgdXAgdGhlIGRlcGxveW1lbnQgcHJvY2Vzcz8KClRoZXNlIGFuZCBvdGhlciBxdWVzdGlvbnMgYXJlIGFuc3dlcmVkIGluIHRoZSBBYmVyZGVlbiBHcm91cCBwdWJsaWNhdGlvbiBUaGUgRGVjaXNpb24tTWFrZXIncyBHdWlkZSB0byBQcm9mZXNzaW9uYWwgU2VydmljZXMgU3VwcG9ydCBmb3IgRVJQIEltcGxlbWVudGF0aW9ucy4gVGhlIHB1YmxpY2F0aW9uIGFsc28gY292ZXJzIGFyZWFzIHN1Y2ggYXM6CgotIFdoZXJlIEVSUCBpcyBoZWFkaW5nLCBhbmQgaG93IGl0IGlzIGV2b2x2aW5nIGludG8gU3VwcGx5IENoYWluIE1hbmFnZW1lbnQ7Ci0gSG93IEVSUCB3aWxsIGZpdCBpbnRvIHRoZSBFbGVjdHJvbmljIENvbW1lcmNlOwotIFdoYXQgdGhlIGltcGFjdCBvZiBNaWNyb3NvZnQgV2luZG93cyBOVCB3aWxsIGhhdmUgb24gRVJQIHNvbHV0aW9uczsgYXMgd2VsbCBhcywKLSBPdGhlciBpbmZvcm1hdGlvbiByZXF1aXJlZCBmb3IgZW50ZXJwcmlzZXMgdG8gZWZmZWN0aXZlbHkgcGxhbiBhbmQgdXRpbGl6ZSBlbnRlcnByaXNlIGFwcGxpY2F0aW9ucyBpbnRvIHRoZSBuZXh0IG1pbGxlbm5pdW0uCgpUaGUgcmVtYWluZGVyIG9mIHRoZSBwdWJsaWNhdGlvbiBwcm9maWxlcyAyMCBzdXBwbGllcnMgb2YgRVJQIHByb2Zlc3Npb25hbCBzZXJ2aWNlcyBhbmQgc2hvd3MgYXJlYXMgd2hlcmUgdGhleSBjYW4gcHJvdmlkZSBlbnRlcnByaXNlcyB3aXRoIHZhbHVhYmxlIHNlcnZpY2VzIHRvIHN1cHBvcnQgdGhlIGRlcGxveW1lbnQgb2YgRVJQLCBhcyB3ZWxsIGFzIG90aGVyIElUIHByb2Zlc3Npb25hbCBzZXJ2aWNlcy4KCkZvciBtb3JlIGluZm9ybWF0aW9uIGFib3V0IEVSUCBQcm9mZXNzaW9uYWwgU2VydmljZXMsIGNvbnRhY3QgRGF2aWQgSG9mZmVyYmVydGggKGhvZmZlcmJlcnRoQGFiZXJkZWVuLmNvbSksIFNlbmlvciBBbmFseXN0IGF0IDYxNy04NTQtNTIzOC4KCi0tLQoKQWJlcmRlZW4gR3JvdXAsIE9uZSBCb3N0b24gUGxhY2UsIEJvc3RvbiwgTUEgMDIxMDgKQWxsIG1hdGVyaWFsIGNvcHlyaWdodCDCqSAxOTk2LTE5OTkgYnkgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgZGVjaXNpb24tbWFrZXItZXJwLXNlcnZpY2VzLTgwNWNlOCB8CnwgdGl0bGUgfCBUaGUgRGVjaXNpb24tTWFrZXIncyBHdWlkZSB0byBQcm9mZXNzaW9uYWwgU2VydmljZXMgU3VwcG9ydCBmb3IgRVJQIEltcGxlbWVudGF0aW9ucyB8CnwgYXV0aG9yIHwgQWJlcmRlZW4gR3JvdXAgfAp8IGRhdGUgfCAxOTk4LTAxLTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IEVSUC1wcm9mZXNzaW9uYWwtc2VydmljZXMgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZmllbGQtcmVzZWFyY2ggfAp8IHNvdXJjZV9maWxlIHwgMTk5OCBUaGUgRGVjaXNpb24tTWFrZXIncyBHdWlkZSB0byBQcm9mZXNzaW8uLi5ydmljZXMgU3VwcG9ydCBmb3IgRVJQIEltcGxlbWVudGF0aW9ucy5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEdyb3VwIHJlcG9ydCBhZGRyZXNzZXMgdGhlIGNyaXRpY2FsIGRlY2lzaW9uIG9mIHNlbGVjdGluZyBwcm9mZXNzaW9uYWwgc2VydmljZXMgcHJvdmlkZXJzIGZvciBFUlAgaW1wbGVtZW50YXRpb25zIGZyb20gU0FQLCBPcmFjbGUsIEouRC4gRWR3YXJkcywgUGVvcGxlU29mdCwgYW5kIEJhYW4uIFRoZSBwdWJsaWNhdGlvbiBwcm9maWxlcyAyMCBFUlAgc2VydmljZXMgZmlybXMgYW5kIGFuc3dlcnMga2V5IHF1ZXN0aW9ucyBhYm91dCBzZXJ2aWNlIHR5cGVzLCBjb3N0cywgZGlmZmVyZW50aWF0b3JzLCBhbmQgbWV0aG9kb2xvZ2llcywgd2hpbGUgYWxzbyBleGFtaW5pbmcgRVJQJ3MgZXZvbHV0aW9uIGludG8gc3VwcGx5IGNoYWluIG1hbmFnZW1lbnQsIGl0cyBpbnRlcnNlY3Rpb24gd2l0aCBlbGVjdHJvbmljIGNvbW1lcmNlLCBhbmQgdGhlIGltcGFjdCBvZiBNaWNyb3NvZnQgV2luZG93cyBOVC4gVGhlIGd1aWRlIHNlcnZlcyBhcyBhIGJ1eWVyJ3MgcmVmZXJlbmNlIGZvciBJVCBkZWNpc2lvbi1tYWtlcnMgcGxhbm5pbmcgbWlkLXRvLWxhcmdlIGVudGVycHJpc2UgRVJQIGRlcGxveW1lbnRzLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFRoZSByZXBvcnQgd2FzIG9uZSBvZiB0aGUgZmlyc3QgY29tcHJlaGVuc2l2ZSBidXllcidzIGd1aWRlcyB0byBFUlAgcHJvZmVzc2lvbmFsIHNlcnZpY2VzLCBhZGRyZXNzaW5nIGEgbWFya2V0IGdhcCBhdCB0aGUgcGVhayBvZiB0aGUgU0FQL09yYWNsZS9CYWFuIGV4cGFuc2lvbiB3YXZlOyBpdCBwcm9maWxlZCAyMCBzZXJ2aWNlcyBmaXJtcyBpbiBhIHNpbmdsZSBwdWJsaWNhdGlvbiBhdCBhIHRpbWUgd2hlbiBubyBjb21wYXJhYmxlIHJlZmVyZW5jZSBleGlzdGVkLiB8CnwgKipSZWxldmFuY2UqKiB8IGxvdyB8IEVSUCBwcm9mZXNzaW9uYWwgc2VydmljZXMgc291cmNpbmcgaGFzIGJlZW4gdHJhbnNmb3JtZWQgYnkgY2xvdWQgZGVwbG95bWVudCwgU0FQIFMvNEhBTkEgbWlncmF0aW9uIHByb2dyYW1zLCBhbmQgdGhlIHJpc2Ugb2YgaHlwZXJzY2FsZXJzOyB0aGUgc3BlY2lmaWMgdmVuZG9yIHByb2ZpbGVzIGFyZSBvYnNvbGV0ZSBhbmQgdGhlIGNvcmUgcXVlc3Rpb25zIGhhdmUgZXZvbHZlZCBzdWJzdGFudGlhbGx5LCB0aG91Z2ggdGhlIGZyYW1ld29yayBvZiBldmFsdWF0aW9uIGNyaXRlcmlhIHJldGFpbnMgc29tZSBpbnN0cnVjdGlvbmFsIHZhbHVlLiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBUaGUgcHJlZGljdGlvbiB0aGF0IEVSUCB3b3VsZCBldm9sdmUgaW50byBTdXBwbHkgQ2hhaW4gTWFuYWdlbWVudCBwcm92ZWQgY29ycmVjdDsgdGhlIHByZWRpY3Rpb24gYWJvdXQgTWljcm9zb2Z0IFdpbmRvd3MgTlQncyBtYWpvciBFUlAgaW1wYWN0IHdhcyBwYXJ0aWFsbHkgYWNjdXJhdGUgKE5UIGRpc3BsYWNlZCBVbml4IGluIG1pZC1tYXJrZXQpIGJ1dCBNaWNyb3NvZnQgbmV2ZXIgZG9taW5hdGVkIGVudGVycHJpc2UgRVJQLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIEVSUCBldm9sdXRpb24gdHJhamVjdG9yeQotICoqQ2xhaW1lZDoqKiBFUlAgaXMgaGVhZGluZyB0b3dhcmQgYW5kIGV2b2x2aW5nIGludG8gU3VwcGx5IENoYWluIE1hbmFnZW1lbnQKLSAqKlllYXI6KiogMTk5OAotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgMToqKiBFUlAvU0NNIGNvbnZlcmdlbmNlIG91dGNvbWUKLSAqKlJlc3VsdDoqKiBTQVAgaW50ZWdyYXRlZCBTQ00gbW9kdWxlczsgT3JhY2xlIGFjcXVpcmVkIHN1cHBseSBjaGFpbiB2ZW5kb3JzOyBTQ00gYmVjYW1lIHN0YW5kYXJkIEVSUCBwaWxsYXIgYnkgMjAwNQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogUHJlZGljdGlvbiBmdWxseSBhY2N1cmF0ZTsgRVJQL1NDTSBjb252ZXJnZW5jZSBpcyBhIGRlZmluaW5nIGZlYXR1cmUgb2YgU0FQIGFuZCBPcmFjbGUncyAyMDAwcyBleHBhbnNpb24KCioqUHJlZGljdGlvbiAyOioqIFdpbmRvd3MgTlQgRVJQIHBsYXRmb3JtIGltcGFjdAotICoqQ2xhaW1lZDoqKiBNaWNyb3NvZnQgV2luZG93cyBOVCB3aWxsIGhhdmUgc2lnbmlmaWNhbnQgaW1wYWN0IG9uIEVSUCBzb2x1dGlvbnMKLSAqKlllYXI6KiogMTk5OAotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAyOioqIFdpbmRvd3MgTlQgRVJQIGltcGFjdCBvdXRjb21lCi0gKipSZXN1bHQ6KiogV2luZG93cyBOVC8yMDAwL1NlcnZlciBlbmFibGVkIG1pZC1tYXJrZXQgRVJQIGdyb3d0aCBidXQgTWljcm9zb2Z0IG5ldmVyIGRvbWluYXRlZCBlbnRlcnByaXNlIEVSUDsgRHluYW1pY3MgKEdyZWF0IFBsYWlucy9OYXZpc2lvbiBhY3F1aXNpdGlvbnMpIHNlcnZlZCBTTUIgbm90IFNBUCB0aWVyCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBQYXJ0aWFsbHkgY29ycmVjdDogTlQgZW5hYmxlZCBtaWQtbWFya2V0IGV4cGFuc2lvbiBidXQgZGlkIG5vdCBkaXNwbGFjZSBVbml4L21haW5mcmFtZSBmb3IgU0FQL09yYWNsZSB0aWVyCgoqKlByZWRpY3Rpb24gMzoqKiBFUlAgYW5kIGUtY29tbWVyY2UgaW50ZWdyYXRpb24KLSAqKkNsYWltZWQ6KiogRVJQIHdpbGwgZml0IGludG8gRWxlY3Ryb25pYyBDb21tZXJjZSBhcyBhIGNvbnZlcmdlbmNlIHBvaW50Ci0gKipZZWFyOioqIDE5OTgKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMzoqKiBFUlAvZS1jb21tZXJjZSBvdXRjb21lCi0gKipSZXN1bHQ6KiogRVJQL2UtY29tbWVyY2UgaW50ZWdyYXRpb24gYmVjYW1lIHN0YW5kYXJkOyBFREktdG8taW50ZXJuZXQgdHJhbnNpdGlvbiBjb21wbGV0ZWQ7IEIyQiBwb3J0YWxzIGludGVncmF0ZWQgd2l0aCBFUlAgYmFjay1lbmRzCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBQcmVkaWN0aW9uIGFjY3VyYXRlOyBhbGwgbWFqb3IgRVJQIHZlbmRvcnMgbm93IG9mZmVyIGUtY29tbWVyY2UgaW50ZWdyYXRpb24gYXMgY29yZSBjYXBhYmlsaXR5CgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoOCkKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIYXJ0ZS1IYW5rcyAtPiBBYmVyZGVlbiBTdHJhdGVneSAmIFJlc2VhcmNoIHwKfCBTQVAgQUcgfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBPcmFjbGUgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBKLkQuIEVkd2FyZHMgJiBDb21wYW55IHwgY29tcGFueSB8IGFjcXVpcmVkIHwgUGVvcGxlU29mdCAoMjAwMykgLT4gT3JhY2xlICgyMDA1KSB8CnwgUGVvcGxlU29mdCBJbmMuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgT3JhY2xlIENvcnBvcmF0aW9uICgyMDA1KSB8CnwgQmFhbiBDb21wYW55IHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSW52ZW5zeXMgKDIwMDApIC0+IFNTQSBHbG9iYWwgKDIwMDMpIC0+IEluZm9yICgyMDA2KSB8CnwgTWljcm9zb2Z0IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgRGF2aWQgSG9mZmVyYmVydGggfCBwZXJzb24gfCB1bmtub3duIHwg4oCUIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNSkKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgRW50ZXJwcmlzZSBSZXNvdXJjZSBQbGFubmluZyAoRVJQKSB8IGFwcGxpY2F0aW9uIHwgbXVsdGlwbGUgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IE1pY3Jvc29mdCBXaW5kb3dzIE5UIHwgcGxhdGZvcm0gfCBNaWNyb3NvZnQgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBTdXBwbHkgQ2hhaW4gTWFuYWdlbWVudCAoU0NNKSB8IGFwcGxpY2F0aW9uIHwgbXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgRWxlY3Ryb25pYyBDb21tZXJjZSAoMTk5OCkgfCBwbGF0Zm9ybSB8IG11bHRpcGxlIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IEVSUCBQcm9mZXNzaW9uYWwgU2VydmljZXMgfCBhcHBsaWNhdGlvbiB8IG11bHRpcGxlIHwgbWF0dXJlIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMjAKLSBCeSB0eXBlOiBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoNSksIG1hcmtldC1kYXRhICgyKSwgZnJhbWV3b3JrLWZhY3RvciAoNCksIGV4cGVydC1vcGluaW9uICgyKSwgdmlhYmlsaXR5LXByZWRpY3Rpb24gKDMpLCBhY3R1YWwtb3V0Y29tZSAoNCkK
+# The Decision-Maker's Guide to Professional Services Support for ERP Implementations
+
+> Archived from: https://web.archive.org/web/19991012112658/http://aberdeen.com:80/ab_company/hottopics/erp/erp.htm
+> Original publication date: 1998-01-01
+> Author: Aberdeen Group
+
+---
+
+## Original Document Text
+
+The Decision-Maker's Guide to Professional Services Support for ERP Implementations
+
+Enterprises from the middle market up are implementing Enterprise Resource Planning (ERP) Solutions from software vendors SAP, Oracle, J.D. Edwards, PeopleSoft and Baan. But to implement these solutions, Information Technology (IT) decision-makers must utilize the skills and resources of ERP professional services providers.
+
+Before contracting a firm to implement the solutions, a number of key questions must be answered:
+
+- Are these services really needed?
+- Which firms provide these services?
+- What are the different types of services required in the deployment of an ERP solution?
+- What types of supporting services are offered to go with the deployment?
+- How expensive are these services?
+- What differentiates one firm from another? Especially when one comes from a background of hardware, software or management consulting?
+- Which firms are better for a particular industry?
+- What types of tools and methodologies do these firms use to speed up the deployment process?
+
+These and other questions are answered in the Aberdeen Group publication The Decision-Maker's Guide to Professional Services Support for ERP Implementations. The publication also covers areas such as:
+
+- Where ERP is heading, and how it is evolving into Supply Chain Management;
+- How ERP will fit into the Electronic Commerce;
+- What the impact of Microsoft Windows NT will have on ERP solutions; as well as,
+- Other information required for enterprises to effectively plan and utilize enterprise applications into the next millennium.
+
+The remainder of the publication profiles 20 suppliers of ERP professional services and shows areas where they can provide enterprises with valuable services to support the deployment of ERP, as well as other IT professional services.
+
+For more information about ERP Professional Services, contact David Hofferberth (hofferberth@aberdeen.com), Senior Analyst at 617-854-5238.
+
+---
+
+Aberdeen Group, One Boston Place, Boston, MA 02108
+All material copyright © 1996-1999 by Aberdeen Group, Inc. All rights reserved.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | decision-maker-erp-services-805ce8 |
+| title | The Decision-Maker's Guide to Professional Services Support for ERP Implementations |
+| author | Aberdeen Group |
+| date | 1998-01-01 |
+| type | market-study |
+| subject_domain | ERP-professional-services |
+| methodology | industry-analysis, competitive-profiling, field-research |
+| source_file | 1998 The Decision-Maker's Guide to Professio...rvices Support for ERP Implementations.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen Group report addresses the critical decision of selecting professional services providers for ERP implementations from SAP, Oracle, J.D. Edwards, PeopleSoft, and Baan. The publication profiles 20 ERP services firms and answers key questions about service types, costs, differentiators, and methodologies, while also examining ERP's evolution into supply chain management, its intersection with electronic commerce, and the impact of Microsoft Windows NT. The guide serves as a buyer's reference for IT decision-makers planning mid-to-large enterprise ERP deployments.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | The report was one of the first comprehensive buyer's guides to ERP professional services, addressing a market gap at the peak of the SAP/Oracle/Baan expansion wave; it profiled 20 services firms in a single publication at a time when no comparable reference existed. |
+| **Relevance** | low | ERP professional services sourcing has been transformed by cloud deployment, SAP S/4HANA migration programs, and the rise of hyperscalers; the specific vendor profiles are obsolete and the core questions have evolved substantially, though the framework of evaluation criteria retains some instructional value. |
+| **Prescience** | medium | The prediction that ERP would evolve into Supply Chain Management proved correct; the prediction about Microsoft Windows NT's major ERP impact was partially accurate (NT displaced Unix in mid-market) but Microsoft never dominated enterprise ERP. |
+
+### Prescience Detail
+
+**Prediction 1:** ERP evolution trajectory
+- **Claimed:** ERP is heading toward and evolving into Supply Chain Management
+- **Year:** 1998
+- **Confidence at time:** high
+
+**Actual Outcome 1:** ERP/SCM convergence outcome
+- **Result:** SAP integrated SCM modules; Oracle acquired supply chain vendors; SCM became standard ERP pillar by 2005
+- **Confidence:** verified
+- **Notes:** Prediction fully accurate; ERP/SCM convergence is a defining feature of SAP and Oracle's 2000s expansion
+
+**Prediction 2:** Windows NT ERP platform impact
+- **Claimed:** Microsoft Windows NT will have significant impact on ERP solutions
+- **Year:** 1998
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Windows NT ERP impact outcome
+- **Result:** Windows NT/2000/Server enabled mid-market ERP growth but Microsoft never dominated enterprise ERP; Dynamics (Great Plains/Navision acquisitions) served SMB not SAP tier
+- **Confidence:** verified
+- **Notes:** Partially correct: NT enabled mid-market expansion but did not displace Unix/mainframe for SAP/Oracle tier
+
+**Prediction 3:** ERP and e-commerce integration
+- **Claimed:** ERP will fit into Electronic Commerce as a convergence point
+- **Year:** 1998
+- **Confidence at time:** medium
+
+**Actual Outcome 3:** ERP/e-commerce outcome
+- **Result:** ERP/e-commerce integration became standard; EDI-to-internet transition completed; B2B portals integrated with ERP back-ends
+- **Confidence:** verified
+- **Notes:** Prediction accurate; all major ERP vendors now offer e-commerce integration as core capability
+
+### Entities Referenced (8)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Harte-Hanks -> Aberdeen Strategy & Research |
+| SAP AG | company | active | — |
+| Oracle Corporation | company | active | — |
+| J.D. Edwards & Company | company | acquired | PeopleSoft (2003) -> Oracle (2005) |
+| PeopleSoft Inc. | company | acquired | Oracle Corporation (2005) |
+| Baan Company | company | acquired | Invensys (2000) -> SSA Global (2003) -> Infor (2006) |
+| Microsoft Corporation | company | active | — |
+| David Hofferberth | person | unknown | — |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Enterprise Resource Planning (ERP) | application | multiple | mature | active |
+| Microsoft Windows NT | platform | Microsoft | emerging | obsolete |
+| Supply Chain Management (SCM) | application | multiple | emerging | active |
+| Electronic Commerce (1998) | platform | multiple | emerging | active |
+| ERP Professional Services | application | multiple | mature | active |
+
+### Observation Summary
+
+- Total observations: 20
+- By type: strategy-classification (5), market-data (2), framework-factor (4), expert-opinion (2), viability-prediction (3), actual-outcome (4)

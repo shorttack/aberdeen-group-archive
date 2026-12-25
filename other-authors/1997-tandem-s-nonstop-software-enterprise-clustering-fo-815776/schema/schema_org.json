@@ -1,1 +1,35 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJUYW5kZW0ncyBOb25TdG9wIFNvZnR3YXJlOiBFbnRlcnByaXNlIENsdXN0ZXJpbmcgRm9yIE5ULCBUb28iLAogICJkZXNjcmlwdGlvbiI6ICJBYmVyZGVlbiBHcm91cCBldmFsdWF0ZXMgVGFuZGVtJ3MgTm9uU3RvcCBTb2Z0d2FyZSBmb3IgQ2x1c3RlcmVkIENvbXB1dGluZyB2cyBNaWNyb3NvZnQgV29sZnBhY2suIEluY2x1ZGVzIGJlbmNobWFyayBjb21wYXJpc29uICgxNi1ub2RlIE5vblN0b3AgdnMgMi1ub2RlIFdvbGZwYWNrKSwgcmVsYXRpdmUgZG93bnRpbWUgbWV0cmljcywgYW5kIGFzc2Vzc21lbnQgb2YgbWlzc2lvbi1jcml0aWNhbCBOVCBjbHVzdGVyaW5nIHJlcXVpcmVtZW50cy4iLAogICJjcmVhdG9yIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIsCiAgICAidXJsIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMjc1Ni9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny90YW5kZW0xL2JvZHkuaHRtIgogIH0sCiAgImRhdGVQdWJsaXNoZWQiOiAiMTk5Ny0wNS0xNCIsCiAgImxpY2Vuc2UiOiAiaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8iLAogICJkaXN0cmlidXRpb24iOiBbCiAgICB7CiAgICAgICJAdHlwZSI6ICJEYXRhRG93bmxvYWQiLAogICAgICAiZW5jb2RpbmdGb3JtYXQiOiAidGV4dC9jc3YiLAogICAgICAiY29udGVudFVybCI6ICJkYXRhL29ic2VydmF0aW9ucy5jc3YiCiAgICB9CiAgXSwKICAia2V5d29yZHMiOiBbIlRhbmRlbSBDb21wdXRlcnMiLCAiTm9uU3RvcCBTb2Z0d2FyZSIsICJoaWdoIGF2YWlsYWJpbGl0eSIsICJjbHVzdGVyaW5nIiwgIldpbmRvd3MgTlQiLCAiV29sZnBhY2siLCAiT0xUUCIsICJmYXVsdCB0b2xlcmFuY2UiLCAiU2VydmVyTmV0IiwgIk5vblN0b3AgU1FMIiwgIlR1eGVkbyIsICIxOTk3IiwgIkFiZXJkZWVuIEdyb3VwIiwgImVudGVycHJpc2UgY29tcHV0aW5nIl0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMTk5NyIsCiAgInZhcmlhYmxlTWVhc3VyZWQiOiBbCiAgICAic3RyYXRlZ3ktY2xhc3NpZmljYXRpb24iLAogICAgInZpYWJpbGl0eS1wcmVkaWN0aW9uIiwKICAgICJ0ZWNobm9sb2d5LWFzc2Vzc21lbnQiLAogICAgImJlbmNobWFyay1yZXN1bHQiLAogICAgIm1hcmtldC1kYXRhIiwKICAgICJmcmFtZXdvcmstZmFjdG9yIiwKICAgICJhY3R1YWwtb3V0Y29tZSIKICBdLAogICJpc1BhcnRPZiI6IHsKICAgICJAdHlwZSI6ICJEYXRhQ2F0YWxvZyIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCBBcmNoaXZlIOKAlCBCYXRjaCAxOSIKICB9Cn0K
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Tandem's NonStop Software: Enterprise Clustering For NT, Too",
+  "description": "Aberdeen Group evaluates Tandem's NonStop Software for Clustered Computing vs Microsoft Wolfpack. Includes benchmark comparison (16-node NonStop vs 2-node Wolfpack), relative downtime metrics, and assessment of mission-critical NT clustering requirements.",
+  "creator": {
+    "@type": "Organization",
+    "name": "Aberdeen Group",
+    "url": "https://web.archive.org/web/19970604112756/http://www.aberdeen.com:80/secure/profiles/1997/tandem1/body.htm"
+  },
+  "datePublished": "1997-05-14",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": ["Tandem Computers", "NonStop Software", "high availability", "clustering", "Windows NT", "Wolfpack", "OLTP", "fault tolerance", "ServerNet", "NonStop SQL", "Tuxedo", "1997", "Aberdeen Group", "enterprise computing"],
+  "temporalCoverage": "1997",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "benchmark-result",
+    "market-data",
+    "framework-factor",
+    "actual-outcome"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Aberdeen Group Research Archive — Batch 19"
+  }
+}

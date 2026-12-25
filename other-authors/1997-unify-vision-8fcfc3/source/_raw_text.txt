@@ -1,0 +1,686 @@
+The Wayback Machine - https://web.archive.org/web/19970604112234/http://www.aberdeen.com:80/secure/viewpnts/1997/v10n3/v10n3.htm
+
+
+
+
+                                                                                                     Volume 10 / Number 3
+                                                 AberdeenGroup                                              April 11, 1997
+
+
+
+                                                  Unify VISION: The Future Of High-End Internet
+                                                             Software Development
+                                                 A good high-end software development toolset is now critical to enterprise
+                                                 competitive advantage. A leading-edge high-end toolset delivers faster
+                                                 implementation and customization of robust, scalable mission-critical
+                                                 solutions. But to ensure long-term Internet success, a high-end toolset must
+                                                 also fully embrace Sun’s Java programming language. Only then can IS use the
+                                                 toolset’s functionality to avoid the scalability bottlenecks now appearing in
+                                                 Internet and Intranet architectures.
+
+                                                 However, few major development tools today are ready for prime time. They are
+                                                 not highly scalable for data- and bandwidth-intensive applications and not
+                                                 ﬂexible enough to handle a broad range of Internet, client-server, and host
+                                                 architectures. To ﬁnd the right toolset for the enterprise, IS buyers need to
+                                                 consider the full range of real-world and long-term issues with which they will
+                                                 inevitably be faced.
+
+                                                 This Product Viewpoint describes the upcoming challenges to high-end
+                                                 development toolsets, using Unify VISION as an example of a toolset that is
+                                                 successfully marrying mature and leading-edge technology in order to meet
+                                                 these challenges.
+
+
+
+                                                 Executive Summary
+                                                 High-end development toolsets are already proving their worth to the enterprise
+                                                 in large-scale application development. Scenarios dealing with thousands-of-
+                                                 end-users implementations and ranging from order entry to robust 911-
+                                                 emergency "computer-aided dispatch" are already online. Side effect beneﬁts
+                                                 such as reduced deployment costs, faster upgrades for maintaining competitive
+                                                 advantage, and wider availability of corporate information across the
+                                                 organization are beginning to appear. The potential large-scale uses of the
+                                                 Internet – for example, carrying out commercial transactions completely
+                                                 electronically, extending supply-chain management upstream to the OEM and
+                                                 downstream to the ultimate customer, or extending ofﬁce applications to remote
+                                                 sales forces or engineers – are leading major enterprises to move beyond small-
+                                                 application programming in the immature Java language toward the greater
+                                                 productivity of Java-enabled high-end toolsets.
+
+                                                 To achieve these beneﬁts, a high-end development toolset must meet major new
+                                                 challenges. Upcoming challenges to high-end and large-scale development fall
+                                                 into two areas: a general need for more scalability, ﬂexibility, and programmer
+                                                 productivity; and speciﬁc new challenges posed by new Internet architectures.
+
+                                                 The technologies to meet scalability, ﬂexibility, and programmer productivity
+                                                 challenges are well-understood but not yet widely implemented. Scalability in
+                                                 data-intensive applications requires such features as effective application
+                                                 partitioning; ﬂexibility and robustness require support for multiplatform 3-tier
+                                                 applications with built-in failover; and programmer productivity requires not
+                                                 only a Visual Programming Environment (VPE) but also support for complex
+                                                 business processes via an object-oriented 4GL.
+
+                                                 The Internet’s new challenges require technology supporting new architectural
+                                                 characteristics (such as adding "state" to Internet sessions); adding new features
+                                                 (such as Web-site authoring and Java applet support); and allowing integration
+                                                 of existing "legacy" applications.
+
+                                                 Unify Corp.'s VISION is a high-end development toolset supporting creation of
+                                                 a wide range of departmental to enterprise-scale applications. VISION offers
+                                                 leading-edge and unique "second-generation" technology with long-term value,
+                                                 including ﬂexible application partitioning across servers, a distributed object-
+                                                 oriented repository supporting business modeling, "codeless" drag-and-drop
+                                                 generation of a variety of application code, and native drivers accessing
+                                                 RDBMS technologies, such as the ability to invoke stored procedures. Unify's
+                                                 new VISION/Web extends the capabilities of VISION to meet Internet
+                                                 development needs by adding scalable, leading-edge Internet technology.
+                                                 Unlike other Internet development tools that merely provide HTML extensions
+                                                 or support Java applets created elsewhere, VISION/Web actually generates
+                                                 CORBA IIOP-based Java applets – thus allowing development of sophisticated,
+                                                 transaction-oriented Web client software.
+
+                                                 VISION should be especially effective when developing large-scale new
+                                                 Internet applications and merging them with an enterprise architecture, when
+                                                 upsizing topped-out development toolsets, when seeking greater programmer
+productivity for enterprise-scale application development, or for new,
+innovative applications that are likely to be frequently changing and scaling. As
+a high-end development toolset with a head start in delivering the next wave of
+development-tool technology, Unify VISION can deliver signiﬁcant beneﬁts to
+IS buyers.
+
+
+
+Upcoming User Challenges In Implementing
+Large-Scale Competitive-Advantage Applications
+The bar that enterprises must reach to achieve competitive advantage is moving
+inexorably upwards – and with it the requirements for high-end development
+toolsets. The advent of large-scale databases that organizations can mine for
+strategic information requires that IS deliver highly-scalable, customized data-
+access applications. IS must adapt ﬂexibly to new application architectures such
+as 3-tier and Intranets. Lastly, IS needs to improve programmer productivity in
+order to deliver solutions ever more rapidly to maintain competitive advantage
+and mesh with the rapid arrival of new packaged solutions. In essence, high-
+end toolsets must deliver greater scalability, ﬂexibility, and programmer
+productivity than ever before.
+
+
+
+Internet Challenges
+Today’s largest technological barrier to the rapid delivery of Internet-enabled
+applications is the Internet development toolset. The Internet is a very different
+target architecture – a fact that has taken IS buyers back to square one in
+choosing an Internet development toolset. In particular, the Internet adds:
+
+     Client-side browser software and server-side Web server software. Most
+     applications must pass client-to-server communications through the
+     browser and Web server, creating a potential scalability bottleneck.
+
+     Server-side programming. Typical Internet applications require that most
+     of the new software reside on the server. Bandwidth limitations prevent
+     download of "fat clients."
+
+     "Stateless" communications. Each session between the remote end user
+     and the server terminates after a connection and download. The Web
+     browser and Web server do not keep track of information carried over
+     between these sessions, such as how much of a transaction has been
+     carried out. RDBMSs and toolsets must provide the state information that
+     the browser and server ignore.
+
+     Web-site authoring tools. To generate an enterprise’s Web site, new tools
+     have arrived: HTML/image editors, forms generators, and multimedia
+     authoring tools. To combine client-server and Internet development-tool
+     advantages, toolsets must not only integrate these tools but also provide
+     user interface-driven software design, emphasizing input from consumer
+     experts rather than users in the design process.
+
+     New user-interface features. The simplicity of the browser means that its
+     functionality must be extended to allow it to be used as an interface to data
+     or as the developer interface to the toolset, or it must be used merely as a
+     visual "gateway."
+
+     Java and applet support. Java has many of the usual problems of an
+     immature programming language, e.g., bugs, occasional problems with
+     application performance, and questions about the "standard"
+     implementation. Thus, toolsets should if possible hide or correct for these
+     problems by allowing users to program at a higher level. Java is strongly
+     associated with the creation of "applets" – small collections of objects that
+     can be downloaded on demand from a Web server. Toolsets need to allow
+     rapid applet creation plus effective integration with other server-side
+     programming and Internet client software.
+
+     Distributed object support. Objects are exceptionally well adapted to the
+     Internet – their relatively small size and modularity ﬁt them for low-
+     bandwidth download and effective meshing with client-side objects. Their
+     effectiveness in implementing GUIs and complex data types makes them
+     the unit of choice in "rich content" multimedia applications.
+
+     Legacy integration. The Internet toolset needs to generate/install not only
+     Web-server software and applets but also traditional fat-client/thin-server
+     code. The tool-set needs to provide mechanisms to "Web-enable"
+     applications, e.g., by client-side invocation of a browser within an
+     application or server-side access to backend databases.
+
+
+
+Business Beneﬁts Of Leveraging High-End Toolset
+Technologies
+The technologies that meet these upcoming challenges can deliver business
+beneﬁts above and beyond increasing programmer productivity. Key beneﬁts
+include:
+
+     Ability to customize data-intensive competitive advantage applications.
+     Increasingly, competitive advantage is embedded in an enterprise's
+     customized software – internally developed or extensions of packaged
+     software. High-end development toolsets' data-access prowess allows
+     more effective customization, leading to better data mining or more highly
+     scalable transaction processing.
+
+     Scaling Internet and Intranet applications. Applying scalable client-server
+     tools to the Internet, and extending them to take care of Internet
+     architecture bottlenecks, allows users to create long-term Internet/Intranet
+     applications that will adapt readily to "the problems of success," e.g.,
+     thousands of hits per day.
+
+     Using rapid development to turn competitive advantage into core
+     competencies. By being faster to extend competitive advantage
+     applications, enterprises can keep embedding new insights into
+     competitive advantage software, aiding their ability to achieve a long-term
+     "core competency."
+
+     Speed-to-deliver and cost savings from automated deployment. Aberdeen
+     ﬁnds that a key "gating factor" to delivering new software and adapting
+     quickly to changing markets is an enterprise's ability to install the new
+     software at thousands of remote sites. In the past, software deployment
+     often required "rolling" visits to each site for installation and training,
+     causing high costs and slow implementation. A high-end toolset's ability to
+     install end-user-friendly software automatically and remotely means major
+     reductions in installation cost and time, and therefore better enterprise
+     speed-to-react.
+
+     Responsiveness to change. 3+-tier applications built by these toolsets
+     include scalability and ﬂexibility, responding to changing user demands
+     and hardware conﬁgurations by balancing the load across the available
+     computing resources.
+
+     Improved IS responsiveness and lower administrative costs by more
+     effective application management. New application and network
+     management products such as BMC’s PATROL and Tivoli’s Enterprise
+     Console provide new value-add in managing a network’s software
+     infrastructure. However, if the applications being managed do not have
+     intelligence built in to communicate problems and performance data to
+     these products, much of their effectiveness is lost – IS will still see
+     application internals as an impenetrable "black box."
+
+Aberdeen ﬁnds that major enterprises are already achieving these beneﬁts in
+such areas as order entry and emergency-call response. Typical users report
+exceptionally rapid development, deployment, and upgrade of highly complex
+applications, with a decrease of at least 1/3 in start-to-production development
+timeframes for applications that previously would have taken a year or more.
+Deployment cost and time savings are at the very top of their list of key
+beneﬁts. Support for multiple-server and 3-tier applications are a key factor in
+toolset choice – not only for scalability, but also for robust failover in
+emergency-call situations where 7x24 availability is critical.
+
+
+
+The Right Criteria For Picking A High-End
+Development Toolset
+To pick the right high-end development toolset, Aberdeen suggests that users
+apply the following criteria:
+
+Scalability. This includes: performance scalability as database size and
+application and architecture complexity increase, development-process
+scalability as the number of programmers increases, leveraged scalability that
+takes advantage of the new parallel-scalable RDBMS technologies to
+automatically scale as RDBMSs scale, and Internet scalability as Internet users
+and downloads increase.
+
+Open ﬂexibility. This includes not only interoperability and portability of
+toolset-developed applications but ability to mesh with other applications.
+
+Support for proven programmer productivity technologies such as 4GLs, Visual
+Programming Environments (VPEs), and object-oriented programming, and the
+ability to apply these to Internet development.
+
+Software lifecycle support. This includes support for the design, coding/testing,
+deployment, and maintenance/upgrade stages of the typical software lifecycle
+as well as integration of these stages to allow automated generation of an
+application from design speciﬁcations.
+
+Support for next-generation technologies such as application partitioning,
+distributed deployment/maintenance capabilities, and business modeling:
+     Application partitioning is a key new technology in scaling client-server
+     software. Application partitioning gives the developer and administrator
+     ﬂexibility in allocating application components across the network, and
+     also improves performance, by giving the developer greater control over
+     load balancing between application servers and client-server
+     communications.
+
+     Distributed deployment/maintenance. Aberdeen research shows that
+     software deployment and maintenance should be an important focus of
+     any user's effort to ensure cost-effective use of the new toolsets.
+     Deployment across large numbers of PCs, workstations, and LANs
+     remains a resource-intensive task, and licensing, monitoring, and
+     reconﬁguration of ever-increasing numbers of client and server
+     applications and components is now a major concern.
+
+     Business modeling. The ability to model a business or business process via
+     objects in a scalable repository can have a profound impact, not only on
+     development, but also on the rest of the business. For example, developers
+     can create small, modular "business model objects" in a toolset’s
+     repository. Toolset-generated applications invoke these objects for
+     common business functions. With toolset-based business modeling, simple
+     changes to a few "business process" objects will propagate automatically
+     throughout the enterprise's entire application infrastructure.
+
+     Internet support. High-end toolsets should provide technology such as
+     Java support, middleware, and Internet application partitioning to meet the
+     Internet challenges listed above. A scalable Internet architecture requires
+     that development toolsets recognize and deal with Internet bottlenecks,
+     such as Web server software slowness or over-massive downloads, by
+     providing load-balancing middleware based on standards such as CORBA
+     IIOP and communications-minimizing application partitions. Mere Java
+     support is not sufﬁcient to deliver rapid Internet-application development:
+     the toolset should generate Java applets itself, not rely on another Java
+     development tool.
+
+
+
+
+How Unify VISION Meets User Challenges
+Unify Corp.'s VISION is a high-end development toolset that supports
+developers creating a wide range of client-server and Internet/Intranet
+applications, including simple desktop and com-plex, mission-critical,
+enterprise-scale solutions. VISION and its companion Internet product,
+VISION/Web, include application design, coding/testing, version control, and
+Rapid Application Development (RAD) features, Unify App-Man for
+deployment/administration, and a powerful name service and distributed
+repository.
+
+VISION is available on, and produces code for, Windows 3.1 and 95, OS/2
+Warp, Macintosh, and Motif GUI-client desktops, and Windows NT and a wide
+range of Unix servers. It supports access to Oracle, Sybase, Informix, CA-
+Ingres, IBM DB2, Microsoft SQL Server, and Unify's own DataServer
+RDBMSs, and to desktop databases such as Sybase SQL Anywhere. VISION
+includes a messaging-based architecture for communication. VISION provides
+solid basic toolset technology such as an application-generation facility that
+automatically embeds data-access functions in generated GUI windows,
+support for major client platforms, multideveloper project tools, and links to
+major CASE design tools. VISION also offers leading-edge technology such as
+ﬂexible, dynamic application partitioning across servers and an object-oriented
+repository supporting business modeling. Unify AppMan delivers powerful
+application management capabilities that integrate well with today’s major
+systems management solutions.
+
+Above all, there is VISION/Web. Not only does VISION/Web extend
+VISION’s capabilities to Internet and 'mixed' Intranet/client-server
+environments; it also provides unique capabilities such as generation of Java
+applets within the toolset, from a powerful VPE (Visual Programming
+Environment), and client-applet and server features to provide Internet data-
+access scalability. Together these features can deliver exceptional Internet
+application scalability and exceptionally rapid Internet application development
+– with a powerful impact on an enterprise’s ability to deliver competitive
+advantage applications.
+
+Unify itself has relatively long experience in creating client-server development
+toolsets, derived from its highly-regarded ACCELL/SQL 4GL and from
+versions 1 and 2 of VISION. A broad range of customers – including Sony,
+Amoco, and GTE – give Unify extensive real-world client-server experience.
+
+VISION's ﬁrst-generation technologies should deliver added user ﬂexibility and
+programmer productivity for rapid development in multisupplier environments;
+its second generation and Internet technologies should give the customer
+unique scalability in many situations.
+
+
+
+Meeting The Challenge: Scalability
+Performance Scalability. VISION includes many features that improve
+performance scalability: compilation of 4GL code to highly portable P-code,
+support for ﬂexible application partitioning and load balancing, and messaging
+for high-performance client-server/server-server communications, especially
+where database servers from multiple suppliers are involved. VISION's
+messaging architecture supports concurrent client requests to multiple
+application servers on multiple systems, a form of parallel processing.
+
+The VISION Name Service allows VISION to maintain semi-independent
+application servers on multiple hardware servers, synchronized dynamically as
+application components are changed, added, or removed. This approach allows
+performance optimization, application repartitioning, and load balancing at a
+departmental or enterprise level. A distributed name service provides scalable
+robustness and ﬂexibility by allowing application servers to operate and
+reconﬁgure independently of each other.
+
+Development Process Scalability. VISION includes features for multideveloper
+coordination such as tight integration with Intersolv's PVCS for version control.
+The VISION object repository takes this one step further by allowing
+developers in a department to operate independently for a while, then
+resynchronize with other departments via the distributed repository.
+
+Leveraged Scalability. VISION's database drivers support native, high-
+performance SQL access speciﬁcally conﬁgured for the Oracle, Sybase,
+Informix, CA-Ingres, Microsoft SQL Server, and Unify DataServer database
+servers, plus support for RDBMS technologies, such as stored procedures, that
+improve server-component performance.
+
+Internet Scalability. VISION/Web's approach emphasizes minimizing
+transactional browser-server trafﬁc – a key factor in scaling data-intensive
+applications. By passing a business logic Java applet to the client (including
+data validation and such proven trafﬁc-reducing techniques as cursor and
+governor support), VISION/Web effectively reduces trafﬁc from the client. By
+ensuring that only retrieved data is passed back to the client and not HTML,
+VISION/Web reduces trafﬁc back from the server. The CORBA Internet Inter-
+ORB Protocol (IIOP) provides server-side communications multiplexing, and
+application partitioning provides server-side load balancing.
+
+VISION’s "Java Powered" object broker approach to Web-server/backend-
+application communication has signiﬁcant advantages over today’s typical
+approach that relies on the Web server’s CGI interface and HTML. Developers
+can place business logic and dataset scrolling on the client machine for reduced
+network trafﬁc, improving performance; transaction-intensive applications can
+bypass the CGI "bottleneck;" and the automatic generation of Java applets
+provides signiﬁcant programmer productivity beneﬁts for applications targeted
+at the new "Java Powered" network computers now beginning to arrive on the
+market.
+
+
+
+Meeting The Challenge: Open Flexibility
+Open Interoperability. VISION implements its own messaging-based
+architecture. This approach yields robust performance, simpliﬁed de-
+velopment, and application partitioning ﬂexibility. A messaging architecture
+can improve client-server and server-server communications performance and
+robustness by allowing messages to be sent by the least-loaded route. By
+building their own CORBA-based messaging architecture without relying on
+third-party products such as TP monitors, Unify provides a performance boost
+in an area (client-server or server-server communications) that is often a
+performance bottleneck, and simpliﬁes what is frequently a highly complex
+programming task.
+
+VISION's messaging architecture also allows the components of an application
+to be location-independent, i.e., not required to be attached to a particular client
+or server platform. Thus, for example, clients and servers can both operate on
+the same platform – an important factor in designing applications to run on
+Unix and Windows NT. This design ﬂexibility gives users a wider choice in
+partitioning applications across clients and servers.
+
+Multiarchitecture Portability. VISION allows users to port applications across
+today's major client and server hardware and database servers. It supports
+generation of a client component for Windows 3.1/95, Macintosh, OS/2 Warp,
+Motif, Windows NT, and Unix clients, and client and server components for a
+wide range of Unix, Windows NT, and OS/2 server hardware. VISION
+provides both ODBC and native-driver access to today's major RDBMSs –
+Oracle, Sybase, Informix, and CA-Ingres – as well as Unify's DataServer
+RDBMS.
+
+Third-party Integration and Customization. VISION's open APIs allow third-
+party tools, including upper-CASE, testing, and project-management tools, to
+link to its toolset. VISION's open Object Repository also lets users add third-
+party objects, modules, and applications to its database of application
+components.
+
+Internet Flexibility. VISION's open ﬂexibility is particularly effective when
+applied to Internet application development. Support for generation of Java
+code means that VISION/Web can take advantage of Java's client-side
+portability. Open APIs and the Object Repository make it easier to combine
+VISION/Web with Web-site authoring tools, and to incorporate applications not
+developed using VISION/Web.
+
+
+
+Meeting The Challenge: Programmer Productivity
+4GL. VISION provides a full-featured SQL-supporting 4GL (VISION 4GL) for
+VISION-generated forms. VISION supplies templates and a fully-integrated
+4GL-code editor. VISION supports migration of ACCELL/SQL code to
+VISION 4GL.
+
+What is also noteworthy about VISION 4GL is the number of cases in which it
+is not needed. VISION aims to provide automatic generation of code for an
+unusually wide range of cases. Thus, developers can automatically generate a
+large number of modules and applications without needing to code in VISION
+4GL or a 3GL – "codeless" programming.
+
+VPE. The VISION Designer provides drag-and-drop, ﬁll-in-a-form screen
+creation with the ability to choose from a wide range of GUI objects via the
+Object Designer. Dialogs allow automatic creation of data access commands
+embedded in the GUI’s menu-command logic. These data access commands
+support either RDBMS-supplier-speciﬁc or ANSI-compliant SQL. The
+developer may also create 4GL code for support of complex business rules. The
+VISION Designer thus allows automatic or semi-automatic creation of an
+unusually extensive set of scalable application components.
+
+OOP. VISION aims to provide a "ﬂexible transition to object-oriented"
+technology, allowing users to combine "legacy" procedural code and objects.
+The VISION Object Repository stores application components (and other
+information) as objects in a distributed database. VISION Designer supports
+the core concepts of object-oriented technology, including inheritance. VISION
+also follows distributed object-oriented-programming (OOP) standards: its
+messaging architecture is CORBA-based.
+
+VISION's Class Browser GUI with extensive search capabilities and a code
+editor supporting object-class "outlines" and class "tree traversal" are key to
+rapid development of complex object-oriented applications. Aberdeen ﬁnds that
+a key barrier to scaling object-oriented application development is the number
+of object class-es. With real-world implementations that exceed 1000 classes,
+it’s hard to locate object class-es on which to build new ones, to remove
+unneeded ones, or to understand how changes in an object class can "ripple
+down" to its children. Flexible searching and visual structure display cut down
+on these difﬁculties dramatically.
+
+Internet Development Productivity. Aberdeen ﬁnds that applying these
+technologies is key to rapid development of large-scale transactional Internet
+applications. In particular, VISION/-Web's support for CORBA IIOP and
+distributed objects, and its ability to generate thousands of lines of Java code in
+minutes, are key requirements for long-term Internet development and go well
+beyond what is available today in most if not all Internet development toolsets.
+
+
+
+Meeting The Challenge: Software Lifecycle
+Support
+Automatic Application Generation. VISION is a fully-integrated high-end
+development toolset, supporting all stages in the software lifecycle and
+allowing automatic generation of applications directly from VISION Designer's
+screen design functions. Developers can automatically generate many simple
+and complex application components, including GUI, data-access,
+communications, and many aspects of computational code (via the 4GL
+templates).
+
+Design. VISION Designer provides screen, object, and data-access design
+capabilities. VISION also offers a CASE Bridge linking to upper-CASE tools
+such as CSA’s Silverrun (other bridges are in the process of development). This
+allows "forward" program generation from CASE tool data and "reverse"
+population of CASE tool databases from Object Repository design data.
+
+Coding/Testing. VISION gives the developer a sophisticated and highly
+integrated 4GL code editor. VISION also provides VISION Debugger with
+runtime monitoring and breakpointing capabilities, and VISION Runtime
+Manager that allows the developer to test and monitor application prototypes,
+e.g., by entering test queries. VISION provides support for third-party testing
+and project management tools.
+
+Deployment. VISION's distributed Name Service allows automatic distribution
+of software across multiple servers. VISION includes platform- and database-
+independent conﬁguration management, including semi-automatic application
+partitioning across clients and servers.
+
+Maintenance. VISION supplies outstanding application management
+capabilities by including its powerful AppMan technology in VISION,
+including event management and performance monitoring, graphical
+server/partition administration from a remote console, software distribution,
+error logging, and integration with major third-party systems management
+tools, help desks, and security and asset management tools. These include
+Tivoli Enterprise Console and Courier, BMC PATROL, HP Transaction
+Tracker, and Microsoft SMS. Support for SNMP and CA-Unicenter are planned
+for a future release. Moreover, Unify has recently announced a solution that
+combines AppMan with BMC's ﬂexible PATROL systems management
+product, allowing "application management in a box" with reduced
+administrator intervention.
+
+
+
+VISION’s Leading-Edge Second-Generation
+Technology
+Dynamic Repartitioning. VISION’s combination of platform-independent code
+and global naming service ensures that application partitions are independent
+not only of hardware platform, but also of location. Thus, VISION can not only
+support application clients and servers operating on different platforms, but
+also reassign locations simply by moving a partition from one place to another.
+This gives VISION the ability to "repartition" (move objects that are parts of
+client code to the server component and vice versa, changing the "split"
+between client and server, or do the same between server and server) at any
+time, i.e., "dynamically" as the system is running. Administrators can quickly
+redeﬁne application location and partitioning via VISION's administration
+functions as the network and user needs change.
+
+VISION’s replicated application services allow users to implement load
+balancing and failover for partitioned copies of an application’s server
+component, improving performance scalability and robustness.
+
+Business Modeling. A key feature in developing business modeling technology
+is a comprehensive, OOP-based repository. The VISION Object Repository
+allows developers to store business and business process objects as part of the
+enterprise's application portfolio, and the VISION Designer and object-oriented
+4GL support creation of business objects to be stored in the repository. Thus,
+VISION lays a strong foundation for business modeling.
+
+Distributed Deployment/Maintenance. VISION's integration with software-
+distribution packages allows coordinated deployment across multiple
+independent divisions/departments/-ofﬁces. VISION's application-
+administration features can likewise monitor, error log, and, if necessary,
+repartition for load balancing.
+
+
+
+Meeting The Challenge: Internet
+Development
+Aberdeen ﬁnds that VISION provides a broad combination of mature and
+leading-edge technologies presently matched by few if any other Internet
+toolset suppliers. As noted above, VISION enhances the Web browser client by
+supporting creation of Java applets that can include business logic as well as
+screens. Its invocation of communications multiplexing in the Web server, its
+use of message passing instead of HTML shipping, and its ability to balance the
+backend load via partitioning across multiple servers are key to Internet
+application scalability. VISION provides server-side programming as an
+integral part of its toolset, and due to its message-based architecture, support
+for state management – a notorious weakness of the Web – is built in.
+
+VISION is notable for its ability to generate both browser/Web-server and
+client/server code, allowing both versions of an application to operate as a
+single application. Moreover, developers can easily Web-enable VISION
+applications built with "thin clients" by running the client-partition code
+through the VISION/Web Java guidelines and compiler. GUI and 4GL features
+not yet supported in Java are ﬂagged and may be corrected during this process.
+
+
+
+Where VISION Is Most Effective
+Because of VISION's comprehensive approach to Internet development, it
+should be especially effective in development of large scale new
+Internet/Intranet applications, in scaling up previous small scale Internet
+applications and in merging them with the rest of an enterprise's architecture. In
+these situations, Aberdeen suggests that IS buyers view VISION as part of an
+overall Internet architecture including Internet middleware, Web
+browser/server, systems management, RDBMS, server hardware, electronic
+commerce, and networking infrastructure.
+
+Because VISION combines the ease of use of ﬁrst-generation tools with the
+scalability of second-generation toolsets, it is also effective where departments
+and divisions are looking to upsize topped-out client-server development
+toolsets, or where enterprises are seeking greater programmer productivity for
+enterprise-scale application development. Its ability to scale data-intensive
+applications should be particularly useful in medium- to large-scale OLTP, or
+for building applications invoking "data marts" for data mining and decision
+support.
+
+Users should also consider VISION for new, innovative applications that are
+likely to be long-running but frequently changing and scaling. Aberdeen
+believes that VISION's distributed name service, in particular, is well adapted
+to these situations.
+
+
+
+The Competition
+Outside of the Internet space, VISION's ability to scale to the enterprise means
+that Unify competes most directly with high-end toolset suppliers such as Forte.
+Unify also faces competition from the major low-end Windows toolsets
+(Sybase/Powersoft's PowerBuilder and Microsoft's Visual Basic).
+
+Unify positions VISION as delivering greater programmer productivity and
+having more advanced application management and Internet functionality than
+Forte. VISION distinguishes itself from low-end competitors by its second-
+generation technology, especially its application partitioning capabilities.
+Overall, VISION differentiates itself by its combination of ﬁrst- and second-
+generation features, strong application management, and Java Powered Web
+architecture. Together, these promise added long-term application scalability
+for both client-server and Web environments.
+
+The Internet space adds several other types of potential competitors: Object-
+oriented toolsets such as Next's NextStep, Internet-speciﬁc toolsets such as
+NetDynamics, and 3GL/4GL and authoring tools such as Java and JavaScript.
+Aberdeen believes that the only competitors with comparable functionality are
+the Internet-speciﬁc toolsets. VISION distinguishes itself from these by broad
+enterprise-level functionality (e.g., AppMan for application management and
+advanced application partitioning).
+
+
+
+Conclusions
+The ability of Unify's high-end development toolset, VISION, to marry mature
+and leading-edge technology gives it a leadership role in meeting upcoming
+user needs for ever more scalability, ﬂexibility, and programmer productivity.
+VISION incorporates technologies such as a full-featured object repository,
+messaging architecture, dynamic application partitioning, and sophisticated
+application management. These are wedded to Internet-speciﬁc requirements
+such as Java-code generation, communications minimization for data-intensive
+Internet applications, and built-in support for CORBA IIOP. Thus, VISION is
+especially effective not only in speeding development of enterprise-scale client-
+server applications, but also of scalable Internet applications that mesh well
+with existing applications.
+
+This is only the beginning of a period of exceptionally rapid development
+toolset changes, driven especially by the rapid pace of Internet technologies.
+For example, VISION and all other high-end development toolsets will need to
+incorporate new user interfaces that merge browser search capabilities and the
+GUI's ﬁle/folder desktop metaphor, will need to add the ability to incorporate
+more sophisticated electronic commerce software in Internet applications, and
+will need to build a larger stockpile of applet/client "components" to allow such
+features as resynchronization of a mobile user's server and desktop data over an
+Intranet.
+
+Unify VISION stands out as providing a broad spectrum of high-end
+development toolset technologies that can provide strong competitive
+advantage over the next 1-2 years as users adapt to the new demands of high-
+end development. Aberdeen recommends that IS buyers consider Unify
+VISION for developing a wide range of key competitive-advantage
+applications.
+   AberdeenGroup,
+                              Contact Information:
+   Inc.
+                              Susan Rinehart, Client Services Manager(direct #:
+   One Boston Place
+                              617.854.5212)
+   Boston,
+                              David Borde, Marketing Manager (direct #:
+   Massachusetts
+                              617.854.5226)
+   02108 USA
+                              Email: rinehart@aberdeen.com or
+   Tel: 617.723.7890
+                              borde@aberdeen.com
+   Fax: 617.723.7897
+
+
+
+
+    This Document is for Electronic Distribution
+                       Only
+      -- REPRODUCTION PROHIBITED --
+Copyright © 1997 Aberdeen Group, Inc., Boston, Massachussetts
+
+The trademarks and registered trademarks of the corporations mentioned in this
+publication are the property of their respective holders. Unless otherwise noted, the entire
+contents of this publication are copyrighted by Aberdeen Group, Inc. and may not be
+reproduced, stored in a retrieval system, or transmitted in any form or by any means
+without prior written consent of the publisher.
+

@@ -1,1 +1,63 @@
-IyBUaGUgTmV3IFBlb3BsZVNvZnQ6IExvbmctVGVybSBTdHJhdGVneSwgTmVhci1UZXJtIEJlbmVmaXRzCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUg4oCUIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgdjEzKioKCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IFN0dWR5IElEIHwgMjAwMy10aGUtbmV3LXBlb3BsZXNvZnQtbG9uZy10ZXJtLXN0cmF0ZWd5LW5lYXItdGVybS1iZS01Y2IxNGYgfAp8IEF1dGhvciB8IENocmlzdGEgRGVnbmFuIGFuZCBUaW0gTWluYWhhbiB8CnwgRGF0ZSB8IDIwMDMtMTAtMDIgfAp8IFR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IERvbWFpbiB8IEVSUC1zb2Z0d2FyZSB8CnwgTWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgZXhwZXJ0LW9waW5pb24sIGNvbXBldGl0aXZlLXByb2ZpbGluZyB8CnwgTGljZW5zZSB8IENDLUJZLTQuMCB8CnwgSW1wb3J0YW5jZSB8ICoqaGlnaCoqIHwKfCBSZWxldmFuY2UgfCAqKm1lZGl1bSoqIHwKfCBQcmVzY2llbmNlIHwgKipsb3cqKiB8CgojIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgYW5hbHlzdHMgRGVnbmFuIGFuZCBNaW5haGFuIGFzc2VzcyB0aGUgc3RyYXRlZ2ljIGFuZCBvcGVyYXRpb25hbCBpbXBsaWNhdGlvbnMgb2YgdGhlIG5ld2x5IGNvbWJpbmVkIFBlb3BsZVNvZnQtSkRFIGVudGl0eSwgYWR2aXNpbmcgZW50ZXJwcmlzZXMgdXNpbmcgUGVvcGxlU29mdCBvciBKREUgcHJvZHVjdHMgdGhhdCB0aGUgbWVyZ2VyIGRlbGl2ZXJzIG1lYW5pbmdmdWwgY3Jvc3MtaW5kdXN0cnkgY2FwYWJpbGl0aWVzLiBLZXkgZXhhbXBsZXM6IHJlYWwgZXN0YXRlIG1hbmFnZW1lbnQgdG8gcHJvZmVzc2lvbmFsIHNlcnZpY2VzLCBzdHJhdGVnaWMgc291cmNpbmcgdG8gbWFudWZhY3R1cmluZy4gQWJlcmRlZW4gZnJhbWVzIHRoZSBtZXJnZXIgYXMgYSBuZWFyLXRlcm0gcHJhY3RpY2FsIG9wcG9ydHVuaXR5IGV2ZW4gd2hpbGUgT3JhY2xlJ3MgaG9zdGlsZSBiaWQgcmVtYWlucyB1bnJlc29sdmVkLgoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBTdHVkaWVzIHwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfAp8IEVudGl0aWVzIHwgZGF0YS9lbnRpdGllcy5jc3YgfCA0IHwKfCBUZWNobm9sb2dpZXMgfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCA1IHwKfCBPYnNlcnZhdGlvbnMgfCBkYXRhL29ic2VydmF0aW9ucy5jc3YgfCAxMiB8CnwgQ29kZXMgfCBkYXRhL2NvZGVzLmNzdiB8IDE4IHwKCiMjIFB5dGhvbiBMb2FkIEV4YW1wbGUKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmltcG9ydCBvcwoKYmFzZSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9zdHVkaWVzLmNzdicpKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpKQoKcHJpbnQoZiJTdHVkeToge3N0dWRpZXNbJ3RpdGxlJ10uaWxvY1swXX0iKQpwcmludChmIlByZXNjaWVuY2U6IHtzdHVkaWVzWydwcmVzY2llbmNlJ10uaWxvY1swXX0iKQphY3R1YWxzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddID09ICdhY3R1YWwtb3V0Y29tZSddCnByaW50KGYiXG5BY3R1YWwgb3V0Y29tZXM6XG57YWN0dWFsc1tbJ21ldHJpY19uYW1lJywnbWV0cmljX3ZhbHVlJ11dLnRvX3N0cmluZygpfSIpCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBDaXRhdGlvbgoKPiBEZWduYW4sIENocmlzdGEgYW5kIE1pbmFoYW4sIFRpbS4gIlRoZSBOZXcgUGVvcGxlU29mdDogTG9uZy1UZXJtIFN0cmF0ZWd5LCBOZWFyLVRlcm0gQmVuZWZpdHMuIiBBYmVyZGVlbiBHcm91cCBJblNpZ2h0LCBPY3RvYmVyIDIsIDIwMDMuIEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwNDA0MDkyMTMwMDkvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDMvMTAvMTAwMzAwMDIuaHRtLiBQYWNrYWdlZCB1bmRlciBDQy1CWS00LjAuIERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCgojIyBDb250ZXh0IE5vdGUKClRoaXMgc3R1ZHkgaXMgb25lIG9mIHRocmVlIEFiZXJkZWVuIEluU2lnaHRzICh3aXRoIDRkYTg2OSBhbmQgYjRiNjEwKSBhbmFseXppbmcgUGVvcGxlU29mdCBkdXJpbmcgdGhlIE9yYWNsZSBob3N0aWxlIHRha2VvdmVyIHBlcmlvZC4gT3JhY2xlIGFjcXVpcmVkIFBlb3BsZVNvZnQgZm9yICQxMC4zQiBpbiBEZWNlbWJlciAyMDA0LiBOb3RhYmx5LCBib3RoIHRoZSBKREUgRW50ZXJwcmlzZU9uZSBhbmQgUGVvcGxlU29mdCBwcm9kdWN0IGxpbmVzIHN1cnZpdmVkIHVuZGVyIE9yYWNsZSBhbmQgcmVtYWluIGFjdGl2ZWx5IHN1cHBvcnRlZCBhcyBvZiAyMDI2LCB2YWxpZGF0aW5nIEFiZXJkZWVuJ3MgbmVhci10ZXJtIGJlbmVmaXRzIGNsYWltIGV2ZW4gdGhvdWdoIGluZGVwZW5kZW50IGxvbmctdGVybSBzdHJhdGVneSB3YXMgZm9yZWNsb3NlZC4K
+# The New PeopleSoft: Long-Term Strategy, Near-Term Benefits
+
+**Aberdeen Group Archive — Frictionless Data Package v13**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2003-the-new-peoplesoft-long-term-strategy-near-term-be-5cb14f |
+| Author | Christa Degnan and Tim Minahan |
+| Date | 2003-10-02 |
+| Type | market-study |
+| Domain | ERP-software |
+| Methodology | industry-analysis, expert-opinion, competitive-profiling |
+| License | CC-BY-4.0 |
+| Importance | **high** |
+| Relevance | **medium** |
+| Prescience | **low** |
+
+## Abstract
+
+Aberdeen Group analysts Degnan and Minahan assess the strategic and operational implications of the newly combined PeopleSoft-JDE entity, advising enterprises using PeopleSoft or JDE products that the merger delivers meaningful cross-industry capabilities. Key examples: real estate management to professional services, strategic sourcing to manufacturing. Aberdeen frames the merger as a near-term practical opportunity even while Oracle's hostile bid remains unresolved.
+
+## Data Tables Summary
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 4 |
+| Technologies | data/technologies.csv | 5 |
+| Observations | data/observations.csv | 12 |
+| Codes | data/codes.csv | 18 |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Prescience: {studies['prescience'].iloc[0]}")
+actuals = observations[observations['observation_type'] == 'actual-outcome']
+print(f"\nActual outcomes:\n{actuals[['metric_name','metric_value']].to_string()}")
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Degnan, Christa and Minahan, Tim. "The New PeopleSoft: Long-Term Strategy, Near-Term Benefits." Aberdeen Group InSight, October 2, 2003. Archived: https://web.archive.org/web/20040409213009/http://www.aberdeen.com:80/ab_abstracts/2003/10/10030002.htm. Packaged under CC-BY-4.0. DOI: [pending Zenodo deposit]
+
+## Context Note
+
+This study is one of three Aberdeen InSights (with 4da869 and b4b610) analyzing PeopleSoft during the Oracle hostile takeover period. Oracle acquired PeopleSoft for $10.3B in December 2004. Notably, both the JDE EnterpriseOne and PeopleSoft product lines survived under Oracle and remain actively supported as of 2026, validating Aberdeen's near-term benefits claim even though independent long-term strategy was foreclosed.

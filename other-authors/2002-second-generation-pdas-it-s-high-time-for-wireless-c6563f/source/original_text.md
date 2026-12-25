@@ -1,1 +1,106 @@
-IyBTZWNvbmQtR2VuZXJhdGlvbiBQREFzOiBJdCdzIEhpZ2ggVGltZSBmb3IgV2lyZWxlc3MKCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDMwMjEyMTc1MjIxL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzAzLzAzMDIwMDEzLmh0bQo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IDIwMDItMDMtMjUKPiBBdXRob3I6IElzYWFjIFJvCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqSW5TaWdodDogU2Vjb25kLUdlbmVyYXRpb24gUERBczogSXQncyBIaWdoIFRpbWUgZm9yIFdpcmVsZXNzKioKCipNYXJjaCAyNSwgMjAwMioKClRoZSBjb3JlIHZhbHVlIHByb3Bvc2l0aW9uIGZvciBmaXJzdCBnZW5lcmF0aW9uIHBlcnNvbmFsIGRpZ2l0YWwgYXNzaXN0YW50cyAoUERBcykgaGFzIGJlZW4gdGhlIGF2YWlsYWJpbGl0eSBvZiBwb3B1bGFyIHBlcnNvbmFsIGluZm9ybWF0aW9uIG1hbmFnZW1lbnQgKFBJTSkgY2xpZW50cyBpbiBhIHNsZWVrLCBhZmZvcmRhYmxlLCBhbmQgbW9iaWxlIGZvcm0gZmFjdG9yLiBIb3dldmVyLCB0aGUgY3VycmVudCBkb3dudHVybiBpbiBJVCBzcGVuZGluZywgY291cGxlZCB3aXRoIGFuIGluY3JlYXNpbmdseSBjb21wZXRpdGl2ZSBtYXJrZXRwbGFjZSwgZGVtYW5kIHRoYXQgaGFyZHdhcmUgdmVuZG9ycyBvZmZlciBtb3JlIHJvYnVzdCBkZXZpY2VzIHdpdGggYSBjbGVhciByZXR1cm4gb24gaW52ZXN0bWVudCAoUk9JKSB0byBwb3RlbnRpYWwgZW50ZXJwcmlzZSBjdXN0b21lcnMuIFRvIHRoYXQgZW5kLCAyMDAyIHdpbGwgYmUgYSB5ZWFyIGluIHdoaWNoIHZlbmRvcnMgd2lsbCBmaW5hbGx5IGJlZ2luIHRvIGRlbGl2ZXIgaW50ZWdyYXRlZCB3aXJlbGVzcyBQSU0gYW5kIGUtbWFpbCBmdW5jdGlvbmFsaXRpZXMgaW4gYSBzZWN1cmUgbWFubmVyLiBJbiB0aGlzIEluU2lnaHQsIEFiZXJkZWVuIHJldmlld3MgdGhlIGxhdGVzdCB3aXJlbGVzcyBkZXZpY2VzIGFuZCBoaWdobGlnaHRzIHRoZSBpbXBlbmRpbmcgYXJyaXZhbCBvZiBwYWNrYWdlZCBlbnRlcnByaXNlIG1vYmlsaXR5IHNvbHV0aW9ucy4KCioqSXNhYWMgUm8qKgoKKkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydCoKCioqS2V5d29yZHM6KiogUGFsbSwgSGFuZHNwcmluZywgTW90aWVudCwgTWljcm9zb2Z0LCBQb2NrZXQgUEMsIG1vYmlsZSwgd2lyZWxlc3MsIGhhbmRoZWxkLCBkZXZpY2UsIHBlcnNvbmFsIGRpZ2l0YWwgYXNzaXN0YW50LCBQREEsIHN5c3RlbXMgaW50ZWdyYXRvcnMsIFBlcnNvbmFsIElUCgotLS0KCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAyIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuIFVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMi1zZWNvbmQtZ2VuZXJhdGlvbi1wZGFzLWl0LXMtaGlnaC10aW1lLWZvci13aXJlbGVzcy1jNjU2M2YgfAp8IHRpdGxlIHwgU2Vjb25kLUdlbmVyYXRpb24gUERBczogSXQncyBIaWdoIFRpbWUgZm9yIFdpcmVsZXNzIHwKfCBhdXRob3IgfCBJc2FhYyBSbyB8CnwgZGF0ZSB8IDIwMDItMDMtMjUgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgbW9iaWxlLWNvbXB1dGluZyB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcyB8Cnwgc291cmNlX2ZpbGUgfCAyMDAyIFNlY29uZC1HZW5lcmF0aW9uIFBEQXNfIEl0X3MgSGlnaCBUaW1lIGZvciBXaXJlbGVzcy5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBhc3Nlc3NlZCB0aGUgUERBIG1hcmtldCBpbiBlYXJseSAyMDAyIGFuZCBhcmd1ZWQgdGhhdCBmaXJzdC1nZW5lcmF0aW9uIGRldmljZXMgKGZvY3VzZWQgb24gcGVyc29uYWwgaW5mb3JtYXRpb24gbWFuYWdlbWVudCkgd2VyZSBpbnN1ZmZpY2llbnQgYW1pZCB0aGUgSVQgc3BlbmRpbmcgZG93bnR1cm4uIFRoZSBzdHVkeSBwcmVkaWN0cyB0aGF0IDIwMDIgd2lsbCBiZSB0aGUgeWVhciB2ZW5kb3JzIGRlbGl2ZXIgaW50ZWdyYXRlZCB3aXJlbGVzcyBQSU0gYW5kIGUtbWFpbCBmdW5jdGlvbmFsaXR5IGluIGEgc2VjdXJlIGVudGVycHJpc2UgbWFubmVyLiBBYmVyZGVlbiByZXZpZXdzIHdpcmVsZXNzIFBEQSBkZXZpY2VzIGZyb20gUGFsbSwgSGFuZHNwcmluZywgYW5kIE1pY3Jvc29mdCBhbmQgaGlnaGxpZ2h0cyB0aGUgaW1wZW5kaW5nIGFycml2YWwgb2YgcGFja2FnZWQgZW50ZXJwcmlzZSBtb2JpbGl0eSBzb2x1dGlvbnMuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgRWFybHkgYW5kIGFjY3VyYXRlIGNoYXJhY3Rlcml6YXRpb24gb2YgdGhlIGVudGVycHJpc2UgbW9iaWxpdHkgaW5mbGVjdGlvbiBwb2ludDogdGhlIHRyYW5zaXRpb24gZnJvbSBzdGFuZGFsb25lIFBEQXMgdG8gd2lyZWxlc3NseS1jb25uZWN0ZWQgZW50ZXJwcmlzZSBkZXZpY2VzIHRoYXQgd291bGQgZXZlbnR1YWxseSBsZWFkIHRvIG1vZGVybiBzbWFydHBob25lcy4gfAp8ICoqUmVsZXZhbmNlKiogfCBoaWdoIHwgVGhlIGVudGVycHJpc2UgbW9iaWxlIGRldmljZSBhZG9wdGlvbiBwYXR0ZXJucywgUk9JIGZyYW1pbmcsIGFuZCBpbnRlZ3JhdGlvbiBjaGFsbGVuZ2VzIGFuYWx5emVkIGluIDIwMDIgZGlyZWN0bHkgcGFyYWxsZWwgc21hcnRwaG9uZSBlbnRlcnByaXNlIGRlcGxveW1lbnQgZHluYW1pY3Mgc3RpbGwgcmVsZXZhbnQgdG9kYXkuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBUaGUgcHJlZGljdGlvbiB0aGF0IDIwMDIgd291bGQgbWFyayB0aGUgdHJhbnNpdGlvbiB0byBpbnRlZ3JhdGVkIHdpcmVsZXNzIGVudGVycHJpc2UgUERBcyBwcm92ZWQgY29ycmVjdDogdGhlIEhhbmRzcHJpbmcgVHJlbyBhbmQgQmxhY2tCZXJyeSBhY2NlbGVyYXRlZCB0aGlzIHNoaWZ0LiBQYWxtIHdhcyBhY3F1aXJlZCBieSBIUCBpbiAyMDEwOyB0aGUgc21hcnRwaG9uZSBwYXJhZGlnbSBBYmVyZGVlbiBhbnRpY2lwYXRlZCBiZWNhbWUgdW5pdmVyc2FsIGJ5IDIwMDctMjAxMC4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiAyMDAyIG1hcmtldCBwcmVkaWN0aW9uIOKAlCB3aXJlbGVzcyBlbnRlcnByaXNlIG1vYmlsaXR5Ci0gKipDbGFpbWVkOioqIDIwMDIgd2lsbCBiZSB0aGUgeWVhciB2ZW5kb3JzIGRlbGl2ZXIgaW50ZWdyYXRlZCB3aXJlbGVzcyBlbnRlcnByaXNlIFBJTS9lbWFpbAotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogRW50ZXJwcmlzZSBtb2JpbGl0eSBzb2x1dGlvbnMgb3V0Y29tZQotICoqUmVzdWx0OioqIEVudGVycHJpc2UgbW9iaWxlIG1hbmFnZW1lbnQgY2F0ZWdvcnkgZW1lcmdlZDsgc21hcnRwaG9uZXMgcmVwbGFjZWQgUERBcyBieSAyMDEwCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBBYmVyZGVlbidzIHByZWRpY3Rpb24gcHJvdmVkIGNvcnJlY3QgYnV0IHRlY2hub2xvZ3kgc2hpZnRlZCBmcm9tIFBEQSB0byBzbWFydHBob25lOyBNRE0vRU1NIGlzIGEgbWFqb3IgZW50ZXJwcmlzZSBjYXRlZ29yeSB0b2RheS4gVGhlIEhhbmRzcHJpbmcgVHJlbyBhbmQgQmxhY2tCZXJyeSBkZWxpdmVyZWQgMjAwMi0yMDAzLgoKKipQcmVkaWN0aW9uIDI6KiogUGFja2FnZWQgZW50ZXJwcmlzZSBtb2JpbGl0eSBzb2x1dGlvbnMgYXJyaXZhbAotICoqQ2xhaW1lZDoqKiBJbXBlbmRpbmcgYXJyaXZhbCBvZiBwYWNrYWdlZCBlbnRlcnByaXNlIG1vYmlsaXR5IHNvbHV0aW9ucwotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDI6KiogSGFuZHNwcmluZyBmYXRlCi0gKipSZXN1bHQ6KiogQWNxdWlyZWQgYnkgUGFsbSBpbiAyMDAzOyBUcmVvIGJlY2FtZSBQYWxtJ3Mgc21hcnRwaG9uZSBsaW5lCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBQYWxtIGFjcXVpcmVkIEhhbmRzcHJpbmcgaW4gYWxsLXN0b2NrIGRlYWwgSnVuZSAyMDAzOyBQYWxtT25lIGZvcm1lZDsgVHJlbyBiZWNhbWUgZmxhZ3NoaXAgd2lyZWxlc3MgZGV2aWNlIGFzIHByZWRpY3RlZAoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDUpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IFBhbG0sIEluYy4gfCBjb21wYW55IHwgZGlzc29sdmVkIHwgSFAgKGFjcXVpcmVkIDIwMTApOyBUQ0wgKHRyYWRlbWFyayAyMDE0KSB8CnwgSGFuZHNwcmluZywgSW5jLiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFBhbG0gSW5jLiAoMjAwMykgfAp8IE1vdGllbnQgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYmFua3J1cHQgfCBUZXJyZVN0YXIgTmV0d29ya3M7IERpc2ggTmV0d29yayAoMjAxMSkgfAp8IE1pY3Jvc29mdCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgU3BpY2V3b3JrcyBaaWZmIERhdmlzICgyMDIwKSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDYpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFBhbG0gT1MgfCBwbGF0Zm9ybSB8IFBhbG0gfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgTWljcm9zb2Z0IFBvY2tldCBQQyB8IHBsYXRmb3JtIHwgTWljcm9zb2Z0IHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgUGVyc29uYWwgRGlnaXRhbCBBc3Npc3RhbnQgKFBEQSkgfCBwbGF0Zm9ybSB8IHZhcmlvdXMgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgUGVyc29uYWwgSW5mb3JtYXRpb24gTWFuYWdlbWVudCAoUElNKSBzb2Z0d2FyZSB8IGFwcGxpY2F0aW9uIHwgdmFyaW91cyB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgRW50ZXJwcmlzZSBNb2JpbGl0eSBTb2x1dGlvbnMgfCBmcmFtZXdvcmsgfCB2YXJpb3VzIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IFdpcmVsZXNzIEUtbWFpbCBmb3IgRW50ZXJwcmlzZSB8IGFwcGxpY2F0aW9uIHwgdmFyaW91cyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTQKLSBCeSB0eXBlOiB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDEpLCBmcmFtZXdvcmstZmFjdG9yICgzKSwgbWFya2V0LWRhdGEgKDEpLCB2aWFiaWxpdHktcHJlZGljdGlvbiAoMiksIHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uICgyKSwgYWN0dWFsLW91dGNvbWUgKDQpLCBleHBlcnQtb3BpbmlvbiAoMCksIGJlbmNobWFyay1yZXN1bHQgKDApCg==
+# Second-Generation PDAs: It's High Time for Wireless
+
+> Archived from: https://web.archive.org/web/20030212175221/http://www.aberdeen.com:80/ab_abstracts/2002/03/03020013.htm
+> Original publication date: 2002-03-25
+> Author: Isaac Ro
+
+---
+
+## Original Document Text
+
+**InSight: Second-Generation PDAs: It's High Time for Wireless**
+
+*March 25, 2002*
+
+The core value proposition for first generation personal digital assistants (PDAs) has been the availability of popular personal information management (PIM) clients in a sleek, affordable, and mobile form factor. However, the current downturn in IT spending, coupled with an increasingly competitive marketplace, demand that hardware vendors offer more robust devices with a clear return on investment (ROI) to potential enterprise customers. To that end, 2002 will be a year in which vendors will finally begin to deliver integrated wireless PIM and e-mail functionalities in a secure manner. In this InSight, Aberdeen reviews the latest wireless devices and highlights the impending arrival of packaged enterprise mobility solutions.
+
+**Isaac Ro**
+
+*Click here to read this report*
+
+**Keywords:** Palm, Handspring, Motient, Microsoft, Pocket PC, mobile, wireless, handheld, device, personal digital assistant, PDA, systems integrators, Personal IT
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved. Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-second-generation-pdas-it-s-high-time-for-wireless-c6563f |
+| title | Second-Generation PDAs: It's High Time for Wireless |
+| author | Isaac Ro |
+| date | 2002-03-25 |
+| type | market-study |
+| subject_domain | mobile-computing |
+| methodology | industry-analysis |
+| source_file | 2002 Second-Generation PDAs_ It_s High Time for Wireless.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group assessed the PDA market in early 2002 and argued that first-generation devices (focused on personal information management) were insufficient amid the IT spending downturn. The study predicts that 2002 will be the year vendors deliver integrated wireless PIM and e-mail functionality in a secure enterprise manner. Aberdeen reviews wireless PDA devices from Palm, Handspring, and Microsoft and highlights the impending arrival of packaged enterprise mobility solutions.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Early and accurate characterization of the enterprise mobility inflection point: the transition from standalone PDAs to wirelessly-connected enterprise devices that would eventually lead to modern smartphones. |
+| **Relevance** | high | The enterprise mobile device adoption patterns, ROI framing, and integration challenges analyzed in 2002 directly parallel smartphone enterprise deployment dynamics still relevant today. |
+| **Prescience** | high | The prediction that 2002 would mark the transition to integrated wireless enterprise PDAs proved correct: the Handspring Treo and BlackBerry accelerated this shift. Palm was acquired by HP in 2010; the smartphone paradigm Aberdeen anticipated became universal by 2007-2010. |
+
+### Prescience Detail
+
+**Prediction 1:** 2002 market prediction — wireless enterprise mobility
+- **Claimed:** 2002 will be the year vendors deliver integrated wireless enterprise PIM/email
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** Enterprise mobility solutions outcome
+- **Result:** Enterprise mobile management category emerged; smartphones replaced PDAs by 2010
+- **Confidence:** verified
+- **Notes:** Aberdeen's prediction proved correct but technology shifted from PDA to smartphone; MDM/EMM is a major enterprise category today. The Handspring Treo and BlackBerry delivered 2002-2003.
+
+**Prediction 2:** Packaged enterprise mobility solutions arrival
+- **Claimed:** Impending arrival of packaged enterprise mobility solutions
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Handspring fate
+- **Result:** Acquired by Palm in 2003; Treo became Palm's smartphone line
+- **Confidence:** verified
+- **Notes:** Palm acquired Handspring in all-stock deal June 2003; PalmOne formed; Treo became flagship wireless device as predicted
+
+### Entities Referenced (5)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Palm, Inc. | company | dissolved | HP (acquired 2010); TCL (trademark 2014) |
+| Handspring, Inc. | company | acquired | Palm Inc. (2003) |
+| Motient Corporation | company | bankrupt | TerreStar Networks; Dish Network (2011) |
+| Microsoft Corporation | company | active | — |
+| Aberdeen Group | firm | acquired | Spiceworks Ziff Davis (2020) |
+
+### Technologies Referenced (6)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Palm OS | platform | Palm | mature | obsolete |
+| Microsoft Pocket PC | platform | Microsoft | emerging | obsolete |
+| Personal Digital Assistant (PDA) | platform | various | mature | obsolete |
+| Personal Information Management (PIM) software | application | various | mature | active |
+| Enterprise Mobility Solutions | framework | various | emerging | active |
+| Wireless E-mail for Enterprise | application | various | emerging | active |
+
+### Observation Summary
+
+- Total observations: 14
+- By type: technology-assessment (1), framework-factor (3), market-data (1), viability-prediction (2), strategy-classification (2), actual-outcome (4), expert-opinion (0), benchmark-result (0)

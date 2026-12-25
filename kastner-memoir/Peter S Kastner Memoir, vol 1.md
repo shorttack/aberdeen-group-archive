@@ -1305,13 +1305,13 @@ In American commercial litigation, parties to a dispute can retain qualified exp
 
 The career path into expert witness work in technology cases ran through a small number of routes in the 1990s: former senior engineers with direct technical experience, former CIOs who had made major technology purchasing decisions, and — increasingly — technology analysts whose research credentials gave them recognized expertise in market standards and industry practice. Aberdeen's published research and my TPC work gave me credentials that courts found credible. I was an analyst, not an engineer, which turned out to be an advantage in many cases: I could speak to what the industry knew, what the market expected, and what competent technology practice looked like — the standards by which a disputed technology decision would be judged.
 
-Over twenty-plus years I worked on a variety of cases. The subject matter ranged from database licensing disputes to software project failures to antitrust claims in the storage market. Several stand out for their complexity, their stakes, or what they taught.
+Over twenty-plus years I worked on a variety of cases. The subject matter ranged from database licensing disputes to software project failures to the damages owed for a ruined data warehouse. Several stand out for their complexity, their stakes, or what they taught.
 
 ---
 
 ## The Safeway Data Warehouse Case
 
-The most significant litigation engagement of my expert witness career was a major antitrust and breach-of-contract dispute involving Safeway, one of the largest supermarket chains in North America, and a technology vendor. The dispute centered on data warehousing technology: what had been promised, what had been delivered, whether the competitive market analysis that had informed the deal was sound, and what damages were appropriate if it was not. i was second-seat to novice expert Hugh Bishop.
+The most significant litigation engagement of my expert witness career was a breach-of-contract case, *Safeway v. Consonus*. Safeway, one of the largest supermarket chains in North America, kept its Teradata data warehouse in Consonus's Salt Lake City data center. On February 6, 2002, the fire suppression system went off there and damaged the machine. The question for us was what that loss was worth. I was second-seat to novice expert Hugh Bishop.
 
 > **Sidebar: Data Warehousing as Legal Battleground**
 >
@@ -1321,13 +1321,13 @@ The most significant litigation engagement of my expert witness career was a maj
 >
 > When a data warehouse project failed or underperformed, the damages were calculable — but only with expert analysis that could quantify what a properly functioning system would have enabled versus what the failed system actually delivered. This required someone who understood both the technical architecture of data warehouses and the economics of the retail market they were intended to serve.
 
-Our role in the Safeway engagement was as a damages expert. This required building an analytical model that could credibly answer: what was the market value of the technology that was contracted for, how did it differ from what was delivered, and what was the economic consequence of that gap? In this case, Safeway's Teradata data warehouse machine was effectively destroyed when the fire extinguishing system exploded into the closed computer room.
+Our role in the Safeway engagement was as a damages expert. This required building an analytical model that could credibly answer: what did it cost to recover the system, what would it cost to replace it, and what did the interruption cost the business? Safeway's Teradata machine was effectively destroyed when the fire extinguishing system exploded into the closed computer room.
 
 The work was technically demanding and methodologically rigorous. We drew directly on Aberdeen's research frameworks — the competitive landscape analysis, the TCO models, the performance benchmarking methodology — and applied them to the specific facts of the dispute. The research practice and the litigation practice were not separate disciplines; they used the same analytical tools in different contexts.
 
 The Safeway engagement ran over three years, involved dozens of depositions, and produced hundreds of pages of expert reports. The technical and economic analysis was eventually admitted into evidence. 
 
-The settlement terms were confidential. What I can say is that the case established the market value of enterprise data warehousing capabilities in terms that courts could understand and apply — which is the fundamental contribution of expert testimony in technology disputes.
+The jury found for Safeway, and in May 2005 the court added prejudgment interest. The case put a value on an enterprise data warehouse in terms a court could understand and apply — which is the fundamental contribution of expert testimony in technology disputes.
 
 ---
 
@@ -1673,7 +1673,7 @@ At Digital Equipment Corporation from 1987 to 1988 he led the DECtp initiative, 
 
 In 1988 he co-founded Aberdeen Group in Boston with two Prime colleagues, Chuck Casale, John Logan, and Tom Willmott. Over eighteen years as Chief Research Officer, he built the firm's research practice from a four-person partnership to a 150-analyst organization, pioneering the model of publishing research findings as lead generation for advisory engagements — a practice now called content marketing. Aberdeen's benchmark research methodology, TCO modeling frameworks, and Best Practices databases defined the gold standard for enterprise technology research through the 1990s and early 2000s. The firm was acquired by Harte-Hanks in October 2006.
 
-Alongside his Aberdeen career, Kastner maintained an active expert witness practice for more than twenty years, testifying and advising in a half-dozen commercial technology disputes involving database licensing, software project failures, storage market antitrust claims, and computer forensics.
+Alongside his Aberdeen career, Kastner maintained an active expert witness practice for more than twenty years, testifying and advising in a half-dozen commercial technology disputes involving database licensing, software project failures, data warehouse damages, and computer forensics.
 
 He lives in Savannah, Georgia.
 
@@ -1695,7 +1695,7 @@ He lives in Savannah, Georgia.
 | 1981–1987 | Marketing executive | Stratus Computer, Marlborough MA | Pair-and-Spare architecture; IBM OEM System 88; fault-tolerant wars vs. Tandem; XA 2000 launch; John Morgridge |
 | 1987–1988 | Senior Marketing Executive | Digital Equipment Corporation (DEC), Maynard MA | DECtp launch; secret IBM 3090 benchmark; TPC co-founding (1988); DECtp "most important launch after VAX" |
 | 1919–2006 | Co-founder & Chief Research Officer | Aberdeen Group, Boston MA | Partnership founding; cooperative revenue model; benchmark research; TCO & SNR frameworks; VC infusion (1998); bubble/crash; Harte-Hanks acquisition (Oct 2006) |
-| 1992–2015 | Expert witness (parallel) | Independent practice | ~40 engagements; Safeway data warehouse; software project forensics; storage antitrust; computer forensics |
+| 1992–2015 | Expert witness (parallel) | Independent practice | A half-dozen cases; Safeway data warehouse; software project forensics; computer forensics |
 | 2006–present | Independent consultant / author | — | Post-Aberdeen Intel advisory; private equity & startup coaching; these memoirs; AI adoption startup |
 
 ---

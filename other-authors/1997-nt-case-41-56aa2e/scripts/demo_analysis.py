@@ -1,1 +1,86 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKRGVtbyBBbmFseXNpczogTlQgQ2FzZSA0MSDigJQgTWlncmF0aW9uIE1pZ3JhaW5lcyAoMTk5NykKU3R1ZHkgSUQ6IDE5OTctbnQtY2FzZS00MS01NmFhMmUKQWJlcmRlZW4gR3JvdXAgQXJjaGl2YWwgUGlwZWxpbmUgdjEzCiIiIgoKaW1wb3J0IGNzdgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgQ291bnRlcgoKQkFTRV9ESVIgPSBQYXRoKF9fZmlsZV9fKS5wYXJlbnQucGFyZW50CgoKZGVmIGxvYWRfY3N2KGZpbGVuYW1lKToKICAgIHdpdGggb3BlbihCQVNFX0RJUiAvICJkYXRhIiAvIGZpbGVuYW1lLCBuZXdsaW5lPSIiLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgIHJldHVybiBsaXN0KGNzdi5EaWN0UmVhZGVyKGYpKQoKCmRlZiBsb2FkX2pzb24oZmlsZW5hbWUpOgogICAgd2l0aCBvcGVuKEJBU0VfRElSIC8gZmlsZW5hbWUsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgcmV0dXJuIGpzb24ubG9hZChmKQoKCmRlZiBzZWN0aW9uKHRpdGxlKToKICAgIHByaW50KGYiXG57Jz0nKjYwfSIpCiAgICBwcmludChmIiAge3RpdGxlfSIpCiAgICBwcmludChmInsnPScqNjB9IikKCgpkZWYgbWFpbigpOgogICAgcHJpbnQoIkFiZXJkZWVuIEdyb3VwIFN0dWR5OiBOVCBDYXNlIDQxIOKAlCBNaWdyYXRpb24gTWlncmFpbmVzICgxOTk3KSIpCiAgICBwcmludCgiQXJjaGl2YWwgUGFja2FnZSBEZW1vIEFuYWx5c2lzIikKCiAgICBvYnNlcnZhdGlvbnMgPSBsb2FkX2Nzdigib2JzZXJ2YXRpb25zLmNzdiIpCiAgICBlbnRpdGllcyA9IGxvYWRfY3N2KCJlbnRpdGllcy5jc3YiKQogICAgdGVjaG5vbG9naWVzID0gbG9hZF9jc3YoInRlY2hub2xvZ2llcy5jc3YiKQoKICAgIHNlY3Rpb24oIlF1YW50aXRhdGl2ZSBNaWdyYXRpb24gSW1wYWN0cyIpCiAgICBiZW5jaG1hcmtzID0gW28gZm9yIG8gaW4gb2JzZXJ2YXRpb25zIGlmIG9bIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAiYmVuY2htYXJrLXJlc3VsdCJdCiAgICBmb3Igb2JzIGluIGJlbmNobWFya3M6CiAgICAgICAgcHJpbnQoZiIgIHtvYnNbJ21ldHJpY19uYW1lJ106PDQ1fSB7b2JzWydtZXRyaWNfdmFsdWUnXX0iKQoKICAgIHNlY3Rpb24oIk9ic2VydmF0aW9uIFR5cGUgRGlzdHJpYnV0aW9uIikKICAgIG9ic190eXBlcyA9IENvdW50ZXIob1sib2JzZXJ2YXRpb25fdHlwZSJdIGZvciBvIGluIG9ic2VydmF0aW9ucykKICAgIGZvciBvdHlwZSwgY291bnQgaW4gc29ydGVkKG9ic190eXBlcy5pdGVtcygpLCBrZXk9bGFtYmRhIHg6IC14WzFdKToKICAgICAgICBwcmludChmIiAge290eXBlOjwzNX0ge2NvdW50Oj4zfSIpCiAgICBwcmludChmIlxuICBUb3RhbCBvYnNlcnZhdGlvbnM6IHtsZW4ob2JzZXJ2YXRpb25zKX0iKQoKICAgIHNlY3Rpb24oIlRlY2hub2xvZ3kgTGlmZWN5Y2xlIChhdCBzdHVkeSB2cy4gY3VycmVudCkiKQogICAgcHJpbnQoZiIgIHsnVGVjaG5vbG9neSc6PDM1fSB7J0F0IFN0dWR5Jzo8MjB9IHsnQ3VycmVudCd9IikKICAgIHByaW50KGYiICB7Jy0nKjM1fSB7Jy0nKjIwfSB7Jy0nKjIwfSIpCiAgICBmb3IgdGVjaCBpbiB0ZWNobm9sb2dpZXM6CiAgICAgICAgcHJpbnQoZiIgIHt0ZWNoWyd0ZWNoX25hbWUnXTo8MzV9IHt0ZWNoWydsaWZlY3ljbGVfYXRfc3R1ZHknXTo8MjB9IHt0ZWNoWydsaWZlY3ljbGVfY3VycmVudCddfSIpCgogICAgc2VjdGlvbigiUHJlZGljdGlvbnMgdnMuIE91dGNvbWVzIikKICAgIHByZWRzID0gW28gZm9yIG8gaW4gb2JzZXJ2YXRpb25zIGlmIG9bIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAidmlhYmlsaXR5LXByZWRpY3Rpb24iXQogICAgb3V0Y29tZXMgPSBbbyBmb3IgbyBpbiBvYnNlcnZhdGlvbnMgaWYgb1sib2JzZXJ2YXRpb25fdHlwZSJdID09ICJhY3R1YWwtb3V0Y29tZSJdCiAgICBwcmludChmIiAgUHJlZGljdGlvbnM6IHtsZW4ocHJlZHMpfSAgfCAgT3V0Y29tZXM6IHtsZW4ob3V0Y29tZXMpfSIpCiAgICBmb3IgcHJlZCBpbiBwcmVkczoKICAgICAgICBwcmludChmIlxuICBQUkVEIFt7cHJlZFsneWVhcl9vYnNlcnZlZCddfV06IHtwcmVkWydtZXRyaWNfdmFsdWUnXVs6NzBdfSIpCiAgICAgICAgZm9yIG91dCBpbiBvdXRjb21lczoKICAgICAgICAgICAgaWYgb3V0WyJtZXRyaWNfbmFtZSJdID09IHByZWRbIm1ldHJpY19uYW1lIl06CiAgICAgICAgICAgICAgICBwcmludChmIiAgT1VUICBbe291dFsneWVhcl9vYnNlcnZlZCddfV06IHtvdXRbJ21ldHJpY192YWx1ZSddWzo3MF19IikKCiAgICBzZWN0aW9uKCJLZXkgSVQgR292ZXJuYW5jZSBJbnNpZ2h0IikKICAgIGdvdl9vYnMgPSBbbyBmb3IgbyBpbiBvYnNlcnZhdGlvbnMgaWYgImdvdmVybmFuY2UiIGluIG9bIm1ldHJpY19uYW1lIl0ubG93ZXIoKV0KICAgIGZvciBvYnMgaW4gZ292X29iczoKICAgICAgICBwcmludChmIiAgW3tvYnNbJ29ic2VydmF0aW9uX3R5cGUnXX1dIHtvYnNbJ21ldHJpY19uYW1lJ119IikKICAgICAgICBwcmludChmIiAgICAtPiB7b2JzWydtZXRyaWNfdmFsdWUnXX0iKQoKICAgIHNlY3Rpb24oIlN0dWR5IFNjb3JlcyIpCiAgICBzdHVkaWVzID0gbG9hZF9jc3YoInN0dWRpZXMuY3N2IikKICAgIHMgPSBzdHVkaWVzWzBdCiAgICBwcmludChmIiAgSW1wb3J0YW5jZTogIHtzWydpbXBvcnRhbmNlJ119LzEwIikKICAgIHByaW50KGYiICBSZWxldmFuY2U6ICAge3NbJ3JlbGV2YW5jZSddfS8xMCIpCiAgICBwcmludChmIiAgUHJlc2NpZW5jZTogIHtzWydwcmVzY2llbmNlJ119LzEwIikKCiAgICBwcmludCgiXG4iICsgIj0iKjYwKQogICAgcHJpbnQoIiAgQW5hbHlzaXMgY29tcGxldGUuIikKICAgIHByaW50KCI9Iio2MCkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""
+Demo Analysis: NT Case 41 — Migration Migraines (1997)
+Study ID: 1997-nt-case-41-56aa2e
+Aberdeen Group Archival Pipeline v13
+"""
+
+import csv
+import json
+from pathlib import Path
+from collections import Counter
+
+BASE_DIR = Path(__file__).parent.parent
+
+
+def load_csv(filename):
+    with open(BASE_DIR / "data" / filename, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def load_json(filename):
+    with open(BASE_DIR / filename, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def section(title):
+    print(f"\n{'='*60}")
+    print(f"  {title}")
+    print(f"{'='*60}")
+
+
+def main():
+    print("Aberdeen Group Study: NT Case 41 — Migration Migraines (1997)")
+    print("Archival Package Demo Analysis")
+
+    observations = load_csv("observations.csv")
+    entities = load_csv("entities.csv")
+    technologies = load_csv("technologies.csv")
+
+    section("Quantitative Migration Impacts")
+    benchmarks = [o for o in observations if o["observation_type"] == "benchmark-result"]
+    for obs in benchmarks:
+        print(f"  {obs['metric_name']:<45} {obs['metric_value']}")
+
+    section("Observation Type Distribution")
+    obs_types = Counter(o["observation_type"] for o in observations)
+    for otype, count in sorted(obs_types.items(), key=lambda x: -x[1]):
+        print(f"  {otype:<35} {count:>3}")
+    print(f"\n  Total observations: {len(observations)}")
+
+    section("Technology Lifecycle (at study vs. current)")
+    print(f"  {'Technology':<35} {'At Study':<20} {'Current'}")
+    print(f"  {'-'*35} {'-'*20} {'-'*20}")
+    for tech in technologies:
+        print(f"  {tech['tech_name']:<35} {tech['lifecycle_at_study']:<20} {tech['lifecycle_current']}")
+
+    section("Predictions vs. Outcomes")
+    preds = [o for o in observations if o["observation_type"] == "viability-prediction"]
+    outcomes = [o for o in observations if o["observation_type"] == "actual-outcome"]
+    print(f"  Predictions: {len(preds)}  |  Outcomes: {len(outcomes)}")
+    for pred in preds:
+        print(f"\n  PRED [{pred['year_observed']}]: {pred['metric_value'][:70]}")
+        for out in outcomes:
+            if out["metric_name"] == pred["metric_name"]:
+                print(f"  OUT  [{out['year_observed']}]: {out['metric_value'][:70]}")
+
+    section("Key IT Governance Insight")
+    gov_obs = [o for o in observations if "governance" in o["metric_name"].lower()]
+    for obs in gov_obs:
+        print(f"  [{obs['observation_type']}] {obs['metric_name']}")
+        print(f"    -> {obs['metric_value']}")
+
+    section("Study Scores")
+    studies = load_csv("studies.csv")
+    s = studies[0]
+    print(f"  Importance:  {s['importance']}/10")
+    print(f"  Relevance:   {s['relevance']}/10")
+    print(f"  Prescience:  {s['prescience']}/10")
+
+    print("\n" + "="*60)
+    print("  Analysis complete.")
+    print("="*60)
+
+
+if __name__ == "__main__":
+    main()

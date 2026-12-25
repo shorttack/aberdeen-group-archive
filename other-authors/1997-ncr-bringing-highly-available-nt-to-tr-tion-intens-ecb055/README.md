@@ -1,1 +1,100 @@
-IyBOQ1I6IEJyaW5naW5nIEhpZ2hseS1BdmFpbGFibGUgTlQgdG8gVHJhbnNhY3Rpb24tSW50ZW5zaXZlIFByb2R1Y3Rpb24gRW52aXJvbm1lbnRzCgoqKkFiZXJkZWVuIEdyb3VwIChKYW1lcyBHcnVlbmVyKSB8IE9jdG9iZXIgMTk5NyB8IFZlbmRvciBQcm9maWxlIEFic3RyYWN0KioKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCBgbmNyLWJyaW5naW5nLWhpZ2hseS1hdmFpbGFibGUtbnQtZWNiMDU1YCB8CnwgQXV0aG9yIHwgQWJlcmRlZW4gR3JvdXAgKEphbWVzIEdydWVuZXIpIHwKfCBEYXRlIHwgT2N0b2JlciAxOTk3IHwKfCBUeXBlIHwgVmVuZG9yIFByb2ZpbGUgKEFic3RyYWN0KSB8CnwgRG9tYWluIHwgRW50ZXJwcmlzZSBTZXJ2ZXIgUGxhdGZvcm1zIHwKfCBMaWNlbnNlIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCBTb3VyY2UgQXJjaGl2ZSB8IFtXYXliYWNrIE1hY2hpbmVdKGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MTIwNTEwNTUxNC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9hYnN0cmFjdC85NzEwMDE4OS5odG0pIHwKfCBXb3JkIENvdW50IHwgMjUyIChhYnN0cmFjdCBvbmx5OyBmdWxsIHByb2ZpbGUgd2FzIGEgcGFpZCBwdWJsaWNhdGlvbikgfAoKLS0tCgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBHcm91cCB2ZW5kb3IgcHJvZmlsZSBhYnN0cmFjdCBkb2N1bWVudHMgZmluZGluZ3MgZnJvbSBpbi1kZXB0aCBpbnRlcnZpZXdzIHdpdGggSVMgbWFuYWdlcnMgY29tcGFyaW5nIE5DUidzIE5UIHNlcnZlciBwbGF0Zm9ybSBhZ2FpbnN0IENvbXBhcSwgSGV3bGV0dC1QYWNrYXJkLCBhbmQgSUJNLiBBYmVyZGVlbiBjb25jbHVkZXMgTkNSJ3MgTlQgcHJvZHVjdHMgYXJlIGRpc3Rpbmd1aXNoYWJsZSBpbiBwcm9jZXNzaW5nIHBvd2VyLCBhcHBsaWNhdGlvbnMgZm9jdXMsIGFuZCBzZXJ2aWNlL3N1cHBvcnQgYXZhaWxhYmlsaXR5LCByZWNvbW1lbmRpbmcgZXZhbHVhdGlvbiBmb3IgSGlnaCBBdmFpbGFiaWxpdHkgVHJhbnNhY3Rpb24gUHJvY2Vzc2luZyAoSEFUUCkgbmVlZHMuCgotLS0KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgKipsb3cqKiB8IFJvdXRpbmUgdmVuZG9yLXNwb25zb3JlZCBwcm9maWxlIGFic3RyYWN0OyAyNTItd29yZCBzdW1tYXJ5IGVuZG9yc2VtZW50IHJhdGhlciB0aGFuIG9yaWdpbmFsIHJlc2VhcmNoIG9yIGZyYW1ld29yay4gfAp8ICoqUmVsZXZhbmNlKiogfCAqKmxvdyoqIHwgTlQgc2VydmVyIGNvbXBldGl0aXZlIGxhbmRzY2FwZSAoTkNSIHZzLiBDb21wYXEgdnMuIEhQIHZzLiBJQk0pIGVudGlyZWx5IG9ic29sZXRlLiBIaXN0b3JpY2FsIGFyY2hpdmFsIGludGVyZXN0IG9ubHkuIHwKfCAqKlByZXNjaWVuY2UqKiB8ICoqbm90LWFwcGxpY2FibGUqKiB8IE5vIGV4cGxpY2l0IGZvcndhcmQtbG9va2luZyBwcmVkaWN0aW9ucyB3aXRoIG1lYXN1cmFibGUgdGltZWZyYW1lcyBpbiB0aGlzIGFic3RyYWN0LiB8CgotLS0KCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBzdHVkaWVzIHwgYGRhdGEvc3R1ZGllcy5jc3ZgIHwgMSB8IFN0dWR5IG1ldGFkYXRhIHdpdGggcmF0aW5ncyB8CnwgZW50aXRpZXMgfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgNyB8IE9yZ2FuaXphdGlvbnMgKE5DUiwgQ29tcGFxLCBIUCwgSUJNLCBBYmVyZGVlbiwgR3J1ZW5lciwgTWljcm9zb2Z0KSB8CnwgdGVjaG5vbG9naWVzIHwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCA1IHwgTlQgc2VydmVyIHBsYXRmb3JtcyBmcm9tIGZvdXIgdmVuZG9ycyB8Cnwgb2JzZXJ2YXRpb25zIHwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAxMCB8IEZhY3R1YWwgY2xhaW1zIGFuZCB2ZXJpZmllZCBvdXRjb21lcyB8CnwgY29kZXMgfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMjQgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKKk5vdGU6IDEwIG9ic2VydmF0aW9ucyByZWZsZWN0cyB0aGUgZnVsbCBleHRyYWN0YWJsZSBjb250ZW50IGZyb20gdGhpcyAyNTItd29yZCBhYnN0cmFjdC4qCgotLS0KCiMjIFF1aWNrIExvYWQgKFB5dGhvbikKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKYmFzZSA9IFBhdGgoX19maWxlX18pLnBhcmVudCAvICJkYXRhIgpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdihiYXNlIC8gIm9ic2VydmF0aW9ucy5jc3YiKQplbnRpdGllcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZW50aXRpZXMuY3N2IikKcHJpbnQoZiJFbnRpdGllczoge2xlbihlbnRpdGllcyl9LCBPYnNlcnZhdGlvbnM6IHtsZW4ob2JzZXJ2YXRpb25zKX0iKQpwcmludChlbnRpdGllc1tbImVudGl0eV9uYW1lIiwgInN0YXR1cyIsICJzdWNjZXNzb3IiXV0pCmBgYAoKLS0tCgojIyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgotLS0KCiMjIENpdGF0aW9uCgo+IEFiZXJkZWVuIEdyb3VwIChHcnVlbmVyLCBKLikuICgxOTk3LCBPY3RvYmVyKS4gKk5DUjogQnJpbmdpbmcgSGlnaGx5LUF2YWlsYWJsZSBOVCB0byBUcmFuc2FjdGlvbi1JbnRlbnNpdmUgUHJvZHVjdGlvbiBFbnZpcm9ubWVudHMqIFtBYnN0cmFjdF0uIEFiZXJkZWVuIEdyb3VwLCBJbmMuIEJvc3RvbiwgTWFzc2FjaHVzZXR0cy4gQXJjaGl2ZWQgYXQgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTgxMjA1MTA1NTE0L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3Jlc2VhcmNoL2Fic3RyYWN0Lzk3MTAwMTg5Lmh0bS4gQWNjZXNzZWQgdmlhIEFyY2hpdmUtMjAgZGF0YXNldCAoRE9JOiBbUEVORElOR10pLgoKLS0tCgojIyBGaWxlcwoKYGBgCjE5OTctbmNyLWJyaW5naW5nLWhpZ2hseS1hdmFpbGFibGUtbnQtdG8tdHItdGlvbi1pbnRlbnMtZWNiMDU1LwrilJzilIDilIAgUkVBRE1FLm1kCuKUnOKUgOKUgCBkYXRhcGFja2FnZS5qc29uCuKUnOKUgOKUgCBkYXRhLwrilIIgICDilJzilIDilIAgc3R1ZGllcy5jc3YgICAgICAgICAgKDEgcm93KQrilIIgICDilJzilIDilIAgZW50aXRpZXMuY3N2ICAgICAgICAgKDcgcm93cykK4pSCICAg4pSc4pSA4pSAIHRlY2hub2xvZ2llcy5jc3YgICAgICg1IHJvd3MpCuKUgiAgIOKUnOKUgOKUgCBvYnNlcnZhdGlvbnMuY3N2ICAgICAoMTAgcm93cykK4pSCICAg4pSU4pSA4pSAIGNvZGVzLmNzdiAgICAgICAgICAgICgyNCByb3dzKQrilJzilIDilIAgc2NoZW1hLwrilIIgICDilJTilIDilIAgc2NoZW1hX29yZy5qc29uCuKUnOKUgOKUgCBzb3VyY2UvCuKUgiAgIOKUlOKUgOKUgCBvcmlnaW5hbF90ZXh0Lm1kCuKUlOKUgOKUgCBzY3JpcHRzLwogICAg4pSU4pSA4pSAIGRlbW9fYW5hbHlzaXMucHkKYGBgCg==
+# NCR: Bringing Highly-Available NT to Transaction-Intensive Production Environments
+
+**Aberdeen Group (James Gruener) | October 1997 | Vendor Profile Abstract**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `ncr-bringing-highly-available-nt-ecb055` |
+| Author | Aberdeen Group (James Gruener) |
+| Date | October 1997 |
+| Type | Vendor Profile (Abstract) |
+| Domain | Enterprise Server Platforms |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source Archive | [Wayback Machine](https://web.archive.org/web/19981205105514/http://www.aberdeen.com:80/research/abstract/97100189.htm) |
+| Word Count | 252 (abstract only; full profile was a paid publication) |
+
+---
+
+## Abstract
+
+This Aberdeen Group vendor profile abstract documents findings from in-depth interviews with IS managers comparing NCR's NT server platform against Compaq, Hewlett-Packard, and IBM. Aberdeen concludes NCR's NT products are distinguishable in processing power, applications focus, and service/support availability, recommending evaluation for High Availability Transaction Processing (HATP) needs.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **low** | Routine vendor-sponsored profile abstract; 252-word summary endorsement rather than original research or framework. |
+| **Relevance** | **low** | NT server competitive landscape (NCR vs. Compaq vs. HP vs. IBM) entirely obsolete. Historical archival interest only. |
+| **Prescience** | **not-applicable** | No explicit forward-looking predictions with measurable timeframes in this abstract. |
+
+---
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| studies | `data/studies.csv` | 1 | Study metadata with ratings |
+| entities | `data/entities.csv` | 7 | Organizations (NCR, Compaq, HP, IBM, Aberdeen, Gruener, Microsoft) |
+| technologies | `data/technologies.csv` | 5 | NT server platforms from four vendors |
+| observations | `data/observations.csv` | 10 | Factual claims and verified outcomes |
+| codes | `data/codes.csv` | 24 | Controlled vocabulary |
+
+*Note: 10 observations reflects the full extractable content from this 252-word abstract.*
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path(__file__).parent / "data"
+observations = pd.read_csv(base / "observations.csv")
+entities = pd.read_csv(base / "entities.csv")
+print(f"Entities: {len(entities)}, Observations: {len(observations)}")
+print(entities[["entity_name", "status", "successor"]])
+```
+
+---
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+python scripts/demo_analysis.py
+```
+
+---
+
+## Citation
+
+> Aberdeen Group (Gruener, J.). (1997, October). *NCR: Bringing Highly-Available NT to Transaction-Intensive Production Environments* [Abstract]. Aberdeen Group, Inc. Boston, Massachusetts. Archived at https://web.archive.org/web/19981205105514/http://www.aberdeen.com:80/research/abstract/97100189.htm. Accessed via Archive-20 dataset (DOI: [PENDING]).
+
+---
+
+## Files
+
+```
+1997-ncr-bringing-highly-available-nt-to-tr-tion-intens-ecb055/
+├── README.md
+├── datapackage.json
+├── data/
+│   ├── studies.csv          (1 row)
+│   ├── entities.csv         (7 rows)
+│   ├── technologies.csv     (5 rows)
+│   ├── observations.csv     (10 rows)
+│   └── codes.csv            (24 rows)
+├── schema/
+│   └── schema_org.json
+├── source/
+│   └── original_text.md
+└── scripts/
+    └── demo_analysis.py
+```

@@ -1,1 +1,65 @@
-IyBNYW5hZ2luZyBDdXN0b21lcnMgd2l0aCBOZXh0LUdlbmVyYXRpb24gU29mdHdhcmUgQXBwbGljYXRpb25zOiAxOTk5IEVkaXRpb24KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDE5OTktbWFuYWdpbmctY3VzdG9tZXJzLXdpdGgtbmV4dC1nZW5lcmF0aW9uLXNvZnR3YXJlLWEtYTVhZGM0IHwKfCAqKkF1dGhvcioqIHwgQWJlcmRlZW4gR3JvdXAgfAp8ICoqRGF0ZSoqIHwgU2VwdGVtYmVyIDE5OTkgfAp8ICoqVHlwZSoqIHwgbWFya2V0LXN0dWR5IHwKfCAqKkRvbWFpbioqIHwgQ1JNLXNvZnR3YXJlIHwKfCAqKk1ldGhvZG9sb2d5KiogfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBtYXJrZXQtZGF0YSwgZXhwZXJ0LW9waW5pb24gfAp8ICoqTGljZW5zZSoqIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfAp8ICoqUmVsZXZhbmNlKiogfCBtZWRpdW0gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8CgojIyBBYnN0cmFjdAoKVGhpcyBmaWZ0aC1hbm51YWwgQWJlcmRlZW4gR3JvdXAgc3R1ZHkgc3VydmV5cyB0aGUgQ1JNIHNvZnR3YXJlIG1hcmtldCBpbiAxOTk5LCBwcm92aWRpbmcgbWFya2V0IHNpemUgYW5kIGdyb3d0aCBmb3JlY2FzdHMgdGhyb3VnaCAyMDAyLCBkZXRhaWxlZCBzZWdtZW50IGFuYWx5c2lzIChzYWxlcyBmb3JjZSBhdXRvbWF0aW9uLCBtYXJrZXRpbmcgYXV0b21hdGlvbiwgY3VzdG9tZXIgc2VydmljZSwgZmllbGQgc2VydmljZSwgaGVscCBkZXNrKSwgYW5kIHByb2ZpbGVzIG9mIG92ZXIgNjAgdmVuZG9ycy4gVGhlIHJlcG9ydCBpZGVudGlmaWVzIHRoZSBjb252ZXJnZW5jZSBvZiBDUk0gd2l0aCBlLWJ1c2luZXNzIGFzIHRoZSBkb21pbmFudCBpbmR1c3RyeSBmb3JjZSwgZm9yZWNhc3RzIGNvbnRpbnVlZCBjb25zb2xpZGF0aW9uIGF0IHRoZSBlbnRlcnByaXNlIHRpZXIsIGFuZCBoaWdobGlnaHRzIHRoZSBBU1AgZGVsaXZlcnkgbW9kZWwgYW5kIG1pZC1tYXJrZXQgZ3Jvd3RoIGFzIGtleSBvcHBvcnR1bml0aWVzLiBBYmVyZGVlbiBwb3NpdGlvbmVkIFNpZWJlbCBTeXN0ZW1zIGFzIHRoZSBkb21pbmFudCBlbnRlcnByaXNlIENSTSB2ZW5kb3Igd2hpbGUgd2FybmluZyB0aGF0IHdlYi1hcmNoaXRlY3RlZCBzdGFydHVwcyB3b3VsZCBjaGFsbGVuZ2UgY2xpZW50LXNlcnZlciBpbmN1bWJlbnRzLgoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBUYWJsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IHN0dWRpZXMuY3N2IHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggaW1wb3J0YW5jZS9yZWxldmFuY2UvcHJlc2NpZW5jZSByYXRpbmdzIHwKfCBlbnRpdGllcy5jc3YgfCAyNCB8IENvbXBhbmllcyBhbmQgb3JnYW5pemF0aW9ucyByZWZlcmVuY2VkIGluIHRoZSBzdHVkeSB8CnwgdGVjaG5vbG9naWVzLmNzdiB8IDkgfCBUZWNobm9sb2dpZXMgYW5hbHl6ZWQgaW5jbHVkaW5nIGxpZmVjeWNsZSBhc3Nlc3NtZW50cyB8Cnwgb2JzZXJ2YXRpb25zLmNzdiB8IDMwIHwgRXh0cmFjdGVkIGZhY3R1YWwgY2xhaW1zLCBwcmVkaWN0aW9ucywgYW5kIG91dGNvbWVzIHwKfCBjb2Rlcy5jc3YgfCAxOSB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSBmb3Igb2JzZXJ2YXRpb24gdHlwZXMgYW5kIG1ldGhvZG9sb2d5IGNvZGVzIHwKCiMjIFB5dGhvbiBMb2FkIEV4YW1wbGUKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmltcG9ydCBvcwoKYmFzZSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpkYXRhX2RpciA9IG9zLnBhdGguam9pbihiYXNlLCAnZGF0YScpCgpzdHVkaWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGRhdGFfZGlyLCAnc3R1ZGllcy5jc3YnKSkKZW50aXRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oZGF0YV9kaXIsICdlbnRpdGllcy5jc3YnKSkKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGRhdGFfZGlyLCAndGVjaG5vbG9naWVzLmNzdicpKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oZGF0YV9kaXIsICdvYnNlcnZhdGlvbnMuY3N2JykpCmNvZGVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGRhdGFfZGlyLCAnY29kZXMuY3N2JykpCgojIFNob3cgcHJlZGljdGlvbnMgdnMgb3V0Y29tZXMKcHJlZHMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ3ZpYWJpbGl0eS1wcmVkaWN0aW9uJ10Kb3V0Y29tZXMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2FjdHVhbC1vdXRjb21lJ10KcHJpbnQoZiJQcmVkaWN0aW9uczoge2xlbihwcmVkcyl9LCBWZXJpZmllZCBvdXRjb21lczoge2xlbihvdXRjb21lcyl9IikKYGBgCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIE1ldGhvZG9sb2d5IFN1bW1hcnkKCkFiZXJkZWVuIEdyb3VwJ3MgQ1JNIHJlc2VhcmNoIGNvbWJpbmVkIHF1YW50aXRhdGl2ZSBtYXJrZXQgc2l6aW5nIChJU1YgcmV2ZW51ZSBzdXJ2ZXlzKSwgY29tcGV0aXRpdmUgcHJvZmlsaW5nICg2MCsgdmVuZG9yIGFzc2Vzc21lbnRzKSwgYW5kIGV4cGVydCBlZGl0b3JpYWwgYW5hbHlzaXMuIFRoZSAxOTk5IGVkaXRpb24gaW50cm9kdWNlZCB0aGUgSW50ZXJuZXQgQXBwbGljYXRpb25zIEFyY2hpdGVjdHVyZSAoSUFBKSBmcmFtZXdvcmsgYW5kIHdhcyB0aGUgZmlyc3QgQWJlcmRlZW4gQ1JNIHJlcG9ydCB0byBzZXJpb3VzbHkgYW5hbHl6ZSB0aGUgQVNQIGRlbGl2ZXJ5IG1vZGVsLgoKIyMgQ2l0YXRpb24KCj4gQWJlcmRlZW4gR3JvdXAuICgxOTk5LCBTZXB0ZW1iZXIpLiAqTWFuYWdpbmcgQ3VzdG9tZXJzIHdpdGggTmV4dC1HZW5lcmF0aW9uIFNvZnR3YXJlIEFwcGxpY2F0aW9uczogMTk5OSBFZGl0aW9uKi4gQWJlcmRlZW4gR3JvdXAsIEluYy4sIEJvc3RvbiwgTUEuIEFyY2hpdmVkIGFzOiAxOTk5LW1hbmFnaW5nLWN1c3RvbWVycy13aXRoLW5leHQtZ2VuZXJhdGlvbi1zb2Z0d2FyZS1hLWE1YWRjNC4gTGljZW5zZTogQ0MtQlktNC4wLiBET0k6IFtwZW5kaW5nIFplbm9kbyBhc3NpZ25tZW50XS4K
+# Managing Customers with Next-Generation Software Applications: 1999 Edition
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 1999-managing-customers-with-next-generation-software-a-a5adc4 |
+| **Author** | Aberdeen Group |
+| **Date** | September 1999 |
+| **Type** | market-study |
+| **Domain** | CRM-software |
+| **Methodology** | industry-analysis, competitive-profiling, market-data, expert-opinion |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Importance** | high |
+| **Relevance** | medium |
+| **Prescience** | high |
+
+## Abstract
+
+This fifth-annual Aberdeen Group study surveys the CRM software market in 1999, providing market size and growth forecasts through 2002, detailed segment analysis (sales force automation, marketing automation, customer service, field service, help desk), and profiles of over 60 vendors. The report identifies the convergence of CRM with e-business as the dominant industry force, forecasts continued consolidation at the enterprise tier, and highlights the ASP delivery model and mid-market growth as key opportunities. Aberdeen positioned Siebel Systems as the dominant enterprise CRM vendor while warning that web-architected startups would challenge client-server incumbents.
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata with importance/relevance/prescience ratings |
+| entities.csv | 24 | Companies and organizations referenced in the study |
+| technologies.csv | 9 | Technologies analyzed including lifecycle assessments |
+| observations.csv | 30 | Extracted factual claims, predictions, and outcomes |
+| codes.csv | 19 | Controlled vocabulary for observation types and methodology codes |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+data_dir = os.path.join(base, 'data')
+
+studies = pd.read_csv(os.path.join(data_dir, 'studies.csv'))
+entities = pd.read_csv(os.path.join(data_dir, 'entities.csv'))
+technologies = pd.read_csv(os.path.join(data_dir, 'technologies.csv'))
+observations = pd.read_csv(os.path.join(data_dir, 'observations.csv'))
+codes = pd.read_csv(os.path.join(data_dir, 'codes.csv'))
+
+# Show predictions vs outcomes
+preds = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(preds)}, Verified outcomes: {len(outcomes)}")
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Methodology Summary
+
+Aberdeen Group's CRM research combined quantitative market sizing (ISV revenue surveys), competitive profiling (60+ vendor assessments), and expert editorial analysis. The 1999 edition introduced the Internet Applications Architecture (IAA) framework and was the first Aberdeen CRM report to seriously analyze the ASP delivery model.
+
+## Citation
+
+> Aberdeen Group. (1999, September). *Managing Customers with Next-Generation Software Applications: 1999 Edition*. Aberdeen Group, Inc., Boston, MA. Archived as: 1999-managing-customers-with-next-generation-software-a-a5adc4. License: CC-BY-4.0. DOI: [pending Zenodo assignment].

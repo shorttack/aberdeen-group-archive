@@ -1,0 +1,131 @@
+  Making E-sourcing Strategic
+
+
+
+
+                                   Oracle
+                                   Oracle Corporation
+                                   500 Oracle Parkway
+                                   Redwood Shores, CA 94070
+                                   (650) 506-7000
+                                   receive_us@oracle.com
+                                   www.oracle.com
+
+                                   Company Overview
+         Core Functionality        Oracle offers a sourcing platform that supports spending analysis,
+Oracle   • Spending analysis       complex negotiations and analyses, and contract management.
+         • RFx administration      Oracle Sourcing enables enterprises to manage complex, online of-
+         • Supplier performance    fers, RFx- and auction-based negotiations; conduct weighted, multi-
+           management              attribute scoring and analysis; negotiate contracts and monitor sup-
+         • Optimization            plier performance. With full integration with Oracle’s supply chain
+                                   and procurement applications, Oracle Sourcing also positions com-
+         • Contract management
+                                   panies to support broader Total Cost Management (TCM) strategies.
+         Target Market
+         Medium to large
+                                   Financial Highlights
+         enterprises               Oracle reported $9.7 billion in total revenues and $2.2 billion in net
+         Geographic                income on a GAAP basis for fiscal year ending May 31 2002. These
+         Functionality             represent 12% and 15% year-over-year decreases, respectively.
+         • Languages: 29 lan-
+           guages worldwide        Key Partnerships
+         • Currencies: All         Oracle partners include Documentum, Dun & Bradstreet, Thomas
+         Financial Status          Publishing, Accenture, Deloitte Consulting, Cap Gemini Ernst &
+                                   Young, KPMG Consulting, and PwC Consulting.
+         Public (Nasdaq: ORCL)
+         Founded                   Customers
+         1977
+                                   Oracle Sourcing boasts over 100 customers, including Citibank,
+         Number of                 Ford, Neiman Marcus, 7-11, IRS, Fagor, Achilles, Kodak, Revlon,
+         Employees                 Sears, and U.S. Department of Energy. Oracle’s reverse auction and
+         42,000+                   sourcing capabilities are also available through multiple industry
+         Deployment Model          exchanges, including those in the aerospace, construction, financial
+                                   services, government, and retail sectors.
+         Hosted and License
+         options
+                                   Primary Functionality
+                                   Oracle Sourcing provides the following capabilities:
+                                   •    Spending analysis — enables the aggregation and analysis of
+                                        spending information to determine optimal commodity and
+                                        sourcing strategies and to identify savings opportunities.
+
+
+  All print and electronic rights are the property of Aberdeen Group © 2002.
+  132 • AberdeenGroup
+                                                                                Making E-sourcing Strategic
+
+
+
+•   RFx administration — supports development, execution and
+    monitoring of complex, multi-line-item RFx, reverse auctions
+    and offer/counteroffer documents, including the attachment of
+    engineering schematics and other pertinent documents. Sup-
+    ports integration with supply chain and legacy applications to
+    import of bill of materials (BOMs) to streamline both RFx and
+    auction creation, and screening of requirements against existing
+    contracts. Enables weighted, multi-attribute analysis, scoring,
+    and comparison of supplier bids on price and non-price factors.
+
+•   Reverse auctions — supports development, execution, and
+    monitoring of complex, total value based reverse auctions. En-
+    ables development and management of auction templates to
+    identify and standardize sourcing best practices enterprise wide.
+    Supports import and export of item lists, BOMs, bids, and other
+    sourcing data to supply chain and spreadsheet applications.
+
+•   Contract management — enables online negotiation and editing
+    of supplier contracts, including the ability to establish and reuse
+    contract templates.
+
+•   Supplier performance management — supports aggregation of
+    supplier capability and performance information from multiple
+    systems into a supplier scorecard that can be used to support
+    sourcing decisions, commodity strategies, and to identify and
+    mitigate supply risks.
+
+Oracle Sourcing can be licensed as a premise-based application or as
+a Web-delivered service that can be hosted on Oracle.com or by
+third-party ASP.
+
+Key Differentiators
+Oracle Sourcing functionally covers the complete sourcing lifecycle
+— from initial spending analysis through contract finalization. The
+solution provides advanced internationalization support and is par-
+ticularly compelling when integrated with the planning, execution,
+and supply management capabilities of Oracle Procurement and
+Oracle Supply Chain — which are built on the same Web-based
+technology architecture.
+
+Aberdeen Conclusions
+Although Oracle Sourcing has been available for less than a year,
+Oracle has offered online negotiation products since 1999. Oracle
+Sourcing lacks the functionality depth of some pure-play e-Sourcing
+offerings. However, the solution has the advantage of delivering
+strategic and production sourcing capabilities on a single platform.
+Oracle Sourcing also shares a common architecture and integration
+
+
+                                All print and electronic rights are the property of Aberdeen Group © 2002.
+                                                                                      AberdeenGroup • 133
+Making E-sourcing Strategic
+
+
+
+                                 with Oracle procurement and supply chain applications, which, to-
+                                 gether, can support broader TCM strategies.
+                                 Oracle also has the advantage of financial stability and a large cus-
+                                 tomer base, attributes pure-play providers lack. These factors have
+                                 helped the company muscle its way into the sourcing space, freeze
+                                 buying decisions, and win a larger number of deals within its vast
+                                 installed base. To maintain its early momentum, Oracle will need to
+                                 deepen Oracle Sourcing’s collaborative sourcing, knowledge man-
+                                 agement, and advanced analysis capabilities, and better leverage its
+                                 strategic consulting partnerships to support the emerging hybrid e-
+                                 Sourcing model.
+
+
+
+
+All print and electronic rights are the property of Aberdeen Group © 2002.
+134 • AberdeenGroup
+

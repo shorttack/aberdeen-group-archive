@@ -1,1 +1,128 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKZGVtb19hbmFseXNpcy5weSDigJQgVmFsaWRhdGlvbiBhbmQgc3VtbWFyeSBhbmFseXNpcwpTdHVkeTogV2hlbiBEb2VzIFJlbW90ZSBDb250cm9sIEJlbmVmaXQgUmVtb3RlIE5vZGUgQXJjaGl0ZWN0dXJlPwpBYmVyZGVlbiBHcm91cCAoVmlyZ2luaWEgQnJvb2tzKSwgSnVuZSAxOTk3CkFyY2hpdmUtMjAgQmF0Y2ggMiB8IHN0dWR5X2lkOiB3aGVuLWRvZXMtcmVtb3RlLWNvbnRyb2wtYmVuZWZpdC05YmQ2ZTQKIiIiCgppbXBvcnQgY3N2CmltcG9ydCBvcwpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBkZWZhdWx0ZGljdAoKQkFTRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpCkRBVEEgPSBvcy5wYXRoLmpvaW4oQkFTRSwgImRhdGEiKQoKZGVmIGxvYWRfY3N2KGZpbGVuYW1lKToKICAgIHBhdGggPSBvcy5wYXRoLmpvaW4oREFUQSwgZmlsZW5hbWUpCiAgICB3aXRoIG9wZW4ocGF0aCwgbmV3bGluZT0iIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICByZXR1cm4gbGlzdChjc3YuRGljdFJlYWRlcihmKSkKCmRlZiBtYWluKCk6CiAgICBwcmludCgiPSIgKiA2MCkKICAgIHByaW50KCJBUkNISVZBTCBEQVRBU0VUIFZBTElEQVRJT04iKQogICAgcHJpbnQoIldoZW4gRG9lcyBSZW1vdGUgQ29udHJvbCBCZW5lZml0IFJlbW90ZSBOb2RlIEFyY2hpdGVjdHVyZT8iKQogICAgcHJpbnQoIkFiZXJkZWVuIEdyb3VwIHwgSnVuZSAxLCAxOTk3IikKICAgIHByaW50KCI9IiAqIDYwKQoKICAgIHN0dWRpZXMgPSBsb2FkX2Nzdigic3R1ZGllcy5jc3YiKQogICAgZW50aXRpZXMgPSBsb2FkX2NzdigiZW50aXRpZXMuY3N2IikKICAgIHRlY2hub2xvZ2llcyA9IGxvYWRfY3N2KCJ0ZWNobm9sb2dpZXMuY3N2IikKICAgIG9ic2VydmF0aW9ucyA9IGxvYWRfY3N2KCJvYnNlcnZhdGlvbnMuY3N2IikKICAgIGNvZGVzID0gbG9hZF9jc3YoImNvZGVzLmNzdiIpCgogICAgIyDilIDilIAgMS4gU3R1ZHkgc3VtbWFyeSDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICAgIHByaW50KCJcblsxXSBTVFVEWSBTVU1NQVJZIikKICAgIGZvciBzIGluIHN0dWRpZXM6CiAgICAgICAgcHJpbnQoZiIgIFRpdGxlOiAgICAgICB7c1sndGl0bGUnXX0iKQogICAgICAgIHByaW50KGYiICBBdXRob3I6ICAgICAge3NbJ2F1dGhvciddfSIpCiAgICAgICAgcHJpbnQoZiIgIERhdGU6ICAgICAgICB7c1snZGF0ZSddfSIpCiAgICAgICAgcHJpbnQoZiIgIFR5cGU6ICAgICAgICB7c1sndHlwZSddfSIpCiAgICAgICAgcHJpbnQoZiIgIEltcG9ydGFuY2U6ICB7c1snaW1wb3J0YW5jZSddfSDigJQge3NbJ2ltcG9ydGFuY2VfcmF0aW9uYWxlJ11bOjgwXX0uLi4iKQogICAgICAgIHByaW50KGYiICBSZWxldmFuY2U6ICAge3NbJ3JlbGV2YW5jZSddfSDigJQge3NbJ3JlbGV2YW5jZV9yYXRpb25hbGUnXVs6ODBdfS4uLiIpCiAgICAgICAgcHJpbnQoZiIgIFByZXNjaWVuY2U6ICB7c1sncHJlc2NpZW5jZSddfSDigJQge3NbJ3ByZXNjaWVuY2VfcmF0aW9uYWxlJ11bOjgwXX0uLi4iKQoKICAgICMg4pSA4pSAIDIuIFRhYmxlIGNvdW50cyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICAgIHByaW50KCJcblsyXSBUQUJMRSBDT1VOVFMiKQogICAgcHJpbnQoZiIgIFN0dWRpZXM6ICAgICAgIHtsZW4oc3R1ZGllcyl9IikKICAgIHByaW50KGYiICBFbnRpdGllczogICAgICB7bGVuKGVudGl0aWVzKX0iKQogICAgcHJpbnQoZiIgIFRlY2hub2xvZ2llczogIHtsZW4odGVjaG5vbG9naWVzKX0iKQogICAgcHJpbnQoZiIgIE9ic2VydmF0aW9uczogIHtsZW4ob2JzZXJ2YXRpb25zKX0iKQogICAgcHJpbnQoZiIgIENvZGVzOiAgICAgICAgIHtsZW4oY29kZXMpfSIpCgogICAgIyDilIDilIAgMy4gT2JzZXJ2YXRpb24gYnJlYWtkb3duIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgcHJpbnQoIlxuWzNdIE9CU0VSVkFUSU9OUyBCWSBUWVBFIikKICAgIHR5cGVfY291bnRzID0gZGVmYXVsdGRpY3QoaW50KQogICAgZm9yIG9icyBpbiBvYnNlcnZhdGlvbnM6CiAgICAgICAgdHlwZV9jb3VudHNbb2JzWyJvYnNlcnZhdGlvbl90eXBlIl1dICs9IDEKICAgIGZvciBvdHlwZSwgY291bnQgaW4gc29ydGVkKHR5cGVfY291bnRzLml0ZW1zKCkpOgogICAgICAgIHByaW50KGYiICB7b3R5cGU6PDM1fSB7Y291bnR9IikKCiAgICAjIOKUgOKUgCA0LiBSZWZlcmVudGlhbCBpbnRlZ3JpdHkg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICBwcmludCgiXG5bNF0gUkVGRVJFTlRJQUwgSU5URUdSSVRZIENIRUNLIikKICAgIGVudGl0eV9pZHMgPSB7ZVsiZW50aXR5X2lkIl0gZm9yIGUgaW4gZW50aXRpZXN9IHwgeyIifQogICAgdGVjaF9pZHMgPSB7dFsidGVjaF9pZCJdIGZvciB0IGluIHRlY2hub2xvZ2llc30gfCB7IiJ9CiAgICBjb2RlX2lkcyA9IHtjWyJjb2RlX2lkIl0gZm9yIGMgaW4gY29kZXN9CgogICAgZXJyb3JzID0gW10KICAgIGZvciBvYnMgaW4gb2JzZXJ2YXRpb25zOgogICAgICAgIGlmIG9ic1siZW50aXR5X2lkIl0gbm90IGluIGVudGl0eV9pZHM6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiIgIFtGQUlMXSBlbnRpdHlfaWQ9J3tvYnNbJ2VudGl0eV9pZCddfScgbm90IGluIGVudGl0aWVzLmNzdiIpCiAgICAgICAgaWYgb2JzWyJ0ZWNoX2lkIl0gbm90IGluIHRlY2hfaWRzOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYiICBbRkFJTF0gdGVjaF9pZD0ne29ic1sndGVjaF9pZCddfScgbm90IGluIHRlY2hub2xvZ2llcy5jc3YiKQogICAgICAgIGlmIG9ic1sib2JzZXJ2YXRpb25fdHlwZSJdIG5vdCBpbiBjb2RlX2lkczoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIiAgW0ZBSUxdIG9ic2VydmF0aW9uX3R5cGU9J3tvYnNbJ29ic2VydmF0aW9uX3R5cGUnXX0nIG5vdCBpbiBjb2Rlcy5jc3YiKQogICAgICAgIGlmIG9ic1sibWV0aG9kb2xvZ3lfY29kZSJdIG5vdCBpbiBjb2RlX2lkczoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIiAgW0ZBSUxdIG1ldGhvZG9sb2d5X2NvZGU9J3tvYnNbJ21ldGhvZG9sb2d5X2NvZGUnXX0nIG5vdCBpbiBjb2Rlcy5jc3YiKQoKICAgIGlmIGVycm9yczoKICAgICAgICBmb3IgZSBpbiBlcnJvcnM6CiAgICAgICAgICAgIHByaW50KGUpCiAgICBlbHNlOgogICAgICAgIHByaW50KCIgIFtQQVNTXSBBbGwgZW50aXR5X2lkLCB0ZWNoX2lkLCBvYnNlcnZhdGlvbl90eXBlLCBtZXRob2RvbG9neV9jb2RlIHJlZmVyZW5jZXMgdmFsaWQiKQoKICAgICMg4pSA4pSAIDUuIFN0dWRpZXMgY29tcGxldGVuZXNzIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgcHJpbnQoIlxuWzVdIFNUVURJRVMuQ1NWIENPTVBMRVRFTkVTUyIpCiAgICByZXF1aXJlZCA9IFsic3R1ZHlfaWQiLCAidGl0bGUiLCAiYXV0aG9yIiwgImRhdGUiLCAidHlwZSIsICJzdWJqZWN0X2RvbWFpbiIsCiAgICAgICAgICAgICAgICAibWV0aG9kb2xvZ3kiLCAic291cmNlX2ZpbGUiLCAiYWJzdHJhY3QiLCAibGljZW5zZSIsCiAgICAgICAgICAgICAgICAiaW1wb3J0YW5jZSIsICJpbXBvcnRhbmNlX3JhdGlvbmFsZSIsICJyZWxldmFuY2UiLCAicmVsZXZhbmNlX3JhdGlvbmFsZSIsCiAgICAgICAgICAgICAgICAicHJlc2NpZW5jZSIsICJwcmVzY2llbmNlX3JhdGlvbmFsZSJdCiAgICBmb3IgcyBpbiBzdHVkaWVzOgogICAgICAgIG1pc3NpbmcgPSBbZiBmb3IgZiBpbiByZXF1aXJlZCBpZiBub3Qgcy5nZXQoZiwgIiIpLnN0cmlwKCldCiAgICAgICAgaWYgbWlzc2luZzoKICAgICAgICAgICAgcHJpbnQoZiIgIFtGQUlMXSBNaXNzaW5nIGZpZWxkczoge21pc3Npbmd9IikKICAgICAgICBlbHNlOgogICAgICAgICAgICBwcmludCgiICBbUEFTU10gQWxsIDE2IHJlcXVpcmVkIGZpZWxkcyBwb3B1bGF0ZWQiKQoKICAgICMg4pSA4pSAIDYuIFByZWRpY3Rpb24gYWNjdXJhY3kg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICBwcmludCgiXG5bNl0gUFJFRElDVElPTiBBQ0NVUkFDWSIpCiAgICBwcmVkaWN0aW9ucyA9IFtvIGZvciBvIGluIG9ic2VydmF0aW9ucyBpZiBvWyJvYnNlcnZhdGlvbl90eXBlIl0gPT0gInZpYWJpbGl0eS1wcmVkaWN0aW9uIl0KICAgIG91dGNvbWVzID0gW28gZm9yIG8gaW4gb2JzZXJ2YXRpb25zIGlmIG9bIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAiYWN0dWFsLW91dGNvbWUiXQogICAgdmVyaWZpZWQgPSBbbyBmb3IgbyBpbiBvdXRjb21lcyBpZiBvWyJjb25maWRlbmNlIl0gPT0gInZlcmlmaWVkIl0KICAgIHByaW50KGYiICBWaWFiaWxpdHkgcHJlZGljdGlvbnM6ICB7bGVuKHByZWRpY3Rpb25zKX0iKQogICAgcHJpbnQoZiIgIEFjdHVhbCBvdXRjb21lczogICAgICAgIHtsZW4ob3V0Y29tZXMpfSIpCiAgICBwcmludChmIiAgVmVyaWZpZWQgb3V0Y29tZXM6ICAgICAge2xlbih2ZXJpZmllZCl9IikKICAgIGlmIHByZWRpY3Rpb25zOgogICAgICAgIHByaW50KGYiICBPdXRjb21lIGNvdmVyYWdlOiAgICAgICB7bGVuKHZlcmlmaWVkKX0ve2xlbihwcmVkaWN0aW9ucyl9IHByZWRpY3Rpb25zIGhhdmUgdmVyaWZpZWQgb3V0Y29tZXMiKQoKICAgICMg4pSA4pSAIDcuIEZpdmUtY3JpdGVyaWEgZnJhbWV3b3JrIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgcHJpbnQoIlxuWzddIERFQ0lTSU9OIEZSQU1FV09SSzogRml2ZSBDcml0ZXJpYSBmb3IgUmVtb3RlIENvbnRyb2wgQWRvcHRpb24iKQogICAgY3JpdGVyaWEgPSBbbyBmb3IgbyBpbiBvYnNlcnZhdGlvbnMgaWYgb1sib2JzZXJ2YXRpb25fdHlwZSJdID09ICJmcmFtZXdvcmstZmFjdG9yIl0KICAgIGZvciBjIGluIGNyaXRlcmlhOgogICAgICAgIHByaW50KGYiICB7Y1snbWV0cmljX25hbWUnXX06IHtjWydtZXRyaWNfdmFsdWUnXX0iKQoKICAgICMg4pSA4pSAIDguIFRlY2hub2xvZ3kgbGlmZWN5Y2xlIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgcHJpbnQoIlxuWzhdIFRFQ0hOT0xPR1kgTElGRUNZQ0xFIikKICAgIGZvciB0IGluIHRlY2hub2xvZ2llczoKICAgICAgICBwcmludChmIiAge3RbJ3RlY2hfbmFtZSddOjw0MH0ge3RbJ2xpZmVjeWNsZV9hdF9zdHVkeSddOjwxMn0gLT4ge3RbJ2xpZmVjeWNsZV9jdXJyZW50J119IikKCiAgICBwcmludCgiXG4iICsgIj0iICogNjApCiAgICB0b3RhbF9lcnJvcnMgPSBsZW4oZXJyb3JzKQogICAgaWYgdG90YWxfZXJyb3JzID09IDA6CiAgICAgICAgcHJpbnQoIlZBTElEQVRJT04gUkVTVUxUOiBQQVNTIOKAlCAwIGludGVncml0eSBlcnJvcnMiKQogICAgZWxzZToKICAgICAgICBwcmludChmIlZBTElEQVRJT04gUkVTVUxUOiBGQUlMIOKAlCB7dG90YWxfZXJyb3JzfSBpbnRlZ3JpdHkgZXJyb3JzIGZvdW5kIikKICAgIHByaW50KCI9IiAqIDYwKQoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""
+demo_analysis.py — Validation and summary analysis
+Study: When Does Remote Control Benefit Remote Node Architecture?
+Aberdeen Group (Virginia Brooks), June 1997
+Archive-20 Batch 2 | study_id: when-does-remote-control-benefit-9bd6e4
+"""
+
+import csv
+import os
+from collections import defaultdict
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(BASE, "data")
+
+def load_csv(filename):
+    path = os.path.join(DATA, filename)
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+def main():
+    print("=" * 60)
+    print("ARCHIVAL DATASET VALIDATION")
+    print("When Does Remote Control Benefit Remote Node Architecture?")
+    print("Aberdeen Group | June 1, 1997")
+    print("=" * 60)
+
+    studies = load_csv("studies.csv")
+    entities = load_csv("entities.csv")
+    technologies = load_csv("technologies.csv")
+    observations = load_csv("observations.csv")
+    codes = load_csv("codes.csv")
+
+    # ── 1. Study summary ──────────────────────────────────────────
+    print("\n[1] STUDY SUMMARY")
+    for s in studies:
+        print(f"  Title:       {s['title']}")
+        print(f"  Author:      {s['author']}")
+        print(f"  Date:        {s['date']}")
+        print(f"  Type:        {s['type']}")
+        print(f"  Importance:  {s['importance']} — {s['importance_rationale'][:80]}...")
+        print(f"  Relevance:   {s['relevance']} — {s['relevance_rationale'][:80]}...")
+        print(f"  Prescience:  {s['prescience']} — {s['prescience_rationale'][:80]}...")
+
+    # ── 2. Table counts ───────────────────────────────────────────
+    print("\n[2] TABLE COUNTS")
+    print(f"  Studies:       {len(studies)}")
+    print(f"  Entities:      {len(entities)}")
+    print(f"  Technologies:  {len(technologies)}")
+    print(f"  Observations:  {len(observations)}")
+    print(f"  Codes:         {len(codes)}")
+
+    # ── 3. Observation breakdown ──────────────────────────────────
+    print("\n[3] OBSERVATIONS BY TYPE")
+    type_counts = defaultdict(int)
+    for obs in observations:
+        type_counts[obs["observation_type"]] += 1
+    for otype, count in sorted(type_counts.items()):
+        print(f"  {otype:<35} {count}")
+
+    # ── 4. Referential integrity ──────────────────────────────────
+    print("\n[4] REFERENTIAL INTEGRITY CHECK")
+    entity_ids = {e["entity_id"] for e in entities} | {""}
+    tech_ids = {t["tech_id"] for t in technologies} | {""}
+    code_ids = {c["code_id"] for c in codes}
+
+    errors = []
+    for obs in observations:
+        if obs["entity_id"] not in entity_ids:
+            errors.append(f"  [FAIL] entity_id='{obs['entity_id']}' not in entities.csv")
+        if obs["tech_id"] not in tech_ids:
+            errors.append(f"  [FAIL] tech_id='{obs['tech_id']}' not in technologies.csv")
+        if obs["observation_type"] not in code_ids:
+            errors.append(f"  [FAIL] observation_type='{obs['observation_type']}' not in codes.csv")
+        if obs["methodology_code"] not in code_ids:
+            errors.append(f"  [FAIL] methodology_code='{obs['methodology_code']}' not in codes.csv")
+
+    if errors:
+        for e in errors:
+            print(e)
+    else:
+        print("  [PASS] All entity_id, tech_id, observation_type, methodology_code references valid")
+
+    # ── 5. Studies completeness ───────────────────────────────────
+    print("\n[5] STUDIES.CSV COMPLETENESS")
+    required = ["study_id", "title", "author", "date", "type", "subject_domain",
+                "methodology", "source_file", "abstract", "license",
+                "importance", "importance_rationale", "relevance", "relevance_rationale",
+                "prescience", "prescience_rationale"]
+    for s in studies:
+        missing = [f for f in required if not s.get(f, "").strip()]
+        if missing:
+            print(f"  [FAIL] Missing fields: {missing}")
+        else:
+            print("  [PASS] All 16 required fields populated")
+
+    # ── 6. Prediction accuracy ────────────────────────────────────
+    print("\n[6] PREDICTION ACCURACY")
+    predictions = [o for o in observations if o["observation_type"] == "viability-prediction"]
+    outcomes = [o for o in observations if o["observation_type"] == "actual-outcome"]
+    verified = [o for o in outcomes if o["confidence"] == "verified"]
+    print(f"  Viability predictions:  {len(predictions)}")
+    print(f"  Actual outcomes:        {len(outcomes)}")
+    print(f"  Verified outcomes:      {len(verified)}")
+    if predictions:
+        print(f"  Outcome coverage:       {len(verified)}/{len(predictions)} predictions have verified outcomes")
+
+    # ── 7. Five-criteria framework ────────────────────────────────
+    print("\n[7] DECISION FRAMEWORK: Five Criteria for Remote Control Adoption")
+    criteria = [o for o in observations if o["observation_type"] == "framework-factor"]
+    for c in criteria:
+        print(f"  {c['metric_name']}: {c['metric_value']}")
+
+    # ── 8. Technology lifecycle ───────────────────────────────────
+    print("\n[8] TECHNOLOGY LIFECYCLE")
+    for t in technologies:
+        print(f"  {t['tech_name']:<40} {t['lifecycle_at_study']:<12} -> {t['lifecycle_current']}")
+
+    print("\n" + "=" * 60)
+    total_errors = len(errors)
+    if total_errors == 0:
+        print("VALIDATION RESULT: PASS — 0 integrity errors")
+    else:
+        print(f"VALIDATION RESULT: FAIL — {total_errors} integrity errors found")
+    print("=" * 60)
+
+if __name__ == "__main__":
+    main()

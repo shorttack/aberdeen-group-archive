@@ -1,1 +1,17 @@
-ewogICJuYW1lIjogIjE5OTctb3JhY2xlOC10aGUtZGF0YWJhc2UtZm9yLW5ldHdvcmstY29tcHV0aW5nLTY3NGM5ZCIsCiAgInRpdGxlIjogIk9yYWNsZTg6IFRoZSBEYXRhYmFzZSBGb3IgTmV0d29yayBDb21wdXRpbmciLAogICJkZXNjcmlwdGlvbiI6ICIxOTk3IEFiZXJkZWVuIEdyb3VwIHByb2ZpbGUgYXV0aG9yZWQgYnkgUGV0ZXIgUy4gS2FzdG5lciBldmFsdWF0aW5nIE9yYWNsZTggYXQvbmVhciBpdHMgSnVuZSAxOTk3IEdBIHJlbGVhc2UuIFBTSyBhcmd1ZXMgT3JhY2xlOCBzZXRzIG5ldyBzdGFuZGFyZHMgZm9yIG5ldHdvcmsgY29tcHV0aW5nIGRhdGFiYXNlcyB2aWEgc2NhbGFiaWxpdHkgKDEwLDAwMCsgdXNlcnMsIGh1bmRyZWRzIG9mIHRlcmFieXRlcyksIGZsZXhpYmlsaXR5IChvYmplY3QtcmVsYXRpb25hbCB0ZWNobm9sb2d5LCBkYXRhIGNhcnRyaWRnZXMpLCBhbmQgbWFuYWdlYWJpbGl0eSAocGFydGl0aW9uLWJhc2VkIGJhY2t1cC9yZWNvdmVyeSwgYXV0b21hdGVkIGZhaWxvdmVyKS4iLAogICJ2ZXJzaW9uIjogIjEuMC4wIiwKICAiY3JlYXRlZCI6ICIyMDI2LTAzLTE1IiwKICAibGljZW5zZXMiOiBbeyJuYW1lIjogIkNDLUJZLTQuMCIsICJwYXRoIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIn1dLAogICJjb250cmlidXRvcnMiOiBbeyJ0aXRsZSI6ICJQZXRlciBTLiBLYXN0bmVyIiwgInJvbGUiOiAiYXV0aG9yIn1dLAogICJzb3VyY2VzIjogW3sidGl0bGUiOiAiV2F5YmFjayBNYWNoaW5lIEFyY2hpdmUiLCAicGF0aCI6ICJodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzEyMTAyMTE2MzUvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvb3JhY2xlOC9ib2R5Lmh0bSJ9XSwKICAicmVzb3VyY2VzIjogWwogICAgeyJuYW1lIjogInN0dWRpZXMiLCAicGF0aCI6ICJkYXRhL3N0dWRpZXMuY3N2In0sCiAgICB7Im5hbWUiOiAiZW50aXRpZXMiLCAicGF0aCI6ICJkYXRhL2VudGl0aWVzLmNzdiJ9LAogICAgeyJuYW1lIjogInRlY2hub2xvZ2llcyIsICJwYXRoIjogImRhdGEvdGVjaG5vbG9naWVzLmNzdiJ9LAogICAgeyJuYW1lIjogIm9ic2VydmF0aW9ucyIsICJwYXRoIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiJ9LAogICAgeyJuYW1lIjogImNvZGVzIiwgInBhdGgiOiAiZGF0YS9jb2Rlcy5jc3YifQogIF0KfQo=
+{
+  "name": "1997-oracle8-the-database-for-network-computing-674c9d",
+  "title": "Oracle8: The Database For Network Computing",
+  "description": "1997 Aberdeen Group profile authored by Peter S. Kastner evaluating Oracle8 at/near its June 1997 GA release. PSK argues Oracle8 sets new standards for network computing databases via scalability (10,000+ users, hundreds of terabytes), flexibility (object-relational technology, data cartridges), and manageability (partition-based backup/recovery, automated failover).",
+  "version": "1.0.0",
+  "created": "2026-03-15",
+  "licenses": [{"name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/"}],
+  "contributors": [{"title": "Peter S. Kastner", "role": "author"}],
+  "sources": [{"title": "Wayback Machine Archive", "path": "https://web.archive.org/web/19971210211635/http://www.aberdeen.com:80/secure/profiles/1997/oracle8/body.htm"}],
+  "resources": [
+    {"name": "studies", "path": "data/studies.csv"},
+    {"name": "entities", "path": "data/entities.csv"},
+    {"name": "technologies", "path": "data/technologies.csv"},
+    {"name": "observations", "path": "data/observations.csv"},
+    {"name": "codes", "path": "data/codes.csv"}
+  ]
+}

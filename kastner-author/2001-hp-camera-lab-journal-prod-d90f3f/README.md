@@ -1,1 +1,133 @@
-IyAyMDAxLWhwLWNhbWVyYS1sYWItam91cm5hbC1wcm9kLWQ5MGYzZg0KDQoqKkNhdmVhdCBFbXB0b3I6IEhQJ3MgQ29uc3VtZXIgSVQgTGVhZGVyc2hpcCBOZWVkcyBOZXcgRm9jdXMgb24gQ29uc3VtZXJzKioNCg0KLSAqKkF1dGhvcjoqKiBQZXRlciBLYXN0bmVyLCBDaGllZiBSZXNlYXJjaCBPZmZpY2VyLCBBYmVyZGVlbiBHcm91cA0KLSAqKkRhdGU6KiogRGVjZW1iZXIgNSwgMjAwMQ0KLSAqKlR5cGU6KiogTGFiIEpvdXJuYWwNCi0gKipMaWNlbnNlOioqIENDLUJZLTQuMA0KLSAqKkFyY2hpdmFsIFBpcGVsaW5lOioqIEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMNCi0gKipJbmdlc3QgRGF0ZToqKiAyMDI2LTAzLTE1DQoNCi0tLQ0KDQojIyBPdmVydmlldw0KDQpUaGlzIGRhdGEgcGFja2FnZSBjb250YWlucyBzdHJ1Y3R1cmVkIGV4dHJhY3RzIGZyb20gYSAyMDAxIEFiZXJkZWVuIEdyb3VwIExhYiBKb3VybmFsIGluIHdoaWNoIGFuYWx5c3QgUGV0ZXIgS2FzdG5lciBkb2N1bWVudHMgaGlzIGZpcnN0LWhhbmQgZXhwZXJpZW5jZSB3aXRoIEhQJ3MgQzMxNSBkaWdpdGFsIGNhbWVyYSBhZnRlciB1cGdyYWRpbmcgZnJvbSBXaW5kb3dzIE1FIHRvIFdpbmRvd3MgWFAuIFRoZSBzdHVkeSBpcyBub3RhYmxlIGZvcjoNCg0KLSBEb2N1bWVudGluZyBhIHN5c3RlbWF0aWMgc29mdHdhcmUgY29tcGF0aWJpbGl0eSBmYWlsdXJlIGJldHdlZW4gSFAncyBidW5kbGVkIHBob3RvIHNvZnR3YXJlIGFuZCBXaW5kb3dzIFhQDQotIERlbW9uc3RyYXRpbmcgdGhlIGVjb25vbWljcyBvZiBjb25zdW1lciBlbGVjdHJvbmljcyBzdXBwb3J0IChhIHNpbmdsZSBzdXBwb3J0IGNhbGwgZXhjZWVkZWQgdGhlIHJldGFpbCBwcmljZSBvZiB0aGUgY2FtZXJhKQ0KLSBBcmd1aW5nIHRoYXQgSFAncyBjb25zdW1lciBJVCBsZWFkZXJzaGlwIHN0cmF0ZWd5IHJlcXVpcmVkIHNpZ25pZmljYW50IGltcHJvdmVtZW50IGluIGRvY3VtZW50YXRpb24gYW5kIHN1cHBvcnQNCi0gUHJvdmlkaW5nIGEgY29udGVtcG9yYW5lb3VzIHZpZXdwb2ludCBvbiB0aGUgV2luZG93cyBYUCB0cmFuc2l0aW9uIChPY3RvYmVyIDIwMDEpIGZyb20gYSBjb25zdW1lciBwZXJzcGVjdGl2ZQ0KDQoqKkFzc2Vzc21lbnQgUmF0aW5nczoqKg0KLSAqKkltcG9ydGFuY2U6KiogTWVkaXVtIOKAlCBSZXByZXNlbnRhdGl2ZSBvZiBzeXN0ZW1pYyBPUyBjb21wYXRpYmlsaXR5IGNoYWxsZW5nZXMgZHVyaW5nIHRoZSBXaW5kb3dzIFhQIHRyYW5zaXRpb24NCi0gKipSZWxldmFuY2U6KiogTG93IOKAlCBTcGVjaWZpYyBwcm9kdWN0IGFuZCBPUyBhcmUgb2Jzb2xldGU7IFVYIGRvY3VtZW50YXRpb24gcHJpbmNpcGxlcyByZW1haW4gdmFsaWQNCi0gKipQcmVzY2llbmNlOioqIE1lZGl1bSDigJQgQ29ycmVjdGx5IGlkZW50aWZpZWQgSFAncyBjb25zdW1lciBJVCBnYXA7IGRpZCBub3QgYW50aWNpcGF0ZSBkaWdpdGFsIGNhbWVyYSBkaXNwbGFjZW1lbnQgYnkgc21hcnRwaG9uZXMNCg0KLS0tDQoNCiMjIFBhY2thZ2UgQ29udGVudHMNCg0KYGBgDQoyMDAxLWhwLWNhbWVyYS1sYWItam91cm5hbC1wcm9kLWQ5MGYzZi8NCuKUnOKUgOKUgCBSRUFETUUubWQgICAgICAgICAgICAgICAgICAgIyBUaGlzIGZpbGUNCuKUnOKUgOKUgCBkYXRhcGFja2FnZS5qc29uICAgICAgICAgICAgIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIGRlc2NyaXB0b3INCuKUnOKUgOKUgCBkYXRhLw0K4pSCICAg4pSc4pSA4pSAIHN0dWRpZXMuY3N2ICAgICAgICAgICAgICMgU3R1ZHkgbWV0YWRhdGEgYW5kIHJhdGluZ3MgKDEgcm93KQ0K4pSCICAg4pSc4pSA4pSAIGVudGl0aWVzLmNzdiAgICAgICAgICAgICMgT3JnYW5pemF0aW9ucyBtZW50aW9uZWQgKDQgcm93cykNCuKUgiAgIOKUnOKUgOKUgCB0ZWNobm9sb2dpZXMuY3N2ICAgICAgICAjIFRlY2hub2xvZ2llcyBhbmQgcHJvZHVjdHMgKDcgcm93cykNCuKUgiAgIOKUnOKUgOKUgCBvYnNlcnZhdGlvbnMuY3N2ICAgICAgICAjIEV4dHJhY3RlZCBvYnNlcnZhdGlvbnMgKDIwIHJvd3MpDQrilIIgICDilJTilIDilIAgY29kZXMuY3N2ICAgICAgICAgICAgICAgIyBSZWZlcmVuY2UgY29kZWJvb2sgKDE1IHJvd3MpDQrilJzilIDilIAgc2NoZW1hLw0K4pSCICAg4pSU4pSA4pSAIHNjaGVtYV9vcmcuanNvbiAgICAgICAgICMgU2NoZW1hLm9yZyBKU09OLUxEIGRlc2NyaXB0b3INCuKUnOKUgOKUgCBzY3JpcHRzLw0K4pSCICAg4pSU4pSA4pSAIGRlbW9fYW5hbHlzaXMucHkgICAgICAgICMgVmFsaWRhdGlvbiBhbmQgZGVtbyBhbmFseXNpcyBzY3JpcHQNCuKUlOKUgOKUgCBzb3VyY2UvDQogICAg4pSU4pSA4pSAIG9yaWdpbmFsX3RleHQubWQgICAgICAgICMgT3JpZ2luYWwgZG9jdW1lbnQgdGV4dCArIG1ldGFkYXRhDQpgYGANCg0KLS0tDQoNCiMjIERhdGEgRmlsZXMNCg0KIyMjIHN0dWRpZXMuY3N2DQoNClNpbmdsZSByb3cgZGVzY3JpYmluZyB0aGUgc3R1ZHkgd2l0aCAxNiBjb2x1bW5zIGluY2x1ZGluZyByYXRpbmdzIGFuZCByYXRpb25hbGVzLg0KDQojIyMgZW50aXRpZXMuY3N2DQoNCkZvdXIgb3JnYW5pemF0aW9ucyBleHRyYWN0ZWQgZnJvbSB0aGUgc3R1ZHk6DQoNCnwgSUQgfCBOYW1lIHwgU3RhdHVzIHwNCnwtLS0tfC0tLS0tLXwtLS0tLS0tLXwNCnwgRU5ULTAwMSB8IEhld2xldHQtUGFja2FyZCAoSFApIHwgU3BsaXQgKEhQIEluYy4gLyBIUEUsIDIwMTUpIHwNCnwgRU5ULTAwMiB8IEFiZXJkZWVuIEdyb3VwIHwgQWNxdWlyZWQgKEhhcnRlLUhhbmtzIDIwMDgpIHwNCnwgRU5ULTAwMyB8IE1pY3Jvc29mdCB8IEFjdGl2ZSB8DQp8IEVOVC0wMDQgfCBBQ0QgU3lzdGVtcyAoQUNEU2VlKSB8IEFjdGl2ZSB8DQoNCiMjIyB0ZWNobm9sb2dpZXMuY3N2DQoNClNldmVuIHRlY2hub2xvZ2llcyBleHRyYWN0ZWQgZnJvbSB0aGUgc3R1ZHk6DQoNCnwgSUQgfCBOYW1lIHwgQ3VycmVudCBMaWZlY3ljbGUgfA0KfC0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLXwNCnwgVEVDSC0wMDEgfCBIUCBDMzE1IERpZ2l0YWwgQ2FtZXJhIHwgRGlzY29udGludWVkL09ic29sZXRlIHwNCnwgVEVDSC0wMDIgfCBXaW5kb3dzIFhQIHwgT2Jzb2xldGUgKEVPTCBBcHJpbCAyMDE0KSB8DQp8IFRFQ0gtMDAzIHwgV2luZG93cyBNRSB8IE9ic29sZXRlIHwNCnwgVEVDSC0wMDQgfCBVU0IgKFVuaXZlcnNhbCBTZXJpYWwgQnVzKSB8IEFjdGl2ZSAoZXZvbHZlZCB0byBVU0I0KSB8DQp8IFRFQ0gtMDA1IHwgQUNEU2VlIHwgQWN0aXZlIHwNCnwgVEVDSC0wMDYgfCBEaWdpdGFsIGNhbWVyYXMgKGNvbnN1bWVyKSB8IExhcmdlbHkgcmVwbGFjZWQgYnkgc21hcnRwaG9uZXMgfA0KfCBURUNILTAwNyB8IENvbXBhY3RGbGFzaC9kaWdpdGFsIG1lZGlhIHwgTmljaGUvTGVnYWN5IHwNCg0KIyMjIG9ic2VydmF0aW9ucy5jc3YNCg0KVHdlbnR5IG9ic2VydmF0aW9ucyBhY3Jvc3MgdGhlc2UgY2Fub25pY2FsIHR5cGVzOg0KDQp8IFR5cGUgfCBDb3VudCB8DQp8LS0tLS0tfC0tLS0tLS18DQp8IGV4cGVydC1vcGluaW9uIHwgNiB8DQp8IHRlY2hub2xvZ3ktYXNzZXNzbWVudCB8IDYgfA0KfCBhY3R1YWwtb3V0Y29tZSB8IDMgfA0KfCB2aWFiaWxpdHktcHJlZGljdGlvbiB8IDIgfA0KfCBtYXJrZXQtZGF0YSB8IDEgfA0KfCBiZW5jaG1hcmstcmVzdWx0IHwgMSB8DQp8IHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uIHwgMSB8DQoNCiMjIyBjb2Rlcy5jc3YNCg0KUmVmZXJlbmNlIGNvZGVib29rIHdpdGggMTUgZW50cmllcyBkZWZpbmluZyBvYnNlcnZhdGlvbiB0eXBlcywgbWV0aG9kb2xvZ3kgY29kZXMsIGNvbmZpZGVuY2UgbGV2ZWxzLCBzdHVkeSB0eXBlcywgYW5kIHN1YmplY3QgZG9tYWlucy4NCg0KLS0tDQoNCiMjIEtleSBGaW5kaW5ncw0KDQoxLiBIUCdzIHBob3RvIHRyYW5zZmVyIHNvZnR3YXJlIHNoaXBwZWQgd2l0aCB0aGUgQzMxNSB3YXMgaW5jb21wYXRpYmxlIHdpdGggV2luZG93cyBYUCB3aGVuIGluc3RhbGxlZCB2aWEgTWljcm9zb2Z0J3MgcmVjb21tZW5kZWQgaW4tcGxhY2UgdXBncmFkZSBtZXRob2Qg4oCUIGEgZmFjdCB1bmRvY3VtZW50ZWQgYnkgSFAgYW5kIHVua25vd24gdG8gSFAgc3VwcG9ydCBzdGFmZi4NCg0KMi4gQSBzaW5nbGUgNDUtbWludXRlIHRlY2ggc3VwcG9ydCBjYWxsIGNvc3QgSFAgbW9yZSB0aGFuIHRoZSByZXRhaWwgcHJpY2Ugb2YgdGhlIGNhbWVyYSwgYmFzZWQgb24gQWJlcmRlZW4ncyBvd24gaW5kdXN0cnkgaGVscC1kZXNrIHJlc2VhcmNoIOKAlCB2aW9sYXRpbmcgd2hhdCB0aGUgYW5hbHlzdCB0ZXJtZWQgInRoZSBlY29ub21pYyBsYXcgb2YgY29uc3VtZXIgZWxlY3Ryb25pY3MuIg0KDQozLiBIUCdzIHdlYnNpdGUgY2xhaW0gb2YgIm5hdGl2ZSBYUCBzdXBwb3J0IiB3YXMgdGVjaG5pY2FsbHkgYWNjdXJhdGUgb25seSBmb3IgY2xlYW4gaW5zdGFsbHMgb3IgZmFjdG9yeS1pbnN0YWxsZWQgWFAsIG5vdCBmb3IgdGhlIGluLXBsYWNlIHVwZ3JhZGUgbWV0aG9kIE1pY3Jvc29mdCByZWNvbW1lbmRlZCB0byBleGlzdGluZyB1c2Vycy4NCg0KNC4gVGhlIGFuYWx5c3QgcHJlZGljdGVkIEhQIG5lZWRlZCBzaWduaWZpY2FudCBpbXByb3ZlbWVudCB0byBhY2hpZXZlIGNvbnN1bWVyIElUIGxlYWRlcnNoaXA7IEhQIHN1YnNlcXVlbnRseSBkaWQgYmVjb21lIGEgbWFqb3IgY29uc3VtZXIgSVQgcGxheWVyIGJlZm9yZSBzcGxpdHRpbmcgaW50byBIUCBJbmMuIGFuZCBIUEUgaW4gMjAxNS4NCg0KNS4gV2luZG93cyBYUCBvdmVyY2FtZSBpdHMgZWFybHkgY29tcGF0aWJpbGl0eSBpc3N1ZXMgdG8gYmVjb21lIHRoZSBtb3N0IHN1Y2Nlc3NmdWwgV2luZG93cyB2ZXJzaW9uLCByZWFjaGluZyBFT0wgaW4gQXByaWwgMjAxNCBhZnRlciAxMisgeWVhcnMuDQoNCi0tLQ0KDQojIyBVc2FnZQ0KDQpgYGBiYXNoDQojIFZhbGlkYXRlIGFuZCBhbmFseXplDQpweXRob24gc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5DQoNCiMgTG9hZCBpbiBQeXRob24NCmltcG9ydCBjc3YNCndpdGggb3BlbignZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykgYXMgZjoNCiAgICBvYnNlcnZhdGlvbnMgPSBsaXN0KGNzdi5EaWN0UmVhZGVyKGYpKQ0KYGBgDQoNCi0tLQ0KDQojIyBDaXRhdGlvbg0KDQo+IEthc3RuZXIsIFBldGVyLiAiQ2F2ZWF0IEVtcHRvcjogSFAncyBDb25zdW1lciBJVCBMZWFkZXJzaGlwIE5lZWRzIE5ldyBGb2N1cyBvbiBDb25zdW1lcnMuIiBBYmVyZGVlbiBHcm91cCBMYWIgSm91cm5hbCwgRGVjZW1iZXIgNSwgMjAwMS4gQXJjaGl2ZWQgdW5kZXIgQ0MtQlktNC4wLg0K
+# 2001-hp-camera-lab-journal-prod-d90f3f
+
+**Caveat Emptor: HP's Consumer IT Leadership Needs New Focus on Consumers**
+
+- **Author:** Peter Kastner, Chief Research Officer, Aberdeen Group
+- **Date:** December 5, 2001
+- **Type:** Lab Journal
+- **License:** CC-BY-4.0
+- **Archival Pipeline:** Archival Ingest Skill v13
+- **Ingest Date:** 2026-03-15
+
+---
+
+## Overview
+
+This data package contains structured extracts from a 2001 Aberdeen Group Lab Journal in which analyst Peter Kastner documents his first-hand experience with HP's C315 digital camera after upgrading from Windows ME to Windows XP. The study is notable for:
+
+- Documenting a systematic software compatibility failure between HP's bundled photo software and Windows XP
+- Demonstrating the economics of consumer electronics support (a single support call exceeded the retail price of the camera)
+- Arguing that HP's consumer IT leadership strategy required significant improvement in documentation and support
+- Providing a contemporaneous viewpoint on the Windows XP transition (October 2001) from a consumer perspective
+
+**Assessment Ratings:**
+- **Importance:** Medium — Representative of systemic OS compatibility challenges during the Windows XP transition
+- **Relevance:** Low — Specific product and OS are obsolete; UX documentation principles remain valid
+- **Prescience:** Medium — Correctly identified HP's consumer IT gap; did not anticipate digital camera displacement by smartphones
+
+---
+
+## Package Contents
+
+```
+2001-hp-camera-lab-journal-prod-d90f3f/
+├── README.md                   # This file
+├── datapackage.json            # Frictionless Data Package descriptor
+├── data/
+│   ├── studies.csv             # Study metadata and ratings (1 row)
+│   ├── entities.csv            # Organizations mentioned (4 rows)
+│   ├── technologies.csv        # Technologies and products (7 rows)
+│   ├── observations.csv        # Extracted observations (20 rows)
+│   └── codes.csv               # Reference codebook (15 rows)
+├── schema/
+│   └── schema_org.json         # Schema.org JSON-LD descriptor
+├── scripts/
+│   └── demo_analysis.py        # Validation and demo analysis script
+└── source/
+    └── original_text.md        # Original document text + metadata
+```
+
+---
+
+## Data Files
+
+### studies.csv
+
+Single row describing the study with 16 columns including ratings and rationales.
+
+### entities.csv
+
+Four organizations extracted from the study:
+
+| ID | Name | Status |
+|----|------|--------|
+| ENT-001 | Hewlett-Packard (HP) | Split (HP Inc. / HPE, 2015) |
+| ENT-002 | Aberdeen Group | Acquired (Harte-Hanks 2008) |
+| ENT-003 | Microsoft | Active |
+| ENT-004 | ACD Systems (ACDSee) | Active |
+
+### technologies.csv
+
+Seven technologies extracted from the study:
+
+| ID | Name | Current Lifecycle |
+|----|------|------------------|
+| TECH-001 | HP C315 Digital Camera | Discontinued/Obsolete |
+| TECH-002 | Windows XP | Obsolete (EOL April 2014) |
+| TECH-003 | Windows ME | Obsolete |
+| TECH-004 | USB (Universal Serial Bus) | Active (evolved to USB4) |
+| TECH-005 | ACDSee | Active |
+| TECH-006 | Digital cameras (consumer) | Largely replaced by smartphones |
+| TECH-007 | CompactFlash/digital media | Niche/Legacy |
+
+### observations.csv
+
+Twenty observations across these canonical types:
+
+| Type | Count |
+|------|-------|
+| expert-opinion | 6 |
+| technology-assessment | 6 |
+| actual-outcome | 3 |
+| viability-prediction | 2 |
+| market-data | 1 |
+| benchmark-result | 1 |
+| strategy-classification | 1 |
+
+### codes.csv
+
+Reference codebook with 15 entries defining observation types, methodology codes, confidence levels, study types, and subject domains.
+
+---
+
+## Key Findings
+
+1. HP's photo transfer software shipped with the C315 was incompatible with Windows XP when installed via Microsoft's recommended in-place upgrade method — a fact undocumented by HP and unknown to HP support staff.
+
+2. A single 45-minute tech support call cost HP more than the retail price of the camera, based on Aberdeen's own industry help-desk research — violating what the analyst termed "the economic law of consumer electronics."
+
+3. HP's website claim of "native XP support" was technically accurate only for clean installs or factory-installed XP, not for the in-place upgrade method Microsoft recommended to existing users.
+
+4. The analyst predicted HP needed significant improvement to achieve consumer IT leadership; HP subsequently did become a major consumer IT player before splitting into HP Inc. and HPE in 2015.
+
+5. Windows XP overcame its early compatibility issues to become the most successful Windows version, reaching EOL in April 2014 after 12+ years.
+
+---
+
+## Usage
+
+```bash
+# Validate and analyze
+python scripts/demo_analysis.py
+
+# Load in Python
+import csv
+with open('data/observations.csv') as f:
+    observations = list(csv.DictReader(f))
+```
+
+---
+
+## Citation
+
+> Kastner, Peter. "Caveat Emptor: HP's Consumer IT Leadership Needs New Focus on Consumers." Aberdeen Group Lab Journal, December 5, 2001. Archived under CC-BY-4.0.

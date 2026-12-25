@@ -1,4 +1,4 @@
 "tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
 "802-11a","IEEE 802.11a","protocol","IEEE","1999-2003","emerging","obsolete","2002-802-11a-b-wireless-comes-of-age-6a071d","5 GHz band; superseded by 802.11n/ac/ax"
-"802-11b","IEEE 802.11b","protocol","IEEE","1999-2003","mature","obsolete","2002-802-11a-b-wireless-comes-of-age-6a071d","2.4 GHz band; dominant standard at time of publication"
+"wifi-802-11b","IEEE 802.11b","protocol","IEEE","1999-2003","mature","obsolete","2002-802-11a-b-wireless-comes-of-age-6a071d","2.4 GHz band; dominant standard at time of publication"
 "atheros-ar5001x","Atheros AR5001X chipset","platform","Atheros Communications","2002-2004","emerging","obsolete","2002-802-11a-b-wireless-comes-of-age-6a071d","First commercial dual-band 802.11a/b chipset in CMOS"

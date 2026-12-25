@@ -1,1 +1,64 @@
-IiIiCkRlbW8gQW5hbHlzaXMgU2NyaXB0CkFiZXJkZWVuIEdyb3VwOiBPYmplY3QgRGF0YWJhc2VzIFN1Y2ggQXMgTzIgT0RNRyAoMTk5NykKU3R1ZHkgSUQ6IDE5OTctb2JqZWN0LWRhdGFiYXNlcy1zdWNoLWFzLW8yLW9kbWctLXQtYzk4YzcyCiIiIgoKaW1wb3J0IGNzdgppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgQ291bnRlcgoKQkFTRV9ESVIgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQoKZGVmIGxvYWRfY3N2KGZpbGVuYW1lKToKICAgIHBhdGggPSBvcy5wYXRoLmpvaW4oQkFTRV9ESVIsICJkYXRhIiwgZmlsZW5hbWUpCiAgICB3aXRoIG9wZW4ocGF0aCwgbmV3bGluZT0iIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICByZXR1cm4gbGlzdChjc3YuRGljdFJlYWRlcihmKSkKCmRlZiBtYWluKCk6CiAgICBwcmludCgiPSIgKiA3MCkKICAgIHByaW50KCJBYmVyZGVlbiBHcm91cCAoMTk5Nyk6IE9iamVjdCBEYXRhYmFzZXMgU3VjaCBBcyBPMiBPRE1HIikKICAgIHByaW50KCJTdHVkeSBJRDogMTk5Ny1vYmplY3QtZGF0YWJhc2VzLXN1Y2gtYXMtbzItb2RtZy0tdC1jOThjNzIiKQogICAgcHJpbnQoIj0iICogNzApCgogICAgc3R1ZGllcyA9IGxvYWRfY3N2KCJzdHVkaWVzLmNzdiIpCiAgICBzdHVkeSA9IHN0dWRpZXNbMF0KICAgIHByaW50KGYiXG5UaXRsZTogICAgICB7c3R1ZHlbJ3RpdGxlJ119IikKICAgIHByaW50KGYiQXV0aG9yOiAgICAge3N0dWR5WydhdXRob3InXX0iKQogICAgcHJpbnQoZiJEYXRlOiAgICAgICB7c3R1ZHlbJ2RhdGUnXX0iKQogICAgcHJpbnQoZiJUeXBlOiAgICAgICB7c3R1ZHlbJ3R5cGUnXX0iKQogICAgcHJpbnQoZiJJbXBvcnRhbmNlOiB7c3R1ZHlbJ2ltcG9ydGFuY2UnXX0vNSIpCiAgICBwcmludChmIlJlbGV2YW5jZTogIHtzdHVkeVsncmVsZXZhbmNlJ119LzUiKQogICAgcHJpbnQoZiJQcmVzY2llbmNlOiB7c3R1ZHlbJ3ByZXNjaWVuY2UnXX0vNSIpCgogICAgZW50aXRpZXMgPSBsb2FkX2NzdigiZW50aXRpZXMuY3N2IikKICAgIHByaW50KGYiXG4tLS0gRW50aXRpZXMgKHtsZW4oZW50aXRpZXMpfSkgLS0tIikKICAgIGZvciBlIGluIGVudGl0aWVzOgogICAgICAgIHByaW50KGYiICB7ZVsnZW50aXR5X25hbWUnXTo0MHN9IFN0YXR1czoge2VbJ3N0YXR1cyddfSIpCgogICAgdGVjaHMgPSBsb2FkX2NzdigidGVjaG5vbG9naWVzLmNzdiIpCiAgICBwcmludChmIlxuLS0tIFRlY2hub2xvZ2llcyAoe2xlbih0ZWNocyl9KSAtLS0iKQogICAgZm9yIHQgaW4gdGVjaHM6CiAgICAgICAgcHJpbnQoZiIgIHt0Wyd0ZWNoX25hbWUnXTo0NXN9IHwge3RbJ2xpZmVjeWNsZV9hdF9zdHVkeSddfSDihpIge3RbJ2xpZmVjeWNsZV9jdXJyZW50J119IikKCiAgICBvYnMgPSBsb2FkX2Nzdigib2JzZXJ2YXRpb25zLmNzdiIpCiAgICBwcmludChmIlxuLS0tIE9ic2VydmF0aW9ucyAoe2xlbihvYnMpfSkgLS0tIikKICAgIHR5cGVfY291bnRzID0gQ291bnRlcihvWyJvYnNlcnZhdGlvbl90eXBlIl0gZm9yIG8gaW4gb2JzKQogICAgZm9yIG9ic190eXBlLCBjb3VudCBpbiBzb3J0ZWQodHlwZV9jb3VudHMuaXRlbXMoKSwga2V5PWxhbWJkYSB4OiAteFsxXSk6CiAgICAgICAgcHJpbnQoZiIgIHtvYnNfdHlwZTozNXN9OiB7Y291bnR9IikKCiAgICBwcmVkaWN0aW9ucyA9IFtvIGZvciBvIGluIG9icyBpZiBvWyJvYnNlcnZhdGlvbl90eXBlIl0gPT0gInZpYWJpbGl0eS1wcmVkaWN0aW9uIl0KICAgIG91dGNvbWVzID0gW28gZm9yIG8gaW4gb2JzIGlmIG9bIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAiYWN0dWFsLW91dGNvbWUiXQogICAgcHJpbnQoZiJcbiAgUHJlZGljdGlvbnM6IHtsZW4ocHJlZGljdGlvbnMpfSB8IE91dGNvbWVzOiB7bGVuKG91dGNvbWVzKX0iKQoKICAgIHByaW50KCJcbi0tLSBLZXkgTWFya2V0IERhdGEgLS0tIikKICAgIGZvciBvIGluIG9iczoKICAgICAgICBpZiBvWyJvYnNlcnZhdGlvbl90eXBlIl0gPT0gIm1hcmtldC1kYXRhIjoKICAgICAgICAgICAgcHJpbnQoZiIgIFt7b1sneWVhcl9vYnNlcnZlZCddfV0ge29bJ21ldHJpY19uYW1lJ119OiB7b1snbWV0cmljX3ZhbHVlJ11bOjgwXX0iKQoKICAgIHByaW50KCJcbiIgKyAiPSIgKiA3MCkKICAgIHByaW50KCJBbmFseXNpcyBjb21wbGV0ZS4iKQoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+"""
+Demo Analysis Script
+Aberdeen Group: Object Databases Such As O2 ODMG (1997)
+Study ID: 1997-object-databases-such-as-o2-odmg--t-c98c72
+"""
+
+import csv
+import json
+import os
+from collections import Counter
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def load_csv(filename):
+    path = os.path.join(BASE_DIR, "data", filename)
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+def main():
+    print("=" * 70)
+    print("Aberdeen Group (1997): Object Databases Such As O2 ODMG")
+    print("Study ID: 1997-object-databases-such-as-o2-odmg--t-c98c72")
+    print("=" * 70)
+
+    studies = load_csv("studies.csv")
+    study = studies[0]
+    print(f"\nTitle:      {study['title']}")
+    print(f"Author:     {study['author']}")
+    print(f"Date:       {study['date']}")
+    print(f"Type:       {study['type']}")
+    print(f"Importance: {study['importance']}/5")
+    print(f"Relevance:  {study['relevance']}/5")
+    print(f"Prescience: {study['prescience']}/5")
+
+    entities = load_csv("entities.csv")
+    print(f"\n--- Entities ({len(entities)}) ---")
+    for e in entities:
+        print(f"  {e['entity_name']:40s} Status: {e['status']}")
+
+    techs = load_csv("technologies.csv")
+    print(f"\n--- Technologies ({len(techs)}) ---")
+    for t in techs:
+        print(f"  {t['tech_name']:45s} | {t['lifecycle_at_study']} → {t['lifecycle_current']}")
+
+    obs = load_csv("observations.csv")
+    print(f"\n--- Observations ({len(obs)}) ---")
+    type_counts = Counter(o["observation_type"] for o in obs)
+    for obs_type, count in sorted(type_counts.items(), key=lambda x: -x[1]):
+        print(f"  {obs_type:35s}: {count}")
+
+    predictions = [o for o in obs if o["observation_type"] == "viability-prediction"]
+    outcomes = [o for o in obs if o["observation_type"] == "actual-outcome"]
+    print(f"\n  Predictions: {len(predictions)} | Outcomes: {len(outcomes)}")
+
+    print("\n--- Key Market Data ---")
+    for o in obs:
+        if o["observation_type"] == "market-data":
+            print(f"  [{o['year_observed']}] {o['metric_name']}: {o['metric_value'][:80]}")
+
+    print("\n" + "=" * 70)
+    print("Analysis complete.")
+
+if __name__ == "__main__":
+    main()

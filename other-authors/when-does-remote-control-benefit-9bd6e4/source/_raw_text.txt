@@ -1,0 +1,150 @@
+The Wayback Machine - https://web.archive.org/web/19970604114242/http://www.aberdeen.com:80/secure/impacts/1997/laplink2/body.htm
+
+
+
+
+                                                                                                        June 1, 1997
+                                                   ................................................................
+                                                                                                     ..............
+
+
+                                                  When Does Remote Control Beneﬁt Remote Node
+                                                                Architecture?
+                                                   Remote node solutions dominate corporate remote access environments, but
+                                                                                     they have
+                                                   limitations. Savvy IS departments have discovered that hybrid architectures
+                                                                                    combining
+                                                     remote node with remote control solutions such as Traveling Software's
+                                                                                   Laplink offer
+                                                                       the full beneﬁts of both technologies.
+
+                                                  Remote Access Architecture Evolution
+
+                                                  Remote access was originally based on a remote control model in which the
+                                                  remote user's computing device acted like a dumb terminal, with
+                                                  computing tasks performed on the corporate LAN.
+
+                                                  Remote access has evolved to a more intuitive architecture, that of client-
+                                                  to-LAN remote node dial-up. Connections to the network are made
+                                                  through a remote access server or access concentrator. This architecture is
+                                                  frequently referred to as RAS.
+
+                                                  With remote node, users gain more functionality for their remote devices
+                                                  because they are treated like actual nodes on the corporate LAN. Files and
+                                                  applications are downloaded from the LAN to the remote user, and
+                                                  computing functions are performed entirely at the remote site, rather than
+                                                  at the corporate desktop.
+
+                                                  Remote Node Shortcomings
+
+                                                  Aberdeen end-user research reveals that this remote architecture
+                                                  migration has posed its own set of challenges. IT managers and users are
+                                                  ﬁnding that the move to remote node sacriﬁces important beneﬁts
+                                                  provided by remote control. These lost capabilities can be regained by
+                                                  running remote control solutions such as Traveling Software's Laplink
+                                                  over remote node architectures, bringing IT and users the best of both
+                                                  remote access worlds.
+
+                                                  Optimizing Wide-Area Bandwidth
+
+                                                  Remote node performance is limited by the relatively small amount of
+                                                  bandwidth currently available over the wide-area (most remote
+                                                  connections run at 28.8 kbps). Remote node puts stress on the link and
+                                                  decreases the efﬁciency of the network as volumes of data continuously
+                                                  stream across the slow bandwidth link. Applications that generate a great
+                                                  deal of network trafﬁc can clog the remote "pipes", creating problems for
+                                                  users and IT managers alike.
+
+                                                  Large amounts of information that need to be transferred are much better
+                                                  suited to a remote control architecture, which creates a trafﬁc pattern that
+                                                  differs from that of remote node. When a user works with remote control
+                                                  software, there is an almost continuous but small trafﬁc ﬂow, rather than
+                                                  big, bursty downloads. Remote control requires a minimal exchange of
+                                                  data because only GUIs, mouse movements and keystrokes traverse the
+                                                  remote connection - resulting in a much more appropriate utilization of
+                                                  wide-area bandwidth. Consequently, there is signiﬁcantly less trafﬁc, even
+                                                  though it is fairly constant.
+
+                                                  Limitations at the Remote Site
+
+                                                  Computing devices at the corporate site are often the biggest and best, and
+                                                  IT has traditionally invested many person-hours and dollars to conﬁgure
+                                                  and tune corporate desktops. This is certainly not the case with the home
+                                                  or remote ofﬁce, where equipment is often older, less powerful, and has not
+                                                  received the sort of conﬁguration ﬁne-tuning given to its corporate
+                                                  brethren. Remote control brings users the ability to take full advantage of
+                                                  the horsepower of their corporate desktops from a remote location, since it
+                                                  is the corporate desktop that actually performs computing tasks.
+Support: A Critical Factor
+
+A major concern for IT is the cost of supporting remote users, which can
+run higher than the cost of implementing remote access. Remote control
+solutions such as LapLink offer an easy support mechanism for remote
+users. Support personnel can accurately conﬁgure, ﬁne-tune and update
+remote devices via remote control, as well as take control of the remote PC,
+notebook or laptop in order to diagnose and troubleshoot problems.
+
+Security Enhancements
+
+Security is a major concern in remote access deployment. Remote node is
+considered secure because users are subject to the same security as non-
+remote users in the LAN. However, should remote node data streams be
+captured, the damage can be far more harmful than the capture of the
+screen/mouse clicks that typify remote control data transfers.
+
+When used modem to modem, remote control can also pose a security risk.
+The combination of remote control over remote node provides encryption,
+access control and parameter-setting capabilities for heightened security.
+
+When Business Beneﬁts
+Aberdeen research indicates businesses can beneﬁt from the adoption of
+remote control over remote node when:
+
+    A 10% or higher concentration of mobile users need access to LAN
+    applications when out of the ofﬁce;
+    Access to large databases and legacy applications from remote
+    locations is required;
+    Software/systems are upgraded every 90 - 120 days;
+    IT needs to provide continuous support to remote users; or
+    Data interception by outsiders is a concern.
+
+Aberdeen Conclusions
+
+Remote control implementation is on the rise as business users become
+increasingly frustrated waiting for data to stream across 28.8 connections
+and IT wrestles with remote support issues. Remote control solutions such
+as LapLink reduce costs, save time and enhance the remote computing
+experience. IT decision-makers would be well-served to consider the
+beneﬁts of remote control over remote node when evaluating remote access
+solutions.
+
+                                                        - Virginia Brooks
+
+                                                Traveling Software Website:
+                                                          www.travsoft.com
+
+
+
+
+  AberdeenGroup,
+  Inc.
+  One Boston Place        Contact Information:
+  Boston,                 For further information on AberdeenGroup's
+  Massachusetts           products and services please contact us at
+  02108 USA               info@aberdeen.com
+  Tel: 617.723.7890
+  Fax: 617.723.7897
+
+
+
+
+    This Document is for Electronic Distribution
+                       Only
+      -- REPRODUCTION PROHIBITED --
+Copyright © 1997 Aberdeen Group, Inc., Boston, Massachusetts
+The trademarks and registered trademarks of the corporations mentioned in this
+publication are the property of their respective holders. Unless otherwise noted, the entire
+contents of this publication are copyrighted by Aberdeen Group, Inc. and may not be
+reproduced, stored in a retrieval system, or transmitted in any form or by any means
+without prior written consent of the publisher.
+

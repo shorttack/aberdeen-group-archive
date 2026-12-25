@@ -1,7 +1,7 @@
 "tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
 "windows-95","Windows 95","platform","Microsoft","1995-2001","new","obsolete","software-market-safegu~1-ea7453","Predicted rapid acceptance after rocky start; released August 1995"
 "windows-nt","Windows NT Advanced Server","platform","Microsoft","1993-2000","growth","legacy-superseded","software-market-safegu~1-ea7453","Identified as sweeping from workgroup to enterprise; ISVs moving to NT"
-"os2-warp","IBM OS/2 Warp","platform","IBM","1994-2006","declining","obsolete","software-market-safegu~1-ea7453","Kastner stated it ""missed the window"" and ""can never recover"""
+"ibm-os2","IBM OS/2 Warp","platform","IBM","1994-2006","declining","obsolete","software-market-safegu~1-ea7453","Kastner stated it ""missed the window"" and ""can never recover"""
 "unix","UNIX (various)","platform","Various","1969-present","mature","current","software-market-safegu~1-ea7453","UNIX variants prove capable of enterprise-scale apps; mature market by 1995"
 "mvs","MVS","platform","IBM","1974-present","mature","legacy","software-market-safegu~1-ea7453","Classified as old proprietary OS that ""does not matter"" for future market"
 "vms","VMS","platform","Digital Equipment Corporation","1977-present","mature","legacy","software-market-safegu~1-ea7453","Classified alongside MVS as old proprietary OS with diminishing relevance"

@@ -1,1 +1,73 @@
-IyBQZW9wbGVTb2Z0IFdvcmtzIFRoZSBJbnRlcm5ldDogSW5mb3JtYXRpb24gQWNjZXNzIEJ5IEFueWJvZHksIEFueXRpbWUsIEFueSBQbGFjZQoKKipBcmNoaXZhbCBEYXRhc2V0IOKAlCBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCwgMTk5NyoqCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDE5OTctcGVvcGxlc29mdC13b3Jrcy10aGUtaW50ZXJuZXQtNDUyNDQ1IHwKfCAqKlRpdGxlKiogfCBQZW9wbGVTb2Z0IFdvcmtzIFRoZSBJbnRlcm5ldDogSW5mb3JtYXRpb24gQWNjZXNzIEJ5IEFueWJvZHksIEFueXRpbWUsIEFueSBQbGFjZSB8CnwgKipBdXRob3IqKiB8IEFiZXJkZWVuIEdyb3VwIHwKfCAqKkRhdGUqKiB8IDE5OTctMDYtMDQgfAp8ICoqVHlwZSoqIHwgbWFya2V0LXN0dWR5IHwKfCAqKlN1YmplY3QgRG9tYWluKiogfCBlbnRlcnByaXNlLWJ1c2luZXNzLWFwcGxpY2F0aW9ucyB8CnwgKipNZXRob2RvbG9neSoqIHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8ICoqU291cmNlIEZpbGUqKiB8IDE5OTcgUGVvcGxlU29mdCBXb3JrcyBUaGUgSW50ZXJuZXQgc3RyYXQgcHIucGRmIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipXYXliYWNrIFVSTCoqIHwgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcwNjA0MTEyOTM5L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS9wcm9maWxlcy8xOTk3L3Bzb2Z0L2JvZHkuaHRtIHwKCi0tLQoKIyMgQWJzdHJhY3QKClRoaXMgMTk5NyBBYmVyZGVlbiBHcm91cCBzdHJhdGVneSBwcm9maWxlIGV2YWx1YXRlcyBQZW9wbGVTb2Z0J3MgSW50ZXJuZXQgc3RyYXRlZ3ksIGJyYW5kZWQgYXMgIkludGVycHJpc2UiIChJbnRlcm5ldCArIEVudGVycHJpc2UpLiBBYmVyZGVlbiBmaW5kcyBQZW9wbGVTb2Z0IGRpZmZlcmVudGlhdGVkIGJ5IGEgcGVvcGxlLWNlbnRyaWMsIHJvbGVzLWJhc2VkIGFwcHJvYWNoIHRvIEludGVybmV0IGVuYWJsZW1lbnQgZm9jdXNlZCBvbiBicmluZ2luZyBvY2Nhc2lvbmFsIHVzZXJzIOKAlCBlbXBsb3llZXMsIHN1cHBsaWVycywgY3VzdG9tZXJzIOKAlCBpbnRvIGVudGVycHJpc2UgYXBwbGljYXRpb25zIHZpYSBzaW1wbGUgSmF2YS1iYXNlZCBVbml2ZXJzYWwgQXBwbGljYXRpb25zIGFuZCBhbiBBcHBsaWNhdGlvbiBOYXZpZ2F0b3IgZnJhbWV3b3JrLiBUaGUgc3R1ZHkgY292ZXJzIDE1IHBpbG90IHNlbGYtc2VydmljZSBtb2R1bGVzLCBTdXBwbHkgQ2hhaW4gQ29sbGFib3JhdG9yLCBhbmQgcGFydG5lcnNoaXBzIHdpdGggSW50ZXJuZXQtZW5hYmxpbmcgdGVjaG5vbG9neSB2ZW5kb3JzLgoKLS0tCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBJbiAxOTk3IFBlb3BsZVNvZnQgd2FzIHRoZSBsZWFkaW5nIGluZGVwZW5kZW50IEhSL0VSUCB2ZW5kb3I7IHRoaXMgc3RyYXRlZ3kgYXNzZXNzbWVudCBkZWZpbmVkIHRoZSByb2xlcy1iYXNlZCwgcGVvcGxlLWNlbnRyaWMgbW9kZWwgZm9yIGVudGVycHJpc2UgSW50ZXJuZXQgYXBwbGljYXRpb25zIHRoYXQgYmVjYW1lIHRoZSBkb21pbmFudCBVWCBwYXJhZGlnbSBmb3IgSFIgc2VsZi1zZXJ2aWNlIHN5c3RlbXMgb3ZlciB0aGUgbmV4dCBkZWNhZGUuIHwKfCAqKlJlbGV2YW5jZSoqIHwgaGlnaCB8IFRoZSByb2xlcy1iYXNlZCwgc2VsZi1zZXJ2aWNlIHBvcnRhbCBtb2RlbCBQZW9wbGVTb2Z0IHBpb25lZXJlZCBoZXJlIGlzIG5vdyB0aGUgc3RhbmRhcmQgYXJjaGl0ZWN0dXJlIGZvciBtb2Rlcm4gSENNIHBsYXRmb3JtcyAoV29ya2RheSwgU0FQIFN1Y2Nlc3NGYWN0b3JzLCBPcmFjbGUgSENNIENsb3VkKTsgUGVvcGxlU29mdCdzIFVuaXZlcnNhbCBBcHBsaWNhdGlvbnMgY29uY2VwdCBkaXJlY3RseSBtYXBzIHRvIHRvZGF5J3MgZW1wbG95ZWUgc2VsZi1zZXJ2aWNlIG1vZHVsZXMuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBBYmVyZGVlbiBwcmVkaWN0ZWQgUGVvcGxlU29mdCB3b3VsZCBzdWNjZWVkIGluIG1ha2luZyBlbnRlcnByaXNlIGFwcGxpY2F0aW9ucyBhY2Nlc3NpYmxlIHRvIG9jY2FzaW9uYWwgdXNlcnMgdmlhIFdlYiBicm93c2VyOyBQZW9wbGVTb2Z0J3Mgc2VsZi1zZXJ2aWNlIG1vZGVsIGJlY2FtZSB3aWRlbHkgYWRvcHRlZCBiZWZvcmUgT3JhY2xlIGFjcXVpcmVkIHRoZSBjb21wYW55IGZvciAkMTAuM0IgaW4gMjAwNS4gfAoKLS0tCgojIyBEYXRhIFRhYmxlcwoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBTdHVkaWVzIHwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfAp8IEVudGl0aWVzIHwgZGF0YS9lbnRpdGllcy5jc3YgfCA4IHwKfCBUZWNobm9sb2dpZXMgfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCA5IHwKfCBPYnNlcnZhdGlvbnMgfCBkYXRhL29ic2VydmF0aW9ucy5jc3YgfCAyMCB8CnwgQ29kZXMgfCBkYXRhL2NvZGVzLmNzdiB8IDIwIHwKCi0tLQoKIyMgUXVpY2sgTG9hZCAoUHl0aG9uKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL3N0dWRpZXMuY3N2JykKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpCnByZWRpY3Rpb25zID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddID09ICd2aWFiaWxpdHktcHJlZGljdGlvbiddCm91dGNvbWVzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddID09ICdhY3R1YWwtb3V0Y29tZSddCnByaW50KGYiUHJlZGljdGlvbnM6IHtsZW4ocHJlZGljdGlvbnMpfSwgT3V0Y29tZXMgdmVyaWZpZWQ6IHtsZW4ob3V0Y29tZXMpfSIpCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cC4gKDE5OTcpLiAqUGVvcGxlU29mdCBXb3JrcyBUaGUgSW50ZXJuZXQ6IEluZm9ybWF0aW9uIEFjY2VzcyBCeSBBbnlib2R5LCBBbnl0aW1lLCBBbnkgUGxhY2UqLiBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaC4KPiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcwNjA0MTEyOTM5L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS9wcm9maWxlcy8xOTk3L3Bzb2Z0L2JvZHkuaHRtCj4gRGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQoKLS0tCgoqQXJjaGl2ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMyDigJQgMjAyNi0wMy0xNSoK
+# PeopleSoft Works The Internet: Information Access By Anybody, Anytime, Any Place
+
+**Archival Dataset — Aberdeen Group Research, 1997**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 1997-peoplesoft-works-the-internet-452445 |
+| **Title** | PeopleSoft Works The Internet: Information Access By Anybody, Anytime, Any Place |
+| **Author** | Aberdeen Group |
+| **Date** | 1997-06-04 |
+| **Type** | market-study |
+| **Subject Domain** | enterprise-business-applications |
+| **Methodology** | industry-analysis, competitive-profiling, expert-opinion |
+| **Source File** | 1997 PeopleSoft Works The Internet strat pr.pdf |
+| **License** | CC-BY-4.0 |
+| **Wayback URL** | https://web.archive.org/web/19970604112939/http://www.aberdeen.com:80/secure/profiles/1997/psoft/body.htm |
+
+---
+
+## Abstract
+
+This 1997 Aberdeen Group strategy profile evaluates PeopleSoft's Internet strategy, branded as "Interprise" (Internet + Enterprise). Aberdeen finds PeopleSoft differentiated by a people-centric, roles-based approach to Internet enablement focused on bringing occasional users — employees, suppliers, customers — into enterprise applications via simple Java-based Universal Applications and an Application Navigator framework. The study covers 15 pilot self-service modules, Supply Chain Collaborator, and partnerships with Internet-enabling technology vendors.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | In 1997 PeopleSoft was the leading independent HR/ERP vendor; this strategy assessment defined the roles-based, people-centric model for enterprise Internet applications that became the dominant UX paradigm for HR self-service systems over the next decade. |
+| **Relevance** | high | The roles-based, self-service portal model PeopleSoft pioneered here is now the standard architecture for modern HCM platforms (Workday, SAP SuccessFactors, Oracle HCM Cloud); PeopleSoft's Universal Applications concept directly maps to today's employee self-service modules. |
+| **Prescience** | high | Aberdeen predicted PeopleSoft would succeed in making enterprise applications accessible to occasional users via Web browser; PeopleSoft's self-service model became widely adopted before Oracle acquired the company for $10.3B in 2005. |
+
+---
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 8 |
+| Technologies | data/technologies.csv | 9 |
+| Observations | data/observations.csv | 20 |
+| Codes | data/codes.csv | 20 |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+predictions = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(predictions)}, Outcomes verified: {len(outcomes)}")
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. (1997). *PeopleSoft Works The Internet: Information Access By Anybody, Anytime, Any Place*. Aberdeen Group Research.
+> Archived: https://web.archive.org/web/19970604112939/http://www.aberdeen.com:80/secure/profiles/1997/psoft/body.htm
+> Dataset DOI: [pending Zenodo deposit]
+
+---
+
+*Archived by Archival Ingest Skill v13 — 2026-03-15*

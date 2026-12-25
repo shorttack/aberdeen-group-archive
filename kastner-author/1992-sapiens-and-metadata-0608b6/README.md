@@ -1,1 +1,95 @@
-IyBTYXBpZW5zIEludGVybmF0aW9uYWwgQ29ycG9yYXRpb24gVGVjaG5vbG9neSBSZXZpZXcgKDE5OTIpCgoqKkFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMg4oCUIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UqKgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKnN0dWR5X2lkKiogfCBgMTk5Mi1zYXBpZW5zLWFuZC1tZXRhZGF0YS0wNjA4YjZgIHwKfCAqKlRpdGxlKiogfCBTYXBpZW5zIEludGVybmF0aW9uYWwgQ29ycG9yYXRpb24gVGVjaG5vbG9neSBSZXZpZXcgfAp8ICoqQXV0aG9yKiogfCBQZXRlciBTLiBLYXN0bmVyIC8gQWJlcmRlZW4gR3JvdXAgfAp8ICoqRGF0ZSoqIHwgMTk5Mi0wMi0yNCB8CnwgKipUeXBlKiogfCB0ZWNobm9sb2d5LXJldmlldyB8CnwgKipEb21haW4qKiB8IGVudGVycHJpc2Utc29mdHdhcmUsIG1haW5mcmFtZS00R0wgfAp8ICoqTWV0aG9kb2xvZ3kqKiB8IGV4cGVydC1vcGluaW9uLCBkb2N1bWVudC1yZXZpZXcsIGZpZWxkLXJlc2VhcmNoIHwKfCAqKlNvdXJjZSBGaWxlKiogfCBgMTk5MiBTQVBJRU5TIGFuZCBtZXRhZGF0YS5wZGZgIHwKfCAqKkxpY2Vuc2UqKiB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CgotLS0KCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBWaWNlIFByZXNpZGVudCBQZXRlciBTLiBLYXN0bmVyIHJldmlld3MgdGhlIHRlY2hub2xvZ3kgb2YgU2FwaWVucyBJbnRlcm5hdGlvbmFsIENvcnBvcmF0aW9uJ3MgU2FwaWVucyBwcm9kdWN0IGZvbGxvd2luZyBhIEZlYnJ1YXJ5IDE5OTIgc2l0ZSB2aXNpdCwgY29uY2x1ZGluZyB0aGVyZSBhcmUgbm8gc2lnbmlmaWNhbnQgdGVjaG5pY2FsIGNvbmNlcm5zIGFuZCB0aGF0IHRoZSBvYmplY3Qtb3JpZW50ZWQsIG1vZHVsYXIgNEdMIGFyY2hpdGVjdHVyZSBoYXMgYSBkZWNhZGUtbG9uZyB1c2VmdWwgbGlmZSBwb3RlbnRpYWwuIFdyaXR0ZW4gZm9yIEFsZXguIEJyb3duICYgU29ucyBpbnZlc3RtZW50IGJhbmsgdG8gc3VwcG9ydCBkdWUgZGlsaWdlbmNlIG9uIFNhcGllbnMgSW50ZXJuYXRpb25hbCAoTkFTREFROiBTUE5TKSwgdGhlIGxldHRlciBlbmRvcnNlcyB0aGUgcm9idXN0bmVzcywgbW9kdWxhcml0eSwgb2JqZWN0IG9yaWVudGF0aW9uLCBwcm9kdWN0aXZpdHkgYmVuZWZpdHMsIGV4dGVuc2liaWxpdHksIGFuZCB1bmlxdWUgIlBvc2l0aXZlIFRoaW5raW5nIiBmZWF0dXJlIG9mIHRoZSBwcm9kdWN0IHdoaWxlIG5vdGluZyBwZXJmb3JtYW5jZSBvdmVyaGVhZCBhbmQgdHJhaW5pbmcgY2hhbGxlbmdlcy4gS2FzdG5lciBwcmVkaWN0cyBTYXBpZW5zIGNvdWxkIGJlY29tZSBhbiBlYXJseSBtYXJrZXQgc3VwcG9ydGVyIG9mIGRpc3RyaWJ1dGVkIGNvb3BlcmF0aXZlLXByb2Nlc3NpbmcsIGEgbWFya2V0IEFiZXJkZWVuIGJlbGlldmVkIHdvdWxkIGdyb3cgZXhwb25lbnRpYWxseSBpbiB0aGUgMTk5MHMuCgotLS0KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IEVhcmx5IGluZGVwZW5kZW50IHRlY2hub2xvZ3kgZHVlIGRpbGlnZW5jZSBieSBBYmVyZGVlbiBHcm91cCBmb3IgYW4gaW52ZXN0bWVudCBiYW5rIG9uIGEgdGhlbi1vYnNjdXJlIElzcmFlbGkgc29mdHdhcmUgY29tcGFueTsgU2FwaWVucyBJbnRlcm5hdGlvbmFsIHN1cnZpdmVkIGFuZCBncmV3IGludG8gYSAkMi41QiBpbnN1cmFuY2Ugc29mdHdhcmUgY29tcGFueSBhY3F1aXJlZCBieSBBZHZlbnQgSW50ZXJuYXRpb25hbCBpbiAyMDI1LCB2YWxpZGF0aW5nIHRoZSBsb25nLXRlcm0gdGVjaG5vbG9neSBhc3Nlc3NtZW50LiB8CnwgKipSZWxldmFuY2UqKiB8IGhpZ2ggfCBUaGUgZXZhbHVhdGlvbiBmcmFtZXdvcmsg4oCUIHJvYnVzdG5lc3MsIG1vZHVsYXJpdHksIG9iamVjdCBvcmllbnRhdGlvbiwgZXh0ZW5zaWJpbGl0eSwgcGVyZm9ybWFuY2UgdHJhZGVvZmZzIOKAlCByZW1haW5zIGEgdGVtcGxhdGUgZm9yIGFzc2Vzc2luZyBlbnRlcnByaXNlIHNvZnR3YXJlIHBsYXRmb3JtczsgU2FwaWVucyBpdHNlbGYgaXMgc3RpbGwgYWN0aXZlIGFzIGEgbGVhZGluZyBpbnN1cmFuY2UgU2FhUyBwcm92aWRlciBpbiAyMDI1LiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgS2FzdG5lcidzIDEwLXllYXIgdGVjaG5vbG9neSBsaWZlIHByZWRpY3Rpb24gcHJvdmVkIGNvcnJlY3QgYW5kIHRoZW4gc29tZTogU2FwaWVucyBzdXJ2aXZlZCBtYWluZnJhbWUgZXJhLCBwb3J0ZWQgdG8gVW5peCwgZW1icmFjZWQgY2xpZW50LXNlcnZlciwgZXZvbHZlZCB0byBTYWFTOyByZWFjaGVkICQ1NDJNIHJldmVudWUgaW4gMjAyNCBiZWZvcmUgZ29pbmcgcHJpdmF0ZSBpbiAkMi41QiBBZHZlbnQgYWNxdWlzaXRpb24gaW4gRGVjIDIwMjUuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgU3R1ZGllcyB8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IDEgfAp8IEVudGl0aWVzIHwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IDcgfAp8IFRlY2hub2xvZ2llcyB8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgMTIgfAp8IE9ic2VydmF0aW9ucyB8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgMjUgfAp8IENvZGVzIHwgYGRhdGEvY29kZXMuY3N2YCB8IDE4IHwKCi0tLQoKIyMgT2JzZXJ2YXRpb24gQnJlYWtkb3duCgp8IFR5cGUgfCBDb3VudCB8CnwtLS0tLS18LS0tLS0tLXwKfCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgfCAxMCB8CnwgYWN0dWFsLW91dGNvbWUgfCA0IHwKfCB2aWFiaWxpdHktcHJlZGljdGlvbiB8IDIgfAp8IG1hcmtldC1kYXRhIHwgMiB8CnwgZXhwZXJ0LW9waW5pb24gfCAyIHwKfCBiZW5jaG1hcmstcmVzdWx0IHwgMiB8CnwgZnJhbWV3b3JrLWZhY3RvciB8IDMgfAoKLS0tCgojIyBMb2FkIEV4YW1wbGUgKFB5dGhvbi9wYW5kYXMpCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKYmFzZSA9ICJvdXRwdXQva2FzdG5lci1hdXRob3IvMTk5Mi1zYXBpZW5zLWFuZC1tZXRhZGF0YS0wNjA4YjYiCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KGYie2Jhc2V9L2RhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCnByaW50KG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAiYWN0dWFsLW91dGNvbWUiXVtbIm1ldHJpY19uYW1lIiwgIm1ldHJpY192YWx1ZSJdXSkKYGBgCgotLS0KCiMjIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIENpdGF0aW9uCgo+IEthc3RuZXIsIFBldGVyIFMuIC8gQWJlcmRlZW4gR3JvdXAuICgxOTkyLTAyLTI0KS4gKlNhcGllbnMgSW50ZXJuYXRpb25hbCBDb3Jwb3JhdGlvbiBUZWNobm9sb2d5IFJldmlldyouIEFiZXJkZWVuIEdyb3VwLiBBcmNoaXZlZCBhcyBkYXRhc2V0IGAxOTkyLXNhcGllbnMtYW5kLW1ldGFkYXRhLTA2MDhiNmAuIERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdLiBMaWNlbnNlOiBDQy1CWS00LjAuCgotLS0KCiMjIE1ldGhvZG9sb2d5IFN1bW1hcnkKClBldGVyIFMuIEthc3RuZXIgY29uZHVjdGVkIGEgc2l0ZSB2aXNpdCB0byBTYXBpZW5zIEludGVybmF0aW9uYWwncyBDYXJ5LCBOQyBvZmZpY2Ugb24gRmVicnVhcnkgMjEsIDE5OTIsIGF0IHRoZSByZXF1ZXN0IG9mIGludmVzdG1lbnQgYmFuayBBbGV4LiBCcm93biAmIFNvbnMgKGFkZHJlc3NlZTogTXIuIEFsZnJlZCBCZXJrbGV5KS4gVGhlIG1ldGhvZG9sb2d5IHdhcyBwcmltYXJ5IGZpZWxkIHJlc2VhcmNoOiBzdHJ1Y3R1cmVkIHRlY2huaWNhbCBpbnRlcnZpZXdzIHdpdGggY29tcGFueSBtYW5hZ2VtZW50LCBwcm9kdWN0IGRlbW9uc3RyYXRpb24gb2JzZXJ2YXRpb24sIGFuZCBleHBlcnQgZXZhbHVhdGlvbiBvZiBhcmNoaXRlY3R1cmFsIGNsYWltcyBhZ2FpbnN0IEFiZXJkZWVuJ3MgYnJvYWRlciBtYXJrZXQga25vd2xlZGdlLiBLYXN0bmVyIGFzc2Vzc2VkIHNpeCB0ZWNobmljYWwgZGltZW5zaW9ucyAocm9idXN0bmVzcywgbW9kdWxhcml0eSwgb2JqZWN0IG9yaWVudGF0aW9uLCBwcm9kdWN0aXZpdHksIGV4dGVuc2liaWxpdHksIFBvc2l0aXZlIFRoaW5raW5nKSBwbHVzIHBlcmZvcm1hbmNlIGJlbmNobWFya3MsIGNvb3BlcmF0aXZlIHByb2Nlc3NpbmcgcmVhZGluZXNzLCBkb3duc2l6aW5nIHN0cmF0ZWd5LCBhbmQgaW50ZXJuYWwgZGF0YWJhc2UgYXJjaGl0ZWN0dXJlLgoKKlByb2Nlc3NlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzIOKAlCAyMDI2LTAzLTE1Kgo=
+# Sapiens International Corporation Technology Review (1992)
+
+**Archival Ingest Skill v13 — Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **study_id** | `1992-sapiens-and-metadata-0608b6` |
+| **Title** | Sapiens International Corporation Technology Review |
+| **Author** | Peter S. Kastner / Aberdeen Group |
+| **Date** | 1992-02-24 |
+| **Type** | technology-review |
+| **Domain** | enterprise-software, mainframe-4GL |
+| **Methodology** | expert-opinion, document-review, field-research |
+| **Source File** | `1992 SAPIENS and metadata.pdf` |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+---
+
+## Abstract
+
+Aberdeen Group Vice President Peter S. Kastner reviews the technology of Sapiens International Corporation's Sapiens product following a February 1992 site visit, concluding there are no significant technical concerns and that the object-oriented, modular 4GL architecture has a decade-long useful life potential. Written for Alex. Brown & Sons investment bank to support due diligence on Sapiens International (NASDAQ: SPNS), the letter endorses the robustness, modularity, object orientation, productivity benefits, extensibility, and unique "Positive Thinking" feature of the product while noting performance overhead and training challenges. Kastner predicts Sapiens could become an early market supporter of distributed cooperative-processing, a market Aberdeen believed would grow exponentially in the 1990s.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Early independent technology due diligence by Aberdeen Group for an investment bank on a then-obscure Israeli software company; Sapiens International survived and grew into a $2.5B insurance software company acquired by Advent International in 2025, validating the long-term technology assessment. |
+| **Relevance** | high | The evaluation framework — robustness, modularity, object orientation, extensibility, performance tradeoffs — remains a template for assessing enterprise software platforms; Sapiens itself is still active as a leading insurance SaaS provider in 2025. |
+| **Prescience** | high | Kastner's 10-year technology life prediction proved correct and then some: Sapiens survived mainframe era, ported to Unix, embraced client-server, evolved to SaaS; reached $542M revenue in 2024 before going private in $2.5B Advent acquisition in Dec 2025. |
+
+---
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | `data/studies.csv` | 1 |
+| Entities | `data/entities.csv` | 7 |
+| Technologies | `data/technologies.csv` | 12 |
+| Observations | `data/observations.csv` | 25 |
+| Codes | `data/codes.csv` | 18 |
+
+---
+
+## Observation Breakdown
+
+| Type | Count |
+|------|-------|
+| technology-assessment | 10 |
+| actual-outcome | 4 |
+| viability-prediction | 2 |
+| market-data | 2 |
+| expert-opinion | 2 |
+| benchmark-result | 2 |
+| framework-factor | 3 |
+
+---
+
+## Load Example (Python/pandas)
+
+```python
+import pandas as pd
+
+base = "output/kastner-author/1992-sapiens-and-metadata-0608b6"
+observations = pd.read_csv(f"{base}/data/observations.csv")
+print(observations[observations["observation_type"] == "actual-outcome"][["metric_name", "metric_value"]])
+```
+
+---
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Kastner, Peter S. / Aberdeen Group. (1992-02-24). *Sapiens International Corporation Technology Review*. Aberdeen Group. Archived as dataset `1992-sapiens-and-metadata-0608b6`. DOI: [pending Zenodo deposit]. License: CC-BY-4.0.
+
+---
+
+## Methodology Summary
+
+Peter S. Kastner conducted a site visit to Sapiens International's Cary, NC office on February 21, 1992, at the request of investment bank Alex. Brown & Sons (addressee: Mr. Alfred Berkley). The methodology was primary field research: structured technical interviews with company management, product demonstration observation, and expert evaluation of architectural claims against Aberdeen's broader market knowledge. Kastner assessed six technical dimensions (robustness, modularity, object orientation, productivity, extensibility, Positive Thinking) plus performance benchmarks, cooperative processing readiness, downsizing strategy, and internal database architecture.
+
+*Processed by Archival Ingest Skill v13 — 2026-03-15*

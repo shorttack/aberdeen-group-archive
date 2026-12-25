@@ -5,51 +5,35 @@
       "severity": "INFO"
     },
     "B2:_prediction_outcome_links.csv:prediction_obs_id+outcome_obs_id": {
-      "count": 99,
+      "count": 69,
       "severity": "WARN"
     },
     "B3:_master_entities.csv": {
       "count": 1,
       "severity": "WARN"
     },
-    "B3:_master_technologies.csv": {
-      "count": 1,
-      "severity": "WARN"
-    },
-    "C13a:outcome_obs_id": {
-      "count": 803,
-      "severity": "WARN"
-    },
-    "C13a:prediction_obs_id": {
-      "count": 760,
-      "severity": "WARN"
-    },
     "C13b:outcome_obs_id": {
-      "count": 403,
+      "count": 1,
       "severity": "ERROR"
     },
     "C13b:prediction_obs_id": {
-      "count": 392,
+      "count": 1,
       "severity": "ERROR"
     },
     "C14": {
-      "count": 1379,
+      "count": 1302,
       "severity": "INFO"
     },
     "C14b": {
-      "count": 543,
+      "count": 240,
       "severity": "INFO"
     },
     "C15": {
       "count": 32,
       "severity": "INFO"
     },
-    "C18": {
-      "count": 251,
-      "severity": "WARN"
-    },
     "C20": {
-      "count": 1219,
+      "count": 1150,
       "severity": "WARN"
     },
     "D1": {
@@ -57,47 +41,39 @@
       "severity": "INFO"
     },
     "D2": {
-      "count": 1847,
+      "count": 36,
       "severity": "INFO"
     },
     "D3": {
-      "count": 1312,
+      "count": 55,
       "severity": "INFO"
     },
-    "D4": {
-      "count": 335,
-      "severity": "WARN"
-    },
-    "D5": {
-      "count": 190,
-      "severity": "WARN"
-    },
     "D6": {
-      "count": 0,
+      "count": 160,
       "severity": "INFO"
     },
     "E11": {
-      "count": 763,
+      "count": 699,
       "severity": "WARN"
     },
     "E12": {
-      "count": 9,
+      "count": 6,
       "severity": "INFO"
     },
     "E13": {
-      "count": 354,
+      "count": 356,
       "severity": "INFO"
     },
     "E14": {
-      "count": 124,
+      "count": 121,
       "severity": "WARN"
     },
     "E15": {
-      "count": 123,
+      "count": 262,
       "severity": "WARN"
     },
     "E17": {
-      "count": 113,
+      "count": 110,
       "severity": "INFO"
     },
     "E18": {
@@ -116,12 +92,8 @@
       "count": 62,
       "severity": "WARN"
     },
-    "F1:_master_entities.csv": {
-      "count": 769,
-      "severity": "WARN"
-    },
     "F1:_master_observations.csv": {
-      "count": 147,
+      "count": 144,
       "severity": "WARN"
     },
     "F1:_master_studies.csv": {
@@ -129,15 +101,15 @@
       "severity": "WARN"
     },
     "F1:_master_technologies.csv": {
-      "count": 100,
+      "count": 93,
       "severity": "WARN"
     },
     "F2:_master_entities.csv": {
-      "count": 26,
+      "count": 18,
       "severity": "WARN"
     },
     "F2:_master_observations.csv": {
-      "count": 219,
+      "count": 216,
       "severity": "WARN"
     },
     "F2:_master_technologies.csv": {
@@ -145,7 +117,7 @@
       "severity": "WARN"
     },
     "G1": {
-      "count": 72,
+      "count": 63,
       "severity": "WARN"
     },
     "G1b": {
@@ -153,56 +125,56 @@
       "severity": "INFO"
     },
     "G2": {
-      "count": 189,
+      "count": 186,
       "severity": "WARN"
     },
     "G2b": {
-      "count": 2500,
+      "count": 2606,
       "severity": "INFO"
     },
     "G3": {
-      "count": 133,
+      "count": 128,
       "severity": "WARN"
     },
     "G3b": {
-      "count": 2990,
+      "count": 3054,
       "severity": "INFO"
     },
     "G4": {
-      "count": 572,
+      "count": 651,
       "severity": "WARN"
     },
     "G6": {
-      "count": 108,
+      "count": 704,
       "severity": "INFO"
     },
     "H1": {
-      "count": 281,
+      "count": 22,
       "severity": "INFO"
     },
     "H2": {
-      "count": 252,
+      "count": 1,
       "severity": "INFO"
     }
   },
-  "frozen": "2026-12-23T20:43:20Z",
+  "frozen": "2026-12-25T01:04:20Z",
   "shape": {
-    "_collection_stats.csv": 953,
-    "_known_entities.csv": 3320,
-    "_known_technologies.csv": 4434,
+    "_collection_stats.csv": 924,
+    "_known_entities.csv": 2805,
+    "_known_technologies.csv": 4037,
     "_master_codes.csv": 1297,
-    "_master_entities.csv": 3315,
+    "_master_entities.csv": 2797,
     "_master_entity_field_conflicts.csv": 3698,
-    "_master_entity_studies.csv": 4034,
-    "_master_observations.csv": 24994,
+    "_master_entity_studies.csv": 10086,
+    "_master_observations.csv": 25568,
     "_master_player_rebuttals.csv": 1,
-    "_master_prescience_scores.csv": 21652,
-    "_master_prescience_short_horizon.csv": 16976,
-    "_master_quotations_prescience.csv": 334,
-    "_master_studies.csv": 1508,
-    "_master_tech_studies.csv": 5521,
-    "_master_technologies.csv": 4443,
-    "_prediction_outcome_links.csv": 3334
+    "_master_prescience_scores.csv": 20822,
+    "_master_prescience_short_horizon.csv": 16566,
+    "_master_quotations_prescience.csv": 333,
+    "_master_studies.csv": 1558,
+    "_master_tech_studies.csv": 8447,
+    "_master_technologies.csv": 4041,
+    "_prediction_outcome_links.csv": 3318
   },
-  "version": "audit_master_integrity_v3"
+  "version": "audit_master_integrity_v4"
 }

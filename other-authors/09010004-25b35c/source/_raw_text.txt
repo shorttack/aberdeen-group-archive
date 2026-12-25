@@ -1,0 +1,122 @@
+ AberdeenGroup
+
+
+
+
+                              InSight
+                                                                            September 17, 2001
+
+               HP Acquisition of Compaq Enhances
+               Linux Business for the New Company
+        Hewlett-Packard (HP) and Compaq can utilize the strengths of their Linux programs to
+       develop a strategy that will enable the new HP/Compaq to take on IBM and, at the same
+                            time, offer significant advantages to end-users.
+
+
+Current Linux Strategies                             •   HP-UX has a much larger market
+At the time of HP’s acquisition of                       share than Tru64 UNIX;
+Compaq, both companies possessed a                   •   HP has the only application binary
+Linux strategy. HP’s Linux strategy is                   interface (ABI) environment for Unix
+based on selling Linux on IA-32 and                      — meaning the binaries for Itanium-
+Itanium servers. A port of Linux to                      based Linux applications can run on
+PA-RISC was completed but not                            HP-UX/Itanium; and
+commercialized. Compaq’s Linux strategy
+involves selling Linux on IA-32, Itanium,            •   HP’s Multi-Operating System (OS)
+and Alpha. Compaq recently announced                     strategy provides a common software
+that it was replacing the Alpha architec-                infrastructure (management software,
+ture with Itanium across all of its server               middleware, etc.) for Linux and HP-
+platforms.                                               UX (and Windows as well) for the
+                                                         Itanium Product Family (IPF).
+In 2000, Compaq sold more Linux servers
+than any other vendor; Dell and IBM were
+                                                     What’s Next?
+in a close race for second place, several
+                                                     The acquisition leaves the new HP with
+percentage points behind Compaq,
+                                                     considerable overlap in the Linux area.
+followed by HP and VA Linux.
+                                                     But this overlap will not create a problem
+Compaq and HP have a Linux/Unix                      for the new HP, in large part because
+affinity strategy — with HP’s strategy               Linux is open source. In fact, it’s possible
+based on HP-UX and Compaq’s strategy                 for the two companies to morph their
+based on Tru64 UNIX. HP’s affinity                   Linux strategies into a single, superior
+strategy is superior to Compaq’s for the             strategy that will enable the new HP to
+following reasons:                                   compete head-on with IBM (the Linux
+
+
+
+
+© 2001 Aberdeen Group, Inc.                                                  Telephone: 617 723 7890
+One Boston Place                                                                   Fax: 617 723 7897
+Boston, Massachusetts 02108                                                       www.aberdeen.com
+                                                   HP Acquisition of Compaq Enhances Linux Business for the New Company
+InSight                                                                                                                         Page 2
+
+
+
+spending leader). Moreover, that may                                     office performs many of the functions of
+bring lower overall costs and provide                                    HP’s LSO, it has not been in existence as
+technological advantages such as the ABI                                 long, nor does it serve to integrate Linux
+environment for HP-UX.                                                   with other products and services to the
+                                                                         extent that the LSO does. Prior to the
+This superior strategy involves utilizing the
+                                                                         creation of its Linux Program Office,
+strengths of each company and discarding
+                                                                         Compaq essentially had an Alpha-based
+the weak capabilities as soon as possible.
+                                                                         Linux program in Nashua, NH, and an
+HP has the stronger Linux/Unix affinity
+                                                                         Intel-based Linux program in Houston.
+strategy with Linux/HP-UX. No doubt
+that Tru64 UNIX should be dropped from                                   In contrast, HP’s LSO has been heavily
+the picture as soon as possible — but                                    involved in the open source community,
+without distressing Compaq’s Tru64 UNIX                                  with numerous open source projects, and
+installed base.                                                          played a leadership role in the Trillium
+                                                                         project, which ported Linux to Itanium. In
+Compaq’s industry-leading Intel servers
+                                                                         addition, HP was involved in creating the
+should be the platform of choice for
+                                                                         Open Source Development Lab (OSDL)
+delivering Linux. These decisions incur
+                                                                         — along with IBM, Intel, and NEC — with
+minimum development and marketing
+                                                                         the goal of broadening corporate use of
+costs because Linux is already available
+                                                                         Linux.
+from each company on Intel (IA-32 and
+Itanium).                                                                In short, HP’s more mature and business-
+                                                                         oriented LSO should assume the
+What About the People, Organizations?                                    leadership role for Linux and open source
+Both companies have Linux organizations.                                 programs in the new HP with an influx of
+HP’s Linux Systems Operation (LSO),                                      staff from Compaq.
+formerly the Open Source and Linux
+Operation (OSLO), has been running                                       Aberdeen Conclusions
+since mid-2000. The operation has a                                      With the expected success of Itanium and
+general manager and works across HP                                      the new HP’s potential for developing
+divisions to integrate Linux and other open                              winning Linux and Linux/Unix affinity
+source software into products and services.                              strategies, the new company is positioned
+                                                                         to be a significant competitor (to IBM) in
+In the past year, Compaq created a
+                                                                         the Linux market — and has the potential
+company-wide Linux Program Office
+                                                                         to become the revenue leader.
+under the control of Compaq’s chief
+technology officer (CTO). Although this                                                                              Bill Claybrook
+
+
+
+Analyst Name: Bill Claybrook                                         AberdeenGroup is a leading market analysis and positioning
+Practice Area: Linux and Open Source Software                        services firm that helps Information Technology vendors establish
+                                                                     leadership in emerging markets. Steeped in technology and
+Aberdeen Group                                                       armed with end-user field research, Aberdeen analysts answer
+One Boston Place                                                     clients’ critical business and technology questions in the context
+Boston, MA 02108                                                     of the Internet economy and across the product lifecycle.
+www.aberdeen.com
+                                                                     Phone: (617) 854-5256
+                                                                     email the author: claybrook@aberdeen.com
+
+The information contained in this publication has been obtained from sources Aberdeen believes to be reliable, but is not warranted by
+Aberdeen. InSight opinions reflect the analyst’s judgment at the time and are subject to change without notice. Unless otherwise
+noted, the entire contents of this publication are copyrighted by Aberdeen Group, Inc., and may not be reproduced, stored in a retrieval
+system, or transmitted in any form or by any means without prior written consent by Aberdeen Group, Inc.
+

@@ -1,0 +1,4 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
+"tandem-nonstop","Tandem NonStop fault-tolerant systems","architecture","Tandem / Compaq / HP","1974-present","production","active","2026-kastner-compaq-long-fall-demise",""
+"dec-alpha","DEC Alpha","hardware","DEC/Compaq","1992-2004","mature","discontinued","2026-kastner-compaq-long-fall-demise",""
+"tru64-unix","Compaq Tru64 Unix","platform","Compaq / HP","1994-2012","mature","obsolete","2026-kastner-compaq-long-fall-demise",""

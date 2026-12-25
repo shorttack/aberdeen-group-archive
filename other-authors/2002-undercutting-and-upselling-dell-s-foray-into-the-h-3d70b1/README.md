@@ -1,1 +1,70 @@
-IyBVbmRlcmN1dHRpbmcgYW5kIFVwc2VsbGluZzogRGVsbCdzIEZvcmF5IGludG8gdGhlIEhhbmRoZWxkIE1hcmtldAoKKipBYmVyZGVlbiBHcm91cCBBcmNoaXZlIOKAlCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIHYxMyoqCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBTdHVkeSBJRCB8IDIwMDItdW5kZXJjdXR0aW5nLWFuZC11cHNlbGxpbmctZGVsbC1zLWZvcmF5LWludG8tdGhlLWgtM2Q3MGIxIHwKfCBUaXRsZSB8IFVuZGVyY3V0dGluZyBhbmQgVXBzZWxsaW5nOiBEZWxsJ3MgRm9yYXkgaW50byB0aGUgSGFuZGhlbGQgTWFya2V0IHwKfCBBdXRob3IgfCBJc2FhYyBSbywgUGV0ZXIgS2FzdG5lciB8CnwgRGF0ZSB8IEF1Z3VzdCAyMDAyIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBoYW5kaGVsZC1jb21wdXRpbmcgfAp8IE1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8IExpY2Vuc2UgfCBDQy1CWS00LjAgfAp8IEltcG9ydGFuY2UgfCBtZWRpdW0gfAp8IFJlbGV2YW5jZSB8IGxvdyB8CnwgUHJlc2NpZW5jZSB8IG1lZGl1bSB8CgojIyBBYnN0cmFjdAoKVGhpcyBJblNpZ2h0IHByb2ZpbGVzIERlbGwgQ29tcHV0ZXIgQ29ycC4ncyBhbnRpY2lwYXRlZCBlbnRyeSBpbnRvIHRoZSBQREEgbWFya2V0IHdpdGggYSBjb21wZXRpdGl2ZWx5IHByaWNlZCBQb2NrZXQgUEMgZGV2aWNlIGFuZCBhbmFseXplcyB0aGUgbGlrZWx5IHdpbm5lcnMgYW5kIGxvc2VycyBpbiB0aGUgZW50ZXJwcmlzZSBoYW5kaGVsZCBzZWdtZW50LiBUaGUgc3R1ZHkgZXhhbWluZXMgRGVsbCdzIHByb2JhYmxlIHByaWNpbmcgc3RyYXRlZ3ksIGJ1c2luZXNzIG1vZGVsLCBhbmQgY29tcGV0aXRpdmUgaW1wbGljYXRpb25zIGZvciBpbmN1bWJlbnQgdmVuZG9ycyBpbmNsdWRpbmcgUGFsbSwgSGFuZHNwcmluZywgYW5kIFNvbnkuCgojIyBEYXRhIFRhYmxlcyBTdW1tYXJ5Cgp8IFRhYmxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18Cnwgc3R1ZGllcy5jc3YgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCBhc3Nlc3NtZW50IHJhdGluZ3MgfAp8IGVudGl0aWVzLmNzdiB8IDYgfCBOYW1lZCBvcmdhbml6YXRpb25zIHJlZmVyZW5jZWQgaW4gdGhlIHN0dWR5IHwKfCB0ZWNobm9sb2dpZXMuY3N2IHwgNSB8IFRlY2hub2xvZ2llcyBldmFsdWF0ZWQgb3IgbWVudGlvbmVkIHwKfCBvYnNlcnZhdGlvbnMuY3N2IHwgMTcgfCBTdHJ1Y3R1cmVkIGFuYWx5dGljYWwgb2JzZXJ2YXRpb25zIHdpdGggb3V0Y29tZXMgfAp8IGNvZGVzLmNzdiB8IDE4IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCiMjIFB5dGhvbiBMb2FkIEV4YW1wbGUKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmltcG9ydCBvcwoKYmFzZSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9zdHVkaWVzLmNzdicpKQplbnRpdGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9lbnRpdGllcy5jc3YnKSkKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL3RlY2hub2xvZ2llcy5jc3YnKSkKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL29ic2VydmF0aW9ucy5jc3YnKSkKY29kZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvY29kZXMuY3N2JykpCgojIFNob3cgcHJlZGljdGlvbiBhY2N1cmFjeQpwcmVkaWN0aW9ucyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAndmlhYmlsaXR5LXByZWRpY3Rpb24nXQpvdXRjb21lcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYWN0dWFsLW91dGNvbWUnXQpwcmludChmIlByZWRpY3Rpb25zOiB7bGVuKHByZWRpY3Rpb25zKX0sIFZlcmlmaWVkIG91dGNvbWVzOiB7bGVuKG91dGNvbWVzKX0iKQpgYGAKCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgQ2l0YXRpb24KCj4gUm8sIEkuICYgS2FzdG5lciwgUC5TLiAoMjAwMikuICpVbmRlcmN1dHRpbmcgYW5kIFVwc2VsbGluZzogRGVsbCdzIEZvcmF5IGludG8gdGhlIEhhbmRoZWxkIE1hcmtldCouIEFiZXJkZWVuIEdyb3VwIEluU2lnaHQsIEF1Z3VzdCAyMDAyLgo+IEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEwMDMxMDQzNTIvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMDgvMDgwMjAwMDYuaHRtCj4gRGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyByZWdpc3RyYXRpb25dCj4gTGljZW5zZTogQ0MtQlktNC4wIGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvCgojIyBNZXRob2RvbG9neSBTdW1tYXJ5CgpUaGlzIEFiZXJkZWVuIEluU2lnaHQgZW1wbG95ZWQgY29tcGV0aXRpdmUgcHJvZmlsaW5nIGFuZCBpbmR1c3RyeSBhbmFseXNpcyB0byBldmFsdWF0ZSBEZWxsJ3MgbGlrZWx5IFBEQSBtYXJrZXQgZW50cnkgc3RyYXRlZ3ksIHByZWRpY3QgaXRzIGRldmljZSBzcGVjaWZpY2F0aW9ucywgcHJpY2luZyBtb2RlbCwgYW5kIGltcGFjdCBvbiBpbmN1bWJlbnQgdmVuZG9ycyBQYWxtLCBIYW5kc3ByaW5nLCBhbmQgU29ueS4gVGhlIHN0dWR5IHJlbGllZCBvbiBleHBlcnQgb3BpbmlvbiBhbmQgaW5kdXN0cnkgcGF0dGVybiBhbmFseXNpcyByYXRoZXIgdGhhbiBwcmltYXJ5IHN1cnZleSBkYXRhLgo=
+# Undercutting and Upselling: Dell's Foray into the Handheld Market
+
+**Aberdeen Group Archive — Frictionless Data Package v13**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1 |
+| Title | Undercutting and Upselling: Dell's Foray into the Handheld Market |
+| Author | Isaac Ro, Peter Kastner |
+| Date | August 2002 |
+| Type | market-study |
+| Domain | handheld-computing |
+| Methodology | industry-analysis, competitive-profiling, expert-opinion |
+| License | CC-BY-4.0 |
+| Importance | medium |
+| Relevance | low |
+| Prescience | medium |
+
+## Abstract
+
+This InSight profiles Dell Computer Corp.'s anticipated entry into the PDA market with a competitively priced Pocket PC device and analyzes the likely winners and losers in the enterprise handheld segment. The study examines Dell's probable pricing strategy, business model, and competitive implications for incumbent vendors including Palm, Handspring, and Sony.
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata with assessment ratings |
+| entities.csv | 6 | Named organizations referenced in the study |
+| technologies.csv | 5 | Technologies evaluated or mentioned |
+| observations.csv | 17 | Structured analytical observations with outcomes |
+| codes.csv | 18 | Controlled vocabulary definitions |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+# Show prediction accuracy
+predictions = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(predictions)}, Verified outcomes: {len(outcomes)}")
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Ro, I. & Kastner, P.S. (2002). *Undercutting and Upselling: Dell's Foray into the Handheld Market*. Aberdeen Group InSight, August 2002.
+> Archived: https://web.archive.org/web/20021003104352/http://www.aberdeen.com:80/ab_abstracts/2002/08/08020006.htm
+> Dataset DOI: [pending Zenodo registration]
+> License: CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+
+## Methodology Summary
+
+This Aberdeen InSight employed competitive profiling and industry analysis to evaluate Dell's likely PDA market entry strategy, predict its device specifications, pricing model, and impact on incumbent vendors Palm, Handspring, and Sony. The study relied on expert opinion and industry pattern analysis rather than primary survey data.

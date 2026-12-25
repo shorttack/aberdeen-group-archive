@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Client GUI Application Development Tools, 1988-2005: From Character 4GLs to CADEs to the Java/.NET Displacement",
+  "description": "A first-person longitudinal study of the client GUI application-development tool category — Ingres Windows 4GL, PowerBuilder, Gupta, Blyth Omnis, Forte — arguing it was displaced not on merit but by the web pivot and the 2000-01 capital crash, with open Java/.NET absorbing the category.",
+  "creator": {
+    "@type": "Person",
+    "name": "Peter S. Kastner"
+  },
+  "datePublished": "2026-07-14",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ]
+}

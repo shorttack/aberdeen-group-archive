@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "The PC Clones Split: How Dell's Direct Model Beat Compaq's Dealer Channel Before the Acquisitions Ever Choked It",
+  "description": "A first-person longitudinal synthesis arguing that Compaq lost the PC business to Dell on business-model grounds — build-to-order direct beat the dealer channel — before and independent of the Tandem/DEC acquisitions. Ends at year-end 2000; companion to the Compaq demise study.",
+  "creator": {
+    "@type": "Person",
+    "name": "Peter S. Kastner"
+  },
+  "datePublished": "2026-07-14",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ]
+}

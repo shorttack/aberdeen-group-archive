@@ -1,0 +1,41 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"hewlett-packard","Hewlett-Packard Company","hardware-vendor","Consumer Electronics / IT Hardware","active (split: HP Inc. / HPE 2015)","HP Inc. (consumer/PC) and Hewlett Packard Enterprise (enterprise), split November 2015","1939-present","Named as conspicuously absent from vertical SOA competitive landscape: 'Missing from this competitive playing field to date is HP, which has had outstanding vertical process models on the shelf for three years and now, with the new SOA infrastructure from the Mercury Interactive acquisition, is in a better position to enter the next-generation application space than ever before.' Use existing entity ID. | Source: HP Inc. and Hewlett Packard Enterprise both active after 2015 split. Original HP active as multiple successor entities.
+---
+[merged from ENT-DOT-005] Major CORBA ecosystem participant in the late 1990s
+---
+[merged from ENT-DYS-005] Incorporated DynaSoft BoKS technology into HP Praesidium Single Sign-On solution; strategic partner
+---
+[merged from ENT-HP-001] HP split into HP Inc. (PCs and printers) and Hewlett Packard Enterprise (servers/services) in 2015; Vectra PC line discontinued 2002 after HP-Compaq merger
+---
+[merged from ENT-I2O-004] I2O SIG steering committee member; major Intel architecture server vendor
+---
+[merged from ENT-NOV-009] Agreed to ship free copy of NDS with every HP/UX platform.
+---
+[merged from ENT-PS-005] HP Intelligent Warehouse exchanges metadata with Prism via CDIF standard
+---
+[merged from e2-01] HP split into HP Inc. (PCs/printers) and Hewlett Packard Enterprise in 2015. HP merged with Compaq in 2002.
+---
+[merged from e3-01] $38B revenue in 1997. Acquired Compaq 2002 for $25B. Split into HP Inc. and HPE in 2015.
+---
+[merged from e89-04] HP 3000 with MPE/XL operating system; HPPA Precision Architecture recommended.
+---
+[merged from e91-18] HP NewWave cited as the only proprietary cooperative processing solution with potential; Unix servers attractive for RDBMS decision support.
+---
+[merged from enc-04] Cited as major competitor in shop floor control and manufacturing OLTP.
+---
+[merged from hewlett-packard-co] Listed as SAP National Logo Partner for AcceleratedSAP
+---
+[merged from hewlett-packard-company] role=platform-vendor-referenced; status_note=Split into HP Inc. and Hewlett Packard Enterprise in 2015; both entities remain active as of 2026.; hq_location=Palo Alto, CA, USA
+---
+[merged from hewlett-packard-hp] First to submit TPC-A result (HP 960 in January 1990); HP 3000 and HP-UX product lines; split into HP Inc. and Hewlett Packard Enterprise in 2015
+---
+[merged from hp] Subject of the analyst call; divisions: PSG (Personal Computing Group), IPG (Imaging and Printing Group), ESG (Enterprise Systems Group), Services. [REVIEW]
+---
+[merged from hp-hewlett-packard] C110 and 712/100 Unix workstations benchmarked; HP J210 priced at $34,980 vs Alpha XL at $17,413
+---
+[merged from ent-hp] General Systems Division in Cupertino CA; merged with Compaq 2002; split into HP Inc and HPE 2015","hp-reinvented-2b38eb"
+"peter-s-kastner","Peter S. Kastner","analyst","technology consulting / industry analysis","historical","[none]","1981-1987 (at Stratus)","Co-founder of Aberdeen Group; shifted role from direct client delivery to research strategy and analyst development; kept Intel as retainer during 2003-2006 transition; returned in 2006 to drive SOA research; departed mid-2007 after completing nine SOA studies.
+---
+[merged from analyst-kastner-peter] Fall for the Siren-Song Price of  Under-Powered Desktop PCs|Kastner, Peter|Impact|| |Sep-98|DataExecutives International: A unique Com
+---
+[merged from peter-kastner] Research VP and Co-Founder, Enterprise Technology Research, Aberdeen Group; 18 years at Aberdeen; founder of Transaction Processing Council; named top 5 sought analysts by MediaMap 2003; Aberdeen board member; 2H 2006 research focused on BPM and real-time operational decision-making","hp-reinvented-2b38eb"

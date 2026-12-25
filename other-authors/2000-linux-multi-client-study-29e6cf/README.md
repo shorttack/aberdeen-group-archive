@@ -1,1 +1,141 @@
-IyBMaW51eCBNdWx0aS1DbGllbnQgU3R1ZHkKCioqQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZS0yNCB8IEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgdjEuMC4wKioKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCBgMjAwMC1saW51eC1tdWx0aS1jbGllbnQtc3R1ZHktMjllNmNmYCB8CnwgQXV0aG9yIHwgQWJlcmRlZW4gR3JvdXAgfAp8IERhdGUgfCAyMDAwLTAzLTAxIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBTdWJqZWN0IERvbWFpbiB8IGxpbnV4LWVudGVycHJpc2UtYWRvcHRpb24gfAp8IE1ldGhvZG9sb2d5IHwgZmllbGQtcmVzZWFyY2gsIHN0YXRpc3RpY2FsLWFuYWx5c2lzLCBpbmR1c3RyeS1hbmFseXNpcyB8CnwgU291cmNlIEZpbGUgfCBgMjAwMCBMaW51eCBNdWx0aS1DbGllbnQgU3R1ZHkucGRmYCB8CnwgTGljZW5zZSB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CgotLS0KCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBzdXJ2ZXllZCBuZWFybHkgNDAwIEdsb2JhbCAyMDAwIGZpcm1zIChlYWNoIHdpdGggNSwwMDArIGVtcGxveWVlcyBhbmQgJDEwME0rIGluIHJldmVudWVzLCBhcHByb3hpbWF0ZWx5IDQ1JSBVUyAvIDU1JSBpbnRlcm5hdGlvbmFsKSB0byBhc3Nlc3MgdGhlIGxldmVsIG9mIGludGVyZXN0IGFuZCBhY2NlcHRhbmNlIG9mIExpbnV4IGluIGVudGVycHJpc2UgSVQgb3JnYW5pemF0aW9ucy4gVGhlIHN0dWR5IGV4YW1pbmVzIExpbnV4IGRlcGxveW1lbnQgcGF0dGVybnMsIG1hcmtldCBzaGFyZSBhZ2FpbnN0IFdpbmRvd3MgTlQgYW5kIFVuaXgsIHNlcnZpY2Uvc3VwcG9ydCBwcm92aXNpb25pbmcsIGRlc2t0b3AgdmlhYmlsaXR5LCBhbmQgcHJlZmVycmVkIExpbnV4IGRpc3RyaWJ1dG9ycy4gQXZhaWxhYmxlIGluIHRocmVlIHRpZXJzOiBDb21wbGV0ZSBTdW1tYXJ5ICgkMSwwMDApLCBNYWpvciBGaW5kaW5ncyAoJDQsMDAwKSwgYW5kIEZ1bGwgUmVwb3J0ICgkOCwwMDApLgoKLS0tCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8ICoqaGlnaCoqIHwgT25lIG9mIHRoZSBlYXJsaWVzdCBhbmQgbGFyZ2VzdCBpbmRlcGVuZGVudCBtdWx0aS1jbGllbnQgZW50ZXJwcmlzZSBzdXJ2ZXlzIG9mIExpbnV4IGFkb3B0aW9uLCBjb3ZlcmluZyBuZWFybHkgNDAwIEdsb2JhbCAyMDAwIGZpcm1zLCBhdCB0aGUgY3JpdGljYWwgaW5mbGVjdGlvbiBwb2ludCB3aGVuIExpbnV4IHdhcyB0cmFuc2l0aW9uaW5nIGZyb20gaG9iYnlpc3QvYWNhZGVtaWMgdG8gZW50ZXJwcmlzZSBjcmVkaWJpbGl0eS4gVGhlIHN0dWR5J3MgZmluZGluZ3MgZGlyZWN0bHkgaW5mb3JtZWQgZW50ZXJwcmlzZSBJVCBwdXJjaGFzaW5nIGFuZCB2ZW5kb3Igc3RyYXRlZ3kuIHwKfCAqKlJlbGV2YW5jZSoqIHwgKipoaWdoKiogfCBMaW51eCdzIHN1YnNlcXVlbnQgZG9taW5hbmNlIGluIHNlcnZlcnMsIGNsb3VkLCBhbmQgbW9iaWxlIChBbmRyb2lkKSBtYWtlcyB0aGlzIDIwMDAgYmFzZWxpbmUgc3R1ZHkgaGlnaGx5IHJlbGV2YW50IGZvciB1bmRlcnN0YW5kaW5nIGFkb3B0aW9uIHRyYWplY3Rvcmllcy4gVGhlIHN1cnZleSBtZXRob2RvbG9neSBhbmQgZGlzdHJpYnV0b3IgcHJlZmVyZW5jZSBkYXRhIGluZm9ybSBjdXJyZW50IGNvbXBldGl0aXZlIGR5bmFtaWNzIGFtb25nIFJlZCBIYXQsIFNVU0UsIFVidW50dSwgYW5kIERlYmlhbi1kZXJpdmVkIGRpc3RyaWJ1dGlvbnMuIHwKfCAqKlByZXNjaWVuY2UqKiB8ICoqaGlnaCoqIHwgVGhlIHN0dWR5IGltcGxpY2l0bHkgdmFsaWRhdGVkIExpbnV4J3MgZW50ZXJwcmlzZSB0cmFqZWN0b3J5IOKAlCBMaW51eCBub3cgaG9sZHMgNDQuOCUgb2Ygc2VydmVyIE9TIG1hcmtldCBzaGFyZSAoMjAyNCksIHBvd2VycyAxMDAlIG9mIFRPUDUwMCBzdXBlcmNvbXB1dGVycywgYW5kIHJ1bnMgNDklIG9mIGdsb2JhbCBjbG91ZCB3b3JrbG9hZHMuIEV2ZXJ5IHRyZW5kIHRoZSBzdHVkeSBkb2N1bWVudGVkIGFjY2VsZXJhdGVkIGRyYW1hdGljYWxseSBvdmVyIHRoZSBmb2xsb3dpbmcgMjUgeWVhcnMuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBTdHVkaWVzIHwgYGRhdGEvc3R1ZGllcy5jc3ZgIHwgMSB8CnwgRW50aXRpZXMgfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgNyB8CnwgVGVjaG5vbG9naWVzIHwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCA0IHwKfCBPYnNlcnZhdGlvbnMgfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDE3IHwKfCBDb2RlcyB8IGBkYXRhL2NvZGVzLmNzdmAgfCAyNiB8CgoqKk9ic2VydmF0aW9uIHR5cGVzOioqIGFjdHVhbC1vdXRjb21lOiAzOyBiZW5jaG1hcmstcmVzdWx0OiAxOyBmcmFtZXdvcmstZmFjdG9yOiAzOyBtYXJrZXQtZGF0YTogNDsgdGVjaG5vbG9neS1hc3Nlc3NtZW50OiA1OyB2aWFiaWxpdHktcHJlZGljdGlvbjogMQoKKipQcmVkaWN0aW9ucyBtYWRlOioqIDEgfCAqKkFjdHVhbCBvdXRjb21lcyBkb2N1bWVudGVkOioqIDMKCi0tLQoKIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoNykKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBTcGljZXdvcmtzIFppZmYgRGF2aXMgKDIwMjApIHwKfCBSZWQgSGF0LCBJbmMuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSUJNICgyMDE5KSDigJQgb3BlcmF0ZXMgYXMgaW5kZXBlbmRlbnQgc3Vic2lkaWFyeSB8CnwgU1VTRSBMaW51eCB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IENhbGRlcmEgU3lzdGVtcyB8IGNvbXBhbnkgfCBkaXNzb2x2ZWQgfCBUaGUgU0NPIEdyb3VwIChyZW5hbWVkIDIwMDIpOyBTQ08gYmFua3J1cHQgMjAwNyB8CnwgVHVyYm9MaW51eCB8IGNvbXBhbnkgfCBkaXNzb2x2ZWQgfCDigJQgfAp8IE1pY3Jvc29mdCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IElCTSB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAoKLS0tCgojIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNCkKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgTGludXggfCBwbGF0Zm9ybSB8IE9wZW4gU291cmNlIC8gVmFyaW91cyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBXaW5kb3dzIE5UIFNlcnZlciB8IHBsYXRmb3JtIHwgTWljcm9zb2Z0IHwgbWF0dXJlIHwgb2Jzb2xldGUgfAp8IFVuaXggKEVudGVycHJpc2UpIHwgcGxhdGZvcm0gfCBWYXJpb3VzIChJQk0gQUlYLCBTdW4gU29sYXJpcywgSFAtVVgpIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgTGludXggS2VybmVsIDIuMi8yLjQgfCBwbGF0Zm9ybSB8IE9wZW4gU291cmNlIChMaW51cyBUb3J2YWxkcykgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCgpzdHVkaWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICJkYXRhL3N0dWRpZXMuY3N2IikpCmVudGl0aWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICJkYXRhL2VudGl0aWVzLmNzdiIpKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgImRhdGEvdGVjaG5vbG9naWVzLmNzdiIpKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIpKQpjb2RlcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAiZGF0YS9jb2Rlcy5jc3YiKSkKCnByaW50KGYiU3R1ZHk6IHtzdHVkaWVzLmlsb2NbMF1bJ3RpdGxlJ119IikKcHJpbnQoZiJPYnNlcnZhdGlvbnM6IHtsZW4ob2JzZXJ2YXRpb25zKX0iKQpwcmludChmIkVudGl0aWVzOiB7bGVuKGVudGl0aWVzKX0iKQpwcmludChmIlRlY2hub2xvZ2llczoge2xlbih0ZWNobm9sb2dpZXMpfSIpCgojIEZpbHRlciB2aWFiaWxpdHkgcHJlZGljdGlvbnMKcHJlZGljdGlvbnMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ3ZpYWJpbGl0eS1wcmVkaWN0aW9uJ10Kb3V0Y29tZXMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2FjdHVhbC1vdXRjb21lJ10KcHJpbnQoZiJQcmVkaWN0aW9uczoge2xlbihwcmVkaWN0aW9ucyl9IHwgT3V0Y29tZXMgZG9jdW1lbnRlZDoge2xlbihvdXRjb21lcyl9IikKYGBgCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCnBpcCBpbnN0YWxsIGZyaWN0aW9ubGVzcwpmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCi0tLQoKIyMgUnVuIERlbW8gQW5hbHlzaXMKCmBgYGJhc2gKcHl0aG9uIHNjcmlwdHMvZGVtb19hbmFseXNpcy5weQpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCmBgYApBYmVyZGVlbiBHcm91cCAoMjAwMCkuIExpbnV4IE11bHRpLUNsaWVudCBTdHVkeS4KQWJlcmRlZW4gR3JvdXAuIEFyY2hpdmVkIGluIEFiZXJkZWVuIEdyb3VwIEFyY2hpdmUtMjQuClNvdXJjZSBmaWxlOiAyMDAwIExpbnV4IE11bHRpLUNsaWVudCBTdHVkeS5wZGYKTGljZW5zZTogQ0MtQlktNC4wIGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvCkFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy8KRGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyByZWdpc3RyYXRpb25dCmBgYAoKLS0tCgojIyBNZXRob2RvbG9neQoKZmllbGQtcmVzZWFyY2gsIHN0YXRpc3RpY2FsLWFuYWx5c2lzLCBpbmR1c3RyeS1hbmFseXNpcwoKKkFyY2hpdmFsIHByb2Nlc3NpbmcgcGVyZm9ybWVkIGJ5IEFiZXJkZWVuIEdyb3VwIEFyY2hpdmUtMjQgcGlwZWxpbmUgKEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMpLiAKRW50aXR5IHN0YXR1cyBhbmQgcHJlZGljdGlvbiBvdXRjb21lcyB2ZXJpZmllZCB2aWEgd2ViIHNlYXJjaCBhcyBvZiBNYXJjaCAyMDI2LioK
+# Linux Multi-Client Study
+
+**Aberdeen Group Archive-24 | Frictionless Data Package v1.0.0**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2000-linux-multi-client-study-29e6cf` |
+| Author | Aberdeen Group |
+| Date | 2000-03-01 |
+| Type | market-study |
+| Subject Domain | linux-enterprise-adoption |
+| Methodology | field-research, statistical-analysis, industry-analysis |
+| Source File | `2000 Linux Multi-Client Study.pdf` |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+---
+
+## Abstract
+
+Aberdeen Group surveyed nearly 400 Global 2000 firms (each with 5,000+ employees and $100M+ in revenues, approximately 45% US / 55% international) to assess the level of interest and acceptance of Linux in enterprise IT organizations. The study examines Linux deployment patterns, market share against Windows NT and Unix, service/support provisioning, desktop viability, and preferred Linux distributors. Available in three tiers: Complete Summary ($1,000), Major Findings ($4,000), and Full Report ($8,000).
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **high** | One of the earliest and largest independent multi-client enterprise surveys of Linux adoption, covering nearly 400 Global 2000 firms, at the critical inflection point when Linux was transitioning from hobbyist/academic to enterprise credibility. The study's findings directly informed enterprise IT purchasing and vendor strategy. |
+| **Relevance** | **high** | Linux's subsequent dominance in servers, cloud, and mobile (Android) makes this 2000 baseline study highly relevant for understanding adoption trajectories. The survey methodology and distributor preference data inform current competitive dynamics among Red Hat, SUSE, Ubuntu, and Debian-derived distributions. |
+| **Prescience** | **high** | The study implicitly validated Linux's enterprise trajectory — Linux now holds 44.8% of server OS market share (2024), powers 100% of TOP500 supercomputers, and runs 49% of global cloud workloads. Every trend the study documented accelerated dramatically over the following 25 years. |
+
+---
+
+## Data Tables Summary
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | `data/studies.csv` | 1 |
+| Entities | `data/entities.csv` | 7 |
+| Technologies | `data/technologies.csv` | 4 |
+| Observations | `data/observations.csv` | 17 |
+| Codes | `data/codes.csv` | 26 |
+
+**Observation types:** actual-outcome: 3; benchmark-result: 1; framework-factor: 3; market-data: 4; technology-assessment: 5; viability-prediction: 1
+
+**Predictions made:** 1 | **Actual outcomes documented:** 3
+
+---
+
+## Entities Referenced (7)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Spiceworks Ziff Davis (2020) |
+| Red Hat, Inc. | company | acquired | IBM (2019) — operates as independent subsidiary |
+| SUSE Linux | company | active | — |
+| Caldera Systems | company | dissolved | The SCO Group (renamed 2002); SCO bankrupt 2007 |
+| TurboLinux | company | dissolved | — |
+| Microsoft Corporation | company | active | — |
+| IBM | company | active | — |
+
+---
+
+## Technologies Referenced (4)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Linux | platform | Open Source / Various | emerging | active |
+| Windows NT Server | platform | Microsoft | mature | obsolete |
+| Unix (Enterprise) | platform | Various (IBM AIX, Sun Solaris, HP-UX) | mature | legacy-supported |
+| Linux Kernel 2.2/2.4 | platform | Open Source (Linus Torvalds) | emerging | obsolete |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, "data/studies.csv"))
+entities = pd.read_csv(os.path.join(base, "data/entities.csv"))
+technologies = pd.read_csv(os.path.join(base, "data/technologies.csv"))
+observations = pd.read_csv(os.path.join(base, "data/observations.csv"))
+codes = pd.read_csv(os.path.join(base, "data/codes.csv"))
+
+print(f"Study: {studies.iloc[0]['title']}")
+print(f"Observations: {len(observations)}")
+print(f"Entities: {len(entities)}")
+print(f"Technologies: {len(technologies)}")
+
+# Filter viability predictions
+predictions = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(predictions)} | Outcomes documented: {len(outcomes)}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+---
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+---
+
+## Citation
+
+```
+Aberdeen Group (2000). Linux Multi-Client Study.
+Aberdeen Group. Archived in Aberdeen Group Archive-24.
+Source file: 2000 Linux Multi-Client Study.pdf
+License: CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+Archived: https://web.archive.org/
+Dataset DOI: [pending Zenodo registration]
+```
+
+---
+
+## Methodology
+
+field-research, statistical-analysis, industry-analysis
+
+*Archival processing performed by Aberdeen Group Archive-24 pipeline (Archival Ingest Skill v13). 
+Entity status and prediction outcomes verified via web search as of March 2026.*

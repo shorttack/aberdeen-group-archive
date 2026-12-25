@@ -1,1 +1,96 @@
-IyBWZXJ0aWNhbCBJbmR1c3RyeSBTb2x1dGlvbnM6IEJhYW4gTGVhZHMgSW4gSW5ub3ZhdGlvbgoKKipBYmVyZGVlbiBHcm91cCBNYXJrZXQgVmlld3BvaW50IHwgVm9sdW1lIDEwLCBOdW1iZXIgOCB8IEp1bHkgMSwgMTk5NyoqCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDE5OTctdmVydGljYWwtaW5kdXN0cnktc29sdXRpb25zLWJhYW4tbGVhZHMtaW4taW5ub3ZhdGktZjEyNzI0IHwKfCAqKkF1dGhvcioqIHwgQWJlcmRlZW4gR3JvdXAgfAp8ICoqRGF0ZSoqIHwgSnVseSAxLCAxOTk3IHwKfCAqKlR5cGUqKiB8IE1hcmtldCBTdHVkeSAoTWFya2V0IFZpZXdwb2ludCkgfAp8ICoqRG9tYWluKiogfCBFbnRlcnByaXNlIFJlc291cmNlIFBsYW5uaW5nIChFUlApIHwKfCAqKk1ldGhvZG9sb2d5KiogfCBJbmR1c3RyeSBBbmFseXNpcywgQ29tcGV0aXRpdmUgUHJvZmlsaW5nLCBCZW5jaG1hcmtpbmcsIEV4cGVydCBPcGluaW9uIHwKfCAqKlNvdXJjZSBGaWxlKiogfCAxOTk3IFZlcnRpY2FsIEluZHVzdHJ5IFNvbHV0aW9uc18gQmFhbiBMZWFkcyBJbiBJbm5vdmF0aW9uIG12cC5wZGYgfAp8ICoqTGljZW5zZSoqIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCAqKldvcmRzKiogfCB+Myw0NDEgfAp8ICoqQXJjaGl2YWwgU291cmNlKiogfCBbV2F5YmFjayBNYWNoaW5lXShodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzEwMDcxNTQ0MTUvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3ZpZXdwbnRzLzE5OTcvdjEwbjgvdjEwbjguaHRtKSB8CgotLS0KCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCdzIEp1bHkgMTk5NyBNYXJrZXQgVmlld3BvaW50IGV2YWx1YXRlcyB0aGUgdmVydGljYWwgaW5kdXN0cnkgc3RyYXRlZ2llcyBvZiB0aGUgdGhyZWUgbGVhZGluZyBFUlAgdmVuZG9ycyDigJQgQmFhbiwgT3JhY2xlLCBhbmQgU0FQIOKAlCB1c2luZyBhIHRocmVlLWRpbWVuc2lvbiBmcmFtZXdvcmsgKEludGVyZmFjZSwgSW50ZWdyYXRpb24sIElubm92YXRpb24pLiBBYmVyZGVlbiBmaW5kcyBCYWFuJ3MgT3Jnd2FyZSBidXNpbmVzcyBwcm9jZXNzIG1vZGVsaW5nIHRvb2wgZ2l2ZXMgaXQgYSAxMuKAkzE4IG1vbnRoIGxlYWQgb3ZlciBTQVAgYW5kIDE44oCTMjQgbW9udGhzIG92ZXIgT3JhY2xlIGluIHRoZSBJbm5vdmF0aW9uIGRpbWVuc2lvbiBjcml0aWNhbCB0byB2ZXJ0aWNhbCBtYXJrZXQgZGlmZmVyZW50aWF0aW9uLiBUaGUgc3R1ZHkgcHJlZGljdHMgdGhhdCBpZiBCYWFuIGNvbnRpbnVlcyBpdHMgdGVjaG5vbG9neS1sZWQgc3RyYXRlZ3ksIGl0IHdpbGwgcmVtYWluIGFtb25nIG1hcmtldCBsZWFkZXJzIGEgZGVjYWRlIGhlbmNlIOKAlCBhIHByZWRpY3Rpb24gdGhhdCBwcm92ZWQgaW5jb3JyZWN0IHdoZW4gQmFhbiBjb2xsYXBzZWQgZmluYW5jaWFsbHkuCgotLS0KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IExhbmRtYXJrIGNvbXBldGl0aXZlIGFzc2Vzc21lbnQgYXQgdGhlIHBlYWsgb2YgdGhlIDE5OTBzIEVSUCBib29tOyByYXJlIG1vbnRoLXByZWNpc2lvbiB0ZWNobm9sb2d5IGxlYWQgY2xhaW1zIHRoYXQgY2FuIGJlIHJldHJvc3BlY3RpdmVseSB2ZXJpZmllZC4gfAp8ICoqUmVsZXZhbmNlKiogfCBtZWRpdW0gfCBUaGUgdGhyZWUtSSdzIGZyYW1ld29yayByZW1haW5zIGFuYWx5dGljYWxseSB2YWxpZDsgc3BlY2lmaWMgZmluZGluZ3MgYXJlIGRhdGVkIGJ1dCB2YWx1YWJsZSBhcyBhIGNhc2Ugc3R1ZHkgaW4gbWFya2V0IGxlYWRlcnNoaXAgcmV2ZXJzYWwuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGxvdyB8IEFiZXJkZWVuJ3MgY2VudHJhbCBwcmVkaWN0aW9uIHRoYXQgQmFhbidzIHRlY2hub2xvZ3kgbGVhZCB3b3VsZCBzdXN0YWluIG1hcmtldCBwb3NpdGlvbiBwcm92ZWQgZHJhbWF0aWNhbGx5IHdyb25nIOKAlCBCYWFuIGNvbGxhcHNlZCBmaW5hbmNpYWxseSBieSAyMDAwLiB8CgotLS0KCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBTdHVkaWVzIHwgYGRhdGEvc3R1ZGllcy5jc3ZgIHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggcmF0aW5ncyB8CnwgRW50aXRpZXMgfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgOCB8IEVSUCB2ZW5kb3JzIGFuZCByZWxhdGVkIG9yZ2FuaXphdGlvbnMgfAp8IFRlY2hub2xvZ2llcyB8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgOCB8IEVSUCBwbGF0Zm9ybXMgYW5kIHRvb2xzIHwKfCBPYnNlcnZhdGlvbnMgfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDI3IHwgQ29tcGV0aXRpdmUgYmVuY2htYXJrcywgcHJlZGljdGlvbnMsIHZlcmlmaWVkIG91dGNvbWVzIHwKfCBDb2RlcyB8IGBkYXRhL2NvZGVzLmNzdmAgfCAxOSB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSArIHRocmVlLUlzIGZyYW1ld29yayBjb2RlIHwKCi0tLQoKIyMgS2V5IEZpbmRpbmcKCkFiZXJkZWVuIGVzdGltYXRlZCBpbiBKdWx5IDE5OTcgdGhhdCAqKkJhYW4ncyBPcmd3YXJlIGVuam95ZWQgYSAxMuKAkzE4IG1vbnRoIGxlYWQgb3ZlciBTQVAncyBCdXNpbmVzcyBFbmdpbmVlcioqIGFuZCBhICoqMTjigJMyNCBtb250aCBsZWFkIG92ZXIgT3JhY2xlJ3MgRGVzaWduZXIgMjAwMCoqIGluIGJ1c2luZXNzIHByb2Nlc3MgbW9kZWxpbmcgY2FwYWJpbGl0eSBmb3IgRVJQIGltcGxlbWVudGF0aW9uLiBUaGlzIGlzIG9uZSBvZiB0aGUgbW9zdCBwcmVjaXNlbHkgcXVhbnRpZmllZCBhbmFseXN0IHByZWRpY3Rpb25zIGluIHRoZSBhcmNoaXZlIGJhdGNoLgoKKipBY3R1YWwgb3V0Y29tZSAodmVyaWZpZWQpOioqIEJhYW4gY29sbGFwc2VkIGZpbmFuY2lhbGx5IGFuZCB3YXMgYWNxdWlyZWQgaW4gMjAwMC4gU0FQIGJlY2FtZSB0aGUgZG9taW5hbnQgRVJQIHZlbmRvci4gVGhlIHRlY2hub2xvZ3kgbGVhZCBkaWQgbm90IHRyYW5zbGF0ZSBpbnRvIG1hcmtldCBzdXJ2aXZhbC4KCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCm9icyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykpCgojIFNob3cgcHJlZGljdGlvbiB2cy4gb3V0Y29tZSBwYWlycwpwcmVkaWN0aW9ucyA9IG9ic1tvYnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAndmlhYmlsaXR5LXByZWRpY3Rpb24nXQpvdXRjb21lcyA9IG9ic1tvYnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYWN0dWFsLW91dGNvbWUnXQpwcmludChmIlByZWRpY3Rpb25zOiB7bGVuKHByZWRpY3Rpb25zKX0iKQpwcmludChmIlZlcmlmaWVkIG91dGNvbWVzOiB7bGVuKG91dGNvbWVzW291dGNvbWVzWydjb25maWRlbmNlJ109PSd2ZXJpZmllZCddKX0iKQpgYGAKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIENpdGF0aW9uCgo+IEFiZXJkZWVuIEdyb3VwLiAoMTk5NywgSnVseSAxKS4gKlZlcnRpY2FsIEluZHVzdHJ5IFNvbHV0aW9uczogQmFhbiBMZWFkcyBJbiBJbm5vdmF0aW9uKiAoVm9sdW1lIDEwLCBOdW1iZXIgOCkuIEFiZXJkZWVuIEdyb3VwLCBJbmMuLCBCb3N0b24sIE1hc3NhY2h1c2V0dHMuIEFyY2hpdmVkIGF0IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MTAwNzE1NDQxNS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvdmlld3BudHMvMTk5Ny92MTBuOC92MTBuOC5odG0KCioqRE9JOioqIFtQRU5ESU5HIOKAlCBhc3NpZ24gdmlhIFplbm9kb10KCi0tLQoKIyMgTWV0aG9kb2xvZ3kgU3VtbWFyeQoKVGhpcyBNYXJrZXQgVmlld3BvaW50IHVzZXMgQWJlcmRlZW4ncyBzdGFuZGFyZCBjb21wZXRpdGl2ZSBwcm9maWxpbmcgbWV0aG9kb2xvZ3k6IHZlbmRvciBzZWxlY3Rpb24gY3JpdGVyaWEsIGNvbXBhcmF0aXZlIGNhcGFiaWxpdHkgbWF0cml4ICh0aHJlZS1JJ3MgZnJhbWV3b3JrKSwgYW5kIGhlYWQtdG8taGVhZCB0ZWNobm9sb2d5IGJlbmNobWFya2luZyBvZiBtb2RlbGluZyB0b29scyAoT3Jnd2FyZSB2cy4gU0FQIEJFIHZzLiBPcmFjbGUgRGVzaWduZXIgMjAwMCkuIFRoZSBzdHVkeSdzIGFuYWx5dGljYWwgZnJhbWV3b3JrIOKAlCBJbnRlcmZhY2UsIEludGVncmF0aW9uLCBJbm5vdmF0aW9uIOKAlCBwcm92aWRlcyBhIHRpZXJlZCBldmFsdWF0aW9uIG1vZGVsIGFwcGxpY2FibGUgdG8gbW9kZXJuIGVudGVycHJpc2Ugc29mdHdhcmUgYXNzZXNzbWVudHMuCg==
+# Vertical Industry Solutions: Baan Leads In Innovation
+
+**Aberdeen Group Market Viewpoint | Volume 10, Number 8 | July 1, 1997**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 1997-vertical-industry-solutions-baan-leads-in-innovati-f12724 |
+| **Author** | Aberdeen Group |
+| **Date** | July 1, 1997 |
+| **Type** | Market Study (Market Viewpoint) |
+| **Domain** | Enterprise Resource Planning (ERP) |
+| **Methodology** | Industry Analysis, Competitive Profiling, Benchmarking, Expert Opinion |
+| **Source File** | 1997 Vertical Industry Solutions_ Baan Leads In Innovation mvp.pdf |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Words** | ~3,441 |
+| **Archival Source** | [Wayback Machine](https://web.archive.org/web/19971007154415/http://www.aberdeen.com:80/secure/viewpnts/1997/v10n8/v10n8.htm) |
+
+---
+
+## Abstract
+
+Aberdeen Group's July 1997 Market Viewpoint evaluates the vertical industry strategies of the three leading ERP vendors — Baan, Oracle, and SAP — using a three-dimension framework (Interface, Integration, Innovation). Aberdeen finds Baan's Orgware business process modeling tool gives it a 12–18 month lead over SAP and 18–24 months over Oracle in the Innovation dimension critical to vertical market differentiation. The study predicts that if Baan continues its technology-led strategy, it will remain among market leaders a decade hence — a prediction that proved incorrect when Baan collapsed financially.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Landmark competitive assessment at the peak of the 1990s ERP boom; rare month-precision technology lead claims that can be retrospectively verified. |
+| **Relevance** | medium | The three-I's framework remains analytically valid; specific findings are dated but valuable as a case study in market leadership reversal. |
+| **Prescience** | low | Aberdeen's central prediction that Baan's technology lead would sustain market position proved dramatically wrong — Baan collapsed financially by 2000. |
+
+---
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | `data/studies.csv` | 1 | Study-level metadata with ratings |
+| Entities | `data/entities.csv` | 8 | ERP vendors and related organizations |
+| Technologies | `data/technologies.csv` | 8 | ERP platforms and tools |
+| Observations | `data/observations.csv` | 27 | Competitive benchmarks, predictions, verified outcomes |
+| Codes | `data/codes.csv` | 19 | Controlled vocabulary + three-Is framework code |
+
+---
+
+## Key Finding
+
+Aberdeen estimated in July 1997 that **Baan's Orgware enjoyed a 12–18 month lead over SAP's Business Engineer** and a **18–24 month lead over Oracle's Designer 2000** in business process modeling capability for ERP implementation. This is one of the most precisely quantified analyst predictions in the archive batch.
+
+**Actual outcome (verified):** Baan collapsed financially and was acquired in 2000. SAP became the dominant ERP vendor. The technology lead did not translate into market survival.
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+obs = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+# Show prediction vs. outcome pairs
+predictions = obs[obs['observation_type'] == 'viability-prediction']
+outcomes = obs[obs['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(predictions)}")
+print(f"Verified outcomes: {len(outcomes[outcomes['confidence']=='verified'])}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. (1997, July 1). *Vertical Industry Solutions: Baan Leads In Innovation* (Volume 10, Number 8). Aberdeen Group, Inc., Boston, Massachusetts. Archived at https://web.archive.org/web/19971007154415/http://www.aberdeen.com:80/secure/viewpnts/1997/v10n8/v10n8.htm
+
+**DOI:** [PENDING — assign via Zenodo]
+
+---
+
+## Methodology Summary
+
+This Market Viewpoint uses Aberdeen's standard competitive profiling methodology: vendor selection criteria, comparative capability matrix (three-I's framework), and head-to-head technology benchmarking of modeling tools (Orgware vs. SAP BE vs. Oracle Designer 2000). The study's analytical framework — Interface, Integration, Innovation — provides a tiered evaluation model applicable to modern enterprise software assessments.

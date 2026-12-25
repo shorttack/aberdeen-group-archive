@@ -1,0 +1,6 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
+"tandem-nonstop","Tandem NonStop fault-tolerant systems","architecture","Tandem / Compaq / HP","1974-present","production","active","2026-kastner-fault-tolerant-wars",""
+"stratus-continuous-processing","Stratus Continuous Processing","architecture","Stratus Computer","1980s-present","production","mature","2026-kastner-fault-tolerant-wars",""
+"ibm-system-88","IBM System 88","fault-tolerant-system","IBM Corporation (OEM from Stratus)","1985-1990s","production-shipping-OEM","legacy-end-of-life","2026-kastner-fault-tolerant-wars",""
+"dectp","DECtp (Digital Transaction Processing)","transaction-processing","Digital Equipment Corporation","1980s-1990s","strategic OLTP initiative","legacy-discontinued","2026-kastner-fault-tolerant-wars",""
+"vaxft-3000","VAXft 3000","platform","DEC","1990-1998","new-product","legacy-discontinued","2026-kastner-fault-tolerant-wars",""

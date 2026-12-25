@@ -1,7 +1,7 @@
 "entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
 "peter-s-kastner","Peter S. Kastner","person","IT-analyst","active","","1969-present","sia-compaq-vows-support-himalaya-post-hp-21421a","Aberdeen Group analyst quoted on HP-Compaq customer impact"
 "aberdeen-group","Aberdeen Group","firm","IT-research","acquired","Harte-Hanks (2007); Spiceworks Ziff Davis","1988-present","sia-compaq-vows-support-himalaya-post-hp-21421a","Kastner employer 2002"
-"compaq-computer","Compaq Computer","company","PC-and-server","acquired","HP (2002)","1982-2002","sia-compaq-vows-support-himalaya-post-hp-21421a","Subject of article; about to merge with HP"
+"compaq","Compaq Computer","company","PC-and-server","acquired","HP (2002)","1982-2002","sia-compaq-vows-support-himalaya-post-hp-21421a","Subject of article; about to merge with HP"
 "hewlett-packard","Hewlett-Packard","company","computer-and-printer","split","HP Inc. and Hewlett Packard Enterprise (2015)","1939-2015","sia-compaq-vows-support-himalaya-post-hp-21421a","Acquirer in Compaq merger"
 "tandem-computers","Tandem Computers","company","fault-tolerant-computing","acquired","Compaq (1997), then HP (2002)","1974-2002","sia-compaq-vows-support-himalaya-post-hp-21421a","Original Himalaya creator; absorbed by Compaq 1997, then HP 2002"
 "nasdaq-stock-market","The Nasdaq Stock Market","company","stock-exchange","active","Nasdaq Inc.","1971-present","sia-compaq-vows-support-himalaya-post-hp-21421a","Major Compaq Himalaya customer; CIO confirmed support continuity"

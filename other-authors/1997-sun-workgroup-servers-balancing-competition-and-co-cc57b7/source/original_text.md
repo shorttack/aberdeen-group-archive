@@ -1,1 +1,107 @@
-IyBTdW4gV29ya2dyb3VwIFNlcnZlcnM6IEJhbGFuY2luZyBDb21wZXRpdGlvbiBhbmQgQ29leGlzdGVuY2UgV2l0aCBXaW50ZWwgUml2YWxzCgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MDEzMTA2MTMzNi9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9hYnN0cmFjdC85NzA5MDE2MC5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAxOTk3LTA5LTAxCj4gQXV0aG9yOiBBYmVyZGVlbiBHcm91cCAoUm9iZXJ0IERvcmluKQoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqQWJzdHJhY3Q6IFByb2R1Y3QgVmlld3BvaW50KgoqVm9sdW1lIDEwL051bWJlciAxOSoKCioqU3VuIFdvcmtncm91cCBTZXJ2ZXJzOiBCYWxhbmNpbmcgQ29tcGV0aXRpb24gYW5kIENvZXhpc3RlbmNlIFdpdGggV2ludGVsIFJpdmFscyoqCgpTdW4ncyBhZ2dyZXNzaXZlIG1vdmUgaW50byB0aGUgY29tbWVyY2lhbCBzZXJ2ZXIgbWFya2V0IGhhcyBiZWVuIHJlaW5mb3JjZWQgYnkgaXRzIGFubm91bmNlbWVudCBvZiB0aGUgRW50ZXJwcmlzZSA0NTAgd29ya2dyb3VwIHNlcnZlciwgaW4gZGlyZWN0IGNvbXBldGl0aW9uIHdpdGggSW50ZWwgc2VydmVycyBmcm9tIENvbXBhcSwgRGVsbCwgSGV3bGV0dC1QYWNrYXJkIGFuZCBJQk0uIE90aGVyIHJlY2VudCBhbm5vdW5jZW1lbnRzIHJlZ2FyZGluZyBTb2xhcmlzIG9wZXJhdGluZyBzeXN0ZW0gZW5oYW5jZW1lbnRzIHBvc2l0aW9uIFN1biB0byBjb21wZXRlIGFnYWluc3QgTWljcm9zb2Z0IGFuZCBpdHMgV2luZG93cyBOVCBvcGVyYXRpbmcgZW52aXJvbm1lbnQgaW4gdGhlIGhpZ2gtdm9sdW1lIHdvcmtncm91cCBjb21wdXRpbmcgbWFya2V0LgoKQWJlcmRlZW4gZXhhbWluZXMgU3VuJ3MgcHJvZHVjdCBzdHJhdGVneSBvbiBzZXZlcmFsIGZyb250cyDigJQgcGVyZm9ybWFuY2UgYW5kIHNjYWxhYmlsaXR5OyByZWxpYWJpbGl0eTsgZWFzZS1vZi11c2U7IFBDIGludGVyb3BlcmFiaWxpdHk7IGFwcGxpY2F0aW9ucyBhdmFpbGFiaWxpdHk7IHNlcnZpY2UgYW5kIHN1cHBvcnQ7IGFuZCBwcmljZSDigJQgYW5kIGNvbmNsdWRlcyB0aGF0IFN1bidzIGxhdGVzdCBvZmZlcmluZ3MgaW5jbHVkZSB0aGUgbmVjZXNzYXJ5IGZlYXR1cmVzIHRvIGNvbXBldGUgZWZmZWN0aXZlbHkgYWdhaW5zdCBXaW50ZWwgc2VydmVycy4gQWJlcmRlZW4gYmVsaWV2ZXMgU3VuJ3MgYWJpbGl0eSB0byBjb2V4aXN0IGVmZmVjdGl2ZWx5IHdpdGggV2luZG93cy1iYXNlZCBjbGllbnRzIGFuZCBzZXJ2ZXJzIHdpbGwgZW5oYW5jZSBpdHMgY29tcGV0aXRpdmUgcG9zaXRpb24gYWdhaW5zdCBvdGhlciBVbml4IHN1cHBsaWVycyBhbmQgYWxsb3cgU3VuIHRvIHRha2UgdGhlIGluc2lkZSB0cmFjayBhcyBhIFVuaXggc3RhbmRhcmQgZm9yIDY0LWJpdCBjb21wdXRpbmcuCgpTbywgd2hpbGUgU3VuIG1hbmFnZW1lbnQgY29udGludWVzIHRvIGZpZ2h0IHRoZSB2ZXJiYWwgd2FycyBhZ2FpbnN0IHRoZSBtYXJrZXRpbmcgbXVzY2xlIG9mIE1pY3Jvc29mdCwgU3VuIGlzIGFkYXB0aW5nIGl0cyBzdGFuY2UgcmVnYXJkaW5nIEludGVsIGFuZCwgaW4gZmFjdCwgaGFzIHN0cmVuZ3RoZW5lZCBpdHMgU29sYXJpcy1vbi1JbnRlbCBzdG9yeSB2aWEgYSBwYXJ0bmVyc2hpcCB3aXRoIE5DUi4gQWJlcmRlZW4gaXMgZW5jb3VyYWdlZCBieSBTdW4ncyBtYXJrZXRpbmcgbWVzc2FnZXMgYW5kIGl0cyB1bmRlcnN0YW5kaW5nIHRoYXQgdG8gcGxheSBlZmZlY3RpdmVseSBpbiB0aGUgZW50ZXJwcmlzZSBtYXJrZXQsIGl0IHdpbGwgbmVlZCB0byBjb2V4aXN0IGVmZmVjdGl2ZWx5IHdpdGggaXRzIHJpdmFscy4KCipSb2JlcnQgRG9yaW4qCipDb250YWN0IEFiZXJkZWVuKgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAxOTk3LXN1bi13b3JrZ3JvdXAtc2VydmVycy1iYWxhbmNpbmctY29tcGV0aXRpb24tYW5kLWNvLWNjNTdiNyB8CnwgdGl0bGUgfCBTdW4gV29ya2dyb3VwIFNlcnZlcnM6IEJhbGFuY2luZyBDb21wZXRpdGlvbiBhbmQgQ29leGlzdGVuY2UgV2l0aCBXaW50ZWwgUml2YWxzIHwKfCBhdXRob3IgfCBBYmVyZGVlbiBHcm91cCAoUm9iZXJ0IERvcmluKSB8CnwgZGF0ZSB8IDE5OTctMDktMDEgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgVW5peC1zZXJ2ZXItc3RyYXRlZ3kgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8IHNvdXJjZV9maWxlIHwgMTk5NyBTdW4gV29ya2dyb3VwIFNlcnZlcnNfIEJhbGFuY2luZyBDb21wZXRpdGlvbiBhbmQgQ29leGlzdGVuY2UgV2l0aCBXaW50ZWwgUml2YWxzIHB2cC5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBldmFsdWF0ZXMgU3VuJ3MgRW50ZXJwcmlzZSA0NTAgd29ya2dyb3VwIHNlcnZlciBhZ2FpbnN0IFdpbnRlbCBjb21wZXRpdG9ycyBmcm9tIENvbXBhcSwgRGVsbCwgSFAsIGFuZCBJQk0gYWNyb3NzIHNldmVuIGRpbWVuc2lvbnMgaW5jbHVkaW5nIHBlcmZvcm1hbmNlLCByZWxpYWJpbGl0eSwgYW5kIHByaWNlLiBUaGUgc3R1ZHkgY29uY2x1ZGVzIFN1bidzIGxhdGVzdCBvZmZlcmluZ3MgYXJlIGNvbXBldGl0aXZlIGFuZCB0aGF0IFN1bidzIGFiaWxpdHkgdG8gY29leGlzdCB3aXRoIFdpbmRvd3MgY2xpZW50cyBnaXZlcyBpdCBhbiBhZHZhbnRhZ2Ugb3ZlciBvdGhlciBVbml4IHN1cHBsaWVycy4gQWJlcmRlZW4gcHJlZGljdHMgU3VuIGNhbiBiZWNvbWUgdGhlIGxlYWRpbmcgVW5peCBzdGFuZGFyZCBmb3IgNjQtYml0IGNvbXB1dGluZyBieSBlbWJyYWNpbmcgSW50ZWwgaW50ZXJvcGVyYWJpbGl0eSByYXRoZXIgdGhhbiBmaWdodGluZyBpdC4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IG1lZGl1bSB8IEEgY29uY2lzZSBidXQgcG9pbnRlZCBjb21wZXRpdGl2ZSBhc3Nlc3NtZW50IG9mIFN1biBhdCBhIHN0cmF0ZWdpYyBpbmZsZWN0aW9uIHBvaW50OyBBYmVyZGVlbidzIHNldmVuLWZhY3RvciBmcmFtZXdvcmsgd2FzIHdpZGVseSB1c2VkIGJ5IFN1biBzYWxlcyB0ZWFtcyB0byBjb3VudGVyIFdpbnRlbCBhcmd1bWVudHMgaW4gZW50ZXJwcmlzZSBhY2NvdW50cy4gfAp8ICoqUmVsZXZhbmNlKiogfCBsb3cgfCBUaGUgc3BlY2lmaWMgU3VuIEVudGVycHJpc2UgNDUwIHByb2R1Y3QgaXMgbG9uZyBvYnNvbGV0ZSBhbmQgU3VuIHdhcyBhY3F1aXJlZCBieSBPcmFjbGUgaW4gMjAxMDsgdGhlIFVuaXggdnMuIFdpbmRvd3Mgc2VydmVyIGRlYmF0ZSBpcyBsYXJnZWx5IHNldHRsZWQgaW4gZmF2b3Igb2YgTGludXguIFByaW1hcmlseSBvZiBoaXN0b3JpY2FsIGludGVyZXN0IGRvY3VtZW50aW5nIHRoZSBsYXRlIDE5OTBzIFVuaXgvV2luZG93cyBzZXJ2ZXIgd2Fycy4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbWVkaXVtIHwgQWJlcmRlZW4gY29ycmVjdGx5IGZvcmVzYXcgdGhhdCBjb2V4aXN0ZW5jZSB3aXRoIFdpbmRvd3MgY2xpZW50cyB3YXMgY3J1Y2lhbCDigJQgU3VuIGxhdGVyIHB1cnN1ZWQgZXhhY3RseSB0aGlzIHdpdGggU29sYXJpcyBvbiBJbnRlbC4gSG93ZXZlciwgdGhlIHByZWRpY3Rpb24gdGhhdCBTdW4gd291bGQgYmVjb21lIHRoZSBkb21pbmFudCBVbml4IDY0LWJpdCBzdGFuZGFyZCBwcm92ZWQgd3Jvbmc6IExpbnV4IGVjbGlwc2VkIFNvbGFyaXMuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogVW5peCA2NC1iaXQgc3RhbmRhcmQKLSAqKkNsYWltZWQ6KiogU3VuIGNhbiB0YWtlIGluc2lkZSB0cmFjayBhcyBVbml4IHN0YW5kYXJkIGZvciA2NC1iaXQgY29tcHV0aW5nIGlmIGl0IGNvZXhpc3RzIHdpdGggV2luZG93cyBjbGllbnRzL3NlcnZlcnMKLSAqKlllYXI6KiogMTk5NwotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAxOioqIFVuaXggNjQtYml0IHN0YW5kYXJkIGFjdHVhbCBvdXRjb21lCi0gKipSZXN1bHQ6KiogTGludXggKG5vdCBTb2xhcmlzKSBiZWNhbWUgZG9taW5hbnQgVW5peC1iYXNlZCA2NC1iaXQgcGxhdGZvcm07IFNvbGFyaXMgbWFya2V0IHNoYXJlIGRlY2xpbmVkIHN0ZWFkaWx5IGFmdGVyIDIwMDAKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIExpbnV4IGRpc3BsYWNlZCBTb2xhcmlzIGFzIHByZWZlcnJlZCBlbnRlcnByaXNlIFVuaXg7IFN1biBtYXJrZXQgc2hhcmUgY29sbGFwc2VkIDIwMDHigJMyMDEwOyBTdW4gYWNxdWlyZWQgYnkgT3JhY2xlIDIwMTAKCioqUHJlZGljdGlvbiAyOioqIFNvbGFyaXMtb24tSW50ZWwgY29leGlzdGVuY2Ugc3RyYXRlZ3kKLSAqKkNsYWltZWQ6KiogTkNSIHBhcnRuZXJzaGlwIHN0cmVuZ3RoZW5zIFNvbGFyaXMtb24tSW50ZWwgc3Rvcnk7IGNvZXhpc3RlbmNlIHdpdGggV2ludGVsIHdpbGwgZW5oYW5jZSBTdW4ncyBjb21wZXRpdGl2ZSBwb3NpdGlvbgotICoqWWVhcjoqKiAxOTk3Ci0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDI6KiogU29sYXJpcy1vbi1JbnRlbCBhY3R1YWwgb3V0Y29tZQotICoqUmVzdWx0OioqIE9yYWNsZSBkaXNjb250aW51ZWQgU29sYXJpcyB4ODYgZGV2ZWxvcG1lbnQgYXJvdW5kIDIwMTc7IHN0cmF0ZWd5IHVsdGltYXRlbHkgZmFpbGVkIHRvIGdhaW4gbWVhbmluZ2Z1bCBtYXJrZXQgc2hhcmUgdnMgTGludXgKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFNvbGFyaXMgb24gSW50ZWwgbmV2ZXIgZ2FpbmVkIGNyaXRpY2FsIG1hc3M7IE9yYWNsZSBlZmZlY3RpdmVseSBlbmRlZCB0aGUgZWZmb3J0IHBvc3QtYWNxdWlzaXRpb24KCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICg4KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBTdW4gTWljcm9zeXN0ZW1zIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgT3JhY2xlIENvcnBvcmF0aW9uIHwKfCBDb21wYXEgQ29tcHV0ZXIgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBIZXdsZXR0LVBhY2thcmQgfAp8IERlbGwgSW5jLiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEhld2xldHQtUGFja2FyZCB8IGNvbXBhbnkgfCBzcGxpdCB8IEhQIEluYy4gYW5kIEhld2xldHQgUGFja2FyZCBFbnRlcnByaXNlIHwKfCBJQk0gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBNaWNyb3NvZnQgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBOQ1IgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhhcnRlLUhhbmtzIHRoZW4gQWJlcmRlZW4gU3RyYXRlZ3kgJiBSZXNlYXJjaCB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDUpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFN1biBFbnRlcnByaXNlIDQ1MCB8IHBsYXRmb3JtIHwgU3VuIE1pY3Jvc3lzdGVtcyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFN1biBTb2xhcmlzIE9TIHwgcGxhdGZvcm0gfCBTdW4gTWljcm9zeXN0ZW1zIC8gT3JhY2xlIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgU29sYXJpcyBvbiBJbnRlbCAoeDg2KSB8IHBsYXRmb3JtIHwgU3VuIE1pY3Jvc3lzdGVtcyAvIE9yYWNsZSB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFdpbmRvd3MgTlQgU2VydmVyIHwgcGxhdGZvcm0gfCBNaWNyb3NvZnQgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgU1BBUkMgQXJjaGl0ZWN0dXJlIHwgcGxhdGZvcm0gfCBTdW4gTWljcm9zeXN0ZW1zIC8gT3JhY2xlIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDExCi0gQnkgdHlwZTogc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDIpLCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDEpLCBleHBlcnQtb3BpbmlvbiAoMiksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgyKSwgYWN0dWFsLW91dGNvbWUgKDQpCgo+ICoqTm90ZToqKiBUaGlzIHN0dWR5IGlzIGFuIGFic3RyYWN0L3Nob3J0IGRvY3VtZW50ICgyMjIgd29yZHMpLiBUaGUgZnVsbC1sZW5ndGggUHJvZHVjdCBWaWV3cG9pbnQgcmVwb3J0IHRleHQgd2FzIG5vdCBhcmNoaXZlZCBhdCB0aGUgV2F5YmFjayBNYWNoaW5lIFVSTDsgb25seSB0aGUgYWJzdHJhY3Qgd2FzIHByZXNlcnZlZC4gVGhlIG9ic2VydmF0aW9ucyBhYm92ZSBhcmUgZGVyaXZlZCBmcm9tIHRoZSBjb21wbGV0ZSBhYnN0cmFjdCB0ZXh0Lgo=
+# Sun Workgroup Servers: Balancing Competition and Coexistence With Wintel Rivals
+
+> Archived from: https://web.archive.org/web/19980131061336/http://www.aberdeen.com:80/research/abstract/97090160.htm
+> Original publication date: 1997-09-01
+> Author: Aberdeen Group (Robert Dorin)
+
+---
+
+## Original Document Text
+
+*Abstract: Product Viewpoint*
+*Volume 10/Number 19*
+
+**Sun Workgroup Servers: Balancing Competition and Coexistence With Wintel Rivals**
+
+Sun's aggressive move into the commercial server market has been reinforced by its announcement of the Enterprise 450 workgroup server, in direct competition with Intel servers from Compaq, Dell, Hewlett-Packard and IBM. Other recent announcements regarding Solaris operating system enhancements position Sun to compete against Microsoft and its Windows NT operating environment in the high-volume workgroup computing market.
+
+Aberdeen examines Sun's product strategy on several fronts — performance and scalability; reliability; ease-of-use; PC interoperability; applications availability; service and support; and price — and concludes that Sun's latest offerings include the necessary features to compete effectively against Wintel servers. Aberdeen believes Sun's ability to coexist effectively with Windows-based clients and servers will enhance its competitive position against other Unix suppliers and allow Sun to take the inside track as a Unix standard for 64-bit computing.
+
+So, while Sun management continues to fight the verbal wars against the marketing muscle of Microsoft, Sun is adapting its stance regarding Intel and, in fact, has strengthened its Solaris-on-Intel story via a partnership with NCR. Aberdeen is encouraged by Sun's marketing messages and its understanding that to play effectively in the enterprise market, it will need to coexist effectively with its rivals.
+
+*Robert Dorin*
+*Contact Aberdeen*
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 1997-sun-workgroup-servers-balancing-competition-and-co-cc57b7 |
+| title | Sun Workgroup Servers: Balancing Competition and Coexistence With Wintel Rivals |
+| author | Aberdeen Group (Robert Dorin) |
+| date | 1997-09-01 |
+| type | market-study |
+| subject_domain | Unix-server-strategy |
+| methodology | industry-analysis, competitive-profiling, expert-opinion |
+| source_file | 1997 Sun Workgroup Servers_ Balancing Competition and Coexistence With Wintel Rivals pvp.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group evaluates Sun's Enterprise 450 workgroup server against Wintel competitors from Compaq, Dell, HP, and IBM across seven dimensions including performance, reliability, and price. The study concludes Sun's latest offerings are competitive and that Sun's ability to coexist with Windows clients gives it an advantage over other Unix suppliers. Aberdeen predicts Sun can become the leading Unix standard for 64-bit computing by embracing Intel interoperability rather than fighting it.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | A concise but pointed competitive assessment of Sun at a strategic inflection point; Aberdeen's seven-factor framework was widely used by Sun sales teams to counter Wintel arguments in enterprise accounts. |
+| **Relevance** | low | The specific Sun Enterprise 450 product is long obsolete and Sun was acquired by Oracle in 2010; the Unix vs. Windows server debate is largely settled in favor of Linux. Primarily of historical interest documenting the late 1990s Unix/Windows server wars. |
+| **Prescience** | medium | Aberdeen correctly foresaw that coexistence with Windows clients was crucial — Sun later pursued exactly this with Solaris on Intel. However, the prediction that Sun would become the dominant Unix 64-bit standard proved wrong: Linux eclipsed Solaris. |
+
+### Prescience Detail
+
+**Prediction 1:** Unix 64-bit standard
+- **Claimed:** Sun can take inside track as Unix standard for 64-bit computing if it coexists with Windows clients/servers
+- **Year:** 1997
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** Unix 64-bit standard actual outcome
+- **Result:** Linux (not Solaris) became dominant Unix-based 64-bit platform; Solaris market share declined steadily after 2000
+- **Confidence:** verified
+- **Notes:** Linux displaced Solaris as preferred enterprise Unix; Sun market share collapsed 2001–2010; Sun acquired by Oracle 2010
+
+**Prediction 2:** Solaris-on-Intel coexistence strategy
+- **Claimed:** NCR partnership strengthens Solaris-on-Intel story; coexistence with Wintel will enhance Sun's competitive position
+- **Year:** 1997
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Solaris-on-Intel actual outcome
+- **Result:** Oracle discontinued Solaris x86 development around 2017; strategy ultimately failed to gain meaningful market share vs Linux
+- **Confidence:** verified
+- **Notes:** Solaris on Intel never gained critical mass; Oracle effectively ended the effort post-acquisition
+
+### Entities Referenced (8)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Sun Microsystems | company | acquired | Oracle Corporation |
+| Compaq Computer | company | acquired | Hewlett-Packard |
+| Dell Inc. | company | active | — |
+| Hewlett-Packard | company | split | HP Inc. and Hewlett Packard Enterprise |
+| IBM | company | active | — |
+| Microsoft Corporation | company | active | — |
+| NCR Corporation | company | active | — |
+| Aberdeen Group | firm | acquired | Harte-Hanks then Aberdeen Strategy & Research |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Sun Enterprise 450 | platform | Sun Microsystems | emerging | obsolete |
+| Sun Solaris OS | platform | Sun Microsystems / Oracle | mature | legacy-supported |
+| Solaris on Intel (x86) | platform | Sun Microsystems / Oracle | emerging | obsolete |
+| Windows NT Server | platform | Microsoft | mature | obsolete |
+| SPARC Architecture | platform | Sun Microsystems / Oracle | mature | legacy-supported |
+
+### Observation Summary
+
+- Total observations: 11
+- By type: strategy-classification (2), technology-assessment (1), expert-opinion (2), viability-prediction (2), actual-outcome (4)
+
+> **Note:** This study is an abstract/short document (222 words). The full-length Product Viewpoint report text was not archived at the Wayback Machine URL; only the abstract was preserved. The observations above are derived from the complete abstract text.

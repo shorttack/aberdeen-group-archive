@@ -1,0 +1,6 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
+"relational-database","Relational Database Management Systems (RDBMS)","database","Oracle/Informix/Sybase/IBM-DB2","1980s-present","emerging","active","2026-kastner-database-decade-rdbms",""
+"tpc-benchmark","TPC (Transaction Processing Performance Council) Benchmarks","benchmark","Transaction Processing Performance Council (TPC)","1988-present","emerging standard","{'lifecycle_current': 'active', 'notes': 'TPC (Transaction Processing Performance Council) benchmarks (TPC-C, TPC-H, TPC-DS, TPC-E) are actively maintained and used by database vendors for performance comparison.', 'source': 'https://www.tpc.org/information/benchmarks5.asp'}","2026-kastner-database-decade-rdbms",""
+"debit-credit-benchmark","Debit-Credit benchmark (DC/ET1/TP1)","performance-benchmark","Anon-et-al / Tandem / Datamation","1985-1989","industry-defacto-standard","superseded-by-TPC-A-and-TPC-C","2026-kastner-database-decade-rdbms",""
+"oracle-rdbms","Oracle Database (RDBMS)","relational-DBMS","Oracle Corporation","1979-present","industry-standard","still-shipping","2026-kastner-database-decade-rdbms",""
+"sql-server","Microsoft SQL Server","application","Microsoft","1989-present","emerging","active","2026-kastner-database-decade-rdbms",""

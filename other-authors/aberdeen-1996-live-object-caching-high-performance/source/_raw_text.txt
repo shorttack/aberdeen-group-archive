@@ -1,0 +1,250 @@
+The Wayback Machine - https://web.archive.org/web/19970604112359/http://www.aberdeen.com:80/secure/viewpnts/v9n15/v9n15.htm
+
+
+
+
+Volume 9 / Number 15
+August 13, 1996
+
+
+                                   Live Object Caching: High-Performance for Object/Relational Applications
+Forward-looking organizations seeking to build next-generation object-oriented (OO) applications using data encapsulation on top of existing relational databases have been stymied by
+performance bottlenecks. Conﬂict between the two models has resulted in a cumbersome runtime conversion process that slows response times -- and has constrained the deployment of
+advanced, object-oriented applications.
+
+To obtain a higher throughput, some organizations have implemented a process by which they store frequently used objects in memory, eliminating the delay of extracting them from a
+database. This innovative approach is called live object caching. This approach allows IS to gain all the beneﬁts of object technology -- easier maintenance, modular software, and a better
+way to model business processes -- while preserving their investments in relational systems. An early supplier of tools that facilitate this design practice is Persistence Software. Aberdeen
+believes that this practice of live object caching provides signiﬁcant advantages and makes the combination of pure object-oriented application code and the RDBMS a desirable production
+systems strategy.
+
+
+
+Executive Summary
+Objects have emerged from the development lab and niche-oriented trade shows to become a central part of mainstream software development. First adopted by independent software
+vendors (ISVs), object technology is being used by IS to build ﬂexible client-server and internet applications that can be closely mapped to existing business processes. Additionally, these
+object-oriented applications have been proven to be easier to maintain than their traditional, procedurally-crafted counterparts.
+
+While objects at the application level have met with widespread industry acceptance, the object database (ODBMS) has not lived up to expectations. Poor marketing and a lack of a value
+proposition have relegated the ODBMS to a few narrow markets. Instead, IS decision makers have elected to continue to invest in the relational DBMS. In Aberdeen’s view, the architecture
+of the future, therefore, will combine object-oriented application code running on top of database engines from the existing relational suppliers.
+
+When using this approach, however, the objects that encapsulate data must be mapped into a relational table to be stored persistently, and then reassembled at runtime -- resulting in a
+substantial overhead. The application servers on which this mapping and object reassembly takes place are often the limiting factor on performance for distributed applications. Developers
+observing this phenomenon have wondered -- and rightly so -- what will happen to response times when multimedia Internet-based applications built with objects are integrated with existing
+relational datastores.
+
+One way to alleviate this problem is to use live object caching to retain a select number of core business objects -- along with their encapsulated data -- in memory. These core business
+objects need to be accessed on an ongoing basis for nearly every transaction. Live object caching is particularly useful where an end-user needs to access and analyze multiple pieces of
+information before committing a transaction. This is particularly poignant with the recent dramatic reductions in memory pricing and the availability of 64-bit in-memory architectures.
+
+Aberdeen believes that live object caching represents a critical breakthrough in making object/relational applications viable for commercial systems. IS executives looking to merge object
+applications with relational databases need to understand and consider this important technology before proceeding with their next development initiative.
+
+
+
+Advantages of Object Technology
+Object technology has captured the mindshare and budgets of developers, IS executives and operational managers alike. In the race to build, deploy and continually enhance strategic
+business applications, object-oriented development has several important advantages over traditional procedural programming techniques. These advantages include:
+
+     • Alignment of applications with existing business processes. Because objects combine both functionality and data in a self-contained module, developers can embed business rules
+     directly in an application. By reusing the same objects across multiple applications, rules can be consistently enforced across the enterprise.
+
+     • Acceleration of application enhancement and modiﬁcation. Applications must constantly change to meet shifting business conditions. The component-based architecture of object-
+     oriented programs eliminates the complexity of "spaghetti code." Internal modiﬁcations to an object are isolated from the rest of the application. And
+     because one object can be shared by multiple applications, a single change can simultaneously update several applications.
+
+     • Partitioning of software for distributed systems. Objects that encapsulate both data and software logic are inherently modular. Thus, object-oriented applications are ideal for being
+     separated into logical components and distributed across a network. Aberdeen’s ﬁeld research consistently shows that the ability to deploy data and functionality closer to the end-user is
+     a major motivation for transitioning to object technology.
+
+     • The architecture of the Internet. The next-generation applications being deployed on intranets and the Internet will be object-oriented. Sun Microsystems’ Java development language,
+     the de facto standard for internet applications, is an object language. The multimedia aspect of internet applications mandate the use of objects.
+
+
+
+Distributed Object Applications Married to Relational Databases
+As object technology emerges as the development methodology for the late 1990s and IS decision makers increase their purchases of OO tools and languages, object databases have been
+noticeably absent from mainstream business applications. Quite simply, the ODBMS suppliers failed to demonstrate to users a clear economical advantage for using their products.
+Additionally, for a long time most object databases lacked features viewed as critical to commercial applications, including multithreading, SMP support, excellent OLTP performance and
+distributed database features. ODBMSs have failed to capture a signiﬁcant portion of the commercial applications market.
+
+The market has continued to buy relational technology. This investment not only includes database engines, it extends to the current portfolio of applications and the programmer skillsets of
+virtually every IS organization, systems integrator and independent software vendor worldwide. While object-oriented methodologies and development tools represent the wave of the future,
+the relational database is here to stay. New solutions will layer object-oriented application code on top of a relational engine that can store complex datatypes. The simple truth is that today’s
+business applications need to combine the object and relational models.
+
+
+
+The Performance Clash Between Objects and RDBMS
+Relational databases were originally designed to store a relatively limited set of data types (integers, scientiﬁc ﬂoating-point, character strings, date/time, and money) in a table format. They
+were not designed to store more complex data types, such as voice, video or image, nor were they built to manage the software algorithms that are included in objects. Although leading
+RDBMS suppliers have made several complex data type extensions to their base level products, an "impedance mismatch" still exists between the relational datastore and object
+programming models.
+In the object programming model, data is always associated (i.e. encapsulated) with the methods or algorithms for manipulating the data. In a sense, the data is always "live" and therefore
+traditional procedures to read and write the data are not used. As a result, to date the issues of data initialization and data persistence have only been partially solved.
+
+To store objects in a conventional relational format, each object needs to be broken down into its individual data elements and functional algorithms. These components must then be mapped
+to a corresponding column in a relational table. As these objects are called at runtime, they must be extracted from the database, reassembled, and placed in memory before they can be used
+by an application.
+
+The application server upon which this mapping takes place often becomes a bottleneck. This problem is most glaring when objects are used in OLTP systems. As a result, IS decision makers
+have been in a quandary -- "Do I deploy object-oriented applications on top of my RDBMS and suffer a signiﬁcant performance hit, or do I keep the high throughput of a pure relational
+system and miss out on all the beneﬁts objects offer?"
+
+Distributed applications and the growing need to begin deploying Internet-based applications only make this performance issue more pressing. IS executives are under intense pressure to
+develop high-performance, multimedia, Java-based applications, but loath the idea of having to maintain a parallel, Internet-only database when the same information already exists in
+relational systems.
+
+
+
+The 80/20 Rule
+Fortunately, once retrieved from the database and reassembled, objects do not have to be ﬂushed from memory after each use. It is possible to cache these objects in memory on the
+application server, where they can be quickly accessed by an application. This "live object caching" eliminates the object-relational performance penalty by removing the bottleneck at the
+application server. It is important to understand that the live object cache is an application cache -- not a simple data cache. The object or application cache contains software algorithms as
+well as data.
+
+For large systems, however, it is often impractical to keep all the objects associated with an application (or a suite of applications) in memory all the time. At issue therefore, is to determine
+which objects should be cached and which can be read from the database on an ad hoc basis.
+
+For many applications, a small number of objects are in constant use while the vast majority are accessed only occasionally. Working together, developers and end-users can identify a core
+set of business objects that are candidates for caching. Typically, these core objects represent the basic products and services a company sells to its customers. To answer a customer’s
+question, for example, a service representative requires dynamic access to all of these objects. For an airline it may be the daily ﬂights it provides, for an insurance ﬁrm it would be the
+various policies it offers. Individual customer objects, which are accessed less frequently, would not be part of these core business objects.
+
+The long delay in reading into memory the hundreds or thousands of core business objects that might be needed to conduct a transaction is avoided through caching. The single object that
+represents an individual customer can then be accessed on an as needed basis for that particular transaction, without affecting performance signiﬁcantly. Once completed, the customer object
+is ﬂushed from memory, while the core business objects remain available for the next transaction. (See Figure 1.)
+
+These core business objects have several aspects in common:
+
+     • Highly interdependent data. The variables of one object are inherently related to the data encapsulated in other, complementary objects. For example, the actual departure time of one
+     ﬂight is dependent on ﬂight crew schedules, aircraft availability, and the arrival times of connecting ﬂights. Or, the premiums for a single insurance policy may rely on whether a
+     customer has other active policies with the ﬁrm.
+
+     • Changes are infrequent and controlled. Typically, the products and services sold by a company remain relatively constant. As a result, the objects used to represent these products and
+     services only need to be updated on a weekly or daily basis, rather than second-by-second. These objects are often accessed and read, but very rarely updated and written to the database.
+     Caching these objects, therefore, makes sense.
+
+     • Used in most transactions. The majority of transactions, whether they involve a customer, a supplier, or are internal to the organization, involve a companies products and services.
+
+     • Used by multiple applications. A wide variety of systems, including billing, inventory and customer support, need information on an organization’s products and services. These
+     product/service objects can therefore be reused across many applications.
+
+When an object meets the above criteria, it is an ideal candidate for being cached in memory. Using live object caching, user organizations can build object/relational systems that deliver
+high performance.
+
+
+
+One Solution: Persistence
+Aberdeen has observed that Persistence Software, Inc. of San Mateo, CA is the preeminent provider of tools that enable live object caching. Speciﬁcally, Persistence provides two products,
+the Object Builder and the Object Server, that make live object caching a reality for its customers.
+
+The Object Builder is Persistence’s original product and is used to create the mapping structure between object-oriented application code and relational databases. The Object Builder was
+introduced in 1991 and can map C++ code to a wide range of RDBMS engines, including Informix, Oracle, Sybase, SQL Server and ODBC. A number of C++ compilers are supported,
+including CenterLine’s ObjectCenter, Hewlett-Packard’s SoftBench, IBM C++, Sun’s SparcWorks, and Microsoft’s Visual C++. Persistence has plans to add Java support by the end of 1996.
+By automating the object-to-relational mapping process, Persistence allows its customers to reduce the total time and expenses required to build new C++ applications by an average of 30%.
+
+
+
+
+Perhaps even more valuable, however, is the Persistence Object Server, which is the runtime product that enables core business objects to be cached in memory and shared by multiple
+applications distributed across the network.
+
+Once the object-to-relational mapping has been deﬁned and the objects themselves generated by the Object Builder, the developer then links these objects to the Object Server and identiﬁes
+which objects are to be cached. The Object Server is responsible for maintaining the core business object cache on the application server, as well as providing access to less-frequently
+accessed objects stored in the database.
+Additionally, the Object Server ensures the integrity of objects through such facilities as optimistic and pessimistic object locking and unique naming for each object. The Object Server also
+supports read-only and read-write transactions. It is important that integrity be enforced at the object level rather than the database level because objects may have references to multiple
+tables within a database, or even multiple databases. Other important features of Persistence’s solution include:
+
+     • Multiple database support. Developers can build objects that simultaneously connect to several databases.
+
+     • Distributed application support. Persistence allows the objects comprising an application to be dynamically deployed on multiple server and client platforms.
+
+     • Native database access. This capability allows applications to take advantage of the unique functionality of each database product and improves performance.
+
+One present limitation of the Object Server is that it allows only one client per application or object cache. This issue will be solved with the introduction of the company’s TransApp Server
+product, which is slated for late 1996. The TransApp server will allow multiple clients to simultaneously access the same cache. To get around this problem in the meantime, some
+Persistence customers have modiﬁed the Object Server on their own to support multiple clients per cache.
+
+Aberdeen believes Persistence has distinct advantages over alternative solutions. While competitors such as Object Design and ONTOS provide object-to-relational mapping tools, these
+suppliers either require the purchase of an ODBMS as part of the solution or have not devoted the same resources to object caching as Persistence. All-in-one solutions from the likes of Forte
+and Dynasty have been used successfully, but do not have the same openness as Persistence’s products, which work with a wide variety of databases and development tools, nor do they
+support a pure object programming model. And, many of the dedicated, pure object tools providers that provide object-relational mapping support, such as ParcPlace, have yet to achieve the
+size and/or ﬁnancial stability mandated by many IS decision makers.
+
+The technical advantages of Persistence’s solution has not gone unnoticed. It has been used in several high-proﬁle projects, including the AT&T ASOS initiative. Its products are currently
+resold by Sybase and SunSoft, and Aberdeen expects additional partnerships in the future.
+
+
+
+Other Tools Needed To Build
+Distributed Live Object Caching
+Applications
+Persistence’s Object Builder and Object Server are not used in a vacuum. Several other elements are required to build next-generation applications that take advantage of live object caching.
+Aberdeen provides the following list of items that should be considered:
+
+     • A robust compile-edit-debug toolset. For Persistence, this needs to be a C++-based at present, with support for Java, Visual Basic and ActiveX expected in the future.
+
+     • An object modeling tool. Persistence will work with Rational Rose, Paradigm+, STP/OMT and OMTool.
+
+     • An object request broker (ORB). For distributed applications, an ORB will route a client’s request to the server object(s) that provide the required service, regardless of where those
+     objects are located on the network, and then deliver the response back to the client. Persistence will work with Iona’s Orbix product as well as SunSoft’s NEO, Visigenic and Expersoft.
+
+     • A transaction monitor. Persistence supports Encina, Top End, and Tuxedo.
+
+     • The right skillsets. Developing next-generation object/relational systems is no simple task. To build object-oriented applications, entirely new methodologies must be learned by the
+     programming staff. Additionally, determining which objects are appropriate for caching requires excellent database architecting capabilities. Aberdeen recommends that organizations
+     new to objects and C++ invest heavily in developer retraining and/or hire outside experts before building OO applications.
+
+
+
+Not Suitable for All Applications
+
+
+
+
+In some applications live object caching provides little beneﬁts. A banking application used by tellers to update customer balances is a good example. In such a system, a customer’s record is
+read from the database, updated, and the completed transaction is then written back to the database. This is a classic OLTP system that follows a one-read, one-write model. The next
+transaction, which involves a different customer, has no need for the previous customer’s record.
+
+Where object caching is appropriate is in applications in which a transaction consists of multiple reads to one write (see Figure 2.) Typically with these systems, the end-user needs to
+perform some analysis before committing a transaction. The end-user may need to look at several pieces of interrelated data before choosing the right course of action.
+
+For example, a logistics and scheduling application for a transportation ﬁrm may allow an end-user to view several ﬂight options and connections before selecting the best routing for a
+package or passenger. Because the scheduling of a ﬂight is dependent on several factors, such as aircraft and crew availability, airport trafﬁc and weather, all this information needs to be
+available in real-time to select the best route. It is the objects representing available ﬂights and their dependencies that would cached. The object representing an individual package or
+passenger would be accessed at runtime. Additional applications that are good candidates for live object caching include network management (where the primary nodes of the network could
+be cached) and ﬁnancial trading systems, where the cached object would be the securities that are bought and sold.
+
+
+
+Conclusions
+Live object caching provides the best of both worlds. Organizations can make use of the inherent advantages of object technology while maintaining their investments in relational systems.
+Performance is no longer an impediment to deployment because the core business objects central to the application are cached on the application server. With products like Persistence’s
+Object Builder and Object Server, companies can get started today building commercially-ready object/relational systems.
+Aberdeen believes that organizations looking to deploy pure object-oriented applications that encapsulate highly interdependent data on top of existing relational systems should begin to
+evaluate live object caching. This recommendation is even more important to companies looking to deploy Internet-based applications that will integrate with existing relational datastores.
+Live object caching on application servers is an important technology that will be an increasingly important factor in determining the success of next-generation strategic business
+applications.
+
+
+
+
+                                                           AberdeenGroup, Inc.
+                                                           One Boston Place               Contact Information:
+                                                           Boston, Massachusetts          Susan Rinehart, Client Services Manager(direct #: 617.854.5212)
+                                                           02108 USA                      David Borde, Marketing Manager (direct #: 617.854.5226)
+                                                           Tel: 617.723.7890              Email: rinehart@aberdeen.com or borde@aberdeen.com
+                                                           Fax: 617.723.7897
+
+
+The trademarks and registered trademarks of the corporationsmentioned in this publication are the property of their respective holders. Unless otherwise noted, the entire contents of this publication are copyrightedby Aberdeen
+Group, Inc. and may not be reproduced, stored in a retrieval system,or transmitted in any form or by any means without prior written consent of thepublisher.
+
+Copyright © 1996 Aberdeen Group, Inc., Boston, Massachussetts
+
+                                                                  This Document is for Electronic Distribution Only
+                                                                               -- DO NOTCOPY --
+

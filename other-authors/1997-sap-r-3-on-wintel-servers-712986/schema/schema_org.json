@@ -1,1 +1,34 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJTQVAgUi8zIG9uIFdpbnRlbCBTZXJ2ZXJzOiBUbyBOVCBvciBOb3QgdG8gTlQuLi5UaGF0IGlzIHRoZSBRdWVzdGlvbiIsCiAgImRlc2NyaXB0aW9uIjogIkFiZXJkZWVuIEdyb3VwIGFuYWx5c2lzIG9mIFNBUCBSLzMgU0QgYmVuY2htYXJrIHJlc3VsdHMgb24gV2luZG93cyBOVC9JbnRlbCBzZXJ2ZXJzICgxOTk3KS4gSW5jbHVkZXMgdGhyZWUgU0FQLWNlcnRpZmllZCBiZW5jaG1hcmtzIGZyb20gSFAgYW5kIERhdGEgR2VuZXJhbCwgVFBDLUMgY29tcGFyaXNvbiBhbmFseXNpcywgYW5kIE5UIHZzIFVuaXggcGVyZm9ybWFuY2UgYW5kIHByaWNlLXBlcmZvcm1hbmNlIGFzc2Vzc21lbnQuIiwKICAiY3JlYXRvciI6IHsKICAgICJAdHlwZSI6ICJPcmdhbml6YXRpb24iLAogICAgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAiCiAgfSwKICAicHVibGlzaGVyIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIKICB9LAogICJkYXRlUHVibGlzaGVkIjogIjE5OTctMDMtMDEiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAidXJsIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMzAyNS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny9zYXAvc2FwLmh0bSIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsiU0FQIFIvMyIsICJXaW5kb3dzIE5UIiwgIldpbnRlbCIsICJJbnRlbCBQZW50aXVtIFBybyIsICJFUlAgYmVuY2htYXJraW5nIiwgIlNBUFMiLCAiT3JhY2xlNyIsICJTUUwgU2VydmVyIiwgIm1pZC1yYW5nZSBFUlAiLCAiVFBDLUMiLCAiMTk5NyJdLAogICJ0ZW1wb3JhbENvdmVyYWdlIjogIjE5OTYvMTk5NyIsCiAgInZhcmlhYmxlTWVhc3VyZWQiOiBbCiAgICAiYmVuY2htYXJrLXJlc3VsdCIsCiAgICAibWFya2V0LWRhdGEiLAogICAgInZpYWJpbGl0eS1wcmVkaWN0aW9uIiwKICAgICJ0ZWNobm9sb2d5LWFzc2Vzc21lbnQiLAogICAgInN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uIiwKICAgICJleHBlcnQtb3BpbmlvbiIKICBdCn0K
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "SAP R/3 on Wintel Servers: To NT or Not to NT...That is the Question",
+  "description": "Aberdeen Group analysis of SAP R/3 SD benchmark results on Windows NT/Intel servers (1997). Includes three SAP-certified benchmarks from HP and Data General, TPC-C comparison analysis, and NT vs Unix performance and price-performance assessment.",
+  "creator": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "datePublished": "1997-03-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://web.archive.org/web/19970604113025/http://www.aberdeen.com:80/secure/profiles/1997/sap/sap.htm",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": ["SAP R/3", "Windows NT", "Wintel", "Intel Pentium Pro", "ERP benchmarking", "SAPS", "Oracle7", "SQL Server", "mid-range ERP", "TPC-C", "1997"],
+  "temporalCoverage": "1996/1997",
+  "variableMeasured": [
+    "benchmark-result",
+    "market-data",
+    "viability-prediction",
+    "technology-assessment",
+    "strategy-classification",
+    "expert-opinion"
+  ]
+}

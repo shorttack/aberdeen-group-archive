@@ -4,5 +4,6 @@
 "microsoft-sql-server","Microsoft SQL Server","platform","Microsoft","1989-present","emerging","active","aberdeen-1996-distributed-open-rdbms-buying-guide","Growing enterprise adoption; emerged as dominant SMB/mid-market RDBMS"
 "sybase-ase","Sybase Adaptive Server Enterprise","platform","Sybase","1987-2015","mature","legacy-supported","aberdeen-1996-distributed-open-rdbms-buying-guide","Codebase licensed to Microsoft for original SQL Server; now SAP ASE"
 "informix-dynamic-server","Informix Dynamic Server","platform","Informix","1980-2001","mature","legacy-supported","aberdeen-1996-distributed-open-rdbms-buying-guide","Acquired by IBM 2001; continued as IBM Informix"
-"rdbms-olap","Relational OLAP (ROLAP)","framework","Multiple","1993-present","emerging","active","aberdeen-1996-distributed-open-rdbms-buying-guide","Aberdeen identified as next-generation DORS requirement"
+"rolap","Relational OLAP (ROLAP)","framework","Multiple","1993-present","emerging","active","aberdeen-1996-distributed-open-rdbms-buying-guide","Aberdeen identified as next-generation DORS requirement"
 "internet-database-access","Internet/Intranet Database Access","protocol","Multiple","1995-present","emerging","active","aberdeen-1996-distributed-open-rdbms-buying-guide","Core DORS evolution driver per Aberdeen analysis"
+"dors","Distributed Open Relational DBMS (DORS)","framework","Industry","1990s","emerging","rebranded","aberdeen-1996-distributed-open-rdbms-buying-guide","Kastner-era Aberdeen framing"

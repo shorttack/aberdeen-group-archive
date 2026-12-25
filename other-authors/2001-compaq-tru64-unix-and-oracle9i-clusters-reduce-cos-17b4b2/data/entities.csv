@@ -1,5 +1,5 @@
 "entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
-"compaq-computer","Compaq Computer Corporation","company","enterprise-computing","acquired","Hewlett-Packard Company","1982-2002","2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2","Acquired by HP in May 2002 for $25 billion"
+"compaq","Compaq Computer Corporation","company","enterprise-computing","acquired","Hewlett-Packard Company","1982-2002","2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2","Acquired by HP in May 2002 for $25 billion"
 "oracle-corporation","Oracle Corporation","company","enterprise-software","active","","1977-present","2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2","Database and enterprise software vendor; Oracle9i released 2001"
 "sap-ag","SAP AG","company","enterprise-software","active","SAP SE (2014 rebranding)","1972-present","2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2","Announced 'One Database' mySAP.com initiative as competing strategy"
 "hewlett-packard","Hewlett-Packard Company","company","enterprise-computing","active","HP Inc. / HPE (2015 split)","1939-2015","2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2","Acquired Compaq in May 2002; subsequently discontinued Tru64"

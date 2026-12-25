@@ -1,1 +1,38 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJUaGUgZS1CdXNpbmVzcyBTdXBwbHkgQ2hhaW46IE1lZXRpbmcgQ3VzdG9tZXIgUmVxdWlyZW1lbnRzIGluIHRoZSBJbnRlcm5ldCBFY29ub215IiwKICAiZGVzY3JpcHRpb24iOiAiVGhpcyBBYmVyZGVlbiBXaGl0ZSBQYXBlciwgc3BvbnNvcmVkIGJ5IE9yYWNsZSBDb3Jwb3JhdGlvbiwgZGVmaW5lcyB0aGUgcmVxdWlyZW1lbnRzIGZvciBhIGNvbXByZWhlbnNpdmUgZS1CdXNpbmVzcyBzdXBwbHkgY2hhaW4gc29sdXRpb24gaW4gdGhlIGVtZXJnaW5nIEludGVybmV0IGVjb25vbXkuIEFiZXJkZWVuIEdyb3VwIGFuYWx5c2lzIGlkZW50aWZpZXMgZWlnaHQgY3JpdGVyaWEgZm9yIGFuIGVmZmVjdGl2ZSBlLUJ1c2luZXNzIHN1cHBseS1jaGFpbiBzb2x1dGlvbiBcdTIwMTQgZnJvbSBJbnRlcm5ldCBjb21wdXRpbmcgYXJjaGl0ZWN0dXJlIHRvIG1vZHVsYXIgZGVzaWduIFx1MjAxNCBhbmQgY29uY2x1ZGVzIHRoYXQgT3JhY2xlIGlzIHdlbGwtcG9zaXRpb25lZCB0byBkZWxpdmVyIGEgY29tcHJlaGVuc2l2ZSwgaW50ZWdyYXRlZCBJbnRlcm5ldC1iYXNlZCBzdXBwbHktY2hhaW4gc3VpdGUuIiwKICAiY3JlYXRvciI6IHsKICAgICJAdHlwZSI6ICJQZXJzb24iLAogICAgIm5hbWUiOiAiVGltIEEuIE1pbmFoYW4iCiAgfSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIyMDAwLTAxLTE1IiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsKICAgICJlLWJ1c2luZXNzLXN1cHBseS1jaGFpbiIsCiAgICAid2hpdGUtcGFwZXIiLAogICAgIkFiZXJkZWVuIEdyb3VwIiwKICAgICJhcmNoaXZhbCByZXNlYXJjaCIsCiAgICAiSVQgaW5kdXN0cnkgYW5hbHlzaXMiCiAgXSwKICAidGVtcG9yYWxDb3ZlcmFnZSI6ICIyMDAwIiwKICAidmFyaWFibGVNZWFzdXJlZCI6IFsKICAgICJzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiIsCiAgICAidmlhYmlsaXR5LXByZWRpY3Rpb24iLAogICAgInRlY2hub2xvZ3ktYXNzZXNzbWVudCIsCiAgICAiYmVuY2htYXJrLXJlc3VsdCIKICBdLAogICJpc0FjY2Vzc2libGVGb3JGcmVlIjogdHJ1ZSwKICAiaW5jbHVkZWRJbkRhdGFDYXRhbG9nIjogewogICAgIkB0eXBlIjogIkRhdGFDYXRhbG9nIiwKICAgICJuYW1lIjogIkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUtMjQiCiAgfQp9
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "The e-Business Supply Chain: Meeting Customer Requirements in the Internet Economy",
+  "description": "This Aberdeen White Paper, sponsored by Oracle Corporation, defines the requirements for a comprehensive e-Business supply chain solution in the emerging Internet economy. Aberdeen Group analysis identifies eight criteria for an effective e-Business supply-chain solution \u2014 from Internet computing architecture to modular design \u2014 and concludes that Oracle is well-positioned to deliver a comprehensive, integrated Internet-based supply-chain suite.",
+  "creator": {
+    "@type": "Person",
+    "name": "Tim A. Minahan"
+  },
+  "datePublished": "2000-01-15",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": [
+    "e-business-supply-chain",
+    "white-paper",
+    "Aberdeen Group",
+    "archival research",
+    "IT industry analysis"
+  ],
+  "temporalCoverage": "2000",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "benchmark-result"
+  ],
+  "isAccessibleForFree": true,
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "name": "Aberdeen Group Archive-24"
+  }
+}

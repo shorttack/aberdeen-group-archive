@@ -1,0 +1,167 @@
+The Wayback Machine - https://web.archive.org/web/19991012044956/http://aberdeen.com:80/ab_reports/ecoma.htm
+
+
+
+
+Order this
+                  The Dollars and Sense of the
+115 page           New Electronic Commerce:
+report now       Business-to-Business Electronic
+for $1495.
+                     Commerce in Transition
+This report
+includes 15                           by David Alschuler
+explanatory
+illustrations.
+                 Overview
+                 Electronic Commerce (EC) is a market in transition. Many of
+                 the suppliers and products profiled in this research are new
+                 organizations who are breaking new ground. And many of
+                 the traditional suppliers of EC automation have launched
+                 significant initiatives reflecting different technical and
+                 business models and focused on this same new ground --as
+                 have most of the Enterprise Resource Planning (ERP)
+                 suppliers. New initiatives and new products have been
+                 announced every week since this research first began in
+                 March. The trade press has given significant attention to the
+                 notable successes as well the notable failures It is a period
+                 of change --of opportunity and risk closely entwined.
+
+                 The report is intended for an audience of corporate
+                 management responsible for planning and managing
+                 initiatives for electronic commerce, strategic marketing,
+                 customer satisfaction, and technology planning. It is
+                 designed to help these managers understand the potential
+                 impact of electronic commerce on their businesses, provide
+                 an overview of the technologies capable of delivering the
+                 benefits promised by electronic commerce, and profile the
+                 key suppliers and products in this market. An analytical
+                 framework is offered through which the different capabilities
+                 of products can be understood and compared. Seventeen
+                 supplier organizations are briefly profiled in the context of
+                 this framework.. We believe this will help organizations
+                 identify the technologies and attributes of EC products which
+                 are relevant to their own business requirements, so that they
+                 can more effectively plan their own EC strategy.
+
+                 This report reflects the initial findings of a continuing
+                 research program conducted by the Aberdeen Group
+                 focused on the business-to-business electronic commerce
+                 market. It represents the output of four months of effort
+                 during which interviews were conducted with the major
+                 suppliers of EC and software and end user organizations
+                 who are current or prospective users of EC automation.
+                 Aberdeen Group has recently published other reports which
+                 provide additional analysis on topics which are discussed in
+                 this report:
+
+                      Business-to-Consumer Electronic Commerce: Internet
+                      Commerce: Virtual Corporations, Real Profits
+                      (Aberdeen Group, June 1997).
+                      Customer Service/ Help Desk Automation/Sales Force
+                      Automation: Managing Customers with Next-
+                      Generation Software Applications: 1996 Edition
+                      (Aberdeen Group, June 1996).
+                      Supply Chain Automation: Infinite Resource Planning --
+                      A Manifesto for21st Century Enterprise Applications
+                      (Aberdeen Group, June 1997).
+
+
+
+                 Table of Contents
+                 Part I: An Overview of the Electronic Commerce Market
+
+                      Chapter 1: Executive Summary
+
+                      Chapter 2: What is the New Electronic Commerce?
+
+                      Chapter 3: The Payoff: The Benefits of Business-to-
+                      Business Electronic Commerce
+
+                      Chapter 4: Traditional Electronic Commerce: EDI and
+                      EFT
+
+                      Chapter 5: The Internet, The New EC, and the Future of
+                      EDI
+
+                      Chapter 6: The Promise of The New EC: Infinite
+                      Resource Planning
+                            Chapter 7: Navigation on a Churning Ocean: Choosing
+                            EC Technology Partners
+
+                      Part II: Overview of Suppliers of EC Automation
+
+                            Actra Business Systems                     Microsoft
+
+                            Ariba Technologies                         Open Market
+
+                            Aspect Development                         Premenos
+
+                            Commerce One                               SpaceWorks
+
+                            Connect                                    Sterling
+                                                                       Commerce
+                            ELEKOM
+                                                                       The EC Company
+                            Fulcrum Technologies
+                                                                       TRADE'ex
+                            General Electric Information
+                            Services                                   TSI International
+
+                            Harbinger Corporation                      US West
+                                                                       !nterprise
+
+                      Appendices
+
+                            Appendix A: Establishing Security on the Internet
+
+                            Appendix B: Electronic Commerce Terms Glossary
+
+                      List of Figures
+
+                            Figure 1: The Extended Supply Chain
+
+                            Figure 2: A Simple Model of an EDI Transaction
+
+                            Figure 3: Detailed EDI Process Flow
+
+                            Figure 4: A Typical Hub-and-Spoke EDI network –Buyer
+                            Perspective
+
+                            Figure 5: Hub-and-Spoke – the Supplier Perspective
+
+                            Figure 6: The Worldwide EDI VAN Market (1996)
+
+                            Figure 7: Electronic Commerce by the Numbers
+
+                            Figure 8: Worldwide EDI Software and Service
+                            Revenues Market Growth Estimates
+
+                            Figure 9: Trading Partner Full Systems Integration
+
+                            Figure 10: The New Electronic Commerce
+
+                            Figure 11: The Emerging Roles of EDI and The New
+                            EC
+
+                            Figure 12: Business-to-Business Electronic Commerce
+                            Suppliers
+
+                            Figure 13: The Business Process Functionality of New
+                            EC Applications
+
+                            Figure 14: Key Technical Standards
+
+                            Figure 15: Encryption and Authentication using
+                            Public/Private Key Technology
+
+
+                      Click here to order The Dollars and Sense of the
+                      New Electronic Commerce
+
+
+
+Aberdeen Group, One Boston Place, Boston, MA 02108
+All material copyright © 1996-1999 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+

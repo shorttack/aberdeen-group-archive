@@ -1,1 +1,114 @@
-IyBMaXZpbmcgd2l0aCBXaW5kb3dzIFhQIE1lZGlhIFBsYXllciBhbmQgV2lyZWxlc3MgU3VwcG9ydAoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCBgMjAwMS1saXZpbmctd2l0aC13aW5kb3dzLXhwLW1lZGlhLXBsYXllci1hbmQtd2lyZWxlc3Mtcy0wMmY4YThgIHwKfCBBdXRob3IgfCBQZXRlciBTLiBLYXN0bmVyIHwKfCBEYXRlIHwgMjAwMS0xMS0wMSB8CnwgVHlwZSB8IG1hcmtldC1zdHVkeSB8CnwgRG9tYWluIHwgY29uc3VtZXItY29tcHV0aW5nIHwKfCBMaWNlbnNlIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCBTb3VyY2UgfCAyMDAxIExpdmluZyB3aXRoIFdpbmRvd3MgWFAgTWVkaWEgUGxheWVyIGFuZCBXaXJlbGVzcyBTdXBwb3J0IFBTSy5wZGYgfAoKIyMgQWJzdHJhY3QKClRoaXMgQWJlcmRlZW4gSW5TaWdodCBieSBQZXRlciBTLiBLYXN0bmVyIHByb3ZpZGVzIGEgaGFuZHMtb24gZXZhbHVhdGlvbiBvZiBNaWNyb3NvZnQncyBXaW5kb3dzIFhQIG9wZXJhdGluZyBzeXN0ZW0sIGZvY3VzaW5nIG9uIGl0cyBkaWdpdGFsIG1lZGlhIGNhcGFiaWxpdGllcyAoYXVkaW8sIHZpZGVvLCBtb3ZpZW1ha2luZywgcGhvdG9ncmFwaHkpIGFuZCB3aXJlbGVzcyBMQU4gc3VwcG9ydC4gS2FzdG5lciBjb25jbHVkZXMgdGhhdCAnTWljcm9zb2Z0IGRlbGl2ZXJzJyBvbiBpdHMgbGF1bmNoIG1hcmtldGluZyBwcm9taXNlcywgc3BlY2lmaWNhbGx5IGZvciBtZWRpYSBoYW5kbGluZyBhbmQgd2lyZWxlc3MgbmV0d29ya2luZywgYW5kIHByZWRpY3RzIHRoYXQgYWxtb3N0IGFsbCBwcmV2aW91cyBXaW5kb3dzIHVzZXJzIHdpbGwgZW5qb3kgbGl2aW5nIHdpdGggV2luZG93cyBYUC4gVGhlIHN0dWR5IGluY2x1ZGVzIGEgcHJhY3RpY2FsIG5vdGUgYWJvdXQgV0VQIHBhc3N3b3JkIGhleCBjb252ZXJzaW9uLgoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCAqKk1FRElVTSoqIHwgUHVibGlzaGVkIGluIHRoZSBtb250aCBvZiBXaW5kb3dzIFhQJ3MgbGF1bmNoIChPY3RvYmVyIDIwMDEpLCB0aGlzIEFiZXJkZWVuIEluU2lnaHQgYnkgYSBzZW5pb3IgYW5hbHlzdCAoQ1JPLWxldmVsKSBwcm92aWRlZCBlYXJseSBpbmRlcGVuZGVudCB2YWxpZGF0aW9uIHRoYXQgTWljcm9zb2Z0IGRlbGl2ZXJlZCBvbiBpdHMgbWFya2V0aW5nIHByb21pc2VzIOKAlCBzaWduaWZpY2FudCBnaXZlbiBlbnRlcnByaXNlIElUIGJ1eWVycycgc2tlcHRpY2lzbSBvZiBXaW5kb3dzIGNvbnN1bWVyIGZlYXR1cmVzLiB8CnwgKipSZWxldmFuY2UqKiB8ICoqTE9XKiogfCBXaW5kb3dzIFhQIGlzIG5vdyBhIGRpc2NvbnRpbnVlZCBPUyAoc3VwcG9ydCBlbmRlZCAyMDE0KSwgYW5kIHRoZSBzcGVjaWZpYyBtZWRpYSBwbGF5ZXIgYW5kIHdpcmVsZXNzIGZlYXR1cmVzIGRlc2NyaWJlZCBhcmUgbG9uZyBzdXBlcnNlZGVkLiBUaGUgc3R1ZHkgcmV0YWlucyB2YWx1ZSBhcyBhIHByaW1hcnkgc291cmNlIG9uIGVhcmx5IFhQIHVzZXIgZXhwZXJpZW5jZSBhbmQgZWFybHkgODAyLjExIFdFUCB3aXJlbGVzcyBhZG9wdGlvbi4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgKipISUdIKiogfCBUaGUgcHJlZGljdGlvbiB0aGF0IGFsbW9zdCBhbGwgcHJldmlvdXMgV2luZG93cyB1c2VycyB3b3VsZCBlbmpveSBXaW5kb3dzIFhQIHByb3ZlZCBoaWdobHkgYWNjdXJhdGU6IFhQIGFjaGlldmVkIDEyLTE0JSBhZG9wdGlvbiBpbiBpdHMgZmlyc3QgeWVhciwgYmVjYW1lIHRoZSBtb3N0LXVzZWQgV2luZG93cyB2ZXJzaW9uIGV2ZXIsIGFuZCBtYWludGFpbmVkIG92ZXIgMzUlIG1hcmtldCBzaGFyZSBldmVuIGEgZGVjYWRlIGFmdGVyIGxhdW5jaC4gS2FzdG5lcidzIHBvc2l0aXZlIGFzc2Vzc21lbnQgcHJlY2VkZWQgYSBtYXNzIGFkb3B0aW9uIHdhdmUuIHwKCiMjIERhdGEgVGFibGVzIFN1bW1hcnkKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IFN0dWRpZXMgfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgYW5kIGFzc2Vzc21lbnRzIHwKfCBFbnRpdGllcyB8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCAzIHwgT3JnYW5pemF0aW9ucyBhbmQgcGVyc29ucyByZWZlcmVuY2VkIHwKfCBUZWNobm9sb2dpZXMgfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDUgfCBUZWNobm9sb2dpZXMgbWVudGlvbmVkIGFuZCBhc3Nlc3NlZCB8CnwgT2JzZXJ2YXRpb25zIHwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAxMSB8IEFuYWx5dGljYWwgb2JzZXJ2YXRpb25zIGFuZCBwcmVkaWN0aW9ucyB8CnwgQ29kZXMgfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMjQgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKIyMjIE9ic2VydmF0aW9uIEJyZWFrZG93bgoKfCBPYnNlcnZhdGlvbiBUeXBlIHwgQ291bnQgfAp8LS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLXwKfCBhY3R1YWwtb3V0Y29tZSB8IDMgfAp8IGV4cGVydC1vcGluaW9uIHwgMSB8CnwgbWFya2V0LWRhdGEgfCAxIHwKfCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiB8IDEgfAp8IHRlY2hub2xvZ3ktYXNzZXNzbWVudCB8IDQgfAp8IHZpYWJpbGl0eS1wcmVkaWN0aW9uIHwgMSB8CgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmJhc2UgPSBQYXRoKCIyMDAxLWxpdmluZy13aXRoLXdpbmRvd3MteHAtbWVkaWEtcGxheWVyLWFuZC13aXJlbGVzcy1zLTAyZjhhOCIpCgpzdHVkaWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL3N0dWRpZXMuY3N2IikKZW50aXRpZXMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvZW50aXRpZXMuY3N2IikKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL3RlY2hub2xvZ2llcy5jc3YiKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCmNvZGVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL2NvZGVzLmNzdiIpCgojIFNob3cgYWxsIHByZWRpY3Rpb25zIGFuZCB0aGVpciBvdXRjb21lcwpwcmVkaWN0aW9ucyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAidmlhYmlsaXR5LXByZWRpY3Rpb24iXQpvdXRjb21lcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAiYWN0dWFsLW91dGNvbWUiXQpwcmludChmIlByZWRpY3Rpb25zIG1hZGU6IHtsZW4ocHJlZGljdGlvbnMpfSIpCnByaW50KGYiT3V0Y29tZXMgcmVjb3JkZWQ6IHtsZW4ob3V0Y29tZXMpfSIpCgojIEZpbHRlciBieSBlbnRpdHkKcHJpbnQob2JzZXJ2YXRpb25zLmdyb3VwYnkoIm9ic2VydmF0aW9uX3R5cGUiKS5zaXplKCkpCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKcGlwIGluc3RhbGwgZnJpY3Rpb25sZXNzCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgUnVubmluZyBEZW1vIEFuYWx5c2lzCgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgojIyBDaXRhdGlvbgoKPiBQZXRlciBTLiBLYXN0bmVyLiAqTGl2aW5nIHdpdGggV2luZG93cyBYUCBNZWRpYSBQbGF5ZXIgYW5kIFdpcmVsZXNzIFN1cHBvcnQqLiBBYmVyZGVlbiBHcm91cCwgMjAwMS0xMS4KPiBBcmNoaXZlZDogPGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyKi9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbS8+Cj4gQXJjaGl2ZSBkYXRhc2V0OiBBYmVyZGVlbiBHcm91cCBBcmNoaXZlIFByb2plY3QsIHYxMy4gQ0MtQlktNC4wLgo+IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCgojIyBNZXRob2RvbG9neQoKZmllbGQtcmVzZWFyY2gsIGV4cGVydC1vcGluaW9uLCBkb2N1bWVudC1yZXZpZXcKCiMjIERpcmVjdG9yeSBTdHJ1Y3R1cmUKCmBgYAoyMDAxLWxpdmluZy13aXRoLXdpbmRvd3MteHAtbWVkaWEtcGxheWVyLWFuZC13aXJlbGVzcy1zLTAyZjhhOC8KICBSRUFETUUubWQgICAgICAgICAgICAgICDihpAgVGhpcyBmaWxlCiAgZGF0YXBhY2thZ2UuanNvbiAgICAgICAg4oaQIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgZGVzY3JpcHRvcgogIGRhdGEvCiAgICBzdHVkaWVzLmNzdiAgICAgICAgICAg4oaQIFN0dWR5IG1ldGFkYXRhCiAgICBlbnRpdGllcy5jc3YgICAgICAgICAg4oaQIE9yZ2FuaXphdGlvbnMgYW5kIHBlcnNvbnMKICAgIHRlY2hub2xvZ2llcy5jc3YgICAgICDihpAgVGVjaG5vbG9naWVzIHJlZmVyZW5jZWQKICAgIG9ic2VydmF0aW9ucy5jc3YgICAgICDihpAgQW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMKICAgIGNvZGVzLmNzdiAgICAgICAgICAgICDihpAgQ29udHJvbGxlZCB2b2NhYnVsYXJ5CiAgc2NoZW1hLwogICAgc2NoZW1hX29yZy5qc29uICAgICAgIOKGkCBTY2hlbWEub3JnL0RhdGFzZXQgSlNPTi1MRAogIHNvdXJjZS8KICAgIG9yaWdpbmFsX3RleHQubWQgICAgICDihpAgRnVsbCBvcmlnaW5hbCB0ZXh0ICsgYXJjaGl2YWwgbWV0YWRhdGEKICBzY3JpcHRzLwogICAgZGVtb19hbmFseXNpcy5weSAgICAgIOKGkCBTdGFuZGFsb25lIHZhbGlkYXRpb24gc2NyaXB0CmBgYAo=
+# Living with Windows XP Media Player and Wireless Support
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8` |
+| Author | Peter S. Kastner |
+| Date | 2001-11-01 |
+| Type | market-study |
+| Domain | consumer-computing |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source | 2001 Living with Windows XP Media Player and Wireless Support PSK.pdf |
+
+## Abstract
+
+This Aberdeen InSight by Peter S. Kastner provides a hands-on evaluation of Microsoft's Windows XP operating system, focusing on its digital media capabilities (audio, video, moviemaking, photography) and wireless LAN support. Kastner concludes that 'Microsoft delivers' on its launch marketing promises, specifically for media handling and wireless networking, and predicts that almost all previous Windows users will enjoy living with Windows XP. The study includes a practical note about WEP password hex conversion.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **MEDIUM** | Published in the month of Windows XP's launch (October 2001), this Aberdeen InSight by a senior analyst (CRO-level) provided early independent validation that Microsoft delivered on its marketing promises — significant given enterprise IT buyers' skepticism of Windows consumer features. |
+| **Relevance** | **LOW** | Windows XP is now a discontinued OS (support ended 2014), and the specific media player and wireless features described are long superseded. The study retains value as a primary source on early XP user experience and early 802.11 WEP wireless adoption. |
+| **Prescience** | **HIGH** | The prediction that almost all previous Windows users would enjoy Windows XP proved highly accurate: XP achieved 12-14% adoption in its first year, became the most-used Windows version ever, and maintained over 35% market share even a decade after launch. Kastner's positive assessment preceded a mass adoption wave. |
+
+## Data Tables Summary
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | `data/studies.csv` | 1 | Study-level metadata and assessments |
+| Entities | `data/entities.csv` | 3 | Organizations and persons referenced |
+| Technologies | `data/technologies.csv` | 5 | Technologies mentioned and assessed |
+| Observations | `data/observations.csv` | 11 | Analytical observations and predictions |
+| Codes | `data/codes.csv` | 24 | Controlled vocabulary |
+
+### Observation Breakdown
+
+| Observation Type | Count |
+|-----------------|-------|
+| actual-outcome | 3 |
+| expert-opinion | 1 |
+| market-data | 1 |
+| strategy-classification | 1 |
+| technology-assessment | 4 |
+| viability-prediction | 1 |
+
+## Python Load Example
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path("2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8")
+
+studies = pd.read_csv(base / "data/studies.csv")
+entities = pd.read_csv(base / "data/entities.csv")
+technologies = pd.read_csv(base / "data/technologies.csv")
+observations = pd.read_csv(base / "data/observations.csv")
+codes = pd.read_csv(base / "data/codes.csv")
+
+# Show all predictions and their outcomes
+predictions = observations[observations["observation_type"] == "viability-prediction"]
+outcomes = observations[observations["observation_type"] == "actual-outcome"]
+print(f"Predictions made: {len(predictions)}")
+print(f"Outcomes recorded: {len(outcomes)}")
+
+# Filter by entity
+print(observations.groupby("observation_type").size())
+```
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+## Running Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Peter S. Kastner. *Living with Windows XP Media Player and Wireless Support*. Aberdeen Group, 2001-11.
+> Archived: <https://web.archive.org/web/2002*/http://www.aberdeen.com/>
+> Archive dataset: Aberdeen Group Archive Project, v13. CC-BY-4.0.
+> DOI: [pending Zenodo deposit]
+
+## Methodology
+
+field-research, expert-opinion, document-review
+
+## Directory Structure
+
+```
+2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8/
+  README.md               ← This file
+  datapackage.json        ← Frictionless Data Package descriptor
+  data/
+    studies.csv           ← Study metadata
+    entities.csv          ← Organizations and persons
+    technologies.csv      ← Technologies referenced
+    observations.csv      ← Analytical observations
+    codes.csv             ← Controlled vocabulary
+  schema/
+    schema_org.json       ← Schema.org/Dataset JSON-LD
+  source/
+    original_text.md      ← Full original text + archival metadata
+  scripts/
+    demo_analysis.py      ← Standalone validation script
+```

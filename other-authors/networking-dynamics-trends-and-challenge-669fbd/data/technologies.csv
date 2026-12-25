@@ -1,0 +1,8 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"atm","ATM (Asynchronous Transfer Mode)","protocol","ITU/ATM Forum standard","1988-2005","emerging-mainstream","obsolete","Cell-based switching technology positioned as future backbone. OC-3 (155 Mbps) UNI targeted for LANplex 2500 uplink in Q1 1996.
+---
+[merged from TECH-OBJ-003] VidModem interfaced with ATM as wide area transport. Telcos promoting ATM backed VidModem. ATM itself declined as IP/MPLS and Ethernet WAN superseded it.
+---
+[merged from TECH-S1-005] Did not displace TCP/IP as predicted; largely abandoned by early 2000s
+---
+[merged from TECH-XED-006] Subsequent Access Point release planned to support ATM; ATM itself largely abandoned by mid-2000s as IP/Ethernet dominated","networking-dynamics-trends-and-challenge-669fbd"

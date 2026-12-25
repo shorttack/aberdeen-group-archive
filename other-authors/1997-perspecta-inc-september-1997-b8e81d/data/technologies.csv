@@ -1,5 +1,5 @@
 "tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
 "olap-i","OLAP for Information (OLAP-I)","framework","Perspecta Inc.","1996-2002","emerging","obsolete","perspecta-inc-september-1997-b8e81d","Perspecta's proprietary concept applying OLAP analytics to non-numeric content; concept later echoed in semantic search and AI-driven content discovery"
 "smartcontent-system","Perspecta SmartContent System","application","Perspecta Inc.","1997-2002","emerging","obsolete","perspecta-inc-september-1997-b8e81d","Server-based system dynamically reorganizing content in real-time based on user behavior; added XML support circa 1998-2002"
-"java","Java","language","Sun Microsystems","1995-present","emerging","active","perspecta-inc-september-1997-b8e81d","Perspecta leveraged Java for client delivery; Java remains active today as platform for enterprise applications"
+"java-platform","Java","language","Sun Microsystems","1995-present","emerging","active","perspecta-inc-september-1997-b8e81d","Perspecta leveraged Java for client delivery; Java remains active today as platform for enterprise applications"
 "internet-intranet","Internet/Intranet/Extranet","platform","multiple","1993-present","emerging","active","perspecta-inc-september-1997-b8e81d","Web infrastructure Perspecta targeted as delivery medium"

@@ -1,1 +1,114 @@
-IyBDb21wYXEgVHJ1NjQgVW5peCBhbmQgT3JhY2xlOWkgQ2x1c3RlcnMgQ29tYmluZSB0byBSZWR1Y2UgQ29zdHM6IENhbiBTQVAgUmVzaXN0IFRoaXMgRml0PwoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCBgMjAwMS1jb21wYXEtdHJ1NjQtdW5peC1hbmQtb3JhY2xlOWktY2x1c3RlcnMtcmVkdWNlLWNvcy0xN2I0YjJgIHwKfCBBdXRob3IgfCBSb2JlcnQgRG9yaW4gfAp8IERhdGUgfCAyMDAxLTEyLTAxIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBlbnRlcnByaXNlLWNvbXB1dGluZyB8CnwgTGljZW5zZSB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgU291cmNlIHwgMjAwMSBDb21wYXEgVHJ1NjQgVW5peCBhbmQgT3JhY2xlOWkgQ2x1c3RlcnMuLi5SZWR1Y2UgQ29zdHNfIENhbiBTQVAgUmVzaXN0IFRoaXMgRml0Xy5wZGYgfAoKIyMgQWJzdHJhY3QKClRoaXMgQWJlcmRlZW4gSW5TaWdodCBleGFtaW5lcyB0aGUgdGVjaG5vbG9neSBjb21iaW5hdGlvbiBvZiBDb21wYXEncyBUcnVDbHVzdGVyIFNlcnZlciB0ZWNobm9sb2d5IHdpdGggT3JhY2xlOWkgUmVhbCBBcHBsaWNhdGlvbiBDbHVzdGVycywgYXJndWluZyBpdCBkZWxpdmVycyBzY2FsYWJpbGl0eSwgYXZhaWxhYmlsaXR5LCBtYW5hZ2VhYmlsaXR5LCBhbmQgY29zdC1vZi1vd25lcnNoaXAgYWR2YW50YWdlcy4gT3JhY2xlIGFuZCBDb21wYXEgaGFkIGFubm91bmNlZCBhIGpvaW50IG1hcmtldGluZyBhZ3JlZW1lbnQgYW5kIFRydTY0IFVuaXggd2FzIHNlbGVjdGVkIGFzIHRoZSBkZXZlbG9wbWVudCBwbGF0Zm9ybSBmb3IgT3JhY2xlOWkuIFRoZSBzdHVkeSBhcmd1ZXMgU0FQIHNob3VsZCBlbnRodXNpYXN0aWNhbGx5IHN1cHBvcnQgT3JhY2xlOWkgYW5kIHRoZSBDb21wYXEvT3JhY2xlIHRlY2hub2xvZ3kgcGFydG5lcnNoaXAgYWdhaW5zdCBTQVAncyBjb21wZXRpbmcgJ09uZSBEYXRhYmFzZScgbXlTQVAuY29tIGluaXRpYXRpdmUuCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8ICoqTUVESVVNKiogfCBUaGUgc3R1ZHkgaWRlbnRpZmllZCBhIHNpZ25pZmljYW50IHRlY2hub2xvZ3kgcGFydG5lcnNoaXAgYXQgYSBwaXZvdGFsIG1vbWVudCBpbiBlbnRlcnByaXNlIGNvbXB1dGluZyBjb25zb2xpZGF0aW9uLiBJdCBhZGRyZXNzZWQgYSByZWFsIGNvbXBldGl0aXZlIHRlbnNpb24gYmV0d2VlbiBPcmFjbGUvQ29tcGFxIGFuZCBTQVAncyBkYXRhYmFzZSBzdHJhdGVneSwgcmVsZXZhbnQgdG8gZW50ZXJwcmlzZSBJVCBkZWNpc2lvbi1tYWtlcnMgaW4gMjAwMS4gfAp8ICoqUmVsZXZhbmNlKiogfCAqKkxPVyoqIHwgQm90aCBUcnU2NCBVbml4IGFuZCB0aGUgc3BlY2lmaWMgQ29tcGFxL09yYWNsZSBwYXJ0bmVyc2hpcCBpdCBhbmFseXplZCBhcmUgbm93IG9ic29sZXRlOyBIUCBkaXNjb250aW51ZWQgVHJ1NjQgaW4gMjAxMiwgYW5kIENvbXBhcSB3YXMgYWJzb3JiZWQgYnkgSFAgaW4gMjAwMi4gVGhlIHNwZWNpZmljIHRlY2hub2xvZ3kgc3RhY2sgaXMgbm8gbG9uZ2VyIGluIHVzZS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgKipMT1cqKiB8IFRoZSBzdHVkeSdzIHByZWRpY3Rpb24gdGhhdCBTQVAgc2hvdWxkIGFkb3B0IE9yYWNsZTlpIGFuZCBDb21wYXEvT3JhY2xlIGNsdXN0ZXJpbmcgcHJvdmVkIGluY29ycmVjdDogdGhlIEhQLUNvbXBhcSBtZXJnZXIgZGlzcnVwdGVkIHRoZSBDb21wYXEvT3JhY2xlIHBhcnRuZXJzaGlwLCBUcnU2NCB3YXMgZXZlbnR1YWxseSBkaXNjb250aW51ZWQsIGFuZCBTQVAgcHVyc3VlZCBpdHMgb3duIEhBTkEgZGF0YWJhc2Ugc3RyYXRlZ3kgcmF0aGVyIHRoYW4gZGVlcGVuaW5nIE9yYWNsZSB0aWVzLiB8CgojIyBEYXRhIFRhYmxlcyBTdW1tYXJ5Cgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBTdHVkaWVzIHwgYGRhdGEvc3R1ZGllcy5jc3ZgIHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIGFuZCBhc3Nlc3NtZW50cyB8CnwgRW50aXRpZXMgfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgNSB8IE9yZ2FuaXphdGlvbnMgYW5kIHBlcnNvbnMgcmVmZXJlbmNlZCB8CnwgVGVjaG5vbG9naWVzIHwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCA1IHwgVGVjaG5vbG9naWVzIG1lbnRpb25lZCBhbmQgYXNzZXNzZWQgfAp8IE9ic2VydmF0aW9ucyB8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgMTIgfCBBbmFseXRpY2FsIG9ic2VydmF0aW9ucyBhbmQgcHJlZGljdGlvbnMgfAp8IENvZGVzIHwgYGRhdGEvY29kZXMuY3N2YCB8IDI0IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IHwKCiMjIyBPYnNlcnZhdGlvbiBCcmVha2Rvd24KCnwgT2JzZXJ2YXRpb24gVHlwZSB8IENvdW50IHwKfC0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS18CnwgYWN0dWFsLW91dGNvbWUgfCAyIHwKfCBleHBlcnQtb3BpbmlvbiB8IDEgfAp8IG1hcmtldC1kYXRhIHwgMiB8Cnwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gfCAxIHwKfCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgfCA0IHwKfCB2aWFiaWxpdHktcHJlZGljdGlvbiB8IDIgfAoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpiYXNlID0gUGF0aCgiMjAwMS1jb21wYXEtdHJ1NjQtdW5peC1hbmQtb3JhY2xlOWktY2x1c3RlcnMtcmVkdWNlLWNvcy0xN2I0YjIiKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9zdHVkaWVzLmNzdiIpCmVudGl0aWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL2VudGl0aWVzLmNzdiIpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS90ZWNobm9sb2dpZXMuY3N2IikKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL29ic2VydmF0aW9ucy5jc3YiKQpjb2RlcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9jb2Rlcy5jc3YiKQoKIyBTaG93IGFsbCBwcmVkaWN0aW9ucyBhbmQgdGhlaXIgb3V0Y29tZXMKcHJlZGljdGlvbnMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWyJvYnNlcnZhdGlvbl90eXBlIl0gPT0gInZpYWJpbGl0eS1wcmVkaWN0aW9uIl0Kb3V0Y29tZXMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWyJvYnNlcnZhdGlvbl90eXBlIl0gPT0gImFjdHVhbC1vdXRjb21lIl0KcHJpbnQoZiJQcmVkaWN0aW9ucyBtYWRlOiB7bGVuKHByZWRpY3Rpb25zKX0iKQpwcmludChmIk91dGNvbWVzIHJlY29yZGVkOiB7bGVuKG91dGNvbWVzKX0iKQoKIyBGaWx0ZXIgYnkgZW50aXR5CnByaW50KG9ic2VydmF0aW9ucy5ncm91cGJ5KCJvYnNlcnZhdGlvbl90eXBlIikuc2l6ZSgpKQpgYGAKCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCnBpcCBpbnN0YWxsIGZyaWN0aW9ubGVzcwpmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIFJ1bm5pbmcgRGVtbyBBbmFseXNpcwoKYGBgYmFzaApweXRob24gc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5CmBgYAoKIyMgQ2l0YXRpb24KCj4gUm9iZXJ0IERvcmluLiAqQ29tcGFxIFRydTY0IFVuaXggYW5kIE9yYWNsZTlpIENsdXN0ZXJzIENvbWJpbmUgdG8gUmVkdWNlIENvc3RzOiBDYW4gU0FQIFJlc2lzdCBUaGlzIEZpdD8qLiBBYmVyZGVlbiBHcm91cCwgMjAwMS0xMi4KPiBBcmNoaXZlZDogPGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyKi9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbS8+Cj4gQXJjaGl2ZSBkYXRhc2V0OiBBYmVyZGVlbiBHcm91cCBBcmNoaXZlIFByb2plY3QsIHYxMy4gQ0MtQlktNC4wLgo+IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCgojIyBNZXRob2RvbG9neQoKaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24KCiMjIERpcmVjdG9yeSBTdHJ1Y3R1cmUKCmBgYAoyMDAxLWNvbXBhcS10cnU2NC11bml4LWFuZC1vcmFjbGU5aS1jbHVzdGVycy1yZWR1Y2UtY29zLTE3YjRiMi8KICBSRUFETUUubWQgICAgICAgICAgICAgICDihpAgVGhpcyBmaWxlCiAgZGF0YXBhY2thZ2UuanNvbiAgICAgICAg4oaQIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgZGVzY3JpcHRvcgogIGRhdGEvCiAgICBzdHVkaWVzLmNzdiAgICAgICAgICAg4oaQIFN0dWR5IG1ldGFkYXRhCiAgICBlbnRpdGllcy5jc3YgICAgICAgICAg4oaQIE9yZ2FuaXphdGlvbnMgYW5kIHBlcnNvbnMKICAgIHRlY2hub2xvZ2llcy5jc3YgICAgICDihpAgVGVjaG5vbG9naWVzIHJlZmVyZW5jZWQKICAgIG9ic2VydmF0aW9ucy5jc3YgICAgICDihpAgQW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMKICAgIGNvZGVzLmNzdiAgICAgICAgICAgICDihpAgQ29udHJvbGxlZCB2b2NhYnVsYXJ5CiAgc2NoZW1hLwogICAgc2NoZW1hX29yZy5qc29uICAgICAgIOKGkCBTY2hlbWEub3JnL0RhdGFzZXQgSlNPTi1MRAogIHNvdXJjZS8KICAgIG9yaWdpbmFsX3RleHQubWQgICAgICDihpAgRnVsbCBvcmlnaW5hbCB0ZXh0ICsgYXJjaGl2YWwgbWV0YWRhdGEKICBzY3JpcHRzLwogICAgZGVtb19hbmFseXNpcy5weSAgICAgIOKGkCBTdGFuZGFsb25lIHZhbGlkYXRpb24gc2NyaXB0CmBgYAo=
+# Compaq Tru64 Unix and Oracle9i Clusters Combine to Reduce Costs: Can SAP Resist This Fit?
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2` |
+| Author | Robert Dorin |
+| Date | 2001-12-01 |
+| Type | market-study |
+| Domain | enterprise-computing |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source | 2001 Compaq Tru64 Unix and Oracle9i Clusters...Reduce Costs_ Can SAP Resist This Fit_.pdf |
+
+## Abstract
+
+This Aberdeen InSight examines the technology combination of Compaq's TruCluster Server technology with Oracle9i Real Application Clusters, arguing it delivers scalability, availability, manageability, and cost-of-ownership advantages. Oracle and Compaq had announced a joint marketing agreement and Tru64 Unix was selected as the development platform for Oracle9i. The study argues SAP should enthusiastically support Oracle9i and the Compaq/Oracle technology partnership against SAP's competing 'One Database' mySAP.com initiative.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **MEDIUM** | The study identified a significant technology partnership at a pivotal moment in enterprise computing consolidation. It addressed a real competitive tension between Oracle/Compaq and SAP's database strategy, relevant to enterprise IT decision-makers in 2001. |
+| **Relevance** | **LOW** | Both Tru64 Unix and the specific Compaq/Oracle partnership it analyzed are now obsolete; HP discontinued Tru64 in 2012, and Compaq was absorbed by HP in 2002. The specific technology stack is no longer in use. |
+| **Prescience** | **LOW** | The study's prediction that SAP should adopt Oracle9i and Compaq/Oracle clustering proved incorrect: the HP-Compaq merger disrupted the Compaq/Oracle partnership, Tru64 was eventually discontinued, and SAP pursued its own HANA database strategy rather than deepening Oracle ties. |
+
+## Data Tables Summary
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | `data/studies.csv` | 1 | Study-level metadata and assessments |
+| Entities | `data/entities.csv` | 5 | Organizations and persons referenced |
+| Technologies | `data/technologies.csv` | 5 | Technologies mentioned and assessed |
+| Observations | `data/observations.csv` | 12 | Analytical observations and predictions |
+| Codes | `data/codes.csv` | 24 | Controlled vocabulary |
+
+### Observation Breakdown
+
+| Observation Type | Count |
+|-----------------|-------|
+| actual-outcome | 2 |
+| expert-opinion | 1 |
+| market-data | 2 |
+| strategy-classification | 1 |
+| technology-assessment | 4 |
+| viability-prediction | 2 |
+
+## Python Load Example
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path("2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2")
+
+studies = pd.read_csv(base / "data/studies.csv")
+entities = pd.read_csv(base / "data/entities.csv")
+technologies = pd.read_csv(base / "data/technologies.csv")
+observations = pd.read_csv(base / "data/observations.csv")
+codes = pd.read_csv(base / "data/codes.csv")
+
+# Show all predictions and their outcomes
+predictions = observations[observations["observation_type"] == "viability-prediction"]
+outcomes = observations[observations["observation_type"] == "actual-outcome"]
+print(f"Predictions made: {len(predictions)}")
+print(f"Outcomes recorded: {len(outcomes)}")
+
+# Filter by entity
+print(observations.groupby("observation_type").size())
+```
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+## Running Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Robert Dorin. *Compaq Tru64 Unix and Oracle9i Clusters Combine to Reduce Costs: Can SAP Resist This Fit?*. Aberdeen Group, 2001-12.
+> Archived: <https://web.archive.org/web/2002*/http://www.aberdeen.com/>
+> Archive dataset: Aberdeen Group Archive Project, v13. CC-BY-4.0.
+> DOI: [pending Zenodo deposit]
+
+## Methodology
+
+industry-analysis, competitive-profiling, expert-opinion
+
+## Directory Structure
+
+```
+2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2/
+  README.md               ← This file
+  datapackage.json        ← Frictionless Data Package descriptor
+  data/
+    studies.csv           ← Study metadata
+    entities.csv          ← Organizations and persons
+    technologies.csv      ← Technologies referenced
+    observations.csv      ← Analytical observations
+    codes.csv             ← Controlled vocabulary
+  schema/
+    schema_org.json       ← Schema.org/Dataset JSON-LD
+  source/
+    original_text.md      ← Full original text + archival metadata
+  scripts/
+    demo_analysis.py      ← Standalone validation script
+```

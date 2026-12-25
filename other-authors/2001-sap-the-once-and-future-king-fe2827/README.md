@@ -1,1 +1,79 @@
-IyBTQVA6IFRoZSBPbmNlIGFuZCBGdXR1cmUgS2luZwoKKipBYmVyZGVlbiBHcm91cCBBcmNoaXZlIOKAlCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlKioKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgKipTdHVkeSBJRCoqIHwgMjAwMS1zYXAtdGhlLW9uY2UtYW5kLWZ1dHVyZS1raW5nLWZlMjgyNyB8CnwgKipBdXRob3IqKiB8IERhdmlkIEFsc2NodWxlcjsgQmlsbCBCcmFuZGVsOyBDaHJpcyBGbGV0Y2hlcjsgVGltIE1pbmFoYW4gfAp8ICoqRGF0ZSoqIHwgSnVseSAyMDAxIHwKfCAqKlR5cGUqKiB8IE1hcmtldCBTdHVkeSAoSW5TaWdodCkgfAp8ICoqRG9tYWluKiogfCBFbnRlcnByaXNlIFNvZnR3YXJlIChFUlApIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipTb3VyY2UqKiB8IEFiZXJkZWVuIEdyb3VwIHwKfCAqKldheWJhY2sgVVJMKiogfCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEwMDMxMDQ5MDgvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDEvMDcvMDcwMTAwMDEuaHRtIHwKCi0tLQoKIyMgQWJzdHJhY3QKCkJhc2VkIG9uIG9ic2VydmF0aW9ucyBhdCBTQVAncyAyMDAxIFNBUFBISVJFIGNvbmZlcmVuY2UgaW4gT3JsYW5kbywgdGhpcyBBYmVyZGVlbiBJblNpZ2h0IGFyZ3VlcyB0aGF0IFNBUCdzIHRocmVlLXllYXIgdHJhbnNmb3JtYXRpb24gZWZmb3J0IGhhcyB5aWVsZGVkIGEgbWF0dXJlIGFuZCBnZW51aW5lbHkgaW50ZWdyYXRlZCBwcm9kdWN0IGZhbWlseS4gVGhlIHN0dWR5IGNvbnRlbmRzIHRoYXQgU0FQJ3MgbXlTQVAuY29tIHN1aXRlIOKAlCBpbmNsdWRpbmcgUG9ydGFscywgQ1JNLCBhbmQgRXhjaGFuZ2VzIOKAlCBoYXMgbW92ZWQgZnJvbSBpbW1hdHVyaXR5IHRvIG1hcmtldCBsZWFkZXJzaGlwLCBhbmQgcHJlZGljdHMgdGhhdCBTQVAgd2lsbCByZXRhaW4gRVJQIGhlZ2Vtb255IGFnYWluc3QgbmFycm93ZXIgY29tcGV0aXRvcnMuCgotLS0KCiMjIEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IENhcHR1cmVkIFNBUCBhdCBhIGNyaXRpY2FsIGluZmxlY3Rpb24gcG9pbnQgYmV0d2VlbiBkZWZlbnNpdmUgdW5jZXJ0YWludHkgYW5kIGNvbmZpZGVudCBFUlAgbGVhZGVyc2hpcC4gfAp8ICoqUmVsZXZhbmNlKiogfCBoaWdoIHwgU0FQIHJlbWFpbnMgZG9taW5hbnQgRVJQIHZlbmRvciBpbiAyMDI2OyBpbnRlZ3JhdGVkIHN1aXRlIHZzLiBwb2ludC1zb2x1dGlvbiBhbmFseXNpcyBzdGlsbCBhcHBsaWVzLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgU0FQIGRpZCByZXRhaW4gaGVnZW1vbnk7IGNvbXBvbmVudCBhcHBsaWNhdGlvbnMgY29tcGV0ZWQgZWZmZWN0aXZlbHk7IFMvNEhBTkEgdmFsaWRhdGVzIHRoZSBwcmVkaWN0aW9uLiB8CgotLS0KCiMjIERhdGEgVGFibGVzCgp8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIHJhdGluZ3MgfAp8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCA4IHwgT3JnYW5pemF0aW9ucyBtZW50aW9uZWQgaW4gdGhlIHN0dWR5IHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDcgfCBTQVAgc3VpdGUgY29tcG9uZW50cyBhbmQgY29tcGV0aXRvcnMgYXNzZXNzZWQgfAp8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgMTUgfCBTdHJ1Y3R1cmVkIGFuYWx5dGljYWwgb2JzZXJ2YXRpb25zIHwKfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMTggfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKLS0tCgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKYmFzZSA9ICJwYXRoL3RvLzIwMDEtc2FwLXRoZS1vbmNlLWFuZC1mdXR1cmUta2luZy1mZTI4MjciCnN0dWRpZXMgPSBwZC5yZWFkX2NzdihmIntiYXNlfS9kYXRhL3N0dWRpZXMuY3N2IikKZW50aXRpZXMgPSBwZC5yZWFkX2NzdihmIntiYXNlfS9kYXRhL2VudGl0aWVzLmNzdiIpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KGYie2Jhc2V9L2RhdGEvdGVjaG5vbG9naWVzLmNzdiIpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KGYie2Jhc2V9L2RhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCmNvZGVzID0gcGQucmVhZF9jc3YoZiJ7YmFzZX0vZGF0YS9jb2Rlcy5jc3YiKQoKIyBTaG93IHByZWRpY3Rpb24gdnMgYWN0dWFsIG91dGNvbWUgcGFpcnMKcHJlZHMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zLm9ic2VydmF0aW9uX3R5cGUgPT0gInZpYWJpbGl0eS1wcmVkaWN0aW9uIl0KYWN0dWFscyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnMub2JzZXJ2YXRpb25fdHlwZSA9PSAiYWN0dWFsLW91dGNvbWUiXQpwcmludChwcmVkc1tbIm1ldHJpY19uYW1lIiwibWV0cmljX3ZhbHVlIl1dKQpwcmludChhY3R1YWxzW1sibWV0cmljX25hbWUiLCJtZXRyaWNfdmFsdWUiXV0pCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIENpdGF0aW9uCgo+IEFsc2NodWxlciwgRGF2aWQ7IEJyYW5kZWwsIEJpbGw7IEZsZXRjaGVyLCBDaHJpczsgTWluYWhhbiwgVGltLiAqU0FQOiBUaGUgT25jZSBhbmQgRnV0dXJlIEtpbmcqLiBBYmVyZGVlbiBHcm91cCBJblNpZ2h0LCBKdWx5IDIwMDEuIEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEwMDMxMDQ5MDgvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDEvMDcvMDcwMTAwMDEuaHRtLiBSZS1wYWNrYWdlZCB1bmRlciBDQy1CWS00LjAgYnkgdGhlIEFiZXJkZWVuIEdyb3VwIEFyY2hpdmUgcHJvamVjdCwgMjAyNi4gRE9JOiBbcGVuZGluZ10K
+# SAP: The Once and Future King
+
+**Aberdeen Group Archive — Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 2001-sap-the-once-and-future-king-fe2827 |
+| **Author** | David Alschuler; Bill Brandel; Chris Fletcher; Tim Minahan |
+| **Date** | July 2001 |
+| **Type** | Market Study (InSight) |
+| **Domain** | Enterprise Software (ERP) |
+| **License** | CC-BY-4.0 |
+| **Source** | Aberdeen Group |
+| **Wayback URL** | https://web.archive.org/web/20021003104908/http://www.aberdeen.com:80/ab_abstracts/2001/07/07010001.htm |
+
+---
+
+## Abstract
+
+Based on observations at SAP's 2001 SAPPHIRE conference in Orlando, this Aberdeen InSight argues that SAP's three-year transformation effort has yielded a mature and genuinely integrated product family. The study contends that SAP's mySAP.com suite — including Portals, CRM, and Exchanges — has moved from immaturity to market leadership, and predicts that SAP will retain ERP hegemony against narrower competitors.
+
+---
+
+## Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Captured SAP at a critical inflection point between defensive uncertainty and confident ERP leadership. |
+| **Relevance** | high | SAP remains dominant ERP vendor in 2026; integrated suite vs. point-solution analysis still applies. |
+| **Prescience** | high | SAP did retain hegemony; component applications competed effectively; S/4HANA validates the prediction. |
+
+---
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with ratings |
+| `data/entities.csv` | 8 | Organizations mentioned in the study |
+| `data/technologies.csv` | 7 | SAP suite components and competitors assessed |
+| `data/observations.csv` | 15 | Structured analytical observations |
+| `data/codes.csv` | 18 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+
+base = "path/to/2001-sap-the-once-and-future-king-fe2827"
+studies = pd.read_csv(f"{base}/data/studies.csv")
+entities = pd.read_csv(f"{base}/data/entities.csv")
+technologies = pd.read_csv(f"{base}/data/technologies.csv")
+observations = pd.read_csv(f"{base}/data/observations.csv")
+codes = pd.read_csv(f"{base}/data/codes.csv")
+
+# Show prediction vs actual outcome pairs
+preds = observations[observations.observation_type == "viability-prediction"]
+actuals = observations[observations.observation_type == "actual-outcome"]
+print(preds[["metric_name","metric_value"]])
+print(actuals[["metric_name","metric_value"]])
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Alschuler, David; Brandel, Bill; Fletcher, Chris; Minahan, Tim. *SAP: The Once and Future King*. Aberdeen Group InSight, July 2001. Archived: https://web.archive.org/web/20021003104908/http://www.aberdeen.com:80/ab_abstracts/2001/07/07010001.htm. Re-packaged under CC-BY-4.0 by the Aberdeen Group Archive project, 2026. DOI: [pending]

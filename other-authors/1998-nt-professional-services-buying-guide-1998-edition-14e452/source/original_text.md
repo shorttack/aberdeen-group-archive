@@ -1,1 +1,185 @@
-IyBOVCBQcm9mZXNzaW9uYWwgU2VydmljZXMgQnV5aW5nIEd1aWRlOiAxOTk4IEVkaXRpb24KCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDA3MjAxNDE5L2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfcmVwb3J0cy9udHByb2YuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMTk5OC0wMS0wMQo+IEF1dGhvcjogSm9lIENsYWJieSwgQWJlcmRlZW4gR3JvdXAKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKKipPcmRlciB0aGlzIDExNiBwYWdlIHJlcG9ydCBub3cgZm9yICQxNDk1LioqCipUaGlzIHJlcG9ydCBpbmNsdWRlcyAxMiBleHBsYW5hdG9yeSBpbGx1c3RyYXRpb25zLioKCiMjIyBOVCBQcm9mZXNzaW9uYWwgU2VydmljZXMgQnV5aW5nIEd1aWRlOiAxOTk4IEVkaXRpb24KCipieSBKb2UgQ2xhYmJ5KgoKIyMjIyBFeGVjdXRpdmUgU3VtbWFyeQoKVGhpcyByZXBvcnQgc2hvdWxkIGJlIHJlYWQgYnkgSW5mb3JtYXRpb24gU3lzdGVtcyAoSVMpIGV4ZWN1dGl2ZXMgd2hvOgoKLSBOZWVkIHRvIHVuZGVyc3RhbmQgTWljcm9zb2Z0IFdpbmRvd3MgTlQtcmVsYXRlZCBzaG9ydGNvbWluZ3Mg4oCUIGVzcGVjaWFsbHkgaW4gdGhlIGFyZWFzIG9mIHNjYWxhYmlsaXR5LCBzdGFiaWxpdHksIHN5c3RlbXMgbWFuYWdlbWVudCwgc3RvcmFnZSBtYW5hZ2VtZW50LCBzZWN1cml0eSwgYW5kIGRpcmVjdG9yeSBzZXJ2aWNlczsKLSBEZXNpcmUgdG8ga25vdyB3aGF0IHByb2Zlc3Npb25hbCBzZXJ2aWNlcyBhcmUgYXZhaWxhYmxlIHRvIGFzc2lzdCBpbiB0aGUgZGVzaWduLCBkZXBsb3ltZW50LCBhbmQgb24tZ29pbmcgbGlmZWN5Y2xlIG1hbmFnZW1lbnQgb2YgTlQtYmFzZWQgc3lzdGVtcyBhbmQgcmVsYXRlZCBhcHBsaWNhdGlvbnM7Ci0gTmVlZCB0byBkZXZlbG9wIGV2YWx1YXRpb24gY3JpdGVyaWEgdGhhdCBzZXJ2ZSBhcyB0aGUgYmFzaXMgZm9yIHRoZSBzZWxlY3Rpb24gb2YgYW4gTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIHBhcnRuZXI7IGFuZCwKLSBSZXF1aXJlIG9iamVjdGl2ZSBjb21wYXJhdGl2ZSBhbmFseXNpcyB0aGF0IGNvbnNpZGVycyB0aGUgc3RyZW5ndGhzIGFuZCB3ZWFrbmVzc2VzIG9mIHRoZSBsZWFkaW5nIHN1cHBsaWVyJ3MgTlQtYmFzZWQgYXBwbGljYXRpb25zL3N5c3RlbSBzZXJ2aWNlIG9mZmVyaW5ncy4KCiMjIyMgTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIOKAlCBQcmFjdGljZSBEZWZpbml0aW9uCgpNaWNyb3NvZnQncyBXaW5kb3dzIE5UIGlzIGFuIG9wZXJhdGluZyBlbnZpcm9ubWVudCB0aGF0IGlzIGdyb3dpbmcgcmFwaWRseSBpbiB0ZXJtcyBvZiBtYXJrZXQgc2hhcmUgb24gdGhlIHBlcnNvbmFsIGNvbXB1dGVyIGRlc2t0b3AsIGFzIHdlbGwgYXMgaW4gZW50cnktbGV2ZWwgc2VydmVyLCB3b3JrZ3JvdXAsIGFuZCBtaWRyYW5nZSBzZXJ2ZXIgbWFya2V0cy4KCk5UIFByb2Zlc3Npb25hbCBTZXJ2aWNlcyBhcmUgdGhvc2Ugc2VydmljZXMgcmVsYXRlZCB0byB0aGUgZGVwbG95bWVudCBvZiBOVC1iYXNlZCBzeXN0ZW1zLCBhcHBsaWNhdGlvbnMsIGFuZCBkYXRhYmFzZXMgd2l0aGluIGFuIGVudGVycHJpc2UgaW5mb3JtYXRpb24gaW5mcmFzdHJ1Y3R1cmUg4oCUIGFzIHdlbGwgYXMgc2VydmljZXMgcmVsYXRlZCB0byB0aGUgdHJhaW5pbmcgb2YgSW5mb3JtYXRpb24gU3lzdGVtcyBzdGFmZiBhbmQgdGhlIHVzZXIgY29tbXVuaXR5LgoKIyMjIyBXaHkgQXJlIE5UIFByb2Zlc3Npb25hbCBTZXJ2aWNlcyBSZXF1aXJlZD8KClNpbXBseSBzdGF0ZWQsIHRoZSBXaW5kb3dzIE5UIG9wZXJhdGluZyBlbnZpcm9ubWVudCBoYXMgY2VydGFpbiAiY29tcGxleGl0aWVzIiBhbmQgInNob3J0Y29taW5ncyIgdGhhdCBtdXN0IGJlIGRlYWx0IHdpdGggaW4gb3JkZXIgdG8gZW5zdXJlIGNvbnNpc3RlbnQsIHJlbGlhYmxlIG9wZXJhdGlvbiB3aXRoaW4gYW4gZW50ZXJwcmlzZSBpbmZyYXN0cnVjdHVyZToKClRoZXNlIGxpbWl0YXRpb25zIGluY2x1ZGU6IHNjYWxhYmlsaXR5LCBzdGFiaWxpdHksIHN5c3RlbXMgbWFuYWdlbWVudCwgc3RvcmFnZSBtYW5hZ2VtZW50LCBzZWN1cml0eSwgYW5kIGRpcmVjdG9yeS9kb21haW4tcmVsYXRlZCBpbXBsZW1lbnRhdGlvbiBzZXJ2aWNlczsKCkFkZGl0aW9uYWxseSwgdGhlcmUgaXMgYSBjb25zaWRlcmFibGUgYW1vdW50IG9mIGV4cGVydGlzZSByZXF1aXJlZCB0byBpbnRlZ3JhdGUgTlQtYmFzZWQgYXBwbGljYXRpb24gYW5kIGRhdGFiYXNlIGVudmlyb25tZW50cyB3aXRoIG90aGVyIG5vbi1OVC1iYXNlZCBhcHBsaWNhdGlvbiBhbmQgZGF0YWJhc2UgZW52aXJvbm1lbnRzLgoKTW9zdCBJUyBkZXBhcnRtZW50cyBkbyBub3QgaGF2ZSBvbi1zaXRlLCB0cmFpbmVkLWFuZC1jZXJ0aWZpZWQgZXhwZXJ0cyB3aG8ga25vdyBob3cgdG8gb3ZlcmNvbWUgdGhlc2UgaW1wZWRpbWVudHMuIEZ1cnRoZXIsIHRoZSBiZXN0IHJlc291cmNlcyBvZiBtYW55IElTIG9yZ2FuaXphdGlvbnMgYXJlIGZyZXF1ZW50bHkgb2NjdXBpZWQgZWxzZXdoZXJlIOKAlCBsb29raW5nIHRvIHNvbHZlIFllYXIgMjAwMC1yZWxhdGVkIGlzc3VlczsgZXN0YWJsaXNoaW5nIHRoZSBlbnRlcnByaXNlIEludHJhbmV0IGFuZCBFeHRyYW5ldDsgYW5kIGltcGxlbWVudGluZyBFbnRlcnByaXNlIFJlc291cmNlIFBsYW5uaW5nIChFUlApL1N1cHBseSBDaGFpbiBpbml0aWF0aXZlcy4KClRvIGF1Z21lbnQgZXhpc3RpbmcgSW5mb3JtYXRpb24gVGVjaG5vbG9neSAoSVMpIHN0YWZmLCBhcyB3ZWxsIGFzIHRvIG92ZXJjb21lIE5UIGRlcGxveW1lbnQgYW5kIGludGVncmF0aW9uIGlzc3VlcywgSVMgZXhlY3V0aXZlcyBhcmUgbm93IGZpbmRpbmcgdGhhdCB0aGUgdXNlIG9mIGV4dGVybmFsLCBza2lsbGVkIE5UIFByb2Zlc3Npb25hbCBTZXJ2aWNlcyBvcmdhbml6YXRpb25zIHRvIGhlbHAgYWRkcmVzcyBOVCBkZWZpY2llbmNpZXMgYXMgd2VsbCBhcyB0byBwcm92aWRlIE5UIGludGVncmF0aW9uIHNlcnZpY2VzIGFyZSBhbiBlZmZpY2llbnQgbWVhbnMgdG8gcmFwaWRseSBpbXBsZW1lbnQgTlQtYmFzZWQgc3lzdGVtcyBhcmNoaXRlY3R1cmVzLgoKIyMjIyBXaG8gQXJlIHRoZSBQcm92aWRlcnMgb2YgTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzPwoKQWJlcmRlZW4gaGFzIGlkZW50aWZpZWQgZm91ciByZWxpYWJsZSBzb3VyY2VzIGZvciBOVCBleHBlcnRpc2U6CgoxLiAqKk9yaWdpbmFsIEVxdWlwbWVudCBNYW51ZmFjdHVyZXJzIChPRU1zKSoqIOKAlCBjb21wdXRlciBtYWtlcnMgdGhhdCBidWlsZCBOVCBwbGF0Zm9ybXMgYW5kIGFsc28gcHJvdmlkZSBOVC1yZWxhdGVkIHNlcnZpY2VzL3N1cHBvcnQ7CjIuICoqTlQgSW5kZXBlbmRlbnQgU29mdHdhcmUgVmVuZG9ycyoqIOKAlCBTb2Z0d2FyZSBzdXBwbGllcnMgdGhhdCBoYXZlIGJ1aWx0IGEgcHJvZmVzc2lvbmFsIHNlcnZpY2VzIG9yZ2FuaXphdGlvbiB0byBzdXBwb3J0IHRoZSBkZXBsb3ltZW50IG9mIHRoZWlyIHNvZnR3YXJlIG9uIE5ULWJhc2VkIGRlc2t0b3BzIGFuZCBzZXJ2ZXJzLiBUaGVzZSBzdXBwbGllcnMgb2Z0ZW4gdXNlIHRoZSBuZXh0IHR3byBncm91cHMgdG8gZGVsaXZlciB0aGVpciBzZXJ2aWNlIG9mZmVyaW5nczsKMy4gKipJbmRlcGVuZGVudCBQcm9mZXNzaW9uYWwgU2VydmljZXMgUHJvdmlkZXJzIChJUFNQcykqKiDigJQgb2Z0ZW4gY2FsbGVkIHN5c3RlbXMgaW50ZWdyYXRvcnMg4oCUIHRoZXNlIG9yZ2FuaXphdGlvbnMgZG8gZmFyIG1vcmUgdGhhbiBpbnRlZ3JhdGUgc3lzdGVtcy4gVGhlcmUgYXJlIHRob3VzYW5kcyBvZiBzbWFsbC0gdG8gbWVkaXVtLXNpemVkIGNvbnN1bHRpbmcgZ3JvdXBzIHRoYXQgY2FuIHByb3ZpZGUgc3BlY2lmaWMsIGZvY3VzZWQgTlQgcG9pbnQtcHJvZHVjdCBzb2x1dGlvbnMgKGZvciBpbnN0YW5jZSwgc2VydmljZXMgcmVsYXRlZCB0byB0aGUgZGVwbG95bWVudCBvZiBOVC1iYXNlZCBJbnRlcm5ldC1iYXNlZCBXZWIgc2VydmVycyk7IGFuZCBsYXJnZXIgZmlybXMgdGhhdCBjYW4gcHJvdmlkZSBhIGJyb2FkZXIgcmFuZ2Ugb2Ygc2VydmljZXMgaW5jbHVkaW5nIHN0cmF0ZWdpYyBwbGFubmluZyBhbmQgdGVjaG5vbG9neSBpbXBsZW1lbnRhdGlvbiwgYW5kIHRyYWluaW5nIOKAlCBvbiBhIGdyYW5kIHNjYWxlOwo0LiAqKkNvbXB1dGVyIFN5c3RlbXMgIlJlc2VsbGVycyIqKiDigJQgVmFsdWUtQWRkZWQgUmVzZWxsZXJzIGFuZCBQQy9zZXJ2ZXIgcGxhdGZvcm0gZGlzdHJpYnV0b3JzIOKAlCB0aGF0IGhhdmUgbm93IGVudGVyZWQgdGhlIE5UIHN5c3RlbXMgZGVzaWduL2RlcGxveW1lbnQgYnVzaW5lc3MuCgojIyMjIFdoYXQgTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIEFyZSBBdmFpbGFibGU/CgpBYmVyZGVlbiBoYXMgaWRlbnRpZmllZCBmb3VyIGdlbmVyYWwsIE5ULXJlbGF0ZWQgc2VydmljZSBjYXRlZ29yaWVzOgoKMS4gKipOVCBTeXN0ZW1zIERlc2lnbi9JbnRlZ3JhdGlvbiBTZXJ2aWNlcyoqIOKAlCB1c3VhbGx5IGNvbnNpc3Rpbmcgb2YgYW4gaW5pdGlhbCBhc3Nlc3NtZW50LCBmb2xsb3dlZCBieSBhcmNoaXRlY3R1cmFsIGRlc2lnbiBhbmQgZGVwbG95bWVudCBzZXJ2aWNlcy4gVGhpcyBwaGFzZSBvZiBzeXN0ZW1zIGRlc2lnbiBjYW4gYWxzbyBpbmNsdWRlIHRoZSBzZXJ2aWNlcyByZWxhdGVkIHRvIHRoZSBpbnRlZ3JhdGlvbiBvZiBOVC1iYXNlZCBzeXN0ZW0gd2l0aCBvdGhlciBwbGF0Zm9ybXMgYW5kIG5vbi1OVCBhcHBsaWNhdGlvbnMgKG1vc3QgZnJlcXVlbnRseSB3aXRoIFVuaXgtYmFzZWQgZW52aXJvbm1lbnRzKTsKMi4gKipOVCBTeXN0ZW1zL0FwcGxpY2F0aW9uIFByb2plY3QgTWFuYWdlbWVudCoqIOKAlCB0aGVzZSBzZXJ2aWNlcyBpbmNsdWRlIHNjaGVkdWxpbmcsIHRyYWNraW5nLCBhbmQgdHJvdWJsZXNob290aW5nIGFjdGl2aXRpZXMgcmVsYXRlZCB0byB0aGUgaW1wbGVtZW50YXRpb24gYW5kIGRlcGxveW1lbnQgb2YgTlQgc3lzdGVtcywgYXBwbGljYXRpb25zLCBhbmQgZGF0YWJhc2VzIHdpdGhpbiB0aGUgZW50ZXJwcmlzZTsKMy4gKipOVCBMaWZlY3ljbGUgTWFuYWdlbWVudCoqIOKAlCBzZXJ2aWNlcyBkZXNpZ25lZCB0byBhY2NvbW1vZGF0ZSB0aGUgb25nb2luZyBtYWludGVuYW5jZSBhbmQgbWFuYWdlbWVudCBvZiB0aGUgaW5zdGFsbGVkIE5UIGVudmlyb25tZW50OyBhbmQsCjQuICoqVHJhaW5pbmcqKiDigJQgc2VydmljZXMgcmVsYXRlZCB0byB0aGUgdXNlIGFuZCB1bmRlcnN0YW5kaW5nIG9mIE5ULWJhc2VkIHN5c3RlbXMsIGFwcGxpY2F0aW9ucywgYW5kIG1hbmFnZW1lbnQuCgojIyMjIFdoYXQgQ3JpdGVyaWEgQXJlIEJlaW5nIFVzZWQgaW4gdGhlIFNlbGVjdGlvbiBvZiBhbiBOVCBTZXJ2aWNlcyBTdXBwbGllcj8KCklTIHNlcnZpY2VzIGJ1eWVycyBoYXZlIHRvbGQgQWJlcmRlZW4gdGhhdCB0aGV5IGFyZSBidXlpbmcgTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIGJhc2VkIHVwb24gdGhlIGZvbGxvd2luZyBjcml0ZXJpYToKCi0gSWYgc3RyYXRlZ2ljIGJ1c2luZXNzIHBsYW5uaW5nIHNlcnZpY2VzIGFyZSByZXF1aXJlZCDigJQgYW5kIGlmIHRoZSBidXllciB3YW50cyBpdHMgc2VydmljZXMgc3VwcGxpZXIgdG8gYWxzbyBiZSByZXNwb25zaWJsZSBmb3IgdGhlIGltcGxlbWVudGF0aW9uIG9mIHN0cmF0ZWdpYyBpbmZvcm1hdGlvbiBzeXN0ZW1zIOKAlCB0aGVuIElTIGJ1eWVycyBhcmUgY2hvb3NpbmcgdG8gcGFydG5lciB3aXRoIEluZGVwZW5kZW50IFByb2Zlc3Npb25hbCBTZXJ2aWNlcyBQcm92aWRlcnM7Ci0gSWYgdGhlIGVudGVycHJpc2UgaGFzIGFscmVhZHkgZGV0ZXJtaW5lZCBpdHMgc3RyYXRlZ2ljIGRpcmVjdGlvbiwgYW5kIGlzIGxvb2tpbmcgZm9yIGFzc2lzdGFuY2UgaW4gdGhlIGRlc2lnbiwgZGVwbG95bWVudCwgYW5kIG1hbmFnZW1lbnQgb2YgTlQtYmFzZWQgc3lzdGVtcyDigJQgdGhlbiBJUyBidXllcnMgYXJlIG1vc3QgZnJlcXVlbnRseSBjaG9vc2luZyB0byBwYXJ0bmVyIHdpdGggdGhlaXIgZXF1aXBtZW50IE9FTTsKLSBJZiB0aGUgZW50ZXJwcmlzZSBpcyBsb29raW5nIHRvIGRlcGxveSBzcGVjaWZpYyBOVC1iYXNlZCBhcHBsaWNhdGlvbnMgKHN1Y2ggYXMgYXBwbGljYXRpb25zIGZyb20gTWljcm9zb2Z0LCBTQVAsIEJhYU4sIE9yYWNsZSwgYW5kIENvbXB1dGVyIEFzc29jaWF0ZXMpLCB0aGVuIElTIGJ1eWVycyBhcmUgbW9zdCBmcmVxdWVudGx5IHNlZWtpbmcgdG8gcGFydG5lciB3aXRoIHRoZSBwcm92aWRlciBvZiB0aGUgc29mdHdhcmUgc29sdXRpb24gKHRoZSBwZXJjZXB0aW9uIGlzIHRoYXQgdGhlIHNvZnR3YXJlIG1ha2VycyBrbm93IHRoZSBiZXN0IHByYWN0aWNlcyBmb3IgdGhlIGRlcGxveW1lbnQgb2YgdGhlaXIgYXBwbGljYXRpb25zKS4gRGVwZW5kaW5nIG9uIHRoZSBzaXplIGFuZCBjb21wbGV4aXR5IG9mIHRoZSBlbmdhZ2VtZW50LCB0aGVzZSBJU1ZzIHdpbGwgZWl0aGVyIHVzZSB0aGVpciBvd24gcHJvZmVzc2lvbmFsIHNlcnZpY2VzIG9yZ2FuaXphdGlvbiwgb3Ig4oCUIG1vcmUgbGlrZWx5IOKAlCBzdWJjb250cmFjdCB3aXRoIElQU1BzIHRvIGFkZHJlc3MgY3VzdG9tZXIgcmVxdWlyZW1lbnRzOyBhbmQsCi0gSWYgdGhlIGVudGVycHJpc2UgaXMgc21hbGwtIG9yIG1lZGl1bS1zaXplZCwgaGFzIGxpdHRsZSB0ZWNobmljYWwgZXhwZXJ0aXNlLCBhbmQgc2ltcGx5IHdhbnRzIHN5c3RlbXMgaW1wbGVtZW50YXRpb24gYW5kIG1hbmFnZW1lbnQgYXNzaXN0YW5jZSwgdGhlbiB0aGUgYnV5ZXIgd2lsbCBjb25zaWRlciB1c2luZyB0aGUgc2VydmljZXMgb2YgYSBzeXN0ZW1zIFJlc2VsbGVyIG9yIGEgc21hbGwgKHVzdWFsbHkgbG9jYWwpIElQU1AuCgojIyMjIFdoYXQgdG8gRG8gaXMgSnVzdCBhcyBJbXBvcnRhbnQgYXMgV2hhdCBOb3QgdG8gRG8KCklTIGJ1eWVycyBoYXZlIHBsYWNlZCBhIHByZW1pdW0gb24gdGhlIGxldmVsIG9mIGV4cGVyaWVuY2Ugb2YgdGhlIHBlb3BsZSBhc3NpZ25lZCB0byBlYWNoIHByb2Zlc3Npb25hbCBzZXJ2aWNlcyBlbmdhZ2VtZW50LiBBbmQgdGhlc2UgYnV5ZXJzIG9mdGVuIHRvbGQgQWJlcmRlZW4gdGhhdCBrbm93bGVkZ2Ugb2Ygd2hhdCB0byBkbyB3aXRoIHJlc3BlY3QgdG8gTlQgc3lzdGVtcywgbmV0d29yaywgYW5kIGFwcGxpY2F0aW9uIGRlcGxveW1lbnQgaXMganVzdCBhcyBpbXBvcnRhbnQgYXMgd2hhdCBub3QgdG8gZG8uIEV4cGVyaWVuY2VkIHBlb3BsZSBrbm93IHRoZSBwaXRmYWxscyBpbiBOVCBhcmNoaXRlY3R1cmU7IGtub3cgYXBwbGljYXRpb24gc2hvcnRjb21pbmdzOyBhbmQga25vdyBNaWNyb3NvZnQgImZ1dHVyZXMiIHRoYXQgbWF5IGFmZmVjdCBhIHBhcnRpY3VsYXIgc3lzdGVtIGRlc2lnbiBvciBpbXBsZW1lbnRhdGlvbi4KCkZ1cnRoZXIsIHRoZXNlIGJ1eWVycyBkZXNjcmliZWQgdHdvIHR5cGVzIG9mIGNvbnN1bHRhbnQgcHJvZmlsZXM6CgoxLiBDb25zdWx0YW50cyB3aXRoIHNraWxscyBkZXZlbG9wZWQgYXMgV2luZG93cyBoYXMgZ3Jvd24tdXAgZnJvbSB0aGUgZGVza3RvcCAoYW5kIHRoZXNlIHBlb3BsZSBnZW5lcmFsbHkga25vdyBob3cgdG8gc2V0IHVwIGEgY2xpZW50L3NlcnZlciBMQU4gZW52aXJvbm1lbnQgZm9yIHdvcmtncm91cC1vcmllbnRlZCBjb21wdXRpbmcpOyBhbmQsCjIuIENvbnN1bHRhbnRzIHRoYXQgdW5kZXJzdGFuZCBwcm9kdWN0aW9uIGVudmlyb25tZW50cyAoYmVjYXVzZSB0aGVzZSBjb25zdWx0YW50cyBoYWQgcHJldmlvdXMgZXhwZXJpZW5jZSBvbiBtYWluZnJhbWVzLCBBUy80MDBzLCBvciBVbml4IHN5c3RlbXMpLgoKS25vd2xlZGdlIG9mIHByb2R1Y3Rpb24gZW52aXJvbm1lbnRzIGdlbmVyYWxseSBjb21tYW5kcyBhIGhpZ2hlciByYXRlIG9mIHBheSB0aGFuIGtub3dsZWRnZSBvZiBiYXNpYyBNaWNyb3NvZnQgTlQgb3BlcmF0aW5nIHN5c3RlbXMgYW5kIGFwcGxpY2F0aW9uIGVudmlyb25tZW50cy4KCi0tLQoKIyMjIFRhYmxlIG9mIENvbnRlbnRzIChTdW1tYXJ5KQoKLSAqKkNoYXB0ZXIgMSoqIEV4ZWN1dGl2ZSBTdW1tYXJ5Ci0gKipDaGFwdGVyIDIqKiBTdW1tYXJ5IG9mIEFiZXJkZWVuIEZpbmRpbmdzCi0gKipDaGFwdGVyIDMqKiBOVCBQcm9mZXNzaW9uYWwgU2VydmljZXMgRGVmaW5lZAotICoqQ2hhcHRlciA0KiogTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIOKAlCBNYXJrZXQgRHluYW1pY3MgYW5kIFNpemUgKGluY2x1ZGluZyBwcm9qZWN0ZWQgcmV2ZW51ZXMgdGhyb3VnaCAyMDAxKQotICoqQ2hhcHRlciA1KiogTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIOKAlCBNYXJrZXQgU2VnbWVudGF0aW9uOyBUaGUgTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIENvbXBhcmF0aXZlIE1hdHJpeAotICoqQ2hhcHRlciA2KiogU2tpbGwgU2V0cwotICoqQ2hhcHRlciA3KiogSXNzdWVzIGFuZCBDaGFsbGVuZ2VzCi0gKipDaGFwdGVyIDgqKiBOVCBQcm9mZXNzaW9uYWwgU2VydmljZXMg4oCUIFN1cHBsaWVyIEFic3RyYWN0czoKICAtIEFtZGFobCBDb3Jwb3JhdGlvbiB8IENvbXBhcSBDb21wdXRlciBDb3Jwb3JhdGlvbiB8IERhdGEgR2VuZXJhbCBDb3Jwb3JhdGlvbiB8IERpZ2l0YWwgRXF1aXBtZW50IENvcnBvcmF0aW9uIHwgSGV3bGV0dCBQYWNrYXJkIHwgSUJNIHwgTkNSIENvcnBvcmF0aW9uIHwgVGFuZGVtIENvbXB1dGVyIENvcnBvcmF0aW9uIHwgVW5pc3lzIENvcnBvcmF0aW9uIHwgTWljcm9zb2Z0IHwgU0FQIHwgQ2FtYnJpZGdlIFRlY2hub2xvZ3kgUGFydG5lcnMgfCBDb29wZXJzIGFuZCBMeWJyYW5kIHwgQ29tcHV0ZXIgU2NpZW5jZSBDb3Jwb3JhdGlvbiB8IERlbG9pdHRlIFRvdWNoZSBUb2htYXRzdSBJbnRlcm5hdGlvbmFsIHwgRWxlY3Ryb25pYyBEYXRhIFN5c3RlbXMgfCBFbnRleCBJbmZvcm1hdGlvbiBTZXJ2aWNlcyB8IE1pY3JvQWdlIEluYy4KCi0tLQoKQWJlcmRlZW4gR3JvdXAsIE9uZSBCb3N0b24gUGxhY2UsIEJvc3RvbiwgTUEgMDIxMDgKQWxsIG1hdGVyaWFsIGNvcHlyaWdodCDCqSAxOTk2LTE5OTkgYnkgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMTk5OC1udC1wcm9mZXNzaW9uYWwtc2VydmljZXMtYnV5aW5nLWd1aWRlLTE5OTgtZWRpdGlvbi0xNGU0NTIgfAp8IHRpdGxlIHwgTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIEJ1eWluZyBHdWlkZTogMTk5OCBFZGl0aW9uIHwKfCBhdXRob3IgfCBKb2UgQ2xhYmJ5LCBBYmVyZGVlbiBHcm91cCB8CnwgZGF0ZSB8IDE5OTgtMDEtMDEgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgSVQtcHJvZmVzc2lvbmFsLXNlcnZpY2VzIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGZpZWxkLXJlc2VhcmNoIHwKfCBzb3VyY2VfZmlsZSB8IDE5OTggTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIEJ1eWluZyBHdWlkZS0gMTk5OCBFZGl0aW9uLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwIGFuYWx5c3QgSm9lIENsYWJieSdzIDExNi1wYWdlIGd1aWRlIGV4YW1pbmVzIHRoZSBOVCBQcm9mZXNzaW9uYWwgU2VydmljZXMgbWFya2V0IGluIDE5OTgsIGRlZmluaW5nIHNlcnZpY2UgY2F0ZWdvcmllcyAoZGVzaWduL2ludGVncmF0aW9uLCBwcm9qZWN0IG1hbmFnZW1lbnQsIGxpZmVjeWNsZSBtYW5hZ2VtZW50LCB0cmFpbmluZyksIHByb2ZpbGluZyAxOCBtYWpvciBzdXBwbGllcnMsIGFuZCBwcm92aWRpbmcgSVMgZXhlY3V0aXZlcyB3aXRoIGNvbXBhcmF0aXZlIGV2YWx1YXRpb24gY3JpdGVyaWEgZm9yIHNlbGVjdGluZyBhbiBOVCBzZXJ2aWNlcyBwYXJ0bmVyLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IE1vc3QgY29tcHJlaGVuc2l2ZSBpbmRlcGVuZGVudCBjb21wYXJhdGl2ZSBhbmFseXNpcyBvZiBOVCBwcm9mZXNzaW9uYWwgc2VydmljZXMgc3VwcGxpZXJzIHB1Ymxpc2hlZCBpbiAxOTk4OyBwcm9maWxpbmcgMTggdmVuZG9ycyBhY3Jvc3MgYSBjb21tb24gbWF0cml4IGVuYWJsZWQgQ0lPcyB0byBtYWtlIHN0cnVjdHVyZWQgc291cmNpbmcgZGVjaXNpb25zIGR1cmluZyBwZWFrIE5UIGVudGVycHJpc2UgZGVwbG95bWVudC4gfAp8ICoqUmVsZXZhbmNlKiogfCBsb3cgfCBNb3N0IHNwZWNpZmljIHZlbmRvciBwcm9maWxlcyBhbmQgTlQtZXJhIHNlcnZpY2UgZGVmaW5pdGlvbnMgYXJlIHN1cGVyc2VkZWQ7IHRoZSBzdXBwbGllciBzZWxlY3Rpb24gZnJhbWV3b3JrIGFuZCBmb3VyLWNhdGVnb3J5IHNlcnZpY2VzIHRheG9ub215IHJldGFpbiBtZXRob2RvbG9naWNhbCB2YWx1ZSBmb3IgSVQgc2VydmljZXMgcHJvY3VyZW1lbnQgYW5hbHlzaXMuIHwKfCAqKlByZXNjaWVuY2UqKiB8IG1lZGl1bSB8IEFiZXJkZWVuJ3MgcHJlZGljdGlvbiB0aGF0IElTIG9yZ2FuaXphdGlvbnMgd291bGQgaW5jcmVhc2luZ2x5IHJlbHkgb24gZXh0ZXJuYWwgTlQgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIHByb3ZpZGVycyBwcm92ZWQgY29ycmVjdDsgaG93ZXZlciwgbW9zdCBwcm9maWxlZCB2ZW5kb3JzIHVuZGVyd2VudCByYXBpZCBNJkEgY29uc29saWRhdGlvbiBieSAyMDAxLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIE5UIFByb2Zlc3Npb25hbCBTZXJ2aWNlcyBtYXJrZXQgZ3Jvd3RoIHRocm91Z2ggMjAwMQotICoqQ2xhaW1lZDoqKiBOVCBQcm9mZXNzaW9uYWwgU2VydmljZXMgcmV2ZW51ZXMgcHJvamVjdGVkIHRvIGdyb3cgdGhyb3VnaCAyMDAxCi0gKipZZWFyOioqIDE5OTgKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMToqKiBSYXBpZCBjb25zb2xpZGF0aW9uIG9mIE5UIHNlcnZpY2VzIHZlbmRvcnMKLSAqKlJlc3VsdDoqKiBXaGlsZSB0aGUgTlQgc2VydmljZXMgbWFya2V0IGRpZCBncm93LCBtb3N0IHByb2ZpbGVkIHZlbmRvcnMgd2VyZSBhY3F1aXJlZCBvciBtZXJnZWQgd2l0aGluIDMgeWVhcnMgKERpZ2l0YWzihpJDb21wYXEgMTk5ODsgQ29vcGVycyZMeWJyYW5k4oaSUHdDIDE5OTg7IEVudGV44oaSU2llbWVucyAyMDAwOyBEYXRhIEdlbmVyYWzihpJFTUMgMTk5OTsgQ2FtYnJpZGdl4oaSTm92ZWxsIDIwMDEpCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBUaGUgY29uc29saWRhdGlvbiB3YXZlIHJlc2hhcGVkIHRoZSBjb21wZXRpdGl2ZSBsYW5kc2NhcGUgQWJlcmRlZW4gaGFkIG1hcHBlZAoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDIwKQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhDTCBUZWNobm9sb2dpZXMgfAp8IEpvZSBDbGFiYnkgfCBwZXJzb24gfCBhY3RpdmUgfCDigJQgfAp8IE1pY3Jvc29mdCB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEFtZGFobCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IEZ1aml0c3UgKDIwMDApIHwKfCBDb21wYXEgQ29tcHV0ZXIgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBIUCAoMjAwMikgfAp8IERhdGEgR2VuZXJhbCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IEVNQyAoMTk5OSkgfAp8IERpZ2l0YWwgRXF1aXBtZW50IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgQ29tcGFxICgxOTk4KSB8CnwgSGV3bGV0dC1QYWNrYXJkIHwgY29tcGFueSB8IGFjdGl2ZSAoc3BsaXQpIHwgSFAgSW5jLiAvIEhQRSAoMjAxNSkgfAp8IElCTSBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IE5DUiBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IFRhbmRlbSBDb21wdXRlciBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IENvbXBhcSAoMTk5NykgfAp8IFVuaXN5cyBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IFNBUCBBRyB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IENhbWJyaWRnZSBUZWNobm9sb2d5IFBhcnRuZXJzIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgTm92ZWxsICgyMDAxKSB8CnwgQ29vcGVycyAmIEx5YnJhbmQgfCBmaXJtIHwgbWVyZ2VkIHwgUHJpY2V3YXRlcmhvdXNlQ29vcGVycyAoMTk5OCkgfAp8IENvbXB1dGVyIFNjaWVuY2VzIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IG1lcmdlZCB8IERYQyBUZWNobm9sb2d5ICgyMDE3KSB8CnwgRGVsb2l0dGUgVG91Y2hlIFRvaG1hdHN1IHwgZmlybSB8IGFjdGl2ZSAoYXMgRGVsb2l0dGUpIHwg4oCUIHwKfCBFbGVjdHJvbmljIERhdGEgU3lzdGVtcyB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IEhQICgyMDA4KSB8CnwgRW50ZXggSW5mb3JtYXRpb24gU2VydmljZXMgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBTaWVtZW5zICgyMDAwKSB8CnwgTWljcm9BZ2UgSW5jLiB8IGNvbXBhbnkgfCBiYW5rcnVwdCB8IOKAlCAoMjAwMCkgfAoKIyMjIFRlY2hub2xvZ2llcyBSZWZlcmVuY2VkICg2KQoKfCBUZWNobm9sb2d5IHwgQ2F0ZWdvcnkgfCBWZW5kb3IgfCBMaWZlY3ljbGUgKGF0IHN0dWR5KSB8IExpZmVjeWNsZSAoY3VycmVudCkgfAp8LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBXaW5kb3dzIE5UIChhbGwgdmVyc2lvbnMpIHwgcGxhdGZvcm0gfCBNaWNyb3NvZnQgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgU0FQIFIvMyB8IGFwcGxpY2F0aW9uIHwgU0FQIEFHIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgVW5peCBPcGVyYXRpbmcgU3lzdGVtcyB8IHBsYXRmb3JtIHwgTXVsdGlwbGUgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IEVSUCBQbGF0Zm9ybXMgfCBhcHBsaWNhdGlvbiB8IE11bHRpcGxlIHwgbWF0dXJlIHwgYWN0aXZlIHwKfCBJbnRlcm5ldC9JbnRyYW5ldCBJbmZyYXN0cnVjdHVyZSB8IHBsYXRmb3JtIHwgTXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgSUJNIEFTLzQwMCB8IHBsYXRmb3JtIHwgSUJNIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDIyCi0gQnkgdHlwZTogZnJhbWV3b3JrLWZhY3RvciAoOCksIGFjdHVhbC1vdXRjb21lICg2KSwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDMpLCBleHBlcnQtb3BpbmlvbiAoMSksIG1hcmtldC1kYXRhICgyKSwgdmlhYmlsaXR5LXByZWRpY3Rpb24gKDEpLCBiZW5jaG1hcmstcmVzdWx0ICgwKSwgdGVjaG5vbG9neS1hc3Nlc3NtZW50ICgwKSBbTlQgbGltaXRhdGlvbnMgcm93IGNvZGVkIGFzIHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uXQo=
+# NT Professional Services Buying Guide: 1998 Edition
+
+> Archived from: https://web.archive.org/web/19991007201419/http://aberdeen.com:80/ab_reports/ntprof.htm
+> Original publication date: 1998-01-01
+> Author: Joe Clabby, Aberdeen Group
+
+---
+
+## Original Document Text
+
+**Order this 116 page report now for $1495.**
+*This report includes 12 explanatory illustrations.*
+
+### NT Professional Services Buying Guide: 1998 Edition
+
+*by Joe Clabby*
+
+#### Executive Summary
+
+This report should be read by Information Systems (IS) executives who:
+
+- Need to understand Microsoft Windows NT-related shortcomings — especially in the areas of scalability, stability, systems management, storage management, security, and directory services;
+- Desire to know what professional services are available to assist in the design, deployment, and on-going lifecycle management of NT-based systems and related applications;
+- Need to develop evaluation criteria that serve as the basis for the selection of an NT Professional Services partner; and,
+- Require objective comparative analysis that considers the strengths and weaknesses of the leading supplier's NT-based applications/system service offerings.
+
+#### NT Professional Services — Practice Definition
+
+Microsoft's Windows NT is an operating environment that is growing rapidly in terms of market share on the personal computer desktop, as well as in entry-level server, workgroup, and midrange server markets.
+
+NT Professional Services are those services related to the deployment of NT-based systems, applications, and databases within an enterprise information infrastructure — as well as services related to the training of Information Systems staff and the user community.
+
+#### Why Are NT Professional Services Required?
+
+Simply stated, the Windows NT operating environment has certain "complexities" and "shortcomings" that must be dealt with in order to ensure consistent, reliable operation within an enterprise infrastructure:
+
+These limitations include: scalability, stability, systems management, storage management, security, and directory/domain-related implementation services;
+
+Additionally, there is a considerable amount of expertise required to integrate NT-based application and database environments with other non-NT-based application and database environments.
+
+Most IS departments do not have on-site, trained-and-certified experts who know how to overcome these impediments. Further, the best resources of many IS organizations are frequently occupied elsewhere — looking to solve Year 2000-related issues; establishing the enterprise Intranet and Extranet; and implementing Enterprise Resource Planning (ERP)/Supply Chain initiatives.
+
+To augment existing Information Technology (IS) staff, as well as to overcome NT deployment and integration issues, IS executives are now finding that the use of external, skilled NT Professional Services organizations to help address NT deficiencies as well as to provide NT integration services are an efficient means to rapidly implement NT-based systems architectures.
+
+#### Who Are the Providers of NT Professional Services?
+
+Aberdeen has identified four reliable sources for NT expertise:
+
+1. **Original Equipment Manufacturers (OEMs)** — computer makers that build NT platforms and also provide NT-related services/support;
+2. **NT Independent Software Vendors** — Software suppliers that have built a professional services organization to support the deployment of their software on NT-based desktops and servers. These suppliers often use the next two groups to deliver their service offerings;
+3. **Independent Professional Services Providers (IPSPs)** — often called systems integrators — these organizations do far more than integrate systems. There are thousands of small- to medium-sized consulting groups that can provide specific, focused NT point-product solutions (for instance, services related to the deployment of NT-based Internet-based Web servers); and larger firms that can provide a broader range of services including strategic planning and technology implementation, and training — on a grand scale;
+4. **Computer Systems "Resellers"** — Value-Added Resellers and PC/server platform distributors — that have now entered the NT systems design/deployment business.
+
+#### What NT Professional Services Are Available?
+
+Aberdeen has identified four general, NT-related service categories:
+
+1. **NT Systems Design/Integration Services** — usually consisting of an initial assessment, followed by architectural design and deployment services. This phase of systems design can also include the services related to the integration of NT-based system with other platforms and non-NT applications (most frequently with Unix-based environments);
+2. **NT Systems/Application Project Management** — these services include scheduling, tracking, and troubleshooting activities related to the implementation and deployment of NT systems, applications, and databases within the enterprise;
+3. **NT Lifecycle Management** — services designed to accommodate the ongoing maintenance and management of the installed NT environment; and,
+4. **Training** — services related to the use and understanding of NT-based systems, applications, and management.
+
+#### What Criteria Are Being Used in the Selection of an NT Services Supplier?
+
+IS services buyers have told Aberdeen that they are buying NT Professional Services based upon the following criteria:
+
+- If strategic business planning services are required — and if the buyer wants its services supplier to also be responsible for the implementation of strategic information systems — then IS buyers are choosing to partner with Independent Professional Services Providers;
+- If the enterprise has already determined its strategic direction, and is looking for assistance in the design, deployment, and management of NT-based systems — then IS buyers are most frequently choosing to partner with their equipment OEM;
+- If the enterprise is looking to deploy specific NT-based applications (such as applications from Microsoft, SAP, BaaN, Oracle, and Computer Associates), then IS buyers are most frequently seeking to partner with the provider of the software solution (the perception is that the software makers know the best practices for the deployment of their applications). Depending on the size and complexity of the engagement, these ISVs will either use their own professional services organization, or — more likely — subcontract with IPSPs to address customer requirements; and,
+- If the enterprise is small- or medium-sized, has little technical expertise, and simply wants systems implementation and management assistance, then the buyer will consider using the services of a systems Reseller or a small (usually local) IPSP.
+
+#### What to Do is Just as Important as What Not to Do
+
+IS buyers have placed a premium on the level of experience of the people assigned to each professional services engagement. And these buyers often told Aberdeen that knowledge of what to do with respect to NT systems, network, and application deployment is just as important as what not to do. Experienced people know the pitfalls in NT architecture; know application shortcomings; and know Microsoft "futures" that may affect a particular system design or implementation.
+
+Further, these buyers described two types of consultant profiles:
+
+1. Consultants with skills developed as Windows has grown-up from the desktop (and these people generally know how to set up a client/server LAN environment for workgroup-oriented computing); and,
+2. Consultants that understand production environments (because these consultants had previous experience on mainframes, AS/400s, or Unix systems).
+
+Knowledge of production environments generally commands a higher rate of pay than knowledge of basic Microsoft NT operating systems and application environments.
+
+---
+
+### Table of Contents (Summary)
+
+- **Chapter 1** Executive Summary
+- **Chapter 2** Summary of Aberdeen Findings
+- **Chapter 3** NT Professional Services Defined
+- **Chapter 4** NT Professional Services — Market Dynamics and Size (including projected revenues through 2001)
+- **Chapter 5** NT Professional Services — Market Segmentation; The NT Professional Services Comparative Matrix
+- **Chapter 6** Skill Sets
+- **Chapter 7** Issues and Challenges
+- **Chapter 8** NT Professional Services — Supplier Abstracts:
+  - Amdahl Corporation | Compaq Computer Corporation | Data General Corporation | Digital Equipment Corporation | Hewlett Packard | IBM | NCR Corporation | Tandem Computer Corporation | Unisys Corporation | Microsoft | SAP | Cambridge Technology Partners | Coopers and Lybrand | Computer Science Corporation | Deloitte Touche Tohmatsu International | Electronic Data Systems | Entex Information Services | MicroAge Inc.
+
+---
+
+Aberdeen Group, One Boston Place, Boston, MA 02108
+All material copyright © 1996-1999 by Aberdeen Group, Inc. All rights reserved.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 1998-nt-professional-services-buying-guide-1998-edition-14e452 |
+| title | NT Professional Services Buying Guide: 1998 Edition |
+| author | Joe Clabby, Aberdeen Group |
+| date | 1998-01-01 |
+| type | market-study |
+| subject_domain | IT-professional-services |
+| methodology | industry-analysis, competitive-profiling, field-research |
+| source_file | 1998 NT Professional Services Buying Guide- 1998 Edition.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group analyst Joe Clabby's 116-page guide examines the NT Professional Services market in 1998, defining service categories (design/integration, project management, lifecycle management, training), profiling 18 major suppliers, and providing IS executives with comparative evaluation criteria for selecting an NT services partner.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Most comprehensive independent comparative analysis of NT professional services suppliers published in 1998; profiling 18 vendors across a common matrix enabled CIOs to make structured sourcing decisions during peak NT enterprise deployment. |
+| **Relevance** | low | Most specific vendor profiles and NT-era service definitions are superseded; the supplier selection framework and four-category services taxonomy retain methodological value for IT services procurement analysis. |
+| **Prescience** | medium | Aberdeen's prediction that IS organizations would increasingly rely on external NT Professional Services providers proved correct; however, most profiled vendors underwent rapid M&A consolidation by 2001. |
+
+### Prescience Detail
+
+**Prediction 1:** NT Professional Services market growth through 2001
+- **Claimed:** NT Professional Services revenues projected to grow through 2001
+- **Year:** 1998
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** Rapid consolidation of NT services vendors
+- **Result:** While the NT services market did grow, most profiled vendors were acquired or merged within 3 years (Digital→Compaq 1998; Coopers&Lybrand→PwC 1998; Entex→Siemens 2000; Data General→EMC 1999; Cambridge→Novell 2001)
+- **Confidence:** verified
+- **Notes:** The consolidation wave reshaped the competitive landscape Aberdeen had mapped
+
+### Entities Referenced (20)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | HCL Technologies |
+| Joe Clabby | person | active | — |
+| Microsoft | company | active | — |
+| Amdahl Corporation | company | acquired | Fujitsu (2000) |
+| Compaq Computer Corporation | company | acquired | HP (2002) |
+| Data General Corporation | company | acquired | EMC (1999) |
+| Digital Equipment Corporation | company | acquired | Compaq (1998) |
+| Hewlett-Packard | company | active (split) | HP Inc. / HPE (2015) |
+| IBM Corporation | company | active | — |
+| NCR Corporation | company | active | — |
+| Tandem Computer Corporation | company | acquired | Compaq (1997) |
+| Unisys Corporation | company | active | — |
+| SAP AG | company | active | — |
+| Cambridge Technology Partners | company | acquired | Novell (2001) |
+| Coopers & Lybrand | firm | merged | PricewaterhouseCoopers (1998) |
+| Computer Sciences Corporation | company | merged | DXC Technology (2017) |
+| Deloitte Touche Tohmatsu | firm | active (as Deloitte) | — |
+| Electronic Data Systems | company | acquired | HP (2008) |
+| Entex Information Services | company | acquired | Siemens (2000) |
+| MicroAge Inc. | company | bankrupt | — (2000) |
+
+### Technologies Referenced (6)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Windows NT (all versions) | platform | Microsoft | mature | obsolete |
+| SAP R/3 | application | SAP AG | mature | legacy-supported |
+| Unix Operating Systems | platform | Multiple | mature | active |
+| ERP Platforms | application | Multiple | mature | active |
+| Internet/Intranet Infrastructure | platform | Multiple | emerging | active |
+| IBM AS/400 | platform | IBM | mature | legacy-supported |
+
+### Observation Summary
+
+- Total observations: 22
+- By type: framework-factor (8), actual-outcome (6), strategy-classification (3), expert-opinion (1), market-data (2), viability-prediction (1), benchmark-result (0), technology-assessment (0) [NT limitations row coded as strategy-classification]

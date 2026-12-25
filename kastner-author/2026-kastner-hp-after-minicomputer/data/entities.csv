@@ -1,0 +1,7 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
+"dell","Dell Computer Corporation","corporation","information technology hardware","operating","Dell Technologies (went private 2013; re-listed 2018 via VMware tracking stock)","1984-present","2026-kastner-hp-after-minicomputer",""
+"hercules-inc","Hercules Inc.","company","specialty-chemicals","acquired","Ashland Inc. ($2.6B acquisition 2008)","1912-2009","2026-kastner-hp-after-minicomputer",""
+"hewlett-packard","Hewlett-Packard Company","hardware-vendor","Consumer Electronics / IT Hardware","active (split: HP Inc. / HPE 2015)","HP Inc. (consumer/PC) and Hewlett Packard Enterprise (enterprise), split November 2015","1939-present","2026-kastner-hp-after-minicomputer",""
+"marathon-technologies","Marathon Technologies Corporation","industry-body","fault-tolerant computing / high availability","acquired","Stratus Technologies (acquired assets Sept 2012) -> Siris Capital (2014) -> SGH/Penguin Solutions (2022)","1911-present","2026-kastner-hp-after-minicomputer",""
+"peter-s-kastner","Peter S. Kastner","analyst","technology consulting / industry analysis","historical","[none]","1981-1987 (at Stratus)","2026-kastner-hp-after-minicomputer",""
+"sun-microsystems","Sun Microsystems Computer Corporation (SMCC)","information-technology","Enterprise IT Hardware/Software","Acquired by Oracle","Harte-Hanks (2008); Spiceworks Ziff Davis (later)","1911-present","2026-kastner-hp-after-minicomputer",""

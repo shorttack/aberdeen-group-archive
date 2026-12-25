@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"sap-r3","SAP R/3 (mixed applications)","enterprise-suite","SAP AG","1992-present","mainstream","evolved-to-SAP-S4HANA","Three-tier client-server ERP suite; version 3.0 announced for AS/400 September 1995; introduced 1992 | version_in_study=3.0; successor_tech=SAP S/4HANA; status_note=SAP R/3 replaced by SAP ERP (ECC) then SAP S/4HANA; R/3 support ended 2015","a-boost-for-as-400-201179"

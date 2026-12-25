@@ -1,1 +1,81 @@
-IyBTaWxpY29uIEdyYXBoaWNzIE9yaWdpbiBTZXJ2ZXJzOiBBIEhpZ2hseSBTY2FsYWJsZSBQcm9kdWN0IFdpdGggUG90ZW50aWFsIEZvciBUaGUgRW50ZXJwcmlzZQoKKipBcmNoaXZhbCBEYXRhc2V0IOKAlCBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCBTdHVkeSAoMTk5NykqKgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKlN0dWR5IElEKiogfCBzaWxpY29uLWdyYXBoaWNzLW9yaWdpbi1zZXJ2ZXJzLWEtaGlnaC1kdWN0LXdpdGgtcC00NDdhODYgfAp8ICoqQXV0aG9yKiogfCBBYmVyZGVlbiBHcm91cCAoV2F5bmUgS2Vybm9jaGFuKSB8CnwgKipEYXRlKiogfCAxOTk3IChWb2wuIDEwL05vLiAxOCkgfAp8ICoqVHlwZSoqIHwgUHJvZHVjdCBWaWV3cG9pbnQgLyBNYXJrZXQgU3R1ZHkgfAp8ICoqRG9tYWluKiogfCBFbnRlcnByaXNlIFNlcnZlciBBcmNoaXRlY3R1cmVzIHwKfCAqKkxpY2Vuc2UqKiB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgKipXb3JkIENvdW50KiogfCB+MjY3IChhYnN0cmFjdCBvbmx5KSB8CgotLS0KCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBhc3Nlc3NlcyBTR0kgT3JpZ2luIHNlcnZlcnMgYXMgaGlnaGx5IHNjYWxhYmxlIHdpdGggc3Ryb25nIFRQQy1DIGJlbmNobWFyayByZXN1bHRzIGFuZCBWTE0vY29tcGxleC1kYXRhIGNhcGFiaWxpdGllcy4gTm90ZXMgU0dJIG11c3Qgb3ZlcmNvbWUgaXRzIHRlY2huaWNhbC13b3Jrc3RhdGlvbiBjdWx0dXJlIGFuZCBpbXByb3ZlIElTIHN1cHBvcnQvc2VydmljZSB0byBjb21wZXRlIGluIGNvbW1lcmNpYWwgZW50ZXJwcmlzZSBtYXJrZXRzLiBSZWNvbW1lbmRzIElTIGJ1eWVycyBtb25pdG9yIFNHSSBmb3IgcGVyZm9ybWFuY2UtY3JpdGljYWwgYXBwbGljYXRpb24gYnV5aW5nIGRlY2lzaW9ucy4KCi0tLQoKIyMgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18CnwgSW1wb3J0YW5jZSB8IG1lZGl1bSB8CnwgUmVsZXZhbmNlIHwgbG93IHwKfCBQcmVzY2llbmNlIHwgbWVkaXVtIHwKCi0tLQoKIyMgU0dJIE91dGNvbWUgU3VtbWFyeQoKU0dJJ3MgdHJhamVjdG9yeSBhZnRlciB0aGlzIDE5OTcgc3R1ZHk6Ci0gMjAwMTogTmV0IGxvc3MgJDExNU0gb24gJDY0N00gcmV2ZW51ZQotIDIwMDY6IEZpbGVkIENoYXB0ZXIgMTEgYmFua3J1cHRjeQotIDIwMDk6IEFzc2V0cyBhY3F1aXJlZCBieSBSYWNrYWJsZSBTeXN0ZW1zIGZvciB+JDQyLjVNCi0gMjAxNjogU0dJIChSYWNrYWJsZSkgYWNxdWlyZWQgYnkgSFBFIGZvciAkMjc1TQoKLS0tCgojIyBEYXRhIFRhYmxlcwoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBTdHVkaWVzIHwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfAp8IEVudGl0aWVzIHwgZGF0YS9lbnRpdGllcy5jc3YgfCAyIHwKfCBUZWNobm9sb2dpZXMgfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCAzIHwKfCBPYnNlcnZhdGlvbnMgfCBkYXRhL29ic2VydmF0aW9ucy5jc3YgfCAxMSB8CnwgQ29kZXMgfCBkYXRhL2NvZGVzLmNzdiB8IDE4IHwKCi0tLQoKIyMgUXVpY2sgTG9hZCAoUHl0aG9uKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKCnN0dWRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9zdHVkaWVzLmNzdicpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KCdkYXRhL29ic2VydmF0aW9ucy5jc3YnKQpwcmludChzdHVkaWVzW1sndGl0bGUnLCAncHJlc2NpZW5jZScsICdwcmVzY2llbmNlX3JhdGlvbmFsZSddXS50b19zdHJpbmcoKSkKYGBgCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cCAoV2F5bmUgS2Vybm9jaGFuKS4gKlNpbGljb24gR3JhcGhpY3MgT3JpZ2luIFNlcnZlcnM6IEEgSGlnaGx5IFNjYWxhYmxlIFByb2R1Y3QgV2l0aCBQb3RlbnRpYWwgRm9yIFRoZSBFbnRlcnByaXNlKi4gQWJlcmRlZW4gR3JvdXAgVm9sLiAxMC9Oby4gMTgsIDE5OTcuIEFyY2hpdmFsIGRhdGFzZXQgRE9JOiBbUEVORElORyDigJQgYXNzaWduIHZpYSBaZW5vZG9dLgo=
+# Silicon Graphics Origin Servers: A Highly Scalable Product With Potential For The Enterprise
+
+**Archival Dataset — Aberdeen Group Research Study (1997)**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | silicon-graphics-origin-servers-a-high-duct-with-p-447a86 |
+| **Author** | Aberdeen Group (Wayne Kernochan) |
+| **Date** | 1997 (Vol. 10/No. 18) |
+| **Type** | Product Viewpoint / Market Study |
+| **Domain** | Enterprise Server Architectures |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Word Count** | ~267 (abstract only) |
+
+---
+
+## Abstract
+
+Aberdeen Group assesses SGI Origin servers as highly scalable with strong TPC-C benchmark results and VLM/complex-data capabilities. Notes SGI must overcome its technical-workstation culture and improve IS support/service to compete in commercial enterprise markets. Recommends IS buyers monitor SGI for performance-critical application buying decisions.
+
+---
+
+## Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | medium |
+| Relevance | low |
+| Prescience | medium |
+
+---
+
+## SGI Outcome Summary
+
+SGI's trajectory after this 1997 study:
+- 2001: Net loss $115M on $647M revenue
+- 2006: Filed Chapter 11 bankruptcy
+- 2009: Assets acquired by Rackable Systems for ~$42.5M
+- 2016: SGI (Rackable) acquired by HPE for $275M
+
+---
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 2 |
+| Technologies | data/technologies.csv | 3 |
+| Observations | data/observations.csv | 11 |
+| Codes | data/codes.csv | 18 |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+print(studies[['title', 'prescience', 'prescience_rationale']].to_string())
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group (Wayne Kernochan). *Silicon Graphics Origin Servers: A Highly Scalable Product With Potential For The Enterprise*. Aberdeen Group Vol. 10/No. 18, 1997. Archival dataset DOI: [PENDING — assign via Zenodo].

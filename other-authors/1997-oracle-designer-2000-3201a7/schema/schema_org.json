@@ -1,1 +1,14 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJPcmFjbGUgRGVzaWduZXIvMjAwMCIsCiAgImRlc2NyaXB0aW9uIjogIlRoaXMgMTk5NyBBYmVyZGVlbiBHcm91cCBwcm9maWxlIGV2YWx1YXRlcyBPcmFjbGUgRGVzaWduZXIvMjAwMCwgT3JhY2xlJ3MgZmxhZ3NoaXAgQ0FTRSBhbmQgYXBwbGljYXRpb24gbW9kZWxpbmcgdG9vbC4gQWJlcmRlZW4gZmluZHMgdGhhdCB0aGUgbWFya2V0IGhhcyBzaGlmdGVkIGZyb20gdXBwZXItQ0FTRSBtZXRob2RvbG9neSB0b29scyB0b3dhcmQgc2Vjb25kLWdlbmVyYXRpb24gQ0FERXMsIGFuZCBwb3NpdGlvbnMgRGVzaWduZXIvMjAwMCBhcyB0aGUgbGVhZGluZyBkYXRhLWZvY3VzZWQgZGVzaWduIHRvb2xzZXQuIiwKICAiY3JlYXRvciI6IHsiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAifSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIxOTk3LTA2LTA0IiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgInVybCI6ICJodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTMwMzkvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvb3JhY2xlMi9ib2R5Lmh0bSIsCiAgImRpc3RyaWJ1dGlvbiI6IFt7IkB0eXBlIjogIkRhdGFEb3dubG9hZCIsICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiJ9XSwKICAia2V5d29yZHMiOiBbIkNBU0UgdG9vbHMiLCAiQ0FERSIsICJPcmFjbGUgRGVzaWduZXIiLCAiYXBwbGljYXRpb24gZGV2ZWxvcG1lbnQiLCAiY2xpZW50LXNlcnZlciIsICJBYmVyZGVlbiBHcm91cCIsICIxOTk3IiwgIk9yYWNsZSJdLAogICJ0ZW1wb3JhbENvdmVyYWdlIjogIjE5OTciLAogICJ2YXJpYWJsZU1lYXN1cmVkIjogWyJzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiIsICJ2aWFiaWxpdHktcHJlZGljdGlvbiIsICJ0ZWNobm9sb2d5LWFzc2Vzc21lbnQiLCAiZnJhbWV3b3JrLWZhY3RvciIsICJleHBlcnQtb3BpbmlvbiJdCn0K
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Oracle Designer/2000",
+  "description": "This 1997 Aberdeen Group profile evaluates Oracle Designer/2000, Oracle's flagship CASE and application modeling tool. Aberdeen finds that the market has shifted from upper-CASE methodology tools toward second-generation CADEs, and positions Designer/2000 as the leading data-focused design toolset.",
+  "creator": {"@type": "Organization", "name": "Aberdeen Group"},
+  "datePublished": "1997-06-04",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://web.archive.org/web/19970604113039/http://www.aberdeen.com:80/secure/profiles/1997/oracle2/body.htm",
+  "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "data/observations.csv"}],
+  "keywords": ["CASE tools", "CADE", "Oracle Designer", "application development", "client-server", "Aberdeen Group", "1997", "Oracle"],
+  "temporalCoverage": "1997",
+  "variableMeasured": ["strategy-classification", "viability-prediction", "technology-assessment", "framework-factor", "expert-opinion"]
+}

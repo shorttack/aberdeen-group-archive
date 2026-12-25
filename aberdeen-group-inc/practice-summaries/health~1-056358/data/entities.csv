@@ -14,11 +14,11 @@ visteon-corporation,Visteon Corporation,company,Healthcare IT,unknown,unknown,19
 wang-healthcare,Wang Healthcare Information Systems,company,Healthcare IT,unknown,unknown,1990s-2000s,health~1-056358,Billerica MA; formerly division of Wang Laboratories; Physicians' Workstation (PWS) clinical information system.
 wang-laboratories,Wang Laboratories,company,Enterprise IT,dissolved,Getronics,1951-1999,health~1-056358,Parent company of Wang Healthcare Information Systems division.
 andersen-consulting,Andersen Consulting,firm,IT Professional Services,renamed,Accenture (2001),1989-2001,health~1-056358,San Francisco CA; professional services and systems integration for HIS implementations.
-computer-sciences-corporation,Computer Sciences Corporation (CSC),company,IT Professional Services,unknown,unknown,1959-present,health~1-056358,Southfield MI; CSC Healthcare division; professional services and systems integration.
+csc,Computer Sciences Corporation (CSC),company,IT Professional Services,unknown,unknown,1959-present,health~1-056358,Southfield MI; CSC Healthcare division; professional services and systems integration.
 national-data-corporation,National Data Corporation,company,Healthcare IT,unknown,unknown,1960s-2000s,health~1-056358,Atlanta GA; healthcare data and professional services.
 saic,Science Applications International Corporation (SAIC),company,IT Professional Services / Defense,active,,1969-present,health~1-056358,San Diego CA; professional services and systems integration for healthcare.
-data-general,Data General Corporation,company,Enterprise IT Hardware,acquired,EMC,1968-1999,health~1-056358,Westborough MA; systems supplier for HIS environments.
-digital-equipment,Digital Equipment Corporation,company,Enterprise IT Hardware,dissolved,"Compaq (1998), HP (2002)",1957-1998,health~1-056358,Maynard MA; systems supplier for HIS environments.
+data-general-corporation,Data General Corporation,company,Enterprise IT Hardware,acquired,EMC,1968-1999,health~1-056358,Westborough MA; systems supplier for HIS environments.
+digital-equipment-corporation,Digital Equipment Corporation,company,Enterprise IT Hardware,dissolved,"Compaq (1998), HP (2002)",1957-1998,health~1-056358,Maynard MA; systems supplier for HIS environments.
 hewlett-packard,Hewlett-Packard (HP),company,Enterprise IT Hardware/Services,split,HP Inc./HPE (2015),1939-present,health~1-056358,Andover MA (Medical Products Group); systems supplier for HIS environments.
 ibm,IBM,company,Enterprise IT Hardware/Software/Services,active,,1911-present,health~1-056358,Waltham MA (Worldwide Healthcare Industry division); MedSpeak for Radiology speech recognition product; systems supplier for HIS environments.
 sun-microsystems,Sun Microsystems,company,Enterprise IT Hardware,acquired,Oracle (2010),1982-2010,health~1-056358,Mountain View CA; systems supplier for HIS environments.

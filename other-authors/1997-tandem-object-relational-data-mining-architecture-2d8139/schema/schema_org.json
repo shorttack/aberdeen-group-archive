@@ -1,1 +1,35 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJUYW5kZW0gT2JqZWN0IFJlbGF0aW9uYWwgRGF0YSBNaW5pbmcgQXJjaGl0ZWN0dXJlOiBNYWtpbmcgVGhlIERhdGEgTWluaW5nIFByb21pc2UgQSBSZWFsaXR5IiwKICAiZGVzY3JpcHRpb24iOiAiQWJlcmRlZW4gR3JvdXAgcHJvZmlsZXMgVGFuZGVtIENvbXB1dGVycycgT2JqZWN0IFJlbGF0aW9uYWwgRGF0YSBNaW5pbmcgYXJjaGl0ZWN0dXJlIGludGVncmF0aW5nIGRhdGEgbWluaW5nIGFsZ29yaXRobXMgZGlyZWN0bHkgaW50byB0aGUgUkRCTVMuIEFudGljaXBhdGVzIG1vZGVybiBpbi1kYXRhYmFzZSBhbmFseXRpY3MgYnkgdHdvIGRlY2FkZXMuIENvdmVycyBmaXZlIGRhdGEgbWluaW5nIHBhcnRuZXIgaW50ZWdyYXRpb25zIGFuZCBpbmR1c3RyeS1zcGVjaWZpYyBzb2x1dGlvbiBwYWNrYWdlcy4iLAogICJjcmVhdG9yIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIsCiAgICAidXJsIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMzIwNy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny90YW5kZW0vYm9keS5odG0iCiAgfSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIxOTk3LTAyLTExIiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsiVGFuZGVtIENvbXB1dGVycyIsICJkYXRhIG1pbmluZyIsICJvYmplY3QtcmVsYXRpb25hbCIsICJOb25TdG9wIFNRTCIsICJNUFAiLCAiU01QIiwgIkhpbWFsYXlhIiwgImluLWRhdGFiYXNlIGFuYWx5dGljcyIsICJrbm93bGVkZ2UgZGlzY292ZXJ5IiwgIlJEQk1TIiwgIjE5OTciLCAiQWJlcmRlZW4gR3JvdXAiLCAicGFyYWxsZWwgY29tcHV0aW5nIiwgImRhdGEgd2FyZWhvdXNpbmciXSwKICAidGVtcG9yYWxDb3ZlcmFnZSI6ICIxOTk3IiwKICAidmFyaWFibGVNZWFzdXJlZCI6IFsKICAgICJzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiIsCiAgICAidmlhYmlsaXR5LXByZWRpY3Rpb24iLAogICAgInRlY2hub2xvZ3ktYXNzZXNzbWVudCIsCiAgICAiZnJhbWV3b3JrLWZhY3RvciIsCiAgICAiYmVuY2htYXJrLXJlc3VsdCIsCiAgICAibWFya2V0LWRhdGEiLAogICAgImFjdHVhbC1vdXRjb21lIgogIF0sCiAgImlzUGFydE9mIjogewogICAgIkB0eXBlIjogIkRhdGFDYXRhbG9nIiwKICAgICJuYW1lIjogIkFiZXJkZWVuIEdyb3VwIFJlc2VhcmNoIEFyY2hpdmUg4oCUIEJhdGNoIDE5IgogIH0KfQo=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Tandem Object Relational Data Mining Architecture: Making The Data Mining Promise A Reality",
+  "description": "Aberdeen Group profiles Tandem Computers' Object Relational Data Mining architecture integrating data mining algorithms directly into the RDBMS. Anticipates modern in-database analytics by two decades. Covers five data mining partner integrations and industry-specific solution packages.",
+  "creator": {
+    "@type": "Organization",
+    "name": "Aberdeen Group",
+    "url": "https://web.archive.org/web/19970604113207/http://www.aberdeen.com:80/secure/profiles/1997/tandem/body.htm"
+  },
+  "datePublished": "1997-02-11",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": ["Tandem Computers", "data mining", "object-relational", "NonStop SQL", "MPP", "SMP", "Himalaya", "in-database analytics", "knowledge discovery", "RDBMS", "1997", "Aberdeen Group", "parallel computing", "data warehousing"],
+  "temporalCoverage": "1997",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "framework-factor",
+    "benchmark-result",
+    "market-data",
+    "actual-outcome"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Aberdeen Group Research Archive — Batch 19"
+  }
+}

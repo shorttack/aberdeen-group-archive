@@ -1,1 +1,102 @@
-IyBQaWxvdCBJbnRlcm5ldCBQdWJsaXNoZXI6IEEgRm91bmRhdGlvbiBmb3IgV2ViLUVuYWJsZWQgT0xBUAoKKipBcmNoaXZhbCBEYXRhIFBhY2thZ2UqKiB8IEFiZXJkZWVuIEdyb3VwIFJlc2VhcmNoIFN0dWR5IHwgdjEzIEluZ2VzdAoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKlN0dWR5IElEKiogfCBwaWxvdC1pbnRlcm5ldC1wdWJsaXNoZXItNTFlNjAxIHwKfCAqKlRpdGxlKiogfCBQaWxvdCBJbnRlcm5ldCBQdWJsaXNoZXI6IEEgRm91bmRhdGlvbiBmb3IgV2ViLUVuYWJsZWQgT0xBUCB8CnwgKipBdXRob3IqKiB8IEFiZXJkZWVuIEdyb3VwIHwKfCAqKkRhdGUqKiB8IDE5OTctMDItMDEgfAp8ICoqVHlwZSoqIHwgbWFya2V0LXN0dWR5IHwKfCAqKlN1YmplY3QgRG9tYWluKiogfCBidXNpbmVzcy1pbnRlbGxpZ2VuY2UtT0xBUCB8CnwgKipNZXRob2RvbG9neSoqIHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8ICoqU291cmNlIEZpbGUqKiB8IDE5OTcgUGlsb3QgSW50ZXJuZXQgUHVibGlzaGVyXyBBIEZvdW5kYXRpb24gZm9yIFdlYi1FbmFibGVkIE9MQVAgcHIucGRmIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipXYXliYWNrIE1hY2hpbmUgVVJMKiogfCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTMxNTcvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvcGlsb3QvYm9keS5odG0gfAoKLS0tCgojIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgcHJvZmlsZXMgUGlsb3QgU29mdHdhcmUncyB3ZWItZW5hYmxlZCBPTEFQIHByb2R1Y3QgY29tYmluaW5nIHRoZSBQaWxvdCBJbnRlcm5ldCBQdWJsaXNoZXIgKGZyb250LWVuZCkgd2l0aCB0aGUgUGlsb3QgQW5hbHlzaXMgU2VydmVyIChtdWx0aWRpbWVuc2lvbmFsIGJhY2stZW5kKS4gVGhlIHN0dWR5IGFyZ3VlcyB0aGF0IHdlYi1lbmFibGVkIE9MQVAgZHJhbWF0aWNhbGx5IHJlZHVjZXMgY29zdHMgb2YgZGVwbG95aW5nIGJ1c2luZXNzIGludGVsbGlnZW5jZSB0byBsYXJnZSB1c2VyIHBvcHVsYXRpb25zIGJ5IGVsaW1pbmF0aW5nIGZhdC1jbGllbnQgc29mdHdhcmUuIEFiZXJkZWVuIGVuZG9yc2VzIFBpbG90IGFzIGRlbGl2ZXJpbmcgbW9yZSBhbmFseXRpY2FsIGZ1bmN0aW9uYWxpdHkgdGhhbiBtb3N0IHdlYi1iYXNlZCBjb21wZXRpdG9ycyB3aGlsZSBhY2hpZXZpbmcgV2ViIGVjb25vbWljcy4KCi0tLQoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgVGhpcyAxOTk3IHN0dWR5IGlzIGFuIGVhcmx5IGFuZCBkZXRhaWxlZCB0cmVhdG1lbnQgb2Ygd2ViLWVuYWJsZWQgT0xBUCBhcmNoaXRlY3R1cmUgYXQgYSBwaXZvdGFsIG1vbWVudCB3aGVuIGVudGVycHJpc2VzIHdlcmUgZGV0ZXJtaW5pbmcgd2hldGhlciB0byBkZXBsb3kgQkkgdmlhIGJyb3dzZXIgb3IgZmF0IGNsaWVudDsgaXQgY2FwdHVyZXMgZmlyc3QtZ2VuZXJhdGlvbiB0ZWNobmljYWwgdHJhZGVvZmZzIHdpdGggc3BlY2lmaWNpdHkgaW4gYSByYXBpZGx5IGNvbnNvbGlkYXRpbmcgbWFya2V0LiB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8IFRoZSBhcmNoaXRlY3R1cmFsIHRyYWRlb2ZmcyBiZXR3ZWVuIHNlcnZlci1jZW50cmljIGFuZCBjbGllbnQtY2VudHJpYyBCSSBkZWxpdmVyeSByZW1haW4gcmVsZXZhbnQgdG8gbW9kZXJuIGNsb3VkIEJJIGRlcGxveW1lbnRzOyB0aGUgc3BlY2lmaWMgUGlsb3QgcHJvZHVjdHMgYXJlIG9ic29sZXRlIGJ1dCB0aGUgY29uY2VwdHVhbCBmcmFtZXdvcmsgZm9yIHRoaW4tY2xpZW50IGFuYWx5dGljYWwgYWNjZXNzIHRyYW5zbGF0ZXMgZGlyZWN0bHkgdG8gbW9kZXJuIFNhYVMgQkkgdG9vbHMgbGlrZSBUYWJsZWF1IE9ubGluZSBhbmQgUG93ZXIgQkkgU2VydmljZS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbWVkaXVtIHwgQWJlcmRlZW4gcHJlZGljdGVkIFBpbG90IHdvdWxkIGNvbnRpbnVlIGFzIGEgc29saWQgY29zdC1lZmZlY3RpdmUgT0xBUCBjaG9pY2U7IFBpbG90IHdhcyBzb2xkIGJ5IENvZ25pemFudCBpbiAxOTk3IHRvIFBsYXRpbnVtIEVxdWl0eSB0aGVuIHRvIEFjY3J1ZSBTb2Z0d2FyZSAoMjAwMCkgYW5kIGZpbmFsbHkgYWNxdWlyZWQgYnkgU0FQIGluIDIwMDcg4oCUIHN1cnZpdmluZyBidXQgdGhyb3VnaCBtdWx0aXBsZSBvd25lcnNoaXAgY2hhbmdlcywgbm90IGFzIGFuIGluZGVwZW5kZW50IGxlYWRlci4gfAoKLS0tCgojIyBEYXRhIFRhYmxlcyBTdW1tYXJ5Cgp8IFRhYmxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18Cnwgc3R1ZGllcy5jc3YgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgYW5kIGFzc2Vzc21lbnRzIHwKfCBlbnRpdGllcy5jc3YgfCA1IHwgT3JnYW5pemF0aW9uczogUGlsb3QgU29mdHdhcmUsIENvZ25pemFudCwgQmx1ZSBJc2xlIFNvZnR3YXJlLCBBYmVyZGVlbiBHcm91cCwgRHVuICYgQnJhZHN0cmVldCB8CnwgdGVjaG5vbG9naWVzLmNzdiB8IDE0IHwgVGVjaG5vbG9naWVzIGluY2x1ZGluZyBQaWxvdCBJbnRlcm5ldCBQdWJsaXNoZXIsIEFuYWx5c2lzIFNlcnZlciwgT0xBUCwgV2luZG93cyBOVCwgSVNBUEksIEFjdGl2ZVgsIEphdmEsIEhUTUwsIE9yYWNsZSwgU3liYXNlLCBEQjIgfAp8IG9ic2VydmF0aW9ucy5jc3YgfCAyMyB8IEV4dHJhY3RlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB8CnwgY29kZXMuY3N2IHwgMjEgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKLS0tCgojIyBLZXkgRmluZGluZ3MKCnwgRmluZGluZyB8IFZhbHVlIHwKfC0tLS0tLS0tLXwtLS0tLS0tfAp8IFBpbG90IEludGVybmV0IFB1Ymxpc2hlciBwcmljZSB8ICQxMCwwMDAvTlQgU2VydmVyICsgJDY5NS91c2VyIHwKfCBQaWxvdCBBbmFseXNpcyBTZXJ2ZXIgcHJpY2UgKE5UKSB8ICQyMCwwMDAvTlQgU2VydmVyIHwKfCBQaWxvdCBBbmFseXNpcyBTZXJ2ZXIgcHJpY2UgKFVOSVgpIHwgJDMwLDAwMC9VTklYIFNlcnZlciB8CnwgUGlsb3QgU29mdHdhcmUgZW1wbG95ZWVzIHwgMzUwIHdvcmxkd2lkZSB8CnwgQ29nbml6YW50IENvcnAuIHJldmVudWUgKDE5OTcpIHwgJDEuNSBiaWxsaW9uIHwKfCBQaWxvdCBmaW5hbCBhY3F1aXJlciB8IFNBUCBBRyAoRmVicnVhcnkgMjAwNykgfAoKLS0tCgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvc3R1ZGllcy5jc3YnKSkKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL29ic2VydmF0aW9ucy5jc3YnKSkKCiMgRmluZCBhbGwgbWFya2V0LWRhdGEgb2JzZXJ2YXRpb25zCm1hcmtldF9kYXRhID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddID09ICdtYXJrZXQtZGF0YSddCnByaW50KG1hcmtldF9kYXRhW1snbWV0cmljX25hbWUnLCAnbWV0cmljX3ZhbHVlJ11dKQpgYGAKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKcGlwIGluc3RhbGwgZnJpY3Rpb25sZXNzCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cC4gKDE5OTcpLiAqUGlsb3QgSW50ZXJuZXQgUHVibGlzaGVyOiBBIEZvdW5kYXRpb24gZm9yIFdlYi1FbmFibGVkIE9MQVAqLiBBYmVyZGVlbiBHcm91cCBQcm9kdWN0IFByb2ZpbGUuCj4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMzE1Ny9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny9waWxvdC9ib2R5Lmh0bQo+IEFyY2hpdmFsIHBhY2thZ2UgRE9JOiBbUEVORElORyDigJQgYXNzaWduIHZpYSBaZW5vZG9dCgotLS0KCiMjIE1ldGhvZG9sb2d5IFN1bW1hcnkKCkFiZXJkZWVuIEdyb3VwIHZlbmRvciBwcm9maWxlIHVzaW5nIGluZHVzdHJ5IGFuYWx5c2lzLCBjb21wZXRpdGl2ZSBwcm9maWxpbmcsIGFuZCBleHBlcnQgb3Bpbmlvbi4gVGhlIHN0dWR5IGluY2x1ZGVzIGRldGFpbGVkIHRlY2huaWNhbCBhcmNoaXRlY3R1cmUgZGVzY3JpcHRpb24sIHByaWNpbmcsIHBsYXRmb3JtIHN1cHBvcnQgbWF0cml4LCBhbmQgZGlyZWN0IHVzZXIgdGVzdGltb255ICgibW9yZSBvdXQgb2YgdGhlIGJveCIpLiBBYmVyZGVlbiBhc3Nlc3NlZCBQaWxvdCBhZ2FpbnN0IHVubmFtZWQgY29tcGV0aXRvcnMgcHJvdmlkaW5nIGNvbnRleHQgZm9yIGV2YWx1YXRpbmcgd2ViLU9MQVAgbWFya2V0IHBvc2l0aW9uaW5nIGluIGVhcmx5IDE5OTcuCg==
+# Pilot Internet Publisher: A Foundation for Web-Enabled OLAP
+
+**Archival Data Package** | Aberdeen Group Research Study | v13 Ingest
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | pilot-internet-publisher-51e601 |
+| **Title** | Pilot Internet Publisher: A Foundation for Web-Enabled OLAP |
+| **Author** | Aberdeen Group |
+| **Date** | 1997-02-01 |
+| **Type** | market-study |
+| **Subject Domain** | business-intelligence-OLAP |
+| **Methodology** | industry-analysis, competitive-profiling, expert-opinion |
+| **Source File** | 1997 Pilot Internet Publisher_ A Foundation for Web-Enabled OLAP pr.pdf |
+| **License** | CC-BY-4.0 |
+| **Wayback Machine URL** | https://web.archive.org/web/19970604113157/http://www.aberdeen.com:80/secure/profiles/1997/pilot/body.htm |
+
+---
+
+## Abstract
+
+Aberdeen Group profiles Pilot Software's web-enabled OLAP product combining the Pilot Internet Publisher (front-end) with the Pilot Analysis Server (multidimensional back-end). The study argues that web-enabled OLAP dramatically reduces costs of deploying business intelligence to large user populations by eliminating fat-client software. Aberdeen endorses Pilot as delivering more analytical functionality than most web-based competitors while achieving Web economics.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | This 1997 study is an early and detailed treatment of web-enabled OLAP architecture at a pivotal moment when enterprises were determining whether to deploy BI via browser or fat client; it captures first-generation technical tradeoffs with specificity in a rapidly consolidating market. |
+| **Relevance** | medium | The architectural tradeoffs between server-centric and client-centric BI delivery remain relevant to modern cloud BI deployments; the specific Pilot products are obsolete but the conceptual framework for thin-client analytical access translates directly to modern SaaS BI tools like Tableau Online and Power BI Service. |
+| **Prescience** | medium | Aberdeen predicted Pilot would continue as a solid cost-effective OLAP choice; Pilot was sold by Cognizant in 1997 to Platinum Equity then to Accrue Software (2000) and finally acquired by SAP in 2007 — surviving but through multiple ownership changes, not as an independent leader. |
+
+---
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata and assessments |
+| entities.csv | 5 | Organizations: Pilot Software, Cognizant, Blue Isle Software, Aberdeen Group, Dun & Bradstreet |
+| technologies.csv | 14 | Technologies including Pilot Internet Publisher, Analysis Server, OLAP, Windows NT, ISAPI, ActiveX, Java, HTML, Oracle, Sybase, DB2 |
+| observations.csv | 23 | Extracted analytical observations |
+| codes.csv | 21 | Controlled vocabulary definitions |
+
+---
+
+## Key Findings
+
+| Finding | Value |
+|---------|-------|
+| Pilot Internet Publisher price | $10,000/NT Server + $695/user |
+| Pilot Analysis Server price (NT) | $20,000/NT Server |
+| Pilot Analysis Server price (UNIX) | $30,000/UNIX Server |
+| Pilot Software employees | 350 worldwide |
+| Cognizant Corp. revenue (1997) | $1.5 billion |
+| Pilot final acquirer | SAP AG (February 2007) |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+# Find all market-data observations
+market_data = observations[observations['observation_type'] == 'market-data']
+print(market_data[['metric_name', 'metric_value']])
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. (1997). *Pilot Internet Publisher: A Foundation for Web-Enabled OLAP*. Aberdeen Group Product Profile.
+> Archived: https://web.archive.org/web/19970604113157/http://www.aberdeen.com:80/secure/profiles/1997/pilot/body.htm
+> Archival package DOI: [PENDING — assign via Zenodo]
+
+---
+
+## Methodology Summary
+
+Aberdeen Group vendor profile using industry analysis, competitive profiling, and expert opinion. The study includes detailed technical architecture description, pricing, platform support matrix, and direct user testimony ("more out of the box"). Aberdeen assessed Pilot against unnamed competitors providing context for evaluating web-OLAP market positioning in early 1997.

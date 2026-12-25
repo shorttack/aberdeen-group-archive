@@ -1,1 +1,161 @@
-IyBQcm9mZXNzaW9uYWwgU2VydmljZXMgQXV0b21hdGlvbjogSW5jcmVhc2luZyBFZmZpY2llbmNpZXMgYW5kIFByb2ZpdGFiaWxpdHkgaW4gUHJvZmVzc2lvbmFsIFNlcnZpY2VzIE9yZ2FuaXphdGlvbnMKCj4gQXJjaGl2ZWQgZnJvbTogMTk5OSBwcm9mZXNzaW9uYWwgc2VydmljZXMgYXV0b21hdGlvbiBycHQucGRmIChXYXliYWNrIE1hY2hpbmUgcGFnZXMpCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogTm92ZW1iZXIgMTk5OQo+IEF1dGhvcjogRGF2aWQgSG9mZmVyYmVydGgsIFJlc2VhcmNoIERpcmVjdG9yLCBQcm9mZXNzaW9uYWwgU2VydmljZXMgQXV0b21hdGlvbiwgQWJlcmRlZW4gR3JvdXAKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKKltTb3VyY2U6IE11bHRpcGxlIFdheWJhY2sgTWFjaGluZSBhcmNoaXZlZCBwYWdlcyBmcm9tIGFiZXJkZWVuLmNvbS9hYl9jb21wYW55L2hvdHRvcGljcy9wc2EvIOKAlCBOb3ZlbWJlciAxOTk5IHRocm91Z2ggQXVndXN0IDIwMDAgY2FwdHVyZXNdKgoKIyMjIFJlcG9ydCBPdmVydmlldwoKKipQcm9mZXNzaW9uYWwgU2VydmljZXMgQXV0b21hdGlvbjogSW5jcmVhc2luZyBFZmZpY2llbmNpZXMgYW5kIFByb2ZpdGFiaWxpdHkgaW4gUHJvZmVzc2lvbmFsIFNlcnZpY2VzIE9yZ2FuaXphdGlvbnMqKgoKQXV0aG9yOiBEYXZpZCBIb2ZmZXJiZXJ0aCwgUmVzZWFyY2ggRGlyZWN0b3IsIFByb2Zlc3Npb25hbCBTZXJ2aWNlcyBBdXRvbWF0aW9uClByaWNlOiAkMSw0OTUKUHVibGlzaGVkOiBOb3ZlbWJlciAxOTk5ClBhZ2VzOiAxMzYKCi0tLQoKIyMjIFdoeSBJcyBUaGlzIFJlcG9ydCBDcml0aWNhbD8KClByb2Zlc3Npb25hbCBTZXJ2aWNlcyBBdXRvbWF0aW9uIChQU0EpIHByb21pc2VzIHRvIGluY3JlYXNlIHByb2R1Y3Rpdml0eSBvZiBwcm9mZXNzaW9uYWwgc2VydmljZXMgcGVyc29ubmVsLCByZWR1Y2UgY29zdHMgb2YgZW5nYWdlbWVudHMsIGFuZCByZXN1bHQgaW4gc2lnbmlmaWNhbnQgc2F2aW5ncyBmb3IgY29uc3VtZXJzIG9mIElULCBlbmdpbmVlcmluZywgbGVnYWwsIGFkdmVydGlzaW5nIGFuZCBvdGhlciBmZWUtYmFzZWQgc2VydmljZXMgb3JnYW5pemF0aW9ucy4gSW4gZmFjdCwgUFNBIHNvbHV0aW9ucyBoYXZlIHRoZSBzYW1lIHBvdGVudGlhbCBmb3Igc2VydmljZSBvcmdhbml6YXRpb25zIHRoYXQgTWF0ZXJpYWxzIFJlcXVpcmVtZW50IFBsYW5uaW5nIChNUlApIGFuZCBzdWJzZXF1ZW50bHkgRW50ZXJwcmlzZSBSZXNvdXJjZSBQbGFubmluZyAoRVJQKSBhcHBsaWNhdGlvbnMgaGF2ZSBoYWQgaW4gdGhlIG1hbnVmYWN0dXJpbmcgYW5kIGRpc3RyaWJ1dGlvbiBzZWN0b3JzIOKAlCBzaWduaWZpY2FudCBlZmZpY2llbmN5IGltcHJvdmVtZW50cy4KCipQcm9mZXNzaW9uYWwgU2VydmljZXMgQXV0b21hdGlvbjogSW5jcmVhc2luZyBFZmZpY2llbmNpZXMgYW5kIFByb2ZpdGFiaWxpdHkgaW4gUHJvZmVzc2lvbmFsIFNlcnZpY2VzIE9yZ2FuaXphdGlvbnMqIGNvbnRhaW5zIGNyaXRpY2FsLCBoYXJkLXRvLWZpbmQgaW5mb3JtYXRpb24gYWJvdXQgdGhpcyBlbWVyZ2luZyBtYXJrZXQsIGluY2x1ZGluZzoKCi0gMTQgY29tcHJlaGVuc2l2ZSBzdXBwbGllciBwcm9maWxlcyBpbmNsdWRpbmcgdmFsdWUgcHJvcG9zaXRpb25zOyBtYXJrZXQgc2VnbWVudGF0aW9uOyBjb21wZXRpdGl2ZSBwb3NpdGlvbmluZzsgcHJpY2luZzsgZGVzY3JpcHRpb25zIG9mIHRlY2hub2xvZ3ksIHByb2R1Y3RzIGFuZCBmZWF0dXJlczsgYW5kIG1hcmtldGluZyBzdHJhdGVnaWVzCi0gVGhlIGNvbXBldGl0aXZlIGxhbmRzY2FwZSwgYSBidXllciBzZWxlY3Rpb24gZ3VpZGUsIGFuZCBtYXJrZXQgZGF0YQotIE1hcmtldCB0cmVuZHMsIGR5bmFtaWNzLCBhbmQgY2hhbGxlbmdlcwotIFBTQSB0ZWNobm9sb2dpZXMsIGluZnJhc3RydWN0dXJlLCBhbmQgc29sdXRpb24gY29tcG9uZW50cwotIFByb2plY3Rpb25zIG9mIFBTQSBzb2Z0d2FyZSBtYXJrZXQgZHluYW1pY3MgdGhyb3VnaCAyMDAzCgotLS0KCiMjIyBXaG8gQmVuZWZpdHM/CgpXaXRoIGNyaXRpY2FsIGluc2lnaHQgYW5kIGhhcmQtdG8tZmluZCBjb21wZXRpdGl2ZSBhbmQgbWFya2V0IGRhdGEsIHRoaXMgcmVwb3J0IGlzIGEgdmFsdWFibGUgZ3VpZGUgZm9yIGV4ZWN1dGl2ZXMgdGhhdDoKCi0gQXJlIGludGVyZXN0ZWQgaW4gYW4gb3ZlcnZpZXcgb2YgUFNBIGFzIGEgYnVzaW5lc3Mgc3RyYXRlZ3ksIGl0cyBzdXBwb3J0aW5nIHRlY2hub2xvZ3kgc29sdXRpb25zLCBhbmQgdGhlIGFzc29jaWF0ZWQgc2VydmljZSBvZmZlcmluZ3MgdGhhdCBtYWtlIHVwIHRvZGF5J3MgUFNBIG1hcmtldAotIEFyZSBjb25zaWRlcmluZyBwdXJjaGFzaW5nIGEgUFNBIHNvbHV0aW9uIGFuZCB3b3VsZCBsaWtlIHRvIGxlYXJuIG1vcmUgYWJvdXQgdGhlIHNvZnR3YXJlIHNvbHV0aW9ucyBvZmZlcmVkIGFuZCBob3cgdGhleSBhcmUgZGlmZmVyZW50aWF0ZWQgZnJvbSB0aGUgb3RoZXJzCi0gSGF2ZSBpbXBsZW1lbnRlZCBhIFBTQSBzb2x1dGlvbiBhbmQgYXJlIG5vdyBjb25zaWRlcmluZyBpbnRlZ3JhdGluZyBpdCB3aXRoIG90aGVyIGVudGVycHJpc2UgYXBwbGljYXRpb25zIHRvIGRlcGxveSBlbnRlcnByaXNld2lkZSwgdGVjaG5vbG9neS1lbmFibGVkIFBTQSBidXNpbmVzcyBzb2x1dGlvbnMKLSBBcmUgZW1lcmdpbmcgUFNBIGFwcGxpY2F0aW9uIHN1cHBsaWVycyBhbmQgYXJlIGludGVyZXN0ZWQgaW4gaWRlbnRpZnlpbmcgcG90ZW50aWFsIHBhcnRuZXJzIGFtb25nIFBTQSBzdXBwbGllcnMKCi0tLQoKIyMjIFByb2ZpbGVkIFN1cHBsaWVycyAoMTQgSW4tRGVwdGggUHJvZmlsZXMpCgp8IFZlbmRvciB8IE5vdGVzIHwKfC0tLS0tLS0tfC0tLS0tLS18CnwgQWNjb3VudDQuY29tIHwgRWFybHkgUFNBIHN0YXJ0dXA7IHRpbWUgYW5kIGJpbGxpbmcgZm9jdXMgfAp8IEF1Z2VvIFNvZnR3YXJlIHwgUHJvZmVzc2lvbmFsIHNlcnZpY2VzIHByb2plY3QgbWFuYWdlbWVudCB8CnwgQnVzaW5lc3MgRW5naW5lIFNvZnR3YXJlIENvcnBvcmF0aW9uIHwgSVQgcG9ydGZvbGlvIGFuZCByZXNvdXJjZSBtYW5hZ2VtZW50IHwKfCBDaGFuZ2Vwb2ludCBDb3Jwb3JhdGlvbiB8IENvbnN1bHRpbmcgYW5kIElUIFBTQTsgZm91bmRlZCAxOTkyIHwKfCBFdm9sdmUgU29mdHdhcmUgfCBJVCByZXNvdXJjZSBtYW5hZ2VtZW50IHBsYXRmb3JtIHwKfCBJY2FyaWFuIFNvZnR3YXJlIHwgV29ya2ZvcmNlIG1hbmFnZW1lbnQgUFNBIHwKfCBOaWt1IENvcnBvcmF0aW9uIHwgTGVhZGluZyBwcm9qZWN0IHBvcnRmb2xpbyBtYW5hZ2VtZW50IFBTQSB8CnwgTm92aWVudCB8IFJlc291cmNlIGFuZCBza2lsbHMgbWFuYWdlbWVudCB8CnwgT3B1czM2MCBDb3Jwb3JhdGlvbiB8IENvbnRpbmdlbnQgd29ya2ZvcmNlIGFuZCBzdGFmZmluZyB8CnwgUGVvcGxlU29mdCBJbmMuIHwgRVJQIGdpYW50IHdpdGggUFMgbW9kdWxlIHwKfCBQbGFuVmlldyBJbmMuIHwgRW50ZXJwcmlzZSBwb3J0Zm9saW8gYW5kIHJlc291cmNlIHBsYW5uaW5nIHwKfCBQb3J0ZXJhIHwgTW9iaWxlIHByb2Zlc3Npb25hbCBzZXJ2aWNlcyBzb2Z0d2FyZSB8CnwgUXVpY2tBcnJvdyB8IFRpbWUtYW5kLWV4cGVuc2UgUFNBIHwKfCBTQVAgQUcgfCBFUlAgd2l0aCBQUyAoUHJvZmVzc2lvbmFsIFNlcnZpY2VzKSBtb2R1bGUgfAoKKkFkZGl0aW9uYWwgMTAgUFNBIHNvbHV0aW9uIHByb3ZpZGVycyBhbHNvIHRhYnVsYXRlZCBpbiB0aGUgcmVwb3J0LioKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMTk5OS1wcm9mZXNzaW9uYWwtc2VydmljZXMtYXV0b21hdGlvbi1ycHQtMTBlMjJiIHwKfCB0aXRsZSB8IFByb2Zlc3Npb25hbCBTZXJ2aWNlcyBBdXRvbWF0aW9uOiBJbmNyZWFzaW5nIEVmZmljaWVuY2llcyBhbmQgUHJvZml0YWJpbGl0eSBpbiBQcm9mZXNzaW9uYWwgU2VydmljZXMgT3JnYW5pemF0aW9ucyB8CnwgYXV0aG9yIHwgRGF2aWQgSG9mZmVyYmVydGggfAp8IGRhdGUgfCAxOTk5LTExLTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IHByb2Zlc3Npb25hbC1zZXJ2aWNlcy1hdXRvbWF0aW9uIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIG1hcmtldC1kYXRhLCBleHBlcnQtb3BpbmlvbiB8Cnwgc291cmNlX2ZpbGUgfCAxOTk5IHByb2Zlc3Npb25hbCBzZXJ2aWNlcyBhdXRvbWF0aW9uIHJwdC5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEdyb3VwIHJlcG9ydCBkZWZpbmVzIGFuZCBtYXBzIHRoZSBlbWVyZ2luZyBQcm9mZXNzaW9uYWwgU2VydmljZXMgQXV0b21hdGlvbiAoUFNBKSBzb2Z0d2FyZSBtYXJrZXQgaW4gMTk5OSwgcHJvdmlkaW5nIDE0IGluLWRlcHRoIHZlbmRvciBwcm9maWxlcywgbWFya2V0IGR5bmFtaWNzIGFuYWx5c2lzLCBhbmQgZ3Jvd3RoIHByb2plY3Rpb25zIHRocm91Z2ggMjAwMy4gVGhlIHN0dWR5IHBvc2l0aW9ucyBQU0EgYXMgdGhlIHNlcnZpY2VzLXNlY3RvciBlcXVpdmFsZW50IG9mIEVSUCBmb3IgbWFudWZhY3R1cmluZywgcHJvamVjdGluZyBzaWduaWZpY2FudCBlZmZpY2llbmN5IGltcHJvdmVtZW50cyBmb3IgSVQsIGVuZ2luZWVyaW5nLCBsZWdhbCwgYWR2ZXJ0aXNpbmcsIGFuZCBvdGhlciBmZWUtYmFzZWQgc2VydmljZXMgb3JnYW5pemF0aW9ucy4gS2V5IHZlbmRvcnMgcHJvZmlsZWQgaW5jbHVkZSBQZW9wbGVTb2Z0LCBTQVAgQUcsIE5pa3UsIENoYW5nZXBvaW50LCBFdm9sdmUgU29mdHdhcmUsIGFuZCBhIGRvemVuIG90aGVycy4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBGaXJzdCBjb21wcmVoZW5zaXZlIGluZGVwZW5kZW50IG1hcmtldCBzdHVkeSBvZiB0aGUgZW1lcmdpbmcgUFNBIHNvZnR3YXJlIGNhdGVnb3J5OyBlc3RhYmxpc2hlZCBQU0EgYXMgYSBkaXN0aW5jdCBtYXJrZXQgc2VnbWVudCBhbmQgcHJvdmlkZWQgdGhlIGZpcnN0IGNvbXBldGl0aXZlIGxhbmRzY2FwZSBjb3ZlcmluZyAxNCB2ZW5kb3JzIHBsdXMgMTAgYWRkaXRpb25hbCBwcm92aWRlcnMuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgVGhlIFBTQSBmcmFtZXdvcmsgKHByb2plY3QgbWFuYWdlbWVudCwgcmVzb3VyY2UgbWFuYWdlbWVudCwgdGltZS9leHBlbnNlLCBiaWxsaW5nIGludGVncmF0aW9uKSByZW1haW5zIHRoZSBzdGFuZGFyZCBQU08gc29mdHdhcmUgYXJjaGl0ZWN0dXJlIHRvZGF5IGFzIFBTQSBhbmQgUFBNIHNvZnR3YXJlOyBzcGVjaWZpYyB2ZW5kb3JzIGhhdmUgbGFyZ2VseSBjb25zb2xpZGF0ZWQgb3IgYmVlbiBhY3F1aXJlZC4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IEFiZXJkZWVuJ3MgY29yZSBwcmVkaWN0aW9uIHRoYXQgUFNBIHdvdWxkIGFjaGlldmUgRVJQLWVxdWl2YWxlbnQgYWRvcHRpb24gZm9yIHNlcnZpY2VzIG9yZ2FuaXphdGlvbnMgcHJvdmVkIHN1YnN0YW50aWFsbHkgY29ycmVjdDogbWFya2V0IGxlYWRlcnMgbGlrZSBOaWt1IHdlcmUgYWNxdWlyZWQgYnkgQ0EgVGVjaG5vbG9naWVzOyBDaGFuZ2Vwb2ludCBzdXJ2aXZlZCBtdWx0aXBsZSBhY3F1aXNpdGlvbiBjeWNsZXM7IFBlb3BsZVNvZnQvU0FQIHJlbWFpbmVkIGRvbWluYW50IHBsYXRmb3Jtcy4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiBQU0EgbWFya2V0IG1hdHVyYXRpb24gdHJhamVjdG9yeQotICoqQ2xhaW1lZDoqKiBQU0Egd2lsbCBhY2hpZXZlIHdpZGVzcHJlYWQgYWRvcHRpb24gZm9sbG93aW5nIHNhbWUgYXJjIGFzIEVSUCBpbiBtYW51ZmFjdHVyaW5nCi0gKipZZWFyOioqIDE5OTkKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogUFNBIG1hcmtldCBtYXR1cmF0aW9uIG91dGNvbWUKLSAqKlJlc3VsdDoqKiBQU0EvUFBNIG1hcmtldCBtYXR1cmVkIGludG8gc3RhbmRhcmQgZW50ZXJwcmlzZSBzb2Z0d2FyZSBjYXRlZ29yeTsgR2FydG5lciBjb3ZlcnMgYXMgZGlzdGluY3QgTWFnaWMgUXVhZHJhbnQgZnJvbSAyMDEwcwotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogQWJlcmRlZW4ncyBFUlAgYW5hbG9neSBwcm92ZWQgY29ycmVjdDsgUFNBIGV2b2x2ZWQgaW50byBQUE0gYXMgc3RhbmRhcmQgSVQgZ292ZXJuYW5jZSB0b29sCgotLS0KCioqUHJlZGljdGlvbiAyOioqIFBTQSB2ZW5kb3IgY29uc29saWRhdGlvbgotICoqQ2xhaW1lZDoqKiBQU0EgbWFya2V0IHdpbGwgY29uc29saWRhdGUgYXMgbGFyZ2VyIEVSUCBhbmQgc3BlY2lhbGlzdCB2ZW5kb3JzIGFjcXVpcmUgc21hbGxlciBwbGF5ZXJzCi0gKipZZWFyOioqIDE5OTkKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMjoqKiBOaWt1IGFuZCBDaGFuZ2Vwb2ludCBhY3F1aXNpdGlvbnMKLSAqKlJlc3VsdDoqKiBOaWt1IGFjcXVpcmVkIGJ5IENBIGZvciAkMzUwTSAoMjAwNSk7IENoYW5nZXBvaW50IGFjcXVpcmVkIGJ5IENvbXB1d2FyZSBmb3IgJDEwME0gKDIwMDQpOyBtb3N0IHNtYWxsZXIgdmVuZG9ycyBkaXNzb2x2ZWQgb3IgYWJzb3JiZWQKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIENvbnNvbGlkYXRpb24gb2NjdXJyZWQgZXhhY3RseSBhcyBwcmVkaWN0ZWQ7IG1hcmtldCBjb25jZW50cmF0ZWQgYXJvdW5kIGEgaGFuZGZ1bCBvZiBwbGF0Zm9ybXMKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICgxNikKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIQ0wgVGVjaG5vbG9naWVzICh2aWEgSGFydGUtSGFua3MgdGhlbiBBYmVyZGVlbikgfAp8IERhdmlkIEhvZmZlcmJlcnRoIHwgcGVyc29uIHwgdW5rbm93biB8IOKAlCB8CnwgTmlrdSBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IENvbXB1dGVyIEFzc29jaWF0ZXMgKENBIFRlY2hub2xvZ2llcykgYWNxdWlyZWQgMjAwNSB8CnwgQ2hhbmdlcG9pbnQgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBDb21wdXdhcmUgKDIwMDQpIHRoZW4gTWFybGluIEVxdWl0eSAoMjAxNCkgdGhlbiBQbGFudmlldyAoMjAxOSkgfAp8IEV2b2x2ZSBTb2Z0d2FyZSB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFByaW1hdmVyYSBTeXN0ZW1zIHRoZW4gT3JhY2xlIHwKfCBQbGFuVmlldyBJbmMuIHwgY29tcGFueSB8IGFjdGl2ZSB8IFBsYW5WaWV3IChpbmRlcGVuZGVudCB0aGVuIFZpc3RhIEVxdWl0eSkgfAp8IEljYXJpYW4gU29mdHdhcmUgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBSZWNydWl0c29mdCAocmVuYW1lZCkgdGhlbiBUYWxlbyBDb3Jwb3JhdGlvbiB8CnwgQnVzaW5lc3MgRW5naW5lIFNvZnR3YXJlIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSW5ub3RhcyAodmlhIHByaXZhdGUgZXF1aXR5KSB8CnwgUXVpY2tBcnJvdyB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFNpZXZlcnQgTGFyc29uICh1bmtub3duKSB8CnwgT3B1czM2MCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IE1QUyBHcm91cCB0aGVuIEFkZWNjbyB8CnwgQWNjb3VudDQuY29tIHwgY29tcGFueSB8IGRpc3NvbHZlZCB8IOKAlCB8CnwgQXVnZW8gU29mdHdhcmUgfCBjb21wYW55IHwgZGlzc29sdmVkIHwg4oCUIHwKfCBOb3ZpZW50IHwgY29tcGFueSB8IGFjcXVpcmVkIHwgUGxhbnZpZXcgfAp8IFBvcnRlcmEgfCBjb21wYW55IHwgZGlzc29sdmVkIHwg4oCUIHwKfCBQZW9wbGVTb2Z0IEluYy4gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBPcmFjbGUgQ29ycG9yYXRpb24gKGFjcXVpcmVkIDIwMDQpIHwKfCBTQVAgQUcgfCBjb21wYW55IHwgYWN0aXZlIHwgU0FQIFNFIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNikKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgUHJvZmVzc2lvbmFsIFNlcnZpY2VzIEF1dG9tYXRpb24gKFBTQSkgU29mdHdhcmUgfCBhcHBsaWNhdGlvbiB8IG11bHRpcGxlIHwgZW1lcmdpbmcgfCBtYXR1cmUgfAp8IEVSUCBQcm9mZXNzaW9uYWwgU2VydmljZXMgTW9kdWxlcyB8IGFwcGxpY2F0aW9uIHwgU0FQL1Blb3BsZVNvZnQgfCBtYXR1cmUgfCBtYXR1cmUgfAp8IE1hdGVyaWFscyBSZXF1aXJlbWVudHMgUGxhbm5pbmcgKE1SUCkgU3lzdGVtcyB8IGFwcGxpY2F0aW9uIHwgbXVsdGlwbGUgfCBtYXR1cmUgfCBsZWdhY3kgfAp8IFRpbWUgYW5kIEV4cGVuc2UgTWFuYWdlbWVudCBTb2Z0d2FyZSB8IGFwcGxpY2F0aW9uIHwgbXVsdGlwbGUgfCBtYXR1cmUgfCBtYXR1cmUgfAp8IFByb2plY3QgTWFuYWdlbWVudCBTb2Z0d2FyZSB8IGFwcGxpY2F0aW9uIHwgbXVsdGlwbGUgfCBtYXR1cmUgfCBtYXR1cmUgfAp8IFJlc291cmNlIGFuZCBTa2lsbHMgTWFuYWdlbWVudCBTb2Z0d2FyZSB8IGFwcGxpY2F0aW9uIHwgbXVsdGlwbGUgfCBlbWVyZ2luZyB8IG1hdHVyZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDIyCi0gQnkgdHlwZTogZnJhbWV3b3JrLWZhY3RvciAoNyksIHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uICg2KSwgdmlhYmlsaXR5LXByZWRpY3Rpb24gKDIpLCBhY3R1YWwtb3V0Y29tZSAoMyksIG1hcmtldC1kYXRhICgyKSwgdGVjaG5vbG9neS1hc3Nlc3NtZW50ICgxKSwgZXhwZXJ0LW9waW5pb24gKDEpCg==
+# Professional Services Automation: Increasing Efficiencies and Profitability in Professional Services Organizations
+
+> Archived from: 1999 professional services automation rpt.pdf (Wayback Machine pages)
+> Original publication date: November 1999
+> Author: David Hofferberth, Research Director, Professional Services Automation, Aberdeen Group
+
+---
+
+## Original Document Text
+
+*[Source: Multiple Wayback Machine archived pages from aberdeen.com/ab_company/hottopics/psa/ — November 1999 through August 2000 captures]*
+
+### Report Overview
+
+**Professional Services Automation: Increasing Efficiencies and Profitability in Professional Services Organizations**
+
+Author: David Hofferberth, Research Director, Professional Services Automation
+Price: $1,495
+Published: November 1999
+Pages: 136
+
+---
+
+### Why Is This Report Critical?
+
+Professional Services Automation (PSA) promises to increase productivity of professional services personnel, reduce costs of engagements, and result in significant savings for consumers of IT, engineering, legal, advertising and other fee-based services organizations. In fact, PSA solutions have the same potential for service organizations that Materials Requirement Planning (MRP) and subsequently Enterprise Resource Planning (ERP) applications have had in the manufacturing and distribution sectors — significant efficiency improvements.
+
+*Professional Services Automation: Increasing Efficiencies and Profitability in Professional Services Organizations* contains critical, hard-to-find information about this emerging market, including:
+
+- 14 comprehensive supplier profiles including value propositions; market segmentation; competitive positioning; pricing; descriptions of technology, products and features; and marketing strategies
+- The competitive landscape, a buyer selection guide, and market data
+- Market trends, dynamics, and challenges
+- PSA technologies, infrastructure, and solution components
+- Projections of PSA software market dynamics through 2003
+
+---
+
+### Who Benefits?
+
+With critical insight and hard-to-find competitive and market data, this report is a valuable guide for executives that:
+
+- Are interested in an overview of PSA as a business strategy, its supporting technology solutions, and the associated service offerings that make up today's PSA market
+- Are considering purchasing a PSA solution and would like to learn more about the software solutions offered and how they are differentiated from the others
+- Have implemented a PSA solution and are now considering integrating it with other enterprise applications to deploy enterprisewide, technology-enabled PSA business solutions
+- Are emerging PSA application suppliers and are interested in identifying potential partners among PSA suppliers
+
+---
+
+### Profiled Suppliers (14 In-Depth Profiles)
+
+| Vendor | Notes |
+|--------|-------|
+| Account4.com | Early PSA startup; time and billing focus |
+| Augeo Software | Professional services project management |
+| Business Engine Software Corporation | IT portfolio and resource management |
+| Changepoint Corporation | Consulting and IT PSA; founded 1992 |
+| Evolve Software | IT resource management platform |
+| Icarian Software | Workforce management PSA |
+| Niku Corporation | Leading project portfolio management PSA |
+| Novient | Resource and skills management |
+| Opus360 Corporation | Contingent workforce and staffing |
+| PeopleSoft Inc. | ERP giant with PS module |
+| PlanView Inc. | Enterprise portfolio and resource planning |
+| Portera | Mobile professional services software |
+| QuickArrow | Time-and-expense PSA |
+| SAP AG | ERP with PS (Professional Services) module |
+
+*Additional 10 PSA solution providers also tabulated in the report.*
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 1999-professional-services-automation-rpt-10e22b |
+| title | Professional Services Automation: Increasing Efficiencies and Profitability in Professional Services Organizations |
+| author | David Hofferberth |
+| date | 1999-11-01 |
+| type | market-study |
+| subject_domain | professional-services-automation |
+| methodology | industry-analysis, competitive-profiling, market-data, expert-opinion |
+| source_file | 1999 professional services automation rpt.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen Group report defines and maps the emerging Professional Services Automation (PSA) software market in 1999, providing 14 in-depth vendor profiles, market dynamics analysis, and growth projections through 2003. The study positions PSA as the services-sector equivalent of ERP for manufacturing, projecting significant efficiency improvements for IT, engineering, legal, advertising, and other fee-based services organizations. Key vendors profiled include PeopleSoft, SAP AG, Niku, Changepoint, Evolve Software, and a dozen others.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | First comprehensive independent market study of the emerging PSA software category; established PSA as a distinct market segment and provided the first competitive landscape covering 14 vendors plus 10 additional providers. |
+| **Relevance** | medium | The PSA framework (project management, resource management, time/expense, billing integration) remains the standard PSO software architecture today as PSA and PPM software; specific vendors have largely consolidated or been acquired. |
+| **Prescience** | high | Aberdeen's core prediction that PSA would achieve ERP-equivalent adoption for services organizations proved substantially correct: market leaders like Niku were acquired by CA Technologies; Changepoint survived multiple acquisition cycles; PeopleSoft/SAP remained dominant platforms. |
+
+### Prescience Detail
+
+**Prediction 1:** PSA market maturation trajectory
+- **Claimed:** PSA will achieve widespread adoption following same arc as ERP in manufacturing
+- **Year:** 1999
+- **Confidence at time:** high
+
+**Actual Outcome 1:** PSA market maturation outcome
+- **Result:** PSA/PPM market matured into standard enterprise software category; Gartner covers as distinct Magic Quadrant from 2010s
+- **Confidence:** verified
+- **Notes:** Aberdeen's ERP analogy proved correct; PSA evolved into PPM as standard IT governance tool
+
+---
+
+**Prediction 2:** PSA vendor consolidation
+- **Claimed:** PSA market will consolidate as larger ERP and specialist vendors acquire smaller players
+- **Year:** 1999
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Niku and Changepoint acquisitions
+- **Result:** Niku acquired by CA for $350M (2005); Changepoint acquired by Compuware for $100M (2004); most smaller vendors dissolved or absorbed
+- **Confidence:** verified
+- **Notes:** Consolidation occurred exactly as predicted; market concentrated around a handful of platforms
+
+### Entities Referenced (16)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | HCL Technologies (via Harte-Hanks then Aberdeen) |
+| David Hofferberth | person | unknown | — |
+| Niku Corporation | company | acquired | Computer Associates (CA Technologies) acquired 2005 |
+| Changepoint Corporation | company | acquired | Compuware (2004) then Marlin Equity (2014) then Planview (2019) |
+| Evolve Software | company | acquired | Primavera Systems then Oracle |
+| PlanView Inc. | company | active | PlanView (independent then Vista Equity) |
+| Icarian Software | company | acquired | Recruitsoft (renamed) then Taleo Corporation |
+| Business Engine Software Corporation | company | acquired | Innotas (via private equity) |
+| QuickArrow | company | acquired | Sievert Larson (unknown) |
+| Opus360 Corporation | company | acquired | MPS Group then Adecco |
+| Account4.com | company | dissolved | — |
+| Augeo Software | company | dissolved | — |
+| Novient | company | acquired | Planview |
+| Portera | company | dissolved | — |
+| PeopleSoft Inc. | company | acquired | Oracle Corporation (acquired 2004) |
+| SAP AG | company | active | SAP SE |
+
+### Technologies Referenced (6)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Professional Services Automation (PSA) Software | application | multiple | emerging | mature |
+| ERP Professional Services Modules | application | SAP/PeopleSoft | mature | mature |
+| Materials Requirements Planning (MRP) Systems | application | multiple | mature | legacy |
+| Time and Expense Management Software | application | multiple | mature | mature |
+| Project Management Software | application | multiple | mature | mature |
+| Resource and Skills Management Software | application | multiple | emerging | mature |
+
+### Observation Summary
+
+- Total observations: 22
+- By type: framework-factor (7), strategy-classification (6), viability-prediction (2), actual-outcome (3), market-data (2), technology-assessment (1), expert-opinion (1)

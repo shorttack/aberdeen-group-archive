@@ -1,1 +1,91 @@
-IyBFbnRlcnByaXNlIEFwcGxpY2F0aW9uIEludGVncmF0aW9uOiBBZHZhbmNlZCBUZWNobm9sb2dpZXMgYW5kIGEgU2Vuc2Ugb2YgUHJvY2VzcwoKKipBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCBBcmNoaXZlIOKAlCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlKioKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgKipBdXRob3JzKiogfCBQZXRlciBTLiBLYXN0bmVyLCBFZCBCbGFjaywgSmVhbmluZSBGb3VybmllciB8CnwgKipEYXRlKiogfCBEZWNlbWJlciAxOTk4IHwKfCAqKlR5cGUqKiB8IE1hcmtldCBTdHVkeSAoMm5kIEVBSSByZXBvcnQgb2YgMTk5OCkgfAp8ICoqRG9tYWluKiogfCBFbnRlcnByaXNlIEFwcGxpY2F0aW9uIEludGVncmF0aW9uIChFQUkpIHwKfCAqKlBhZ2VzKiogfCA5NSB8CnwgKipQcmljZSBhdCBwdWJsaWNhdGlvbioqIHwgJDg5NSAocmVkdWNlZCB0byAkNDk1KSB8CnwgKipMaWNlbnNlKiogfCBDQy1CWS00LjAgfAp8ICoqQXJjaGl2ZSBVUkwgKG92ZXJ2aWV3KSoqIHwgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDEyMTAwNTUyL2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfY29tcGFueS9ob3R0b3BpY3MvZWFpL2VhaS5odG0gfAp8ICoqQXJjaGl2ZSBVUkwgKHJlcG9ydCkqKiB8IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MTIwNTIwNDI1OS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9yZXBvcnRzL2VhaXJwdDEuaHRtIHwKCi0tLQoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwJ3MgRGVjZW1iZXIgMTk5OCBzdHVkeSBkZWZpbmVkIEVudGVycHJpc2UgQXBwbGljYXRpb24gSW50ZWdyYXRpb24gKEVBSSkgYXMgYSBuZXcgYW5kIGRpc3RpbmN0IG1hcmtldCBpbiBpdHMgZWFybHkgZm9ybWF0aW9uIHN0YWdlLCBwcmVkaWN0aW5nIHRoZSBFQUkgbWFya2V0IHdvdWxkIHJlYWNoICQxIGJpbGxpb24gYnkgdGhlIHllYXIgMjAwMC4gQXV0aG9yZWQgYnkgRWQgQmxhY2ssIEplYW5pbmUgRm91cm5pZXIsIGFuZCBQZXRlciBTLiBLYXN0bmVyLCB0aGUgcmVwb3J0IHByb2ZpbGVkIDIwIEVBSSBzdXBwbGllcnMsIHNlZ21lbnRlZCB0aGUgdGVjaG5vbG9neSBsYW5kc2NhcGUsIGFuZCBpZGVudGlmaWVkIGtleSB1c2VyIGFuZCBzdXBwbGllciBzdWNjZXNzIGZhY3RvcnMuIEl0IGFyZ3VlZCB0aGF0IEVBSSBzb2x1dGlvbnMgZXh0ZW5kZWQgYmV5b25kIHRyYWRpdGlvbmFsIG1pZGRsZXdhcmUgdG8gcHJvdmlkZSByZXVzYWJsZSBhcmNoaXRlY3R1cmUtYmFzZWQgaW50ZWdyYXRpb24gZm9yIGhldGVyb2dlbmVvdXMgZW50ZXJwcmlzZSBlbnZpcm9ubWVudHMuCgotLS0KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfAp8IEltcG9ydGFuY2UgfCAqKmhpZ2gqKiB8CnwgUmVsZXZhbmNlIHwgKipoaWdoKiogfAp8IFByZXNjaWVuY2UgfCAqKmhpZ2gqKiB8CgpUaGlzIHN0dWR5IGlzIG5vdGFibGUgZm9yIGRlZmluaW5nIGEgbWFya2V0IGNhdGVnb3J5IGJlZm9yZSBpdCB3YXMgd2lkZWx5IHVuZGVyc3Rvb2QuIEFiZXJkZWVuJ3MgJDFCIG1hcmtldCBwcmVkaWN0aW9uIHdhcyBhY3R1YWxseSBjb25zZXJ2YXRpdmUg4oCUIHRoZSBFQUkvaW50ZWdyYXRpb24gbWFya2V0IHJlYWNoZWQgJDcuODVCIGJ5IDIwMTQuIFRoZSB2ZW5kb3JzIHByb2ZpbGVkIHdlcmUgYWNxdWlyZWQgZm9yIGJpbGxpb25zOiBBY3RpdmUgU29mdHdhcmUgKCQxLjNCLCAyMDAwKSwgVElCQ08gKCQ0LjNCLCAyMDE0KSwgQ3Jvc3NXb3JsZCAoSUJNLCAyMDAxKS4KCi0tLQoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IFN0dWRpZXMgfCBkYXRhL3N0dWRpZXMuY3N2IHwgMSB8IFN0dWR5IG1ldGFkYXRhIHdpdGggcmF0aW5ncyB8CnwgRW50aXRpZXMgfCBkYXRhL2VudGl0aWVzLmNzdiB8IDE0IHwgQ29tcGFuaWVzIGFuZCBpbmRpdmlkdWFscyByZWZlcmVuY2VkIHwKfCBUZWNobm9sb2dpZXMgfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCA3IHwgVGVjaG5vbG9naWVzIGFzc2Vzc2VkIHwKfCBPYnNlcnZhdGlvbnMgfCBkYXRhL29ic2VydmF0aW9ucy5jc3YgfCAxOCB8IENsYWltcywgcHJlZGljdGlvbnMsIGFuZCBvdXRjb21lcyB8CnwgQ29kZXMgfCBkYXRhL2NvZGVzLmNzdiB8IDE4IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCi0tLQoKIyMgUXVpY2sgTG9hZCAoUHl0aG9uKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKCmJhc2UgPSAicGF0aC90by8xOTk4LWVudGVycHJpc2UtYXBwbGljYXRpb24taW50ZWdyYXRpb24tYWR2YW5jZWQtdGVjaG5vLTcxNDk2YyIKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoZiJ7YmFzZX0vZGF0YS9vYnNlcnZhdGlvbnMuY3N2IikKZW50aXRpZXMgPSBwZC5yZWFkX2NzdihmIntiYXNlfS9kYXRhL2VudGl0aWVzLmNzdiIpCgojIFNob3cgcHJlZGljdGlvbnMgYW5kIHRoZWlyIG91dGNvbWVzCnByZWRzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9ucy5vYnNlcnZhdGlvbl90eXBlID09ICJ2aWFiaWxpdHktcHJlZGljdGlvbiJdCm91dGNvbWVzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9ucy5vYnNlcnZhdGlvbl90eXBlID09ICJhY3R1YWwtb3V0Y29tZSJdCnByaW50KGYiUHJlZGljdGlvbnM6IHtsZW4ocHJlZHMpfSwgVmVyaWZpZWQgb3V0Y29tZXM6IHtsZW4ob3V0Y29tZXMpfSIpCgojIFNob3cgYWNxdWlzaXRpb24gY2hhaW4KcHJpbnQoZW50aXRpZXNbWyJlbnRpdHlfbmFtZSIsICJzdGF0dXMiLCAic3VjY2Vzc29yIl1dLnRvX3N0cmluZygpKQpgYGAKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIENpdGF0aW9uCgo+IEthc3RuZXIsIFAuUy4sIEJsYWNrLCBFLiwgJiBGb3VybmllciwgSi4gKDE5OTgpLiAqRW50ZXJwcmlzZSBBcHBsaWNhdGlvbiBJbnRlZ3JhdGlvbjogQWR2YW5jZWQgVGVjaG5vbG9naWVzIGFuZCBhIFNlbnNlIG9mIFByb2Nlc3MqLiBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaC4gT25lIEJvc3RvbiBQbGFjZSwgQm9zdG9uLCBNQSAwMjEwOC4gQXJjaGl2ZWQgYXQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk5MTAxMjEwMDU1Mi9odHRwOi8vYWJlcmRlZW4uY29tOjgwL2FiX2NvbXBhbnkvaG90dG9waWNzL2VhaS9lYWkuaHRtCgoqKkRPSToqKiBbUEVORElORyDigJQgYXNzaWduIHZpYSBaZW5vZG8gb24gZmlyc3QgZGVwb3NpdF0KCi0tLQoKIyMgTWV0aG9kb2xvZ3kKCkZvdXItbW9udGggcmVzZWFyY2ggcHJvZ3JhbSBpbmNsdWRpbmcgaW50ZXJ2aWV3cyB3aXRoIEVBSSBzdXBwbGllcnMsIEVCQSBwcm92aWRlcnMsIGNvbnN1bHRpbmcvaW50ZWdyYXRpb24gc2VydmljZXMgZmlybXMsIGFuZCBlYXJseS1hZG9wdGVyIHVzZXJzLiBNZXRob2RvbG9neSBjb2RlczogYGluZHVzdHJ5LWFuYWx5c2lzYCwgYGNvbXBldGl0aXZlLXByb2ZpbGluZ2AsIGBmaWVsZC1yZXNlYXJjaGAuCg==
+# Enterprise Application Integration: Advanced Technologies and a Sense of Process
+
+**Aberdeen Group Research Archive — Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Authors** | Peter S. Kastner, Ed Black, Jeanine Fournier |
+| **Date** | December 1998 |
+| **Type** | Market Study (2nd EAI report of 1998) |
+| **Domain** | Enterprise Application Integration (EAI) |
+| **Pages** | 95 |
+| **Price at publication** | $895 (reduced to $495) |
+| **License** | CC-BY-4.0 |
+| **Archive URL (overview)** | https://web.archive.org/web/19991012100552/http://aberdeen.com:80/ab_company/hottopics/eai/eai.htm |
+| **Archive URL (report)** | https://web.archive.org/web/19981205204259/http://www.aberdeen.com:80/research/reports/eairpt1.htm |
+
+---
+
+## Abstract
+
+Aberdeen Group's December 1998 study defined Enterprise Application Integration (EAI) as a new and distinct market in its early formation stage, predicting the EAI market would reach $1 billion by the year 2000. Authored by Ed Black, Jeanine Fournier, and Peter S. Kastner, the report profiled 20 EAI suppliers, segmented the technology landscape, and identified key user and supplier success factors. It argued that EAI solutions extended beyond traditional middleware to provide reusable architecture-based integration for heterogeneous enterprise environments.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | **high** |
+| Relevance | **high** |
+| Prescience | **high** |
+
+This study is notable for defining a market category before it was widely understood. Aberdeen's $1B market prediction was actually conservative — the EAI/integration market reached $7.85B by 2014. The vendors profiled were acquired for billions: Active Software ($1.3B, 2000), TIBCO ($4.3B, 2014), CrossWorld (IBM, 2001).
+
+---
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | data/studies.csv | 1 | Study metadata with ratings |
+| Entities | data/entities.csv | 14 | Companies and individuals referenced |
+| Technologies | data/technologies.csv | 7 | Technologies assessed |
+| Observations | data/observations.csv | 18 | Claims, predictions, and outcomes |
+| Codes | data/codes.csv | 18 | Controlled vocabulary definitions |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+base = "path/to/1998-enterprise-application-integration-advanced-techno-71496c"
+observations = pd.read_csv(f"{base}/data/observations.csv")
+entities = pd.read_csv(f"{base}/data/entities.csv")
+
+# Show predictions and their outcomes
+preds = observations[observations.observation_type == "viability-prediction"]
+outcomes = observations[observations.observation_type == "actual-outcome"]
+print(f"Predictions: {len(preds)}, Verified outcomes: {len(outcomes)}")
+
+# Show acquisition chain
+print(entities[["entity_name", "status", "successor"]].to_string())
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Kastner, P.S., Black, E., & Fournier, J. (1998). *Enterprise Application Integration: Advanced Technologies and a Sense of Process*. Aberdeen Group Research. One Boston Place, Boston, MA 02108. Archived at: https://web.archive.org/web/19991012100552/http://aberdeen.com:80/ab_company/hottopics/eai/eai.htm
+
+**DOI:** [PENDING — assign via Zenodo on first deposit]
+
+---
+
+## Methodology
+
+Four-month research program including interviews with EAI suppliers, EBA providers, consulting/integration services firms, and early-adopter users. Methodology codes: `industry-analysis`, `competitive-profiling`, `field-research`.

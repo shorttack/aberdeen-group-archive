@@ -1,1 +1,93 @@
-IyA4MDIuMTFhLGIgV2lyZWxlc3MgQ29tZXMgb2YgQWdlCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUgfCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlKioKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCBgMjAwMi04MDItMTFhLWItd2lyZWxlc3MtY29tZXMtb2YtYWdlLTZhMDcxZGAgfAp8IEF1dGhvciB8IFJ1c3MgQ3JhaWcgfAp8IERhdGUgfCAyMDAyLTEwLTA0IHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCB3aXJlbGVzcy1uZXR3b3JraW5nIHwKfCBNZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGV4cGVydC1vcGluaW9uIHwKfCBMaWNlbnNlIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCBTb3VyY2UgfCBbV2F5YmFjayBNYWNoaW5lXShodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEyMDEwOTU1MjUvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMTAvMTAwMjAwMDguaHRtKSB8CgotLS0KCiMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEluU2lnaHQsIHB1Ymxpc2hlZCBPY3RvYmVyIDIwMDIsIGFzc2Vzc2VzIHRoZSA4MDIuMTFhLGIgd2lyZWxlc3MgY2hpcHNldCBtYXJrZXQgZm9sbG93aW5nIEF0aGVyb3MgQ29tbXVuaWNhdGlvbnMnIGxhdW5jaCBvZiBpdHMgZHVhbC1iYW5kIEFSNTAwMVggY2hpcCBzZXQsIHdoaWNoIHBvc2l0aW9uZWQgdGhlIGNvbXBhbnkgYXMgdGhlIGxlYWRpbmcgdmVuZG9yLiBUaGUgcGllY2UgcHJlZGljdHMgY29tcGV0aXRpdmUgc2hha2VvdXQsIHdhcm5pbmcgdGhhdCBtYW55IHZlbmRvcnMgd291bGQgbm90IHN1cnZpdmUgaW4gdGhlIG1hcmtldCBhIHllYXIgZnJvbSB0aGUgcHVibGljYXRpb24gZGF0ZS4KCi0tLQoKIyMgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCAqKmhpZ2gqKiB8IFB1Ymxpc2hlZCBhdCB0aGUgaW5mbGVjdGlvbiBwb2ludCB3aGVuIDgwMi4xMSBXaS1GaSB3YXMgdHJhbnNpdGlvbmluZyBmcm9tIG5pY2hlIHRvIG1haW5zdHJlYW07IEF0aGVyb3MncyBkdWFsLWJhbmQgY2hpcHNldCBkaXJlY3RseSBjYXRhbHl6ZWQgdGhlIGNvbnN1bWVyIFdpLUZpIGJvb20gYW5kIEFiZXJkZWVuJ3MgY2FsbCB3YXMgdGltZWx5IGFuZCBtYXJrZXQtc2hhcGluZy4gfAp8ICoqUmVsZXZhbmNlKiogfCAqKm1lZGl1bSoqIHwgVGhlIGNvbXBldGl0aXZlLXNoYWtlb3V0IGZyYW1ld29yayByZW1haW5zIGluc3RydWN0aXZlIGZvciBhbmFseXN0cyBzdHVkeWluZyBzZW1pY29uZHVjdG9yIG1hcmtldCBjb25zb2xpZGF0aW9uLCB0aG91Z2ggc3BlY2lmaWMgY2hpcHMgYW5kIHZlbmRvcnMgYXJlIG5vdyBoaXN0b3JpY2FsOyBXaS1GaSBpdHNlbGYgaXMgdWJpcXVpdG91cy4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgKipoaWdoKiogfCBUaGUgcHJlZGljdGlvbiB0aGF0IG1hbnkgdmVuZG9ycyB3b3VsZCBleGl0IHRoZSBtYXJrZXQgcHJvdmVkIGFjY3VyYXRlOiBJbnRlcnNpbCBzb2xkIGl0cyBXTEFOIHVuaXQgdG8gR2xvYmVzcGFuVmlyYXRhIGluIDIwMDMsIGFuZCB0aGUgbWFya2V0IGNvbnNvbGlkYXRlZCBhcm91bmQgYSBoYW5kZnVsIG9mIHN1cnZpdm9ycyBsZWQgYnkgQXRoZXJvcyAoYWNxdWlyZWQgYnkgUXVhbGNvbW0gMjAxMSkuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCBhc3Nlc3NtZW50cyB8CnwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IDQgfCBPcmdhbml6YXRpb25zIGFuZCBwZXJzb25zIHJlZmVyZW5jZWQgfAp8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgMyB8IFRlY2hub2xvZ2llcyBhc3Nlc3NlZCB8CnwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAxMiB8IEFuYWx5dGljYWwgb2JzZXJ2YXRpb25zIGFuZCBwcmVkaWN0aW9ucyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDI1IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpiYXNlID0gUGF0aCgiMjAwMi04MDItMTFhLWItd2lyZWxlc3MtY29tZXMtb2YtYWdlLTZhMDcxZCIpCgpzdHVkaWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL3N0dWRpZXMuY3N2IikKZW50aXRpZXMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvZW50aXRpZXMuY3N2IikKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL3RlY2hub2xvZ2llcy5jc3YiKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCmNvZGVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL2NvZGVzLmNzdiIpCgojIFNob3cgcHJlZGljdGlvbnMgdnMuIG91dGNvbWVzCnByZWRzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9ucy5vYnNlcnZhdGlvbl90eXBlID09ICJ2aWFiaWxpdHktcHJlZGljdGlvbiJdCm91dGNvbWVzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9ucy5vYnNlcnZhdGlvbl90eXBlID09ICJhY3R1YWwtb3V0Y29tZSJdCnByaW50KGYiUHJlZGljdGlvbnM6IHtsZW4ocHJlZHMpfSwgT3V0Y29tZXM6IHtsZW4ob3V0Y29tZXMpfSIpCmBgYAoKLS0tCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCj4gUnVzcyBDcmFpZy4gKjgwMi4xMWEsYiBXaXJlbGVzcyBDb21lcyBvZiBBZ2UqLiBBYmVyZGVlbiBHcm91cCwgMjAwMi0xMC4KPiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMjAxMDk1NTI1L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzEwLzEwMDIwMDA4Lmh0bQo+IERhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KPiBMaWNlbnNlOiBDQy1CWS00LjAKCi0tLQoKIyMgTWV0aG9kb2xvZ3kKCmluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGV4cGVydC1vcGluaW9uCgoqVGhpcyBkYXRhc2V0IHdhcyBwcm9kdWNlZCBieSB0aGUgQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSBwcm9qZWN0IHVzaW5nIHRoZSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzLioK
+# 802.11a,b Wireless Comes of Age
+
+**Aberdeen Group Archive | Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2002-802-11a-b-wireless-comes-of-age-6a071d` |
+| Author | Russ Craig |
+| Date | 2002-10-04 |
+| Type | market-study |
+| Domain | wireless-networking |
+| Methodology | industry-analysis, competitive-profiling, expert-opinion |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source | [Wayback Machine](https://web.archive.org/web/20021201095525/http://www.aberdeen.com:80/ab_abstracts/2002/10/10020008.htm) |
+
+---
+
+## Abstract
+
+This Aberdeen InSight, published October 2002, assesses the 802.11a,b wireless chipset market following Atheros Communications' launch of its dual-band AR5001X chip set, which positioned the company as the leading vendor. The piece predicts competitive shakeout, warning that many vendors would not survive in the market a year from the publication date.
+
+---
+
+## Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **high** | Published at the inflection point when 802.11 Wi-Fi was transitioning from niche to mainstream; Atheros's dual-band chipset directly catalyzed the consumer Wi-Fi boom and Aberdeen's call was timely and market-shaping. |
+| **Relevance** | **medium** | The competitive-shakeout framework remains instructive for analysts studying semiconductor market consolidation, though specific chips and vendors are now historical; Wi-Fi itself is ubiquitous. |
+| **Prescience** | **high** | The prediction that many vendors would exit the market proved accurate: Intersil sold its WLAN unit to GlobespanVirata in 2003, and the market consolidated around a handful of survivors led by Atheros (acquired by Qualcomm 2011). |
+
+---
+
+## Data Tables
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with assessments |
+| `data/entities.csv` | 4 | Organizations and persons referenced |
+| `data/technologies.csv` | 3 | Technologies assessed |
+| `data/observations.csv` | 12 | Analytical observations and predictions |
+| `data/codes.csv` | 25 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path("2002-802-11a-b-wireless-comes-of-age-6a071d")
+
+studies = pd.read_csv(base / "data/studies.csv")
+entities = pd.read_csv(base / "data/entities.csv")
+technologies = pd.read_csv(base / "data/technologies.csv")
+observations = pd.read_csv(base / "data/observations.csv")
+codes = pd.read_csv(base / "data/codes.csv")
+
+# Show predictions vs. outcomes
+preds = observations[observations.observation_type == "viability-prediction"]
+outcomes = observations[observations.observation_type == "actual-outcome"]
+print(f"Predictions: {len(preds)}, Outcomes: {len(outcomes)}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Russ Craig. *802.11a,b Wireless Comes of Age*. Aberdeen Group, 2002-10.
+> Archived: https://web.archive.org/web/20021201095525/http://www.aberdeen.com:80/ab_abstracts/2002/10/10020008.htm
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0
+
+---
+
+## Methodology
+
+industry-analysis, competitive-profiling, expert-opinion
+
+*This dataset was produced by the Aberdeen Group Archive project using the Archival Ingest Skill v13.*

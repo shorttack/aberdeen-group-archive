@@ -1,1 +1,94 @@
-IyBDQSdzIElUIFJlc291cmNlIE1hbmFnZW1lbnQgU29sdXRpb25zIFByb3ZpZGUgYSBCYXNpcyBmb3IgUnVubmluZyBJVCBPcGVyYXRpb25zIGFzIGEgQnVzaW5lc3MgRW50aXR5Cgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTAxMTE4MDQ1NC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMS8xMS8xMTAxMDAyMS5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAyMDAxLTExLTAxCj4gQXV0aG9yOiBWYWxlcmllIE8nQ29ubmVsbAoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKkltcGFjdDogQ29tcHV0ZXIgQXNzb2NpYXRlcyoqCgpDQSdzIElUIFJlc291cmNlIE1hbmFnZW1lbnQgU29sdXRpb25zIFByb3ZpZGUgYSBCYXNpcyBmb3IgUnVubmluZyBJVCBPcGVyYXRpb25zIGFzIGEgQnVzaW5lc3MgRW50aXR5CgpOb3ZlbWJlciAyMDAxCgpObyBkb3VidCBydW5uaW5nIElUIChJbmZvcm1hdGlvbiBUZWNobm9sb2d5KSBhcyBhIHVuaWZpZWQgYnVzaW5lc3Mg4oCUIGkuZS4sIHNoYXJpbmcgaW5mb3JtYXRpb24gYW5kIGF1dG9tYXRpbmcgcHJvY2Vzc2VzIGFjcm9zcyBmdW5jdGlvbnMg4oCUIGlzIGVhc2llciBzYWlkIHRoYW4gZG9uZS4gVGhlIGRpZmZpY3VsdHkgbGllcyBpbiBkaXZlcnNpdHkgb2Ygb2JqZWN0aXZlcyBhbmQgc3lzdGVtcy4gQXQgdGhlIGVuZCBvZiB0aGUgZGF5LCBJVCBvcGVyYXRpb25zIGFyZSBqdWRnZWQgYnkgaG93IHNtb290aGx5IHRoaW5ncyByYW47IHRoZSBIZWxwIERlc2sgYnkgaG93IHF1aWNrbHkgcHJvYmxlbXMgd2VyZSByZXNvbHZlZDsgYW5kIEFjY291bnRpbmcgYnkgaG93IGVmZmVjdGl2ZWx5IGl0IGNvbmR1Y3RlZCBidXNpbmVzcy4KClNoaW5pbmcgbGlnaHQgYXQgdGhlIGVuZCBvZiB0aGlzIElUIHR1bm5lbCBpcyBDb21wdXRlciBBc3NvY2lhdGVzJyAoQ0EpIElUIFJlc291cmNlIE1hbmFnZW1lbnQgKElUUk0pLCB0aGUgZm9jdXMgb2YgdGhpcyBBYmVyZGVlbiBJbXBhY3QuIElUUk0gaXMgYW4gaW50ZWdyYXRlZCBidXQgbW9kdWxhciBzb2x1dGlvbiBzZXQgdGhhdCBwcm92aWRlcyB0aGUgYmFzaXMgZm9yIG1hbmFnaW5nIElUIGFzIGEgY29oZXNpdmUgYnVzaW5lc3MgZW50aXR5LgoKVmFsZXJpZSBPJ0Nvbm5lbGwKCkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydAoKKipLZXl3b3JkczoqKiBzeXN0ZW1zIG1hbmFnZW1lbnQsIGRlc2t0b3AgbWFuYWdlbWVudCwgaGVscCBkZXNrLCBJVCByZXNvdXJjZXMsIG9wZXJhdGlvbnMgbWFuYWdlbWVudDsgQ29tcHV0ZXIgQXNzb2NpYXRlcywgQ0EsIElUUk0sIGFzc2V0IG1hbmFnZW1lbnQsIElUIGludmVudG9yeSBjb250cm9sLCByZW1vdGUgY29udHJvbAoKQWJlcmRlZW4gR3JvdXAsIDI2MCBGcmFua2xpbiBTdHJlZXQsIFN1aXRlIDE3MDAsIEJvc3RvbiwgTUEgMDIxMTAKQWxsIG1hdGVyaWFsIGNvcHlyaWdodCDCqSAxOTk2LTIwMDEgYnkgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KVW5hdXRob3JpemVkIHVzZSBvciByZXByb2R1Y3Rpb24gaXMgZm9yYmlkZGVuLgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAyMDAxLWNhLXMtaXQtcmVzb3VyY2UtbWFuYWdlbWVudC1zb2x1dGlvbnMtcC1pbmctaXQtb3BlLTA4NTViOCB8CnwgdGl0bGUgfCBDQSdzIElUIFJlc291cmNlIE1hbmFnZW1lbnQgU29sdXRpb25zIFByb3ZpZGUgYSBCYXNpcyBmb3IgUnVubmluZyBJVCBPcGVyYXRpb25zIGFzIGEgQnVzaW5lc3MgRW50aXR5IHwKfCBhdXRob3IgfCBWYWxlcmllIE8nQ29ubmVsbCB8CnwgZGF0ZSB8IDIwMDEtMTEtMDEgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgSVQtb3BlcmF0aW9ucy1tYW5hZ2VtZW50IHwKfCBtZXRob2RvbG9neSB8IGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8IHNvdXJjZV9maWxlIHwgMjAwMSBDQV9zIElUIFJlc291cmNlIE1hbmFnZW1lbnQgU29sdXRpb25zIFAuLi5pbmcgSVQgT3BlcmF0aW9ucyBhcyBhIEJ1c2luZXNzIEVudGl0eS5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEltcGFjdCBleGFtaW5lcyBDb21wdXRlciBBc3NvY2lhdGVzJyBJVCBSZXNvdXJjZSBNYW5hZ2VtZW50IChJVFJNKSBzb2x1dGlvbiBzZXQsIHdoaWNoIHByb3ZpZGVzIGFuIGludGVncmF0ZWQgYnV0IG1vZHVsYXIgcGxhdGZvcm0gZm9yIG1hbmFnaW5nIElUIGFzIGEgY29oZXNpdmUgYnVzaW5lc3MgZW50aXR5LiBUaGUgc3R1ZHkgYXJndWVzIHRoYXQgcnVubmluZyBJVCBhcyBhIHVuaWZpZWQgYnVzaW5lc3Mg4oCUIHNoYXJpbmcgaW5mb3JtYXRpb24gYW5kIGF1dG9tYXRpbmcgcHJvY2Vzc2VzIGFjcm9zcyBmdW5jdGlvbnMg4oCUIHJlcXVpcmVzIGJyaWRnaW5nIGRpdmVyc2l0eSBvZiBvYmplY3RpdmVzIGFjcm9zcyBJVCBvcGVyYXRpb25zLCBIZWxwIERlc2ssIGFuZCBBY2NvdW50aW5nLiBBdXRob3IgVmFsZXJpZSBPJ0Nvbm5lbGwgcG9zaXRpb25zIENBIElUUk0gYXMgdGhlIHNvbHV0aW9uIHRvIHRoaXMgb3JnYW5pemF0aW9uYWwgY2hhbGxlbmdlLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgbWVkaXVtIHwgQ2FwdHVyZXMgYW4gZWFybHkgYXJ0aWN1bGF0aW9uIG9mIElUIHNlcnZpY2UgbWFuYWdlbWVudCBhcyBhIGJ1c2luZXNzIGRpc2NpcGxpbmU7IENBIHdhcyBhIG1ham9yIElUIG1hbmFnZW1lbnQgc29mdHdhcmUgdmVuZG9yIGluIDIwMDEgYW5kIElUUk0gd2FzIGEgc2lnbmlmaWNhbnQgcHJvZHVjdCBzdWl0ZSBpbiB0aGUgZW50ZXJwcmlzZSBzeXN0ZW1zIG1hbmFnZW1lbnQgbWFya2V0LiB8CnwgKipSZWxldmFuY2UqKiB8IGxvdyB8IFRoZSBzcGVjaWZpYyBDQSBJVFJNIHByb2R1Y3Qgc3VpdGUgaGFzIGJlZW4gc3VwZXJzZWRlZDsgQ0Egd2FzIGFjcXVpcmVkIGJ5IEJyb2FkY29tIGluIDIwMTggYW5kIG1hbnkgcHJvZHVjdHMgZGlzY29udGludWVkLiBIb3dldmVyLCB0aGUgSVQtYXMtYS1idXNpbmVzcy1lbnRpdHkgZnJhbWV3b3JrIGFudGljaXBhdGVkIElUSUwvSVRTTSBjb25jZXB0cyB0aGF0IHJlbWFpbiBjdXJyZW50LiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBUaGUgcHJlZGljdGlvbiB0aGF0IHVuaWZpZWQgSVQgbWFuYWdlbWVudCBwbGF0Zm9ybXMgd291bGQgYmUgbmVlZGVkIHByb3ZlZCBjb3JyZWN0OyBob3dldmVyLCBDQSB3YXMgYWNxdWlyZWQgYnkgQnJvYWRjb20gKDIwMTgpIHJhdGhlciB0aGFuIGJlY29taW5nIHRoZSBkb21pbmFudCBwbGF0Zm9ybSwgYW5kIElUUk0gd2FzIG5vdCB0aGUgbGFzdGluZyBzb2x1dGlvbiBhcyBwcmVkaWN0ZWQuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogQ0EgSVRSTSBhcyBsZWFkaW5nIHVuaWZpZWQgSVQgbWFuYWdlbWVudCBwbGF0Zm9ybQotICoqQ2xhaW1lZDoqKiBDQSBJVFJNIGlzIHBvc2l0aW9uZWQgYXMgdGhlIHNvbHV0aW9uIGZvciBJVC1hcy1idXNpbmVzcyBtYW5hZ2VtZW50Ci0gKipZZWFyOioqIDIwMDEKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMToqKiBDQSBUZWNobm9sb2dpZXMgY29ycG9yYXRlIGZhdGUKLSAqKlJlc3VsdDoqKiBDQSBUZWNobm9sb2dpZXMgYWNxdWlyZWQgYnkgQnJvYWRjb20gZm9yICQxOC45QiBpbiAyMDE4OyBtYW55IENBIHByb2R1Y3RzIGRpc2NvbnRpbnVlZC4gU2VydmljZU5vdywgQk1DIFJlbWVkeSwgYW5kIG90aGVycyBwcmV2YWlsZWQgaW4gSVRTTS4KLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIENBIHdhcyBub3QgdGhlIGxhc3RpbmcgSVRTTSBtYXJrZXQgbGVhZGVyLiBTb3VyY2VzOiBCcm9hZGNvbSBwcmVzcyByZWxlYXNlIDIwMTg7IFdpa2lwZWRpYSBDQSBUZWNobm9sb2dpZXMgYWNxdWlzaXRpb25zCgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoMikKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQ29tcHV0ZXIgQXNzb2NpYXRlcyAoQ0EpIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgQ0EgVGVjaG5vbG9naWVzIC0+IEJyb2FkY29tICgyMDE4KSB8CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBBYmVyZGVlbiBTdHJhdGVneSAmIFJlc2VhcmNoIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNCkKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgQ0EgSVRSTSB8IGFwcGxpY2F0aW9uIHwgQ29tcHV0ZXIgQXNzb2NpYXRlcyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IEhlbHAgRGVzayAvIElUU00gU29mdHdhcmUgfCBhcHBsaWNhdGlvbiB8IE11bHRpcGxlIHwgbWF0dXJlIHwgYWN0aXZlIHwKfCBTeXN0ZW1zIE1hbmFnZW1lbnQgU29mdHdhcmUgfCBhcHBsaWNhdGlvbiB8IENBIChVbmljZW50ZXIpIHwgbWF0dXJlIHwgYWN0aXZlIHwKfCBEZXNrdG9wIE1hbmFnZW1lbnQgLyBBc3NldCBNYW5hZ2VtZW50IHwgYXBwbGljYXRpb24gfCBDb21wdXRlciBBc3NvY2lhdGVzIHwgbWF0dXJlIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTIKLSBCeSB0eXBlOiBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMSksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoMSksIGV4cGVydC1vcGluaW9uICgyKSwgZnJhbWV3b3JrLWZhY3RvciAoMyksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgxKSwgYWN0dWFsLW91dGNvbWUgKDIpLCBtYXJrZXQtZGF0YSAoMikK
+# CA's IT Resource Management Solutions Provide a Basis for Running IT Operations as a Business Entity
+
+> Archived from: https://web.archive.org/web/20021011180454/http://www.aberdeen.com:80/ab_abstracts/2001/11/11010021.htm
+> Original publication date: 2001-11-01
+> Author: Valerie O'Connell
+
+---
+
+## Original Document Text
+
+**Impact: Computer Associates**
+
+CA's IT Resource Management Solutions Provide a Basis for Running IT Operations as a Business Entity
+
+November 2001
+
+No doubt running IT (Information Technology) as a unified business — i.e., sharing information and automating processes across functions — is easier said than done. The difficulty lies in diversity of objectives and systems. At the end of the day, IT operations are judged by how smoothly things ran; the Help Desk by how quickly problems were resolved; and Accounting by how effectively it conducted business.
+
+Shining light at the end of this IT tunnel is Computer Associates' (CA) IT Resource Management (ITRM), the focus of this Aberdeen Impact. ITRM is an integrated but modular solution set that provides the basis for managing IT as a cohesive business entity.
+
+Valerie O'Connell
+
+Click here to read this report
+
+**Keywords:** systems management, desktop management, help desk, IT resources, operations management; Computer Associates, CA, ITRM, asset management, IT inventory control, remote control
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8 |
+| title | CA's IT Resource Management Solutions Provide a Basis for Running IT Operations as a Business Entity |
+| author | Valerie O'Connell |
+| date | 2001-11-01 |
+| type | market-study |
+| subject_domain | IT-operations-management |
+| methodology | competitive-profiling, expert-opinion |
+| source_file | 2001 CA_s IT Resource Management Solutions P...ing IT Operations as a Business Entity.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen Impact examines Computer Associates' IT Resource Management (ITRM) solution set, which provides an integrated but modular platform for managing IT as a cohesive business entity. The study argues that running IT as a unified business — sharing information and automating processes across functions — requires bridging diversity of objectives across IT operations, Help Desk, and Accounting. Author Valerie O'Connell positions CA ITRM as the solution to this organizational challenge.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Captures an early articulation of IT service management as a business discipline; CA was a major IT management software vendor in 2001 and ITRM was a significant product suite in the enterprise systems management market. |
+| **Relevance** | low | The specific CA ITRM product suite has been superseded; CA was acquired by Broadcom in 2018 and many products discontinued. However, the IT-as-a-business-entity framework anticipated ITIL/ITSM concepts that remain current. |
+| **Prescience** | medium | The prediction that unified IT management platforms would be needed proved correct; however, CA was acquired by Broadcom (2018) rather than becoming the dominant platform, and ITRM was not the lasting solution as predicted. |
+
+### Prescience Detail
+
+**Prediction 1:** CA ITRM as leading unified IT management platform
+- **Claimed:** CA ITRM is positioned as the solution for IT-as-business management
+- **Year:** 2001
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** CA Technologies corporate fate
+- **Result:** CA Technologies acquired by Broadcom for $18.9B in 2018; many CA products discontinued. ServiceNow, BMC Remedy, and others prevailed in ITSM.
+- **Confidence:** verified
+- **Notes:** CA was not the lasting ITSM market leader. Sources: Broadcom press release 2018; Wikipedia CA Technologies acquisitions
+
+### Entities Referenced (2)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Computer Associates (CA) | company | acquired | CA Technologies -> Broadcom (2018) |
+| Aberdeen Group | firm | acquired | Aberdeen Strategy & Research |
+
+### Technologies Referenced (4)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| CA ITRM | application | Computer Associates | emerging | obsolete |
+| Help Desk / ITSM Software | application | Multiple | mature | active |
+| Systems Management Software | application | CA (Unicenter) | mature | active |
+| Desktop Management / Asset Management | application | Computer Associates | mature | active |
+
+### Observation Summary
+
+- Total observations: 12
+- By type: strategy-classification (1), technology-assessment (1), expert-opinion (2), framework-factor (3), viability-prediction (1), actual-outcome (2), market-data (2)

@@ -1,0 +1,285 @@
+Choosing An ERP Professional Services
+Provider:
+The Market, The Services, The Suppliers
+
+
+
+
+              R. David Hofferberth, P.E.
+         Senior Analyst - Professional Services
+                   Aberdeen Group
+Agenda
+Who is Aberdeen?
+The ERP Marketplace
+     Market projections
+     Requirement for services
+ERP Professional Services
+     Planning, design, deployment and on-going lifecycle
+       management of ERP solutions
+ERP Professional Services Suppliers
+     Evaluation criteria
+     Comparative analysis
+Summary Observations
+Meet Aberdeen Group
+
+
+
+
+Aberdeen — IT Research and Analysis
+ Based in Boston, MA
+ End-user and supplier custom research
+  (not a subscription house)
+ Profiles/Viewpoints/Impacts/Research Reports
+ www.aberdeen.com
+Defining Enterprise Resource Planning (ERP)
+
+
+     Enterprise Resource Planning is the master plan for
+ organizing, integrating and managing enterprise
+ applications such as Finance, Accounting, Manufacturing,
+ Sales, Distribution, and Human Resources in a unified and
+ efficient fashion. It involves the centralization of data,
+ integration of applications across organizations, re-
+ implementation of business processes — and, hopefully, all
+ of these efforts will result in a more efficient and more
+ competitive organization.
+Defining Supply Chain Management (SCM)
+
+
+     Supply Chain Management gives enterprises the ability
+ to direct and control materials, information and finances
+ throughout a network consisting of suppliers,
+ manufacturers, distributors, and customers. It is this
+ coordination that allows enterprises to gain cost and
+ competitive advantages in the marketplace due to the
+ streamlining of procurement, manufacturing and
+ distribution processes.
+Key Aberdeen Findings
+Enterprises Want Open ERP Solutions, Not
+  Customized and Non-integrated
+  Applications
+Year 2000 is Causing Faster Movement to ERP
+Windows NT is the Preferred Platform
+The Fortune 500 is Saturated, Now the Push is
+  into the Middle Market
+The Evolution of ERP
+Like its Predecessors, ERP will soon be Consumed by
+Supply Chain Management
+
+                                         ERP
+
+                                        MRP II
+
+    SCM                                  MRP
+
+
+
+
+  Supply Chain Management will rule the day!
+ERP Professional Services Suppliers
+
+OEMs (Original Equipment Manufacturers)
+   IBM, Compaq, HP, NCR
+
+
+Independent Software Vendors (ISVs)
+   SAP, Oracle, J.D. Edwards, PeopleSoft, Baan
+
+
+Independent Professional Services Providers (IPSPs)
+   Big 5, EDS, CTP, Whittman-Hart, Plaut
+What Services Do They Offer?
+Planning ($$$)
+     Strategic Rethink, Business Process Reevaluation, IT Roadmap
+Implementation ($$)
+     Systems Design, Architecture Design, Systems/Application Development, Systems Integration
+Lifecycle Support ($)
+     Training (Knowledge-transfer), Support, Software and Hardware Upgrades, Software and
+         Hardware Troubleshooting, Help Desk-related Services, Maintenance Programs
+Project Management ($$)
+     Planning, Scheduling, Tracking, Trouble-Shooting, Communications
+Aberdeen Projections:
+ERP Professional Services
+                     Project Management
+
+      Planning                         Systems Design/
+      - Business Strategy              Integration
+      - Process Redesign               - Assessment
+      - IT Architecture                - Architecture
+       Assessment;                     - Systems and Network Design
+       Integration Plan                - Integration services
+                                       - Deployment
+                                       - Systems Management
+
+
+
+
+               Lifecycle Management
+               - Ongoing Service and Support
+               - Hardware/Software Updates
+               - Outsourcing, Training (End-user, IT Admin., etc)
+ERP Professional Services
+Planning
+Strategic Rethink
+   Mission, Objectives, Goals, Strategies
+
+Business Process Reevaluation
+   Workflow Analysis, BPR, Streamlining, Simulation Analysis
+
+IT Roadmap
+   IT Strategy, Legacy Systems, 10,000 Ft. View
+ERP Professional Services
+Implementation
+ Systems Design
+    Application Req., Design/Configure, Legacy Integration, Y2K, Database
+
+ Architecture Design Services
+    Platforms (HW, SW, NW), Middleware, Security (design)
+
+ Systems/Application Development
+    Customization, Interoperability
+
+ Systems Integration
+    Integration, Network Management, Security (invoke)
+ERP Professional Services
+Project Management
+Planning & Scheduling
+   Multi-site, multi-team, Resource Allocation, Critical Path
+Tracking
+   Deliverables, Costs
+Trouble-Shooting
+   Murphy’s Law
+Communications
+   Executive Management — Programmers and Analysts
+ERP Professional Services
+Lifecycle Management
+ Training (Knowledge-transfer)
+    End-users, Admin. Staff, -- CBT, Text, Video, etc.
+ Support
+    Additional Programmers, Peak-time Assistance
+ Software and Hardware
+    Upgrades, troubleshooting
+ Help Desk-related Services
+    Technical Assistance
+ Maintenance Programs
+    Backup, 7*24*365
+Market Dynamics Fueling Rapid Growth
+
+                 The Changing Enterprise
+
+ERP IN — Customized, Home-grown OUT
+Year 2000 — Huge Problem
+
+ERP into the Middle Market ($250 million — $2.5 billion)
+Outsourcing is HOT
+Methodologies and Tools
+
+ ERP Provider      Methodology                Tool
+SAP           AcceleratedSAP          Business Engineer
+              AIM (Fast Track, Fast
+Oracle        Forward)                Application Wizard
+PeopleSoft    SelectPath              DirectPath
+              Rapid, Economical,
+J.D. Edwards Predictable (REP)        OneWorld Toolset
+                                      Dynamic Enterprise
+Baan           Target Enterprise      Modeling
+Revenue and Growth
+                                                                        4
+   $2 5 0                                                               0
+                                                                        %
+
+
+   $2 0 0                                                               3
+                                                                        0
+                                                                        %
+                   New ER P S o lutio ns
+   $1 5 0          P ro fes s io nal S ervices
+                                                                        2
+                   P ro f. S erv. Ann. C hang e
+                                                                        0
+                                                                        %
+   $1 0 0
+
+                                                                        1
+                                                                        0
+    $5 0                                                                %
+
+
+
+                                                                        0
+       $-
+                                                                        %
+            1998               1999               2000    2001   2002
+                                                  Y ear
+Why The Need For ERP Professional
+Services?
+In-house Staff is Already Overloaded
+The Technology is Changing Too Fast
+ERP Professional Services Can Make
+  Enterprise More Efficient/Competitive
+Most Professional Services Providors Have
+  Strong Vertical Market Experience and Use
+  Industry-specific Best Practices
+Issues and Challenges
+ The Internet
+ Client/Server and Network-Centric architecture
+ Transition to Open Systems
+ The Year 2000
+ Staffing
+ Mergers/acquisitions
+                                              Driving costs down
+ Outsourcing
+                                              Driving costs up
+ERP Professional Service Providers
+Original Equipment Manufacturers
+
+ Compaq / Digital
+ Hewlett-Packard
+ IBM
+ Sun
+ NCR
+ERP Professional Service Providers
+Independent Software Vendors
+
+  SAP
+  Oracle
+  J.D. Edwards
+  PeopleSoft
+  Baan
+ERP Professional Service Providers
+Independent Prof. Services Providers
+
+Andersen Consulting      Cambridge Technology
+Coopers & Lybrand          Partners (CTP)
+KPMG                     Plaut Consulting
+Price Waterhouse         Whittman Hart
+EDS                      Computer Science
+                           Corporation (CSC)
+Summary Observations and Conclusions
+
+
+ERP Professional Services is a HUGE Market
+  and is Growing Every Day
+Systems Integrators are Changing to
+  Professional Service Providers as They
+  Move to a Wider Range of Services
+ERP is Being Consumed by Supply Chain
+  Management (SCM)
+Summary Observations and Conclusions
+
+
+If You Are Not in ERP Professional Services,
+   Get In Quick
+Partnering/Acquiring Potential Options
+Summary Observations and Conclusions
+
+Aberdeen Can Help in the Services Supplier
+ Selection Process
+  Develop Evaluation/Selection Criteria
+  Perform Competitive Analysis
+  Establish Project Management Roadmap
+  Measure Progress to Objectives
+  Link Tactical Projects to Strategic Objectives
+
+Visit Aberdeen at www.aberdeen.com
+

@@ -1,1 +1,79 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKRGVtbyBBbmFseXNpcyBTY3JpcHQg4oCUIFBlb3BsZVNvZnQgV29ya3MgVGhlIEludGVybmV0ICgxOTk3KQpBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCiIiIgoKaW1wb3J0IG9zLCBjc3YsIHN5cwoKQkFTRV9ESVIgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQoKZGVmIGxvYWRfY3N2KGZpbGVuYW1lKToKICAgIHdpdGggb3Blbihvcy5wYXRoLmpvaW4oQkFTRV9ESVIsICdkYXRhJywgZmlsZW5hbWUpLCBuZXdsaW5lPScnLCBlbmNvZGluZz0ndXRmLTgnKSBhcyBmOgogICAgICAgIHJldHVybiBsaXN0KGNzdi5EaWN0UmVhZGVyKGYpKQoKZGVmIG1haW4oKToKICAgIHByaW50KCI9IiAqIDYwKQogICAgcHJpbnQoIkFSQ0hJVkFMIERBVEFTRVQgVkFMSURBVElPTiIpCiAgICBwcmludCgiUGVvcGxlU29mdCBXb3JrcyBUaGUgSW50ZXJuZXQgKDE5OTcpIikKICAgIHByaW50KCI9IiAqIDYwKQoKICAgIHN0dWRpZXMgPSBsb2FkX2Nzdignc3R1ZGllcy5jc3YnKQogICAgZW50aXRpZXMgPSBsb2FkX2NzdignZW50aXRpZXMuY3N2JykKICAgIHRlY2hub2xvZ2llcyA9IGxvYWRfY3N2KCd0ZWNobm9sb2dpZXMuY3N2JykKICAgIG9ic2VydmF0aW9ucyA9IGxvYWRfY3N2KCdvYnNlcnZhdGlvbnMuY3N2JykKICAgIGNvZGVzID0gbG9hZF9jc3YoJ2NvZGVzLmNzdicpCgogICAgcyA9IHN0dWRpZXNbMF0KICAgIHByaW50KGYiXG5bMV0gU1RVRFk6IHtzWyd0aXRsZSddWzo3MF19IikKICAgIHByaW50KGYiICBJbXBvcnRhbmNlIDoge3NbJ2ltcG9ydGFuY2UnXX0iKQogICAgcHJpbnQoZiIgIFJlbGV2YW5jZSAgOiB7c1sncmVsZXZhbmNlJ119IikKICAgIHByaW50KGYiICBQcmVzY2llbmNlIDoge3NbJ3ByZXNjaWVuY2UnXX0iKQoKICAgIHByaW50KGYiXG5bMl0gQ09VTlRTOiB7bGVuKGVudGl0aWVzKX0gZW50aXRpZXMsIHtsZW4odGVjaG5vbG9naWVzKX0gdGVjaG5vbG9naWVzLCB7bGVuKG9ic2VydmF0aW9ucyl9IG9ic2VydmF0aW9ucyIpCgogICAgcHJpbnQoZiJcblszXSBPQlNFUlZBVElPTlMgQlkgVFlQRSIpCiAgICBvYnNfdHlwZXMgPSB7fQogICAgZm9yIG8gaW4gb2JzZXJ2YXRpb25zOgogICAgICAgIG9ic190eXBlc1tvWydvYnNlcnZhdGlvbl90eXBlJ11dID0gb2JzX3R5cGVzLmdldChvWydvYnNlcnZhdGlvbl90eXBlJ10sIDApICsgMQogICAgZm9yIHQsIG4gaW4gc29ydGVkKG9ic190eXBlcy5pdGVtcygpKToKICAgICAgICBwcmludChmIiAge3Q6PDMwfToge259IikKCiAgICBwcmludChmIlxuWzRdIFJFRkVSRU5USUFMIElOVEVHUklUWSIpCiAgICBlcnJvcnMgPSAwCiAgICBlaWRzID0ge2VbJ2VudGl0eV9pZCddIGZvciBlIGluIGVudGl0aWVzfSB8IHsnJ30KICAgIHRpZHMgPSB7dFsndGVjaF9pZCddIGZvciB0IGluIHRlY2hub2xvZ2llc30gfCB7Jyd9CiAgICBjaWRzID0ge2NbJ2NvZGVfaWQnXSBmb3IgYyBpbiBjb2Rlc30KICAgIGZvciBvIGluIG9ic2VydmF0aW9uczoKICAgICAgICBpZiBvWydlbnRpdHlfaWQnXSBhbmQgb1snZW50aXR5X2lkJ10gbm90IGluIGVpZHM6CiAgICAgICAgICAgIHByaW50KGYiICBGQUlMOiBlbnRpdHkge29bJ2VudGl0eV9pZCddfSIpOyBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bJ3RlY2hfaWQnXSBhbmQgb1sndGVjaF9pZCddIG5vdCBpbiB0aWRzOgogICAgICAgICAgICBwcmludChmIiAgRkFJTDogdGVjaCB7b1sndGVjaF9pZCddfSIpOyBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bJ29ic2VydmF0aW9uX3R5cGUnXSBub3QgaW4gY2lkczoKICAgICAgICAgICAgcHJpbnQoZiIgIEZBSUw6IG9ic190eXBlIHtvWydvYnNlcnZhdGlvbl90eXBlJ119Iik7IGVycm9ycyArPSAxCiAgICAgICAgaWYgb1snbWV0aG9kb2xvZ3lfY29kZSddIG5vdCBpbiBjaWRzOgogICAgICAgICAgICBwcmludChmIiAgRkFJTDogbWV0aG9kIHtvWydtZXRob2RvbG9neV9jb2RlJ119Iik7IGVycm9ycyArPSAxCiAgICBpZiBlcnJvcnMgPT0gMDoKICAgICAgICBwcmludCgiICBBbGwgY2hlY2tzIFBBU1NFRC4iKQoKICAgIHByaW50KGYiXG5bNV0gUFJFRElDVElPTiBBQ0NVUkFDWSIpCiAgICBwcmVkcyA9IFtvIGZvciBvIGluIG9ic2VydmF0aW9ucyBpZiBvWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ3ZpYWJpbGl0eS1wcmVkaWN0aW9uJ10KICAgIG91dGNvbWVzID0gW28gZm9yIG8gaW4gb2JzZXJ2YXRpb25zIGlmIG9bJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYWN0dWFsLW91dGNvbWUnXQogICAgZm9yIHAgaW4gcHJlZHM6CiAgICAgICAgbWF0Y2ggPSBuZXh0KChvIGZvciBvIGluIG91dGNvbWVzIGlmIG9bJ21ldHJpY19uYW1lJ10gPT0gcFsnbWV0cmljX25hbWUnXSksIE5vbmUpCiAgICAgICAgaWYgbWF0Y2g6CiAgICAgICAgICAgIHByaW50KGYiICBbe3BbJ21ldHJpY19uYW1lJ119XSIpCiAgICAgICAgICAgIHByaW50KGYiICAgIFByZWRpY3RlZCA6IHtwWydtZXRyaWNfdmFsdWUnXVs6NzBdfSIpCiAgICAgICAgICAgIHByaW50KGYiICAgIE91dGNvbWUgICA6IHttYXRjaFsnbWV0cmljX3ZhbHVlJ11bOjcwXX0iKQogICAgICAgICAgICBwcmludChmIiAgICBTdGF0dXMgICAgOiB7bWF0Y2hbJ2NvbmZpZGVuY2UnXX0iKQoKICAgIHByaW50KGYiXG5bNl0gRU5USVRZIE9VVENPTUVTIikKICAgIGZvciBlIGluIGVudGl0aWVzOgogICAgICAgIGlmIGVbJ3N0YXR1cyddID09ICdhY3F1aXJlZCc6CiAgICAgICAgICAgIHByaW50KGYiICB7ZVsnZW50aXR5X25hbWUnXTo8MzV9IC0+IHtlWydzdWNjZXNzb3InXX0iKQoKICAgIHByaW50KCJcbiIgKyAiPSIgKiA2MCkKICAgIHJldHVybiAwIGlmIGVycm9ycyA9PSAwIGVsc2UgMQoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""
+Demo Analysis Script — PeopleSoft Works The Internet (1997)
+Archival Ingest Skill v13
+"""
+
+import os, csv, sys
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def load_csv(filename):
+    with open(os.path.join(BASE_DIR, 'data', filename), newline='', encoding='utf-8') as f:
+        return list(csv.DictReader(f))
+
+def main():
+    print("=" * 60)
+    print("ARCHIVAL DATASET VALIDATION")
+    print("PeopleSoft Works The Internet (1997)")
+    print("=" * 60)
+
+    studies = load_csv('studies.csv')
+    entities = load_csv('entities.csv')
+    technologies = load_csv('technologies.csv')
+    observations = load_csv('observations.csv')
+    codes = load_csv('codes.csv')
+
+    s = studies[0]
+    print(f"\n[1] STUDY: {s['title'][:70]}")
+    print(f"  Importance : {s['importance']}")
+    print(f"  Relevance  : {s['relevance']}")
+    print(f"  Prescience : {s['prescience']}")
+
+    print(f"\n[2] COUNTS: {len(entities)} entities, {len(technologies)} technologies, {len(observations)} observations")
+
+    print(f"\n[3] OBSERVATIONS BY TYPE")
+    obs_types = {}
+    for o in observations:
+        obs_types[o['observation_type']] = obs_types.get(o['observation_type'], 0) + 1
+    for t, n in sorted(obs_types.items()):
+        print(f"  {t:<30}: {n}")
+
+    print(f"\n[4] REFERENTIAL INTEGRITY")
+    errors = 0
+    eids = {e['entity_id'] for e in entities} | {''}
+    tids = {t['tech_id'] for t in technologies} | {''}
+    cids = {c['code_id'] for c in codes}
+    for o in observations:
+        if o['entity_id'] and o['entity_id'] not in eids:
+            print(f"  FAIL: entity {o['entity_id']}"); errors += 1
+        if o['tech_id'] and o['tech_id'] not in tids:
+            print(f"  FAIL: tech {o['tech_id']}"); errors += 1
+        if o['observation_type'] not in cids:
+            print(f"  FAIL: obs_type {o['observation_type']}"); errors += 1
+        if o['methodology_code'] not in cids:
+            print(f"  FAIL: method {o['methodology_code']}"); errors += 1
+    if errors == 0:
+        print("  All checks PASSED.")
+
+    print(f"\n[5] PREDICTION ACCURACY")
+    preds = [o for o in observations if o['observation_type'] == 'viability-prediction']
+    outcomes = [o for o in observations if o['observation_type'] == 'actual-outcome']
+    for p in preds:
+        match = next((o for o in outcomes if o['metric_name'] == p['metric_name']), None)
+        if match:
+            print(f"  [{p['metric_name']}]")
+            print(f"    Predicted : {p['metric_value'][:70]}")
+            print(f"    Outcome   : {match['metric_value'][:70]}")
+            print(f"    Status    : {match['confidence']}")
+
+    print(f"\n[6] ENTITY OUTCOMES")
+    for e in entities:
+        if e['status'] == 'acquired':
+            print(f"  {e['entity_name']:<35} -> {e['successor']}")
+
+    print("\n" + "=" * 60)
+    return 0 if errors == 0 else 1
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -1,5 +1,5 @@
 "tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
 "progress-8-2","Progress Version 8.2 ADE","platform","Progress Software","1988-2000","mature","legacy-supported","progress-version-8-2-development-environment-3cadac","Client-server application development environment and 4GL; evolved into OpenEdge platform still commercially active"
 "progress-rdbms","Progress Relational Database Engine","platform","Progress Software","1988-2005","mature","legacy-supported","progress-version-8-2-development-environment-3cadac","Bundled RDBMS with Progress ADE; later branded as OpenEdge RDBMS"
-"java","Java","language","Sun Microsystems","1995-present","emerging","active","progress-version-8-2-development-environment-3cadac","Mentioned as emerging platform target; Progress 8.2 began Java interoperability"
+"java-platform","Java","language","Sun Microsystems","1995-present","emerging","active","progress-version-8-2-development-environment-3cadac","Mentioned as emerging platform target; Progress 8.2 began Java interoperability"
 "visual-basic","Microsoft Visual Basic","language","Microsoft","1991-2008","mature","legacy-supported","progress-version-8-2-development-environment-3cadac","Referenced as interoperability target for Progress 8.2; VB6 later superseded by VB.NET"

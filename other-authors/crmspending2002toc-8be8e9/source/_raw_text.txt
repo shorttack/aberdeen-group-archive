@@ -1,0 +1,404 @@
+Worldwide CRM Spending
+Forecast and Analysis 2001–2005
+
+
+
+
+      Market Analysis Service
+             July 2002
+  THIS DOCUMENT IS FOR ELECTRONIC DELIVERY ONLY
+                       The following acts are strictly prohibited:
+                              • Reproduction for Sale
+                              • Posting on a Web Site
+                              • Transmittal via the Internet
+                     Copyright © 2002 Aberdeen Group, Inc. Boston, Massachusetts
+
+
+
+Terms and Conditions
+Upon receipt of this electronic report, it is understood that the user will and must fully comply with the
+terms of purchase as stipulated in the Purchase Agreement signed by the user or by an authorized
+representative of the user’s organization.
+
+This publication is protected by United States copyright laws and international treaties. Unless otherwise
+noted in the Purchase Agreement, the entire contents of this publication are copyrighted by Aberdeen
+Group, Inc., and may not be reproduced, stored in another retrieval system, posted on a Web site, or
+transmitted in any form or by any means without prior written consent of the publisher. Unauthorized
+reproduction or distribution of this publication, or any portion of it, may result in severe civil and criminal
+penalties, and will be prosecuted to the maximum extent necessary to protect the rights of the publisher.
+
+The trademarks and registered trademarks of the corporations mentioned in this publication are the
+property of their respective holders.
+
+All information contained in this report is current as of publication date. Information contained in this
+publication has been obtained from sources Aberdeen believes to be reliable, but is not warranted by the
+publisher. Opinions reflect judgment at the time of publication and are subject to change without notice.
+
+
+Usage Tips
+Report viewing in this PDF format offers several benefits:
+        • Table of Contents: A dynamic Table of Contents (TOC) helps you navigate through the
+            report. Simply select "Show Bookmarks" from the "Windows" menu, or click on the bookmark
+            icon (fourth icon from the left on the standard toolbar) to access this feature. The TOC is both
+            expandable and collapsible; simply click on the plus sign to the left of the chapter titles listed
+            in the TOC. This feature enables you to change your view of the TOC, depending on whether
+            you would rather see an overview of the report or focus on any given chapter in greater
+            depth.
+        • Scroll Bar: Another online navigation feature can be accessed from the scroll bar to the right
+            of your document window. By dragging the scroll bar, you can easily navigate through the
+            entire document page by page. If you continue to press the mouse button while dragging the
+            scroll bar, Acrobat Reader will list each page number as you scroll. This feature is helpful if
+            you are searching for a specific page reference.
+        • Text-Based Searching: The PDF format also offers online text-based searching capabilities.
+            This can be a great asset if you are searching for references to a specific type of technology
+            or any other elements within the report.
+        • Reader Guide: To further explore the benefits of the PDF file format, please consult the
+            Reader Guide available from the Help menu.
+Aberdeen Group, Inc.
+Aberdeen Group is a leading IT market analysis and positioning services firm
+that helps Information Technology vendors establish leadership in emerging
+markets.
+Aberdeen Group performs specific projects for a select group of domestic and
+international clients. Each project requires a combination of strategic advice
+and pragmatic, experience-based action plans. Assignments range from
+corporate and product positioning and organizational planning to in-depth
+market segment research. Aberdeen consults on mergers and acquisitions,
+corporate positioning and investor relations, and transaction-processing
+benchmarks; in addition, it offers special expertise in software and midrange
+computer markets.
+In carrying out assignments, Aberdeen uses a proprietary, comprehensive,
+analytical framework providing fresh insight into the complex future of
+computing and communications, both from technological and market-dynamics
+perspectives. Aberdeen also offers retainer-fee programs to a group of
+continuing clients.
+Aberdeen principals and staff are recognized industry figures with hundreds of
+years of combined high-tech industry, research, and financial community
+experience among them. They are quoted extensively in industry trade and
+business publications. Each staff member is a frequent conference and seminar
+speaker.
+In addition to client-related research and consulting, Aberdeen publishes
+several periodicals, Aberdeen Viewpoints, and Profiles, which summarize its
+analysis and research findings.
+
+The information contained in this Aberdeen publication has been obtained from sources Aberdeen
+believes to be reliable, but is not guaranteed by Aberdeen. Aberdeen publications reflect the analyst’s
+judgment at the time and are subject to change without notice.
+The trademarks and registered trademarks of the corporations mentioned in this publication are the
+property of their respective holders.
+Warning: This publication is protected by United States copyright law and international treaties. Unless
+otherwise noted, the entire contents of this publication are copyrighted by Aberdeen Group, Inc. and may
+not be reproduced, stored in a retrieval system, or transmitted in any form or by any means without prior
+written consent. Unauthorized reproduction or distribution of this publication,
+or any portion of it, may result in severe civil and criminal penalties, and will be prosecuted to the
+maximum extent necessary to protect the rights of the publisher.
+© 2002 Aberdeen Group, Inc., Boston, Massachusetts
+                                                                                                    Worldwide CRM Spending
+
+
+
+
+Table of Contents
+  Preface................................................................................................................. 1
+
+  Chapter One: Executive Summary...................................................................... 2
+
+  Chapter Two: Key Findings.................................................................................. 4
+     CRM Will Experience Steady Growth ............................................................ 4
+        Short Term Growth Is Being Affected Negatively........................................... 4
+        Three Growth Challenges.............................................................................. 5
+        PRM Evolution............................................................................................... 6
+        e-Marketing Becomes Customer Lifecycle Messaging.................................. 6
+        Integration Needed for Contact and Call Centers.......................................... 6
+        The U.S. Will Continue to Be the Biggest Market.......................................... 7
+        Opportunity with Medium Enterprises and the SMB Market .......................... 7
+        Financial Services, Information Technology, and Telecommunications Will Trail the
+        Pack .............................................................................................................. 8
+
+  Chapter Three: Methodology ............................................................................... 9
+     Assumptions.................................................................................................. 9
+        Definitions.................................................................................................... 10
+              CRM Spending...................................................................................... 10
+              IT Spending .......................................................................................... 10
+              Regions................................................................................................. 10
+              Hardware .............................................................................................. 10
+              Software................................................................................................ 10
+              Services ................................................................................................ 11
+              Vertical Markets .................................................................................... 11
+              Company Size....................................................................................... 11
+
+  Chapter Four: CRM Industry Definition and Dynamics ...................................... 12
+     Categories ................................................................................................... 12
+              Marketing Sub-segments ...................................................................... 12
+              1.     Campaign Management ................................................................ 12
+              2.     e-Marketing.................................................................................... 13
+
+
+                              All print and electronic rights are the property of Aberdeen Group © 2001.
+                                                                                       AberdeenGroup • i
+Worldwide CRM Spending
+
+
+
+
+          Table of Contents
+                         3.     Other Marketing Automation.......................................................... 13
+                         Sales Sub-segments............................................................................. 13
+                         4.     Sales Force Automation ................................................................ 13
+                         5.     Call/Contact Centers ..................................................................... 13
+                         6.     Sales Effectiveness Systems ........................................................ 14
+                         7.     e-Selling ........................................................................................ 14
+                         8.     Partner Relationship Management ................................................ 14
+                         Service Sub-segments.......................................................................... 14
+                         9.     Customer Service and Customer Support..................................... 14
+                         10.     Help Desk.................................................................................... 15
+                         11.     Field Service Management .......................................................... 15
+
+              Chapter Five: Market Forecast and Segmentation ............................................ 16
+                 CRM Market Trends .................................................................................... 16
+
+              Chapter Six: Market Numbers: Overview........................................................... 20
+                 The CRM Market 2001–2005 ...................................................................... 20
+                         Applications, Integration Services, and Related Hardware Spending... 21
+                         Integration Services .............................................................................. 22
+                         Applications Spending by Segment ...................................................... 24
+                         CRM Service Macro-segment............................................................... 26
+                         CRM Sales Macro-segment.................................................................. 28
+                         CRM Marketing Macro-segment ........................................................... 30
+
+              Chapter Eight: Regional Breakout ..................................................................... 33
+                 North America ............................................................................................. 33
+                   Europe......................................................................................................... 35
+                   Latin America .............................................................................................. 37
+                   Asia/Pacific Rim (APR)................................................................................ 38
+                   Middle East and Africa ................................................................................ 38
+
+              Chapter Nine: CRM Revenues Breakout by Vertical Market.............................. 40
+
+
+
+All print and electronic rights are the property of Aberdeen Group © 2001.
+ii • AberdeenGroup
+                                                                                                 Worldwide CRM Spending
+
+
+
+
+Table of Contents
+  Chapter Ten: CRM Revenues Breakout by Customer Size................................ 43
+
+  Author Profiles ................................................................................................... 46
+      Denis Pombriant.......................................................................................... 46
+        Hugh B. Bishop ........................................................................................... 47
+
+  Appendix A: Lexicon of Acronyms and Abbreviations........................................ 48
+
+  Appendix B: Related Aberdeen Research ......................................................... 50
+
+
+
+Figures
+  Figure 1: Demographics for the CRM Market....................................................... 7
+
+  Figure 2: 2002 Demographics of the CRM Market............................................. 18
+
+  Figure 3: The CRM Market 2001-2005 ............................................................. 20
+
+  Figure 4: CRM Applications, Integration Services, & Related Hardware Spending
+  2001-2005.......................................................................................................... 22
+
+  Figure 5: ISV Versus Third-Party Systems Integrator CRM Services Revenues 2001-
+  2005................................................................................................................... 23
+
+  Figure 6: CRM ISV Revenues Stream 2001-2005 ............................................. 24
+
+  Figure 7: 2002 ISV CRM Revenues Stream by Macro-segment........................ 25
+
+  Figure 8: 2002 ISV CRM Revenues Stream by Sub-segment ........................... 25
+
+  Figure 9: CRM Macro-segments Revenues 2001-2005..................................... 26
+
+  Figure 10: 2002 ISV Revenues Stream – Service Macro-segment.................... 27
+
+  Figure 11: CRM Service Macro-segment Revenues Breakdown 2001-2005 ..... 28
+
+  Figure 12: 2002 ISV Revenues Stream – Sales Macro-segment....................... 29
+
+  Figure 13: CRM Sales Macro-segment Revenues Breakdown 2001-2005........ 30
+
+  Figure 14: 2002 ISV Revenues Stream – Marketing Macro-segment................ 31
+
+
+
+                             All print and electronic rights are the property of Aberdeen Group © 2001.
+                                                                                      AberdeenGroup • iii
+Worldwide CRM Spending
+
+
+
+
+          Figures
+              Figure 15: CRM Marketing Macro-segment Revenues Breakdown 2001-2005. 32
+
+              Figure 16: Overall CRM Spending by Geographic Region 2001- 2005 ............. 33
+
+              Figure 17: CRM Spending in North America, 2001- 2005.................................. 35
+
+              Figure 18: CRM Spending in Europe, 2001- 2005............................................. 36
+
+              Figure 19: CRM Spending in Latin America, 2001- 2005................................... 37
+
+              Figure 20: CRM Spending in Asia Pacific Rim, 2001- 2005............................... 38
+
+              Figure 21: CRM Spending in Middle East and Africa, 2001- 2005..................... 39
+
+              Figure 22: 2002 CRM Spending in the U.S. by Vertical Industry ...................... 40
+
+              Figure 23: U.S. CRM Spending in the U.S. by Vertical Industry – Top 5 Verticals 2001-
+              2005................................................................................................................... 41
+
+              Figure 24: CRM Spending in the U.S. by Vertical Industry 2005 ...................... 42
+
+              Figure 25: 2002 U.S. CRM Spending by Client Size......................................... 43
+
+              Figure 26: U.S. CRM Spending by Client Size 2001-2005 ............................... 44
+
+              Figure 27: 2005 U.S. CRM Spending by Client Size......................................... 45
+
+
+
+
+          Tables
+              Table 1: 2001-2002 CRM Quarterly Growth......................................................... 5
+
+              Table 2: CRM Market Growth 2001-2005 ......................................................... 21
+
+              Table 3: CRM Spending Market Share by Geographic Region, 2001-2005....... 34
+
+              Table 4: CRM Spending Growth Rates by Geographic Region, 2002-2005 ...... 35
+
+
+
+
+All print and electronic rights are the property of Aberdeen Group © 2001.
+iv • AberdeenGroup
+                                                                                  Worldwide CRM Spending
+
+
+
+
+Preface
+Aberdeen’s Worldwide CRM Spending: Forecast and Analysis
+2001–2005 research report is designed to give the reader compre-
+hensive information about how the world will spend on Customer
+Relationship Management (CRM)-related services and technology
+for the next four years. Using a unique approach grounded in mac-
+roeconomic fundamentals and proprietary projection techniques,
+Aberdeen has developed its World Technology Spending Model
+(WTSM), which allows Aberdeen research analysts to predict
+spending by region and by country and to further break down that
+information into any number of relevant requisite technology catego-
+ries. For this report CRM spending is analyzed in eleven categories,
+organized in three macro-segments:
+1. Marketing, including: Marketing Automation, Campaign Man-
+   agement, and e-Marketing;
+
+2. Sales, including: Sales Force Automation (SFA), call/contact
+   centers, sales force effectiveness, Sell-side e-Commerce, and
+   Partner Relationship Management (PRM); and
+
+3. Service, including: customer service, help desk, and field ser-
+   vice.
+
+This report is intended for anyone who has a vested interest in the
+future of CRM spending. Specifically, the report targets top-level
+executives of IT (Information Technology) vendors who want to
+analyze the prospects of their business globally; leaders of mid-level
+companies considering an expansion of their business model outside
+of their home market; and members of the equity and investment
+communities who need to know where opportunity is the greatest
+and where it is expected to grow.
+
+
+
+
+                                All print and electronic rights are the property of Aberdeen Group © 2001.
+                                                                                        AberdeenGroup • 1
+Worldwide CRM Spending
+
+
+
+
+                                 Author Profiles
+
+                                 Denis Pombriant
+                                 Area of Focus
+                                 Denis Pombriant focuses on sales and sales automation in CRM and
+                                 provides analysis and assessment of software and services involved
+                                 in sales and sales methods through direct channels. His expertise is
+                                 with sales tools, sales methods, and ASP delivery models.
+
+                                 Current Research
+                                 Pombriant is the primary author of several reports that examine the
+                                 evolving role of CRM in business. His latest research report, What’s
+                                 Next in CRM: The Learning Relationship (March 2002), makes the
+                                 case for the expanded use of sales methodologies supported by ad-
+                                 vanced modular architectures such as J2EE. Additionally, he has
+                                 authored What Works: Ten Significant CRM Implementations of
+                                 2000 (and 2001), which are collections of case studies that docu-
+                                 ment successful CRM implementations.
+                                 Pombriant is also the author of several white papers on the influence
+                                 of the ASP model on CRM. In addition, Pombriant has published
+                                 several articles in trade publications on selling, sales methods, and
+                                 CRM-ASP.          He is frequently quoted in CRMDaily.com,
+                                 Line56.com, ComputerWorld, Executive Technology, Information-
+                                 Week, and The Wall Street Journal.
+
+                                 Experience
+                                 Pombriant has spent 20 years in high technology, concentrating in
+                                 marketing and sales. During that time, he has sold products, organ-
+                                 ized and run sales and marketing organizations, and brought prod-
+                                 ucts to market. He is a student of sales methodologies and is famil-
+                                 iar with many of the popular methods in use today including Strate-
+                                 gic Selling and Solution Selling.
+
+                                 Education
+                                 Pombriant holds a B.A. from the College of the Holy Cross.
+
+
+
+
+All print and electronic rights are the property of Aberdeen Group © 2001.
+46 • AberdeenGroup
+                                                                                 Worldwide CRM Spending
+
+
+
+
+Hugh B. Bishop
+Area of Focus
+As Senior Vice President of Aberdeen's Emerging Technology Intel-
+ligence (ETI) Group, Hugh Bishop directs Aberdeen's ongoing quali-
+tative and quantitative coverage for new technology markets. Bishop
+is also responsible for the Market Analysis Service (MAS) program,
+which combines all of Aberdeen's qualitative and quantitative con-
+tent with ubiquitous access to Aberdeen Analysts.
+In addition to heading up the ETI organization, Bishop was Senior
+Vice President of Aberdeen's Enterprise Business Applications prac-
+tice. Additionally, Bishop was the founder and lead analyst of Aber-
+deen's CRM practice.
+
+Experience
+Prior to joining Aberdeen, Bishop worked at Ryan Associates, a
+marketing consulting firm. He has also served as Director of Com-
+puter Operations at a leading Boston-based engineering firm.
+
+Education
+Bishop has a B.A. from Middlebury College, where he majored in
+Physics and Economics.
+
+
+
+
+                               All print and electronic rights are the property of Aberdeen Group © 2001.
+                                                                                      AberdeenGroup • 47
+

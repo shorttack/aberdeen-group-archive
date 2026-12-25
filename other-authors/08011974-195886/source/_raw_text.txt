@@ -1,0 +1,223 @@
+ AberdeenGroup
+
+
+
+
+                              InSight
+                                                                                       August 17, 2001
+
+ The HSP Market: Are You Ready for the Shakeup?
+     It is now clear that no one player in the hosting service provider (HSP) industry has located
+         the elusive path to profitability. With capital drying up, who can survive the current eco-
+           nomic downturn and triumph in the aftermath where first-generation pure plays are
+                           eclipsed by the well-funded telecom establishment?
+
+Red Sky Morning…                                     Nonetheless, the next 12 to 18 months will
+After five years of evolution, the hosting           prove difficult for hosting providers. Sub-$1
+services market is at a crossroads. Where            stock prices will test the confidence of
+Exodus was once considered the industry              existing customers, prospects, and provider
+bellwether, the sector has failed to produce a       management teams. Private funding will be
+hands-down leader and an optimal business            difficult to find, leading to both a shakeout
+model. The investing community has turned            and a consolidation. Aberdeen research
+on the hosting sector as a whole. Aggressive         predicts that at the end of the day only those
+infrastructure build-outs, slower than               providers who have amassed rich coffers,
+expected adoption rates among enterprises,           loyal customers, or scalable operating
+and the fallout of the dot.coms have all             processes will remain standing to satisfy the
+contributed to the inability of hosting              needs of both Wall Street and the customer
+competitors to demonstrate a timely road to          base.
+profitability.
+However, the strength of the HSP value               …Hosters Take Warning
+proposition remains. We maintain our                 Given this environment, we have tracked and
+optimism of the market upside. The                   analyzed 14 leading providers and now
+integration of Web front-ends and back-office        question their ability to stay atop the crowded
+applications will continue for years to come,        hosting services market in an increasingly
+albeit on a more reasonable growth curve, in         bearish economic climate. We’ve evaluated
+the enterprise. The small and medium                 each competitor according to four differenti-
+businesses (SMBs) — where outsourcing                ators that Aberdeen deems critical for
+value propositions arguably hold the most            survival over the next 18 months. The
+water — will also continue their evolution           rationale behind these four factors follows:
+into Internet-based businesses. In short, the        1. Financial strength: The root of all HSP
+HSP market has good reason to stand by its              troubles is learning to make profits in a
+vision.
+
+
+
+
+© 2001 Aberdeen Group, Inc.                                                        Telephone: 617 723 7890
+One Boston Place                                                                         Fax: 617 723 7897
+Boston, Massachusetts 02108                                                             www.aberdeen.com
+                                                         The HSP Market: Are You Ready for the Shakeup?
+InSight                                                                                         Page 2
+
+
+
+    time span financial backers feel comfort-        of existing customers will prove critical in
+    able with. Aberdeen tracks the signifi-          a stagnant market. Aberdeen considers:
+    cance of:                                        •    Quantity of customers;
+    •   Value of publicized funding;                 •    Mix of client base (i.e., large enter-
+    •   Operating cash flow; and                          prises, small enterprises, dot.coms,
+    •   Ability to satisfy debt payments.                 etc.); and
+
+2. Ability to execute internally: Services are       •    Churn rate.
+   delivered in a cost-effective manner and
+   with constant quality if all processes and    Aberdeen’s Verdict
+   procedures are performed to a tee.          Based on our market knowledge and primary
+   Aberdeen assesses progress in the follow-   research, we’ve determined that only a few
+   ing areas:                                  competitors — IBM Global Services, Digex,
+                                               and Qwest — are currently in a position to
+   • Applied automation: The systematic remain comfortably atop the market (Table
+       delivery of services eliminates human 1). The rest of our HSP leaders are exposed
+       errors and speeds execution.            to either financial, operational, or market
+   • Standardized product: Custom solu- challenges that may prove their downfall in
+       tions come with high price tags. Al-    the hosting market. These deficiencies
+       ternatively, outsourced hosting pro-    should be corrected — lest we forget the
+       poses a better value. A preconfigured sudden departure of players like PSINet and
+       solution drives operating costs down    Aperian.
+       and builds a robust knowledge base
+       for support.                            Below Aberdeen provides additional
+                                               perspective by competitor segment:
+3. Ability to execute in the market: Aberdeen
+   evaluates the market presence of com-       • Pure-play incumbents: The remaining
+   petitors based on:                              first-generation independents face a
+                                                   serious financial challenge over the next
+   • Reputation: Bottom line, hosting is a
+                                                   18 months and will reckon with the high-
+       service business, and customer care
+                                                   est likelihood for shakeout or consolida-
+       always proves to be a differentiator.
+                                                   tion. Exodus, today’s self-described
+       In tough times, customer loyalty and
+                                                   market heavyweight, is losing credibility
+       “word of mouth” marketing cam-
+                                                   in the industry and growing increasing
+       paigns can help providers weather the
+                                                   unattractive to investors due to its debt-
+       storm.
+                                                   laden assets, customer churn, and an
+   • Focused messaging: Aberdeen evalu-            exclusive long-term network access
+       ates the outbound marketing efforts         agreement. On the other hand, NaviSite’s
+       of HSPs for consistency, clarity, and       unaffiliated managed hosting appears a
+       focused positioning.                        likely target for interested carriers still on
+4. Stability of existing client base: Assuming     the sidelines.
+   that an influx of new customers is
+   unlikely, the health and up-sell potential
+
+
+
+
+© 2001 Aberdeen Group, Inc.                                                     Telephone: 617 723 7890
+One Boston Place                                                                      Fax: 617 723 7897
+Boston, Massachusetts 02108                                                          www.aberdeen.com
+                                                          The HSP Market: Are You Ready for the Shakeup?
+InSight                                                                                            Page 3
+
+
+
+Table 1: Success Determinants of Leading HSPs
+
+                              Financial    Internal    Market
+                              Strength    Execution   Execution     Client Base   Target Market
+    1st Gen HSPs
+    Exodus                                               +              +               All
+    NaviSite                                 +           +                              All
+    2nd Gen HSPs
+    Inflow                       +           +           +                              All
+    Relera                       +           +           +                         Tier 2 Cities
+    Traditional
+    Outsourcers
+    EDS                          +           +                          +               LE
+    IBM Global Services          +           +           +              +               LE
+    Entry Level HSPs
+    Interland                                +           +              +             SMB
+    Rackspace                                +           +              +             SMB
+    Carriers
+    AT&T                         +                                      +               All
+                                                                                   Financial &
+    C&W / Digital Island         +           +                          +         Entertainment
+    Genuity                                  +                          +             F100
+    NTT / Verio                  +                                                      All
+    Qwest                        +           +           +              +               All
+    WorldCom / Digex             +           +           +              +               All
+
+Notes: LE = large enterprise; SMB = small and medium business
+                                                                  Source: Aberdeen Group, August 2001
+
+
+•   The challengers: Second-generation                       but several telecoms actually got
+    pure plays, like Relera and Inflow,                      smart when it came to hosting. Qwest
+    should be funded long enough to                          built a legitimate competitive offering
+    prove that they have learned the                         internally, while WorldCom and
+    lessons of first-generation HSP fail-                    Cable & Wireless significantly beefed
+    ures. Their funding success — each                       up their presence through the acquisi-
+    with more than $300 million — is a                       tion of two of the strongest first-
+    testament to their sound business                        generation pure plays, Digex and
+    models. But, we postulate, how will                      Digital Island. Provided their parents
+    controlled operating expenses drive                      don’t go overboard in search of “syn-
+    market share?                                            ergies” (as was the case with Verio
+                                                             and NTT), these offerings will gain
+•   The telecom behemoths: It may sound
+                                                             market strength over the next 18
+    like the familiar story of legacy wealth,
+                                                             months.
+
+
+
+© 2001 Aberdeen Group, Inc.                                                       Telephone: 617 723 7890
+One Boston Place                                                                        Fax: 617 723 7897
+Boston, Massachusetts 02108                                                            www.aberdeen.com
+                                                                                 The HSP Market: Are You Ready for the Shakeup?
+InSight                                                                                                                             Page 4
+
+
+
+
+•    Quite giants: Traditional outsourcers have
+     continued what they do best — managing
+     complex IT operations for wealthy enter-
+     prises. Their expertise and stability will
+     continue to drive success at the high end
+     of the marketplace, crowding out HSPs
+     that are driving up the service value chain.
+•    The niche player: HSPs offering basic,
+     entry-level hosting services will find that
+     the growth curve to critical mass is on a
+     longer time horizon than originally sus-
+     pected. As a result, Aberdeen’s survival
+     criteria are all the more significant. It’s
+     also important to recognize the patience
+     exhibited by Interland and Rackspace in
+     their business models, but widespread
+     adoption may be too far out.
+All in all, Aberdeen predicts a reordering of
+market leaders on the horizon. With
+financial concerns pressing the hosting
+establishment, the big telecoms and IT
+outsourcers will likely be the largest
+beneficiaries of the market downturn as
+customers search for stability. Well-funded
+second-generation pure plays, however, will
+emerge from the downturn with a business
+model and a reputation that could disrupt the
+landscape.
+                                                  Dana Tardelli
+
+
+
+
+Analyst Name: Dana Tardelli                                             AberdeenGroup is a leading market analysis and positioning
+Practice Area: Communication Services                                   services firm that helps Information Technology vendors establish
+List of Services: The practice covers hosting, data center, and         leadership in emerging markets. Steeped in technology and
+access services provided by carriers and service providers. The         armed with end-user field research, Aberdeen analysts answer
+practice offers clients custom consulting, market positioning, and      clients’ critical business and technology questions in the context
+go-to-market strategies and services.                                   of the Internet economy and across the product lifecycle.
+
+Aberdeen Group
+One Boston Place                                                        Phone: (617) 854-5224
+Boston, MA 02108                                                        e-mail the author: tardelli@aberdeen.com
+www.aberdeen.com
+
+The information contained in this publication has been obtained from sources Aberdeen believes to be reliable, but is not warranted by
+Aberdeen. InSight opinions reflect the analyst’s judgment at the time and are subject to change without notice. Unless otherwise noted,
+the entire contents of this publication are copyrighted by Aberdeen Group, Inc., and may not be reproduced, stored in a retrieval system, or
+transmitted in any form or by any means without prior written consent by Aberdeen Group, Inc.
+

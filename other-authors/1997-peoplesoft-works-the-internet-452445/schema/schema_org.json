@@ -1,1 +1,12 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJQZW9wbGVTb2Z0IFdvcmtzIFRoZSBJbnRlcm5ldDogSW5mb3JtYXRpb24gQWNjZXNzIEJ5IEFueWJvZHksIEFueXRpbWUsIEFueSBQbGFjZSIsCiAgImRlc2NyaXB0aW9uIjogIjE5OTcgQWJlcmRlZW4gR3JvdXAgc3RyYXRlZ3kgcHJvZmlsZSBvbiBQZW9wbGVTb2Z0J3MgSW50ZXJwcmlzZSBJbnRlcm5ldCBzdHJhdGVneS4gQ292ZXJzIHBlb3BsZS1jZW50cmljIHJvbGVzLWJhc2VkIHNlbGYtc2VydmljZSBtb2RlbCwgVW5pdmVyc2FsIEFwcGxpY2F0aW9ucywgQXBwbGljYXRpb24gTmF2aWdhdG9yLCBTdXBwbHkgQ2hhaW4gQ29sbGFib3JhdG9yLCBhbmQgcGFydG5lciBlY29zeXN0ZW0uIiwKICAiY3JlYXRvciI6IHsiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAifSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIxOTk3LTA2LTA0IiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgInVybCI6ICJodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTI5MzkvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvcHNvZnQvYm9keS5odG0iLAogICJrZXl3b3JkcyI6IFsiUGVvcGxlU29mdCIsICJFUlAiLCAiSFJNUyIsICJJbnRlcm5ldCBzdHJhdGVneSIsICJzZWxmLXNlcnZpY2UiLCAiZW50ZXJwcmlzZSBhcHBsaWNhdGlvbnMiLCAiQWJlcmRlZW4gR3JvdXAiLCAiMTk5NyIsICJJbnRlcnByaXNlIl0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMTk5NyIKfQo=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "PeopleSoft Works The Internet: Information Access By Anybody, Anytime, Any Place",
+  "description": "1997 Aberdeen Group strategy profile on PeopleSoft's Interprise Internet strategy. Covers people-centric roles-based self-service model, Universal Applications, Application Navigator, Supply Chain Collaborator, and partner ecosystem.",
+  "creator": {"@type": "Organization", "name": "Aberdeen Group"},
+  "datePublished": "1997-06-04",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://web.archive.org/web/19970604112939/http://www.aberdeen.com:80/secure/profiles/1997/psoft/body.htm",
+  "keywords": ["PeopleSoft", "ERP", "HRMS", "Internet strategy", "self-service", "enterprise applications", "Aberdeen Group", "1997", "Interprise"],
+  "temporalCoverage": "1997"
+}

@@ -1,5 +1,5 @@
 "entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
-"dell-computer","Dell Computer Corporation","company","enterprise-computing","active","Dell Technologies","1984-present","2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba","Co-announced Linux cluster vision with Oracle; now Dell Technologies"
+"dell","Dell Computer Corporation","company","enterprise-computing","active","Dell Technologies","1984-present","2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba","Co-announced Linux cluster vision with Oracle; now Dell Technologies"
 "oracle-corporation","Oracle Corporation","company","enterprise-software","active","","1977-present","2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba","Co-announced Linux cluster vision with Dell; Oracle 9i RAC on Linux clusters"
 "ibm","IBM","company","enterprise-computing","active","","1911-present","2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba","Primary 'big iron' vendor referenced implicitly; mainframe/Unix incumbent"
 "aberdeen-group","Aberdeen Group","firm","IT-research","acquired","Halyard Capital (2015)","1988-2015","2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba","Publisher; Dorin's analysis of Dell/Oracle announcement"

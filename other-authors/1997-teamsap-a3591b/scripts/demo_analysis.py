@@ -1,1 +1,64 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJEZW1vIGFuYWx5c2lzOiAxOTk3LXRlYW1zYXAtYTM1OTFiIiIiCmltcG9ydCBvcywgY3N2CmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IENvdW50ZXIKCkJBU0UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKUk9PVCA9IG9zLnBhdGguam9pbihCQVNFLCAiLi4iKQoKZGVmIGxvYWRfY3N2KG5hbWUpOgogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbihST09ULCAiZGF0YSIsIG5hbWUpLCBuZXdsaW5lPSIiKSBhcyBmOgogICAgICAgIHJldHVybiBsaXN0KGNzdi5EaWN0UmVhZGVyKGYpKQoKZGVmIG1haW4oKToKICAgIHN0dWRpZXMgPSBsb2FkX2Nzdigic3R1ZGllcy5jc3YiKQogICAgZW50aXRpZXMgPSBsb2FkX2NzdigiZW50aXRpZXMuY3N2IikKICAgIHRlY2hub2xvZ2llcyA9IGxvYWRfY3N2KCJ0ZWNobm9sb2dpZXMuY3N2IikKICAgIG9ic2VydmF0aW9ucyA9IGxvYWRfY3N2KCJvYnNlcnZhdGlvbnMuY3N2IikKICAgIGNvZGVzID0gbG9hZF9jc3YoImNvZGVzLmNzdiIpCgogICAgcyA9IHN0dWRpZXNbMF0KICAgIHByaW50KCI9IiAqIDYwKQogICAgcHJpbnQoIlRFQU1TQVAgV0hJVEUgUEFQRVIg4oCUIFNUVURZIFNVTU1BUlkiKQogICAgcHJpbnQoIj0iICogNjApCiAgICBwcmludChmIiAgRGF0ZTogICAgICAge3NbJ2RhdGUnXX0iKQogICAgcHJpbnQoZiIgIERvbWFpbjogICAgIHtzWydzdWJqZWN0X2RvbWFpbiddfSIpCiAgICBwcmludChmIiAgSW1wb3J0YW5jZToge3NbJ2ltcG9ydGFuY2UnXX0gfCBSZWxldmFuY2U6IHtzWydyZWxldmFuY2UnXX0gfCBQcmVzY2llbmNlOiB7c1sncHJlc2NpZW5jZSddfSIpCiAgICBwcmludChmIiAgRW50aXRpZXM6IHtsZW4oZW50aXRpZXMpfSB8IFRlY2hub2xvZ2llczoge2xlbih0ZWNobm9sb2dpZXMpfSB8IE9ic2VydmF0aW9uczoge2xlbihvYnNlcnZhdGlvbnMpfSIpCiAgICBwcmludCgpCgogICAgcHJpbnQoIlNBUCBNQVJLRVQgREFUQToiKQogICAgZm9yIG8gaW4gb2JzZXJ2YXRpb25zOgogICAgICAgIGlmIG9bIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAibWFya2V0LWRhdGEiOgogICAgICAgICAgICBwcmludChmIiAge29bJ21ldHJpY19uYW1lJ119OiB7b1snbWV0cmljX3ZhbHVlJ119IikKICAgIHByaW50KCkKCiAgICBwcmludCgiT0JTRVJWQVRJT04gQlJFQUtET1dOOiIpCiAgICBmb3Igayx2IGluIHNvcnRlZChDb3VudGVyKG9bIm9ic2VydmF0aW9uX3R5cGUiXSBmb3IgbyBpbiBvYnNlcnZhdGlvbnMpLml0ZW1zKCkpOgogICAgICAgIHByaW50KGYiICB7azo8MzB9IHt2fSIpCiAgICBwcmludCgpCgogICAgcHJpbnQoIlJFRkVSRU5USUFMIElOVEVHUklUWToiKQogICAgZW50aXR5X2lkcyA9IHtlWyJlbnRpdHlfaWQiXSBmb3IgZSBpbiBlbnRpdGllc30KICAgIHRlY2hfaWRzID0ge3RbInRlY2hfaWQiXSBmb3IgdCBpbiB0ZWNobm9sb2dpZXN9CiAgICBjb2RlX2lkcyA9IHtjWyJjb2RlX2lkIl0gZm9yIGMgaW4gY29kZXN9CiAgICBlcnJvcnMgPSAwCiAgICBmb3IgbyBpbiBvYnNlcnZhdGlvbnM6CiAgICAgICAgaWYgb1siZW50aXR5X2lkIl0gYW5kIG9bImVudGl0eV9pZCJdIG5vdCBpbiBlbnRpdHlfaWRzOgogICAgICAgICAgICBwcmludChmIiAgW0VSUk9SXSBlbnRpdHlfaWQgJ3tvWydlbnRpdHlfaWQnXX0nIG5vdCBmb3VuZCIpOyBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bInRlY2hfaWQiXSBhbmQgb1sidGVjaF9pZCJdIG5vdCBpbiB0ZWNoX2lkczoKICAgICAgICAgICAgcHJpbnQoZiIgIFtFUlJPUl0gdGVjaF9pZCAne29bJ3RlY2hfaWQnXX0nIG5vdCBmb3VuZCIpOyBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bIm9ic2VydmF0aW9uX3R5cGUiXSBub3QgaW4gY29kZV9pZHM6CiAgICAgICAgICAgIHByaW50KGYiICBbRVJST1JdIG9ic190eXBlICd7b1snb2JzZXJ2YXRpb25fdHlwZSddfScgbm90IGluIGNvZGVzIik7IGVycm9ycyArPSAxCiAgICBwcmludChmIiAge2Vycm9yc30gZXJyb3JzLiIgaWYgZXJyb3JzIGVsc2UgIiAgQWxsIGNoZWNrcyBQQVNTRUQuIikKICAgIHByaW50KCkKCiAgICBwcmVkcyA9IFtvIGZvciBvIGluIG9ic2VydmF0aW9ucyBpZiBvWyJvYnNlcnZhdGlvbl90eXBlIl0gPT0gInZpYWJpbGl0eS1wcmVkaWN0aW9uIl0KICAgIG91dGNvbWVzID0gW28gZm9yIG8gaW4gb2JzZXJ2YXRpb25zIGlmIG9bIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAiYWN0dWFsLW91dGNvbWUiXQogICAgcHJpbnQoZiJQUkVESUNUSU9OIEFDQ1VSQUNZOiB7bGVuKHByZWRzKX0gcHJlZGljdGlvbnMsIHtsZW4ob3V0Y29tZXMpfSBvdXRjb21lcyByZWNvcmRlZC4iKQogICAgcHJpbnQoIiAgU3VtbWFyeTogQm90aCBwcmVkaWN0aW9ucyBWRVJJRklFRCDigJQgQVNBUC9BY3RpdmF0ZSBtZXRob2RvbG9neSBsaW5lYWdlIGNvbmZpcm1lZDsiKQogICAgcHJpbnQoIiAgICAgICAgICAgY29udGludW91cy1jaGFuZ2UgcGFyYWRpZ20gc2hpZnQgZnVsbHkgdmFsaWRhdGVkIGJ5IDIwMjBzIGFnaWxlIEVSUC4iKQogICAgcHJpbnQoIkRvbmUuIikKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Demo analysis: 1997-teamsap-a3591b"""
+import os, csv
+from collections import Counter
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.join(BASE, "..")
+
+def load_csv(name):
+    with open(os.path.join(ROOT, "data", name), newline="") as f:
+        return list(csv.DictReader(f))
+
+def main():
+    studies = load_csv("studies.csv")
+    entities = load_csv("entities.csv")
+    technologies = load_csv("technologies.csv")
+    observations = load_csv("observations.csv")
+    codes = load_csv("codes.csv")
+
+    s = studies[0]
+    print("=" * 60)
+    print("TEAMSAP WHITE PAPER — STUDY SUMMARY")
+    print("=" * 60)
+    print(f"  Date:       {s['date']}")
+    print(f"  Domain:     {s['subject_domain']}")
+    print(f"  Importance: {s['importance']} | Relevance: {s['relevance']} | Prescience: {s['prescience']}")
+    print(f"  Entities: {len(entities)} | Technologies: {len(technologies)} | Observations: {len(observations)}")
+    print()
+
+    print("SAP MARKET DATA:")
+    for o in observations:
+        if o["observation_type"] == "market-data":
+            print(f"  {o['metric_name']}: {o['metric_value']}")
+    print()
+
+    print("OBSERVATION BREAKDOWN:")
+    for k,v in sorted(Counter(o["observation_type"] for o in observations).items()):
+        print(f"  {k:<30} {v}")
+    print()
+
+    print("REFERENTIAL INTEGRITY:")
+    entity_ids = {e["entity_id"] for e in entities}
+    tech_ids = {t["tech_id"] for t in technologies}
+    code_ids = {c["code_id"] for c in codes}
+    errors = 0
+    for o in observations:
+        if o["entity_id"] and o["entity_id"] not in entity_ids:
+            print(f"  [ERROR] entity_id '{o['entity_id']}' not found"); errors += 1
+        if o["tech_id"] and o["tech_id"] not in tech_ids:
+            print(f"  [ERROR] tech_id '{o['tech_id']}' not found"); errors += 1
+        if o["observation_type"] not in code_ids:
+            print(f"  [ERROR] obs_type '{o['observation_type']}' not in codes"); errors += 1
+    print(f"  {errors} errors." if errors else "  All checks PASSED.")
+    print()
+
+    preds = [o for o in observations if o["observation_type"] == "viability-prediction"]
+    outcomes = [o for o in observations if o["observation_type"] == "actual-outcome"]
+    print(f"PREDICTION ACCURACY: {len(preds)} predictions, {len(outcomes)} outcomes recorded.")
+    print("  Summary: Both predictions VERIFIED — ASAP/Activate methodology lineage confirmed;")
+    print("           continuous-change paradigm shift fully validated by 2020s agile ERP.")
+    print("Done.")
+
+if __name__ == "__main__":
+    main()

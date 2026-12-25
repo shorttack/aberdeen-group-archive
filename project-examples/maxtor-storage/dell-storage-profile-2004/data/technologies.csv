@@ -7,7 +7,7 @@
 "dell-emc-cx-family","Dell|EMC CX Product Family","hardware","Dell; EMC","2004","active","obsolete","dell-storage-profile-2004","Third generation: CX300 (workgroup), CX500 (department), CX700 (data center); replaced CX200/CX400/CX600."
 "dell-emc-ax100","Dell|EMC AX100","hardware","Dell; EMC","2004","active","obsolete","dell-storage-profile-2004","Entry-level SATA SAN; up to 3 TB; wizard-based setup; dual controllers; mirrored cache; Brocade SAN switch optional. Validated midline concept at workgroup level."
 "dell-powervault-nas","Dell PowerVault NAS","hardware","Dell","2004","active","obsolete","dell-storage-profile-2004","PowerVault 775N, 770N (midrange file servers), 745N (entry-level); Windows Storage Server 2003 based."
-"windows-storage-server-2003","Microsoft Windows Storage Server 2003","platform","Microsoft","2003","active","legacy","dell-storage-profile-2004","NAS OS chosen by Dell over proprietary NAS OS; inherits Advanced Server features including Active Directory and clustering."
+"windows-storage-server","Microsoft Windows Storage Server 2003","platform","Microsoft","2003","active","legacy","dell-storage-profile-2004","NAS OS chosen by Dell over proprietary NAS OS; inherits Advanced Server features including Active Directory and clustering."
 "snapview","Dell|EMC SnapView","application","Dell; EMC","2004","active","obsolete","dell-storage-profile-2004","Point-in-time copy software for entire CX family (CX300 through CX700); availability from entry level is key differentiator."
 "mirrorview","Dell|EMC MirrorView","application","Dell; EMC","2004","active","obsolete","dell-storage-profile-2004","Mirroring/data replication software for CX product family."
 "navisphere","Dell|EMC Navisphere","application","Dell; EMC","2004","active","obsolete","dell-storage-profile-2004","Device management software for the CX storage product family."
@@ -17,3 +17,6 @@
 "dell-powervault-tape","Dell PowerVault Tape Products","hardware","Dell","2004","active","legacy","dell-storage-profile-2004","PowerVault 122 tape autoloader; 132T and 136T libraries; 160T enterprise library. DLT and LTO derivatives."
 "supply-chain-mgmt","Dell Supply Chain Management (SCM)","framework","Dell","1990s-2004","mature","active","dell-storage-profile-2004","Core Dell business model applied to storage; enables superior price/performance through manufacturing efficiency."
 "storage-software-bundling","Storage Software Bundling","framework","Dell","2004","emerging","active","dell-storage-profile-2004","Dell practice of bundling multiple storage software components to reduce SKU complexity and deployment friction."
+"supply-chain-management","Supply Chain Management (SCM)","application","multiple","1995-present","emerging","unknown","dell-storage-profile-2004","External-facing extension of ERP enabling automation with suppliers; extended ERP concept
+---
+[merged from scm] Referenced alongside CRM and ERP as part of integrated enterprise systems"

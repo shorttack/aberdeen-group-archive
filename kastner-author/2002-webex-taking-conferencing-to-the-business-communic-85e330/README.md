@@ -1,1 +1,74 @@
-IyBXZWJFeDogVGFraW5nIENvbmZlcmVuY2luZyB0byB0aGUgQnVzaW5lc3MgQ29tbXVuaWNhdGlvbnMgU3VtbWl0CgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUg4oCUIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgdjEzKioKCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IFN0dWR5IElEIHwgMjAwMi13ZWJleC10YWtpbmctY29uZmVyZW5jaW5nLXRvLXRoZS1idXNpbmVzcy1jb21tdW5pYy04NWUzMzAgfAp8IFRpdGxlIHwgV2ViRXg6IFRha2luZyBDb25mZXJlbmNpbmcgdG8gdGhlIEJ1c2luZXNzIENvbW11bmljYXRpb25zIFN1bW1pdCB8CnwgQXV0aG9yIHwgUGV0ZXIgUy4gS2FzdG5lciB8CnwgRGF0ZSB8IEFwcmlsIDIwMDIgfAp8IFR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IERvbWFpbiB8IHVuaWZpZWQtY29tbXVuaWNhdGlvbnMgfAp8IE1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgdGVjaG5vbG9neS1hc3Nlc3NtZW50LCBleHBlcnQtb3BpbmlvbiB8CnwgTGljZW5zZSB8IENDLUJZLTQuMCB8CnwgSW1wb3J0YW5jZSB8IGhpZ2ggfAp8IFJlbGV2YW5jZSB8IGhpZ2ggfAp8IFByZXNjaWVuY2UgfCBoaWdoIHwKCiMjIEFic3RyYWN0CgpUaGlzIFByb2ZpbGUgZXhhbWluZXMgV2ViRXggQ29tbXVuaWNhdGlvbnMsIEluYy4ncyBjb25mZXJlbmNpbmcgcGxhdGZvcm0gYW5kIGl0cyBwcml2YXRlLW5ldHdvcmsgaW5mcmFzdHJ1Y3R1cmUgYXBwcm9hY2ggdG8gZGVsaXZlcmluZyBkYXRhLXJpY2ggb25saW5lIGJ1c2luZXNzIG1lZXRpbmdzLiBUaGUgc3R1ZHkgY292ZXJzIFdlYkV4IE1lZXRpbmcgQ2VudGVyLCBXZWJFeCBPbkNhbGwsIFdlYkV4IE9uU3RhZ2UsIGFuZCB0aGUgZm9ydGhjb21pbmcgV2ViRXggVHJhaW5pbmcgQ2VudGVyLCBhcmd1aW5nIHRoYXQgV2ViRXgncyB1dGlsaXR5LWdyYWRlIGluZnJhc3RydWN0dXJlIHBvc2l0aW9ucyBpdCBhcyB0aGUgbGVhZGVyIGluIGJ1c2luZXNzIGNvbW11bmljYXRpb25zLgoKKipOb3RhYmxlOioqIFdlYkV4IHdhcyBhY3F1aXJlZCBieSBDaXNjbyBpbiBNYXkgMjAwNyBmb3IgJDMuMiBiaWxsaW9uIOKAlCBvbmUgb2YgdGhlIG1vc3Qgc3VjY2Vzc2Z1bCBlbnRlcnByaXNlIHNvZnR3YXJlIGFjcXVpc2l0aW9ucyBvZiB0aGUgMjAwMHMuIFRoaXMgc3R1ZHksIHdyaXR0ZW4gNSB5ZWFycyBiZWZvcmUgdGhlIGFjcXVpc2l0aW9uLCBjb3JyZWN0bHkgaWRlbnRpZmllZCBXZWJFeCBhcyB0aGUgbWFya2V0IGxlYWRlci4KCiMjIERhdGEgVGFibGVzIFN1bW1hcnkKCnwgVGFibGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBzdHVkaWVzLmNzdiB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIGhpZ2gvaGlnaC9oaWdoIGFzc2Vzc21lbnQgcmF0aW5ncyB8CnwgZW50aXRpZXMuY3N2IHwgNSB8IE5hbWVkIG9yZ2FuaXphdGlvbnMgcmVmZXJlbmNlZCBpbiB0aGUgc3R1ZHkgfAp8IHRlY2hub2xvZ2llcy5jc3YgfCA4IHwgVGVjaG5vbG9naWVzIGV2YWx1YXRlZCBvciBtZW50aW9uZWQgfAp8IG9ic2VydmF0aW9ucy5jc3YgfCAxNyB8IFN0cnVjdHVyZWQgYW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMgd2l0aCBvdXRjb21lcyB8CnwgY29kZXMuY3N2IHwgMTkgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCgpzdHVkaWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL3N0dWRpZXMuY3N2JykpCmVudGl0aWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL2VudGl0aWVzLmNzdicpKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvdGVjaG5vbG9naWVzLmNzdicpKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpKQpjb2RlcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9jb2Rlcy5jc3YnKSkKCiMgU2hvdyBwcmVzY2llbmNlIHJhdGluZwpwcmludChzdHVkaWVzW1sndGl0bGUnLCAncHJlc2NpZW5jZScsICdwcmVzY2llbmNlX3JhdGlvbmFsZSddXS50b19zdHJpbmcoKSkKCiMgRmlsdGVyIHRvIHZlcmlmaWVkIG91dGNvbWVzCnZlcmlmaWVkID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snY29uZmlkZW5jZSddID09ICd2ZXJpZmllZCddCnByaW50KGYiVmVyaWZpZWQgb3V0Y29tZXM6IHtsZW4odmVyaWZpZWQpfSIpCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBDaXRhdGlvbgoKPiBLYXN0bmVyLCBQLlMuICgyMDAyKS4gKldlYkV4OiBUYWtpbmcgQ29uZmVyZW5jaW5nIHRvIHRoZSBCdXNpbmVzcyBDb21tdW5pY2F0aW9ucyBTdW1taXQqLiBBYmVyZGVlbiBHcm91cCBQcm9maWxlLCBBcHJpbCAyMDAyLgo+IEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEyMTYwNDI0MDMvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMDQvMDQwMjI4NjUuaHRtCj4gRGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyByZWdpc3RyYXRpb25dCj4gTGljZW5zZTogQ0MtQlktNC4wIGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvCgojIyBNZXRob2RvbG9neSBTdW1tYXJ5CgpUaGlzIEFiZXJkZWVuIFByb2ZpbGUgZW1wbG95ZWQgdGVjaG5vbG9neSBhc3Nlc3NtZW50IGFuZCBjb21wZXRpdGl2ZSBwcm9maWxpbmcgdG8gZXZhbHVhdGUgV2ViRXggQ29tbXVuaWNhdGlvbnMnIHBsYXRmb3JtIGFyY2hpdGVjdHVyZSwgcHJvZHVjdCBzdWl0ZSwgYW5kIG1hcmtldCBwb3NpdGlvbmluZy4gVGhlIHN0dWR5J3MgY2VudHJhbCBhcmd1bWVudCDigJQgdGhhdCBXZWJFeCdzIHByaXZhdGUtbmV0d29yayBpbmZyYXN0cnVjdHVyZSBwcm92aWRlZCBhIGR1cmFibGUgY29tcGV0aXRpdmUgbW9hdCDigJQgd2FzIHZhbGlkYXRlZCBieSBDaXNjbydzICQzLjJCIGFjcXVpc2l0aW9uIGluIDIwMDcuCg==
+# WebEx: Taking Conferencing to the Business Communications Summit
+
+**Aberdeen Group Archive — Frictionless Data Package v13**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2002-webex-taking-conferencing-to-the-business-communic-85e330 |
+| Title | WebEx: Taking Conferencing to the Business Communications Summit |
+| Author | Peter S. Kastner |
+| Date | April 2002 |
+| Type | market-study |
+| Domain | unified-communications |
+| Methodology | industry-analysis, competitive-profiling, technology-assessment, expert-opinion |
+| License | CC-BY-4.0 |
+| Importance | high |
+| Relevance | high |
+| Prescience | high |
+
+## Abstract
+
+This Profile examines WebEx Communications, Inc.'s conferencing platform and its private-network infrastructure approach to delivering data-rich online business meetings. The study covers WebEx Meeting Center, WebEx OnCall, WebEx OnStage, and the forthcoming WebEx Training Center, arguing that WebEx's utility-grade infrastructure positions it as the leader in business communications.
+
+**Notable:** WebEx was acquired by Cisco in May 2007 for $3.2 billion — one of the most successful enterprise software acquisitions of the 2000s. This study, written 5 years before the acquisition, correctly identified WebEx as the market leader.
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata with high/high/high assessment ratings |
+| entities.csv | 5 | Named organizations referenced in the study |
+| technologies.csv | 8 | Technologies evaluated or mentioned |
+| observations.csv | 17 | Structured analytical observations with outcomes |
+| codes.csv | 19 | Controlled vocabulary definitions |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+# Show prescience rating
+print(studies[['title', 'prescience', 'prescience_rationale']].to_string())
+
+# Filter to verified outcomes
+verified = observations[observations['confidence'] == 'verified']
+print(f"Verified outcomes: {len(verified)}")
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Kastner, P.S. (2002). *WebEx: Taking Conferencing to the Business Communications Summit*. Aberdeen Group Profile, April 2002.
+> Archived: https://web.archive.org/web/20021216042403/http://www.aberdeen.com:80/ab_abstracts/2002/04/04022865.htm
+> Dataset DOI: [pending Zenodo registration]
+> License: CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+
+## Methodology Summary
+
+This Aberdeen Profile employed technology assessment and competitive profiling to evaluate WebEx Communications' platform architecture, product suite, and market positioning. The study's central argument — that WebEx's private-network infrastructure provided a durable competitive moat — was validated by Cisco's $3.2B acquisition in 2007.

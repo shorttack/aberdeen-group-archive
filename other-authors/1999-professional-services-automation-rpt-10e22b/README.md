@@ -1,1 +1,63 @@
-IyBQcm9mZXNzaW9uYWwgU2VydmljZXMgQXV0b21hdGlvbjogSW5jcmVhc2luZyBFZmZpY2llbmNpZXMgYW5kIFByb2ZpdGFiaWxpdHkgaW4gUHJvZmVzc2lvbmFsIFNlcnZpY2VzIE9yZ2FuaXphdGlvbnMKCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDE5OTktcHJvZmVzc2lvbmFsLXNlcnZpY2VzLWF1dG9tYXRpb24tcnB0LTEwZTIyYiB8CnwgKipBdXRob3IqKiB8IERhdmlkIEhvZmZlcmJlcnRoIHwKfCAqKkRhdGUqKiB8IE5vdmVtYmVyIDE5OTkgfAp8ICoqVHlwZSoqIHwgbWFya2V0LXN0dWR5IHwKfCAqKkRvbWFpbioqIHwgcHJvZmVzc2lvbmFsLXNlcnZpY2VzLWF1dG9tYXRpb24gfAp8ICoqTWV0aG9kb2xvZ3kqKiB8IGluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIG1hcmtldC1kYXRhLCBleHBlcnQtb3BpbmlvbiB8CnwgKipMaWNlbnNlKiogfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwKCiMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEdyb3VwIHJlcG9ydCBkZWZpbmVzIGFuZCBtYXBzIHRoZSBlbWVyZ2luZyBQcm9mZXNzaW9uYWwgU2VydmljZXMgQXV0b21hdGlvbiAoUFNBKSBzb2Z0d2FyZSBtYXJrZXQgaW4gMTk5OSwgcHJvdmlkaW5nIDE0IGluLWRlcHRoIHZlbmRvciBwcm9maWxlcywgbWFya2V0IGR5bmFtaWNzIGFuYWx5c2lzLCBhbmQgZ3Jvd3RoIHByb2plY3Rpb25zIHRocm91Z2ggMjAwMy4gVGhlIHN0dWR5IHBvc2l0aW9ucyBQU0EgYXMgdGhlIHNlcnZpY2VzLXNlY3RvciBlcXVpdmFsZW50IG9mIEVSUCBmb3IgbWFudWZhY3R1cmluZywgcHJvamVjdGluZyBzaWduaWZpY2FudCBlZmZpY2llbmN5IGltcHJvdmVtZW50cyBmb3IgSVQsIGVuZ2luZWVyaW5nLCBsZWdhbCwgYWR2ZXJ0aXNpbmcsIGFuZCBvdGhlciBmZWUtYmFzZWQgc2VydmljZXMgb3JnYW5pemF0aW9ucy4gS2V5IHZlbmRvcnMgcHJvZmlsZWQgaW5jbHVkZSBQZW9wbGVTb2Z0LCBTQVAgQUcsIE5pa3UsIENoYW5nZXBvaW50LCBFdm9sdmUgU29mdHdhcmUsIGFuZCBhIGRvemVuIG90aGVycy4KCiMjIERhdGEgVGFibGVzIFN1bW1hcnkKCnwgVGFibGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBzdHVkaWVzLmNzdiB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIGltcG9ydGFuY2UvcmVsZXZhbmNlL3ByZXNjaWVuY2UgcmF0aW5ncyB8CnwgZW50aXRpZXMuY3N2IHwgMTYgfCBDb21wYW5pZXMgYW5kIG9yZ2FuaXphdGlvbnMgcmVmZXJlbmNlZCBpbiB0aGUgc3R1ZHkgfAp8IHRlY2hub2xvZ2llcy5jc3YgfCA2IHwgVGVjaG5vbG9naWVzIGFuYWx5emVkIGluY2x1ZGluZyBsaWZlY3ljbGUgYXNzZXNzbWVudHMgfAp8IG9ic2VydmF0aW9ucy5jc3YgfCAyMiB8IEV4dHJhY3RlZCBmYWN0dWFsIGNsYWltcywgcHJlZGljdGlvbnMsIGFuZCBvdXRjb21lcyB8CnwgY29kZXMuY3N2IHwgMTkgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZm9yIG9ic2VydmF0aW9uIHR5cGVzIGFuZCBtZXRob2RvbG9neSBjb2RlcyB8CgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKZGF0YV9kaXIgPSBvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEnKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihkYXRhX2RpciwgJ3N0dWRpZXMuY3N2JykpCmVudGl0aWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGRhdGFfZGlyLCAnZW50aXRpZXMuY3N2JykpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihkYXRhX2RpciwgJ3RlY2hub2xvZ2llcy5jc3YnKSkKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGRhdGFfZGlyLCAnb2JzZXJ2YXRpb25zLmNzdicpKQpjb2RlcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihkYXRhX2RpciwgJ2NvZGVzLmNzdicpKQoKIyBTaG93IHZlbmRvciBzdGF0dXMgc3VtbWFyeQpwcmludChlbnRpdGllcy5ncm91cGJ5KCdzdGF0dXMnKVsnZW50aXR5X25hbWUnXS5jb3VudCgpKQpgYGAKCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgTWV0aG9kb2xvZ3kgU3VtbWFyeQoKQWJlcmRlZW4ncyBQU0Egc3R1ZHkgY29tYmluZWQgY29tcGV0aXRpdmUgcHJvZmlsaW5nIG9mIDE0IHZlbmRvcnMgd2l0aCBtYXJrZXQgc2l6aW5nIGFuYWx5c2lzIGFuZCBleHBlcnQgZWRpdG9yaWFsIGZyb20gRGF2aWQgSG9mZmVyYmVydGgsIFJlc2VhcmNoIERpcmVjdG9yIGZvciBQU0EuIFRoZSBzdHVkeSB3YXMgc3RydWN0dXJlZCB0byBzZXJ2ZSBib3RoIGJ1eWVycyAoc2VsZWN0aW9uIGd1aWRlKSBhbmQgdmVuZG9ycyAobWFya2V0IHBvc2l0aW9uaW5nKSBpbiBhIG5hc2NlbnQgbWFya2V0IHNlZ21lbnQuCgojIyBDaXRhdGlvbgoKPiBIb2ZmZXJiZXJ0aCwgRC4gKDE5OTksIE5vdmVtYmVyKS4gKlByb2Zlc3Npb25hbCBTZXJ2aWNlcyBBdXRvbWF0aW9uOiBJbmNyZWFzaW5nIEVmZmljaWVuY2llcyBhbmQgUHJvZml0YWJpbGl0eSBpbiBQcm9mZXNzaW9uYWwgU2VydmljZXMgT3JnYW5pemF0aW9ucyouIEFiZXJkZWVuIEdyb3VwLCBJbmMuLCBCb3N0b24sIE1BLiBBcmNoaXZlZCBhczogMTk5OS1wcm9mZXNzaW9uYWwtc2VydmljZXMtYXV0b21hdGlvbi1ycHQtMTBlMjJiLiBMaWNlbnNlOiBDQy1CWS00LjAuIERPSTogW3BlbmRpbmcgWmVub2RvIGFzc2lnbm1lbnRdLgo=
+# Professional Services Automation: Increasing Efficiencies and Profitability in Professional Services Organizations
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 1999-professional-services-automation-rpt-10e22b |
+| **Author** | David Hofferberth |
+| **Date** | November 1999 |
+| **Type** | market-study |
+| **Domain** | professional-services-automation |
+| **Methodology** | industry-analysis, competitive-profiling, market-data, expert-opinion |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Importance** | high |
+| **Relevance** | medium |
+| **Prescience** | high |
+
+## Abstract
+
+This Aberdeen Group report defines and maps the emerging Professional Services Automation (PSA) software market in 1999, providing 14 in-depth vendor profiles, market dynamics analysis, and growth projections through 2003. The study positions PSA as the services-sector equivalent of ERP for manufacturing, projecting significant efficiency improvements for IT, engineering, legal, advertising, and other fee-based services organizations. Key vendors profiled include PeopleSoft, SAP AG, Niku, Changepoint, Evolve Software, and a dozen others.
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata with importance/relevance/prescience ratings |
+| entities.csv | 16 | Companies and organizations referenced in the study |
+| technologies.csv | 6 | Technologies analyzed including lifecycle assessments |
+| observations.csv | 22 | Extracted factual claims, predictions, and outcomes |
+| codes.csv | 19 | Controlled vocabulary for observation types and methodology codes |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+data_dir = os.path.join(base, 'data')
+
+studies = pd.read_csv(os.path.join(data_dir, 'studies.csv'))
+entities = pd.read_csv(os.path.join(data_dir, 'entities.csv'))
+technologies = pd.read_csv(os.path.join(data_dir, 'technologies.csv'))
+observations = pd.read_csv(os.path.join(data_dir, 'observations.csv'))
+codes = pd.read_csv(os.path.join(data_dir, 'codes.csv'))
+
+# Show vendor status summary
+print(entities.groupby('status')['entity_name'].count())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Methodology Summary
+
+Aberdeen's PSA study combined competitive profiling of 14 vendors with market sizing analysis and expert editorial from David Hofferberth, Research Director for PSA. The study was structured to serve both buyers (selection guide) and vendors (market positioning) in a nascent market segment.
+
+## Citation
+
+> Hofferberth, D. (1999, November). *Professional Services Automation: Increasing Efficiencies and Profitability in Professional Services Organizations*. Aberdeen Group, Inc., Boston, MA. Archived as: 1999-professional-services-automation-rpt-10e22b. License: CC-BY-4.0. DOI: [pending Zenodo assignment].

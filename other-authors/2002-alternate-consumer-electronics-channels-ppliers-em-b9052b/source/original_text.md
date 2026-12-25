@@ -1,1 +1,108 @@
-IyBBbHRlcm5hdGUgQ29uc3VtZXIgRWxlY3Ryb25pY3MgQ2hhbm5lbHMgYW5kIFN1cHBsaWVycyBFbWVyZ2UsIFRocmVhdGVuaW5nIEluY3VtYmVudHMKCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMDAzMTEwOTMwL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzA3LzA3MDIwMDA4Lmh0bQo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IDIwMDItMDctMTEKPiBBdXRob3I6IFJ1c3MgQ3JhaWcKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKVGhlIFdheWJhY2sgTWFjaGluZSAtIGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTAwMzExMDkzMC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wNy8wNzAyMDAwOC5odG0KCkluU2lnaHQ6CkFsdGVybmF0ZSBDb25zdW1lciBFbGVjdHJvbmljcyBDaGFubmVscyBhbmQgU3VwcGxpZXJzIEVtZXJnZSwgVGhyZWF0ZW5pbmcgSW5jdW1iZW50cwoKSnVseSAxMSwgMjAwMgoKVHJhZGl0aW9uYWwgQ29uc3VtZXIgRWxlY3Ryb25pY3MgKENFKSBjaGFubmVscyBhbmQgc3VwcGxpZXJzIGxpa2UgQmVzdCBCdXksIENpcmN1aXQgQ2l0eSwgU29ueSwgYW5kIFBhbmFzb25pYyBhcmUgYmVpbmcgY2hhbGxlbmdlZCBieSBuZXcgc291cmNlcyBvZiBjb21wZXRpdGlvbiAtIG5hbWVseSwgc3VwcGxpZXJzIHRvIHRoZSBjYWJsZSwgdGVsY28sIGFuZCBkaXJlY3QtYnJvYWRjYXN0IHNhdGVsbGl0ZSBtYXJrZXRzIGFuZCB0aG9zZSBzZXJ2aWNlIHN1cHBsaWVycy4gSW4gdGhpcyBuZXcgbW9kZWwsIHNlcnZpY2UgYW5kIGNvbnRlbnQgKFMmQykgcHJvdmlkZXJzIHNlZWsgdG8gaW5jcmVhc2UgdGhlIGNvbnN1bXB0aW9uIG9mIHNlcnZpY2VzIG9yIG1vcmUgdGlnaHRseSBzaGFja2xlIGEgY3VzdG9tZXIgdG8gdGhlaXIgb2ZmZXJpbmdzIGJ5IHByb3ZpZGluZyBhZGRpdGlvbmFsIGNvbXBsZW1lbnRhcnkgaGFyZHdhcmUsIG1vc3Qgb2Ygd2hpY2ggaXMgYWxzbyBhdmFpbGFibGUgdGhyb3VnaCB0cmFkaXRpb25hbCBDRSBjaGFubmVscy4KClRoaXMgQWJlcmRlZW4gSW5TaWdodCBleGFtaW5lcyBzb21lIG9mIHRoZSBuZXcgaGFyZHdhcmUgb2ZmZXJpbmdzIGZyb20gc2VydmljZSBhbmQgY29udGVudCBwcm92aWRlcnMgYW5kIGRpc2N1c3NlcyBzZXZlcmFsIGFkdmFudGFnZXMgUyZDIHByb3ZpZGVycyBoYXZlIG92ZXIgdHJhZGl0aW9uYWwgQ0UgY2hhbm5lbHMuIEl0IGFsc28gc2l6ZXMgdXAgaG93IGVtZXJnaW5nIHRlY2hub2xvZ2llcyB3aWxsIGluY3JlYXNlIHRoZSBsb25nLXRlcm0gaW1wYWN0IG9uIENFIGNoYW5uZWxzIGFuZCBob3cgdGhvc2UgY2hhbm5lbHMgd2lsbCByZXNwb25kLgoKUnVzcyBDcmFpZwoKQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0CgpjYWJsZSwgZGlyZWN0IGJyb2FkY2FzdCBzYXRlbGxpdGUsIElMRUMsIGNvbnN1bWVyIGVsZWN0cm9uaWNzLCBEaWdpdGFsIENvbnN1bWVyIFRlY2hub2xvZ3kKCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAyIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMi1hbHRlcm5hdGUtY29uc3VtZXItZWxlY3Ryb25pY3MtY2hhbm5lbHMtcHBsaWVycy1lbS1iOTA1MmIgfAp8IHRpdGxlIHwgQWx0ZXJuYXRlIENvbnN1bWVyIEVsZWN0cm9uaWNzIENoYW5uZWxzIGFuZCBTdXBwbGllcnMgRW1lcmdlLCBUaHJlYXRlbmluZyBJbmN1bWJlbnRzIHwKfCBhdXRob3IgfCBSdXNzIENyYWlnIHwKfCBkYXRlIHwgMjAwMi0wNy0xMSB8CnwgdHlwZSB8IG1hcmtldC1zdHVkeSB8Cnwgc3ViamVjdF9kb21haW4gfCBjb25zdW1lci1lbGVjdHJvbmljcyB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBleHBlcnQtb3BpbmlvbiB8Cnwgc291cmNlX2ZpbGUgfCAyMDAyIEFsdGVybmF0ZSBDb25zdW1lciBFbGVjdHJvbmljcyBDaGFubmVscy4uLnBwbGllcnMgRW1lcmdlLCBUaHJlYXRlbmluZyBJbmN1bWJlbnRzLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKClRoaXMgQWJlcmRlZW4gSW5TaWdodCwgcHVibGlzaGVkIEp1bHkgMjAwMiwgZXhhbWluZXMgaG93IGNhYmxlIG9wZXJhdG9ycywgdGVsZWNvbSBjb21wYW5pZXMsIGFuZCBkaXJlY3QtYnJvYWRjYXN0IHNhdGVsbGl0ZSBwcm92aWRlcnMgd2VyZSBlbWVyZ2luZyBhcyBhbHRlcm5hdGl2ZSBjb25zdW1lciBlbGVjdHJvbmljcyBjaGFubmVscywgdGhyZWF0ZW5pbmcgaW5jdW1iZW50cyBsaWtlIEJlc3QgQnV5LCBDaXJjdWl0IENpdHksIFNvbnksIGFuZCBQYW5hc29uaWMuIFRoZSBzdHVkeSBhcmd1ZXMgdGhhdCBzZXJ2aWNlIGFuZCBjb250ZW50IHByb3ZpZGVycyB3ZXJlIGxldmVyYWdpbmcgaGFyZHdhcmUgYnVuZGxlcyB0byBkZWVwZW4gY3VzdG9tZXIgbG9jay1pbiwgYW5kIHByb2plY3RzIHRoYXQgZW1lcmdpbmcgdGVjaG5vbG9naWVzIHdvdWxkIGFtcGxpZnkgbG9uZy10ZXJtIGRpc3J1cHRpb24gb2YgdHJhZGl0aW9uYWwgQ0UgcmV0YWlsIGNoYW5uZWxzLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFByZXNjaWVudGx5IGlkZW50aWZpZWQgdGhlIHNlcnZpY2UtcHJvdmlkZXItYXMtaGFyZHdhcmUtZGlzdHJpYnV0b3IgbW9kZWwgdGhhdCBiZWNhbWUgZG9taW5hbnQgb3ZlciB0aGUgc3Vic2VxdWVudCB0d28gZGVjYWRlcyB0aHJvdWdoIGNhYmxlIHNldC10b3AgYm94ZXMsIHRlbGNvIGhhbmRzZXQgc3Vic2lkaWVzLCBhbmQgc3RyZWFtaW5nIGRldmljZSBlY29zeXN0ZW1zLiB8CnwgKipSZWxldmFuY2UqKiB8IGhpZ2ggfCBUaGUgc3RydWN0dXJhbCBhbmFseXNpcyBvZiBzZXJ2aWNlL2NvbnRlbnQgcHJvdmlkZXJzIGRpc3BsYWNpbmcgdHJhZGl0aW9uYWwgQ0UgY2hhbm5lbHMgcmVtYWlucyBkaXJlY3RseSBhcHBsaWNhYmxlIHRvIGN1cnJlbnQgZGViYXRlcyBhYm91dCBBcHBsZSwgQW1hem9uLCBhbmQgc3RyZWFtaW5nIHNlcnZpY2VzIGFzIGhhcmR3YXJlIGRpc3RyaWJ1dGlvbiBwbGF0Zm9ybXMuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBUaGUgcHJlZGljdGlvbiB0aGF0IFMmQyBwcm92aWRlcnMgd291bGQgdGhyZWF0ZW4gdHJhZGl0aW9uYWwgQ0UgaW5jdW1iZW50cyBwcm92ZWQgYWNjdXJhdGU6IENpcmN1aXQgQ2l0eSB3ZW50IGJhbmtydXB0IGluIDIwMDgsIEJlc3QgQnV5IHN1cnZpdmVkIG9ubHkgdGhyb3VnaCB0cmFuc2Zvcm1hdGlvbiwgd2hpbGUgY2FibGUvdGVsY28gaGFyZHdhcmUgYnVuZGxpbmcgYW5kIHN0cmVhbWluZyBkZXZpY2UgZWNvc3lzdGVtcyAoUm9rdSwgRmlyZSBUVikgYmVjYW1lIGRvbWluYW50IENFIGRpc3RyaWJ1dGlvbiBjaGFubmVscy4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoKKipQcmVkaWN0aW9uIDE6KiogVHJhZGl0aW9uYWwgQ0UgcmV0YWlsIGNoYW5uZWwgbG9uZy10ZXJtIHZpYWJpbGl0eSB1bmRlciBTJkMgZGlzcnVwdGlvbgotICoqQ2xhaW1lZDoqKiBUaHJlYXRlbmVkOyBTJkMgcHJvdmlkZXJzIGhhdmUgc3RydWN0dXJhbCBhZHZhbnRhZ2VzIG92ZXIgdHJhZGl0aW9uYWwgQ0UgY2hhbm5lbHMKLSAqKlllYXI6KiogMjAwMgotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgMToqKiBDaXJjdWl0IENpdHkgZmF0ZQotICoqUmVzdWx0OioqIEZpbGVkIENoYXB0ZXIgMTEgTm92ZW1iZXIgMjAwODsgbGlxdWlkYXRlZCBhbGwgVVMgc3RvcmVzIE1hcmNoIDIwMDkKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIENpcmN1aXQgQ2l0eSBkaXNzb2x2ZWQ7IDMwLDAwMCsgam9icyBsb3N0OyBubyBhY3F1aXJlciBmb3VuZAoKKipQcmVkaWN0aW9uIDI6KiogTG9uZy10ZXJtIENFIGNoYW5uZWwgZGlzcnVwdGlvbiBmcm9tIGVtZXJnaW5nIHRlY2hub2xvZ2llcwotICoqQ2xhaW1lZDoqKiBFbWVyZ2luZyB0ZWNobm9sb2dpZXMgd2lsbCBpbmNyZWFzZSBsb25nLXRlcm0gaW1wYWN0IG9uIENFIGNoYW5uZWxzCi0gKipZZWFyOioqIDIwMDIKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMjoqKiBTdHJlYW1pbmcgZGV2aWNlIGVjb3N5c3RlbSBhcyBDRSBjaGFubmVsIG91dGNvbWUKLSAqKlJlc3VsdDoqKiBSb2t1LCBBbWF6b24gRmlyZSBUViwgQXBwbGUgVFYgZGlzcGxhY2VkIHRyYWRpdGlvbmFsIENFIGNoYW5uZWxzIGZvciB2aWRlbyBoYXJkd2FyZQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogUyZDIHByb3ZpZGVyIGhhcmR3YXJlIG1vZGVsIGZ1bGx5IG1hdGVyaWFsaXplZCBpbiBzdHJlYW1pbmcgc3RpY2svYm94IGVjb3N5c3RlbSBieSBtaWQtMjAxMHMKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICg1KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBCZXN0IEJ1eSBDby4sIEluYy4gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBDaXJjdWl0IENpdHkgU3RvcmVzLCBJbmMuIHwgY29tcGFueSB8IGRpc3NvbHZlZCB8IOKAlCB8CnwgU29ueSBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IFBhbmFzb25pYyBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgQWJlcmRlZW4gKEhhcnRlLUhhbmtzKSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDMpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IERpcmVjdCBCcm9hZGNhc3QgU2F0ZWxsaXRlIChEQlMpIHwgcGxhdGZvcm0gfCBWYXJpb3VzIChEaXJlY1RWLCBFY2hvU3Rhci9ESVNIKSB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgQ2FibGUgU2V0LVRvcCBCb3ggfCBwbGF0Zm9ybSB8IFZhcmlvdXMgKE1vdG9yb2xhLCBTY2llbnRpZmljLUF0bGFudGEpIHwgbWF0dXJlIHwgYWN0aXZlIHwKfCBJTEVDIERTTCAvIFRlbGNvIEJyb2FkYmFuZCB8IHBsYXRmb3JtIHwgVmFyaW91cyAoQVQmVCwgVmVyaXpvbiwgU0JDKSB8IGVtZXJnaW5nIHwgbGVnYWN5LXN1cHBvcnRlZCB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDEyCi0gQnkgdHlwZTogYWN0dWFsLW91dGNvbWU6IDM7IGV4cGVydC1vcGluaW9uOiAxOyBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbjogNDsgdGVjaG5vbG9neS1hc3Nlc3NtZW50OiAyOyB2aWFiaWxpdHktcHJlZGljdGlvbjogMgo=
+# Alternate Consumer Electronics Channels and Suppliers Emerge, Threatening Incumbents
+
+> Archived from: https://web.archive.org/web/20021003110930/http://www.aberdeen.com:80/ab_abstracts/2002/07/07020008.htm
+> Original publication date: 2002-07-11
+> Author: Russ Craig
+
+---
+
+## Original Document Text
+
+The Wayback Machine - https://web.archive.org/web/20021003110930/http://www.aberdeen.com:80/ab_abstracts/2002/07/07020008.htm
+
+InSight:
+Alternate Consumer Electronics Channels and Suppliers Emerge, Threatening Incumbents
+
+July 11, 2002
+
+Traditional Consumer Electronics (CE) channels and suppliers like Best Buy, Circuit City, Sony, and Panasonic are being challenged by new sources of competition - namely, suppliers to the cable, telco, and direct-broadcast satellite markets and those service suppliers. In this new model, service and content (S&C) providers seek to increase the consumption of services or more tightly shackle a customer to their offerings by providing additional complementary hardware, most of which is also available through traditional CE channels.
+
+This Aberdeen InSight examines some of the new hardware offerings from service and content providers and discusses several advantages S&C providers have over traditional CE channels. It also sizes up how emerging technologies will increase the long-term impact on CE channels and how those channels will respond.
+
+Russ Craig
+
+Click here to read this report
+
+cable, direct broadcast satellite, ILEC, consumer electronics, Digital Consumer Technology
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-alternate-consumer-electronics-channels-ppliers-em-b9052b |
+| title | Alternate Consumer Electronics Channels and Suppliers Emerge, Threatening Incumbents |
+| author | Russ Craig |
+| date | 2002-07-11 |
+| type | market-study |
+| subject_domain | consumer-electronics |
+| methodology | industry-analysis, competitive-profiling, expert-opinion |
+| source_file | 2002 Alternate Consumer Electronics Channels...ppliers Emerge, Threatening Incumbents.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen InSight, published July 2002, examines how cable operators, telecom companies, and direct-broadcast satellite providers were emerging as alternative consumer electronics channels, threatening incumbents like Best Buy, Circuit City, Sony, and Panasonic. The study argues that service and content providers were leveraging hardware bundles to deepen customer lock-in, and projects that emerging technologies would amplify long-term disruption of traditional CE retail channels.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Presciently identified the service-provider-as-hardware-distributor model that became dominant over the subsequent two decades through cable set-top boxes, telco handset subsidies, and streaming device ecosystems. |
+| **Relevance** | high | The structural analysis of service/content providers displacing traditional CE channels remains directly applicable to current debates about Apple, Amazon, and streaming services as hardware distribution platforms. |
+| **Prescience** | high | The prediction that S&C providers would threaten traditional CE incumbents proved accurate: Circuit City went bankrupt in 2008, Best Buy survived only through transformation, while cable/telco hardware bundling and streaming device ecosystems (Roku, Fire TV) became dominant CE distribution channels. |
+
+### Prescience Detail
+
+
+**Prediction 1:** Traditional CE retail channel long-term viability under S&C disruption
+- **Claimed:** Threatened; S&C providers have structural advantages over traditional CE channels
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Circuit City fate
+- **Result:** Filed Chapter 11 November 2008; liquidated all US stores March 2009
+- **Confidence:** verified
+- **Notes:** Circuit City dissolved; 30,000+ jobs lost; no acquirer found
+
+**Prediction 2:** Long-term CE channel disruption from emerging technologies
+- **Claimed:** Emerging technologies will increase long-term impact on CE channels
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Streaming device ecosystem as CE channel outcome
+- **Result:** Roku, Amazon Fire TV, Apple TV displaced traditional CE channels for video hardware
+- **Confidence:** verified
+- **Notes:** S&C provider hardware model fully materialized in streaming stick/box ecosystem by mid-2010s
+
+### Entities Referenced (5)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Best Buy Co., Inc. | company | active | — |
+| Circuit City Stores, Inc. | company | dissolved | — |
+| Sony Corporation | company | active | — |
+| Panasonic Corporation | company | active | — |
+| Aberdeen Group | firm | acquired | Aberdeen (Harte-Hanks) |
+
+### Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Direct Broadcast Satellite (DBS) | platform | Various (DirecTV, EchoStar/DISH) | mature | active |
+| Cable Set-Top Box | platform | Various (Motorola, Scientific-Atlanta) | mature | active |
+| ILEC DSL / Telco Broadband | platform | Various (AT&T, Verizon, SBC) | emerging | legacy-supported |
+
+### Observation Summary
+
+- Total observations: 12
+- By type: actual-outcome: 3; expert-opinion: 1; strategy-classification: 4; technology-assessment: 2; viability-prediction: 2

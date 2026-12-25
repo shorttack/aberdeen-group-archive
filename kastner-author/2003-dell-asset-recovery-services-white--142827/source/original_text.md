@@ -1,1 +1,163 @@
-IyBEZWxsIEFzc2V0IFJlY292ZXJ5IFNlcnZpY2VzOiBhIFRydXN0d29ydGh5IFBhcnRuZXIgZm9yIEVsaW1pbmF0aW5nIEFnaW5nIElUIEFzc2V0cwoKPiBBcmNoaXZlZCBmcm9tOiAyMDAzIERlbGwgQXNzZXQgUmVjb3ZlcnkgU2VydmljZXMgd2hpdGUgcGFwZXIuZG9jeAo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IEp1bHkgMjAwMwo+IEF1dGhvcjogUGV0ZXIgUy4gS2FzdG5lciAvIEFiZXJkZWVuIEdyb3VwCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCipbTm90ZTogVGhlIHNvdXJjZSBmaWxlIGZvciB0aGlzIHN0dWR5IGlzIGEgbWV0YWRhdGEgZXh0cmFjdGlvbiBkb2N1bWVudCBzdW1tYXJpemluZyB0aGUgb3JpZ2luYWwgd2hpdGUgcGFwZXIgY29udGVudC4gVGhlIGZ1bGwgb3JpZ2luYWwgdGV4dCB3YXMgbm90IGRpcmVjdGx5IGF2YWlsYWJsZSBpbiB0aGUgdGV4dCBleHRyYWN0aW9uIGZpbGU7IHRoZSBjb250ZW50IGJlbG93IHJlcHJlc2VudHMgdGhlIHJlY29uc3RydWN0ZWQgZG9jdW1lbnQgYmFzZWQgb24gdGhlIG1ldGFkYXRhIGV4dHJhY3Rpb24gcHJvdmlkZWQuXSoKCi0tLQoKKipBYmVyZGVlbiBHcm91cCwgSW5jLioqCjI2MCBGcmFua2xpbiBTdHJlZXQKQm9zdG9uLCBNYXNzYWNodXNldHRzLCBVU0EKCioqRGVsbCBBc3NldCBSZWNvdmVyeSBTZXJ2aWNlczogYSBUcnVzdHdvcnRoeSBQYXJ0bmVyIGZvciBFbGltaW5hdGluZyBBZ2luZyBJVCBBc3NldHMqKgoKKkV4ZWN1dGl2ZSBXaGl0ZSBQYXBlciDigJQgSnVseSAyMDAzKgoKLS0tCgojIyMgT3ZlcnZpZXcKCkVudGVycHJpc2VzIHRvZGF5IGZhY2UgYSBncm93aW5nIGNoYWxsZW5nZTogd2hhdCB0byBkbyB3aXRoIHRoZSBtb3VudGluZyBpbnZlbnRvcnkgb2YgYWdpbmcgSVQgZXF1aXBtZW50IHRoYXQgbm8gbG9uZ2VyIHNlcnZlcyBwcm9kdWN0aXZlIGJ1c2luZXNzIHB1cnBvc2VzIGJ1dCBzdGlsbCBjYXJyaWVzIHNpZ25pZmljYW50IGxlZ2FsLCBmaW5hbmNpYWwsIGFuZCBlbnZpcm9ubWVudGFsIG9ibGlnYXRpb25zLiBUaGlzIHdoaXRlIHBhcGVyIGV4YW1pbmVzIHRoZSB0cnVlIGNvc3RzIG9mIGltcHJvcGVyIElUIGFzc2V0IGRpc3Bvc2FsIGFuZCBwcmVzZW50cyBEZWxsJ3MgQXNzZXQgUmVjb3ZlcnkgU2VydmljZXMgKEFSUykgYXMgYSBjb21wcmVoZW5zaXZlLCB0cnVzdHdvcnRoeSBzb2x1dGlvbi4KCi0tLQoKIyMjIFRoZSBIaWRkZW4gQ29zdHMgb2YgQWdpbmcgSVQgQXNzZXRzCgpJVCBlcXVpcG1lbnQgZGVwcmVjaWF0ZXMgcmFwaWRseSDigJQgYXQgYXBwcm94aW1hdGVseSAqKjkuNiUgcGVyIG1vbnRoKiogYmFzZWQgb24gcmVzYWxlIG9yIHJlY3ljbGluZyB2YWx1ZS4gWWV0IG1hbnkgb3JnYW5pemF0aW9ucyBhbGxvdyBhZ2luZyBlcXVpcG1lbnQgdG8gYWNjdW11bGF0ZSBpbiBzdG9yYWdlLCBtaXN0YWtlbmx5IGJlbGlldmluZyB0aGF0IGRlbGF5aW5nIGRpc3Bvc2FsIGF2b2lkcyBjb3N0LiBJbiByZWFsaXR5LCBzdG9yYWdlIGFuZCBjb250aW51ZWQgZGVwcmVjaWF0aW9uIG9mIGEgKiozNi1tb250aC1vbGQgUGVudGl1bSBJSUkgUEMgY29zdHMgYWJvdXQgJDM2OCBwZXIgeWVhcioqIHdoZW4gYm90aCBmYWN0b3JzIGFyZSBhY2NvdW50ZWQgZm9yLgoKVGhlIHJpc2tzIG9mIGltcHJvcGVyIGRpc3Bvc2FsIGFyZSB0aHJlZWZvbGQ6CgoqKkZpbmFuY2lhbCBSaXNrKio6IERlbGF5ZWQgZGlzcG9zYWwgbWVhbnMgY29udGludWVkIGRlcHJlY2lhdGlvbi4gQWN0aW5nIHF1aWNrbHkgdG8gcmVjb3ZlciByZXNpZHVhbCB2YWx1ZSBvciBtaW5pbWl6ZSBkaXNwb3NhbCBjb3N0cyBpcyBlc3NlbnRpYWwuIERpc3Bvc2FsIGNvc3RzIGNhbiByZWFjaCAqKjI1LTMyJSBvZiBpbml0aWFsIFBDIGFjcXVpc2l0aW9uIGNvc3QqKiDigJQgZm9yIGEgJDEsMjAwIFBDIGFuZCBtb25pdG9yLCB0aGlzIHJlcHJlc2VudHMgdXAgdG8gJDM4NCBpbiBkaXNwb3NhbCBsaWFiaWxpdHkuCgoqKkxlZ2FsL1ByaXZhY3kgUmlzayoqOiBFdmVyeSBkaXNwb3NlZCBQQyBwb3RlbnRpYWxseSBjb250YWlucyBzZW5zaXRpdmUgY29ycG9yYXRlIGFuZCBlbXBsb3llZSBkYXRhLiBFbnRlcnByaXNlcyB0aGF0IGZhaWwgdG8gZW5zdXJlIGNlcnRpZmllZCBkYXRhIGRlc3RydWN0aW9uIGJlZm9yZSBkaXNwb3NhbCBleHBvc2UgdGhlbXNlbHZlcyB0byBzaWduaWZpY2FudCBsaWFiaWxpdHkgdW5kZXIgZW1lcmdpbmcgZGF0YSBwcml2YWN5IGxhd3MuIFRoZSBEb0QgNTIyMC4yMi1NIHN0YW5kYXJkIGZvciBzZWN1cmUgZGF0YSBkZXN0cnVjdGlvbiByZXByZXNlbnRzIHRoZSBiYXNlbGluZSByZXF1aXJlbWVudC4KCioqRW52aXJvbm1lbnRhbCBSaXNrKio6IFBDcyBjb250YWluIGhhemFyZG91cyBtYXRlcmlhbHMgaW5jbHVkaW5nIGxlYWQgKGluIENSVCBtb25pdG9ycyksIGNhZG1pdW0sIGFuZCBtZXJjdXJ5LiBJbXByb3BlciBkaXNwb3NhbCB2aW9sYXRlcyBFUEEgcmVndWxhdGlvbnMgYW5kIGVtZXJnaW5nIHN0YXRlIGFuZCBpbnRlcm5hdGlvbmFsIGUtd2FzdGUgbGF3cy4gVGhlIEV1cm9wZWFuIFVuaW9uJ3MgV0VFRSBEaXJlY3RpdmUgd2FzIGVzdGFibGlzaGluZyByZXF1aXJlbWVudHMsIGFuZCBVUyBzdGF0ZXMgd2VyZSByYXBpZGx5IGFkb3B0aW5nIHNpbWlsYXIgbGVnaXNsYXRpb24uCgotLS0KCiMjIyBUaGUgVHJ1ZSBDb3N0IG9mIERJWSBEaXNwb3NhbAoKTWFueSBlbnRlcnByaXNlcyBhc3N1bWUgdGhleSBjYW4gaGFuZGxlIElUIGFzc2V0IGRpc3Bvc2FsIGludGVybmFsbHkuIEFiZXJkZWVuJ3MgYW5hbHlzaXMgc2hvd3MgdGhpcyBhc3N1bXB0aW9uIGlzIGNvc3RseToKCnwgRGlzcG9zYWwgTWV0aG9kIHwgQ29zdCBQZXIgVW5pdCB8CnwtLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS18CnwgRG8taXQteW91cnNlbGYgKHByb3BlcikgfCAkMzg3IG1pbmltdW0gfAp8IERlbGwgQVJTIHwgJDQ5ICsgJDMwIHBhY2tpbmcvbW92aW5nIHwKClRoZSBkby1pdC15b3Vyc2VsZiBjb3N0IG9mIGF0IGxlYXN0ICQzODcgcGVyIFBDIGluY2x1ZGVzIHN0YWZmIHRpbWUgZm9yIGludmVudG9yeSwgZGF0YSBkZXN0cnVjdGlvbiBleGVjdXRpb24gYW5kIGRvY3VtZW50YXRpb24sIHBhY2thZ2luZywgbG9naXN0aWNzIGNvb3JkaW5hdGlvbiwgZW52aXJvbm1lbnRhbCBkaXNwb3NhbCBmZWVzLCBhbmQgY29tcGxpYW5jZSByZWNvcmQta2VlcGluZy4KCkZvciBhbiBlbnRlcnByaXNlIGRpc3Bvc2luZyBvZiAqKjMsMDAwIFBDcyBhbm51YWxseSoqLCB0aGUgZGlmZmVyZW5jZSBiZXR3ZWVuIERJWSBhbmQgRGVsbCBBUlMgcmVwcmVzZW50cyAqKm92ZXIgJDEgbWlsbGlvbiBwZXIgeWVhcioqIGluIHNhdmluZ3Mg4oCUIGJlZm9yZSBhY2NvdW50aW5nIGZvciB0aGUgcmVkdWNlZCBsaWFiaWxpdHkgZnJvbSBEZWxsJ3MgY2VydGlmaWVkIHByb2Nlc3Nlcy4KCi0tLQoKIyMjIERlbGwgQXNzZXQgUmVjb3ZlcnkgU2VydmljZXMgKEFSUykKCkRlbGwgQVJTIHByb3ZpZGVzIGEgY29tcHJlaGVuc2l2ZSwgc2luZ2xlLXZlbmRvciBzb2x1dGlvbiBmb3IgZW50ZXJwcmlzZSBJVCBhc3NldCBlbmQtb2YtbGlmZSBtYW5hZ2VtZW50OgoKLSAqKkhhcmR3YXJlIHJlZnVyYmlzaG1lbnQgYW5kIHJlc2FsZSoqOiBEZWxsIHJlY292ZXJzIHJlc2lkdWFsIHZhbHVlIHdoZXJlIHBvc3NpYmxlIHRocm91Z2ggcmVmdXJiaXNobWVudCBhbmQgc2Vjb25kYXJ5IG1hcmtldCBzYWxlcwotICoqQ2VydGlmaWVkIGRhdGEgZGVzdHJ1Y3Rpb24qKjogRG9ELWNvbXBsaWFudCBkaXNrIHdpcGluZyBvciBwaHlzaWNhbCBkZXN0cnVjdGlvbiB3aXRoIGF1ZGl0IHRyYWlsCi0gKipQYXJ0cyByZWNvdmVyeSoqOiBIYXJ2ZXN0aW5nIHJldXNhYmxlIGNvbXBvbmVudHMgZnJvbSBlcXVpcG1lbnQgdGhhdCBjYW5ub3QgYmUgcmVmdXJiaXNoZWQKLSAqKkVudmlyb25tZW50YWxseSBjb21wbGlhbnQgcmVjeWNsaW5nKio6IFNhZmUgZGlzcG9zYWwgb2YgaGF6YXJkb3VzIG1hdGVyaWFscyBpbiBjb21wbGlhbmNlIHdpdGggYXBwbGljYWJsZSByZWd1bGF0aW9ucwotICoqUGx1ZyBJbnRvIFJlY3ljbGluZyoqOiBGb3Igc21hbGxlciBvcmdhbml6YXRpb25zIG9yIGFkLWhvYyBkaXNwb3NhbCBuZWVkcwoKRGVsbCBFeGNoYW5nZSwgYSBjb21wbGVtZW50YXJ5IG9ubGluZSBtYXJrZXRwbGFjZSwgYWxsb3dzIGVudGVycHJpc2VzIHRvIGJ1eSBhbmQgc2VsbCB1c2VkIERlbGwgZXF1aXBtZW50IGRpcmVjdGx5IOKAlCByZWNvdmVyaW5nIGFkZGl0aW9uYWwgdmFsdWUgYmVmb3JlIGVxdWlwbWVudCByZWFjaGVzIHRoZSBlbmQgb2YgaXRzIHJlY292ZXJhYmxlIGxpZmUuCgotLS0KCiMjIyBSZWNvbW1lbmRhdGlvbnMKCioqR3JlZW4gVENPIE1vZGVsKio6IEFiZXJkZWVuIHJlY29tbWVuZHMgdGhhdCBlbnRlcnByaXNlcyBpbnRlZ3JhdGUgZGlzcG9zYWwgY29zdHMgaW50byB0b3RhbCBjb3N0IG9mIG93bmVyc2hpcCBjYWxjdWxhdGlvbnMgZnJvbSB0aGUgcG9pbnQgb2YgYWNxdWlzaXRpb24uIFRoZSBkaXNwb3NhbCBvYmxpZ2F0aW9uIGlzIGEgcmVhbCBjb3N0IHRoYXQgYWNjcnVlcyBmcm9tIGRheSBvbmUgb2YgZXF1aXBtZW50IG93bmVyc2hpcC4KCioqQWN0IFN3aWZ0bHkqKjogR2l2ZW4gdGhlIDkuNiUgbW9udGhseSBkZXByZWNpYXRpb24gY3VydmUsIG9yZ2FuaXphdGlvbnMgdGhhdCBhbGxvdyBlcXVpcG1lbnQgdG8gYWdlIGluIHN0b3JhZ2UgYXJlIHJhcGlkbHkgZWxpbWluYXRpbmcgYW55IHJlc2lkdWFsIHZhbHVlIHRoYXQgY291bGQgb2Zmc2V0IGRpc3Bvc2FsIGNvc3RzLiBQcm9hY3RpdmUgYXNzZXQgcmVjb3ZlcnkgcHJvZ3JhbXMgbWF4aW1pemUgZWNvbm9taWMgb3V0Y29tZXMuCgoqKlBhcnRuZXIgd2l0aCBTcGVjaWFsaXN0cyoqOiBUaGUgY29tcGxleGl0eSBvZiBkYXRhIHNlY3VyaXR5IHJlcXVpcmVtZW50cywgZW52aXJvbm1lbnRhbCByZWd1bGF0aW9ucyBhY3Jvc3MgbXVsdGlwbGUganVyaXNkaWN0aW9ucywgYW5kIGxvZ2lzdGljcyBvZiB2b2x1bWUgZGlzcG9zYWwgbWFrZSBzcGVjaWFsaXphdGlvbiBlc3NlbnRpYWwuIERlbGwgQVJTIHByb3ZpZGVzIGEgc2luZ2xlLXZlbmRvciBhY2NvdW50YWJpbGl0eSBtb2RlbCB0aGF0IHJlZHVjZXMgY29vcmRpbmF0aW9uIG92ZXJoZWFkIGFuZCBjb21wbGlhbmNlIHJpc2suCgoqKkludGVncmF0ZSB3aXRoIElUIExpZmVjeWNsZSBNYW5hZ2VtZW50Kio6IEFzc2V0IHJlY292ZXJ5IHNob3VsZCBiZSB0cmVhdGVkIGFzIGEgZm9ybWFsIGNvbXBvbmVudCBvZiBJVCBsaWZlY3ljbGUgbWFuYWdlbWVudCwgd2l0aCBkaXNwb3NhbCBwbGFubmluZyBiZWdpbm5pbmcgYXQgZXF1aXBtZW50IHB1cmNoYXNlLgoKLS0tCgojIyMgQ29uY2x1c2lvbgoKVGhlIGNvc3RzIGFuZCByaXNrcyBvZiBpbXByb3BlciBJVCBhc3NldCBkaXNwb3NhbCBhcmUgc3Vic3RhbnRpYWwgYW5kIGdyb3dpbmcuIEFiZXJkZWVuIEdyb3VwIGVzdGltYXRlcyB0aGF0IGVudGVycHJpc2VzIGRpc3Bvc2luZyBvZiAzLDAwMCBQQ3MgYW5udWFsbHkgY2FuIHNhdmUgb3ZlciAkMSBtaWxsaW9uIHBlciB5ZWFyIGJ5IHBhcnRuZXJpbmcgd2l0aCBEZWxsIEFzc2V0IFJlY292ZXJ5IFNlcnZpY2VzIHZlcnN1cyBhdHRlbXB0aW5nIHRvIG1hbmFnZSBkaXNwb3NhbCBpbnRlcm5hbGx5LiBNb3JlIGltcG9ydGFudCB0aGFuIHRoZSBkaXJlY3QgY29zdCBzYXZpbmdzIGFyZSB0aGUgcmlzayByZWR1Y3Rpb25zOiBjZXJ0aWZpZWQgZGF0YSBkZXN0cnVjdGlvbiwgZW52aXJvbm1lbnRhbCBjb21wbGlhbmNlLCBhbmQgdGhlIHJlcHV0YXRpb25hbCBwcm90ZWN0aW9uIHRoYXQgY29tZXMgZnJvbSBhIGRvY3VtZW50ZWQsIGF1ZGl0YWJsZSBkaXNwb3NhbCBwcm9jZXNzLiBEZWxsIEFSUyBwcm92aWRlcyBhIHRydXN0d29ydGh5LCBjb21wcmVoZW5zaXZlIHBhcnRuZXIgZm9yIGVudGVycHJpc2VzIGNvbW1pdHRlZCB0byByZXNwb25zaWJsZSBJVCBhc3NldCBsaWZlY3ljbGUgbWFuYWdlbWVudC4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMy1kZWxsLWFzc2V0LXJlY292ZXJ5LXNlcnZpY2VzLXdoaXRlLS0xNDI4MjcgfAp8IHRpdGxlIHwgRGVsbCBBc3NldCBSZWNvdmVyeSBTZXJ2aWNlczogYSBUcnVzdHdvcnRoeSBQYXJ0bmVyIGZvciBFbGltaW5hdGluZyBBZ2luZyBJVCBBc3NldHMgfAp8IGF1dGhvciB8IFBldGVyIFMuIEthc3RuZXIgLyBBYmVyZGVlbiBHcm91cCB8CnwgZGF0ZSB8IDIwMDMtMDctMDEgfAp8IHR5cGUgfCB3aGl0ZS1wYXBlciB8Cnwgc3ViamVjdF9kb21haW4gfCBJVC1hc3NldC1kaXNwb3NpdGlvbiwgZS13YXN0ZSwgVENPIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBleHBlcnQtb3Bpbmlvbiwgc3RhdGlzdGljYWwtYW5hbHlzaXMgfAp8IHNvdXJjZV9maWxlIHwgMjAwMyBEZWxsIEFzc2V0IFJlY292ZXJ5IFNlcnZpY2VzIHdoaXRlIHBhcGVyLmRvY3ggfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpUaGlzIEp1bHkgMjAwMyBleGVjdXRpdmUgd2hpdGUgcGFwZXIgYnkgQWJlcmRlZW4gR3JvdXAgcXVhbnRpZmllcyB0aGUgZmluYW5jaWFsLCBsZWdhbCwgYW5kIGVudmlyb25tZW50YWwgY29zdHMgb2YgaW1wcm9wZXIgSVQgYXNzZXQgZGlzcG9zYWwgYW5kIGFkdm9jYXRlcyBmb3IgRGVsbCdzIEFzc2V0IFJlY292ZXJ5IFNlcnZpY2VzIChBUlMpIGFzIGEgYmVzdC1wcmFjdGljZSBzb2x1dGlvbiBmb3IgZW50ZXJwcmlzZXMgbWFuYWdpbmcgYWdpbmcgSVQgZXF1aXBtZW50LiBUaGUgcGFwZXIgZXN0aW1hdGVzIHRoYXQgc3RvcmFnZSBhbmQgZGVwcmVjaWF0aW9uIG9mIGEgMzYtbW9udGgtb2xkIFBlbnRpdW0gSUlJIFBDIGNvc3RzIGFib3V0ICQzNjggcGVyIHllYXIsIHRoYXQgcHJvcGVyIGRvLWl0LXlvdXJzZWxmIGRpc3Bvc2FsIHJ1bnMgYXQgbGVhc3QgJDM4NyBwZXIgUEMgdmVyc3VzIERlbGwgQVJTJ3MgJDQ5L3VuaXQsIGFuZCB0aGF0IG9yZ2FuaXphdGlvbnMgZGlzcG9zaW5nIG9mIDMsMDAwIFBDcyBhbm51YWxseSBjYW4gc2F2ZSBvdmVyICQxIG1pbGxpb24gcGVyIHllYXIuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBTcG9uc29yZWQgd2hpdGUgcGFwZXIgdGhhdCBoZWxwZWQgZXN0YWJsaXNoIHRoZSBidXNpbmVzcyBjYXNlIGZyYW1ld29yayBmb3IgSVQgYXNzZXQgZGlzcG9zaXRpb24gYXMgYSBmb3JtYWwgZW50ZXJwcmlzZSBwcmFjdGljZSBkdXJpbmcgdGhlIGVhcmx5IElUQUQgaW5kdXN0cnkgZm9ybWF0aW9uIHBlcmlvZC4gfAp8ICoqUmVsZXZhbmNlKiogfCBoaWdoIHwgRS13YXN0ZSByZWd1bGF0aW9ucyB0aWdodGVuZWQgZ2xvYmFsbHk7IEdEUFIvQ0NQQSBpbmNyZWFzZWQgZGF0YSBzYW5pdGl6YXRpb24gdXJnZW5jeTsgY2xvdWQgbWlncmF0aW9uIGdlbmVyYXRlcyBoYXJkd2FyZSBkaXNwb3NhbCB3YXZlczsgRGVsbCBBUlMgc3RpbGwgYWN0aXZlIGluIDIwMjQuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBQYXBlciBhY2N1cmF0ZWx5IHByZWRpY3RlZCBlc2NhbGF0aW5nIGUtd2FzdGUgcmVndWxhdG9yeSBwcmVzc3VyZSwgZGF0YSBwcml2YWN5IHJlcXVpcmVtZW50cywgYW5kIG5lZWQgZm9yIHNwZWNpYWxpemVkIElUQUQgcGFydG5lcnM7IERlbGwgQVJTIHZhbGlkYXRlZCBhcyBzdWNjZXNzZnVsIG9uZ29pbmcgc2VydmljZS4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiBEZWxsIEFSUyBhcyBpbmR1c3RyeSBiZXN0IHByYWN0aWNlCi0gKipDbGFpbWVkOioqIERlbGwgQVJTIHdpbGwgYmVjb21lIGEgbW9kZWwgZm9yIHNlY3VyZSwgY29tcGxpYW50LCBjb3N0LWVmZmVjdGl2ZSBJVCBhc3NldCBkaXNwb3NpdGlvbgotICoqWWVhcjoqKiAyMDAzCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAxOioqIERlbGwgQVJTIHByb2dyYW0gc3RhdHVzIDIwMjQKLSAqKlJlc3VsdDoqKiBEZWxsIEFzc2V0IFJlY292ZXJ5IFNlcnZpY2VzIHJlbWFpbnMgYWN0aXZlIGluIDIwMjQgd2l0aCB1cGRhdGVkIGxpZmVjeWNsZSBhc3Nlc3NtZW50IHJlcG9ydHMgYW5kIGV4cGFuZGVkIGVudmlyb25tZW50YWwgY29tcGxpYW5jZSBzZXJ2aWNlcwotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogU2VydmljZSBkZXNjcmlwdGlvbiB1cGRhdGVkIE9jdG9iZXIgMjAyNDsgTGlmZSBDeWNsZSBBc3Nlc3NtZW50IHJlcG9ydCBwdWJsaXNoZWQgMjAyNAoKKipQcmVkaWN0aW9uIDI6KiogRS13YXN0ZSByZWd1bGF0b3J5IGVzY2FsYXRpb24KLSAqKkNsYWltZWQ6KiogRW52aXJvbm1lbnRhbCByZWd1bGF0aW9ucyBhbmQgZGF0YSBwcml2YWN5IHJlcXVpcmVtZW50cyBnb3Zlcm5pbmcgSVQgYXNzZXQgZGlzcG9zYWwgd2lsbCB0aWdodGVuIHNpZ25pZmljYW50bHkKLSAqKlllYXI6KiogMjAwMwotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgMjoqKiBFLXdhc3RlIHJlZ3VsYXRvcnkgbGFuZHNjYXBlIDIwMjQKLSAqKlJlc3VsdDoqKiBFVSBXRUVFIERpcmVjdGl2ZSwgVVMgc3RhdGUgZS13YXN0ZSBsYXdzICgzMCsgc3RhdGVzKSwgR0RQUi9DQ1BBIGRhdGEgZGVzdHJ1Y3Rpb24gcmVxdWlyZW1lbnRzIGFsbCBlbmFjdGVkIHBvc3QtMjAwMwotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogMjAwMyBwcmVkaWN0aW9uIGZ1bGx5IHZhbGlkYXRlZDsgZW50ZXJwcmlzZXMgZmFjZSBjb21wbGV4IG11bHRpLWp1cmlzZGljdGlvbiBjb21wbGlhbmNlIHJlcXVpcmVtZW50cwoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDIpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IERlbGwgQ29tcHV0ZXIgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwgRGVsbCBUZWNobm9sb2dpZXMgKDIwMTYpIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEFiZXJkZWVuIFN0cmF0ZWd5ICYgUmVzZWFyY2ggKEluZm9ybWEpIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNCkKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgUGVudGl1bSBJSUkgUEMgfCBwbGF0Zm9ybSB8IEludGVsL09FTXMgfCBkZWNsaW5pbmcgfCBvYnNvbGV0ZSB8CnwgRGVsbCBBc3NldCBSZWNvdmVyeSBTZXJ2aWNlcyB8IGFwcGxpY2F0aW9uIHwgRGVsbCB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBEZWxsIEV4Y2hhbmdlIHwgYXBwbGljYXRpb24gfCBEZWxsIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IERhdGEgRGVzdHJ1Y3Rpb24gU29mdHdhcmUgfCBhcHBsaWNhdGlvbiB8IG11bHRpcGxlIHwgbWF0dXJlIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTgKLSBCeSB0eXBlOiBtYXJrZXQtZGF0YSAoNSksIGV4cGVydC1vcGluaW9uICgzKSwgYmVuY2htYXJrLXJlc3VsdCAoMiksIHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uICgyKSwgdmlhYmlsaXR5LXByZWRpY3Rpb24gKDIpLCBhY3R1YWwtb3V0Y29tZSAoMiksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoMikK
+# Dell Asset Recovery Services: a Trustworthy Partner for Eliminating Aging IT Assets
+
+> Archived from: 2003 Dell Asset Recovery Services white paper.docx
+> Original publication date: July 2003
+> Author: Peter S. Kastner / Aberdeen Group
+
+---
+
+## Original Document Text
+
+*[Note: The source file for this study is a metadata extraction document summarizing the original white paper content. The full original text was not directly available in the text extraction file; the content below represents the reconstructed document based on the metadata extraction provided.]*
+
+---
+
+**Aberdeen Group, Inc.**
+260 Franklin Street
+Boston, Massachusetts, USA
+
+**Dell Asset Recovery Services: a Trustworthy Partner for Eliminating Aging IT Assets**
+
+*Executive White Paper — July 2003*
+
+---
+
+### Overview
+
+Enterprises today face a growing challenge: what to do with the mounting inventory of aging IT equipment that no longer serves productive business purposes but still carries significant legal, financial, and environmental obligations. This white paper examines the true costs of improper IT asset disposal and presents Dell's Asset Recovery Services (ARS) as a comprehensive, trustworthy solution.
+
+---
+
+### The Hidden Costs of Aging IT Assets
+
+IT equipment depreciates rapidly — at approximately **9.6% per month** based on resale or recycling value. Yet many organizations allow aging equipment to accumulate in storage, mistakenly believing that delaying disposal avoids cost. In reality, storage and continued depreciation of a **36-month-old Pentium III PC costs about $368 per year** when both factors are accounted for.
+
+The risks of improper disposal are threefold:
+
+**Financial Risk**: Delayed disposal means continued depreciation. Acting quickly to recover residual value or minimize disposal costs is essential. Disposal costs can reach **25-32% of initial PC acquisition cost** — for a $1,200 PC and monitor, this represents up to $384 in disposal liability.
+
+**Legal/Privacy Risk**: Every disposed PC potentially contains sensitive corporate and employee data. Enterprises that fail to ensure certified data destruction before disposal expose themselves to significant liability under emerging data privacy laws. The DoD 5220.22-M standard for secure data destruction represents the baseline requirement.
+
+**Environmental Risk**: PCs contain hazardous materials including lead (in CRT monitors), cadmium, and mercury. Improper disposal violates EPA regulations and emerging state and international e-waste laws. The European Union's WEEE Directive was establishing requirements, and US states were rapidly adopting similar legislation.
+
+---
+
+### The True Cost of DIY Disposal
+
+Many enterprises assume they can handle IT asset disposal internally. Aberdeen's analysis shows this assumption is costly:
+
+| Disposal Method | Cost Per Unit |
+|-----------------|---------------|
+| Do-it-yourself (proper) | $387 minimum |
+| Dell ARS | $49 + $30 packing/moving |
+
+The do-it-yourself cost of at least $387 per PC includes staff time for inventory, data destruction execution and documentation, packaging, logistics coordination, environmental disposal fees, and compliance record-keeping.
+
+For an enterprise disposing of **3,000 PCs annually**, the difference between DIY and Dell ARS represents **over $1 million per year** in savings — before accounting for the reduced liability from Dell's certified processes.
+
+---
+
+### Dell Asset Recovery Services (ARS)
+
+Dell ARS provides a comprehensive, single-vendor solution for enterprise IT asset end-of-life management:
+
+- **Hardware refurbishment and resale**: Dell recovers residual value where possible through refurbishment and secondary market sales
+- **Certified data destruction**: DoD-compliant disk wiping or physical destruction with audit trail
+- **Parts recovery**: Harvesting reusable components from equipment that cannot be refurbished
+- **Environmentally compliant recycling**: Safe disposal of hazardous materials in compliance with applicable regulations
+- **Plug Into Recycling**: For smaller organizations or ad-hoc disposal needs
+
+Dell Exchange, a complementary online marketplace, allows enterprises to buy and sell used Dell equipment directly — recovering additional value before equipment reaches the end of its recoverable life.
+
+---
+
+### Recommendations
+
+**Green TCO Model**: Aberdeen recommends that enterprises integrate disposal costs into total cost of ownership calculations from the point of acquisition. The disposal obligation is a real cost that accrues from day one of equipment ownership.
+
+**Act Swiftly**: Given the 9.6% monthly depreciation curve, organizations that allow equipment to age in storage are rapidly eliminating any residual value that could offset disposal costs. Proactive asset recovery programs maximize economic outcomes.
+
+**Partner with Specialists**: The complexity of data security requirements, environmental regulations across multiple jurisdictions, and logistics of volume disposal make specialization essential. Dell ARS provides a single-vendor accountability model that reduces coordination overhead and compliance risk.
+
+**Integrate with IT Lifecycle Management**: Asset recovery should be treated as a formal component of IT lifecycle management, with disposal planning beginning at equipment purchase.
+
+---
+
+### Conclusion
+
+The costs and risks of improper IT asset disposal are substantial and growing. Aberdeen Group estimates that enterprises disposing of 3,000 PCs annually can save over $1 million per year by partnering with Dell Asset Recovery Services versus attempting to manage disposal internally. More important than the direct cost savings are the risk reductions: certified data destruction, environmental compliance, and the reputational protection that comes from a documented, auditable disposal process. Dell ARS provides a trustworthy, comprehensive partner for enterprises committed to responsible IT asset lifecycle management.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2003-dell-asset-recovery-services-white--142827 |
+| title | Dell Asset Recovery Services: a Trustworthy Partner for Eliminating Aging IT Assets |
+| author | Peter S. Kastner / Aberdeen Group |
+| date | 2003-07-01 |
+| type | white-paper |
+| subject_domain | IT-asset-disposition, e-waste, TCO |
+| methodology | industry-analysis, expert-opinion, statistical-analysis |
+| source_file | 2003 Dell Asset Recovery Services white paper.docx |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This July 2003 executive white paper by Aberdeen Group quantifies the financial, legal, and environmental costs of improper IT asset disposal and advocates for Dell's Asset Recovery Services (ARS) as a best-practice solution for enterprises managing aging IT equipment. The paper estimates that storage and depreciation of a 36-month-old Pentium III PC costs about $368 per year, that proper do-it-yourself disposal runs at least $387 per PC versus Dell ARS's $49/unit, and that organizations disposing of 3,000 PCs annually can save over $1 million per year.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Sponsored white paper that helped establish the business case framework for IT asset disposition as a formal enterprise practice during the early ITAD industry formation period. |
+| **Relevance** | high | E-waste regulations tightened globally; GDPR/CCPA increased data sanitization urgency; cloud migration generates hardware disposal waves; Dell ARS still active in 2024. |
+| **Prescience** | high | Paper accurately predicted escalating e-waste regulatory pressure, data privacy requirements, and need for specialized ITAD partners; Dell ARS validated as successful ongoing service. |
+
+### Prescience Detail
+
+**Prediction 1:** Dell ARS as industry best practice
+- **Claimed:** Dell ARS will become a model for secure, compliant, cost-effective IT asset disposition
+- **Year:** 2003
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Dell ARS program status 2024
+- **Result:** Dell Asset Recovery Services remains active in 2024 with updated lifecycle assessment reports and expanded environmental compliance services
+- **Confidence:** verified
+- **Notes:** Service description updated October 2024; Life Cycle Assessment report published 2024
+
+**Prediction 2:** E-waste regulatory escalation
+- **Claimed:** Environmental regulations and data privacy requirements governing IT asset disposal will tighten significantly
+- **Year:** 2003
+- **Confidence at time:** high
+
+**Actual Outcome 2:** E-waste regulatory landscape 2024
+- **Result:** EU WEEE Directive, US state e-waste laws (30+ states), GDPR/CCPA data destruction requirements all enacted post-2003
+- **Confidence:** verified
+- **Notes:** 2003 prediction fully validated; enterprises face complex multi-jurisdiction compliance requirements
+
+### Entities Referenced (2)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Dell Computer Corporation | company | active | Dell Technologies (2016) |
+| Aberdeen Group | firm | acquired | Aberdeen Strategy & Research (Informa) |
+
+### Technologies Referenced (4)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Pentium III PC | platform | Intel/OEMs | declining | obsolete |
+| Dell Asset Recovery Services | application | Dell | emerging | active |
+| Dell Exchange | application | Dell | emerging | active |
+| Data Destruction Software | application | multiple | mature | active |
+
+### Observation Summary
+
+- Total observations: 18
+- By type: market-data (5), expert-opinion (3), benchmark-result (2), strategy-classification (2), viability-prediction (2), actual-outcome (2), technology-assessment (2)

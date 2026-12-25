@@ -1,0 +1,22 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"informix","Informix Software Corp.","software-vendor","relational database software","dissolved","IBM Corporation (2001)","1980-2001","role=competitor; status_note=Informix acquired by IBM in 2001 for $1 billion; continued as IBM Informix; active development delegated to HCLSoftware in 2017; hq_country=US; parent_entity=IBM
+---
+[merged from ENT-INF-001] Sold database subsidiary to IBM for $1 billion in April 2001 after 1997 accounting fraud scandal. Renamed Ascential Software; Ascential acquired by IBM in 2005. Now IBM Informix, active development by HCLSoftware since 2017.
+---
+[merged from ENT-INFMX] Database assets acquired by IBM for $1B in 2001; remainder renamed Ascential Software.
+---
+[merged from ENT-INFORMIX] IBM acquired Informix database assets for $1B in 2001; Informix products merged into IBM DB2 product line. Informix-IDS still sold as IBM Informix.
+---
+[merged from ENT-MC-001] Vendor of MetaCube; founded as Relational Database Systems 1980; database division acquired by IBM for $1B in 2001
+---
+[merged from ENT-O2-002] Acquired O2 Technology in 1998. Informix itself acquired Illustra (object-relational) in 1996. IBM acquired Informix Software for $1 billion in 2001.
+---
+[merged from ENT-PS-003] Acquired Ardent (and thus Prism) in March 2000; sold database business to IBM 2001; remainder became Ascential Software
+---
+[merged from ENT-SGI-001] Developer of Informix-OnLine Dynamic Server 7.3 used in benchmark; suffered accounting fraud scandal 1997; later sold to IBM
+---
+[merged from informix-corp] Q1 1996 revenue warning — stock plunged 28% in one day
+---
+[merged from informix-corporation] role=technology-partner; status_note=Acquired by IBM in 2001 for approximately $1 billion; Informix database product line continues under IBM.; hq_location=Menlo Park, CA, USA
+---
+[merged from informix-software] rformance|Gruener, James|Executive White<br>Paper|| |Oct-97|Informix Software -- MetaCube 4.0: Relational OLAP and RDBMS Create an Integr","informix-p-vei-mot-teten-06186f"

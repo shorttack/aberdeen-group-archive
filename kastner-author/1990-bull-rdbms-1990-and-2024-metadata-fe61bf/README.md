@@ -1,1 +1,86 @@
-IyBJbmdyZXMvU3liYXNlIEN1c3RvbWVyIFNhdGlzZmFjdGlvbiBTdXJ2ZXkgZm9yIEJ1bGwgQ29ycG9yYXRlIFN0cmF0ZWd5ICYgTWFya2V0aW5nCgoqKlN0dWR5IElEOioqIGAxOTkwLWJ1bGwtcmRibXMtMTk5MC1hbmQtMjAyNC1tZXRhZGF0YS1mZTYxYmZgICAKKipBdXRob3I6KiogUGV0ZXIgUy4gS2FzdG5lciAvIEFiZXJkZWVuIEdyb3VwICAKKipEYXRlOioqIDE5OTAtMDMtMjggIAoqKlR5cGU6Kiogc3VydmV5LXJlcG9ydCAgCioqRG9tYWluOioqIFJEQk1TLWN1c3RvbWVyLXNhdGlzZmFjdGlvbiAgCioqTWV0aG9kb2xvZ3k6KiogdXNlci1pbnRlcnZpZXdzLGNvbXBhcmF0aXZlLWFuYWx5c2lzLGV4cGVydC1vcGluaW9uLGluZHVzdHJ5LWFuYWx5c2lzICAKKipTb3VyY2UgRmlsZToqKiAxOTkwIEJ1bGwgUkRCTVMgMTk5MCBhbmQgMjAyNCBNZXRhZGF0YS5wZGYgIAoqKkxpY2Vuc2U6KiogW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pCgotLS0KCiMjIEFic3RyYWN0CgpUaGlzIE1hcmNoIDE5OTAgQWJlcmRlZW4gR3JvdXAgc3VydmV5IGZvciBCdWxsIENvcnBvcmF0ZSBTdHJhdGVneSAmIE1hcmtldGluZyBldmFsdWF0ZXMgdGVuIGxlYWRpbmctZWRnZSBJbmdyZXMgYW5kIFN5YmFzZSB1c2VycywgZmluZGluZyBJbmdyZXMgc3Vic3RhbnRpYWxseSBtb3JlIHNhdGlzZmFjdG9yeSBhbmQgcmVjb21tZW5kaW5nIEluZ3JlcyA2LjMgcGx1cyBhbiBBcHBsaWNhdGlvbiBJbXBsZW1lbnRhdGlvbiBCdXNpbmVzcyBDZW50ZXIgZm9yIEJ1bGwuCgotLS0KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFJhcmUgcHJpbWFyeS1zb3VyY2Ugc3VydmV5IGR1cmluZyBjcml0aWNhbCAxOTkwIFJEQk1TIGNvbXBldGl0aXZlIHBlcmlvZC4gfAp8ICoqUmVsZXZhbmNlKiogfCBtZWRpdW0gfCBIaXN0b3JpY2FsIGJhc2VsaW5lIGZvciBSREJNUyBjb21wZXRpdGl2ZSBkeW5hbWljcyBiZWZvcmUgT3JhY2xlIGRvbWluYW5jZS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IENvcnJlY3RseSBpZGVudGlmaWVkIFN5YmFzZSBwbGF0Zm9ybSBsaW1pdHMgYW5kIE9yYWNsZSBPTFRQIHdlYWtuZXNzOyBTeWJhc2UgYWNxdWlyZWQgYnkgU0FQIDIwMTAuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBTdHVkaWVzIHwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfAp8IEVudGl0aWVzIHwgZGF0YS9lbnRpdGllcy5jc3YgfCAxNSB8CnwgVGVjaG5vbG9naWVzIHwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgOCB8CnwgT2JzZXJ2YXRpb25zIHwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMjAgfAp8IENvZGVzIHwgZGF0YS9jb2Rlcy5jc3YgfCAxOSB8CgotLS0KCiMjIFF1aWNrIExvYWQgKFB5dGhvbiAvIHBhbmRhcykKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKYmFzZSA9IFBhdGgoIjE5OTAtYnVsbC1yZGJtcy0xOTkwLWFuZC0yMDI0LW1ldGFkYXRhLWZlNjFiZiIpCnN0dWRpZXMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvc3R1ZGllcy5jc3YiKQplbnRpdGllcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9lbnRpdGllcy5jc3YiKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvdGVjaG5vbG9naWVzLmNzdiIpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IikKY29kZXMgPSBwZC5yZWFkX2NzdihiYXNlIC8gImRhdGEvY29kZXMuY3N2IikKCnByaW50KGYiT2JzZXJ2YXRpb25zOiB7bGVuKG9ic2VydmF0aW9ucyl9IikKcHJpbnQob2JzZXJ2YXRpb25zLmdyb3VwYnkoIm9ic2VydmF0aW9uX3R5cGUiKS5zaXplKCkpCmBgYAoKLS0tCgojIyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKYGBgClBldGVyIFMuIEthc3RuZXIgLyBBYmVyZGVlbiBHcm91cCAoMTk5MCkuIEluZ3Jlcy9TeWJhc2UgQ3VzdG9tZXIgU2F0aXNmYWN0aW9uIFN1cnZleSBmb3IgQnVsbCBDb3Jwb3JhdGUgU3RyYXRlZ3kgJiBNYXJrZXRpbmcuCkFyY2hpdmFsIGRhdGFzZXQgcHJvY2Vzc2VkIHVuZGVyIEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMuCkxpY2Vuc2U6IENDLUJZLTQuMC4gRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KU291cmNlOiAxOTkwIEJ1bGwgUkRCTVMgMTk5MCBhbmQgMjAyNCBNZXRhZGF0YS5wZGYKYGBgCgotLS0KCiMjIE1ldGhvZG9sb2d5Cgp1c2VyLWludGVydmlld3MsIGNvbXBhcmF0aXZlLWFuYWx5c2lzLCBleHBlcnQtb3BpbmlvbiwgaW5kdXN0cnktYW5hbHlzaXMKCi0tLQoKKlByb2Nlc3NlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzIG9uIDIwMjYtMDMtMTUqCg==
+# Ingres/Sybase Customer Satisfaction Survey for Bull Corporate Strategy & Marketing
+
+**Study ID:** `1990-bull-rdbms-1990-and-2024-metadata-fe61bf`  
+**Author:** Peter S. Kastner / Aberdeen Group  
+**Date:** 1990-03-28  
+**Type:** survey-report  
+**Domain:** RDBMS-customer-satisfaction  
+**Methodology:** user-interviews,comparative-analysis,expert-opinion,industry-analysis  
+**Source File:** 1990 Bull RDBMS 1990 and 2024 Metadata.pdf  
+**License:** [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+
+---
+
+## Abstract
+
+This March 1990 Aberdeen Group survey for Bull Corporate Strategy & Marketing evaluates ten leading-edge Ingres and Sybase users, finding Ingres substantially more satisfactory and recommending Ingres 6.3 plus an Application Implementation Business Center for Bull.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Rare primary-source survey during critical 1990 RDBMS competitive period. |
+| **Relevance** | medium | Historical baseline for RDBMS competitive dynamics before Oracle dominance. |
+| **Prescience** | high | Correctly identified Sybase platform limits and Oracle OLTP weakness; Sybase acquired by SAP 2010. |
+
+---
+
+## Data Tables Summary
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 15 |
+| Technologies | data/technologies.csv | 8 |
+| Observations | data/observations.csv | 20 |
+| Codes | data/codes.csv | 19 |
+
+---
+
+## Quick Load (Python / pandas)
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path("1990-bull-rdbms-1990-and-2024-metadata-fe61bf")
+studies = pd.read_csv(base / "data/studies.csv")
+entities = pd.read_csv(base / "data/entities.csv")
+technologies = pd.read_csv(base / "data/technologies.csv")
+observations = pd.read_csv(base / "data/observations.csv")
+codes = pd.read_csv(base / "data/codes.csv")
+
+print(f"Observations: {len(observations)}")
+print(observations.groupby("observation_type").size())
+```
+
+---
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+```
+Peter S. Kastner / Aberdeen Group (1990). Ingres/Sybase Customer Satisfaction Survey for Bull Corporate Strategy & Marketing.
+Archival dataset processed under Archival Ingest Skill v13.
+License: CC-BY-4.0. DOI: [pending Zenodo deposit]
+Source: 1990 Bull RDBMS 1990 and 2024 Metadata.pdf
+```
+
+---
+
+## Methodology
+
+user-interviews, comparative-analysis, expert-opinion, industry-analysis
+
+---
+
+*Processed by Archival Ingest Skill v13 on 2026-03-15*

@@ -4,4 +4,4 @@
 "sap-ag","SAP AG","company","enterprise-software","active","","1972-present","aberdeen-1996-data-general-corporation","Renamed SAP SE; R/3 evolved into S/4HANA; dominant ERP vendor"
 "oracle-corporation","Oracle Corporation","company","enterprise-software","active","","1977-present","aberdeen-1996-data-general-corporation","Oracle RDBMS and applications; acquired PeopleSoft in 2005"
 "peoplesoft","PeopleSoft, Inc.","company","enterprise-software","acquired","Oracle Corporation","1987-2005","aberdeen-1996-data-general-corporation","Acquired by Oracle for $10.3B in January 2005; brand integrated into Oracle HCM"
-"emc-corporation","EMC Corporation","company","storage-systems","acquired","Dell Technologies","1979-2016","aberdeen-1996-data-general-corporation","Acquired Data General in 1999; merged with Dell in 2016 to form Dell Technologies"
+"emc","EMC Corporation","company","storage-systems","acquired","Dell Technologies","1979-2016","aberdeen-1996-data-general-corporation","Acquired Data General in 1999; merged with Dell in 2016 to form Dell Technologies"

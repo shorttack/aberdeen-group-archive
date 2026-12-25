@@ -1,1 +1,114 @@
-IyBDcmVhdGluZyBhIFN1Y2Nlc3NmdWwgZG90LmNvbTogVGhlIERldmlsIElzIGluIHRoZSBEZXRhaWxzCgo+IEFyY2hpdmVkIGZyb206IDIwMDAgS1BNRyBDcmVhdGluZyBhIFN1Y2Nlc3NmdWwgZG90LmNvbV8gVGhlIERldmlsIElzIGluIHRoZSBEZXRhaWxzLnBkZgo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IDIwMDAtMDItMTUKPiBBdXRob3I6IFN0ZXBoZW4gTGFuZQoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgpUaGUgV2F5YmFjayBNYWNoaW5lIC0gaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDAwMzAyMTI1MzU4L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAwLzAyLzAyMDAxODYzLmh0bQoKKipXaGl0ZSBQYXBlcjoqKgpLUE1HIENvbnN1bHRpbmcKCiMjIENyZWF0aW5nIGEgU3VjY2Vzc2Z1bCBkb3QuY29tOiBUaGUgRGV2aWwgSXMgaW4gdGhlIERldGFpbHMKCioqRmVicnVhcnkgMjAwMCoqCgpUaGlzIEFiZXJkZWVuIFdoaXRlIFBhcGVyIGZvY3VzZXMgb24gdGhlIGNoYWxsZW5nZXMgdGhhdCBuZWVkIHRvIGJlIG1ldCB0byBzdWNjZWVkIGluCmUtQnVzaW5lc3MuIEl0IGRlc2NyaWJlcyB0aGUgY3JpdGljYWwgZGV0YWlscyB0aGF0IGRlY2lzaW9uLW1ha2VycyBpbiB0cmFkaXRpb25hbAoiYnJpY2stYW5kLW1vcnRhciIgZmlybXMgbXVzdCBhZGRyZXNzIGFzIHRoZXkgc2VlayB0byBhZG9wdCB0aGUgbmV3IHN0cmF0ZWdpZXMsIHByb2Nlc3NlcywKYW5kIHRlY2hub2xvZ2llcyB0aGF0IGRlZmluZSB0aGUgZHluYW1pYyBJbnRlcm5ldCBlY29ub215LiBNb3Jlb3ZlciwgaXQgZXhhbWluZXMgdGhlCmNoYWxsZW5nZXMgZmFjaW5nIEludGVybmV0IHN0YXJ0dXBzIGFuZCBzcGluLW9mZnMg4oCUIGFzIHdlbGwgYXMgdGhvc2UgdGhhdCBzdWNjZXNzZnVsLApmaXJzdC1tb3ZlciAiZG90LmNvbSIgY29tcGFuaWVzIGFyZSBiZWdpbm5pbmcgdG8gZW5jb3VudGVyLiBGdXJ0aGVyLCB0aGlzIEFiZXJkZWVuIFdoaXRlClBhcGVyIGRlc2NyaWJlcyBob3cgdGhlIHByb2Zlc3Npb25hbCBzZXJ2aWNlcyBpbmR1c3RyeSBpcyBjaGFuZ2luZyBpbiByZXNwb25zZSB0bwplLUJ1c2luZXNzIG9wcG9ydHVuaXRpZXMgYW5kIGNoYWxsZW5nZXMsIHJlLWFsaWduaW5nIGV4aXN0aW5nIHNlcnZpY2Ugb2ZmZXJpbmdzIGFuZApjcmVhdGluZyBuZXcgb25lcyB0byBzZXJ2ZSBjbGllbnRzIGVudGVyaW5nIHRoZSBkb3QuY29tIGFyZW5hLiBUaGlzIGxhc3QgdG9waWMgaXMgZXhhbWluZWQKaW4gdGhlIGNvbnRleHQgb2YgS1BNRyBDb25zdWx0aW5nIExMQydzIChLUE1HKSBuZXcgTWljcm9zb2Z0IERvdC5jb20gUHJhY3RpY2UuIENyZWF0ZWQgaW4KcGFydG5lcnNoaXAgd2l0aCBNaWNyb3NvZnQgQ29ycG9yYXRpb24sIHRoaXMgbmV3IHByYWN0aWNlIGlzIGZvY3VzZWQgb24gaGVscGluZyBleGlzdGluZwphbmQgd291bGQtYmUgZG90LmNvbSBjb21wYW5pZXMgYW5kIGVudGVycHJpc2UgYnVzaW5lc3MgdW5pdHMgc3VjY2Vzc2Z1bGx5IGRlYWwgd2l0aCB0aGUKY2hhbGxlbmdlcyBvZiB0aGUgY2hhbmdpbmcgSW50ZXJuZXQgZWNvbm9teS4KCioqU3RlcGhlbiBMYW5lKioKCkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydAoKKktleXdvcmRzOiBlLUJ1c2luZXNzIENvbnN1bHRpbmcsIEtQTUcgQ29uc3VsdGluZywgV2luZG93cyAyMDAwLCBlLUJ1c2luZXNzIFByb2Zlc3Npb25hbApTZXJ2aWNlcywgZS1CdXNpbmVzcyBzdWNjZXNzIGZhY3RvcnMuKgoKLS0tCgpBYmVyZGVlbiBHcm91cCwgT25lIEJvc3RvbiBQbGFjZSwgQm9zdG9uLCBNQSAwMjEwOApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMTk5OSBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAyMDAwLWtwbWctY3JlYXRpbmctYS1zdWNjZXNzZnVsLWRvdC1jb20tdGhlLWRldmlsLWlzLWluLTlkZWEyNCB8CnwgdGl0bGUgfCBDcmVhdGluZyBhIFN1Y2Nlc3NmdWwgZG90LmNvbTogVGhlIERldmlsIElzIGluIHRoZSBEZXRhaWxzIHwKfCBhdXRob3IgfCBTdGVwaGVuIExhbmUgfAp8IGRhdGUgfCAyMDAwLTAyLTE1IHwKfCB0eXBlIHwgd2hpdGUtcGFwZXIgfAp8IHN1YmplY3RfZG9tYWluIHwgZS1idXNpbmVzcy1zdHJhdGVneSB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgZXhwZXJ0LW9waW5pb24sIGRvY3VtZW50LXJldmlldyB8Cnwgc291cmNlX2ZpbGUgfCAyMDAwIEtQTUcgQ3JlYXRpbmcgYSBTdWNjZXNzZnVsIGRvdC5jb21fIFRoZSBEZXZpbCBJcyBpbiB0aGUgRGV0YWlscy5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIFdoaXRlIFBhcGVyLCBzcG9uc29yZWQgYnkgS1BNRyBDb25zdWx0aW5nIExMQywgZXhhbWluZXMgdGhlIGNyaXRpY2FsIHN1Y2Nlc3MgZmFjdG9ycyBmb3IgZS1idXNpbmVzcyBhZG9wdGlvbiBpbiBGZWJydWFyeSAyMDAwIOKAlCB0aGUgcGVhayBvZiBkb3QtY29tIGV1cGhvcmlhLiBJdCBhZGRyZXNzZXMgY2hhbGxlbmdlcyBmYWNpbmcgYnJpY2stYW5kLW1vcnRhciBmaXJtcyB0cmFuc2l0aW9uaW5nIG9ubGluZSwgSW50ZXJuZXQgc3RhcnR1cHMsIGFuZCBmaXJzdC1tb3ZlciBkb3QtY29tcywgYW5kIGNvbnRleHR1YWxpemVzIGhvdyBwcm9mZXNzaW9uYWwgc2VydmljZXMgZmlybXMg4oCUIHNwZWNpZmljYWxseSBLUE1HJ3MgbmV3IE1pY3Jvc29mdCBEb3QuY29tIFByYWN0aWNlIOKAlCB3ZXJlIHJlYWxpZ25pbmcgdG8gc2VydmUgdGhlIGVtZXJnaW5nIEludGVybmV0IGVjb25vbXkuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBQdWJsaXNoZWQgYXQgdGhlIGhlaWdodCBvZiBkb3QtY29tIG1hbmlhIGluIEZlYnJ1YXJ5IDIwMDAgKHR3byBtb250aHMgYmVmb3JlIHRoZSBOQVNEQVEgcGVhayksIHRoaXMgdmVuZG9yLXNwb25zb3JlZCB3aGl0ZSBwYXBlciBpcyByZXByZXNlbnRhdGl2ZSBvZiB0aGUgZXJhJ3MgY29uc3VsdGluZy1kcml2ZW4gZS1idXNpbmVzcyBlbnRodXNpYXNtLiBJdCBpcyBwcmltYXJpbHkgYSBLUE1HIG1hcmtldGluZyBkb2N1bWVudCByYXRoZXIgdGhhbiBpbmRlcGVuZGVudCByZXNlYXJjaCwgbGltaXRpbmcgaXRzIGFuYWx5dGljYWwgd2VpZ2h0LiB8CnwgKipSZWxldmFuY2UqKiB8IGxvdyB8IFRoZSBzcGVjaWZpYyBkb3QtY29tIHRyYW5zaXRpb24gY2hhbGxlbmdlcyBkZXNjcmliZWQgYXJlIGhpc3RvcmljYWxseSByZXNvbHZlZCDigJQgdGhlIEludGVybmV0IGVjb25vbXkgbWF0dXJlZCBhbmQgdGhlICdicmljay1hbmQtbW9ydGFyIHZzLiBkb3QtY29tJyBmcmFtaW5nIGlzIG9ic29sZXRlLiBUaGUgZG9jdW1lbnQgcmV0YWlucyB2YWx1ZSBwcmltYXJpbHkgYXMgYSBwcmltYXJ5IHNvdXJjZSBhcnRpZmFjdCBkb2N1bWVudGluZyBwZWFrIGRvdC1jb20gZXJhIGNvbnN1bHRpbmcgbmFycmF0aXZlcy4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbG93IHwgVGhlIHBhcGVyJ3MgaW1wbGljaXQgYXNzdW1wdGlvbiB0aGF0IHRoZSBkb3QtY29tIGJvb20gd291bGQgY29udGludWUgYW5kIHRoYXQgYnJpY2stYW5kLW1vcnRhciBmaXJtcyBmYWNlZCBleGlzdGVudGlhbCB1cmdlbmN5IHByb3ZlZCBwYXJ0aWFsbHkgd3Jvbmcg4oCUIHRoZSBOQVNEQVEgY3Jhc2hlZCBpbiBBcHJpbCAyMDAwLCB0d28gbW9udGhzIGFmdGVyIHB1YmxpY2F0aW9uLCBhbmQgbW9zdCBkb3QtY29tIHN0YXJ0dXBzIGRlc2NyaWJlZCBhcyBmaXJzdC1tb3ZlcnMgZmFpbGVkIHdpdGhpbiAxOCBtb250aHMuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogS1BNRyBDb25zdWx0aW5nIGUtQnVzaW5lc3MgcHJhY3RpY2UgdmlhYmlsaXR5Ci0gKipDbGFpbWVkOioqIEtQTUcgQ29uc3VsdGluZyB3ZWxsLXBvc2l0aW9uZWQgdG8gY2FwdHVyZSBlLWJ1c2luZXNzIGNvbnN1bHRpbmcgbWFya2V0IGFzIHByZW1pZXIgcHJvdmlkZXIKLSAqKlllYXI6KiogMjAwMAotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGxvdwoKKipBY3R1YWwgT3V0Y29tZSAxOioqIEtQTUcgQ29uc3VsdGluZyBlLUJ1c2luZXNzIHByYWN0aWNlIHZpYWJpbGl0eSDigJQgYWN0dWFsIG91dGNvbWUKLSAqKlJlc3VsdDoqKiBLUE1HIENvbnN1bHRpbmcgcmVuYW1lZCBCZWFyaW5nUG9pbnQgMjAwMjsgVVMgb3BlcmF0aW9ucyBmaWxlZCBDaGFwdGVyIDExIGJhbmtydXB0Y3kgRmViIDIwMDkKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFByZWRpY3Rpb24gT0JTLTAwNyBmYWlsZWQ7IGRvdC1jb20gY3Jhc2ggMjAwMCB1bmRlcm1pbmVkIGUtYnVzaW5lc3MgY29uc3VsdGluZyByZXZlbnVlcwoKCgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoNCkKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgS1BNRyBDb25zdWx0aW5nIExMQyB8IGZpcm0gfCBkaXNzb2x2ZWQgfCBCZWFyaW5nUG9pbnQgKDIwMDIpIOKGkiBCZWFyaW5nUG9pbnQgSW5jLiBiYW5rcnVwdCAyMDA5OyBFdXJvcGVhbiBNQk8gc3Vydml2ZXMgYXMgQmVhcmluZ1BvaW50IHwKfCBNaWNyb3NvZnQgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBLUE1HIExMUCB8IGZpcm0gfCBhY3RpdmUgfCDigJQgfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgU3BpY2V3b3JrcyBaaWZmIERhdmlzICgyMDIwKSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDMpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFdpbmRvd3MgMjAwMCB8IHBsYXRmb3JtIHwgTWljcm9zb2Z0IHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgSW50ZXJuZXQgQ29tbWVyY2UgUGxhdGZvcm0gKGdlbmVyaWMpIHwgYXBwbGljYXRpb24gfCBWYXJpb3VzIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgRVJQLUludGVybmV0IEludGVncmF0aW9uIHwgZnJhbWV3b3JrIHwgVmFyaW91cyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxMAotIEJ5IHR5cGU6IGFjdHVhbC1vdXRjb21lOiAyOyBleHBlcnQtb3BpbmlvbjogMTsgZnJhbWV3b3JrLWZhY3RvcjogMzsgbWFya2V0LWRhdGE6IDE7IHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uOiAyOyB2aWFiaWxpdHktcHJlZGljdGlvbjogMQo=
+# Creating a Successful dot.com: The Devil Is in the Details
+
+> Archived from: 2000 KPMG Creating a Successful dot.com_ The Devil Is in the Details.pdf
+> Original publication date: 2000-02-15
+> Author: Stephen Lane
+
+---
+
+## Original Document Text
+
+The Wayback Machine - https://web.archive.org/web/20000302125358/http://www.aberdeen.com:80/ab_abstracts/2000/02/02001863.htm
+
+**White Paper:**
+KPMG Consulting
+
+## Creating a Successful dot.com: The Devil Is in the Details
+
+**February 2000**
+
+This Aberdeen White Paper focuses on the challenges that need to be met to succeed in
+e-Business. It describes the critical details that decision-makers in traditional
+"brick-and-mortar" firms must address as they seek to adopt the new strategies, processes,
+and technologies that define the dynamic Internet economy. Moreover, it examines the
+challenges facing Internet startups and spin-offs — as well as those that successful,
+first-mover "dot.com" companies are beginning to encounter. Further, this Aberdeen White
+Paper describes how the professional services industry is changing in response to
+e-Business opportunities and challenges, re-aligning existing service offerings and
+creating new ones to serve clients entering the dot.com arena. This last topic is examined
+in the context of KPMG Consulting LLC's (KPMG) new Microsoft Dot.com Practice. Created in
+partnership with Microsoft Corporation, this new practice is focused on helping existing
+and would-be dot.com companies and enterprise business units successfully deal with the
+challenges of the changing Internet economy.
+
+**Stephen Lane**
+
+Click here to read this report
+
+*Keywords: e-Business Consulting, KPMG Consulting, Windows 2000, e-Business Professional
+Services, e-Business success factors.*
+
+---
+
+Aberdeen Group, One Boston Place, Boston, MA 02108
+All material copyright © 1996-1999 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2000-kpmg-creating-a-successful-dot-com-the-devil-is-in-9dea24 |
+| title | Creating a Successful dot.com: The Devil Is in the Details |
+| author | Stephen Lane |
+| date | 2000-02-15 |
+| type | white-paper |
+| subject_domain | e-business-strategy |
+| methodology | industry-analysis, expert-opinion, document-review |
+| source_file | 2000 KPMG Creating a Successful dot.com_ The Devil Is in the Details.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen White Paper, sponsored by KPMG Consulting LLC, examines the critical success factors for e-business adoption in February 2000 — the peak of dot-com euphoria. It addresses challenges facing brick-and-mortar firms transitioning online, Internet startups, and first-mover dot-coms, and contextualizes how professional services firms — specifically KPMG's new Microsoft Dot.com Practice — were realigning to serve the emerging Internet economy.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Published at the height of dot-com mania in February 2000 (two months before the NASDAQ peak), this vendor-sponsored white paper is representative of the era's consulting-driven e-business enthusiasm. It is primarily a KPMG marketing document rather than independent research, limiting its analytical weight. |
+| **Relevance** | low | The specific dot-com transition challenges described are historically resolved — the Internet economy matured and the 'brick-and-mortar vs. dot-com' framing is obsolete. The document retains value primarily as a primary source artifact documenting peak dot-com era consulting narratives. |
+| **Prescience** | low | The paper's implicit assumption that the dot-com boom would continue and that brick-and-mortar firms faced existential urgency proved partially wrong — the NASDAQ crashed in April 2000, two months after publication, and most dot-com startups described as first-movers failed within 18 months. |
+
+### Prescience Detail
+
+**Prediction 1:** KPMG Consulting e-Business practice viability
+- **Claimed:** KPMG Consulting well-positioned to capture e-business consulting market as premier provider
+- **Year:** 2000
+- **Confidence at time:** low
+
+**Actual Outcome 1:** KPMG Consulting e-Business practice viability — actual outcome
+- **Result:** KPMG Consulting renamed BearingPoint 2002; US operations filed Chapter 11 bankruptcy Feb 2009
+- **Confidence:** verified
+- **Notes:** Prediction OBS-007 failed; dot-com crash 2000 undermined e-business consulting revenues
+
+
+
+### Entities Referenced (4)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| KPMG Consulting LLC | firm | dissolved | BearingPoint (2002) → BearingPoint Inc. bankrupt 2009; European MBO survives as BearingPoint |
+| Microsoft Corporation | company | active | — |
+| KPMG LLP | firm | active | — |
+| Aberdeen Group | firm | acquired | Spiceworks Ziff Davis (2020) |
+
+### Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Windows 2000 | platform | Microsoft | emerging | obsolete |
+| Internet Commerce Platform (generic) | application | Various | emerging | obsolete |
+| ERP-Internet Integration | framework | Various | emerging | obsolete |
+
+### Observation Summary
+
+- Total observations: 10
+- By type: actual-outcome: 2; expert-opinion: 1; framework-factor: 3; market-data: 1; strategy-classification: 2; viability-prediction: 1

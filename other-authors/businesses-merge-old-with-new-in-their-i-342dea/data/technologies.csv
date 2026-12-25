@@ -1,0 +1,6 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"service-oriented-architecture","Service-Oriented Architecture (SOA)","architecture-framework","industry-standard","2000-present","emerging","legacy-supplanted","Kastner argued by 2000 that SOA was the decade's defining architectural shift, comparable to client-server in the 1990s. Standards (SOAP, WSDL, UDDI) were immature. REST APIs eventually displaced heavyweight SOAP-based SOA. Kastner completed nine SOA studies in nine months before departing Aberdeen in mid-2007.
+---
+[merged from data-mining] Tools supporting IT budgeting process measurement, governance, and cost tracking; report finds most organizations lack effective tools; best-in-class use continuous monitoring
+---
+[merged from soa-general] Core subject of Kastner's research; drives integration, complexity management, faster deployment. Promise real but benefits not yet widely distributed.","businesses-merge-old-with-new-in-their-i-342dea"

@@ -1,1 +1,83 @@
-IyBCcmVha3Rocm91Z2g6IE9iamVjdGl2ZSBDb21tdW5pY2F0aW9ucycgVmlkTW9kZW0gVGVjaG5vbG9neQojIyBBYmVyZGVlbiBHcm91cCBUZWNobm9sb2d5IEltcGFjdCBSZXBvcnQgKE1heSAxOTk3KQoKKipTdHVkeSBJRDoqKiBgMTk5Ny1vYmplY3RpdmUtY29tbXVuaWNhdGlvbnMtLXZpZG1vZGVtLS1mMzM1MWZgICAKKipEYXRlOioqIE1heSAxLCAxOTk3ICAKKipBdXRob3I6KiogUGF0cmljaWEgQm9ybnMgLyBBYmVyZGVlbiBHcm91cCAgCioqVHlwZToqKiBUZWNobm9sb2d5IEltcGFjdCBSZXBvcnQgIAoqKkxpY2Vuc2U6KiogW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pICAKKipTb3VyY2U6KiogW1dheWJhY2sgTWFjaGluZSBBcmNoaXZlXShodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTQyNTcvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL2ltcGFjdHMvMTk5Ny9vYmplY3QvYm9keS5odG0pCgotLS0KCiMjIE92ZXJ2aWV3CgpUaGlzIEFiZXJkZWVuIEdyb3VwIFRlY2hub2xvZ3kgSW1wYWN0IHJlcG9ydCBldmFsdWF0ZXMgKipPYmplY3RpdmUgQ29tbXVuaWNhdGlvbnMnIFZpZE1vZGVtKiosIGEgc2lnbmFsIHByb2Nlc3NpbmcgdGVjaG5vbG9neSB0aGF0IHVzZXMgc2luZ2xlLXNpZGViYW5kIEZNIG1vZHVsYXRpb24gdG8gdHJhbnNtaXQgcmVhbC10aW1lLCBicm9hZGNhc3QtcXVhbGl0eSB0d28td2F5IHZpZGVvIChOVFNDL1BBTC9TLVZIUykgYW5kIHN0ZXJlbyBhdWRpbyBvdmVyIHN0YW5kYXJkIHR3aXN0ZWQtcGFpciBwaG9uZSBsaW5lcyDigJQgYWxvbmdzaWRlIHZvaWNlLCB3aXRoIG5vIHJld2lyaW5nIHJlcXVpcmVkLiBBdCBiZWxvdyAkMywwMDAvdXNlciB3aXRoIFBCWCBpbnRlZ3JhdGlvbiwgQWJlcmRlZW4gZXZhbHVhdGVkIGl0IGFzIGEgcG90ZW50aWFsICJkcmVhbSBjb21lIHRydWUiIGZvciBlbnRlcnByaXNlIG11bHRpbWVkaWEtdG8tdGhlLWRlc2t0b3AuIEFiZXJkZWVuIGFuYWx5c3QgUGF0cmljaWEgQm9ybnMgaXNzdWVzIGEgcHJlc2NpZW50IHdhcm5pbmcgYWJvdXQgZGVwZW5kZW5jeSBvbiB0ZWxjbyBBVE0gYnVpbGRvdXQgKGNvbXBhcmluZyBpdCB0byBJU0ROIGRlbGF5cykuCgojIyMgUmF0aW5ncwp8IERpbWVuc2lvbiB8IFNjb3JlIHwgTm90ZXMgfAp8LS0tLS0tLS0tLS18LS0tLS0tLXwtLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgNC81IHwgRG9jdW1lbnRzIHRoZSB2aWRlby10by1kZXNrdG9wIHByb2JsZW0gYW5kIHRoZSBhbmFsb2cgdnMuIGRpZ2l0YWwgYXBwcm9hY2ggY29udGVzdCB8CnwgKipSZWxldmFuY2UqKiB8IDMvNSB8IFVzZSBjYXNlIGFuYWx5c2lzIHJlbGV2YW50IHRvIG1vZGVybiBVQzsgc3BlY2lmaWMgdGVjaG5vbG9neSBvYnNvbGV0ZSB8CnwgKipQcmVzY2llbmNlKiogfCAzLzUgfCBJU0ROIHdhcm5pbmcgaGlnaGx5IHByZXNjaWVudDsgZW50ZXJwcmlzZSB2aWRlbyB2aXNpb24gY29ycmVjdDsgdmVuZG9yL3RlY2hub2xvZ3kgcHJlZGljdGlvbiB3cm9uZyB8CgotLS0KCiMjIEtleSBGaW5kaW5ncwoKfCBNZXRyaWMgfCBWYWx1ZSB8CnwtLS0tLS0tLXwtLS0tLS0tfAp8IFZpZGVvIHF1YWxpdHkgfCBCcm9hZGNhc3QtcXVhbGl0eSBOVFNDL1BBTC9TLVZIUywgcmVhbC10aW1lIGJpZGlyZWN0aW9uYWwgfAp8IFJhbmdlIHwgVFYgcXVhbGl0eSBtYWludGFpbmVkIGFjcm9zcyA0LDAwMCBmZWV0IG9mIHR3aXN0ZWQgcGFpciB8CnwgQ29zdCB8IEJlbG93ICQzLDAwMC91c2VyIGluIHVzZWZ1bCBjb25maWd1cmF0aW9uIHwKfCBTd2l0Y2ggY2FwYWNpdHkgfCA1LTEwMCB1c2Vycywgbm8gcmV3aXJpbmcgcmVxdWlyZWQgfAp8IFdBTiBpbnRlcmZhY2VzIHwgQVRNLCBJU0ROLCBjb2F4LCBEU1MgfAoKLS0tCgojIyBQcmVkaWN0ZWQgTWFya2V0cyAoMTk5NykKLSBDYWxsIGNlbnRlcnMgYW5kIGNhbGwtaW50ZW5zaXZlIGFwcGxpY2F0aW9ucyAoYmFua2luZywgZmluYW5jZSkKLSBBVE0va2lvc2sgYXBwbGljYXRpb25zIChlbnRlcnRhaW5tZW50LCBob3NwaXRhbGl0eSwgcmV0YWlsKQotIE1lZGljYWwgaW1hZ2luZwotIE1hbnVmYWN0dXJpbmcgc2hvcCBmbG9vciwgbWlsaXRhcnkgZmllbGQgZW52aXJvbm1lbnRzLCB0cmFpbmluZy9RQQoKLS0tCgojIyBUZWNobm9sb2d5IExpZmVjeWNsZSBDaGFuZ2VzCnwgVGVjaG5vbG9neSB8IEF0IFN0dWR5IHwgTm93IHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tfAp8IFZpZE1vZGVtIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgQVRNIFdBTiB8IGdyb3d0aCB8IGxlZ2FjeSB8CnwgSVNETiB8IG1hdHVyZSB8IG9ic29sZXRlIHwKfCBILjMyMyAvIElQIFZpZGVvIHwgZW1lcmdpbmcgfCBsZWdhY3kgfAp8IFdlYlJUQyAvIFNJUCBWaWRlbyB8IG5vdCB5ZXQgaW52ZW50ZWQgfCBkb21pbmFudCB8CgotLS0KCiMjIFBhY2thZ2UgQ29udGVudHMKCmBgYAoxOTk3LW9iamVjdGl2ZS1jb21tdW5pY2F0aW9ucy0tdmlkbW9kZW0tLWYzMzUxZi8K4pSc4pSA4pSAIFJFQURNRS5tZArilJzilIDilIAgZGF0YXBhY2thZ2UuanNvbgrilJzilIDilIAgZGF0YS8K4pSCICAg4pSc4pSA4pSAIHN0dWRpZXMuY3N2ICAgICAgICAgICgxIHJvdykK4pSCICAg4pSc4pSA4pSAIGVudGl0aWVzLmNzdiAgICAgICAgICg0IGVudGl0aWVzKQrilIIgICDilJzilIDilIAgdGVjaG5vbG9naWVzLmNzdiAgICAgKDkgdGVjaG5vbG9naWVzKQrilIIgICDilJzilIDilIAgb2JzZXJ2YXRpb25zLmNzdiAgICAgKDE3IG9ic2VydmF0aW9ucykK4pSCICAg4pSU4pSA4pSAIGNvZGVzLmNzdgrilJzilIDilIAgc2NoZW1hLwrilIIgICDilJTilIDilIAgc2NoZW1hX29yZy5qc29uCuKUnOKUgOKUgCBzb3VyY2UvCuKUgiAgIOKUlOKUgOKUgCBvcmlnaW5hbF90ZXh0Lm1kCuKUlOKUgOKUgCBzY3JpcHRzLwogICAg4pSU4pSA4pSAIGRlbW9fYW5hbHlzaXMucHkKYGBgCgotLS0KCiMjIENpdGF0aW9uCgpCb3JucywgUC4gLyBBYmVyZGVlbiBHcm91cC4gKDE5OTcsIE1heSAxKS4gKkJyZWFrdGhyb3VnaDogT2JqZWN0aXZlIENvbW11bmljYXRpb25zJyBWaWRNb2RlbSBUZWNobm9sb2d5IFRyYW5zZm9ybXMgVGhlIFBob25lIExpbmUgSW50byBBIFR3by1XYXksIEJyb2FkY2FzdC1RdWFsaXR5IE11bHRpLU1lZGl1bSouIEFiZXJkZWVuIEdyb3VwIFRlY2hub2xvZ3kgSW1wYWN0LiBCb3N0b24sIE1BLiAgCkFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTQyNTcvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL2ltcGFjdHMvMTk5Ny9vYmplY3QvYm9keS5odG0gIApUaGlzIHBhY2thZ2U6IENDLUJZLTQuMAo=
+# Breakthrough: Objective Communications' VidModem Technology
+## Aberdeen Group Technology Impact Report (May 1997)
+
+**Study ID:** `1997-objective-communications--vidmodem--f3351f`  
+**Date:** May 1, 1997  
+**Author:** Patricia Borns / Aberdeen Group  
+**Type:** Technology Impact Report  
+**License:** [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)  
+**Source:** [Wayback Machine Archive](https://web.archive.org/web/19970604114257/http://www.aberdeen.com:80/secure/impacts/1997/object/body.htm)
+
+---
+
+## Overview
+
+This Aberdeen Group Technology Impact report evaluates **Objective Communications' VidModem**, a signal processing technology that uses single-sideband FM modulation to transmit real-time, broadcast-quality two-way video (NTSC/PAL/S-VHS) and stereo audio over standard twisted-pair phone lines — alongside voice, with no rewiring required. At below $3,000/user with PBX integration, Aberdeen evaluated it as a potential "dream come true" for enterprise multimedia-to-the-desktop. Aberdeen analyst Patricia Borns issues a prescient warning about dependency on telco ATM buildout (comparing it to ISDN delays).
+
+### Ratings
+| Dimension | Score | Notes |
+|-----------|-------|-------|
+| **Importance** | 4/5 | Documents the video-to-desktop problem and the analog vs. digital approach contest |
+| **Relevance** | 3/5 | Use case analysis relevant to modern UC; specific technology obsolete |
+| **Prescience** | 3/5 | ISDN warning highly prescient; enterprise video vision correct; vendor/technology prediction wrong |
+
+---
+
+## Key Findings
+
+| Metric | Value |
+|--------|-------|
+| Video quality | Broadcast-quality NTSC/PAL/S-VHS, real-time bidirectional |
+| Range | TV quality maintained across 4,000 feet of twisted pair |
+| Cost | Below $3,000/user in useful configuration |
+| Switch capacity | 5-100 users, no rewiring required |
+| WAN interfaces | ATM, ISDN, coax, DSS |
+
+---
+
+## Predicted Markets (1997)
+- Call centers and call-intensive applications (banking, finance)
+- ATM/kiosk applications (entertainment, hospitality, retail)
+- Medical imaging
+- Manufacturing shop floor, military field environments, training/QA
+
+---
+
+## Technology Lifecycle Changes
+| Technology | At Study | Now |
+|------------|----------|-----|
+| VidModem | emerging | obsolete |
+| ATM WAN | growth | legacy |
+| ISDN | mature | obsolete |
+| H.323 / IP Video | emerging | legacy |
+| WebRTC / SIP Video | not yet invented | dominant |
+
+---
+
+## Package Contents
+
+```
+1997-objective-communications--vidmodem--f3351f/
+├── README.md
+├── datapackage.json
+├── data/
+│   ├── studies.csv          (1 row)
+│   ├── entities.csv         (4 entities)
+│   ├── technologies.csv     (9 technologies)
+│   ├── observations.csv     (17 observations)
+│   └── codes.csv
+├── schema/
+│   └── schema_org.json
+├── source/
+│   └── original_text.md
+└── scripts/
+    └── demo_analysis.py
+```
+
+---
+
+## Citation
+
+Borns, P. / Aberdeen Group. (1997, May 1). *Breakthrough: Objective Communications' VidModem Technology Transforms The Phone Line Into A Two-Way, Broadcast-Quality Multi-Medium*. Aberdeen Group Technology Impact. Boston, MA.  
+Archived: https://web.archive.org/web/19970604114257/http://www.aberdeen.com:80/secure/impacts/1997/object/body.htm  
+This package: CC-BY-4.0

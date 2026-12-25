@@ -1,1 +1,68 @@
-IyBJVCBTcGVuZGluZyBTaG93cyBFbmNvdXJhZ2luZyBTaWducwoKKipBYmVyZGVlbiBHcm91cCBJblNpZ2h0IHwgTm92ZW1iZXIgMTQsIDIwMDIqKgoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCAyMDAyLWl0LXNwZW5kaW5nLXNob3dzLWVuY291cmFnaW5nLXNpZ25zLTBkNjFjZCB8CnwgQXV0aG9yKHMpIHwgSHVnaCBCaXNob3AsIEphbWVzIFRzYWkgfAp8IERhdGUgfCAyMDAyLTExLTE0IHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBJVC1zcGVuZGluZyB8CnwgTWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcyB8CnwgTGljZW5zZSB8IENDLUJZLTQuMCB8CnwgSW1wb3J0YW5jZSB8IG1lZGl1bSB8CnwgUmVsZXZhbmNlIHwgbWVkaXVtIHwKfCBQcmVzY2llbmNlIHwgaGlnaCB8CgojIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgYW5hbHl6ZWQgUTMgMjAwMiBmaW5hbmNpYWwgcmVzdWx0cyBmb3IgdGhlIHRvcCAyMCBJVCBzdXBwbGllcnMgYW5kIGZvdW5kIHJldmVudWVzIDMuNCUgaGlnaGVyIHRoYW4gUTMgMjAwMSwgc3VnZ2VzdGluZyB0aGUgSVQgc3BlbmRpbmcgY29udHJhY3Rpb24gd2FzIGVuZGluZy4gVGhlIHN0dWR5IGlkZW50aWZpZXMgTWljcm9zb2Z0LCBIUC9Db21wYXEsIGFuZCBzZWN1cml0eS9FQUkvQ1JNIHNlZ21lbnRzIGFzIGVhcmx5IGdyb3d0aCBpbmRpY2F0b3JzLiBBYmVyZGVlbiBleHByZXNzZWQgY2F1dGlvdXMgb3B0aW1pc20gdGhhdCBtb2Rlc3QgSVQgcHVyY2hhc2luZyBncm93dGggd2FzIGZvcnRoY29taW5nLgoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBkYXRhL3N0dWRpZXMuY3N2IHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggYXNzZXNzbWVudHMgfAp8IGRhdGEvZW50aXRpZXMuY3N2IHwgMyB8IE9yZ2FuaXphdGlvbnMgcmVmZXJlbmNlZDogQWJlcmRlZW4gR3JvdXAsIE1pY3Jvc29mdCwgSFAvQ29tcGFxIHwKfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCAzIHwgVGVjaG5vbG9neSBjYXRlZ29yaWVzOiBFQUksIENSTSwgU2VjdXJpdHkgc29mdHdhcmUgfAp8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDEyIHwgRXh0cmFjdGVkIGNsYWltcywgcHJlZGljdGlvbnMsIGFuZCB2ZXJpZmllZCBvdXRjb21lcyB8CnwgZGF0YS9jb2Rlcy5jc3YgfCAxOCB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSBmb3Igb2JzZXJ2YXRpb24gdHlwZXMgYW5kIG1ldGhvZG9sb2d5IHwKCiMjIFB5dGhvbiBMb2FkIEV4YW1wbGUKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmltcG9ydCBvcwoKYmFzZSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9zdHVkaWVzLmNzdicpKQplbnRpdGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9lbnRpdGllcy5jc3YnKSkKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL3RlY2hub2xvZ2llcy5jc3YnKSkKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL29ic2VydmF0aW9ucy5jc3YnKSkKY29kZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvY29kZXMuY3N2JykpCgpwcmludChmIlN0dWR5OiB7c3R1ZGllc1sndGl0bGUnXS5pbG9jWzBdfSIpCnByaW50KGYiT2JzZXJ2YXRpb25zOiB7bGVuKG9ic2VydmF0aW9ucyl9IikKcHJpbnQob2JzZXJ2YXRpb25zLmdyb3VwYnkoJ29ic2VydmF0aW9uX3R5cGUnKS5zaXplKCkpCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBNZXRob2RvbG9neQoKVGhpcyBJblNpZ2h0IGlzIGFuIGFic3RyYWN0L3N1bW1hcnkgb2YgYSBmdWxsIEFiZXJkZWVuIEdyb3VwIHJlcG9ydC4gVGhlIG1ldGhvZG9sb2d5IGlzIGluZHVzdHJ5IGFuYWx5c2lzIGJhc2VkIG9uIFEzIDIwMDIgcXVhcnRlcmx5IGZpbmFuY2lhbCByZXN1bHRzIGZyb20gYSBiZW5jaG1hcmsgZ3JvdXAgb2YgdGhlIHRvcCAyMCBJVCBzdXBwbGllcnMuIFRoZSBzcGVjaWZpYyByZXZlbnVlIGZpZ3VyZSAoMy40JSB5ZWFyLW92ZXIteWVhciBncm93dGgpIGlzIHByZXNlbnRlZCBhcyBhIHByZWxpbWluYXJ5IGZpbmRpbmcgcGVuZGluZyBhbGwgc3VwcGxpZXIgcmVwb3J0cy4KCiMjIENpdGF0aW9uCgo+IEJpc2hvcCwgSC4sICYgVHNhaSwgSi4gKDIwMDIsIE5vdmVtYmVyIDE0KS4gKklUIFNwZW5kaW5nIFNob3dzIEVuY291cmFnaW5nIFNpZ25zKi4gQWJlcmRlZW4gR3JvdXAgSW5TaWdodC4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTIwNTE1MTkzNi9odHRwOi8vYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzExLzExMDIwMDA3Lmh0bQo+IAo+IERhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KPiBMaWNlbnNlOiBDQy1CWS00LjAg4oCUIGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvCg==
+# IT Spending Shows Encouraging Signs
+
+**Aberdeen Group InSight | November 14, 2002**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2002-it-spending-shows-encouraging-signs-0d61cd |
+| Author(s) | Hugh Bishop, James Tsai |
+| Date | 2002-11-14 |
+| Type | market-study |
+| Domain | IT-spending |
+| Methodology | industry-analysis |
+| License | CC-BY-4.0 |
+| Importance | medium |
+| Relevance | medium |
+| Prescience | high |
+
+## Abstract
+
+Aberdeen Group analyzed Q3 2002 financial results for the top 20 IT suppliers and found revenues 3.4% higher than Q3 2001, suggesting the IT spending contraction was ending. The study identifies Microsoft, HP/Compaq, and security/EAI/CRM segments as early growth indicators. Aberdeen expressed cautious optimism that modest IT purchasing growth was forthcoming.
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| data/studies.csv | 1 | Study-level metadata with assessments |
+| data/entities.csv | 3 | Organizations referenced: Aberdeen Group, Microsoft, HP/Compaq |
+| data/technologies.csv | 3 | Technology categories: EAI, CRM, Security software |
+| data/observations.csv | 12 | Extracted claims, predictions, and verified outcomes |
+| data/codes.csv | 18 | Controlled vocabulary for observation types and methodology |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Observations: {len(observations)}")
+print(observations.groupby('observation_type').size())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Methodology
+
+This InSight is an abstract/summary of a full Aberdeen Group report. The methodology is industry analysis based on Q3 2002 quarterly financial results from a benchmark group of the top 20 IT suppliers. The specific revenue figure (3.4% year-over-year growth) is presented as a preliminary finding pending all supplier reports.
+
+## Citation
+
+> Bishop, H., & Tsai, J. (2002, November 14). *IT Spending Shows Encouraging Signs*. Aberdeen Group InSight. Archived: https://web.archive.org/web/20021205151936/http://aberdeen.com:80/ab_abstracts/2002/11/11020007.htm
+> 
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/

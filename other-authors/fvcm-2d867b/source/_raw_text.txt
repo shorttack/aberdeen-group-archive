@@ -1,0 +1,327 @@
+‘Show Me the Money’:
+How e-Business Will Transform
+ B-to-B Financial Processes
+
+
+
+
+        September 2001
+  THIS DOCUMENT IS FOR ELECTRONIC DELIVERY ONLY
+                      The following acts are strictly prohibited:
+                             • Reproduction for Sale
+                             • Posting on a Web Site
+                             • Transmittal via the Internet
+                     Copyright © 2001 Aberdeen Group, Inc. Boston, Massachusetts
+
+
+
+Terms and Conditions
+Upon receipt of this electronic report, it is understood that the user will and must fully comply with the
+terms of purchase as stipulated in the Purchase Agreement signed by the user or by an authorized
+representative of the user’s organization.
+
+This publication is protected by United States copyright laws and international treaties. Unless otherwise
+noted in the Purchase Agreement, the entire contents of this publication are copyrighted by Aberdeen
+Group, Inc., and may not be reproduced, stored in another retrieval system, posted on a Web site, or
+transmitted in any form or by any means without prior written consent of the publisher. Unauthorized
+reproduction or distribution of this publication, or any portion of it, may result in severe civil and criminal
+penalties, and will be prosecuted to the maximum extent necessary to protect the rights of the publisher.
+
+The trademarks and registered trademarks of the corporations mentioned in this publication are the
+property of their respective holders.
+
+All information contained in this report is current as of publication date. Information contained in this
+publication has been obtained from sources Aberdeen believes to be reliable, but is not warranted by the
+publisher. Opinions reflect judgment at the time of publication and are subject to change without notice.
+
+
+Usage Tips
+Report viewing in this PDF format offers several benefits:
+        • Table of Contents: A dynamic Table of Contents (TOC) helps you navigate through the
+            report. Simply select "Show Bookmarks" from the "Windows" menu, or click on the bookmark
+            icon (fourth icon from the left on the standard toolbar) to access this feature. The TOC is both
+            expandable and collapsible; simply click on the plus sign to the left of the chapter titles listed
+            in the TOC. This feature enables you to change your view of the TOC, depending on whether
+            you would rather see an overview of the report or focus on any given chapter in greater
+            depth.
+        • Scroll Bar: Another online navigation feature can be accessed from the scroll bar to the right
+            of your document window. By dragging the scroll bar, you can easily navigate through the
+            entire document page by page. If you continue to press the mouse button while dragging the
+            scroll bar, Acrobat Reader will list each page number as you scroll. This feature is helpful if
+            you are searching for a specific page reference.
+        • Text-Based Searching: The PDF format also offers online text-based searching capabilities.
+            This can be a great asset if you are searching for references to a specific type of technology
+            or any other elements within the report.
+        • Reader Guide: To further explore the benefits of the PDF file format, please consult the
+            Reader Guide available from the Help menu.
+Aberdeen Group, Inc.
+Aberdeen Group is a Boston-based computer and communications consulting and market-
+research organization.
+Aberdeen Group performs specific projects for a select group of domestic and international
+clients. Each project requires a combination of strategic advice and pragmatic, experience-
+based action plans. Assignments range from corporate and product positioning and
+organizational planning to in-depth market segment research. Aberdeen consults on
+mergers and acquisitions, corporate positioning and investor relations, and transaction-
+processing benchmarks; in addition, it offers special expertise in software and midrange
+computer markets.
+In carrying out assignments, Aberdeen uses a proprietary, comprehensive, analytical
+framework providing fresh insight into the complex future of computing and
+communications, both from technological and market-dynamics perspectives. Aberdeen also
+offers retainer-fee programs to a group of continuing clients.
+Aberdeen principals and staff are recognized industry figures with hundreds of years of
+combined high-tech industry, research, and financial community experience among them.
+They are quoted extensively in industry trade and business publications. Each staff member
+is a frequent conference and seminar speaker.
+In addition to client-related research and consulting, Aberdeen publishes several periodicals,
+Aberdeen Viewpoints, and Profiles, which summarize its analysis and research findings.
+Table of Contents
+       Preface .......................................................................................................... 1
+
+  Chapter One: Executive Summary...................................................................... 3
+     Brief Definition of FVCM ................................................................................ 3
+       Financial Processes Are Still Traditional ....................................................... 3
+       Financial Institutions Beware......................................................................... 4
+       Forming a Solid FVCM Strategy.................................................................... 4
+
+  Chapter Two: Summary of Findings................................................................... 5
+     State of the FVCM Market ............................................................................. 5
+       Trends in the FVCM Market........................................................................... 6
+       Issues Surrounding FVCM ............................................................................ 7
+
+  Chapter Three: Market Definition and Dynamics ............................................... 8
+     Definition of FVCM ........................................................................................ 8
+       Components of FVCM................................................................................. 10
+             Qualify................................................................................................... 10
+             Finance ................................................................................................. 11
+             Price...................................................................................................... 14
+             Assure................................................................................................... 16
+             Invoice .................................................................................................. 17
+             Review .................................................................................................. 20
+             Dispute.................................................................................................. 21
+             Pay........................................................................................................ 23
+             Analyze ................................................................................................. 26
+       Moving Forward: Collaboration, Visibility.................................................... 27
+       Overall Requirements of FVCM................................................................... 29
+             Globalization ......................................................................................... 29
+             Integration............................................................................................. 31
+             Security................................................................................................. 31
+             Archiving ............................................................................................... 31
+             Standards and Frameworks.................................................................. 31
+
+
+                             All print and electronic rights are the property of Aberdeen Group © 2001.
+                                                                                                          AberdeenGroup • i
+          Table of Contents
+                     FVCM Scenarios: Not Every B-to-B Transaction Can Be Treated Equally. 33
+                     Different Company Sizes............................................................................. 33
+                     Different Types of Goods............................................................................. 34
+                     Supplier Business Models ........................................................................... 35
+                     Adoption and Evolution of FVCM ................................................................ 35
+                           Adoption................................................................................................ 36
+                           Process Re-engineering ....................................................................... 36
+                           Complete FVCM ................................................................................... 36
+
+              Chapter Four: Market Segmentation and Forecast.......................................... 37
+                 Market Segmentation .................................................................................. 37
+                     Market Size and Forecast ........................................................................... 39
+                           Financing Enabling Technologies ......................................................... 40
+                           Financial Assurance Technologies........................................................ 42
+                           Invoicing Technologies.......................................................................... 44
+                           Payment Enabling Technologies........................................................... 45
+
+              Chapter Five: Supplier Profiles ........................................................................ 47
+                 Aceva Technologies .................................................................................... 48
+                     Actrade Financial Technologies, Ltd............................................................ 51
+                     Aucxis Corp. ................................................................................................ 55
+                     BankServ..................................................................................................... 58
+                     BCE Emergis............................................................................................... 60
+                     BillingZone, LLC.......................................................................................... 64
+                     Bottomline Technologies ............................................................................. 67
+                     CapitalStream, Inc....................................................................................... 70
+                     Clareon Corporation .................................................................................... 72
+                     Clarus Corp. ................................................................................................ 75
+                     eCredible..................................................................................................... 79
+                     eCredit.com, Inc. ......................................................................................... 82
+                     FinancialSettlementMatrix ........................................................................... 85
+
+
+All print and electronic rights are the property of Aberdeen Group © 2001.
+ii • AberdeenGroup
+Table of Contents
+       Global Commerce Systems, Inc. ................................................................. 87
+       iPlanet™ e-commerce solutions, a Sun-Netscape Alliance........................ 90
+       Fair, Isaac and Company, Inc. (LiquidCredit).............................................. 92
+       LiveCapital................................................................................................... 95
+       onExchange, Inc.......................................................................................... 97
+       PeopleSoft................................................................................................. 100
+       Pitney Bowes Inc....................................................................................... 103
+       SurePay, LP .............................................................................................. 106
+       Tradenable ................................................................................................ 108
+       Xign Corporation ....................................................................................... 110
+
+  Author Profiles ................................................................................................. 113
+
+  Appendix A: Lexicon of Acronyms and Abbreviations...................................... 114
+
+  Appendix B: Related Aberdeen Research ....................................................... 116
+
+
+
+
+                             All print and electronic rights are the property of Aberdeen Group © 2001.
+                                                                                                      AberdeenGroup • iii
+          Figures
+
+              Figure 1: The Financial Value Chain and Its Participants .................................. 9
+
+              Figure 2: Financial Value Chain Management Framework ................................. 9
+
+              Figure 3: Biller Direct Model.............................................................................. 18
+
+              Figure 4: Online Invoice Consolidation Model .................................................. 19
+
+              Figure 5: Payer Invoice Consolidation Model ................................................... 19
+
+              Figure 6: FVCM Vendor Support for Payment Methods................................... 25
+
+              Figure 7: FVCM Market Revenues (2000-2005)............................................... 39
+
+              Figure 8: Financing Enabling Technologies Market (2000-2005)...................... 41
+
+              Figure 9: FVCM Segment Market Share (2000-2005) ...................................... 42
+
+              Figure 10: Financial Assurance Technologies Market (2000-2005) .................. 43
+
+              Figure 11: Invoicing Technologies Market (2000-2005) ................................... 44
+
+              Figure 12: Payment Enabling Technologies Market (2000-2005) ..................... 46
+
+
+
+
+All print and electronic rights are the property of Aberdeen Group © 2001.
+iv • AberdeenGroup
+Tables
+
+  Table 1: Providers of B-to-B e-Commerce Solutions......................................... 15
+
+  Table 2: FVCM Provider Support for International Currencies .......................... 30
+
+  Table 3: Standards and Frameworks Supported by FVCM Vendors................. 32
+
+  Table 4: Providers of B-to-B Integration and EAI Solutions.............................. 33
+
+  Table 5: FVCM Vendor Segmentation Guide .................................................... 38
+
+  Table 6: FVCM Provider Support for Invoice Delivery Models ......................... 39
+
+  Table 7: FVCM Market Revenue* (2000-2005) ................................................. 40
+
+  Table 8: Financing Enabling Technologies Market* (2000-2005) ...................... 41
+
+  Table 9: Financial Assurance Technologies Market* (2000-2005) .................... 43
+
+  Table 10: Invoicing Technologies Market* (2000-2005) ................................... 45
+
+  Table 11: Payment Enabling Technologies Market* (2000-2005)...................... 46
+
+
+
+
+                        All print and electronic rights are the property of Aberdeen Group © 2001.
+                                                                                   AberdeenGroup • v
+                               ‘Show Me the Money’: How e-Business Will Transform the B-to-B Financial Process
+
+
+
+
+Preface
+In its ongoing research on business-to-business (B-to-B) commerce
+automation technologies such as e-Procurement, e-Sourcing, and
+e-Marketplaces, Aberdeen Group has identified an acute need for
+solutions that help streamline the financial process flows throughout
+the entire commerce value chain. Automation of financial proc-
+esses, which mostly still occur offline, can drive efficiencies not
+only into the financial aspects, but also into all aspects of B-to-B
+                                                                                 Aberdeen Group has
+trade. Without including financial processes as an integral part of
+sourcing and procurement, the benefits of B-to-B e-Commerce, such                identified an acute
+as reduced process time and costs, cannot be fully achieved. e-                  need for solutions
+Business systems such as Supply Chain Management (SCM) and                       that help streamline
+Customer Relationship Management (CRM) will have to wait for the                 the financial process
+results of long, manual financial processes in order to complete a               flows throughout the
+trade or resolve a dispute.                                                      entire commerce
+Aberdeen Group has established Financial Value Chain Manage-                     value chain.
+ment (FVCM) as both a concept of financial process improvements
+across the entire B-to-B commerce chain and an industry of enabling
+technologies.
+This research report sets the framework for Financial Value Chain
+Management, describes the benefits of connecting traditionally dis-
+crete financial and non-financial processes, provides market fore-
+casts, and discusses the trends and challenges in the market.
+
+Audience
+This report is intended to educate senior level executives and other
+marketing and strategy planners in the following types of compa-
+nies:
+•   End-user business enterprises — examines how FVCM tech-
+    nologies can bring cost savings and other business benefits and
+    provide appropriate guidance to their due diligence as they
+    search for the most appropriate technology providers;
+
+•   Financial institutions: illustrates how FVCM tools contribute
+    to achieving increased service levels, new product introduc-
+    tions, and transactional efficiency, as financial institutions seek
+    to expand their Web presence;
+
+•   Investment community — profiles the FVCM players, old and
+    new, in this evolving technology space and the current and fu-
+    ture state of the market, with associated market forecasts;
+
+
+
+
+                                All print and electronic rights are the property of Aberdeen Group © 2001.
+                                                                                         AberdeenGroup • 1
+‘Show Me the Money’: How e-Business Will Transform the B-to-B Financial Process
+
+
+
+                                   •    Complementary e-Business technology providers: — outlines
+                                        the additional value FVCM can bring to technology providers’
+                                        solutions and the background needed to assist in the selection of
+                                        the most appropriate partnering opportunities;
+
+                                   •    Management consultants and system integrators — identifies
+                                        new technologies that could solve clients’ business problems or
+                                        harness additional business value existing B-to-B implementa-
+                                        tions;
+
+                                   •    Online marketplaces — highlights the role of FVCM applica-
+                                        tions in reducing the slippage introduced by offline processes
+                                        while initiating, executing, documenting, and settling virtual
+                                        market transactions, thus providing incremental value to mar-
+                                        ketplace participants; and
+
+                                   •    FVCM vendors — delineates the vendors’ competitive posi-
+                                        tioning in the FVCM market, product enhancement, and product
+                                        line expansion possibilities, as well as complementary solution
+                                        partners. Additionally, FVCM technology vendors can utilize
+                                        the report to quickly educate new sales and marketing employ-
+                                        ees about their market segment, their competitors, and the
+                                        FVCM business needs of clients and potential sales targets.
+
+                                   Additional Resources
+                                   This report includes two appendices: Appendix A contains a glos-
+                                   sary of FVCM and related technology terms, helping readers with
+                                   the array of acronyms and industry jargon. Appendix B highlights
+                                   relevant Aberdeen research to help users make wise buying deci-
+                                   sions, and to help suppliers betters understand market trends and
+                                   competitive positioning.
+
+
+
+
+All print and electronic rights are the property of Aberdeen Group © 2001.
+2 • AberdeenGroup
+

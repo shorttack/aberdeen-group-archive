@@ -1,1 +1,43 @@
-IyBOZXR3b3JrIFN0b3JhZ2U6IE9idGFpbmluZyB0aGUgUGF5b2ZmIGZvciBZb3VyIEVudGVycHJpc2UKCioqU3R1ZHkgSUQ6KiogMTk5Ny1uZXR3b3JrLXN0b3JhZ2UtLW9idGFpbmluZy10aGUtcGF5by0zYmRjM2QgIAoqKlB1Ymxpc2hlcjoqKiBBYmVyZGVlbiBHcm91cCwgSW5jLiAgCioqQXV0aG9yOioqIERhdmlkIEhpbGwgIAoqKkRhdGU6KiogMTk5NyAoVm9sdW1lIDExL051bWJlciAyOyBhYnN0cmFjdCBhcmNoaXZlZCBKYW51YXJ5IDE5OTgpICAKKipUeXBlOioqIFRlY2hub2xvZ3kgVmlld3BvaW50IChBYnN0cmFjdCkgIAoqKlN1YmplY3QgRG9tYWluOioqIE5ldHdvcmsgU3RvcmFnZSAvIEVudGVycHJpc2UgU3RvcmFnZSBBcmNoaXRlY3R1cmUgIAoqKkxpY2Vuc2U6KiogQ0MtQlktNC4wICAKCiMjIEFic3RyYWN0CgpBbiBBYmVyZGVlbiBHcm91cCBUZWNobm9sb2d5IFZpZXdwb2ludCAoYWJzdHJhY3Qgb25seSkgYnkgRGF2aWQgSGlsbCBhcmd1aW5nIHRoYXQgdHJhZGl0aW9uYWwgc2VydmVyLWNlbnRyaWMgc3RvcmFnZSBhcmNoaXRlY3R1cmVzIG9mIEdsb2JhbCAyMDAwIGVudGVycHJpc2VzIHdpbGwgYmVjb21lIGluYWRlcXVhdGUgYXMgaGlnaC1kYXRhLXZvbHVtZSBhcHBsaWNhdGlvbnMgZW1lcmdlLiBUaGUgc3R1ZHkgYWR2b2NhdGVzIGZvciB0cmVhdGluZyBzdG9yYWdlIGFzIGEgZ2lhbnQgZW50ZXJwcmlzZS13aWRlIG5ldHdvcmsg4oCUIGluZGVwZW5kZW50IGZyb20gaW5kaXZpZHVhbCBzZXJ2ZXJzIOKAlCB0byBhY2hpZXZlIGFkZXF1YXRlIHRocm91Z2hwdXQsIGZsZXhpYmlsaXR5LCBhbmQgbWFuYWdlYWJpbGl0eS4gSXQgcHJvdmlkZXMgYSBmcmFtZXdvcmsgZm9yIGFkb3B0aW5nIG5ldyBuZXR3b3JrIHN0b3JhZ2UgZmFjaWxpdGllcyAoTkFTLCBTQU4pIHdoaWxlIGxldmVyYWdpbmcgZXhpc3RpbmcgdGVjaG5vbG9naWVzLiBUaGUgZnVsbCB0ZXh0IG9mIHRoaXMgcmVwb3J0IHdhcyBiZWhpbmQgYSBwYXl3YWxsOyBvbmx5IHRoZSBhYnN0cmFjdCBpcyBhdmFpbGFibGUgaW4gdGhpcyBhcmNoaXZlLgoKIyMgQ29udGVudHMKCnwgRmlsZSB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIGFuZCBhc3Nlc3NtZW50IHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgT3JnYW5pemF0aW9ucyByZWZlcmVuY2VkIHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IFRlY2hub2xvZ2llcyBhc3Nlc3NlZCB8CnwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCBTdHJ1Y3R1cmVkIG9ic2VydmF0aW9ucyAoMTDigJMxNSwgYnJpZWYgc3R1ZHkpIHwKfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGNvZGVzIHwKfCBgc2NoZW1hL3NjaGVtYV9vcmcuanNvbmAgfCBTY2hlbWEub3JnIHN0cnVjdHVyZWQgZGF0YSB8CnwgYHNvdXJjZS9vcmlnaW5hbF90ZXh0Lm1kYCB8IEZ1bGwgYXZhaWxhYmxlIHRleHQgd2l0aCBtZXRhZGF0YSBhcHBlbmRpeCB8CnwgYHNjcmlwdHMvZGVtb19hbmFseXNpcy5weWAgfCBQeXRob24gYW5hbHlzaXMgZGVtb25zdHJhdGlvbiB8CgojIyBLZXkgRmluZGluZ3MKCi0gVHJhZGl0aW9uYWwgKDE5OTcpIHN0b3JhZ2UgYXJjaGl0ZWN0dXJlcyB3aWxsIGJlY29tZSBpbmFkZXF1YXRlIGZvciBoaWdoLWRhdGEtdm9sdW1lIGFwcGxpY2F0aW9ucwotIEVudGVycHJpc2VzIHRoYXQgZG9uJ3QgYWRvcHQgbmV0d29yay1jZW50cmljIHN0b3JhZ2Ugd2lsbCBvdmVycGF5IGFuZCBmYWNlIGxhYm9yLWludGVuc2l2ZSBtYW5hZ2VtZW50Ci0gRnJhbWV3b3JrIGZvciBzdHJhdGVnaWNhbGx5IGFkb3B0aW5nIG5ldyBuZXR3b3JrIHN0b3JhZ2UgZmFjaWxpdGllcyB3aXRoIHNlcnZlciBpbmRlcGVuZGVuY2UKLSBBdXRob3I6IERhdmlkIEhpbGwgKEFiZXJkZWVuIEdyb3VwIGFuYWx5c3QpCgojIyBBY3R1YWwgT3V0Y29tZXMgKFBvc3QtUHVibGljYXRpb24pCgpUaGUgcHJlZGljdGlvbiBwcm92ZWQgaGlnaGx5IGFjY3VyYXRlLiBOQVMgYW5kIFNBTiBhZG9wdGlvbiBleHBsb2RlZCBpbiB0aGUgbGF0ZSAxOTkwcyBhbmQgMjAwMHMuIE5ldEFwcCwgRU1DLCBhbmQgbGF0ZXIgY2xvdWQgc3RvcmFnZSBwcm92aWRlcnMgKEFXUyBTMywgQXp1cmUgQmxvYikgdmFsaWRhdGVkIHRoZSBzZXJ2ZXItaW5kZXBlbmRlbnQgc3RvcmFnZSBtb2RlbC4gRW50ZXJwcmlzZSBzdG9yYWdlIGJlY2FtZSBhIGZvdW5kYXRpb25hbCBpbmZyYXN0cnVjdHVyZSBsYXllciwgbm90IGEgc2VydmVyLWF0dGFjaGVkIHJlc291cmNlLiBUaGUgInN0b3JhZ2UgYXMgYSBuZXR3b3JrIiB2aXNpb24gSGlsbCBhcnRpY3VsYXRlZCBtYXBzIGRpcmVjdGx5IHRvIG1vZGVybiBjbG91ZCBvYmplY3Qgc3RvcmFnZSBhcmNoaXRlY3R1cmVzLgoKIyMgU291cmNlCgpPcmlnaW5hbCBhYnN0cmFjdCBhcmNoaXZlZCBhdDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTgwMTMxMDYxMjQ2L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3Jlc2VhcmNoL2Fic3RyYWN0Lzk4MDEwMDAxLmh0bQoKKipOb3RlOioqIFRoaXMgaXMgYSB2ZXJ5IGJyaWVmIGFic3RyYWN0ICgxLDI1NCBjaGFyYWN0ZXJzKS4gVGhlIGZ1bGwgcmVwb3J0IHRleHQgd2FzIGJlaGluZCBBYmVyZGVlbidzIHBheXdhbGwgYW5kIGlzIG5vdCBhdmFpbGFibGUgaW4gdGhpcyBhcmNoaXZlLgo=
+# Network Storage: Obtaining the Payoff for Your Enterprise
+
+**Study ID:** 1997-network-storage--obtaining-the-payo-3bdc3d  
+**Publisher:** Aberdeen Group, Inc.  
+**Author:** David Hill  
+**Date:** 1997 (Volume 11/Number 2; abstract archived January 1998)  
+**Type:** Technology Viewpoint (Abstract)  
+**Subject Domain:** Network Storage / Enterprise Storage Architecture  
+**License:** CC-BY-4.0  
+
+## Abstract
+
+An Aberdeen Group Technology Viewpoint (abstract only) by David Hill arguing that traditional server-centric storage architectures of Global 2000 enterprises will become inadequate as high-data-volume applications emerge. The study advocates for treating storage as a giant enterprise-wide network — independent from individual servers — to achieve adequate throughput, flexibility, and manageability. It provides a framework for adopting new network storage facilities (NAS, SAN) while leveraging existing technologies. The full text of this report was behind a paywall; only the abstract is available in this archive.
+
+## Contents
+
+| File | Description |
+|------|-------------|
+| `data/studies.csv` | Study-level metadata and assessment |
+| `data/entities.csv` | Organizations referenced |
+| `data/technologies.csv` | Technologies assessed |
+| `data/observations.csv` | Structured observations (10–15, brief study) |
+| `data/codes.csv` | Controlled vocabulary codes |
+| `schema/schema_org.json` | Schema.org structured data |
+| `source/original_text.md` | Full available text with metadata appendix |
+| `scripts/demo_analysis.py` | Python analysis demonstration |
+
+## Key Findings
+
+- Traditional (1997) storage architectures will become inadequate for high-data-volume applications
+- Enterprises that don't adopt network-centric storage will overpay and face labor-intensive management
+- Framework for strategically adopting new network storage facilities with server independence
+- Author: David Hill (Aberdeen Group analyst)
+
+## Actual Outcomes (Post-Publication)
+
+The prediction proved highly accurate. NAS and SAN adoption exploded in the late 1990s and 2000s. NetApp, EMC, and later cloud storage providers (AWS S3, Azure Blob) validated the server-independent storage model. Enterprise storage became a foundational infrastructure layer, not a server-attached resource. The "storage as a network" vision Hill articulated maps directly to modern cloud object storage architectures.
+
+## Source
+
+Original abstract archived at: https://web.archive.org/web/19980131061246/http://www.aberdeen.com:80/research/abstract/98010001.htm
+
+**Note:** This is a very brief abstract (1,254 characters). The full report text was behind Aberdeen's paywall and is not available in this archive.

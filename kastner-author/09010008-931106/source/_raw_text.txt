@@ -1,0 +1,125 @@
+ AberdeenGroup
+
+
+
+
+                              InSight
+                                                                             September 17, 2001
+
+                     The HP/Compaq Acquisition:
+                   If There’s the Will, There’s a Way
+        HP and Compaq customers tell Aberdeen they are worried, believing the new HP will
+        concentrate inwardly on the complex internal-integration challenges. That would be a
+       mistake, as the road to merger success requires sustained outward focus on customers
+         through the transition. Thus, deciding what products and services to keep, and then
+       communicating effectively with those concerned, but loyal, customers should be job #1.
+
+Decisions and More Decisions                          Oracle, and other enterprise application
+All corporate mergers carry with them the             suppliers. And both companies have
+difficult tasks of integrating and eliminating        customer service businesses (“break/fix”)
+redundant human resource, finance,                    and alliances with professional services
+marketing, sales, and other corporate-level           partners as well as their own professional
+functions. And with the possible exceptions           services groups.
+of HP’s printer and Compaq’s storage                  Customers are confused and worried that
+products, there are also significant multi-           the acquisition is too focused on “more” —
+dimensional product-integration decisions             i.e., more products, more customers, more
+required in nearly every HP and Compaq                employees, and more redundancy —
+product and service line of business, adding to       rather than on “better.”
+the complexity of the proposed acquisition.
+                                                      Excellent Ingredients for Success
+Many, Overlapping Products                            Make no mistake, the combination of HP
+Both companies offer Intel-, Windows-                 and Compaq could indeed create a
+based servers. Both offer enterprise server           powerhouse as management argues.
+products running Unix operating systems.
+Both are working with Intel’s 64-bit                  The services organization will be much
+Itanium microprocessor as a common                    more comparable to IBM’s Global
+architecture for future Windows and Unix              Services, and better able to provide higher
+operating environments, and both support              level services to more global clients. The
+Linux as an additional application                    two engineering organizations are top-
+platform. Moreover, both have significant             notch, and are capable of innovation,
+partnerships with SAP, PeopleSoft,                    quality, value, and utility. The customer
+
+
+
+
+© 2001 Aberdeen Group, Inc.                                                   Telephone: 617 723 7890
+One Boston Place                                                                    Fax: 617 723 7897
+Boston, Massachusetts 02108                                                        www.aberdeen.com
+                                                                 The HP/Compaq Acquisition: If There’s the Will, There’s a Way
+InSight                                                                                                                         Page 2
+
+
+
+base ranges from fanatical (HP 3000 and                                  marketing execution excellence — both
+VAX) to somewhat satisfied. Importantly,                                 largely absent for the past two years.
+there is no rush by customers to other
+                                                                         A key dimension of the integration
+suppliers. And the two, in different areas,
+                                                                         challenge is marketing. At the same time
+have industry-leading partnerships in
+                                                                         the product lines and partnership overlaps
+technologies like high availability and with
+                                                                         are rationalized, the combined marketing
+top companies including Cisco, Oracle,
+                                                                         departments have a herculean — but not
+Microsoft, and SAP. These are all
+                                                                         impossible — job of articulating to
+ingredients customers applaud and are
+                                                                         customers why the new HP is more than
+critical to making the integration a success.
+                                                                         the sum of its parts — i.e., why it is better.
+The devil will be in the detailed choices
+needed to align the product overlaps.                                    Another dimension is sales. First, the sales
+                                                                         force will carry to customers the messages
+The Missing Ingredient: Focus                                            from marketing. A lot of retraining will be
+For the next two years, and likely longer,                               necessary. Second, the delicate balance
+HP/Compaq must keep a high touch and                                     between enterprise sales, channels and
+outward focus on its customers — even                                    dealers, and consumer retail must be
+while re-creating itself with enormous                                   carefully aligned to avoid conflicts. Third,
+introspection. Otherwise, the winners will                               an opportunity exists to expand the
+surely be Dell, IBM, and Sun.                                            middle-tier of customers with direct sales
+                                                                         contact that can lead to an expanding base.
+To succeed, HP/Compaq must quickly
+show the “will” with a strong outbound
+                                                                         Aberdeen Conclusions
+marketing program, and the “way” with a
+                                                                         Given early customer concerns, immediate
+clear and early merger-benefits “better,
+                                                                         steps are needed prior to acquisition
+not more” promise to customers and
+                                                                         completion to ensure continued strong
+partners. Today’s industry dynamics
+                                                                         customer support. The product overlap and
+require clear, sustainable differentiation.
+                                                                         organizational integration issues will be
+And sorting out the product overlaps
+                                                                         significant. The recommended response:
+without a clear customer focus is going to
+                                                                         timely customer communications with
+be no mean feat. We are concerned that
+                                                                         clearly articulated differentiation.
+HP/Compaq customers and sales forces
+will have a difficult time ascertaining the                              While sales and marketing expense may
+new value proposition at the account level                               seem like obvious overhead to cost-cutting
+unless communications improve.                                           bean-counters, spending money on quality
+                                                                         programs and retraining the sales force offer
+To succeed, the HP/Compaq focus must
+                                                                         a better prescription for integration success.
+result in crystal clear messaging and
+                                                                                                                       Peter Kastner
+
+Analyst Name: Peter Kastner, Chief Research Officer                  AberdeenGroup is a leading market analysis and positioning
+                                                                     services firm that helps Information Technology vendors establish
+                                                                     leadership in emerging markets. Steeped in technology and
+Aberdeen Group                                                       armed with end-user field research, Aberdeen analysts answer
+One Boston Place                                                     clients’ critical business and technology questions in the context
+Boston, MA 02108                                                     of the Internet economy and across the product lifecycle.
+www.aberdeen.com
+                                                                     Phone: (617) 854-5221
+                                                                     email the author: kastner@aberdeen.com
+
+The information contained in this publication has been obtained from sources Aberdeen believes to be reliable, but is not warranted by
+Aberdeen. InSight opinions reflect the analyst’s judgment at the time and are subject to change without notice. Unless otherwise
+noted, the entire contents of this publication are copyrighted by Aberdeen Group, Inc., and may not be reproduced, stored in a retrieval
+system, or transmitted in any form or by any means without prior written consent by Aberdeen Group, Inc.
+

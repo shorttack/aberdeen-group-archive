@@ -1,1 +1,107 @@
-IyBQREFzIGluIHRoZSBFbnRlcnByaXNlOiBBbmFseXppbmcgU3VwcGxpZXIgVmlhYmlsaXR5Cgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTAwMzExMDYyMS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMS8wOS8wOTAxMDAxMC5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAyMDAxLTA5LTAxCj4gQXV0aG9yOiBJc2FhYyBSbzsgRGF2aWQgV3JpZ2h0OyBDaHJpc3RvcGhlciBGbGV0Y2hlcgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKkluU2lnaHQqKgoKKipQREFzIGluIHRoZSBFbnRlcnByaXNlOiBBbmFseXppbmcgU3VwcGxpZXIgVmlhYmlsaXR5KioKCipTZXB0ZW1iZXIgMjAwMSoKCkFzIGNvbXBhbmllcyBzZWVrIHRvIG9wdGltaXplIHNwZW5kaW5nIChpLmUuLCBjdXQgY29zdHMpLCBwZXJzb25hbCBkaWdpdGFsIGFzc2lzdGFudHMgKFBEQXMpIGFyZSByYXBpZGx5IGVtZXJnaW5nIGFzIGEgbmV3IGFuZCBhcHBlYWxpbmcgbW9iaWxlIGNvbXB1dGluZyBzb2x1dGlvbi4gSW4gdGhpcyBJblNpZ2h0LCBBYmVyZGVlbiBldmFsdWF0ZXMgdGhlIGxlYWRpbmcgdmVuZG9ycyBpbiB0aGUgUERBIG1hcmtldCBmcm9tIGJvdGggYSBwcm9kdWN0IGFuZCBhIHN1cHBsaWVyLXZpYWJpbGl0eSBwZXJzcGVjdGl2ZSB1c2luZyBvdXIgIk1hcmtldCBQb3NpdGlvbmluZyBQeXJhbWlkIiAoTVBQKS4gVGhlIHJlc3VsdCBoaWdobGlnaHRzIHRoZSBmYWN0IHRoYXQsIGFsdGhvdWdoIGJyYW5kIGF3YXJlbmVzcyBhbmQgbWFya2V0IHNoYXJlIGFyZSBjcml0aWNhbCB0byBhIHN1cHBsaWVyJ3Mgc3VjY2VzcywgdGhleSBkbyBub3QgY3VycmVudGx5IGRpY3RhdGUgbGVhZGVyc2hpcCBpbiB0aGUgUERBIG1hcmtldHBsYWNlLgoKSXNhYWMgUm8sIERhdmlkIFdyaWdodCwgYW5kIENocmlzdG9waGVyIEZsZXRjaGVyCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKKipLZXl3b3JkczoqKiBQYWxtLCBNaWNyb3NvZnQsIFBvY2tldCBQQywgQ29tcGFxLCBIYW5kc3ByaW5nLCBIZXdsZXR0LVBhY2thcmQsIFN5bWJvbCBUZWNobm9sb2dpZXMsIFNvbnksIFRvc2hpYmEsIENhc2lvLCBTaGFycCwgTkVDLCBQc2lvbiwgQ29tcGFsLCBIYW5kRXJhLCBBZ2VuZGEgQ29tcHV0aW5nLCBtb2JpbGUsIHdpcmVsZXNzLCBoYW5kaGVsZCwgZGV2aWNlLCBwZXJzb25hbCBkaWdpdGFsIGFzc2lzdGFudCwgUERBLgoKQWJlcmRlZW4gR3JvdXAsIDI2MCBGcmFua2xpbiBTdHJlZXQsIFN1aXRlIDE3MDAsIEJvc3RvbiwgTUEgMDIxMTAKQWxsIG1hdGVyaWFsIGNvcHlyaWdodCDCqSAxOTk2LTIwMDEgYnkgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KVW5hdXRob3JpemVkIHVzZSBvciByZXByb2R1Y3Rpb24gaXMgZm9yYmlkZGVuLgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAyMDAxLXBkYXMtaW4tdGhlLWVudGVycHJpc2UtYW5hbHl6aW5nLXN1cHBsaWVyLXZpYWJpbGl0LWIyYzFkMCB8CnwgdGl0bGUgfCBQREFzIGluIHRoZSBFbnRlcnByaXNlOiBBbmFseXppbmcgU3VwcGxpZXIgVmlhYmlsaXR5IHwKfCBhdXRob3IgfCBJc2FhYyBSbzsgRGF2aWQgV3JpZ2h0OyBDaHJpc3RvcGhlciBGbGV0Y2hlciB8CnwgZGF0ZSB8IDIwMDEtMDktMDEgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgbW9iaWxlLWNvbXB1dGluZyB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcyB8Cnwgc291cmNlX2ZpbGUgfCAyMDAxIFBEQXMgaW4gdGhlIEVudGVycHJpc2VfIEFuYWx5emluZyBTdXBwbGllciBWaWFiaWxpdHkucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKSW4gU2VwdGVtYmVyIDIwMDEsIEFiZXJkZWVuIEdyb3VwIGV2YWx1YXRlZCBsZWFkaW5nIFBEQSB2ZW5kb3JzIHVzaW5nIGl0cyBNYXJrZXQgUG9zaXRpb25pbmcgUHlyYW1pZCAoTVBQKSBmcmFtZXdvcmsgdG8gYXNzZXNzIGJvdGggcHJvZHVjdCBxdWFsaXR5IGFuZCBzdXBwbGllciB2aWFiaWxpdHkuIFRoZSBzdHVkeSBhcmd1ZXMgdGhhdCBicmFuZCBhd2FyZW5lc3MgYW5kIG1hcmtldCBzaGFyZSBhbG9uZSBkbyBub3QgZGV0ZXJtaW5lIFBEQSBtYXJrZXQgbGVhZGVyc2hpcC4gVGhlIGFuYWx5c2lzIGNvdmVycyBQYWxtLCBNaWNyb3NvZnQvUG9ja2V0IFBDLCBDb21wYXEsIEhhbmRzcHJpbmcsIEhQLCBTeW1ib2wgVGVjaG5vbG9naWVzLCBTb255LCBUb3NoaWJhLCBDYXNpbywgU2hhcnAsIE5FQywgUHNpb24sIGFuZCBlbWVyZ2luZyBwbGF5ZXJzLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFB1Ymxpc2hlZCBhdCB0aGUgaGVpZ2h0IG9mIFBEQSBtYXJrZXQgZnJhZ21lbnRhdGlvbiwgdGhpcyBzdHVkeSBwcm92aWRlZCBhIHJpZ29yb3VzIG11bHRpLXZlbmRvciB2aWFiaWxpdHkgZnJhbWV3b3JrIGF0IGEgdGltZSB3aGVuIGVudGVycHJpc2VzIGZhY2VkIHJlYWwgcmlzayBmcm9tIHN1cHBsaWVyIGNvbnNvbGlkYXRpb24gYW5kIHBsYXRmb3JtIG9ic29sZXNjZW5jZS4gfAp8ICoqUmVsZXZhbmNlKiogfCBtZWRpdW0gfCBUaGUgTVBQIGZyYW1ld29yayBtZXRob2RvbG9neSBmb3IgZXZhbHVhdGluZyBwbGF0Zm9ybS92ZW5kb3IgdmlhYmlsaXR5IGluIGZyYWdtZW50ZWQgaGFyZHdhcmUgbWFya2V0cyByZW1haW5zIGFwcGxpY2FibGU7IHRoZSBzcGVjaWZpYyB2ZW5kb3IgcmFua2luZ3MgYXJlIG5vdyBwdXJlbHkgaGlzdG9yaWNhbCBnaXZlbiB0aGUgaVBob25lJ3MgZGlzcnVwdGlvbiBvZiB0aGUgZW50aXJlIGNhdGVnb3J5LiB8CnwgKipQcmVzY2llbmNlKiogfCBsb3cgfCBUaGUgc3R1ZHkncyBwcmVtaXNlIHRoYXQgYnJhbmQgYW5kIHNoYXJlIGRvbid0IGRldGVybWluZSBQREEgbGVhZGVyc2hpcCBoYWQgbWVyaXQsIGJ1dCB0aGUgZW50aXJlIFBEQSBtYXJrZXQgd2FzIGRpc3J1cHRlZCBhbmQgcmVuZGVyZWQgb2Jzb2xldGUgYnkgdGhlIGlQaG9uZSBpbiAyMDA3IOKAlCBub25lIG9mIHRoZSBwcmVkaWN0ZWQgd2lubmVycyBhY2hpZXZlZCBsYXN0aW5nIGVudGVycHJpc2UgaGFuZGhlbGQgZG9taW5hbmNlLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIFBvY2tldCBQQyBlbnRlcnByaXNlIGFkb3B0aW9uCi0gKipDbGFpbWVkOioqIFBvY2tldCBQQyBwbGF0Zm9ybSBwcmVkaWN0ZWQgdG8gZ2FpbiBzaWduaWZpY2FudCBlbnRlcnByaXNlIGFkb3B0aW9uCi0gKipZZWFyOioqIDIwMDEKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMToqKiBQb2NrZXQgUEMgcGxhdGZvcm0gZmF0ZQotICoqUmVzdWx0OioqIE5hbWUgZHJvcHBlZCBpbiAyMDA3OyBzdXBlcnNlZGVkIGJ5IFdpbmRvd3MgTW9iaWxlIHRoZW4gV2luZG93cyBQaG9uZSAyMDEwOyBuZXZlciBhY2hpZXZlZCBwcmVkaWN0ZWQgZW50ZXJwcmlzZSBkb21pbmFuY2UKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIGlQaG9uZSAyMDA3IGRpc3J1cHRlZCBlbnRpcmUgUERBIGNhdGVnb3J5OyBXaW5kb3dzIE1vYmlsZSBjb2xsYXBzZWQgcmFwaWRseQoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDE2KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhmUyBSZXNlYXJjaCAvIE9tZGlhIHwKfCBQYWxtIEluYy4gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBIUCB8CnwgTWljcm9zb2Z0IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgQ29tcGFxIENvbXB1dGVyIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSFAgfAp8IEhhbmRzcHJpbmcgSW5jLiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFBhbG0gSW5jLiB8CnwgSGV3bGV0dC1QYWNrYXJkIENvbXBhbnkgfCBjb21wYW55IHwgYWN0aXZlIHwgSFAgSW5jLiAvIEhQRSB8CnwgU3ltYm9sIFRlY2hub2xvZ2llcyBJbmMuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgTW90b3JvbGEgU29sdXRpb25zIHwKfCBTb255IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgVG9zaGliYSBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IENhc2lvIENvbXB1dGVyIENvLiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IFNoYXJwIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgRm94Y29ubiB8CnwgTkVDIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgUHNpb24gUExDIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgTW90b3JvbGEgU29sdXRpb25zIHwKfCBDb21wYWwgRWxlY3Ryb25pY3MgfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBIYW5kRXJhIEluYy4gfCBjb21wYW55IHwgZGlzc29sdmVkIHwg4oCUIHwKfCBBZ2VuZGEgQ29tcHV0aW5nIHwgY29tcGFueSB8IGRpc3NvbHZlZCB8IOKAlCB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDUpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFBhbG0gT1MgfCBwbGF0Zm9ybSB8IFBhbG0gSW5jLiB8IG1hdHVyZSB8IG9ic29sZXRlIHwKfCBQb2NrZXQgUEMgKFdpbmRvd3MgQ0UpIHwgcGxhdGZvcm0gfCBNaWNyb3NvZnQgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBXaW5kb3dzIE1vYmlsZSB8IHBsYXRmb3JtIHwgTWljcm9zb2Z0IHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgTWFya2V0IFBvc2l0aW9uaW5nIFB5cmFtaWQgKE1QUCkgfCBmcmFtZXdvcmsgfCBBYmVyZGVlbiBHcm91cCB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IENvbXBhcSBpUEFRIHwgcGxhdGZvcm0gfCBDb21wYXEgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTcKLSBCeSB0eXBlOiBtYXJrZXQtZGF0YSAoMSksIGZyYW1ld29yay1mYWN0b3IgKDEpLCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDYpLCBleHBlcnQtb3BpbmlvbiAoMSksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgxKSwgYWN0dWFsLW91dGNvbWUgKDQpLCBtYXJrZXQtZGF0YSAoMSksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoMikK
+# PDAs in the Enterprise: Analyzing Supplier Viability
+
+> Archived from: https://web.archive.org/web/20021003110621/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010010.htm
+> Original publication date: 2001-09-01
+> Author: Isaac Ro; David Wright; Christopher Fletcher
+
+---
+
+## Original Document Text
+
+**InSight**
+
+**PDAs in the Enterprise: Analyzing Supplier Viability**
+
+*September 2001*
+
+As companies seek to optimize spending (i.e., cut costs), personal digital assistants (PDAs) are rapidly emerging as a new and appealing mobile computing solution. In this InSight, Aberdeen evaluates the leading vendors in the PDA market from both a product and a supplier-viability perspective using our "Market Positioning Pyramid" (MPP). The result highlights the fact that, although brand awareness and market share are critical to a supplier's success, they do not currently dictate leadership in the PDA marketplace.
+
+Isaac Ro, David Wright, and Christopher Fletcher
+
+*Click here to read this report*
+
+**Keywords:** Palm, Microsoft, Pocket PC, Compaq, Handspring, Hewlett-Packard, Symbol Technologies, Sony, Toshiba, Casio, Sharp, NEC, Psion, Compal, HandEra, Agenda Computing, mobile, wireless, handheld, device, personal digital assistant, PDA.
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2001-pdas-in-the-enterprise-analyzing-supplier-viabilit-b2c1d0 |
+| title | PDAs in the Enterprise: Analyzing Supplier Viability |
+| author | Isaac Ro; David Wright; Christopher Fletcher |
+| date | 2001-09-01 |
+| type | market-study |
+| subject_domain | mobile-computing |
+| methodology | industry-analysis |
+| source_file | 2001 PDAs in the Enterprise_ Analyzing Supplier Viability.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+In September 2001, Aberdeen Group evaluated leading PDA vendors using its Market Positioning Pyramid (MPP) framework to assess both product quality and supplier viability. The study argues that brand awareness and market share alone do not determine PDA market leadership. The analysis covers Palm, Microsoft/Pocket PC, Compaq, Handspring, HP, Symbol Technologies, Sony, Toshiba, Casio, Sharp, NEC, Psion, and emerging players.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published at the height of PDA market fragmentation, this study provided a rigorous multi-vendor viability framework at a time when enterprises faced real risk from supplier consolidation and platform obsolescence. |
+| **Relevance** | medium | The MPP framework methodology for evaluating platform/vendor viability in fragmented hardware markets remains applicable; the specific vendor rankings are now purely historical given the iPhone's disruption of the entire category. |
+| **Prescience** | low | The study's premise that brand and share don't determine PDA leadership had merit, but the entire PDA market was disrupted and rendered obsolete by the iPhone in 2007 — none of the predicted winners achieved lasting enterprise handheld dominance. |
+
+### Prescience Detail
+
+**Prediction 1:** Pocket PC enterprise adoption
+- **Claimed:** Pocket PC platform predicted to gain significant enterprise adoption
+- **Year:** 2001
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** Pocket PC platform fate
+- **Result:** Name dropped in 2007; superseded by Windows Mobile then Windows Phone 2010; never achieved predicted enterprise dominance
+- **Confidence:** verified
+- **Notes:** iPhone 2007 disrupted entire PDA category; Windows Mobile collapsed rapidly
+
+### Entities Referenced (16)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | HfS Research / Omdia |
+| Palm Inc. | company | acquired | HP |
+| Microsoft Corporation | company | active | — |
+| Compaq Computer Corporation | company | acquired | HP |
+| Handspring Inc. | company | acquired | Palm Inc. |
+| Hewlett-Packard Company | company | active | HP Inc. / HPE |
+| Symbol Technologies Inc. | company | acquired | Motorola Solutions |
+| Sony Corporation | company | active | — |
+| Toshiba Corporation | company | active | — |
+| Casio Computer Co. | company | active | — |
+| Sharp Corporation | company | acquired | Foxconn |
+| NEC Corporation | company | active | — |
+| Psion PLC | company | acquired | Motorola Solutions |
+| Compal Electronics | company | active | — |
+| HandEra Inc. | company | dissolved | — |
+| Agenda Computing | company | dissolved | — |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Palm OS | platform | Palm Inc. | mature | obsolete |
+| Pocket PC (Windows CE) | platform | Microsoft | emerging | obsolete |
+| Windows Mobile | platform | Microsoft | emerging | obsolete |
+| Market Positioning Pyramid (MPP) | framework | Aberdeen Group | emerging | obsolete |
+| Compaq iPAQ | platform | Compaq | emerging | obsolete |
+
+### Observation Summary
+
+- Total observations: 17
+- By type: market-data (1), framework-factor (1), technology-assessment (6), expert-opinion (1), viability-prediction (1), actual-outcome (4), market-data (1), technology-assessment (2)

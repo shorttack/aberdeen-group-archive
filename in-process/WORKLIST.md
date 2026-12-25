@@ -7,82 +7,43 @@
 
 **Current ship state:** EOD batch commit, archive + wiki
 
-**Counts:** 80 open · 0 in progress · 24 done · 0 deferred · 6 dropped
+**Counts:** 37 open · 1 in progress · 75 done · 0 deferred · 7 dropped
 
 ## Next up
 
-### P1 — Today (1)
+### P1 — Today (2)
 
+- [~] **Decide on fixing the scoring rules and piloting Opus against the current Sonar scores** `decide-rescoring-with-opus` — prescience,scoring · owner pete
 - [ ] **Check every reference in the masters against its source, and fix what is wrong** `masters-reference-truth-check` — masters,entities,ingest · owner agent
 
-### P2 — This week (12)
+### P2 — This week (3)
 
-- [ ] **§11u-cont-tail Investigate `wiki/technologies/tech-006.md` (raised 2026-06-13 AM). Filename pattern `tech-NNN` is a fallback slug, …** `11u-cont-tail-investigate-wiki-technologies-tech-006.md-rais` — wiki
-- [ ] **§11u-cont-tail Reconcile +49 master_technologies vs +48 wiki technology pages (1 short, raised 2026-06-13 AM). Phase 1+2 added 49 tech rows …** `11u-cont-tail-reconcile-49-mastertechnologies-vs-48-wiki-tec` — pipeline,wiki
-- [ ] **§11v-cont OCR-garbage study `ra-web-site-search-3910-sli-16eb05` (raised 2026-06-13 AM mid-session). Confirmed on Mac via shape-audit …** `11v-cont-ocr-garbage-study-ra-web-site-search-3910-sli-16eb0`
 - [ ] **Clean up ~/Archive/Perplexity_Only (12 GB)** `clean-up-perplexity-only-directory` — storage,hygiene · owner pete
-- [ ] **DECISION: Maxtor source files, remaining follow-up** `decide-maxtor-names-and-git-history` — privacy,masters,decision · owner pete
-- [ ] **DECISION: approve the Safeway corrections in Memoir Volume 1** `decide-memoir-safeway-edits` — memoir,decision · owner pete
-- [ ] **Re-run scripts/off_github_manifest_v1.py after the capture and repo moves** `re-run-scripts-off-github-manifest-v1.py-after-the-capture-a` — maintenance
-- [ ] **Update kastner-new-day and kastner-github skills for the CSV worklist (wl + render, no hand-edits of WORKLIST.md)** `update-kastner-new-day-and-kastner-github-skills-for-the-csv` — skill
-- [ ] **v1.8.0 BACKLOG — `_master_studies.csv` row delta 1452→1453 (raised 2026-06-19 PM §11x). Phase 1 reported 1453 studies — one above the …** `v1.8.0-backlog-masterstudies.csv-row-delta-1452-1453-raised` — pipeline,masters
-- [ ] **v1.8.0 BACKLOG — `v_studies_with_high_prescience` count 124→865 investigation (raised 2026-06-19 PM §11x). The view returned 865 rows at …** `v1.8.0-backlog-vstudieswithhighprescience-count-124-865-inve` — prescience
-- [ ] **Trash stuck scratch folder (raised 2026-12-20). `~/Desktop/Archive/Perplexity_Only/transfer/bridge_test_extract_20261220/` (scratch copy of …** `trash-stuck-scratch-folder-raised-2026-12-20.-desktop-archiv` — hygiene · bridge
-- [ ] **11j. Resolve dual scripts directories (~/Desktop/Archive/aberdeen-group-archive/scripts/build/ vs /Archive/scripts/)** `resolve-dual-scripts-directories-desktop-archive-aberdeen-gr` — v1.6 · pipeline,prescience,wiki,embeddings
+- [ ] **DECISION: Maxtor source files, Git history follow-up** `decide-maxtor-names-and-git-history` — privacy,masters,decision · owner pete
+- [ ] **Delete retired wiki pages at the next full rebuild** `wiki-pages-to-delete-at-full-rebuild` — wiki · owner agent
 
-### P3 — This release (30)
+### P3 — This release (10)
 
-- [ ] **§11p Git-author password leak postmortem (new, raised 2026-06-01) — write a forever-archive memo on the credential exposure: how `git …** `11p-git-author-password-leak-postmortem-new-raised-2026-06-0`
-- [ ] **§11v Skill amendments for D3 standing rule (raised 2026-06-13 PM). Add to `kastner-archive-pipeline` and `kastner-github` skills: …** `11v-skill-amendments-for-d3-standing-rule-raised-2026-06-13` — pipeline,skill
 - [ ] **Annals manuscript Two Transactions per Screen: image checks and submission decision** `annals-manuscript-two-transactions-per-screen-image-checks-a` — florida · owner pete
-- [ ] **`CANONICAL_IDS.md` back-fill for slugs formalized this session but not yet listed there: `oltp` (already implicitly canonical, add row); …** `canonicalids.md-back-fill-for-slugs-formalized-this-session`
 - [ ] **DECISION: move the court reel PDFs to Google Drive for archive** `decide-move-ocr-reels-to-google-drive` — florida,storage,decision · owner pete
 - [ ] **DECISION: replace the archive's OCR text for the FLORIDA court reels with the new OCR** `decide-replace-florida-reel-ocr` — florida,decision · owner pete
 - [ ] **FLORIDA row 191: add the 2013 4–3 Accenture recommendation to DCF-ITN findings, One Model and README** `florida-row-191-add-the-2013-4-3-accenture-recommendation-to` — florida
-- [ ] **`kastner-archive-pipeline` skill update: detect-and-backfill mode for ship-gate scripts (raised 2026-06-18 PM-3). F3 dry-run aborted with …** `kastner-archive-pipeline-skill-update-detect-and-backfill-mo` — pipeline,skill
-- [ ] **`_master_observations.csv` 14-col schema migration audit (raised 2026-06-18 PM-3 during cutover pre-commit). Pre-commit `git status` showed …** `masterobservations.csv-14-col-schema-migration-audit-raised` — masters
-- [ ] **Migrate `datetime.utcnow()` to `datetime.now(datetime.UTC)` in apply scripts (raised 2026-06-13 AM during Pass B v2 apply). Python 3.12+ …** `migrate-datetime.utcnow-to-datetime.nowdatetime.utc-in-apply`
-- [ ] **Pass C observation-level prescience scoring on the 17 new transcripts (raised 2026-06-13 AM mid-session). Confirmed gap between two …** `pass-c-observation-level-prescience-scoring-on-the-17-new-tr` — pass-c,prescience
-- [ ] **Regenerate the Annals clean brief (v5) and fix the Annals manuscript line 87 ('three orders of magnitude') after the Dec 21 sweep** `regenerate-the-annals-clean-brief-v5-and-fix-the-annals-manu` — florida
-- [ ] **v1.8.0 BACKLOG — 5-row tiebreaker spot-check (carried from §11w). Manual review of tiebreaker-flipped rows: 731, 872, 873 medium→high; 933 …** `v1.8.0-backlog-5-row-tiebreaker-spot-check-carried-from-11w.`
+- [ ] **Local model bakeoff** `local-model-bakeoff` — models,ollama · owner pete
+- [ ] **Rescore the corrected Safeway observations** `rescore-corrected-safeway-observations` — masters,prescience · owner agent
 - [ ] **v1.8.0 BACKLOG — A-class admit-orphan recovery (raised 2026-06-19 AM-3 from Q1 triage). 2 P1-admitted rows whose article body is absent …** `v1.8.0-backlog-a-class-admit-orphan-recovery-raised-2026-06`
-- [ ] **v1.8.0 BACKLOG — `clean_blog_artifacts_from_quotes_v1.py` (raised 2026-06-19 PM §11x; PARTIAL 2026-06-24). 11 rows in …** `v1.8.0-backlog-cleanblogartifactsfromquotesv1.py-raised-2026`
-- [ ] **v1.8.0 BACKLOG — E-class admit-orphan documentation (raised 2026-06-19 AM-3 from Q1 triage). 8 P1-admitted rows whose headlines are cited …** `v1.8.0-backlog-e-class-admit-orphan-documentation-raised-202`
-- [ ] **v1.8.0 BACKLOG — `kastner-archive-pipeline` skill update: kw ask + per-quote chunking + bge-m3 chunk-size rule (raised 2026-06-19 PM §11x). …** `v1.8.0-backlog-kastner-archive-pipeline-skill-update-kw-ask` — pipeline,wiki,embeddings,skill
-- [ ] **v1.8.0 BACKLOG — Phase B P1 parse-fail forensic (carried from §11w). P1 tiebreaker parse-failed at 5/47 = 10.6% (rows 1146, 1173, 171, …** `v1.8.0-backlog-phase-b-p1-parse-fail-forensic-carried-from-1`
 - [ ] **v1.8.0 BACKLOG — Re-author 244 horizon-backfilled cells with real values (raised 2026-06-19 AM-3). Backfill v2 plugged `3` (SH-3y default) …** `v1.8.0-backlog-re-author-244-horizon-backfilled-cells-with-r`
-- [ ] **Wire `07_audit_masters_v1.py` into `02_build_data_layer_v5.py` as a `subprocess.run` at the tail of Phase 2. Ship as …** `wire-07auditmastersv1.py-into-02builddatalayerv5.py-as-a-sub` — pipeline
-- [ ] **9a. Embeddings / pages_manifest hygiene (discovered 2026-05-28 via kw_note v3)** `embeddings-pagesmanifest-hygiene-discovered-2026-05-28-via-k` — v1.6 · wiki,embeddings
-- [ ] **4a. Fix the pub_year date parser in `01_load_csvs_v2.py`** `fix-the-pubyear-date-parser-in-01loadcsvsv2.py` — v1.6 · pipeline,masters
-- [ ] **4b. Full filename-vs-text year audit ("choice b" from v6 review)** `full-filename-vs-text-year-audit-choice-b-from-v6-review` — v1.6
 - [ ] **11c. Hand-spot-check the 18 new "high"-prescience studies (small-n cohort)** `hand-spot-check-the-18-new-high-prescience-studies-small-n-c` — v1.6 · prescience
 - [ ] **1. Recover the three known-missing sources** `recover-the-three-known-missing-sources` — v1.6 · entities,ingest
-- [ ] **11e. Retry 11 failed Pass C observations** `retry-11-failed-pass-c-observations` — v1.6 · pass-c,prescience,masters
-- [ ] **9. Schema contract enforcement** `schema-contract-enforcement` — v1.6 · pipeline,wiki,embeddings
-- [ ] **11h. Update `readme_prescience.md` with §8 evidence-layer subsection** `update-readmeprescience.md-with-8-evidence-layer-subsection` — v1.6 · pass-c,prescience,masters
-- [ ] **21. Memoir TPC content missing from entity/technology observations (raised 2026-06-07)** `memoir-tpc-content-missing-from-entity-technology-observatio` — v1.7 · wiki,entities,memoir,ingest
-- [ ] **20. TPC entity slug normalization (raised 2026-06-07)** `tpc-entity-slug-normalization-raised-2026-06-07` — v1.7 · pipeline,wiki,entities,masters
 
-### P4 — Later (37)
+### P4 — Later (23)
 
 - [ ] **§11o first live exercise: drop 2-3 PDFs into `~/Desktop/Archive/_ingest_queue/` and walk Pass 1 → review → Pass 2 dry-run → `--commit` …** `11o-first-live-exercise-drop-2-3-pdfs-into-desktop-archive-i` — ingest
 - [ ] **§11s Kastner blog 2005 1H synthesis study (deferred 2026-06-04 AM). Material: Google Blogger export, 2922 lines, ~60 entries Feb-Jun 2005, …** `11s-kastner-blog-2005-1h-synthesis-study-deferred-2026-06-04`
 - [ ] **§11v KW Console v2 design (overnight pondering item for Pete, raised 2026-06-13 PM). v1 (shipped today) is wiki-only markdown-only. v2 …** `11v-kw-console-v2-design-overnight-pondering-item-for-pete-r` — wiki
-- [ ] **§11v `_master_player_rebuttals.csv` move-to-root (raised 2026-06-13 PM, WITHDRAWN from tonight's EOD pending preauthorization). 9 other …** `11v-masterplayerrebuttals.csv-move-to-root-raised-2026-06-13` — masters
-- [ ] **KW Notes render patch for `\n---\n` delimiter — the concat delimiter approved as Q4 will trigger `<hr>` if it lands mid-paragraph in an …** `kw-notes-render-patch-for-n-n-delimiter-the-concat-delimiter` — wiki
-- [ ] **Phase C-broad — full entity alias sweep (~150 clusters, ~388 aliases including Microsoft-11, Oracle-13, IBM-12+5, HP-7, Sybase-6, DEC-7, …** `phase-c-broad-full-entity-alias-sweep-150-clusters-388-alias` — entities
-- [ ] **Phase D — full tech alias sweep (~130 clusters, ~328 aliases). Follows same pattern as Phase C-narrow but at scale. Schedule after Phase A …** `phase-d-full-tech-alias-sweep-130-clusters-328-aliases.-foll` — entities
-- [ ] **Phase E — `[DEFERRED]`/`[REVIEW]` → `Deferred Review` sentinel migration (281 entity rows).** `phase-e-deferred-review-deferred-review-sentinel-migration-2` — entities
 - [ ] **Set up commit signing on Mac (low priority, raised 2026-06-13 AM). Branch protection on `aberdeen-group-archive` and …** `set-up-commit-signing-on-mac-low-priority-raised-2026-06-13`
-- [ ] **v1.8.0 BACKLOG — quote-`<row_id>` slug convention documentation (raised 2026-06-19 PM §11x). Per-quote wiki pages slug as `quote-<row_id>`. …** `v1.8.0-backlog-quote-rowid-slug-convention-documentation-rai` — wiki
 - [ ] **v1.8.0 quotations corpus scoping (raised 2026-06-19 AM). 1,087 quotes in `kastner-author/quotations/kastner_quotes_clean.csv` (18 cols, …** `v1.8.0-quotations-corpus-scoping-raised-2026-06-19-am.-1-087` — quotations
 - [ ] **`wiki/_redirects.md` for the SAP aliases (once Phase C-narrow lands): `sap` → `sap-ag`, plus the 4 ENT-* placeholders. Small enough to …** `wiki-redirects.md-for-the-sap-aliases-once-phase-c-narrow-la` — wiki,entities
-- [ ] **Add a `rebuttal_of: <study_id>` (or equivalent) frontmatter convention so study pages can surface rebuttals via Dataview** `add-a-rebuttalof-studyid-or-equivalent-frontmatter-conventio` — backlog
-- [ ] **Capture `kw note --help` full output + `which kw` + source-code dispatch for the `note` subcommand** `capture-kw-note-help-full-output-which-kw-source-code-dispat` — backlog · wiki
-- [ ] **Confirm the migrated note is embedded by nomic-embed and queryable in `kastner.duckdb`** `confirm-the-migrated-note-is-embedded-by-nomic-embed-and-que` — backlog · embeddings
 - [ ] **Decide whether to KEEP `_master_player_rebuttals.csv` as a parallel audit ledger or retire it** `decide-whether-to-keep-masterplayerrebuttals.csv-as-a-parall` — backlog · masters
-- [ ] **Migrate the DECtp Plaza Hotel rebuttal (`kastner-author/notes/dectp_prescience_rationale_2026_06_13.md`) into the wiki via `kw note`** `migrate-the-dectp-plaza-hotel-rebuttal-kastner-author-notes` — backlog · prescience,wiki
-- [ ] **Revise `PLAYER_REBUTTAL_PROCESS.md` to make `kw note` the canonical path; install at `~/Desktop/Archive/Perplexity_Only/`** `revise-playerrebuttalprocess.md-to-make-kw-note-the-canonica` — backlog · wiki
 - [ ] **Annual master CSV re-validation: re-run `archival-ingest` Pass A on a random 5% sample of studies, verify schema integrity** `annual-master-csv-re-validation-re-run-archival-ingest-pass` — hygiene · ingest,masters
 - [ ] **Annual review of `_decisions_log.md`: prune duplicate decisions, tag entries by version** `annual-review-of-decisionslog.md-prune-duplicate-decisions-t` — hygiene
 - [ ] **Quarterly self-test: `kw verify` + spot-check 5 random `kw ask` queries against ground truth** `quarterly-self-test-kw-verify-spot-check-5-random-kw-ask-que` — hygiene · wiki
@@ -91,15 +52,12 @@
 - [ ] **19. KW Console — web GUI for `kw ask` + `kw note` with dictation (proposed 2026-05-28)** `kw-console-web-gui-for-kw-ask-kw-note-with-dictation-propose` — strategic · wiki
 - [ ] **16. Public release strategy** `public-release-strategy` — strategic
 - [ ] **18. Wider readership** `wider-readership` — strategic
-- [ ] **8. Canonical layout migration cleanup** `canonical-layout-migration-cleanup` — v1.6 · pipeline,wiki,skill
 - [ ] **11f. Commit operating profile to `aberdeen-group-archive/OPERATING_PROFILE.md`** `commit-operating-profile-to-aberdeen-group-archive-operating` — v1.6
 - [ ] **11. Refresh five v1.4-narrative pages with v1.5.1 metrics (content-drift refresh)** `refresh-five-v1.4-narrative-pages-with-v1.5.1-metrics-conten` — v1.6 · prescience,wiki
-- [ ] **5. The 1,890 zero-occurrence entities + 1,323 zero-occurrence technologies** `the-1-890-zero-occurrence-entities-1-323-zero-occurrence-tec` — v1.6 · entities,ingest
 - [ ] **10. Tier-1 LLM regen for the 459 deferred pages** `tier-1-llm-regen-for-the-459-deferred-pages` — v1.6 · pipeline,prescience,entities
 - [ ] **7. Update the Kastner Technology Breadth Memoir with v1.5.1 metrics (AI-assisted)** `update-the-kastner-technology-breadth-memoir-with-v1.5.1-met` — v1.6 · memoir
 - [ ] **11o. `archive-queue-ingest` skill v2 + `prepare_for_ingest_v3.py` (PDF-routing daily-driver)** `archive-queue-ingest-skill-v2-prepareforingestv3.py-pdf-rout` — v1.7 · pipeline,wiki,embeddings,skill,ingest,masters
 - [ ] **12. Cloud provider wiring for `kw_ask.py`** `cloud-provider-wiring-for-kwask.py` — v1.7 · wiki
-- [ ] **13. Incremental embeddings** `incremental-embeddings` — v1.7 · wiki,embeddings
 - [ ] **14. Memoir Volume 2 ingest** `memoir-volume-2-ingest` — v1.7 · wiki,memoir,ingest
 - [ ] **15. Patent / IP corpus** `patent-ip-corpus` — v1.7 · wiki
 
@@ -215,35 +173,45 @@ Decisions log: `src WORKLIST.md L599-L666`
 
 ## Closed (most recent 40)
 
-- [x] v1.8.0 ORIG ITEM (now CLOSED, kept for context) — calibration A/B scoping note (raised 2026-06-19 AM; unblocked AM-3 with 220 scorable … `v1.8.0-orig-item-now-closed-kept-for-context-calibration-a-b` — done 2026-12-21
-- [x] Junk file cleanup hardening — Phase 3-6 wrapper script quoting (raised 2026-06-18 PM-3). Pre-commit `git status` surfaced 5 terminal-typo … `junk-file-cleanup-hardening-phase-3-6-wrapper-script-quoting` — done 2026-12-21
-- [x] Untracked work catalog (raised 2026-06-18 PM-3). On Mac after cutover: 10+ files under `Perplexity_Reference/` (SH calibration outputs), 10+ … `untracked-work-catalog-raised-2026-06-18-pm-3.-on-mac-after` — done 2026-12-21
-- [x] Build `Pete_Only/` directory at `~/Desktop/Archive/Pete_Only/` (today, after the 3 tail items above are scoped). Companion to … `build-peteonly-directory-at-desktop-archive-peteonly-today-a` — done 2026-12-21
-- [x] Confirm Zenodo DOI minted for v1.6.1 (next session). Webhook fired 2026-06-13 ~11:55 UTC. Check … `confirm-zenodo-doi-minted-for-v1.6.1-next-session.-webhook-f` — done 2026-12-21
-- [x] §11u-cont Pass B Mac merge + downstream pipeline (next session's primary task). Pete on Mac: `11u-cont-pass-b-mac-merge-downstream-pipeline-next-session-s` — done 2026-12-21
-- [x] §11q Qwen 3.6 rollback — pending Pete pull-and-copy on Mac. Archive `origin/main` at `f40ad150` (rollback bump). Pete still needs to run on … `11q-qwen-3.6-rollback-pending-pete-pull-and-copy-on-mac.-arc` — done 2026-12-21
-- [x] 11g. Update `kastner-archive-pipeline` skill baseline (109 → 124) `update-kastner-archive-pipeline-skill-baseline-109-124` — done 2026-12-21
-- [x] 22. Mac MCP Bridge — read-only archive access from Perplexity Mac app (APPROVED 2026-06-20) `mac-mcp-bridge-read-only-archive-access-from-perplexity-mac` — done 2026-12-21
-- [x] Pete: image-check the four row-189 quotations before the next FLORIDA sweep `pete-image-check-the-four-row-189-quotations-before-the-next` — done 2026-12-21
-- [x] Schedule the FLORIDA sweep (16 pending, incl. rows 188-189) `schedule-the-florida-sweep-16-pending-incl.-rows-188-189` — done 2026-12-21
-- [x] Assign real priorities to the 82 migrated open tasks (all defaulted to P4) `assign-real-priorities-to-the-82-migrated-open-tasks-all-def` — done 2026-12-21
-- [x] Repoint the 18 remaining SOURCES.md 'mirrored:' links (press and other entries) to the press register `repoint-the-18-remaining-sources.md-mirrored-links-press-and` — done 2026-12-21
-- [x] Decide public-repo relocation: move whole ~/Desktop/Archive to ~/Archive (Desktop symlink + bridge ARCHIVE_ROOT) vs repo-only to ~/Repos `decide-public-repo-relocation-move-whole-desktop-archive-to-` — done 2026-12-21
-- [x] Pete: image-check row 186 ‡ pages (Reel 2573 pp. 1217, 1914–1915, 1923, 1933–1935, 1941, 1958–1960, 1964–1965) and row 190's five pages, now in print `pete-image-check-row-186-pages-reel-2573-pp.-1217-1914-1915-` — done 2026-12-21
-- [x] 11k. Refresh memoir study prose with v1.6 counts — ✅ SHIPPED 2026-06-01 (path-divergent) `refresh-memoir-study-prose-with-v1.6-counts-shipped-2026-06` — done 2026-06-01
-- [x] 11l. Add total count to `_prescient.md` — ✅ SHIPPED 2026-06-01 `add-total-count-to-prescient.md-shipped-2026-06-01` — done 2026-06-01
-- [x] 11a. Re-run Phase 1+2 against canonical wiki (`~/Repos/kastner-aberdeen-wiki/`) — ✅ SHIPPED 2026-05-31 `re-run-phase-1-2-against-canonical-wiki-repos-kastner-aberde` — done 2026-05-31
-- [x] 11b. Complete Phases 3-6 (vault, indices, embeddings, scaffolding) — ✅ SHIPPED 2026-05-31 `complete-phases-3-6-vault-indices-embeddings-scaffolding-shi` — done 2026-05-31
-- [x] 4c. Fix the `v_studies_by_decade` view — ✅ SHIPPED 2026-05-29 (`02_build_data_layer_v3.py`) `fix-the-vstudiesbydecade-view-shipped-2026-05-29-02builddata` — done 2026-05-29
-- [x] 9b. kw_note CLI/UX cleanup — ✅ SHIPPED 2026-05-29 (`kw_note v4`, wiki commit `20e9143c`) `kwnote-cli-ux-cleanup-shipped-2026-05-29-kwnote-v4-wiki-comm` — done 2026-05-29
-- [x] 4. Fill the 350 missing `pub_year` values — ✅ SHIPPED 2026-05-27 `fill-the-350-missing-pubyear-values-shipped-2026-05-27` — done 2026-05-27
-- [x] v1.8.0 BACKLOG — `datetime.utcnow()` deprecation in calibration v2 (carried from §11w; fixed in per-quote_v1 not yet ported back). Sister … `v1.8.0-backlog-datetime.utcnow-deprecation-in-calibration-v2` — dropped
-- [x] `datetime.utcnow()` deprecation in `backfill_row_class_v1.py` (raised 2026-06-18 PM-3). The script emitted Python 3.12+ … `datetime.utcnow-deprecation-in-backfillrowclassv1.py-raised` — dropped
-- [x] 2026-06-18 #3 — Git LFS migration plan for `data/embeddings.parquet` (raised 2026-06-17 EOD). 63.41 MB at v1.6.2; exceeds GitHub's 50 MB … `2026-06-18-3-git-lfs-migration-plan-for-data-embeddings.parq` — dropped
-- [x] 2. Bucket C+D prescience scoring — superseded by cloud-scoring pivot `bucket-c-d-prescience-scoring-superseded-by-cloud-scoring-pi` — dropped
-- [x] 3. Cloud-LLM confidence sweep — partly superseded `cloud-llm-confidence-sweep-partly-superseded` — dropped
-- [x] 6. Permanent Notes workflow (`kw_note.py`) — ✅ v1 shipped, ✅ v2 bug-fixed, in v1.5 expansion `permanent-notes-workflow-kwnote.py-v1-shipped-v2-bug-fixed-i` — done
-- [x] 11d. Identify the 1 remaining `[DEFERRED]` study + the 1 `NULL`-prescience study `identify-the-1-remaining-deferred-study-the-1-null-prescienc` — done
-- [x] 11i. Fix `datetime.utcnow()` deprecation in `roll_up_prescience_v3.py` `fix-datetime.utcnow-deprecation-in-rolluppresciencev3.py` — dropped
+- [x] v1.8.0 BACKLOG — `clean_blog_artifacts_from_quotes_v1.py` (raised 2026-06-19 PM §11x; PARTIAL 2026-06-24). 11 rows in … `v1.8.0-backlog-cleanblogartifactsfromquotesv1.py-raised-2026` — done 2026-12-24
+- [x] v1.8.0 BACKLOG — `_master_studies.csv` row delta 1452→1453 (raised 2026-06-19 PM §11x). Phase 1 reported 1453 studies — one above the … `v1.8.0-backlog-masterstudies.csv-row-delta-1452-1453-raised` — done 2026-12-24
+- [x] v1.8.0 BACKLOG — `v_studies_with_high_prescience` count 124→865 investigation (raised 2026-06-19 PM §11x). The view returned 865 rows at … `v1.8.0-backlog-vstudieswithhighprescience-count-124-865-inve` — done 2026-12-24
+- [x] v1.8.0 BACKLOG — `kastner-archive-pipeline` skill update: kw ask + per-quote chunking + bge-m3 chunk-size rule (raised 2026-06-19 PM §11x). … `v1.8.0-backlog-kastner-archive-pipeline-skill-update-kw-ask` — done 2026-12-24
+- [x] v1.8.0 BACKLOG — quote-`<row_id>` slug convention documentation (raised 2026-06-19 PM §11x). Per-quote wiki pages slug as `quote-<row_id>`. … `v1.8.0-backlog-quote-rowid-slug-convention-documentation-rai` — done 2026-12-24
+- [x] v1.8.0 BACKLOG — Phase B P1 parse-fail forensic (carried from §11w). P1 tiebreaker parse-failed at 5/47 = 10.6% (rows 1146, 1173, 171, … `v1.8.0-backlog-phase-b-p1-parse-fail-forensic-carried-from-1` — done 2026-12-24
+- [x] v1.8.0 BACKLOG — 5-row tiebreaker spot-check (carried from §11w). Manual review of tiebreaker-flipped rows: 731, 872, 873 medium→high; 933 … `v1.8.0-backlog-5-row-tiebreaker-spot-check-carried-from-11w.` — done 2026-12-24
+- [x] v1.8.0 BACKLOG — E-class admit-orphan documentation (raised 2026-06-19 AM-3 from Q1 triage). 8 P1-admitted rows whose headlines are cited … `v1.8.0-backlog-e-class-admit-orphan-documentation-raised-202` — done 2026-12-24
+- [x] `_master_observations.csv` 14-col schema migration audit (raised 2026-06-18 PM-3 during cutover pre-commit). Pre-commit `git status` showed … `masterobservations.csv-14-col-schema-migration-audit-raised` — done 2026-12-24
+- [x] `kastner-archive-pipeline` skill update: detect-and-backfill mode for ship-gate scripts (raised 2026-06-18 PM-3). F3 dry-run aborted with … `kastner-archive-pipeline-skill-update-detect-and-backfill-mo` — done 2026-12-24
+- [x] §11v `_master_player_rebuttals.csv` move-to-root (raised 2026-06-13 PM, WITHDRAWN from tonight's EOD pending preauthorization). 9 other … `11v-masterplayerrebuttals.csv-move-to-root-raised-2026-06-13` — done 2026-12-24
+- [x] §11v Skill amendments for D3 standing rule (raised 2026-06-13 PM). Add to `kastner-archive-pipeline` and `kastner-github` skills: … `11v-skill-amendments-for-d3-standing-rule-raised-2026-06-13` — done 2026-12-24
+- [x] §11u-cont-tail Reconcile +49 master_technologies vs +48 wiki technology pages (1 short, raised 2026-06-13 AM). Phase 1+2 added 49 tech rows … `11u-cont-tail-reconcile-49-mastertechnologies-vs-48-wiki-tec` — done 2026-12-24
+- [x] §11u-cont-tail Investigate `wiki/technologies/tech-006.md` (raised 2026-06-13 AM). Filename pattern `tech-NNN` is a fallback slug, … `11u-cont-tail-investigate-wiki-technologies-tech-006.md-rais` — done 2026-12-24
+- [x] §11v-cont OCR-garbage study `ra-web-site-search-3910-sli-16eb05` (raised 2026-06-13 AM mid-session). Confirmed on Mac via shape-audit … `11v-cont-ocr-garbage-study-ra-web-site-search-3910-sli-16eb0` — done 2026-12-24
+- [x] Pass C observation-level prescience scoring on the 17 new transcripts (raised 2026-06-13 AM mid-session). Confirmed gap between two … `pass-c-observation-level-prescience-scoring-on-the-17-new-tr` — done 2026-12-24
+- [x] Migrate `datetime.utcnow()` to `datetime.now(datetime.UTC)` in apply scripts (raised 2026-06-13 AM during Pass B v2 apply). Python 3.12+ … `migrate-datetime.utcnow-to-datetime.nowdatetime.utc-in-apply` — done 2026-12-24
+- [x] §11p Git-author password leak postmortem (new, raised 2026-06-01) — write a forever-archive memo on the credential exposure: how `git … `11p-git-author-password-leak-postmortem-new-raised-2026-06-0` — done 2026-12-24
+- [x] 4a. Fix the pub_year date parser in `01_load_csvs_v2.py` `fix-the-pubyear-date-parser-in-01loadcsvsv2.py` — done 2026-12-24
+- [x] 4b. Full filename-vs-text year audit ("choice b" from v6 review) `full-filename-vs-text-year-audit-choice-b-from-v6-review` — done 2026-12-24
+- [x] 5. The 1,890 zero-occurrence entities + 1,323 zero-occurrence technologies `the-1-890-zero-occurrence-entities-1-323-zero-occurrence-tec` — done 2026-12-24
+- [x] 8. Canonical layout migration cleanup `canonical-layout-migration-cleanup` — done 2026-12-24
+- [x] 9. Schema contract enforcement `schema-contract-enforcement` — done 2026-12-24
+- [x] 9a. Embeddings / pages_manifest hygiene (discovered 2026-05-28 via kw_note v3) `embeddings-pagesmanifest-hygiene-discovered-2026-05-28-via-k` — done 2026-12-24
+- [x] 11e. Retry 11 failed Pass C observations `retry-11-failed-pass-c-observations` — done 2026-12-24
+- [x] 11h. Update `readme_prescience.md` with §8 evidence-layer subsection `update-readmeprescience.md-with-8-evidence-layer-subsection` — done 2026-12-24
+- [x] 11j. Resolve dual scripts directories (~/Desktop/Archive/aberdeen-group-archive/scripts/build/ vs /Archive/scripts/) `resolve-dual-scripts-directories-desktop-archive-aberdeen-gr` — done 2026-12-24
+- [x] 13. Incremental embeddings `incremental-embeddings` — done 2026-12-24
+- [x] 20. TPC entity slug normalization (raised 2026-06-07) `tpc-entity-slug-normalization-raised-2026-06-07` — done 2026-12-24
+- [x] 21. Memoir TPC content missing from entity/technology observations (raised 2026-06-07) `memoir-tpc-content-missing-from-entity-technology-observatio` — done 2026-12-24
+- [x] Trash stuck scratch folder (raised 2026-12-20). `~/Desktop/Archive/Perplexity_Only/transfer/bridge_test_extract_20261220/` (scratch copy of … `trash-stuck-scratch-folder-raised-2026-12-20.-desktop-archiv` — done 2026-12-24
+- [x] KW Notes render patch for `\n---\n` delimiter — the concat delimiter approved as Q4 will trigger `<hr>` if it lands mid-paragraph in an … `kw-notes-render-patch-for-n-n-delimiter-the-concat-delimiter` — done 2026-12-24
+- [x] `CANONICAL_IDS.md` back-fill for slugs formalized this session but not yet listed there: `oltp` (already implicitly canonical, add row); … `canonicalids.md-back-fill-for-slugs-formalized-this-session` — done 2026-12-24
+- [x] Phase D — full tech alias sweep (~130 clusters, ~328 aliases). Follows same pattern as Phase C-narrow but at scale. Schedule after Phase A … `phase-d-full-tech-alias-sweep-130-clusters-328-aliases.-foll` — done 2026-12-24
+- [x] Phase C-broad — full entity alias sweep (~150 clusters, ~388 aliases including Microsoft-11, Oracle-13, IBM-12+5, HP-7, Sybase-6, DEC-7, … `phase-c-broad-full-entity-alias-sweep-150-clusters-388-alias` — done 2026-12-24
+- [x] Phase E — `[DEFERRED]`/`[REVIEW]` → `Deferred Review` sentinel migration (281 entity rows). `phase-e-deferred-review-deferred-review-sentinel-migration-2` — done 2026-12-24
+- [x] Wire `07_audit_masters_v1.py` into `02_build_data_layer_v5.py` as a `subprocess.run` at the tail of Phase 2. Ship as … `wire-07auditmastersv1.py-into-02builddatalayerv5.py-as-a-sub` — done 2026-12-24
+- [x] Capture `kw note --help` full output + `which kw` + source-code dispatch for the `note` subcommand `capture-kw-note-help-full-output-which-kw-source-code-dispat` — done 2026-12-24
+- [x] Migrate the DECtp Plaza Hotel rebuttal (`kastner-author/notes/dectp_prescience_rationale_2026_06_13.md`) into the wiki via `kw note` `migrate-the-dectp-plaza-hotel-rebuttal-kastner-author-notes` — done 2026-12-24
+- [x] Confirm the migrated note is embedded by nomic-embed and queryable in `kastner.duckdb` `confirm-the-migrated-note-is-embedded-by-nomic-embed-and-que` — done 2026-12-24
 
-_Rendered 2026-12-23T21:01Z by render_worklist_v1.py_
+_Rendered 2026-12-24T16:38Z by render_worklist_v1.py_

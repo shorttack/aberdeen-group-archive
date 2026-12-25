@@ -1,0 +1,42 @@
+The Wayback Machine - https://web.archive.org/web/19981205164833/http://www.aberdeen.com:80/research/abstract/97090171.htm
+
+                                                       Abstract: Proﬁle
+
+               Perspecta, Inc. — September 1997
+
+               Dynamic Organization of Information
+               Assets
+               Aberdeen has been following the Information Age as it turns
+               into the Information Glut for some time. As companies amass
+               and capture more and more digital-based data, they create an
+               information warehouse that is dispersed and hard to manage.
+               Many innovators are aware of how important it is to be able to
+               easily track and locate pertinent information, and are
+               attempting to deliver solutions. Aberdeen research has found
+               one company that does it well. Perspecta, Inc. has developed a
+               unique, server-based technology that is similar to OLAP, only
+               it analyzes non-numeric information. Perspecta's technology
+               can be described as OLAP for Information, or OLAP-I.
+
+               Perspecta is pursuing several viable markets that are just now
+               starting to take advantage of the new mediums afforded by
+               Java and the Internet / intranets / extranets, yet are in need of a
+               more effective access format. Perspecta's technology analyzes
+               and deﬁnes complex relationships between disparate
+               information sources, and dynamically reorganizes that content
+               in real-time, based on users' behavior. With this OLAP-like
+               functionality, the Perspecta SmartContent system improves
+               and enhances the information access experience, increasing
+               customers' ROI. Perspecta elevates the user from the
+               traditional two-dimensional environment into a technology
+               that extends the digital metaphor to a new level. In
+               applications which would beneﬁt from a more effective
+               interface that actually broadens a user's experience and
+               exposure to material, Perspecta should be on the short list.
+
+                         Request a copy of this Aberdeen publication
+
+                                                                    Matt Nerney
+
+                                                                 Contact Aberdeen
+

@@ -1,1 +1,75 @@
-IyBXaS1GaSdzIE5ldyBTdGFuZGFyZDogODAyLjExYSBXaWxsIE9mZmVyIHRoZSBCZXN0IEJhbmR3aWR0aCBmb3IgdGhlIEJ1Y2sKCioqQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSDigJQgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSB2MTMqKgoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCAyMDAyLXdpLWZpLXMtbmV3LXN0YW5kYXJkLTgwMi0xMWEtd2lsbC1vZmZlci10aGUtYmVzdC1iLTc5NWYwYyB8CnwgVGl0bGUgfCBXaS1GaSdzIE5ldyBTdGFuZGFyZDogODAyLjExYSBXaWxsIE9mZmVyIHRoZSBCZXN0IEJhbmR3aWR0aCBmb3IgdGhlIEJ1Y2sgfAp8IEF1dGhvciB8IElzYWFjIFJvLCBQZXRlciBLYXN0bmVyIHwKfCBEYXRlIHwgSmFudWFyeSAyMDAyIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCB3aXJlbGVzcy1uZXR3b3JraW5nIHwKfCBNZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8IExpY2Vuc2UgfCBDQy1CWS00LjAgfAp8IEltcG9ydGFuY2UgfCBtZWRpdW0gfAp8IFJlbGV2YW5jZSB8IGxvdyB8CnwgUHJlc2NpZW5jZSB8IGxvdyB8CgojIyBBYnN0cmFjdAoKVGhpcyBJblNpZ2h0IGFkdmlzZXMgY29uc3VtZXJzIG9uIHRoZSBlbWVyZ2luZyA4MDIuMTFhIFdpLUZpIHN0YW5kYXJkIGFzIGEgY29tcGVsbGluZyBhbHRlcm5hdGl2ZSB0byA4MDIuMTFiIGZvciB3aXJlbGVzcyBob21lIG5ldHdvcmtpbmcsIG91dGxpbmluZyA4MDIuMTFhJ3MgaGlnaGVyIGJhbmR3aWR0aCBhbmQgY29zdC1wZXJmb3JtYW5jZSBhZHZhbnRhZ2VzLiBUaGUgc3R1ZHkgaGVscHMgY29uc3VtZXJzIHBsYW4gZm9yIDgwMi4xMWEgYWRvcHRpb24gYW5kIGlkZW50aWZpZXMgYW4gb3Bwb3J0dW5pdHkgZm9yIGhhcmR3YXJlIHZlbmRvcnMgdG8gZGVsaXZlciB0b21vcnJvdydzIHN0YW5kYXJkIHRvZGF5LgoKKipIaXN0b3JpY2FsIG5vdGU6KiogVGhpcyBzdHVkeSBpcyBhIG5vdGFibGUgY2FzZSBvZiBpbmNvcnJlY3QgcHJlc2NpZW5jZSBpbiB0aGUgQWJlcmRlZW4gYXJjaGl2ZS4gVGhlIG1hcmtldCBjaG9zZSBiYWNrd2FyZC1jb21wYXRpYmxlIDgwMi4xMWcgb3ZlciB0aGUgYmFuZHdpZHRoLXN1cGVyaW9yIGJ1dCBpbmNvbXBhdGlibGUgODAyLjExYS4gQnkgSnVuZSAyMDAzLCA4MDIuMTFnIHdhcyByYXRpZmllZCBhbmQgZG9taW5hdGVkIGNvbnN1bWVyIFdpLUZpIHNhbGVzLgoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBUYWJsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IHN0dWRpZXMuY3N2IHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggYXNzZXNzbWVudCByYXRpbmdzIHwKfCBlbnRpdGllcy5jc3YgfCAzIHwgTmFtZWQgb3JnYW5pemF0aW9ucyByZWZlcmVuY2VkIGluIHRoZSBzdHVkeSB8CnwgdGVjaG5vbG9naWVzLmNzdiB8IDUgfCBUZWNobm9sb2dpZXMgZXZhbHVhdGVkIG9yIG1lbnRpb25lZCB8Cnwgb2JzZXJ2YXRpb25zLmNzdiB8IDEzIHwgU3RydWN0dXJlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB3aXRoIG91dGNvbWVzIHwKfCBjb2Rlcy5jc3YgfCAxOSB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSBkZWZpbml0aW9ucyB8CgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvc3R1ZGllcy5jc3YnKSkKZW50aXRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvZW50aXRpZXMuY3N2JykpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS90ZWNobm9sb2dpZXMuY3N2JykpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykpCmNvZGVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL2NvZGVzLmNzdicpKQoKIyBTaG93IHRlY2hub2xvZ3kgbGlmZWN5Y2xlIHRyYW5zaXRpb25zCnByaW50KHRlY2hub2xvZ2llc1tbJ3RlY2hfbmFtZScsICdsaWZlY3ljbGVfYXRfc3R1ZHknLCAnbGlmZWN5Y2xlX2N1cnJlbnQnXV0udG9fc3RyaW5nKCkpCgojIENvbXBhcmUgcHJlZGljdGlvbnMgdnMgb3V0Y29tZXMKcHJlZGljdGlvbnMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ3ZpYWJpbGl0eS1wcmVkaWN0aW9uJ10Kb3V0Y29tZXMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2FjdHVhbC1vdXRjb21lJ10KcHJpbnQoZiJcblByZWRpY3Rpb25zOiB7bGVuKHByZWRpY3Rpb25zKX0sIE91dGNvbWVzOiB7bGVuKG91dGNvbWVzKX0iKQpgYGAKCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgQ2l0YXRpb24KCj4gUm8sIEkuICYgS2FzdG5lciwgUC5TLiAoMjAwMikuICpXaS1GaSdzIE5ldyBTdGFuZGFyZDogODAyLjExYSBXaWxsIE9mZmVyIHRoZSBCZXN0IEJhbmR3aWR0aCBmb3IgdGhlIEJ1Y2sqLiBBYmVyZGVlbiBHcm91cCBJblNpZ2h0LCBKYW51YXJ5IDIwMDIuCj4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTIxNTE5NDA1OC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wMS8wMTAyMDAwNC5odG0KPiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIHJlZ2lzdHJhdGlvbl0KPiBMaWNlbnNlOiBDQy1CWS00LjAgaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8KCiMjIE1ldGhvZG9sb2d5IFN1bW1hcnkKClRoaXMgQWJlcmRlZW4gSW5TaWdodCBlbXBsb3llZCB0ZWNobm9sb2d5IGFzc2Vzc21lbnQgYW5kIGluZHVzdHJ5IGFuYWx5c2lzIHRvIGFkdmlzZSBjb25zdW1lcnMgb24gdGhlIDgwMi4xMWEgdnMuIDgwMi4xMWIgc3RhbmRhcmRzIGNob2ljZSBpbiBlYXJseSAyMDAyLiBUaGUgc3R1ZHkgY29ycmVjdGx5IGFuYWx5emVkIDgwMi4xMWEncyB0ZWNobmljYWwgc3VwZXJpb3JpdHkgYnV0IGZhaWxlZCB0byBhY2NvdW50IGZvciB0aGUgbWFya2V0IHBvd2VyIG9mIGJhY2t3YXJkIGNvbXBhdGliaWxpdHkg4oCUIHdoaWNoIGRyb3ZlIHRoZSBldmVudHVhbCA4MDIuMTFnIHZpY3RvcnkuCg==
+# Wi-Fi's New Standard: 802.11a Will Offer the Best Bandwidth for the Buck
+
+**Aberdeen Group Archive — Frictionless Data Package v13**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2002-wi-fi-s-new-standard-802-11a-will-offer-the-best-b-795f0c |
+| Title | Wi-Fi's New Standard: 802.11a Will Offer the Best Bandwidth for the Buck |
+| Author | Isaac Ro, Peter Kastner |
+| Date | January 2002 |
+| Type | market-study |
+| Domain | wireless-networking |
+| Methodology | industry-analysis, technology-assessment, competitive-profiling, expert-opinion |
+| License | CC-BY-4.0 |
+| Importance | medium |
+| Relevance | low |
+| Prescience | low |
+
+## Abstract
+
+This InSight advises consumers on the emerging 802.11a Wi-Fi standard as a compelling alternative to 802.11b for wireless home networking, outlining 802.11a's higher bandwidth and cost-performance advantages. The study helps consumers plan for 802.11a adoption and identifies an opportunity for hardware vendors to deliver tomorrow's standard today.
+
+**Historical note:** This study is a notable case of incorrect prescience in the Aberdeen archive. The market chose backward-compatible 802.11g over the bandwidth-superior but incompatible 802.11a. By June 2003, 802.11g was ratified and dominated consumer Wi-Fi sales.
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata with assessment ratings |
+| entities.csv | 3 | Named organizations referenced in the study |
+| technologies.csv | 5 | Technologies evaluated or mentioned |
+| observations.csv | 13 | Structured analytical observations with outcomes |
+| codes.csv | 19 | Controlled vocabulary definitions |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+# Show technology lifecycle transitions
+print(technologies[['tech_name', 'lifecycle_at_study', 'lifecycle_current']].to_string())
+
+# Compare predictions vs outcomes
+predictions = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"\nPredictions: {len(predictions)}, Outcomes: {len(outcomes)}")
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Ro, I. & Kastner, P.S. (2002). *Wi-Fi's New Standard: 802.11a Will Offer the Best Bandwidth for the Buck*. Aberdeen Group InSight, January 2002.
+> Archived: https://web.archive.org/web/20021215194058/http://www.aberdeen.com:80/ab_abstracts/2002/01/01020004.htm
+> Dataset DOI: [pending Zenodo registration]
+> License: CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+
+## Methodology Summary
+
+This Aberdeen InSight employed technology assessment and industry analysis to advise consumers on the 802.11a vs. 802.11b standards choice in early 2002. The study correctly analyzed 802.11a's technical superiority but failed to account for the market power of backward compatibility — which drove the eventual 802.11g victory.

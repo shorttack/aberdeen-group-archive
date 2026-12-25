@@ -1,5 +1,5 @@
 "tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
-"erp-1998","Enterprise Resource Planning (ERP)","application","multiple","1990-present","mature","active","decision-maker-erp-services-805ce8","SAP/Oracle/Baan/JDE/PeopleSoft era; evolved into cloud ERP"
+"erp","Enterprise Resource Planning (ERP)","application","multiple","1990-present","mature","active","decision-maker-erp-services-805ce8","SAP/Oracle/Baan/JDE/PeopleSoft era; evolved into cloud ERP"
 "windows-nt","Microsoft Windows NT","platform","Microsoft","1993-2000","emerging","obsolete","decision-maker-erp-services-805ce8","Positioned as ERP platform; superseded by Windows 2000/Server 2003"
 "supply-chain-management","Supply Chain Management (SCM)","application","multiple","1995-present","emerging","active","decision-maker-erp-services-805ce8","Predicted ERP evolution path; now a major independent software category"
 "electronic-commerce-1998","Electronic Commerce (1998)","platform","multiple","1996-2005","emerging","active","decision-maker-erp-services-805ce8","Early e-commerce integration with ERP; evolved into modern digital commerce"

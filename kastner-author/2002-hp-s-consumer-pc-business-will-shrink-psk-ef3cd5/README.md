@@ -1,1 +1,79 @@
-IyBIUCdzIENvbnN1bWVyIFBDIEJ1c2luZXNzIFdpbGwgU2hyaW5rCgpBYmVyZGVlbiBHcm91cCBJblNpZ2h0IHwgTWFyY2ggMjksIDIwMDIgfCBBdXRob3I6IFBldGVyIFMuIEthc3RuZXIKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgKipTdHVkeSBJRCoqIHwgMjAwMi1ocC1zLWNvbnN1bWVyLXBjLWJ1c2luZXNzLXdpbGwtc2hyaW5rLXBzay1lZjNjZDUgfAp8ICoqQXV0aG9yKiogfCBQZXRlciBTLiBLYXN0bmVyIHwKfCAqKkRhdGUqKiB8IE1hcmNoIDI5LCAyMDAyIHwKfCAqKlR5cGUqKiB8IEluU2lnaHQgfAp8ICoqRG9tYWluKiogfCBQQyBNYXJrZXQgLyBDb25zdW1lciBFbGVjdHJvbmljcyB8CnwgKipNZXRob2RvbG9neSoqIHwgSW5kdXN0cnkgQW5hbHlzaXMsIENvbXBldGl0aXZlIFByb2ZpbGluZyB8CnwgKipMaWNlbnNlKiogfCBDQy1CWS00LjAgfAp8ICoqUHJlc2NpZW5jZSoqIHwgbWVkaXVtIHwKCi0tLQoKIyMgQWJzdHJhY3QKCkZvbGxvd2luZyB0aGUgSFAtQ29tcGFxIG1lcmdlciByYXRpb25hbGUgdGhhdCBjb21iaW5lZCB2b2x1bWUgd291bGQgeWllbGQgYmV0dGVyIFBDIG1hcmdpbnMsIEFiZXJkZWVuIGNoYWxsZW5nZXMgdGhpcyBhc3N1bXB0aW9uOiBwb3N0LW1lcmdlciBIUCdzIHVuaXQgdm9sdW1lcyB3aWxsIGFjdHVhbGx5IGJlIGxlc3MgdGhhbiB0aGUgc3VtIG9mIHNlcGFyYXRlIENvbXBhcSBhbmQgSFAgbGV2ZWxzLiBUaGlzIEluU2lnaHQgZXhhbWluZXMgaG93IEhQIGlzIGxpa2VseSB0byBmYXJlIGluIGJ1c2luZXNzIGFuZCByZXRhaWwvY29uc3VtZXIgUEMgbWFya2V0cywgcHJlZGljdGluZyBjb25zdW1lciBQQyBidXNpbmVzcyBjb250cmFjdGlvbiByYXRoZXIgdGhhbiB0aGUgZXhwYW5zaW9uIHByb21pc2VkIGJ5IEhQIG1hbmFnZW1lbnQuCgotLS0KCiMjIERhdGEgVGFibGVzIFN1bW1hcnkKCnwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18CnwgYGRhdGEvc3R1ZGllcy5jc3ZgIHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgNiB8IEhQLCBDb21wYXEsIERlbGwsIEludGVsLCBBYmVyZGVlbiBHcm91cCwgSFAgSW5jLiB8CnwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCAzIHwgQ29uc3VtZXIgUEMsIEJ1c2luZXNzIFBDLCBJbnRlbCB4ODYgfAp8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgMTMgfCBTdHJ1Y3R1cmVkIGFuYWx5dGljYWwgb2JzZXJ2YXRpb25zIHwKfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMTggfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKLS0tCgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvc3R1ZGllcy5jc3YnKSkKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL29ic2VydmF0aW9ucy5jc3YnKSkKCiMgU2hvdyBwcmVkaWN0aW9uIHZzIG91dGNvbWVzCnByZWRzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddID09ICd2aWFiaWxpdHktcHJlZGljdGlvbiddCm91dGNvbWVzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddID09ICdhY3R1YWwtb3V0Y29tZSddCnByaW50KGYiUHJlZGljdGlvbnM6IHtsZW4ocHJlZHMpfSwgT3V0Y29tZXM6IHtsZW4ob3V0Y29tZXMpfSIpCnByaW50KGYiUHJlc2NpZW5jZToge3N0dWRpZXNbJ3ByZXNjaWVuY2UnXS5pbG9jWzBdfSIpCmBgYAoKLS0tCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCj4gS2FzdG5lciwgUC5TLiAoMjAwMikuICpIUCdzIENvbnN1bWVyIFBDIEJ1c2luZXNzIFdpbGwgU2hyaW5rKi4gQWJlcmRlZW4gR3JvdXAgSW5TaWdodCwgTWFyY2ggMjksIDIwMDIuCj4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTIxNTE5MjkwMi9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wNC8wNDAyMDAwMi5odG0KPiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCj4gTGljZW5zZTogQ0MtQlktNC4wIOKAlCBodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLwoKLS0tCgojIyBNZXRob2RvbG9neSBTdW1tYXJ5CgpUaGlzIEluU2lnaHQgYXBwbGllZCBpbmR1c3RyeSBhbmFseXNpcyBhbmQgY29tcGV0aXRpdmUgcHJvZmlsaW5nIHRvIGNoYWxsZW5nZSBIUCdzIHN0YXRlZCBtZXJnZXIgcmF0aW9uYWxlIGF0IHRoZSB0aW1lIG9mIHRoZSBIUC1Db21wYXEgY2xvc2luZy4gS2FzdG5lcidzIGFuYWx5c2lzIGNvcnJlY3RseSBpZGVudGlmaWVkIG5lYXItdGVybSBjb25zdW1lciBQQyB2b2x1bWUgaGVhZHdpbmRzIChEZWxsIG92ZXJ0b29rIEhQIGluIDIwMDMpIGJ1dCBIUCB1bHRpbWF0ZWx5IHJlY292ZXJlZCBQQyBtYXJrZXQgbGVhZGVyc2hpcCBieSAyMDA0LCBtYWtpbmcgdGhlIHByZWRpY3Rpb24gcGFydGlhbGx5IGNvcnJlY3QuIFRoZSBzdHVkeSBpbGx1c3RyYXRlcyBBYmVyZGVlbidzIHdpbGxpbmduZXNzIHRvIHRha2UgY29udHJhcmlhbiBwb3NpdGlvbnMgb24gaGlnaC1wcm9maWxlIGluZHVzdHJ5IGV2ZW50cy4K
+# HP's Consumer PC Business Will Shrink
+
+Aberdeen Group InSight | March 29, 2002 | Author: Peter S. Kastner
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 2002-hp-s-consumer-pc-business-will-shrink-psk-ef3cd5 |
+| **Author** | Peter S. Kastner |
+| **Date** | March 29, 2002 |
+| **Type** | InSight |
+| **Domain** | PC Market / Consumer Electronics |
+| **Methodology** | Industry Analysis, Competitive Profiling |
+| **License** | CC-BY-4.0 |
+| **Prescience** | medium |
+
+---
+
+## Abstract
+
+Following the HP-Compaq merger rationale that combined volume would yield better PC margins, Aberdeen challenges this assumption: post-merger HP's unit volumes will actually be less than the sum of separate Compaq and HP levels. This InSight examines how HP is likely to fare in business and retail/consumer PC markets, predicting consumer PC business contraction rather than the expansion promised by HP management.
+
+---
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata |
+| `data/entities.csv` | 6 | HP, Compaq, Dell, Intel, Aberdeen Group, HP Inc. |
+| `data/technologies.csv` | 3 | Consumer PC, Business PC, Intel x86 |
+| `data/observations.csv` | 13 | Structured analytical observations |
+| `data/codes.csv` | 18 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+# Show prediction vs outcomes
+preds = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(preds)}, Outcomes: {len(outcomes)}")
+print(f"Prescience: {studies['prescience'].iloc[0]}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Kastner, P.S. (2002). *HP's Consumer PC Business Will Shrink*. Aberdeen Group InSight, March 29, 2002.
+> Archived: https://web.archive.org/web/20021215192902/http://www.aberdeen.com:80/ab_abstracts/2002/04/04020002.htm
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+
+---
+
+## Methodology Summary
+
+This InSight applied industry analysis and competitive profiling to challenge HP's stated merger rationale at the time of the HP-Compaq closing. Kastner's analysis correctly identified near-term consumer PC volume headwinds (Dell overtook HP in 2003) but HP ultimately recovered PC market leadership by 2004, making the prediction partially correct. The study illustrates Aberdeen's willingness to take contrarian positions on high-profile industry events.

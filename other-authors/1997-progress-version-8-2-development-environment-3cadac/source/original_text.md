@@ -1,1 +1,90 @@
-IyBQcm9ncmVzcyBWZXJzaW9uIDguMiBEZXZlbG9wbWVudCBFbnZpcm9ubWVudAoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5ODEyMDYxMzA3NTYvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvcmVzZWFyY2gvYWJzdHJhY3QvOTcwOTAxNTkuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMTk5Ny0wOS0wMQo+IEF1dGhvcjogQWJlcmRlZW4gR3JvdXAgKEthcmVuIEQuIE1vc2VyKQoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0Cgo+ICoqW09DUiBxdWFsaXR5OiBhYnN0cmFjdC1vbmx5IOKAlCBzb3VyY2UgZG9jdW1lbnQgaXMgYSBzaG9ydCBhYnN0cmFjdCAoMjM1IHdvcmRzKTsgZnVsbCBzdHVkeSB0ZXh0IHdhcyBub3QgY2FwdHVyZWQgaW4gdGhlIGFyY2hpdmVkIHBhZ2VdKioKCiMjIyBBYnN0cmFjdDogUHJvZmlsZQoKKipQcm9ncmVzcyBTb2Z0d2FyZSBDb3JwLioqCioqUHJvZ3Jlc3MgVmVyc2lvbiA4LjIgRGV2ZWxvcG1lbnQgRW52aXJvbm1lbnQqKgoKQWJlcmRlZW4gcmVzZWFyY2ggaGFzIHNob3duIHRoYXQgc2NhbGFiaWxpdHkgaW4gZGF0YS1pbnRlbnNpdmUgYXBwbGljYXRpb25zLCBmbGV4aWJpbGl0eSBpbiBpbnRlZ3JhdGluZyBtdWx0aXBsZSBzdXBwbGllcidzIHRlY2hub2xvZ2llcywgYW5kIHRoZSBhYmlsaXR5IHRvIGxldmVyYWdlIGV4aXN0aW5nIHN5c3RlbXMgYW5kIGV4cGVydGlzZSB3aGlsZSBzdGlsbCBpbmNvcnBvcmF0aW5nIG5ldyB0ZWNobm9sb2d5ICJjb21wb25lbnRzIiBhdCBhIHJlYXNvbmFibGUgcGFjZSBhcmUga2V5IGZhY3RvcnMgaW5mbHVlbmNpbmcgYXBwbGljYXRpb24gZGV2ZWxvcG1lbnQgYW5kIGRhdGFiYXNlIHRlY2hub2xvZ3kgYnV5ZXJzIHRvZGF5LgoKVGh1cywgc2VyaW91cyBjb25zaWRlcmF0aW9ucyBmb3IgSVMgYnV5ZXJzIGluIGFzc2Vzc2luZyB1c2VmdWwgYXBwbGljYXRpb24gZGV2ZWxvcG1lbnQgZW52aXJvbm1lbnRzIChBREUpIGluY2x1ZGUgc3RhbmRhcmQgc2NhbGFiaWxpdHksIGZsZXhpYmlsaXR5LCBhbmQgcGVyZm9ybWFuY2UgbWVhc3VyZW1lbnRzIGFzIHdlbGwgYXMgbmV3IGlzc3Vlcywgc3VjaCBhcyBsZWdhY3kgYW5kIG5ldyB0ZWNobm9sb2d5IGludGVncmF0aW9uLCBzdXBwb3J0IGZvciBhcHBsaWNhdGlvbiAiY29tcG9uZW50cyIsIGEgbXVsdGl0aWVyZWQgYXJjaGl0ZWN0dXJlLCBhbmQgc3Ryb25nIE9MVFAgc3VwcG9ydC4gVGhlIHN1Y2Nlc3NmdWwgQURFIHNob3VsZCBhbHNvIHByb3ZpZGUgbG9uZy10ZXJtIGJlbmVmaXRzIHN1Y2ggYXMgY29tcHJlaGVuc2l2ZSBzb2Z0d2FyZS1saWZlY3ljbGUgc3VwcG9ydCBhbmQgZWZmZWN0aXZlIHByb2dyYW1tZXItcHJvZHVjdGl2aXR5IHRlY2huaXF1ZXMuCgpQcm9ncmVzcyBTb2Z0d2FyZSdzIFByb2dyZXNzIFZlcnNpb24gOC4yIEFERSwgYSBjbGllbnQtc2VydmVyIGRldmVsb3BtZW50IHRvb2xzZXQsIGFuZCB0aGUgUHJvZ3Jlc3MgcmVsYXRpb25hbCBkYXRhYmFzZSBlbmdpbmUsIGRyaXZlIGVmZmVjdGl2ZSBkZXZlbG9wbWVudCBhbmQgcGVyZm9ybWFuY2UgZmVhdHVyZXMgZGVlcCBpbnRvIHRoZSBkZXRhaWxzLiBWZXJzaW9uIDguMiBwcm92aWRlcyBudW1lcm91cyBkYXRhYmFzZSBwZXJmb3JtYW5jZSwgaGlnaC1hdmFpbGFiaWxpdHksIGFuZCBtYWludGFpbmFiaWxpdHkgZW5oYW5jZW1lbnRzLCBhcyB3ZWxsIGFzIGEgc3VpdGUgb2YgcG93ZXJmdWwgbmV3IHJlcG9ydGluZyB0b29scyBhbmQgZXh0ZW5kZWQgYXBwbGljYXRpb24gZGVwbG95bWVudCBvcHRpb25zLCBzdWNoIGFzIGludGVyb3BlcmFiaWxpdHkgd2l0aCBWaXN1YWwgQmFzaWMgYXBwbGljYXRpb25zLiBBYmVyZGVlbidzIGNvbmNsdXNpb24gaXMgdGhhdCBQcm9ncmVzcyA4LjIgYnJpbmdzIG5ldyBwZXJmb3JtYW5jZSBhbmQgc2NhbGFiaWxpdHkgaW1wcm92ZW1lbnRzIHRvIHVzZXJzIHRoYXQgYWxsb3cgdGhlbSB0byBzY2FsZSBwcm92ZW4gYXBwbGljYXRpb25zIHVwIGludG8gdGhlIGVudGVycHJpc2UgYW5kIGF0IHRoZSBzYW1lIHRpbWUgZXhwbG9pdCBpbm5vdmF0aXZlIHRlY2hub2xvZ3kgYW5kIHBsYXRmb3Jtcywgc3VjaCBhcyBKYXZhIGFuZCB0aGUgV2ViLCBmb3IgYnVpbGRpbmcgbmV3IGFwcGxpY2F0aW9ucy4KCioqS2FyZW4gRC4gTW9zZXIqKgpDb250YWN0IEFiZXJkZWVuCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IHByb2dyZXNzLXZlcnNpb24tOC0yLWRldmVsb3BtZW50LWVudmlyb25tZW50LTNjYWRhYyB8CnwgdGl0bGUgfCBQcm9ncmVzcyBWZXJzaW9uIDguMiBEZXZlbG9wbWVudCBFbnZpcm9ubWVudCB8CnwgYXV0aG9yIHwgQWJlcmRlZW4gR3JvdXAgKEthcmVuIEQuIE1vc2VyKSB8CnwgZGF0ZSB8IDE5OTctMDktMDEgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgYXBwbGljYXRpb24tZGV2ZWxvcG1lbnQtZW52aXJvbm1lbnRzIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzIHwKfCBzb3VyY2VfZmlsZSB8IDE5OTcgUHJvZ3Jlc3MgVmVyc2lvbiA4LjIgRGV2ZWxvcG1lbnQgRW52aXJvbm1lbnQgcHIucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgZXZhbHVhdGVzIFByb2dyZXNzIFNvZnR3YXJlJ3MgVmVyc2lvbiA4LjIgYXBwbGljYXRpb24gZGV2ZWxvcG1lbnQgZW52aXJvbm1lbnQgKEFERSkgYW5kIHJlbGF0aW9uYWwgZGF0YWJhc2UgZW5naW5lIGFnYWluc3Qga2V5IElTIGJ1eWVyIGNyaXRlcmlhIGluY2x1ZGluZyBzY2FsYWJpbGl0eSwgZmxleGliaWxpdHksIGxlZ2FjeSBpbnRlZ3JhdGlvbiwgYW5kIG11bHRpLXRpZXIgYXJjaGl0ZWN0dXJlLiBUaGUgc3R1ZHkgY29uY2x1ZGVzIHRoYXQgUHJvZ3Jlc3MgOC4yIGRlbGl2ZXJzIG1lYW5pbmdmdWwgcGVyZm9ybWFuY2UgYW5kIHNjYWxhYmlsaXR5IGltcHJvdmVtZW50cyBlbmFibGluZyBlbnRlcnByaXNlLXNjYWxlIGRlcGxveW1lbnQgd2hpbGUgc2ltdWx0YW5lb3VzbHkgc3VwcG9ydGluZyBlbWVyZ2luZyBKYXZhIGFuZCBXZWIgcGxhdGZvcm1zLiBBYmVyZGVlbiBwb3NpdGlvbnMgUHJvZ3Jlc3MgOC4yIGFzIG1lZXRpbmcgdGhlIGNvcmUgcmVxdWlyZW1lbnRzIG9mIHNlcmlvdXMgQURFIGJ1eWVycyBpbiAxOTk3LgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgbWVkaXVtIHwgQWJlcmRlZW4gR3JvdXAncyBwcm9kdWN0IHByb2ZpbGUgb2YgUHJvZ3Jlc3MgOC4yIHByb3ZpZGVkIGluZGVwZW5kZW50IGFuYWx5c3QgdmFsaWRhdGlvbiBmb3IgYSBtaWQtdGllciBBREUgdmVuZG9yIGNvbXBldGluZyBhZ2FpbnN0IGxhcmdlciBwbGF5ZXJzOyB1c2VmdWwgdG8gSVMgYnV5ZXJzIGV2YWx1YXRpbmcgYXBwbGljYXRpb24gZGV2ZWxvcG1lbnQgdG9vbHNldHMgaW4gdGhlIGxhdGUtMTk5MHMgY2xpZW50LXNlcnZlciBtYXJrZXQuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbG93IHwgUHJvZ3Jlc3MgU29mdHdhcmUgcmVtYWlucyBhY3RpdmUgKE5BU0RBUTogUFJHUykgYnV0IGl0cyBPcGVuRWRnZSBwbGF0Zm9ybSAoc3VjY2Vzc29yIHRvIFByb2dyZXNzIDRHTC84LjIpIHNlcnZlcyBhIGxlZ2FjeSBpbnN0YWxsZWQgYmFzZTsgdGhlIHNwZWNpZmljIDguMiBBREUgYmVuY2htYXJrcyBhbmQgY2xpZW50LXNlcnZlciBhcmNoaXRlY3R1cmFsIGNvbnRleHQgYXJlIG5vdyBwcmltYXJpbHkgb2YgaGlzdG9yaWNhbCBpbnRlcmVzdC4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbWVkaXVtIHwgQWJlcmRlZW4gcHJlZGljdGVkIFByb2dyZXNzIDguMiB3b3VsZCBlbmFibGUgZW50ZXJwcmlzZSBzY2FsaW5nIGFuZCBzdXBwb3J0IEphdmEvV2ViIHBsYXRmb3JtcyDigJQgUHJvZ3Jlc3MgT3BlbkVkZ2UgZGlkIGV2b2x2ZSB0byBzdXBwb3J0IHdlYiBkZXBsb3ltZW50IGFuZCByZW1haW5zIGNvbW1lcmNpYWxseSBhY3RpdmUsIHZhbGlkYXRpbmcgdGhlIHNjYWxhYmlsaXR5IGFuZCBsb25nZXZpdHkgcHJlZGljdGlvbiwgdGhvdWdoIHRoZSBwcm9kdWN0IG5ldmVyIGFjaGlldmVkIGJyb2FkIGVudGVycHJpc2UgZG9taW5hbmNlLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIEphdmEgYW5kIFdlYiBwbGF0Zm9ybSBhZG9wdGlvbiB0cmFqZWN0b3J5Ci0gKipDbGFpbWVkOioqIFByb2dyZXNzIDguMiBwb3NpdGlvbmVkIHRvIGV4cGxvaXQgSmF2YSBhbmQgV2ViIGZvciBidWlsZGluZyBuZXcgYXBwbGljYXRpb25zCi0gKipZZWFyOioqIDE5OTcKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMToqKiBKYXZhIGFuZCBXZWIgcGxhdGZvcm0gYWRvcHRpb24KLSAqKlJlc3VsdDoqKiBQcm9ncmVzcyBPcGVuRWRnZSBkZXZlbG9wZWQgV2ViU3BlZWQgYW5kIEphdmEgaW50ZXJvcGVyYWJpbGl0eSB0aHJvdWdoIGVhcmx5IDIwMDBzOyBjb25maXJtZWQKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFByb2dyZXNzIE9wZW5FZGdlIChzdWNjZXNzb3IgdG8gOC4yKSBkaWQgZXh0ZW5kIHRvIHdlYi9KYXZhIHZpYSBPcGVuRWRnZSBXZWJTcGVlZCBhbmQgQXBwU2VydmVyOyB0aGUgcHJlZGljdGlvbiB3YXMgc3Vic3RhbnRpYXRlZAoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDIpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IFByb2dyZXNzIFNvZnR3YXJlIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIQ0wgVGVjaG5vbG9naWVzIC8gSGFydGUtSGFua3MgfAoKIyMjIFRlY2hub2xvZ2llcyBSZWZlcmVuY2VkICg0KQoKfCBUZWNobm9sb2d5IHwgQ2F0ZWdvcnkgfCBWZW5kb3IgfCBMaWZlY3ljbGUgKGF0IHN0dWR5KSB8IExpZmVjeWNsZSAoY3VycmVudCkgfAp8LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBQcm9ncmVzcyBWZXJzaW9uIDguMiBBREUgfCBwbGF0Zm9ybSB8IFByb2dyZXNzIFNvZnR3YXJlIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgUHJvZ3Jlc3MgUmVsYXRpb25hbCBEYXRhYmFzZSBFbmdpbmUgfCBwbGF0Zm9ybSB8IFByb2dyZXNzIFNvZnR3YXJlIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgSmF2YSB8IGxhbmd1YWdlIHwgU3VuIE1pY3Jvc3lzdGVtcyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBNaWNyb3NvZnQgVmlzdWFsIEJhc2ljIHwgbGFuZ3VhZ2UgfCBNaWNyb3NvZnQgfCBtYXR1cmUgfCBsZWdhY3ktc3VwcG9ydGVkIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTUKLSBCeSB0eXBlOiB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDUpLCBmcmFtZXdvcmstZmFjdG9yICg2KSwgdmlhYmlsaXR5LXByZWRpY3Rpb24gKDEpLCBhY3R1YWwtb3V0Y29tZSAoMSksIGV4cGVydC1vcGluaW9uICgxKSwgbWFya2V0LWRhdGEgKDApLCBiZW5jaG1hcmstcmVzdWx0ICgwKSwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDApCg==
+# Progress Version 8.2 Development Environment
+
+> Archived from: https://web.archive.org/web/19981206130756/http://www.aberdeen.com:80/research/abstract/97090159.htm
+> Original publication date: 1997-09-01
+> Author: Aberdeen Group (Karen D. Moser)
+
+---
+
+## Original Document Text
+
+> **[OCR quality: abstract-only — source document is a short abstract (235 words); full study text was not captured in the archived page]**
+
+### Abstract: Profile
+
+**Progress Software Corp.**
+**Progress Version 8.2 Development Environment**
+
+Aberdeen research has shown that scalability in data-intensive applications, flexibility in integrating multiple supplier's technologies, and the ability to leverage existing systems and expertise while still incorporating new technology "components" at a reasonable pace are key factors influencing application development and database technology buyers today.
+
+Thus, serious considerations for IS buyers in assessing useful application development environments (ADE) include standard scalability, flexibility, and performance measurements as well as new issues, such as legacy and new technology integration, support for application "components", a multitiered architecture, and strong OLTP support. The successful ADE should also provide long-term benefits such as comprehensive software-lifecycle support and effective programmer-productivity techniques.
+
+Progress Software's Progress Version 8.2 ADE, a client-server development toolset, and the Progress relational database engine, drive effective development and performance features deep into the details. Version 8.2 provides numerous database performance, high-availability, and maintainability enhancements, as well as a suite of powerful new reporting tools and extended application deployment options, such as interoperability with Visual Basic applications. Aberdeen's conclusion is that Progress 8.2 brings new performance and scalability improvements to users that allow them to scale proven applications up into the enterprise and at the same time exploit innovative technology and platforms, such as Java and the Web, for building new applications.
+
+**Karen D. Moser**
+Contact Aberdeen
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | progress-version-8-2-development-environment-3cadac |
+| title | Progress Version 8.2 Development Environment |
+| author | Aberdeen Group (Karen D. Moser) |
+| date | 1997-09-01 |
+| type | market-study |
+| subject_domain | application-development-environments |
+| methodology | industry-analysis |
+| source_file | 1997 Progress Version 8.2 Development Environment pr.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group evaluates Progress Software's Version 8.2 application development environment (ADE) and relational database engine against key IS buyer criteria including scalability, flexibility, legacy integration, and multi-tier architecture. The study concludes that Progress 8.2 delivers meaningful performance and scalability improvements enabling enterprise-scale deployment while simultaneously supporting emerging Java and Web platforms. Aberdeen positions Progress 8.2 as meeting the core requirements of serious ADE buyers in 1997.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Aberdeen Group's product profile of Progress 8.2 provided independent analyst validation for a mid-tier ADE vendor competing against larger players; useful to IS buyers evaluating application development toolsets in the late-1990s client-server market. |
+| **Relevance** | low | Progress Software remains active (NASDAQ: PRGS) but its OpenEdge platform (successor to Progress 4GL/8.2) serves a legacy installed base; the specific 8.2 ADE benchmarks and client-server architectural context are now primarily of historical interest. |
+| **Prescience** | medium | Aberdeen predicted Progress 8.2 would enable enterprise scaling and support Java/Web platforms — Progress OpenEdge did evolve to support web deployment and remains commercially active, validating the scalability and longevity prediction, though the product never achieved broad enterprise dominance. |
+
+### Prescience Detail
+
+**Prediction 1:** Java and Web platform adoption trajectory
+- **Claimed:** Progress 8.2 positioned to exploit Java and Web for building new applications
+- **Year:** 1997
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** Java and Web platform adoption
+- **Result:** Progress OpenEdge developed WebSpeed and Java interoperability through early 2000s; confirmed
+- **Confidence:** verified
+- **Notes:** Progress OpenEdge (successor to 8.2) did extend to web/Java via OpenEdge WebSpeed and AppServer; the prediction was substantiated
+
+### Entities Referenced (2)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Progress Software Corporation | company | active | — |
+| Aberdeen Group | firm | acquired | HCL Technologies / Harte-Hanks |
+
+### Technologies Referenced (4)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Progress Version 8.2 ADE | platform | Progress Software | mature | legacy-supported |
+| Progress Relational Database Engine | platform | Progress Software | mature | legacy-supported |
+| Java | language | Sun Microsystems | emerging | active |
+| Microsoft Visual Basic | language | Microsoft | mature | legacy-supported |
+
+### Observation Summary
+
+- Total observations: 15
+- By type: technology-assessment (5), framework-factor (6), viability-prediction (1), actual-outcome (1), expert-opinion (1), market-data (0), benchmark-result (0), strategy-classification (0)

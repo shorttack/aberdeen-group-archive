@@ -1,1 +1,42 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJDUk0gUmVkdXggLSBXZSBUb2xkIFlvdSBTbyIsCiAgImRlc2NyaXB0aW9uIjogIlRoaXMgQWJlcmRlZW4gR3JvdXAgUGVyc3BlY3RpdmUgY2hhbGxlbmdlcyB0aGUgcHJldmFpbGluZyBuYXJyYXRpdmUgdGhhdCBDUk0gaW1wbGVtZW50YXRpb25zIGZhaWwgdG8gZGVsaXZlciBST0ksIGFyZ3VpbmcgdGhhdCBoYW5kLXdyaW5naW5nIGluZHVzdHJ5IHB1bmRpdHMgcmVjeWNsZWQgZWFjaCBvdGhlcidzIG9waW5pb25zIHdpdGhvdXQgcHJpbWFyeSByZXNlYXJjaC4gQnkgTWF5IDIwMDMsIEFiZXJkZWVuIGhhZCBwdWJsaXNoZWQgdGhlIGZpcnN0IGNvbXByZWhlbnNpdmUgc3R1ZHkgb2YgYSBsYXJnZSBDUk0gY2xpZW50IGJhc2UsIGRvY3VtZW50aW5nIGNsZWFyIGV2aWRlbmNlIG9mIHZhbHVlIGRlbGl2ZXJ5IGFuZCBhbGlnbmluZyB3aXRoIEJ1c2luZXNzV2VlaydzIGNvbnRlbXBvcmFuZW91cyBlLWJ1c2luZXNzIHNwZWNpYWwgc2VjdGlvbi4gVGhlIHN0dWR5IGFzc2VydHMgdGhhdCBubyAkMTUgYmlsbGlvbiBpbmR1c3RyeSBjb3VsZCBleGlzdCB3aXRob3V0IGRlbGl2ZXJpbmcgZ2VudWluZSBidXNpbmVzcyB2YWx1ZS4iLAogICJjcmVhdG9yIjogewogICAgIkB0eXBlIjogIlBlcnNvbiIsCiAgICAibmFtZSI6ICJEZW5pcyBSLiBQb21icmlhbnQiCiAgfSwKICAicHVibGlzaGVyIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIKICB9LAogICJkYXRlUHVibGlzaGVkIjogIjIwMDMtMDUtMTIiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAiZGlzdHJpYnV0aW9uIjogWwogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgImNvbnRlbnRVcmwiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IgogICAgfQogIF0sCiAgImtleXdvcmRzIjogWwogICAgIkNSTSwgZW50ZXJwcmlzZS1zb2Z0d2FyZSwgUk9JIiwKICAgICJwZXJzcGVjdGl2ZSIsCiAgICAiQWJlcmRlZW4gR3JvdXAiLAogICAgIklUIHJlc2VhcmNoIiwKICAgICIyMDAzIgogIF0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMjAwMyIsCiAgInZhcmlhYmxlTWVhc3VyZWQiOiBbCiAgICAic3RyYXRlZ3ktY2xhc3NpZmljYXRpb24iLAogICAgInZpYWJpbGl0eS1wcmVkaWN0aW9uIiwKICAgICJ0ZWNobm9sb2d5LWFzc2Vzc21lbnQiLAogICAgImJlbmNobWFyay1yZXN1bHQiLAogICAgImFjdHVhbC1vdXRjb21lIiwKICAgICJtYXJrZXQtZGF0YSIsCiAgICAiZXhwZXJ0LW9waW5pb24iLAogICAgImZyYW1ld29yay1mYWN0b3IiCiAgXSwKICAidXJsIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDA0MDQwOTIzMDk0Mi9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMy8wNS8wNTAzMDAxMC5odG0iCn0=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "CRM Redux - We Told You So",
+  "description": "This Aberdeen Group Perspective challenges the prevailing narrative that CRM implementations fail to deliver ROI, arguing that hand-wringing industry pundits recycled each other's opinions without primary research. By May 2003, Aberdeen had published the first comprehensive study of a large CRM client base, documenting clear evidence of value delivery and aligning with BusinessWeek's contemporaneous e-business special section. The study asserts that no $15 billion industry could exist without delivering genuine business value.",
+  "creator": {
+    "@type": "Person",
+    "name": "Denis R. Pombriant"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "datePublished": "2003-05-12",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": [
+    "CRM, enterprise-software, ROI",
+    "perspective",
+    "Aberdeen Group",
+    "IT research",
+    "2003"
+  ],
+  "temporalCoverage": "2003",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "benchmark-result",
+    "actual-outcome",
+    "market-data",
+    "expert-opinion",
+    "framework-factor"
+  ],
+  "url": "https://web.archive.org/web/20040409230942/http://www.aberdeen.com:80/ab_abstracts/2003/05/05030010.htm"
+}

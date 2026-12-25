@@ -1,0 +1,482 @@
+The Wayback Machine - https://web.archive.org/web/19970604113338/http://www.aberdeen.com:80/secure/proﬁles/1997/cable/body.htm
+
+
+
+
+                                                  Cabletron Systems, Inc.
+                                                  35 Industrial Way
+                                                  Rochester, NH 03867-0505
+                                                  603-332-9400
+                                                  http://www.ctron.com
+
+                                                     Cabletron: Discovering the Beacon Under the
+                                                                       Basket
+                                                  Executive Overview
+
+                                                  Cabletron has always been a leader in LAN switch, VLAN, and network
+                                                  management technologies. As early as 1990, it invested in these technologies
+                                                  based on the belief that reducing network complexity would become a critical
+                                                  issue for LAN technology users. The company continues to invest in a broad
+                                                  range of networking solutions that are already the envy of its competitors.
+
+                                                  Cabletron is also making a strong ﬁnancial commitment to WAN technologies -
+                                                  signaling its awareness that continued success depends on repositioning the
+                                                  company for this market. Through a series of acquisitions, Cabletron has ﬁlled
+                                                  gaps in its current product line. More importantly, it is developing a strategy
+                                                  that will place it squarely in the emerging Public-Private Switched Network
+                                                  (PPSN) market.
+
+                                                  The Aberdeen Group believes signiﬁcant structural changes are occurring at
+                                                  Cabletron Systems. First and foremost is a new attitude toward marketing
+                                                  communications. After years of not being recognized for its technical vision
+                                                  and product excellence, Cabletron has decided to invest in marketing in order
+                                                  to extend the company's reputation beyond the Fortune 500.
+
+                                                  Positioning itself for a global presence, Cabletron has designed a geography
+                                                  expansion program to develop direct and indirect channels outside the U.S. To
+                                                  support this, the company is copying its successful Synergy Plus program,
+                                                  formed for European VAR development and now scheduled for implementation
+                                                  in the U.S., Canada, Latin America, and Asia/Paciﬁc.
+
+                                                  Perception Problems Become Management Priority
+
+                                                  In terms of perception, few companies have suffered as much as Cabletron
+                                                  Systems. Outside the Fortune 500, the company is generally regarded as just
+                                                  another hub equipment manufacturer. Few know of its record as both a
+                                                  technical visionary and product innovator. And to make matters worse,
+                                                  Cabletron often suffers twice. When the market ﬁnally catches up to its vision,
+                                                  few in the industry remember its innovative role.
+
+                                                  The company's history is ﬁlled with such examples. Today's trade press
+                                                  overﬂows with articles on virtual LANs (VLANs) and LAN switches, but few
+                                                  know that Cabletron started work on VLANs in 1990 and released its ﬁrst
+                                                  switches in 1992. There have been occasions when the company's leadership
+                                                  seemed downright odd - at least to those without its vision. When it decided to
+                                                  make Spectrum a market leader in network management, many wondered why
+                                                  the company had strayed outside its core business area. Critics did not know
+                                                  that a new concept, reduced network complexity, had become a design
+                                                  principle and goal at Cabletron. In 1990, few sensed the role that network
+                                                  management would play in reducing operational complexity for those using
+                                                  hubs, switches and VLANs.
+
+                                                  Aberdeen believes Cabletron's perception problem is partially due to its
+                                                  original target market focus, channel strategy, and marketing philosophy. For
+                                                  most of its history, Cabletron sold primarily to the Fortune 500 and used its
+                                                  own direct sales force to do so. In this narrowly deﬁned market, it ﬁrmly
+                                                  established its reputation for product excellence and leadership. Outside this
+                                                  exclusive group, however, few knew of its many accomplishments. Since it was
+                                                  so narrowly focused, Cabletron made few investments in generalized marketing
+                                                  campaigns that would have enhanced its corporate image or established its
+                                                  brand awareness.
+
+                                                  As part of a major effort to take the company to the next stage of business
+                                                  development - and update the market's perception of the company - Cabletron
+                                                  has put in place a broad set of initiatives. It has added depth to its executive
+ranks by hiring senior managers from outside the company. These newer
+executives in marketing, service and support, and channels management will
+have considerable inﬂuence over the way the company presents itself to the
+industry. Due to their presence, Aberdeen expects Cabletron's advertising tone
+will become more sophisticated and tenacious, rather than combative,
+spotlighting the company's strengths rather than the competition's weaknesses.
+
+One of these strengths is "reduced network complexity," and Cabletron plans to
+weave this concept into all of its new marketing and sales messages. Going
+beyond its traditional target audience of technical buyers, the company will
+direct this message at higher-level decision makers. By advertising in general
+business publications, the company will emphasize the strategic business
+beneﬁts of working with Cabletron and using its solutions.
+
+The WAN Strategy: Today and Tomorrow
+
+Aberdeen believes Cabletron Systems is in the process of repositioning the
+company to be an end-to-end network equipment provider. Toward this goal,
+Aberdeen sees Cabletron as engaged in a two-fold strategy. First, it is focused
+on delivering the solutions demanded by today's WAN market. Second, it is
+positioning itself to become a signiﬁcant player in an emerging market just on
+the horizon. Aberdeen calls this the Public-Private Switched Network (PPSN)
+market.
+
+Positioning for Today
+
+Many data service and equipment markets were envisioned in the late 1980's,
+but few achieved the acceptance or experienced the growth of the frame relay
+and remote access equipment markets. In order to serve these segments and
+establish a reputation as a WAN equipment provider, Cabletron embarked on a
+dual campaign of product development and corporate acquisitions. By
+acquiring Network Express and Netlink, Cabletron demonstrated its resolve to
+be a complete end-to-end LAN/WAN equipment provider.
+
+Aberdeen is impressed by the process Cabletron developed to screen candidates
+for acquisition. To be considered, companies had to share its ASIC, CPU, and
+software development philosophies. Through this approach, Cabletron has been
+able to quickly assimilate products from the acquired companies. For example,
+Network Express technology has already been integrated into the
+CyberSWITCH family of remote access products.
+
+Positioning for the Future: The PPSN Market
+
+A major evolutionary change is occurring in the networking industry - the
+movement toward what Aberdeen refers to as Public-Private Switched
+Networks or PPSN. In the PPSN market, equipment from one manufacturer
+will span the traditional boundary between the customer premises equipment
+(CPE) market and the public carrier market. Companies that have traditionally
+developed products only to the speciﬁcations of the carrier industry will enter
+the CPE market with LAN equipment. In turn, LAN manufacturers will build
+solutions that can be used as adjunct equipment to the Central Ofﬁce (CO)
+switches of local exchange and interexchange carriers. This trend can be seen in
+recent industry mergers such as Lucent Technology/Agile Networks and
+Cisco/Stratacom.
+
+The characteristics of the PPSN market are still unfolding, but Aberdeen
+believes the early competency requirements for success are evident. First,
+successful companies will require the ability to deliver integrated product lines
+that scale from the lower-end bandwidth requirements of the CPE market up to
+the high-end gigabit speeds of the carriers. Second, successful companies will
+need to deliver a network management platform that can span CPE and CO
+environments, thereby providing an integrated network management view of
+the deployed equipment. Third, successful companies will have to possess an
+agile corporate culture able to react quickly to the rapid changes that will occur
+in a still emerging market. Fourth, successful companies will require an
+empowering strategic vision that can provide both the courage to make the
+necessary investments and the fortitude to face potential failures.
+
+Aberdeen believes Cabletron Systems possesses all the required competencies
+for the ﬁrst phase of PPSN market success, and therefore ranks it in the top tier
+of suppliers who are positioning themselves for this market. All vendors,
+however, must face the challenges of the next market phase. Cabletron must
+prove it can develop the sales forces and channels to sell to the carrier and
+service provider markets.
+
+LAN Strategy: Enduring Philosophies
+
+Cabletron's corporate history has been in close phase with all major
+developments in the LAN equipment market. Starting with simple transceivers
+and progressing to LAN switches and VLANs, Cabletron quickly moved ahead
+to a leadership position in the industry. In 1990, at a time when most
+networking companies were still debating their entry into the intelligent hub
+market, Cabletron invested in SecureFast VLAN technology. At the same time,
+Cabletron began development of Spectrum, its market leading network
+management platform, on the belief that the management of networking
+equipment would be as important as the performance of the equipment itself.
+
+Although not immediately evident, a common engineering philosophy unites
+the early investments in VLAN and network management technologies.
+Cabletron has long been dedicated to the principle of reducing network
+complexity, and VLANs and network management are two technologies that do
+just that. For the future, Cabletron believes this principle is about to pay off.
+From its perspective, the era of selling networking "boxes" is about to end.
+Business requirements - speciﬁcally, the maintenance of orderly business
+processes - will be as important as the features, functions, and pricing of the
+solutions themselves. In this new era, three year equipment life-cycles will no
+longer be tolerated because forklift upgrades cripple a network and disrupt the
+normal business practices of a company. In addition, network support will
+become as large an expense factor as the initial capital cost of equipment.
+Cabletron believes it will succeed in this new era because its philosophy has
+always been to build easily upgradable solutions that also reduce the cost of
+managing and supporting a network.
+
+Many companies tout investment protection in their product descriptions. It has
+almost become a mandatory "check-off" term in marketing communications
+literature. Aberdeen believes that this term not only has meaning at Cabletron,
+but that the company has carried the concept to a new level. In an era of forklift
+upgrades, it is truly amazing that an MMAC chassis released in 1988 can be
+upgraded to technologies such as ATM, Fast Ethernet, and VLANs -
+technologies that did not exist when the ﬁrst chassis was shipped. None of
+Cabletron's competitors had solutions durable enough to survive these
+technology transitions.
+
+At Cabletron, investment protection extends beyond preserving value in
+equipment. It also means that new features and functions can be acquired
+through equipment upgrades that do not mandate uprooting an entire network.
+This, once again, emphasizes Cabletron's belief that business costs will be as
+important a factor as equipment costs in the new era of network selling.
+
+This philosophy extends to the SecureFast Switching Architecture, as can be
+seen in Cabletron's phased roll-out approach to VLAN capability.
+
+     In phase one, Cabletron upgrades a shared LAN or intelligent hub network
+     to a LAN switched environment. This eliminates bottlenecks and improves
+     network performance. Phase one is implemented by deploying Cabletron's
+     SmartSwitches - multiport LAN switches that support bridging and
+     switching capability, as well as RMON and support for broadcast storm
+     protection.
+
+     In phase two, a VLAN Manager is added to the network. Executing on an
+     NT or UNIX workstation, VLAN Manager is the ﬁrst step toward enabling
+     a VLAN. Networks can be partitioned into broadcast groups, and VLANs
+     can be created based on switch port number, MAC address, protocol type,
+     or application access. Through its GUI, VLAN Manager delivers drag-
+     and-drop reconﬁgurability to adds, moves, and changes.
+
+     Phase three enables virtual routing. Virtual routing combines the beneﬁts
+     of switching and routing. Packets can be routed across VLAN groups
+     without using a router. The virtual routing is distributed throughout the
+     network. "Real" routers can be redeployed as WAN access devices or as
+     edge routers.
+
+     In phase four, a centralized server is added to the network. This enables
+     SecureFast's policy-based security and accounting features. Policy-based
+     management delivers call-level control over the network. Privileges can be
+     granted to users based on time-of-day, day-of-week, and application
+     authorized criteria. Call accounting features let managers know exactly
+     how valuable network resources are being used.
+
+Acquisition Strategy
+
+For years, Cabletron was viewed as a "go it alone" company, a view that
+Aberdeen believes was not entirely correct. Cabletron executives said no such
+policy was ever in place. More accurately, Cabletron was conﬁdent it could stay
+abreast of changing market and product requirements because it reinvested 11%
+of revenue in R&D and employed over 1200 engineers. When the market
+changed radically, and in particular when it became clear that Cabletron needed
+a suite of WAN products quickly, the company was not hobbled by a "go it
+alone" culture. It made the necessary corporate acquisitions and rapidly
+delivered the products to market.
+
+Now that it is willing to acquire companies, Aberdeen believes future
+acquisitions will continue to be based on sound business principles. Cabletron's
+strategy is to make acquisitions that quickly ﬁll product line needs and deliver
+solutions to market faster than might be possible through internal development.
+Aberdeen believes Cabletron will not make acquisitions simply in order to
+eliminate competition or buy market share.
+
+Aberdeen is impressed by the quality of consideration in Cabletron's
+acquisition process. Not only must a company ﬁll a product need, it must also
+have an R&D and development philosophy that meshes with Cabletron's. All
+recent acquisitions - Netlink, Network Express, and Zeitnet - are companies
+that used Intel's i960 microprocessor - the same used by Cabletron. In addition,
+all had similar ASIC strategies and all had based their software development
+efforts on C++. Because it applied such technical criteria to the acquisition
+process, Cabletron quickly assimilated the products from these companies. It
+has avoided the major problem that can occur when companies expand their
+product lines through acquisitions - prolonged or failed product line integration.
+
+Marketing and Channels Strategy
+
+World/One
+
+Cabletron's traditional target market has been the Fortune 500, a segment it
+served with its direct sales force. From a geography perspective, Cabletron has
+been a U.S.-market focused company, typically generating over 70% of its
+revenue in that market space. Cabletron is now in the process of redeﬁning its
+addressable markets, channel strategy, and geography focus with World/One, its
+program to serve the Global 1000.
+
+World/One extends Cabletron's geography focus to include the U.S., Europe,
+Latin America, and Asia/Paciﬁc, and expands its addressable market to include
+the Global 1000 companies that do business across these geographies. The
+program is Cabletron's response to the changing business requirements of
+customers who now demand sales and product support, consistent pricing, and
+rapid distribution across the globe. World/One provides worldwide account
+support through a combination of direct and indirect channels.
+
+Direct channels are used on the belief that Global 1000 customers expect in-
+country Cabletron support capable of providing rapid response to sales and
+support issues. With a goal of resolving problems within twenty-four hours,
+Global 1000 customers have a single worldwide account manager empowered
+to activate Cabletron support at the country level. Cabletron believes this
+system allows it to monitor the status of an account worldwide while delivering
+consistent service to the account across all geographies.
+
+Indirect channels play an equally important role in Cabletron's strategy. The
+company is taking its Synergy Plus program worldwide. Developed in Europe,
+Synergy Plus will be introduced in the U.S., Latin America, Canada, and
+Asia/Paciﬁc.
+
+Synergy Plus
+Synergy Plus is a reseller program originally designed to penetrate the
+European market. Tasked to double revenue from this geography in two years,
+Synergy Plus is so successful that it is now Cabletron's model for VAR
+development across the globe.
+
+The philosophy behind Synergy Plus is to develop strategic resellers in each
+region, but on a country by country basis. Since markets as diverse as Western
+and Eastern Europe, the Commonwealth of Independent Countries, and the
+Middle East and Africa are each in different stages of development, the
+program focuses on ﬁnding resellers who can meet Cabletron's standard for
+excellence in local execution. This standard is set by Cabletron's multicultural
+management team, recruited to bring together the cultural strengths of North
+America, Europe, and Asia/Paciﬁc.
+
+The Product Lines
+
+SmartSwitch Family
+
+The SmartSwitch Family uses an ASIC-based switching engine that can support
+a 10 million packets per second forwarding rate and as many as 16,000 MAC
+addresses. The SmartSwitch Family delivers reliability through redundant links,
+built-in alarm thresholding, and RMON support. Scalable switching solutions
+are provided by the MMAC (MultiMedia Access Center), MMAC-Plus, and a
+Workgroup SmartSwitch. Through its per-port RMON support, SmartSwitches
+embed extensive network management trend analysis tools. Its extensive uplink
+capabilities permit migration to FDDI, ATM, Fast Ethernet, and Gigabit
+Ethernet using the same switching platform. Since it is based on common ASIC
+technology, the SmartSwitch family is tightly integrated and easily upgraded.
+
+SmartSwitches provide fault tolerance through redundant power supplies,
+redundant cooling, and redundant media links. Based on a high-performance
+ASIC design, SmartSwitches deliver scalability through a non-blocking switch
+fabric that supports distributed processing and management. SmartSwitches are
+designed for modularity, allowing for the addition of existing and emerging
+technologies within the same platform. Because of Cabletron's belief in long
+product cycles, SmartSwitches deliver investment protection that allows the
+same chassis to transition from traditional switching to VLAN functionality
+with a simple ﬁrmware upgrade.
+
+The SmartSwitch product line is implemented across all major hub families:
+
+     MMAC-Plus: Through an integrated packet- and cell-switched backplane,
+     MMAC-Plus is designed for use in large corporate networks. It provides a
+     clean migration path to high-speed broadband switching technologies. The
+     MMAC-Plus supports Ethernet, Fast Ethernet, Token Ring, FDDI, SNA,
+     ATM, Gigabit Ethernet, as well as a range of WAN access products. Based
+     on Flexible Network Bus (FNB) - a protocol independent backbone -
+     technologies as disparate as Ethernet, Token Rings, and FDDI can operate
+     over the same high-speed backbone. The Internal Network Bus (INB)
+     features two non-blocking channels supporting 4 Gbps, sufﬁcient to
+     handle high-speed packet switching and ATM support. FND and INB
+     supports ATM and can be upgraded with the Cell Transfer Matrix (CTM) -
+     a non-blocking backplane - delivering a carrier-class ATM switch with a
+     switching capacity in excess of 75 Gbps. With the ability to support up to
+     500 ports of connectivity, the MMAC-Plus can forward packets at 10
+     million per second. The MMAC-Plus Access is a new solution designed
+     for the wiring closet segment of the market. Based on MMAC-Plus
+     technology, it has a 40% smaller chassis size and is 50% less expensive
+     than an MMAC-Plus.
+
+     MMAC: Introduced in 1988, the MMAC is evidence that Cabletron builds
+     solutions that can grow with the times. This modular hub provides
+     centralized management for a variety of LAN, WAN, and media-types that
+     includes Ethernet, Token Ring, SNA, FDDI, Fast Ethernet, and ATM.
+     Over 100 media interface modules are available, allowing users to design
+     and conﬁgure networks to their needs.
+
+CyberSWITCH Family
+
+CyberSWITCH is Cabletron's recently announced solution set for the remote
+access market. It is designed to scale in service requirements from the needs of
+the carrier and service provider markets down to the corporate and small
+ofﬁce/home markets. Technologies such as Integrated Services Digital
+Networks (ISDN), frame relay, and analog and digital modems are supported.
+The product is available in two form factors - as standalone products as well as
+a module for the MMAC-Plus switching platform. Based on technology
+acquired through the acquisitions of Network Express and Netlink, the product
+line is also the stated platform for future Asymmetrical Digital Subscriber Loop
+(ADSL) capability being developed in alliance with Motorola Semiconductor.
+
+SecureFast Virtual Networking
+
+The full functionality of Cabletron's SecureFast Virtual Network is delivered
+through the following key components:
+
+     SecureFast SmartSwitches: SmartSwitches are ASIC-based switches
+     available as modules for the MMAC and MMAC-Plus switching hubs as
+     well as a standalone workgroup unit. SecureFast features are added by a
+     simple ﬁrmware upgrade. SmartSwitches provide broadcast and multicast
+     storm containment, automated topology discovery, and trafﬁc load-
+     balancing. Layer 3 virtual routing services are embedded in each switch in
+     the network.
+
+     SecureFast VLAN Manager: SecureFast VLAN Manager is a GUI-based
+     VLAN conﬁguration and management tool for switches. It is used to
+     conﬁgure and manage user access to business resources, and is available
+     as a standalone application or can be integrated on top of any SNMP
+     management platform. The GUI interface can be used to deﬁne VLANs
+     with drag-and-drop control.
+
+     SecureFast Virtual Network Server: SecureFast Virtual Network Server
+     delivers call accounting, policy, and connection management services.
+     Call accounting allows for network capacity planning or analysis. Calls
+     can be logged with information from each call. This could include: start
+     time, end time, call duration, calling party, and called party. Some policy-
+     based management features include the ability to network access and
+     sharing by time-of-day and day-of-week, and allow/prohibit workgroup
+     communication. Policies stay with users even if they move to another
+     workgroup or ofﬁce. Connection management allow for the viewing of
+     active calls on an end system basis, or view the path of an active call.
+     Calls can be tapped for analysis or terminated. SecureFast VNET Manager
+     is a graphical management application that delivers policy tools,
+     accounting tools, and connection tools.
+
+Spectrum for Open Systems
+
+Spectrum for Open Systems - Cabletron's market leading network management
+platform - is a suite of applications that includes the Spectrum Enterprise
+Manager, Spectrum Element Manager for Windows, and Spectrum Portable
+Management Applications. Spectrum Enterprise Manager is designed to meet
+the immediate and long-term needs of network managers and administrators.
+Through its use of Cabletron's Inductive Modeling Technology (IMT),
+Spectrum provides the building blocks to create open management systems that
+scale in support from the management of simple devices up to fully distributed,
+multivendor enterprise management systems. Spectrum is based on a
+distributed client/server architecture that allows for the distribution of
+management tasks throughout the network. Using an object-oriented
+technology, models can be created for a wide range of network entities.
+Spectrum is designed not only to identify failing systems, network elements, or
+applications, but to also provide alarm suppression. Through
+the Spectrum Partners Program, Cabletron works with other vendors so as to
+deliver integrated applications and gateways to Spectrum. For example,
+Spectrum supports FORE SYSTEMS ® Foreview(tm) that will allow for the
+management of all FORE ATM switches, LAN access products, and ATM
+adapters.
+
+Conclusions
+
+Cabletron is in the process of making signiﬁcant changes to the company.
+Always a leader in engineering, Cabletron's next set of challenges will be in the
+areas of geography penetration, channels development, and marketing.
+Aberdeen believes execution is the key to success when dealing with such
+challenges. It is encouraged that in two of these areas, geography penetration
+and channels development, Cabletron is expanding programs that are already
+ﬁeld tested and have proved to be successful. In addition, the globalization of
+these programs will be driven by the same management team that achieved all
+their objectives in the European testing ground. With regard to corporate
+identity, the company has already hired senior marketing executives with
+networking industry experience. As a result, Aberdeen anticipates that the roll-
+out of marketing campaigns will greatly improve Cabletron's lot in this area.
+
+Importantly, Cabletron is positioning the company to be an end-to-end
+LAN/WAN equipment provider. This involves more than simply developing
+customer-premise equipment for WAN access. Future success in this highly
+competitive market will fall to those who can build solutions that scale from the
+requirements of the corporate LAN up to the needs of carrier-class service
+providers. Cabletron's recent product announcement demonstrates its ability to
+do this and its intention to compete in this newly-merged market. Its next
+challenge will be - once again - marketing and sales. Cabletron must quickly
+develop the sale force and the marketing channels required to sell its carrier-
+class equipment to the local exchange and interexchange markets in order to
+establish itself as a top-tier, end-to-end LAN/WAN competitor.
+
+
+
+
+   AberdeenGroup,
+                              Contact Information:
+   Inc.
+                              Susan Rinehart, Client Services Manager (direct #:
+   One Boston Place
+                              617.854.5212)
+   Boston,
+                              David Borde, Marketing Manager (direct #:
+   Massachusetts
+                              617.854.5226)
+   02108 USA
+                              Email: rinehart@aberdeen.com or
+   Tel: 617.723.7890
+                              borde@aberdeen.com
+   Fax: 617.723.7897
+
+
+
+
+    This Document is for Electronic Distribution
+                       Only
+      -- REPRODUCTION PROHIBITED --
+Copyright © 1997 Aberdeen Group, Inc., Boston, Massachusetts
+
+The trademarks and registered trademarks of the corporations mentioned in this
+publication are the property of their respective holders. Unless otherwise noted, the entire
+contents of this publication are copyrighted by Aberdeen Group, Inc. and may not be
+reproduced, stored in a retrieval system, or transmitted in any form or by any means
+without prior written consent of the publisher.
+

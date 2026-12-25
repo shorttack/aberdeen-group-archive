@@ -1,1 +1,73 @@
-IyBTcGFjZVdvcmtzIE9yZGVyTWFuYWdlcjogQW4gRWxlY3Ryb25pYyBTYWxlcyBDaGFubmVsIGZvciBXaG9sZXNhbGUgRGlzdHJpYnV0b3JzCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmFsIERhdGFzZXQqKgoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBBdXRob3IgfCBEYXZpZCBBbHNjaHVsZXIgKEFiZXJkZWVuIEdyb3VwKSB8CnwgRGF0ZSB8IDE5OTcgfAp8IFR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IERvbWFpbiB8IEIyQi1lbGVjdHJvbmljLWNvbW1lcmNlIHwKfCBMaWNlbnNlIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCBTdHVkeSBJRCB8IGBzcGFjZXdvcmtzLW9yZGVybWFuYWdlci1kNTFkYWJgIHwKfCBXb3JkIENvdW50IHwgfjE2NSAoYWJzdHJhY3QpIHwKCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBwcm9maWxlcyBTcGFjZVdvcmtzIE9yZGVyTWFuYWdlciwgYW4gSW50ZXJuZXQtZW5hYmxlZCBCMkIgZWxlY3Ryb25pYyBjb21tZXJjZSBwbGF0Zm9ybSB0YXJnZXRpbmcgd2hvbGVzYWxlIGRpc3RyaWJ1dG9ycyBpbiBjb21wdXRlciBwcm9kdWN0cywgZm9vZCBhbmQgYmV2ZXJhZ2UsIHBoYXJtYWNldXRpY2FsLCBhbmQgaW5kdXN0cmlhbCBzdXBwbGllcyBzZWN0b3JzLiBUaGUgcHJvZHVjdCBwcm92aWRlZCByZWFsLXRpbWUgdHJhbnNhY3Rpb24gcHJvY2Vzc2luZyBiZXR3ZWVuIGEgd2ViLWJhc2VkIHNhbGVzIGNoYW5uZWwgYW5kIGxlZ2FjeSBzeXN0ZW1zLCB3aXRoIHBvc2l0aW9uaW5nIGZvciBob3N0ZWQgQ29tbWVyY2UgU2VydmljZSBQcm92aWRlciAoQ1NQKSBlbnZpcm9ubWVudHMuCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwKfCBJbXBvcnRhbmNlIHwgbWVkaXVtIHwKfCBSZWxldmFuY2UgfCBsb3cgfAp8IFByZXNjaWVuY2UgfCAqKmxvdyoqIHwKCiMjIERhdGEgVGFibGVzCgp8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIHJhdGluZ3MgfAp8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCAzIHwgU3BhY2VXb3JrcywgQWJlcmRlZW4gR3JvdXAsIE1lcmlzZWwgSW5jLiB8CnwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCA0IHwgT3JkZXJNYW5hZ2VyLCBCMkIgcGxhdGZvcm0sIEVESSwgd2ViIGNvbW1lcmNlIHNlcnZlciB8CnwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAxMCB8IFN0cmF0ZWd5IGNsYXNzaWZpY2F0aW9ucywgdGVjaCBhc3Nlc3NtZW50cywgcHJlZGljdGlvbnMsIHZlcmlmaWVkIG91dGNvbWVzIHwKfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMjAgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKIyMgTG9hZCBFeGFtcGxlIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyAgICAgID0gcGQucmVhZF9jc3YoJ2RhdGEvc3R1ZGllcy5jc3YnKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdignZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykKcHJpbnQoc3R1ZGllc1tbJ3RpdGxlJywgJ2ltcG9ydGFuY2UnLCAncHJlc2NpZW5jZSddXS50b19zdHJpbmcoKSkKcHJpbnQoZiJcbk9ic2VydmF0aW9ucyBieSB0eXBlOlxue29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddLnZhbHVlX2NvdW50cygpfSIpCmBgYAoKIyMgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIERlbW8gQW5hbHlzaXMKCmBgYGJhc2gKcHl0aG9uIHNjcmlwdHMvZGVtb19hbmFseXNpcy5weQpgYGAKCiMjIENpdGF0aW9uCgo+IEFsc2NodWxlciwgRGF2aWQuICgxOTk3KS4gKlNwYWNlV29ya3MgT3JkZXJNYW5hZ2VyOiBBbiBFbGVjdHJvbmljIFNhbGVzIENoYW5uZWwgZm9yIFdob2xlc2FsZSBEaXN0cmlidXRvcnMqLiBBYmVyZGVlbiBHcm91cC4KPiBBcmNoaXZlZCBkYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCj4gU291cmNlIFVSTDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTgxMjAxMDQ1NTAyL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3Jlc2VhcmNoL2Fic3RyYWN0Lzk3MTAwMTkxLmh0bQo+IEFyY2hpdmFsIEluZ2VzdDogdjEzIHwgUHJvY2Vzc2VkOiAyMDI2LTAzLTE1CgojIyBNZXRob2RvbG9neQoKVmVuZG9yIHByb2ZpbGUgYWJzdHJhY3QuIEFiZXJkZWVuIGFuYWx5c3QgRGF2aWQgQWxzY2h1bGVyIHByb2ZpbGVzIFNwYWNlV29ya3MgT3JkZXJNYW5hZ2VyJ3MgcHJvZHVjdCBjYXBhYmlsaXRpZXMsIHRhcmdldCB2ZXJ0aWNhbHMsIGFuZCBkZXBsb3ltZW50IG1vZGVsIHVzaW5nIGV4cGVydCBvcGluaW9uIGFuZCBpbmR1c3RyeSBhbmFseXNpcy4gTm8gcXVhbnRpdGF0aXZlIGJlbmNobWFya3MgcHJlc2VudGVkOyBwcm9kdWN0IHBvc2l0aW9uaW5nIGlzIHF1YWxpdGF0aXZlLgoKIyMgSGlzdG9yaWNhbCBOb3RlCgpTcGFjZVdvcmtzIChmb3VuZGVkIDE5OTMpIGNlYXNlZCBvcGVyYXRpb25zIGluIE1heSAyMDAxIGFmdGVyIGEgZmlmdGggcm91bmQgb2YgZmluYW5jaW5nIGZhaWxlZCB0byBjbG9zZS4gVGhlIGNvbXBhbnkgcmVsZWFzZWQgVmVyc2lvbiA2LjIgb2YgaXRzIFdlYiBCdXNpbmVzc01hbmFnZXIgU3VpdGUgdGhlIG1vbnRoIGJlZm9yZSBjbG9zaW5nLiBTb3VyY2U6IFtDb21wdXRlcndvcmxkLCBNYXkgOSwgMjAwMV0oaHR0cHM6Ly93d3cuY29tcHV0ZXJ3b3JsZC5jb20vYXJ0aWNsZS8xNDE3NjM4L2UtY29tbWVyY2Utc29mdHdhcmUtbWFrZXItc3BhY2V3b3Jrcy1mb2xkcy5odG1sKS4K
+# SpaceWorks OrderManager: An Electronic Sales Channel for Wholesale Distributors
+
+**Aberdeen Group Archival Dataset**
+
+| Field | Value |
+|-------|-------|
+| Author | David Alschuler (Aberdeen Group) |
+| Date | 1997 |
+| Type | market-study |
+| Domain | B2B-electronic-commerce |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Study ID | `spaceworks-ordermanager-d51dab` |
+| Word Count | ~165 (abstract) |
+
+## Abstract
+
+Aberdeen Group profiles SpaceWorks OrderManager, an Internet-enabled B2B electronic commerce platform targeting wholesale distributors in computer products, food and beverage, pharmaceutical, and industrial supplies sectors. The product provided real-time transaction processing between a web-based sales channel and legacy systems, with positioning for hosted Commerce Service Provider (CSP) environments.
+
+## Document Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | medium |
+| Relevance | low |
+| Prescience | **low** |
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with ratings |
+| `data/entities.csv` | 3 | SpaceWorks, Aberdeen Group, Merisel Inc. |
+| `data/technologies.csv` | 4 | OrderManager, B2B platform, EDI, web commerce server |
+| `data/observations.csv` | 10 | Strategy classifications, tech assessments, predictions, verified outcomes |
+| `data/codes.csv` | 20 | Controlled vocabulary |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+
+studies      = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+print(studies[['title', 'importance', 'prescience']].to_string())
+print(f"\nObservations by type:\n{observations['observation_type'].value_counts()}")
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Alschuler, David. (1997). *SpaceWorks OrderManager: An Electronic Sales Channel for Wholesale Distributors*. Aberdeen Group.
+> Archived dataset DOI: [pending Zenodo deposit]
+> Source URL: https://web.archive.org/web/19981201045502/http://www.aberdeen.com:80/research/abstract/97100191.htm
+> Archival Ingest: v13 | Processed: 2026-03-15
+
+## Methodology
+
+Vendor profile abstract. Aberdeen analyst David Alschuler profiles SpaceWorks OrderManager's product capabilities, target verticals, and deployment model using expert opinion and industry analysis. No quantitative benchmarks presented; product positioning is qualitative.
+
+## Historical Note
+
+SpaceWorks (founded 1993) ceased operations in May 2001 after a fifth round of financing failed to close. The company released Version 6.2 of its Web BusinessManager Suite the month before closing. Source: [Computerworld, May 9, 2001](https://www.computerworld.com/article/1417638/e-commerce-software-maker-spaceworks-folds.html).

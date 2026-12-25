@@ -1,1 +1,94 @@
-IiIiCmRlbW9fYW5hbHlzaXMucHkg4oCUIFZhbGlkYXRpb24gYW5kIGFuYWx5c2lzIHNjcmlwdCBmb3I6CkRlbGwgQXNzZXQgUmVjb3ZlcnkgU2VydmljZXM6IGEgVHJ1c3R3b3J0aHkgUGFydG5lciBmb3IgRWxpbWluYXRpbmcgQWdpbmcgSVQgQXNzZXRzICgyMDAzKQpzdHVkeV9pZDogMjAwMy1kZWxsLWFzc2V0LXJlY292ZXJ5LXNlcnZpY2VzLXdoaXRlLS0xNDI4MjcKQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoiIiIKCmltcG9ydCBvcwppbXBvcnQgc3lzCgpCQVNFX0RJUiA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpCgp0cnk6CiAgICBpbXBvcnQgcGFuZGFzIGFzIHBkCmV4Y2VwdCBJbXBvcnRFcnJvcjoKICAgIGltcG9ydCBjc3YKCiAgICBkZWYgbG9hZF9jc3YocGF0aCk6CiAgICAgICAgd2l0aCBvcGVuKHBhdGgsIG5ld2xpbmU9IiIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIHJldHVybiBsaXN0KGNzdi5EaWN0UmVhZGVyKGYpKQoKICAgIHN0dWRpZXMgPSBsb2FkX2Nzdihvcy5wYXRoLmpvaW4oQkFTRV9ESVIsICJkYXRhIiwgInN0dWRpZXMuY3N2IikpCiAgICBlbnRpdGllcyA9IGxvYWRfY3N2KG9zLnBhdGguam9pbihCQVNFX0RJUiwgImRhdGEiLCAiZW50aXRpZXMuY3N2IikpCiAgICB0ZWNobm9sb2dpZXMgPSBsb2FkX2Nzdihvcy5wYXRoLmpvaW4oQkFTRV9ESVIsICJkYXRhIiwgInRlY2hub2xvZ2llcy5jc3YiKSkKICAgIG9ic2VydmF0aW9ucyA9IGxvYWRfY3N2KG9zLnBhdGguam9pbihCQVNFX0RJUiwgImRhdGEiLCAib2JzZXJ2YXRpb25zLmNzdiIpKQogICAgY29kZXMgPSBsb2FkX2Nzdihvcy5wYXRoLmpvaW4oQkFTRV9ESVIsICJkYXRhIiwgImNvZGVzLmNzdiIpKQoKICAgIHByaW50KCI9PT0gU1RVRFkgU1VNTUFSWSA9PT0iKQogICAgZm9yIHMgaW4gc3R1ZGllczoKICAgICAgICBwcmludChmIiAge3NbJ3RpdGxlJ11bOjgwXX0iKQogICAgICAgIHByaW50KGYiICBJbXBvcnRhbmNlOiB7c1snaW1wb3J0YW5jZSddfSB8IFJlbGV2YW5jZToge3NbJ3JlbGV2YW5jZSddfSB8IFByZXNjaWVuY2U6IHtzWydwcmVzY2llbmNlJ119IikKICAgIHByaW50KGYiXG5FbnRpdGllczoge2xlbihlbnRpdGllcyl9IHwgVGVjaG5vbG9naWVzOiB7bGVuKHRlY2hub2xvZ2llcyl9IHwgT2JzZXJ2YXRpb25zOiB7bGVuKG9ic2VydmF0aW9ucyl9IikKICAgIGVudGl0eV9pZHMgPSB7ZVsiZW50aXR5X2lkIl0gZm9yIGUgaW4gZW50aXRpZXN9CiAgICB0ZWNoX2lkcyA9IHt0WyJ0ZWNoX2lkIl0gZm9yIHQgaW4gdGVjaG5vbG9naWVzfQogICAgY29kZV9pZHMgPSB7Y1siY29kZV9pZCJdIGZvciBjIGluIGNvZGVzfQogICAgZXJyb3JzID0gW10KICAgIGZvciBvYnMgaW4gb2JzZXJ2YXRpb25zOgogICAgICAgIGlmIG9ic1siZW50aXR5X2lkIl0gYW5kIG9ic1siZW50aXR5X2lkIl0gbm90IGluIGVudGl0eV9pZHM6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJlbnRpdHlfaWQgJ3tvYnNbJ2VudGl0eV9pZCddfScgbm90IGZvdW5kIikKICAgICAgICBpZiBvYnNbInRlY2hfaWQiXSBhbmQgb2JzWyJ0ZWNoX2lkIl0gbm90IGluIHRlY2hfaWRzOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYidGVjaF9pZCAne29ic1sndGVjaF9pZCddfScgbm90IGZvdW5kIikKICAgICAgICBpZiBvYnNbIm9ic2VydmF0aW9uX3R5cGUiXSBub3QgaW4gY29kZV9pZHM6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJvYnNlcnZhdGlvbl90eXBlICd7b2JzWydvYnNlcnZhdGlvbl90eXBlJ119JyBub3QgaW4gY29kZXMiKQogICAgcHJpbnQoIlxuW1BBU1NdIEludGVncml0eSBPSy4iIGlmIG5vdCBlcnJvcnMgZWxzZSAiXG4iLmpvaW4oZXJyb3JzKSkKICAgIHByaW50KCJcbj09PSBLRVkgQ09TVCBGSU5ESU5HUyA9PT0iKQogICAgZm9yIG9icyBpbiBvYnNlcnZhdGlvbnM6CiAgICAgICAgaWYgb2JzWyJvYnNlcnZhdGlvbl90eXBlIl0gaW4gKCJtYXJrZXQtZGF0YSIsICJiZW5jaG1hcmstcmVzdWx0Iik6CiAgICAgICAgICAgIHByaW50KGYiICB7b2JzWydtZXRyaWNfbmFtZSddfToge29ic1snbWV0cmljX3ZhbHVlJ119IikKICAgIHN5cy5leGl0KDApCgpzdHVkaWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKEJBU0VfRElSLCAiZGF0YSIsICJzdHVkaWVzLmNzdiIpKQplbnRpdGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihCQVNFX0RJUiwgImRhdGEiLCAiZW50aXRpZXMuY3N2IikpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihCQVNFX0RJUiwgImRhdGEiLCAidGVjaG5vbG9naWVzLmNzdiIpKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oQkFTRV9ESVIsICJkYXRhIiwgIm9ic2VydmF0aW9ucy5jc3YiKSkKY29kZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oQkFTRV9ESVIsICJkYXRhIiwgImNvZGVzLmNzdiIpKQoKcHJpbnQoIj0iICogNjApCnByaW50KCJTVFVEWTogREVMTCBBU1NFVCBSRUNPVkVSWSBTRVJWSUNFUyBXSElURSBQQVBFUiAoMjAwMykiKQpwcmludCgiPSIgKiA2MCkKZm9yIF8sIHJvdyBpbiBzdHVkaWVzLml0ZXJyb3dzKCk6CiAgICBwcmludChmIiAgSW1wb3J0YW5jZToge3Jvd1snaW1wb3J0YW5jZSddfSB8IFJlbGV2YW5jZToge3Jvd1sncmVsZXZhbmNlJ119IHwgUHJlc2NpZW5jZToge3Jvd1sncHJlc2NpZW5jZSddfSIpCgpwcmludChmIlxuRW50aXRpZXM6IHtsZW4oZW50aXRpZXMpfSB8IFRlY2hub2xvZ2llczoge2xlbih0ZWNobm9sb2dpZXMpfSB8IE9ic2VydmF0aW9uczoge2xlbihvYnNlcnZhdGlvbnMpfSIpCgplbnRpdHlfaWRzID0gc2V0KGVudGl0aWVzWyJlbnRpdHlfaWQiXSkKdGVjaF9pZHMgPSBzZXQodGVjaG5vbG9naWVzWyJ0ZWNoX2lkIl0pCmNvZGVfaWRzID0gc2V0KGNvZGVzWyJjb2RlX2lkIl0pCmVycm9ycyA9IFtdCmZvciBfLCBvYnMgaW4gb2JzZXJ2YXRpb25zLml0ZXJyb3dzKCk6CiAgICBlaWQgPSBvYnMuZ2V0KCJlbnRpdHlfaWQiLCAiIikKICAgIHRpZCA9IG9icy5nZXQoInRlY2hfaWQiLCAiIikKICAgIG90eXBlID0gb2JzLmdldCgib2JzZXJ2YXRpb25fdHlwZSIsICIiKQogICAgaWYgcGQubm90bmEoZWlkKSBhbmQgZWlkIGFuZCBlaWQgbm90IGluIGVudGl0eV9pZHM6CiAgICAgICAgZXJyb3JzLmFwcGVuZChmIiAgZW50aXR5X2lkICd7ZWlkfScgbm90IGZvdW5kIikKICAgIGlmIHBkLm5vdG5hKHRpZCkgYW5kIHRpZCBhbmQgdGlkIG5vdCBpbiB0ZWNoX2lkczoKICAgICAgICBlcnJvcnMuYXBwZW5kKGYiICB0ZWNoX2lkICd7dGlkfScgbm90IGZvdW5kIikKICAgIGlmIHBkLm5vdG5hKG90eXBlKSBhbmQgb3R5cGUgYW5kIG90eXBlIG5vdCBpbiBjb2RlX2lkczoKICAgICAgICBlcnJvcnMuYXBwZW5kKGYiICBvYnNlcnZhdGlvbl90eXBlICd7b3R5cGV9JyBub3QgaW4gY29kZXMiKQoKcHJpbnQoIlxuPT09IElOVEVHUklUWSBDSEVDS1MgPT09IikKcHJpbnQoIiAgW1BBU1NdIEFsbCBjaGVja3MgcGFzc2VkLiIgaWYgbm90IGVycm9ycyBlbHNlICJcbiIuam9pbihlcnJvcnMpKQoKcHJpbnQoIlxuPT09IEtFWSBDT1NUIE1FVFJJQ1MgPT09IikKY29zdF9vYnMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWyJvYnNlcnZhdGlvbl90eXBlIl0uaXNpbihbIm1hcmtldC1kYXRhIiwgImJlbmNobWFyay1yZXN1bHQiXSldCmZvciBfLCByb3cgaW4gY29zdF9vYnMuaXRlcnJvd3MoKToKICAgIHByaW50KGYiICB7cm93WydtZXRyaWNfbmFtZSddWzo1NV06NTVzfSB8IHtyb3dbJ21ldHJpY192YWx1ZSddWzo1MF19IikKCnByaW50KCJcbj09PSBQUkVESUNUSU9OIEFDQ1VSQUNZID09PSIpCnByZWRpY3Rpb25zID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1sib2JzZXJ2YXRpb25fdHlwZSJdID09ICJ2aWFiaWxpdHktcHJlZGljdGlvbiJdCm91dGNvbWVzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1sib2JzZXJ2YXRpb25fdHlwZSJdID09ICJhY3R1YWwtb3V0Y29tZSJdCnByaW50KGYiICBQcmVkaWN0aW9uczoge2xlbihwcmVkaWN0aW9ucyl9IHwgT3V0Y29tZXMgdmVyaWZpZWQ6IHtsZW4ob3V0Y29tZXNbb3V0Y29tZXNbJ2NvbmZpZGVuY2UnXT09J3ZlcmlmaWVkJ10pfSIpCnByaW50KCJcbiAgUHJlc2NpZW5jZSBBc3Nlc3NtZW50OiBISUdIIikKcHJpbnQoIiAgRGVsbCBBUlMgYWN0aXZlIGluIDIwMjQ7IEVVIFdFRUUvR0RQUi9DQ1BBIHJlZ3VsYXRvcnkgZXNjYWxhdGlvbiBjb25maXJtZWQuIikKcHJpbnQoIiAgR3JlZW4gVENPIG1vZGVsIHdpZGVseSBhZG9wdGVkIGFzIHN0YW5kYXJkIGVudGVycHJpc2UgcHJhY3RpY2UuIikK
+"""
+demo_analysis.py — Validation and analysis script for:
+Dell Asset Recovery Services: a Trustworthy Partner for Eliminating Aging IT Assets (2003)
+study_id: 2003-dell-asset-recovery-services-white--142827
+Archival Ingest Skill v13
+"""
+
+import os
+import sys
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+try:
+    import pandas as pd
+except ImportError:
+    import csv
+
+    def load_csv(path):
+        with open(path, newline="", encoding="utf-8") as f:
+            return list(csv.DictReader(f))
+
+    studies = load_csv(os.path.join(BASE_DIR, "data", "studies.csv"))
+    entities = load_csv(os.path.join(BASE_DIR, "data", "entities.csv"))
+    technologies = load_csv(os.path.join(BASE_DIR, "data", "technologies.csv"))
+    observations = load_csv(os.path.join(BASE_DIR, "data", "observations.csv"))
+    codes = load_csv(os.path.join(BASE_DIR, "data", "codes.csv"))
+
+    print("=== STUDY SUMMARY ===")
+    for s in studies:
+        print(f"  {s['title'][:80]}")
+        print(f"  Importance: {s['importance']} | Relevance: {s['relevance']} | Prescience: {s['prescience']}")
+    print(f"\nEntities: {len(entities)} | Technologies: {len(technologies)} | Observations: {len(observations)}")
+    entity_ids = {e["entity_id"] for e in entities}
+    tech_ids = {t["tech_id"] for t in technologies}
+    code_ids = {c["code_id"] for c in codes}
+    errors = []
+    for obs in observations:
+        if obs["entity_id"] and obs["entity_id"] not in entity_ids:
+            errors.append(f"entity_id '{obs['entity_id']}' not found")
+        if obs["tech_id"] and obs["tech_id"] not in tech_ids:
+            errors.append(f"tech_id '{obs['tech_id']}' not found")
+        if obs["observation_type"] not in code_ids:
+            errors.append(f"observation_type '{obs['observation_type']}' not in codes")
+    print("\n[PASS] Integrity OK." if not errors else "\n".join(errors))
+    print("\n=== KEY COST FINDINGS ===")
+    for obs in observations:
+        if obs["observation_type"] in ("market-data", "benchmark-result"):
+            print(f"  {obs['metric_name']}: {obs['metric_value']}")
+    sys.exit(0)
+
+studies = pd.read_csv(os.path.join(BASE_DIR, "data", "studies.csv"))
+entities = pd.read_csv(os.path.join(BASE_DIR, "data", "entities.csv"))
+technologies = pd.read_csv(os.path.join(BASE_DIR, "data", "technologies.csv"))
+observations = pd.read_csv(os.path.join(BASE_DIR, "data", "observations.csv"))
+codes = pd.read_csv(os.path.join(BASE_DIR, "data", "codes.csv"))
+
+print("=" * 60)
+print("STUDY: DELL ASSET RECOVERY SERVICES WHITE PAPER (2003)")
+print("=" * 60)
+for _, row in studies.iterrows():
+    print(f"  Importance: {row['importance']} | Relevance: {row['relevance']} | Prescience: {row['prescience']}")
+
+print(f"\nEntities: {len(entities)} | Technologies: {len(technologies)} | Observations: {len(observations)}")
+
+entity_ids = set(entities["entity_id"])
+tech_ids = set(technologies["tech_id"])
+code_ids = set(codes["code_id"])
+errors = []
+for _, obs in observations.iterrows():
+    eid = obs.get("entity_id", "")
+    tid = obs.get("tech_id", "")
+    otype = obs.get("observation_type", "")
+    if pd.notna(eid) and eid and eid not in entity_ids:
+        errors.append(f"  entity_id '{eid}' not found")
+    if pd.notna(tid) and tid and tid not in tech_ids:
+        errors.append(f"  tech_id '{tid}' not found")
+    if pd.notna(otype) and otype and otype not in code_ids:
+        errors.append(f"  observation_type '{otype}' not in codes")
+
+print("\n=== INTEGRITY CHECKS ===")
+print("  [PASS] All checks passed." if not errors else "\n".join(errors))
+
+print("\n=== KEY COST METRICS ===")
+cost_obs = observations[observations["observation_type"].isin(["market-data", "benchmark-result"])]
+for _, row in cost_obs.iterrows():
+    print(f"  {row['metric_name'][:55]:55s} | {row['metric_value'][:50]}")
+
+print("\n=== PREDICTION ACCURACY ===")
+predictions = observations[observations["observation_type"] == "viability-prediction"]
+outcomes = observations[observations["observation_type"] == "actual-outcome"]
+print(f"  Predictions: {len(predictions)} | Outcomes verified: {len(outcomes[outcomes['confidence']=='verified'])}")
+print("\n  Prescience Assessment: HIGH")
+print("  Dell ARS active in 2024; EU WEEE/GDPR/CCPA regulatory escalation confirmed.")
+print("  Green TCO model widely adopted as standard enterprise practice.")

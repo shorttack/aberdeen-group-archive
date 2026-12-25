@@ -1,1 +1,52 @@
-IyBPYmplY3QgVGVjaG5vbG9neSBNZWV0cyBEZW1hbmQgTWFuYWdlbWVudDogSU1JIFB1c2hlcyBUb3dhcmRzIFJlYWwgVmFsdWUtQ2hhaW4gU29sdXRpb25zCiMjIEFiZXJkZWVuIEdyb3VwIFdoaXRlIFBhcGVyICgxOTk3KQoKKipTdHVkeSBJRDoqKiBgMTk5Ny1vYmplY3QtdGVjaG5vbG9neS1tZWV0cy1kZW1hbmQtbWFuYS01NTFjODRgICAKKipEYXRlOioqIE9jdG9iZXIgMTk5NyAgCioqQXV0aG9yOioqIEphY2sgTWF5bmFyZCAvIEFiZXJkZWVuIEdyb3VwICAKKipUeXBlOioqIFdoaXRlIFBhcGVyIChBYnN0cmFjdCkgIAoqKkxpY2Vuc2U6KiogW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pICAKKipTb3VyY2U6KiogW1dheWJhY2sgTWFjaGluZSBBcmNoaXZlXShodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5ODAxMzEwNjIzNDcvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvcmVzZWFyY2gvYWJzdHJhY3QvOTcxMDAxOTguaHRtKQoKLS0tCgojIyBPdmVydmlldwoKVGhpcyBBYmVyZGVlbiBHcm91cCB3aGl0ZSBwYXBlciBleGFtaW5lcyBob3cgKipvYmplY3Qtb3JpZW50ZWQgdGVjaG5vbG9neSAoT09UKSoqIGFuZCBJbnRlcm5ldCB0ZWNobm9sb2dpZXMgY2FuIGVuYWJsZSBlbnRlcnByaXNlcyB0byBoYW5kbGUgc2ltdWx0YW5lb3VzIGJ1c2luZXNzIGFuZCB0ZWNobm9sb2d5IHJldm9sdXRpb25zLCB3aXRoIGEgZm9jdXMgb24gKipEZW1hbmQgQ2hhaW4gTWFuYWdlbWVudCoqLiBUaGUgc3R1ZHkgdXNlcyAqKklNSSdzIFN5c3RlbSBFU1MqKiBzeW5jaHJvbml6ZWQgZGVtYW5kIG1hbmFnZW1lbnQgc29sdXRpb24gYXMgYSBwcmltYXJ5IGNhc2Ugc3R1ZHkuIEFiZXJkZWVuIGFyZ3VlcyB0aGF0IE9PVCBlbmFibGVzICJpbnRlbGxpZ2VudCBjb21wb25lbnRzIiB0aGF0IGNhbiBjb29wZXJhdGl2ZWx5IGludGVyYWN0IGFuZCByb2FtIGFjcm9zcyB0aGUgZXh0ZW5kZWQgZW50ZXJwcmlzZSBuZXR3b3JrIOKAlCBhbnRpY2lwYXRpbmcgd2hhdCB3b3VsZCBsYXRlciBiZSBjYWxsZWQgbWljcm9zZXJ2aWNlcy4gVGhlIHN0dWR5IGlzIGFuIGFic3RyYWN0ICgzLDI0NSBjaGFyYWN0ZXJzKTsgdGhlIGZ1bGwgdGV4dCB3YXMgYXZhaWxhYmxlIHNlcGFyYXRlbHkuCgojIyMgUmF0aW5ncwp8IERpbWVuc2lvbiB8IFNjb3JlIHwgTm90ZXMgfAp8LS0tLS0tLS0tLS18LS0tLS0tLXwtLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgMy81IHwgRG9jdW1lbnRzIE9PVC9TQ00gY29udmVyZ2VuY2U7IElNSSBub3QgYSBzdXJ2aXZpbmcgbWFqb3IgcGxheWVyIHwKfCAqKlJlbGV2YW5jZSoqIHwgMy81IHwgUmVsZXZhbnQgdG8gbWljcm9zZXJ2aWNlcywgU09BLCBhbmQgbW9kZXJuIFNDTSBhcmNoaXRlY3R1cmUgfAp8ICoqUHJlc2NpZW5jZSoqIHwgNC81IHwgIkludGVsbGlnZW50IGNvbXBvbmVudHMgcm9hbWluZyBleHRlbmRlZCBuZXR3b3JrIiBhbnRpY2lwYXRlcyBtaWNyb3NlcnZpY2VzOyB2aXJ0dWFsIGVudGVycHJpc2UgY29uY2VwdCBwcm92ZWQgY29ycmVjdCB8CgotLS0KCiMjIFBhY2thZ2UgQ29udGVudHMKCmBgYAoxOTk3LW9iamVjdC10ZWNobm9sb2d5LW1lZXRzLWRlbWFuZC1tYW5hLTU1MWM4NC8K4pSc4pSA4pSAIFJFQURNRS5tZArilJzilIDilIAgZGF0YXBhY2thZ2UuanNvbgrilJzilIDilIAgZGF0YS8K4pSCICAg4pSc4pSA4pSAIHN0dWRpZXMuY3N2ICAgICAgICAgICgxIHJvdykK4pSCICAg4pSc4pSA4pSAIGVudGl0aWVzLmNzdiAgICAgICAgICgyIGVudGl0aWVzKQrilIIgICDilJzilIDilIAgdGVjaG5vbG9naWVzLmNzdiAgICAgKDYgdGVjaG5vbG9naWVzKQrilIIgICDilJzilIDilIAgb2JzZXJ2YXRpb25zLmNzdiAgICAgKDEyIG9ic2VydmF0aW9ucykK4pSCICAg4pSU4pSA4pSAIGNvZGVzLmNzdgrilJzilIDilIAgc2NoZW1hLwrilIIgICDilJTilIDilIAgc2NoZW1hX29yZy5qc29uCuKUnOKUgOKUgCBzb3VyY2UvCuKUgiAgIOKUlOKUgOKUgCBvcmlnaW5hbF90ZXh0Lm1kCuKUlOKUgOKUgCBzY3JpcHRzLwogICAg4pSU4pSA4pSAIGRlbW9fYW5hbHlzaXMucHkKYGBgCgotLS0KCiMjIENpdGF0aW9uCgpNYXluYXJkLCBKLiAvIEFiZXJkZWVuIEdyb3VwLiAoMTk5NykuICpPYmplY3QgVGVjaG5vbG9neSBNZWV0cyBEZW1hbmQgTWFuYWdlbWVudDogSU1JIFB1c2hlcyBUb3dhcmRzIFJlYWwgVmFsdWUtQ2hhaW4gU29sdXRpb25zKi4gQWJlcmRlZW4gR3JvdXAgV2hpdGUgUGFwZXIuIEJvc3RvbiwgTUEuICAKQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MDEzMTA2MjM0Ny9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9hYnN0cmFjdC85NzEwMDE5OC5odG0gIApUaGlzIHBhY2thZ2U6IENDLUJZLTQuMAo=
+# Object Technology Meets Demand Management: IMI Pushes Towards Real Value-Chain Solutions
+## Aberdeen Group White Paper (1997)
+
+**Study ID:** `1997-object-technology-meets-demand-mana-551c84`  
+**Date:** October 1997  
+**Author:** Jack Maynard / Aberdeen Group  
+**Type:** White Paper (Abstract)  
+**License:** [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)  
+**Source:** [Wayback Machine Archive](https://web.archive.org/web/19980131062347/http://www.aberdeen.com:80/research/abstract/97100198.htm)
+
+---
+
+## Overview
+
+This Aberdeen Group white paper examines how **object-oriented technology (OOT)** and Internet technologies can enable enterprises to handle simultaneous business and technology revolutions, with a focus on **Demand Chain Management**. The study uses **IMI's System ESS** synchronized demand management solution as a primary case study. Aberdeen argues that OOT enables "intelligent components" that can cooperatively interact and roam across the extended enterprise network — anticipating what would later be called microservices. The study is an abstract (3,245 characters); the full text was available separately.
+
+### Ratings
+| Dimension | Score | Notes |
+|-----------|-------|-------|
+| **Importance** | 3/5 | Documents OOT/SCM convergence; IMI not a surviving major player |
+| **Relevance** | 3/5 | Relevant to microservices, SOA, and modern SCM architecture |
+| **Prescience** | 4/5 | "Intelligent components roaming extended network" anticipates microservices; virtual enterprise concept proved correct |
+
+---
+
+## Package Contents
+
+```
+1997-object-technology-meets-demand-mana-551c84/
+├── README.md
+├── datapackage.json
+├── data/
+│   ├── studies.csv          (1 row)
+│   ├── entities.csv         (2 entities)
+│   ├── technologies.csv     (6 technologies)
+│   ├── observations.csv     (12 observations)
+│   └── codes.csv
+├── schema/
+│   └── schema_org.json
+├── source/
+│   └── original_text.md
+└── scripts/
+    └── demo_analysis.py
+```
+
+---
+
+## Citation
+
+Maynard, J. / Aberdeen Group. (1997). *Object Technology Meets Demand Management: IMI Pushes Towards Real Value-Chain Solutions*. Aberdeen Group White Paper. Boston, MA.  
+Archived: https://web.archive.org/web/19980131062347/http://www.aberdeen.com:80/research/abstract/97100198.htm  
+This package: CC-BY-4.0

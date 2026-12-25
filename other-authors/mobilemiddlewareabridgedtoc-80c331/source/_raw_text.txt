@@ -1,0 +1,273 @@
+        Mobile Middleware
+Adding Business Value to Handheld Devices
+            Abridged Edition
+
+
+
+
+                 July 2002
+
+
+
+
+                                            1
+  THIS DOCUMENT IS FOR ELECTRONIC DELIVERY ONLY
+                       The following acts are strictly prohibited:
+                              • Reproduction for Sale
+                              • Posting on a Web Site
+                              • Transmittal via the Internet
+                     Copyright © 2002 Aberdeen Group, Inc. Boston, Massachusetts
+
+
+
+Terms and Conditions
+Upon receipt of this electronic report, it is understood that the user will and must fully comply with the
+terms of purchase as stipulated in the Purchase Agreement signed by the user or by an authorized
+representative of the user’s organization.
+
+This publication is protected by United States copyright laws and international treaties. Unless otherwise
+noted in the Purchase Agreement, the entire contents of this publication are copyrighted by Aberdeen
+Group, Inc., and may not be reproduced, stored in another retrieval system, posted on a Web site, or
+transmitted in any form or by any means without prior written consent of the publisher. Unauthorized
+reproduction or distribution of this publication, or any portion of it, may result in severe civil and criminal
+penalties, and will be prosecuted to the maximum extent necessary to protect the rights of the publisher.
+
+The trademarks and registered trademarks of the corporations mentioned in this publication are the
+property of their respective holders.
+
+All information contained in this report is current as of publication date. Information contained in this
+publication has been obtained from sources Aberdeen believes to be reliable, but is not warranted by the
+publisher. Opinions reflect judgment at the time of publication and are subject to change without notice.
+
+
+Usage Tips
+Report viewing in this PDF format offers several benefits:
+        • Table of Contents: A dynamic Table of Contents (TOC) helps you navigate through the
+            report. Simply select "Show Bookmarks" from the "Windows" menu, or click on the bookmark
+            icon (fourth icon from the left on the standard toolbar) to access this feature. The TOC is both
+            expandable and collapsible; simply click on the plus sign to the left of the chapter titles listed
+            in the TOC. This feature enables you to change your view of the TOC, depending on whether
+            you would rather see an overview of the report or focus on any given chapter in greater
+            depth.
+        • Scroll Bar: Another online navigation feature can be accessed from the scroll bar to the right
+            of your document window. By dragging the scroll bar, you can easily navigate through the
+            entire document page by page. If you continue to press the mouse button while dragging the
+            scroll bar, Acrobat Reader will list each page number as you scroll. This feature is helpful if
+            you are searching for a specific page reference.
+        • Text-Based Searching: The PDF format also offers online text-based searching capabilities.
+            This can be a great asset if you are searching for references to a specific type of technology
+            or any other elements within the report.
+        • Reader Guide: To further explore the benefits of the PDF file format, please consult the
+            Reader Guide available from the Help menu.
+Aberdeen Group, Inc.
+Aberdeen Group is a leading IT market analysis and positioning services firm that
+helps IT vendors establish leadership in emerging markets.
+Aberdeen Group performs specific projects for a select group of domestic and in-
+ternational clients. Each project requires a combination of strategic advice and
+pragmatic, experience-based action plans. Assignments range from corporate
+and product positioning and organizational planning to in-depth market segment
+research. Aberdeen consults on mergers and acquisitions, corporate positioning
+and investor relations, and transaction-processing benchmarks; in addition, it of-
+fers special expertise in software and midrange computer markets.
+In carrying out assignments, Aberdeen uses a proprietary, comprehensive, ana-
+lytical framework, providing fresh insight into the complex future of computing
+and communications, both from technological and market-dynamics perspectives.
+Aberdeen also offers retainer-fee programs to a group of continuing clients.
+Aberdeen principals and staff are recognized industry figures with hundreds of
+years of combined high-tech industry, research, and financial community experi-
+ence among them. They are quoted extensively in industry trade and business
+publications. Each staff member is a frequent conference and seminar speaker.
+In addition to client-related research and consulting, Aberdeen publishes several
+periodicals, Aberdeen Viewpoints, and Profiles, which summarize its analysis and
+research findings.
+
+
+Information contained in this publication has been obtained from sources we believe to be reliable, but is not
+warranted by us. Opinions reflect judgment at the time of publication and are subject to change without no-
+tice.
+The trademarks and registered trademarks of the corporations mentioned in this publication are the property
+of their respective holders.
+Warning: This publication is protected by United States copyright law and international treaties. Unless oth-
+erwise noted, the entire contents of this publication are copyrighted by Aberdeen Group, Inc. and may not be
+reproduced, stored in a retrieval system, or transmitted in any form or by any means without prior written
+consent. Unauthorized reproduction or distribution of this publication, or any portion of it, may result in se-
+vere civil and criminal penalties, and will be prosecuted to the maximum extent necessary to protect the
+rights of the publisher.
+© 2002 Aberdeen Group, Inc., Boston, Massachusetts
+                                                                                                                       Report Title
+
+
+
+
+Table of Contents
+
+  Preface................................................................................................................. 1
+
+  Chapter One: Executive Summary...................................................................... 2
+     Definition ....................................................................................................... 2
+        Key Findings.................................................................................................. 2
+        Major Industry Trends.................................................................................... 3
+        Profiling the Mobile Middleware Market......................................................... 3
+
+  Chapter Two: Summary of Findings..................................................................... 4
+     Market Opportunities ..................................................................................... 4
+              Early Implementations ............................................................................ 4
+              Domain Expertise Is a Key Leverage Point............................................. 4
+        Market Challenges......................................................................................... 4
+              Building Industry Credibility..................................................................... 5
+              Offering Clear Business Value ................................................................ 5
+              Resolving End-User Confusion............................................................... 5
+
+  Chapter Three Market Definition and Dynamics .................................................. 7
+     Why Is Mobile Middleware Needed? ............................................................. 7
+        Market Segmentation .................................................................................... 8
+              Complete Solution Vendors .................................................................... 8
+              Services-Oriented Vendors ..................................................................... 8
+              Technology Platform Vendors ................................................................. 9
+              Point Solution Vendors............................................................................ 9
+        Leading Markets.......................................................................................... 10
+
+  Chapter Four: Report Sponsors......................................................................... 11
+     Extended Systems ...................................................................................... 12
+
+  Author Profiles ................................................................................................... 13
+      Isaac Ro ...................................................................................................... 13
+        Hugh B. Bishop ........................................................................................... 14
+
+  Appendix A: Lexicon of Acronyms and Abbreviations........................................ 15
+
+
+
+                                                                                                           AberdeenGroup • i
+         Table of Contents
+
+
+         Figures
+
+             Figure 1: A Typical Mobile Middleware Solution .................................................. 7
+
+
+         Tables
+
+             Table 1: Mobile Middleware Market Segmentation .............................................. 9
+
+             Table 2: Leading Horizontal Applications for Mobile Middleware ....................... 10
+
+             Table 3: Leading Vertical Markets for Mobile Middleware ................................. 10
+
+
+
+
+ii • AberdeenGroup
+                                                                           Report Title
+
+
+
+
+Preface
+Since the explosive proliferation of handheld computers and wireless de-
+vices in the late 1990s, users have been promised that enterprise applica-
+tions would soon be delivered to the palms of their hands. Feeding this
+belief in mobile wireless solutions was the fact that many start-ups ag-
+gressively promised to deliver “any application to any device at any time”
+— an unrealistic scenario.
+In turn, suppliers of mobile middleware, who seek to provide a combina-
+tion of the software, hardware, and services that enable enterprise applica-
+tions to run on mobile devices, have suffered from the marketing sins of
+many of their competitors. Additionally, the “always-on” 2.5G wireless
+networks promised by mobile operators have been slow to materialize. As
+a result, many users are still waiting for this vision to become a reality,
+and some have lost faith in the market for mobile enterprise applications.
+However, Aberdeen research indicates that for the right scenario, deploy-
+ment of enterprise applications in a mobile wireless environment contin-
+ues to make sound business sense. Today, numerous success stories prove
+that the value and opportunity for mobile middleware suppliers remain
+strong.
+This report is not intended to identify a new market, but rather to assess
+and validate a market that has undergone tremendous upheaval in the last
+12 to 18 months. Handheld devices are becoming more complex, and
+many mobile platforms are seeking to gain acceptance in the enterprise
+market. As the need for mobile middleware solutions increases, vendors
+in this category will certainly play a critical role in the deployment of mo-
+bile solutions moving forward. This report defines the market and identi-
+fies key trends, drivers, and barriers to adoption. Additionally, it sizes
+and forecasts growth for mobile middleware solutions.
+
+
+
+
+                                                                  AberdeenGroup • 1
+                                                                                Report Title
+
+
+
+
+Author Profiles
+
+Isaac Ro
+Area of Focus
+Isaac Ro is Aberdeen’s lead analyst for the wireless and emerging
+handheld computing industries. He approaches the market for mo-
+bile solutions with a threefold focus: wireless technologies, mobile
+middleware solutions, and handheld devices. Against this backdrop,
+Ro researches and reports on the business and technical impact of
+mobile computing in the supplier and end-user communities.
+
+Current Research
+Ro is completing research on the rapidly emerging smart phone
+category, with an emphasis on Western Europe as a leading indicator
+for future trends in other world regions. Additionally, Ro continues
+to track and publish research on the evolution of the mobile and
+wireless market, as hardware suppliers bring to market new func-
+tionalities, service providers roll out new services, and software
+vendors develop enterprise solutions. He is regularly quoted in pub-
+lications such as Computerworld, Investor’s Business Daily, and
+Wireless NewsFactor.
+
+Recent Activity
+Ro has recently co-authored several Aberdeen InSights: Getting a
+Foot Into Wireless: The MVNO Gamble for Microsoft; Second Gen-
+eration PDAs: It’s High Time for Wireless; Wi-Fi’s New Standard:
+802.11a Will Offer the Best Bandwidth for the Buck; PDAs in the
+Enterprise: Analyzing Supplier Viability; Winning the Enterprise:
+Pocket PC Will Be the Pervasive Handheld Platform by 2005.
+
+Education
+Ro holds a B.A. with honors in history from Middlebury College.
+
+
+
+
+                                                                       AberdeenGroup • 13
+Report Title
+
+
+
+
+                     Hugh B. Bishop
+                     Area of Focus
+                     As senior vice president of Aberdeen’s Emerging Technology Intel-
+                     ligence (ETI) Group, Hugh Bishop directs Aberdeen’s ongoing
+                     qualitative and quantitative coverage for new technology markets.
+                     Bishop is also responsible for the Market Analysis Service (MAS)
+                     program, which combines all of Aberdeen’s qualitative and quantita-
+                     tive content with ubiquitous access to Aberdeen analysts.
+                     Before to heading up the ETI Group, Bishop was senior vice presi-
+                     dent of Aberdeen’s Enterprise Business Applications practice. Addi-
+                     tionally, Bishop was the founder and lead analyst of Aberdeen's
+                     CRM practice.
+
+                     Experience
+                     Prior to joining Aberdeen, Bishop worked at Ryan Associates, a
+                     marketing consulting firm. He has also served as director of com-
+                     puter operations at a leading Boston-based engineering firm.
+
+                     Education
+                     Bishop has a B.A. from Middlebury College, where he majored in
+                     physics and economics.
+
+
+
+
+14 • AberdeenGroup
+

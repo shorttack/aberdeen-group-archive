@@ -1,1 +1,108 @@
-ewogICJuYW1lIjogIjE5OTctbWlncmF0aW5nLWZyb20tc3liYXNlLXNxbC1zZXJ2ZXItNC4tZDdiMWQwIiwKICAidGl0bGUiOiAiTWlncmF0aW5nIEZyb20gU3liYXNlIFNRTCBTZXJ2ZXIgNC45IFRvIEluZm9ybWl4OiBBbiBBdHRyYWN0aXZlIEFsdGVybmF0aXZlIiwKICAiZGVzY3JpcHRpb24iOiAiQWJlcmRlZW4gR3JvdXAgdmVuZG9yIHByb2ZpbGUgYW5kIHRlY2hub2xvZ3kgYXNzZXNzbWVudCByZWNvbW1lbmRpbmcgSW5mb3JtaXggYXMgYW4gYWx0ZXJuYXRpdmUgbWlncmF0aW9uIHBhdGggZm9yIFN5YmFzZSBTUUwgU2VydmVyIDQuOSB1c2Vycy4gQ292ZXJzIHVwZ3JhZGUgY2hhbGxlbmdlcyBmb3IgU3liYXNlIFN5c3RlbSAxMSwgSW5mb3JtaXggY29tcGF0aWJpbGl0eSB0b29saW5nLCBhbmQgSW5mb3JtaXgtT25MaW5lIHByb2R1Y3Qgc3RyZW5ndGhzLiBTcG9uc29yZWQgYnkgSW5mb3JtaXggU29mdHdhcmUsIEluYy4iLAogICJ2ZXJzaW9uIjogIjEuMC4wIiwKICAibGljZW5zZXMiOiBbeyJuYW1lIjogIkNDLUJZLTQuMCIsICJ0aXRsZSI6ICJDcmVhdGl2ZSBDb21tb25zIEF0dHJpYnV0aW9uIDQuMCIsICJwYXRoIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIn1dLAogICJzb3VyY2VzIjogWwogICAgewogICAgICAidGl0bGUiOiAiQWJlcmRlZW4gR3JvdXAgT3JpZ2luYWwgUHVibGljYXRpb24iLAogICAgICAicGF0aCI6ICJodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzEwMDcxNTU5MzgvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvaW5mb3JtaXgvYm9keS5odG0iCiAgICB9CiAgXSwKICAiY29udHJpYnV0b3JzIjogWwogICAgeyJ0aXRsZSI6ICJBYmVyZGVlbiBHcm91cCwgSW5jLiIsICJyb2xlIjogImF1dGhvciJ9LAogICAgeyJ0aXRsZSI6ICJJbmZvcm1peCBTb2Z0d2FyZSwgSW5jLiIsICJyb2xlIjogInNwb25zb3IifQogIF0sCiAgImtleXdvcmRzIjogWyJkYXRhYmFzZSIsICJSREJNUyIsICJTeWJhc2UiLCAiSW5mb3JtaXgiLCAibWlncmF0aW9uIiwgIlNRTCBTZXJ2ZXIiLCAiU01QIiwgIm9iamVjdC1yZWxhdGlvbmFsIiwgIkRhdGFCbGFkZSIsICJlbnRlcnByaXNlIHNvZnR3YXJlIl0sCiAgImNyZWF0ZWQiOiAiMTk5Ny0wMS0wMSIsCiAgInJlc291cmNlcyI6IFsKICAgIHsKICAgICAgIm5hbWUiOiAic3R1ZGllcyIsCiAgICAgICJwYXRoIjogImRhdGEvc3R1ZGllcy5jc3YiLAogICAgICAicHJvZmlsZSI6ICJ0YWJ1bGFyLWRhdGEtcmVzb3VyY2UiLAogICAgICAic2NoZW1hIjogewogICAgICAgICJmaWVsZHMiOiBbCiAgICAgICAgICB7Im5hbWUiOiAic3R1ZHlfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ0aXRsZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImF1dGhvciIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImRhdGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ0eXBlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic3ViamVjdF9kb21haW4iLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJtZXRob2RvbG9neSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInNvdXJjZV9maWxlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiYWJzdHJhY3QiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJsaWNlbnNlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiaW1wb3J0YW5jZSIsICJ0eXBlIjogImludGVnZXIifSwKICAgICAgICAgIHsibmFtZSI6ICJpbXBvcnRhbmNlX3JhdGlvbmFsZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInJlbGV2YW5jZSIsICJ0eXBlIjogImludGVnZXIifSwKICAgICAgICAgIHsibmFtZSI6ICJyZWxldmFuY2VfcmF0aW9uYWxlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAicHJlc2NpZW5jZSIsICJ0eXBlIjogImludGVnZXIifSwKICAgICAgICAgIHsibmFtZSI6ICJwcmVzY2llbmNlX3JhdGlvbmFsZSIsICJ0eXBlIjogInN0cmluZyJ9CiAgICAgICAgXQogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJlbnRpdGllcyIsCiAgICAgICJwYXRoIjogImRhdGEvZW50aXRpZXMuY3N2IiwKICAgICAgInByb2ZpbGUiOiAidGFidWxhci1kYXRhLXJlc291cmNlIiwKICAgICAgInNjaGVtYSI6IHsKICAgICAgICAiZmllbGRzIjogWwogICAgICAgICAgeyJuYW1lIjogImVudGl0eV9pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImVudGl0eV9uYW1lIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiZW50aXR5X3R5cGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzZWN0b3IiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzdGF0dXMiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzdWNjZXNzb3IiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ5ZWFyc19hY3RpdmUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzdHVkeV9pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm5vdGVzIiwgInR5cGUiOiAic3RyaW5nIn0KICAgICAgICBdCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogInRlY2hub2xvZ2llcyIsCiAgICAgICJwYXRoIjogImRhdGEvdGVjaG5vbG9naWVzLmNzdiIsCiAgICAgICJwcm9maWxlIjogInRhYnVsYXItZGF0YS1yZXNvdXJjZSIsCiAgICAgICJzY2hlbWEiOiB7CiAgICAgICAgImZpZWxkcyI6IFsKICAgICAgICAgIHsibmFtZSI6ICJ0ZWNoX2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAidGVjaF9uYW1lIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiY2F0ZWdvcnkiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ2ZW5kb3IiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJlcmEiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJsaWZlY3ljbGVfYXRfc3R1ZHkiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJsaWZlY3ljbGVfY3VycmVudCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN0dWR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibm90ZXMiLCAidHlwZSI6ICJzdHJpbmcifQogICAgICAgIF0KICAgICAgfQogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAib2JzZXJ2YXRpb25zIiwKICAgICAgInBhdGgiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IiwKICAgICAgInByb2ZpbGUiOiAidGFidWxhci1kYXRhLXJlc291cmNlIiwKICAgICAgInNjaGVtYSI6IHsKICAgICAgICAiZmllbGRzIjogWwogICAgICAgICAgeyJuYW1lIjogIm9ic19pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN0dWR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiZW50aXR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAidGVjaF9pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm9ic2VydmF0aW9uX3R5cGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ5ZWFyX29ic2VydmVkIiwgInR5cGUiOiAiaW50ZWdlciJ9LAogICAgICAgICAgeyJuYW1lIjogIm1ldHJpY19uYW1lIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibWV0cmljX3ZhbHVlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiY29uZmlkZW5jZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm1ldGhvZG9sb2d5X2NvZGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzb3VyY2VfcGFnZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm5vdGVzIiwgInR5cGUiOiAic3RyaW5nIn0KICAgICAgICBdCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogImNvZGVzIiwKICAgICAgInBhdGgiOiAiZGF0YS9jb2Rlcy5jc3YiLAogICAgICAicHJvZmlsZSI6ICJ0YWJ1bGFyLWRhdGEtcmVzb3VyY2UiCiAgICB9CiAgXQp9Cg==
+{
+  "name": "1997-migrating-from-sybase-sql-server-4.-d7b1d0",
+  "title": "Migrating From Sybase SQL Server 4.9 To Informix: An Attractive Alternative",
+  "description": "Aberdeen Group vendor profile and technology assessment recommending Informix as an alternative migration path for Sybase SQL Server 4.9 users. Covers upgrade challenges for Sybase System 11, Informix compatibility tooling, and Informix-OnLine product strengths. Sponsored by Informix Software, Inc.",
+  "version": "1.0.0",
+  "licenses": [{"name": "CC-BY-4.0", "title": "Creative Commons Attribution 4.0", "path": "https://creativecommons.org/licenses/by/4.0/"}],
+  "sources": [
+    {
+      "title": "Aberdeen Group Original Publication",
+      "path": "https://web.archive.org/web/19971007155938/http://www.aberdeen.com:80/secure/profiles/1997/informix/body.htm"
+    }
+  ],
+  "contributors": [
+    {"title": "Aberdeen Group, Inc.", "role": "author"},
+    {"title": "Informix Software, Inc.", "role": "sponsor"}
+  ],
+  "keywords": ["database", "RDBMS", "Sybase", "Informix", "migration", "SQL Server", "SMP", "object-relational", "DataBlade", "enterprise software"],
+  "created": "1997-01-01",
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {"name": "study_id", "type": "string"},
+          {"name": "title", "type": "string"},
+          {"name": "author", "type": "string"},
+          {"name": "date", "type": "string"},
+          {"name": "type", "type": "string"},
+          {"name": "subject_domain", "type": "string"},
+          {"name": "methodology", "type": "string"},
+          {"name": "source_file", "type": "string"},
+          {"name": "abstract", "type": "string"},
+          {"name": "license", "type": "string"},
+          {"name": "importance", "type": "integer"},
+          {"name": "importance_rationale", "type": "string"},
+          {"name": "relevance", "type": "integer"},
+          {"name": "relevance_rationale", "type": "string"},
+          {"name": "prescience", "type": "integer"},
+          {"name": "prescience_rationale", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {"name": "entity_id", "type": "string"},
+          {"name": "entity_name", "type": "string"},
+          {"name": "entity_type", "type": "string"},
+          {"name": "sector", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "successor", "type": "string"},
+          {"name": "years_active", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {"name": "tech_id", "type": "string"},
+          {"name": "tech_name", "type": "string"},
+          {"name": "category", "type": "string"},
+          {"name": "vendor", "type": "string"},
+          {"name": "era", "type": "string"},
+          {"name": "lifecycle_at_study", "type": "string"},
+          {"name": "lifecycle_current", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {"name": "obs_id", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "entity_id", "type": "string"},
+          {"name": "tech_id", "type": "string"},
+          {"name": "observation_type", "type": "string"},
+          {"name": "year_observed", "type": "integer"},
+          {"name": "metric_name", "type": "string"},
+          {"name": "metric_value", "type": "string"},
+          {"name": "confidence", "type": "string"},
+          {"name": "methodology_code", "type": "string"},
+          {"name": "source_page", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "codes",
+      "path": "data/codes.csv",
+      "profile": "tabular-data-resource"
+    }
+  ]
+}

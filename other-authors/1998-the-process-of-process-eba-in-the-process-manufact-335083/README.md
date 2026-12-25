@@ -1,1 +1,76 @@
-IyBUaGUgIlByb2Nlc3Mgb2YgUHJvY2VzcyI6IEVCQSBpbiB0aGUgUHJvY2VzcyBNYW51ZmFjdHVyaW5nIEluZHVzdHJpZXMKCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IHByb2Nlc3Mtb2YtcHJvY2Vzcy1lYmEtMzM1MDgzIHwKfCAqKkF1dGhvcioqIHwgQWJlcmRlZW4gR3JvdXAgfAp8ICoqRGF0ZSoqIHwgTWFyY2ggMTk5OCB8CnwgKipUeXBlKiogfCBNYXJrZXQgU3R1ZHkgfAp8ICoqRG9tYWluKiogfCBFUlAgLyBQcm9jZXNzIE1hbnVmYWN0dXJpbmcgfAp8ICoqTGljZW5zZSoqIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCAqKlNvdXJjZSBBcmNoaXZlKiogfCBbV2F5YmFjayBNYWNoaW5lXShodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5OTEwMTIxNjQ3NTMvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9jb21wYW55L2hvdHRvcGljcy9wcm9jZXNzL3Byb2Nlc3MuaHRtKSB8CgojIyBBYnN0cmFjdAoKVGhpcyA5MC1wYWdlIEFiZXJkZWVuIEdyb3VwIHJlcG9ydCBleGFtaW5lcyBFbnRlcnByaXNlIEJ1c2luZXNzIEFwcGxpY2F0aW9ucyAoRUJBKSBmb3IgdGhlIHByb2Nlc3MgbWFudWZhY3R1cmluZyBzZWN0b3IsIGluY2x1ZGluZyBmb29kLCBjaGVtaWNhbCwgcGhhcm1hY2V1dGljYWwsIGFuZCBvdGhlciBjb250aW51b3VzLXByb2Nlc3MgaW5kdXN0cmllcy4gSXQgZXZhbHVhdGVzIG1ham9yIEVCQSBzdXBwbGllcnMsIHRoZWlyIGNvcmUgcHJvZHVjdHMsIGtleSBhbGxpYW5jZXMsIGFuZCB2ZXJ0aWNhbCBpbmR1c3RyeSB0YXJnZXRpbmcsIHdoaWxlIGlkZW50aWZ5aW5nIHRoZSB1bmlxdWUgSVQgcmVxdWlyZW1lbnRzIG9mIHByb2Nlc3MgbWFudWZhY3R1cmVycyBpbmNsdWRpbmcgcG90ZW5jeSBjb250cm9sLCB0ZW1wZXJhdHVyZSByZWd1bGF0aW9uLCBzaGVsZiBsaWZlLCBjYXRjaC13ZWlnaHQgbWFuYWdlbWVudCwgYW5kIHJlZ3VsYXRvcnkgY29tcGxpYW5jZSB0cmFja2luZy4gVGhlIHJlcG9ydCBiZW5jaG1hcmtzIG1hcmtldCBkeW5hbWljcyBhbmQgY3JpdGljYWwgc3VjY2VzcyBmYWN0b3JzIGZvciBib3RoIHVzZXJzIGFuZCBzdXBwbGllcnMgb2YgcHJvY2Vzcy1zcGVjaWZpYyBlbnRlcnByaXNlIHNvZnR3YXJlLgoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgQWJlcmRlZW4gd2FzIGFtb25nIHRoZSBmaXJzdCBhbmFseXN0IGZpcm1zIHRvIHN5c3RlbWF0aWNhbGx5IGRpc3Rpbmd1aXNoIHByb2Nlc3Mtc3BlY2lmaWMgRUJBIG5lZWRzIGZyb20gZGlzY3JldGUgbWFudWZhY3R1cmluZyBFUlAsIGFkZHJlc3NpbmcgYSBtYWpvciBnYXAgaW4gdGhlIGxhdGUtMTk5MHMgbWFya2V0IHJlc2VhcmNoIGxhbmRzY2FwZS4gfAp8ICoqUmVsZXZhbmNlKiogfCBtZWRpdW0gfCBUaGUgYW5hbHl0aWNhbCBmcmFtZXdvcmsgZGlzdGluZ3Vpc2hpbmcgcHJvY2VzcyBmcm9tIGRpc2NyZXRlIG1hbnVmYWN0dXJpbmcgcmVtYWlucyBjb25jZXB0dWFsbHkgdmFsaWQ7IHNwZWNpZmljIHZlbmRvciBwcm9maWxlcyBhcmUgZGF0ZWQgYnV0IGNhdGVnb3J5IGRlZmluaXRpb25zIGFyZSBzdGlsbCByZWZlcmVuY2VkLiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBUaGUgcmVwb3J0IGNvcnJlY3RseSBpZGVudGlmaWVkIHRoYXQgbWFueSBsZWFkaW5nIEVSUCB2ZW5kb3JzIGxhY2tlZCBnZW51aW5lIHByb2Nlc3MtbWFudWZhY3R1cmluZyBkZXB0aDsgU0FQIGFuZCBPcmFjbGUgdWx0aW1hdGVseSBjbG9zZWQgdGhlc2UgZ2FwcyB0aHJvdWdoIGFjcXVpc2l0aW9uIGFuZCBtb2R1bGUgZXh0ZW5zaW9uLiB8CgojIyBEYXRhIFRhYmxlcwoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18CnwgU3R1ZGllcyB8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IDEgfCBTdHVkeSBtZXRhZGF0YSB3aXRoIGFzc2Vzc21lbnRzIHwKfCBFbnRpdGllcyB8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCA1IHwgT3JnYW5pemF0aW9ucyBtZW50aW9uZWQgfAp8IFRlY2hub2xvZ2llcyB8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgNSB8IFRlY2hub2xvZ2llcyBhbmFseXplZCB8CnwgT2JzZXJ2YXRpb25zIHwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAxOCB8IEV4dHJhY3RlZCBhbmFseXRpY2FsIGNsYWltcyB8CnwgQ29kZXMgfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMTggfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKIyMgTG9hZCBFeGFtcGxlIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL3N0dWRpZXMuY3N2JykKZW50aXRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9lbnRpdGllcy5jc3YnKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2NzdignZGF0YS90ZWNobm9sb2dpZXMuY3N2JykKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpCmNvZGVzID0gcGQucmVhZF9jc3YoJ2RhdGEvY29kZXMuY3N2JykKCnByaW50KGYiU3R1ZHk6IHtzdHVkaWVzLmlsb2NbMF1bJ3RpdGxlJ119IikKcHJpbnQoZiJPYnNlcnZhdGlvbnM6IHtsZW4ob2JzZXJ2YXRpb25zKX0iKQpwcmludChvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXS52YWx1ZV9jb3VudHMoKSkKYGBgCgojIyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgUnVuIERlbW8gQW5hbHlzaXMKCmBgYGJhc2gKcHl0aG9uIHNjcmlwdHMvZGVtb19hbmFseXNpcy5weQpgYGAKCiMjIENpdGF0aW9uCgpgYGAKQWJlcmRlZW4gR3JvdXAuICgxOTk4KS4gVGhlICJQcm9jZXNzIG9mIFByb2Nlc3MiOiBFQkEgaW4gdGhlIFByb2Nlc3MgTWFudWZhY3R1cmluZyBJbmR1c3RyaWVzLgpBYmVyZGVlbiBHcm91cCwgT25lIEJvc3RvbiBQbGFjZSwgQm9zdG9uLCBNQSAwMjEwOC4KQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk5MTAxMjE2NDc1My9odHRwOi8vYWJlcmRlZW4uY29tOjgwL2FiX2NvbXBhbnkvaG90dG9waWNzL3Byb2Nlc3MvcHJvY2Vzcy5odG0KRGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQpgYGAKCiMjIE1ldGhvZG9sb2d5CgpUaGlzIHJlcG9ydCB1c2VkIHByaW1hcnkgZmllbGQgcmVzZWFyY2ggKGludGVydmlld3Mgd2l0aCBFQkEgc3VwcGxpZXJzIGFuZCBwcm9jZXNzIG1hbnVmYWN0dXJpbmcgZW5kIHVzZXJzKSwgY29tcGV0aXRpdmUgcHJvZmlsaW5nIG9mIG1ham9yIEVCQSB2ZW5kb3JzLCBhbmQgaW5kdXN0cnkgYW5hbHlzaXMgb2YgbWFya2V0IGR5bmFtaWNzIGFuZCBzZWdtZW50YXRpb24uIFRoZSByZXBvcnQgY292ZXJlZCB0aGUgZm9vZCwgY2hlbWljYWwsIHBoYXJtYWNldXRpY2FsLCBhbmQgb2lsL2dhcyBwcm9jZXNzIG1hbnVmYWN0dXJpbmcgc2VnbWVudHMuCg==
+# The "Process of Process": EBA in the Process Manufacturing Industries
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | process-of-process-eba-335083 |
+| **Author** | Aberdeen Group |
+| **Date** | March 1998 |
+| **Type** | Market Study |
+| **Domain** | ERP / Process Manufacturing |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Source Archive** | [Wayback Machine](https://web.archive.org/web/19991012164753/http://aberdeen.com:80/ab_company/hottopics/process/process.htm) |
+
+## Abstract
+
+This 90-page Aberdeen Group report examines Enterprise Business Applications (EBA) for the process manufacturing sector, including food, chemical, pharmaceutical, and other continuous-process industries. It evaluates major EBA suppliers, their core products, key alliances, and vertical industry targeting, while identifying the unique IT requirements of process manufacturers including potency control, temperature regulation, shelf life, catch-weight management, and regulatory compliance tracking. The report benchmarks market dynamics and critical success factors for both users and suppliers of process-specific enterprise software.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Aberdeen was among the first analyst firms to systematically distinguish process-specific EBA needs from discrete manufacturing ERP, addressing a major gap in the late-1990s market research landscape. |
+| **Relevance** | medium | The analytical framework distinguishing process from discrete manufacturing remains conceptually valid; specific vendor profiles are dated but category definitions are still referenced. |
+| **Prescience** | medium | The report correctly identified that many leading ERP vendors lacked genuine process-manufacturing depth; SAP and Oracle ultimately closed these gaps through acquisition and module extension. |
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | `data/studies.csv` | 1 | Study metadata with assessments |
+| Entities | `data/entities.csv` | 5 | Organizations mentioned |
+| Technologies | `data/technologies.csv` | 5 | Technologies analyzed |
+| Observations | `data/observations.csv` | 18 | Extracted analytical claims |
+| Codes | `data/codes.csv` | 18 | Controlled vocabulary |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+entities = pd.read_csv('data/entities.csv')
+technologies = pd.read_csv('data/technologies.csv')
+observations = pd.read_csv('data/observations.csv')
+codes = pd.read_csv('data/codes.csv')
+
+print(f"Study: {studies.iloc[0]['title']}")
+print(f"Observations: {len(observations)}")
+print(observations['observation_type'].value_counts())
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+```
+Aberdeen Group. (1998). The "Process of Process": EBA in the Process Manufacturing Industries.
+Aberdeen Group, One Boston Place, Boston, MA 02108.
+Archived: https://web.archive.org/web/19991012164753/http://aberdeen.com:80/ab_company/hottopics/process/process.htm
+Dataset DOI: [pending Zenodo deposit]
+```
+
+## Methodology
+
+This report used primary field research (interviews with EBA suppliers and process manufacturing end users), competitive profiling of major EBA vendors, and industry analysis of market dynamics and segmentation. The report covered the food, chemical, pharmaceutical, and oil/gas process manufacturing segments.

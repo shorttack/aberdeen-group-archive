@@ -1,0 +1,550 @@
+The Wayback Machine - https://web.archive.org/web/19971007160317/http://www.aberdeen.com:80/secure/proﬁles/1997/asap/body.htm
+
+
+
+
+                                                  SAP
+                                                  701 Lee Road
+                                                  Wayne, PA 19087
+                                                  800.872.1727
+                                                  http://www.sap.com/
+                                                  http://www.sap.com/usa/
+
+                                                     AcceleratedSAP: Fast Implementation, Rapid
+                                                              Realization of SAP Beneﬁts
+                                                  Preface
+
+                                                  Business executives want to obtain all the beneﬁts of R/3 — but at an even
+                                                  faster rate. This is the message from customers in the course of implementing
+                                                  SAP R/3 or currently evaluating the use of R/3 for their business. SAP’s
+                                                  response, AcceleratedSAP, is a rapid implementation option speciﬁcally
+                                                  designed for enterprises that are prepared to exploit the tremendous value of
+                                                  R/3 quickly while laying the technology foundation for continued business
+                                                  improvement.
+
+                                                  Executive Overview
+
+                                                  ROI — both return on information and return on investment — continues to be
+                                                  the overriding goal for any enterprise implementing SAP’s very popular,
+                                                  integrated, client-server software solution, R/3. And as with any business
+                                                  investment, achieving or exceeding the expected return on this investment is
+                                                  always welcome as soon as possible.
+
+                                                  AcceleratedSAP — an implementation program for SAP’s software, R/3 —
+                                                  was conceived, designed, and tested at customer sites by SAP to meet the
+                                                  objective of faster returns for companies implementing R/3. The team behind
+                                                  its development captured and analyzed cumulative learning from years of R/3
+                                                  implementations, identiﬁed successful accelerators in process methodologies,
+                                                  eliminated redundant implementation efforts, and leveraged the ever-increasing
+                                                  automated conﬁguration capabilities in R/3’s Business Engineer. The result is
+                                                  an efﬁcient R/3 implementation option for customers whose primary objective
+                                                  is achieving critical business functionality from an R/3 investment in four to ten
+                                                  months.
+
+                                                  Initially designed with the requirements of North American customers in mind
+                                                  — speciﬁcally those with annual revenues between $200 million and $2.5
+                                                  billion — AcceleratedSAP is now being evaluated and used both on a global
+                                                  basis and by multi-billion dollar customers to achieve more rapid returns on an
+                                                  SAP investment. Offered both by SAP and many of SAP’s implementation
+                                                  partners, AcceleratedSAP is also an option for enterprises that require a start-
+                                                  today, ﬁnish-in-1998 Year 2000 transition off legacy applications.
+
+                                                  It is important to note that AcceleratedSAP as an offering is not feasible or
+                                                  desirable for all R/3 implementations. Enterprises that need signiﬁcant
+                                                  operational improvement through large-scale reengineering would be better
+                                                  served by a more traditional R/3 implementation effort that emphasizes process
+                                                  improvement over rapid deployment. However, the principles of acceleration
+                                                  embodied in AcceleratedSAP are universally applicable and available across
+                                                  R/3 implementations.
+
+                                                  The AcceleratedSAP Difference
+
+                                                  What differentiates AcceleratedSAP is that it:
+
+                                                       is the ﬁrst branded implementation solution to be developed and directly
+                                                       supported by SAP;
+                                                       offers an up-front SAP-derived preliminary estimate of resource
+                                                       requirements — time, cost, and people — based on early customer input;
+                                                       is available for use by any of SAP’s implementation partners that would
+                                                       like to offer this accelerated methodology to their customers;
+                                                       can be used as the basis of a roll-out program that global R/3 customers
+                                                       can embrace to ensure standardization of R/3 implementations across lines
+                                                       of business, regions, countries or continents;
+                                                       offers an optimal foundation for subsequent R/3 upgrades — because the
+                                                       AcceleratedSAP program assumes minimal software modiﬁcations,
+     customers are well positioned to beneﬁt from SAP’s continued and
+     substantial R&D efforts incorporated in version upgrades.
+
+In addition, continued innovations in R/3’s Business Engineer — a
+conﬁguration, modeling, implementation, and continuous improvement tool —
+offer real speed advantages to companies who intend to match speciﬁc business
+requirements to R/3’s capabilities. The Business Engineer is the underlying tool
+for AcceleratedSAP that enables rapid implementation and continuous process
+improvement.
+
+AcceleratedSAP also differs from more traditional software implementation
+efforts because executives must be prepared for rapid software deployment.
+This applies to any enterprise resource planning (ERP) package implementation
+— including R/3. This preparedness requires irrefutable project motivation, an
+effective decision-making process, clear business objectives, low
+institutionalized cultural resistance to change, and an agreement to banish
+scope creep.
+
+Executives also must be prepared to estimate the degree to which their business
+can adopt R/3’s best practice processes versus the potential modiﬁcation
+required for their own operational needs. For executives who are conﬁdent that
+their enterprises do not have substantive change management, reengineering or
+R/3 modiﬁcation requirements, AcceleratedSAP offers signiﬁcant time and
+resource savings while laying the groundwork for continued operational
+improvements.
+
+
+
+
+                                         Source: Aberdeen Group, June 1997
+
+The Six Steps of AcceleratedSAP
+
+Before a business chooses AcceleratedSAP as an implementation path, SAP
+consultants help gauge the appropriateness of this offering for a particular
+situation. These consultants use an SAP Project Estimator kit that includes pre-
+deﬁned questionnaires to interview senior executives and operating managers
+about: 1) their expectations of the use of R/3 for their business and 2) the
+required speed of deployment. They match the responses against a database of
+historical implementation information and derive potential scope, resource, and
+cost estimates.
+
+The resulting pre-planning estimates will be rough yet powerful because the
+numbers will offer the basis for discussion, disagreement, and improvements at
+the start of an R/3 implementation. Too often, R/3 implementations begin with
+implicit and mismatched expectations both within the customer organization
+and between the customer and its independent professional services advisors.
+This two day process aligns expectations and allows SAP consultants to
+recommend an AcceleratedSAP approach if a customer is prepared to
+implement R/3 quickly with minimal system changes. This exercise also helps
+SAP consultants recommend the appropriate level and types of R/3 consulting
+support the customer should obtain.
+
+              The Six Steps of AcceleratedSAP for R/3
+                                           Source: Aberdee Group, June 1997
+
+Step 1: Project Preparation — Organizational Readiness
+
+A company that chooses AcceleratedSAP as an implementation path is ready to
+discover business solutions within R/3. By this ﬁrst phase, the company’s
+decision-makers have agreed that R/3’s best practice processes will support the
+bulk of their own business requirements and that major modiﬁcations to R/3
+would be unlikely. This acceptance of R/3 embedded processes will allow
+months to be shaved from the implementation time.
+
+In addition, executives preparing for the use of AcceleratedSAP should feel
+secure that there is a disciplined and active decision-making process in place,
+clear project objectives, minimal cultural resistance to change, and an
+agreement to banish scope creep. Once project guidelines are established, an
+implementation team of managers from across the business is assembled and
+the Preparation phase moves to the project start. The project start includes
+executive overview training about the product and the process for the
+implementation team members. The chart on page 5 overviews the six steps of
+the AcceleratedSAP program.
+
+Step 2: Business Blueprint — Deﬁne the Business Requirements
+
+The second phase of AcceleratedSAP is possibly the most challenging. Through
+a series of very detailed questionnaires used in one-on-one interviews, group
+discussions and executive sessions, SAP consultants learn the customer’s core
+business and document exactly the processes that a company uses today. In a
+six month implementation, for example, this iterative phase will require three to
+four weeks of very concentrated effort. The result is a comprehensive blueprint
+of the customer’s business. Simultaneously, implementation team members are
+sent for a week of training on horizontal — versus functional — business
+systems.
+
+This process of deﬁning an enterprise’s business requirements offers several
+beneﬁts. One, the scope of the project is clearly deﬁned for the implementation
+team. Two, customers have embarked on a path to obtain R/3 solutions and
+beneﬁts without having to know R/3 tables. And three, an R/3 customer will
+have the ﬁrst glimpse at what their business will look like after R/3 is
+implemented.
+
+It is important to note that the Business Blueprint phase is not a major
+reengineering exercise. However, AcceleratedSAP’s focus on meeting business
+requirements allows better approaches to processes to be discovered by SAP
+consultants and highlighted for customers. AcceleratedSAP does not offer
+signiﬁcant reengineering capabilities but it does offer the foundation to
+continually improve processes.
+
+Step 3: Simulation — R/3 Knowledge Transfer To Customers
+
+Once a Business Blueprint is agreed upon, customer team members on the
+AcceleratedSAP team begin concentrated training on the R/3 system. In
+parallel, AcceleratedSAP consultants start the conﬁguration of the R/3 system
+based on the Blueprint. Because an AcceleratedSAP customer starts the project
+with a willingness to use as many of R/3’s embedded processes as practical, as
+much as 80% of the system may be conﬁgured by the time team members
+return from training.
+
+The advantages of the Simulation phase are: 1) continued knowledge transfer
+of the software and technology into the customer organization and 2) an initial
+R/3 system conﬁguration that should look and feel like much of the enterprise’s
+business processes. The Simulation phase also allows the AcceleratedSAP team
+— internal managers and consultants — to show the planned system to the
+entire user community and begin the very important communication and buy-in
+on why these changes will enhance each employees’ individual work
+environment.
+
+Step 4: Validation — Conﬁguration Finalized and Knowledge
+Transfer Continued
+
+While the Business Blueprint allows the conﬁguration of most of a customer’s
+R/3 system, there will always be speciﬁc and unique business scenarios that
+need to be addressed. This is the real detail work where the collective
+AcceleratedSAP team must ensure that the ﬁnal R/3 conﬁguration best supports
+the enterprise’s business processes. At the same time, employee team members
+are sent to additional technical or module training on an as-needed basis.
+
+During the Validation phase, the implementation team focuses time and
+resources on business exceptions not conﬁgured in the Simulation phase. Here,
+the AcceleratedSAP approach allows the team to concentrate on and customize
+areas where the company’s business processes are unique. And, in the process,
+customer team members learn in-depth the R/3 system that their business is
+deploying.
+
+Step 5: Final Preparation — Finish Testing and End-user
+Training
+
+Because AcceleratedSAP is designed to test the system throughout the
+implementation, efforts in this ﬁfth phase focus on testing interfaces and end-
+user acceptance. And hand-in-hand with end-user acceptance is end-user
+training. The Final Preparation phase provides the skills that users need to best
+operate and use R/3 for their jobs. A caveat — AcceleratedSAP’s focus on
+speed could overshadow the equally critical need for training end-users to make
+R/3 fully productive. AcceleratedSAP customers must work with their SAP
+consultants to ensure that training is comprehensive and timely — an
+understandable goal that technology managers tell Aberdeen is often
+surprisingly complex to coordinate.
+
+Step 6: Go Live and Support — Measuring the Beneﬁts of the
+Investment
+
+This is the point where an enterprise’s own employees are self-sufﬁcient to run
+their own R/3 system. While SAP consultants will be available for speciﬁc
+additional work — for example, an upcoming month-end ﬁnancial close — the
+AcceleratedSAP program should have provided the enterprise with the system,
+tools and skills to both operate and measure the beneﬁts of its R/3 investment.
+What remains is a productive system with a team trained for future
+AcceleratedSAP module implementations and educated employees running the
+R/3 system.
+
+TeamSAP for AcceleratedSAP — Shared Urgency
+
+For SAP, the term TeamSAP is used to describe SAP and its vast, world-wide
+eco-structure of customers, partners and suppliers that SAP has cultivated over
+many years. Drawing together a team of the best in many industries provides
+customers with complete SAP solutions.
+
+Often, however, R/3 customers look to SAP staff for direct support and advice
+for their implementation needs. The development and launch of
+AcceleratedSAP is part of a continued effort to ensure that customers have both
+the partner resources and SAP support they need. TeamSAP, in the context of
+AcceleratedSAP, refers to SAP’s partners — particularly Global Logo Partners,
+National Logo Partners, National Implementation Partners and customer
+representatives — that share a critical sense of urgency and purpose on an R/3
+implementation team.
+
+Global Logo Partners — Accelerated SAP As One of Several
+Customer Offerings
+
+SAP’s Global Logo Partners are the very largest of consulting ﬁrms who offer
+business and technology capabilities ranging from reengineering facilitation to
+change management and education to cross-platform expertise. These ﬁrms
+offer the best implementation options for larger R/3 customers who anticipate,
+or are in the process of, fundamental business change. Current Global Logo
+partners that provide full implementation services include:
+
+        Andersen Consulting             Hewlett-Packard
+        Cap Gemini                      IBM
+        Coopers & Lybrand               KPMG
+        CSC Consulting                  Origin Technology in Business
+        Deloitte & Touche/ICS           Price Waterhouse
+        EDS                             Siemens Nixdorf
+        Ernst & Young
+
+For Global Logo Partners, AcceleratedSAP is an opportunity to complement
+on-going enterprise-wide efforts where there is a requirement for a rapid roll-
+out in a speciﬁc region, business unit, or pilot project. This program may also
+offer the condensed time frame required of a critical Year 2000 conversion
+effort. Look for the possibility of an "AcceleratedSAP Inside" designation
+offered by the Global Logo Partners to highlight the use of this SAP-sponsored
+implementation program.
+
+It is important to note that SAP’s Global Logo partners have been responding
+with their own initiatives to meet customer demands for more rapid returns on
+R/3 investments. Today these partners speed R/3 deployments through the use
+of: 1) pre-conﬁgured industry templates, tools, and methodologies that
+complement the modeling capabilities of the Business Engineer, 2) intranet
+knowledge networks to rapidly share and disseminate best practices globally, 3)
+implementation choices that offer customers ﬁxed-price, ﬁxed-time or risk-
+sharing options, and 4) universally-accessible "dream teams" of top SAP
+consultants in SAP Solution Centers. In this context, AcceleratedSAP is now
+one more option that the Global Logo partners can offer to meet their
+customers’ diverse implementation requirements.
+
+National Logo and National Implementation Partners — An
+Ideal Match
+
+SAP’s National Implementation Partner Program participants will initially see
+the most beneﬁt from the adoption of the AcceleratedSAP program with their
+customers. Consulting ﬁrms in this category generally work as the prime R/3
+implementor for enterprises with revenues below $1 billion. And it is just the
+needs of this size enterprise that AcceleratedSAP was originally designed to
+meet. Compared to larger industry rivals, smaller businesses evaluating R/3
+have fewer resources to deploy yet need to rapidly create an information
+infrastructure to support growth. As a result, these mid-sized enterprises have
+been the ﬁrst to embrace AcceleratedSAP. Today, SAP’s National Logo and
+National Implementation Partners are:
+
+       Afﬁliated Computer Services           Holland Technology Group
+       Applied Integration Services          Intelligroup
+       ARIS Corporation                      Honeywell
+       Arthur Andersen                       IDS Prof. Scheer, Inc.
+       Bureau van Dijk                       IMI Systems
+       Card America, Inc.                    Kurt Salmon Associates
+       CCAI                                  MultiVision Consulting
+       Chaptec Group                         Osprey Systems. Inc.
+       CISCorp                               Plaut
+       Clarkston Potomac Group               RCG Information Technology
+       Computer Aid                          RSA
+       Comsys Information Technical          SAIC
+    Services
+       D.A. Consulting                      Seltmann, Cobb & Bryant
+       DDS                                  Softline, Inc.
+       Decision Consultants, Inc.           Software Consulting Partners
+       Deno Morris Group, Inc.              Software Consulting Services
+       EMAX Solutions Partners              Spearhead Systems
+                                         Consultants
+        Global Core Strategies              SPO America, Inc.
+        Grom Associates                     Technology Solutions
+                                         Company
+        Hewlett-Packard                     Waypointe Information
+                                         Technologies
+        HJM Consulting. Inc                 Whittman-Hart
+
+Most National Implementation Partners have strongly embraced the concept of
+AcceleratedSAP and plan to incorporate the program into their service
+offerings.
+
+Selecting the Right TeamSAP Partner for AcceleratedSAP
+
+While the understandable tendency of many customers evaluating
+AcceleratedSAP is to seek out SAP-employed consultants, the reality is that
+SAP does not have the number of consultants required to directly support all its
+customers. Nor is it likely that SAP would build this capability when there are
+valued and established partners that provide over 25,000 SAP consultants to the
+global marketplace.
+
+Instead, SAP will concentrate its own consultants’ efforts to support the
+AcceleratedSAP program in four areas: 1) helping customers size and scope
+their project before and during the Preparation phase, 2) ensuring that there is
+always an SAP manager available to both its customers and consultants through
+all six phases, 3) providing specialized SAP product knowledge, and 4) acting
+as quality assurance for on-going implementations. The result is that most
+AcceleratedSAP customers will ﬁnd themselves evaluating potential
+professional services providers to augment both their internal capabilities and
+the support that SAP consultants provide.
+Aberdeen’s research into partner selection for R/3 implementations found that
+most customers picked their R/3 implementor on the basis of trust and comfort
+— trust through a past relationship or the comfort of strong peer references. If a
+company is unfamiliar with the market or is seeking additional information
+about implementation partner options, SAP is well-positioned to provide a short
+list of consultants that best match unique implementation requirements.
+
+SAP Support for AcceleratedSAP and TeamSAP
+
+The success of AcceleratedSAP is fueled by centralized SAP support for
+training, software and methodology R&D, and SAP consulting support. To this
+end, several initiatives are offered by SAP to support the AcceleratedSAP and
+TeamSAP program.
+
+A New SAP Professional Services Organization
+
+The launch of AcceleratedSAP in mid-1996 coincided with the creation of a
+new professional services organization at SAP America. Senior members
+include:
+
+    Eileen Basho   Executive Vice President                   610.595.4900
+    John Lee       VP, Professional Services                  610.595.4900
+    Andy Hayden VP, Professional Services                     610.595.4900
+    Tony Alfano    Director, Technology Services              610.595.4900
+    Sherry Groover Director, National Partner Relations       610.595.4900
+    Kay Anderson Director, AcceleratedSAP Program             610.595.4900
+
+With 1,000 consultants today and a goal of more than 1,200 consultants by
+year-end, SAP’s professional services organization will continue to ensure
+strong coverage and continued contact with customers and partners
+implementing R/3.
+
+Dedicated SAP Field Support for Customers
+
+SAP ensures continued customer support through a ﬁeld services organization.
+At larger global enterprises, a senior SAP manager is a full-time liaison to the
+project. At smaller companies, a similar senior SAP manager supports several
+customers. The result is a direct and continuous customer link to SAP experts
+and resources.
+
+Technology and Application Consulting
+
+SAP offers technology and application consulting — including technology
+planning, knowledge transfer, execution, and quality assurance — to help
+customers implement R/3 rapidly and ensure that they are self-sufﬁcient during
+productive operations. This group also works closely with SAP development
+groups to share knowledge on evolving customer requirements.
+
+Spring Training and AcceleratedSAP Training
+
+To support the launch of AcceleratedSAP, SAP recently offered "Spring
+Training" classes for implementation partners that provided an overview on the
+people, tools and processes that comprise the program. While Spring Training
+has ended, SAP will continue to offer its partners classes in the AcceleratedSAP
+methodology.
+
+Partner Certiﬁcation
+
+SAP plans to certify implementation partners for the use of the AcceleratedSAP
+methodology. Certiﬁcation will indicate that explicit training and SAP
+experience criteria have been met successfully.
+
+Business Engineer
+Plans for the end-of-1997 release of R/3 4.0 are to offer further conﬁguration
+capabilities in the Business Engineer. The added functionality will continue to
+improve the ability of AcceleratedSAP to rapidly conﬁgure, deploy, and
+continually change R/3. As the underlying tool for AcceleratedSAP, the
+Business Engineer’s enhancements will continue to strengthen the
+AcceleratedSAP program.
+
+Customer Beneﬁts of AcceleratedSAP
+
+Initially, AcceleratedSAP was designed for companies with revenues between
+$200 million and $2.5 billion. SAP believed that these companies would have
+the greatest need for a rapid implementation option that required fewer
+resources employed. However, companies of all sizes and locations are seeing
+advantages in using the AcceleratedSAP methodology. Here are the reasons.
+
+Delivers Faster Returns on an R/3 Investment
+Obtaining rapid returns for an R/3 investment was the catalyst for the
+development of AcceleratedSAP. And for most customers this is the primary
+objective and beneﬁt of the program. Sometimes this means limiting the
+implementation to three or four modules to ensure rapid roll-out with the
+promise of the rest to be deployed in a second — and sometimes third —
+AcceleratedSAP phase. The results are demonstrable returns in a condensed
+time frame.
+
+Allows Rapid R/3 Deployment for Critical Year 2000 Transitions
+
+The Year 2000 problem is real, looming, and demands action today. One option
+to counter Year 2000 vulnerability is to migrate from legacy applications and
+replace many non-compliant and older systems. The major argument against
+deploying R/3 to meet critical Year 2000 functionality has been that the
+implementation time frame would be too long. However, the judicious use of
+AcceleratedSAP enables any size enterprise to rapidly replicate existing
+functionality.
+
+Facilitates a Standardized Global Roll-out
+
+Many large enterprises deploying R/3 globally ﬁnd that each R/3
+implementation is driven by the methodology of the lead consulting ﬁrm —
+which often differs by site. These customers do not obtain the very real beneﬁts
+from the re-use of learning from one implementation to another or the
+standardization that allows an easier enterprise-wide roll-up of R/3 capabilities.
+AcceleratedSAP offers a common methodology that can be used by several
+different consulting ﬁrms across geographic or line of business boundaries in
+parallel implementations.
+
+Offers Re-usable Approach for R/3 Deployment
+
+Once learned, either as a pilot or a ﬁrst phase R/3 roll-out, the knowledge of
+AcceleratedSAP and R/3 resides in the client organization. Customers planning
+a second phase using an AcceleratedSAP implementation tell Aberdeen that
+they will need to use far fewer external resources for their next implementation.
+
+Provides Optimal Foundation for R/3 Upgrades
+
+A major "lesson learned" from many companies that have implemented R/3 is
+that the more changes to the R/3 system, the more challenging it is to take
+advantage of new functionality in R/3 upgrades. Because SAP spends hundreds
+of millions of R&D dollars annually to improve R/3, customers that think they
+have ﬁnally modiﬁed R/3 come to ﬁnd that they are disappointed in their
+inability to easily migrate from one version to another. The power of
+AcceleratedSAP is that the program helps customers ﬁnd solutions within R/3.
+The result is an optimal foundation to upgrade from one R/3 version to the
+next.
+
+Prompts a Realistic Evaluation of an Enterprise’s Ability to Best
+Employ R/3
+
+Whether AcceleratedSAP is selected or not, the process that enterprise
+executives use to make this determination will provide tremendous insight into
+whatever R/3 implementation path is chosen. AcceleratedSAP is certainly not
+optimal for all R/3 implementations. But making that decision forces
+executives to come to terms with the tradeoffs between a rapid R/3 deployment
+and the efforts required for effecting fundamental and earth-shattering business
+changes while deploying R/3.
+
+Aberdeen Conclusions
+
+Until very recently, typical R/3 enterprise implementations at Global 1000
+businesses targeted one to three or more years as an investment horizon for R/3
+performance. Sometimes this was accomplished and sometimes more time was
+required. The additional time required was attributed to a number of reasons —
+foremost among them was the tendency for companies to embark on an
+enterprise change effort enabled by R/3 without clear, explicit and fully
+documented expectations of what was to be accomplished and what might need
+to be changed in the process. Without clearly articulated business measures,
+R/3 implementation teams set out to deploy a software package and along the
+way found that they were materially changing the enterprise’s operational
+infrastructure.
+
+Today, enterprises of all sizes have the option of realizing R/3 returns in as little
+as four to six months. Why? Because SAP — and SAP’s implementation
+partners — continue to reﬁne and enhance their R/3 service offerings to meet
+escalating customer demand for rapid R/3 returns. Aberdeen believes that the
+real challenge of rapidly implementing R/3 is starting the endeavor with
+realistic and explicitly aligned expectations at both the executive and project
+level about what will — and what will not be — accomplished. Once this has
+been established, the optimal path for implementing R/3 depends on the
+objectives. For example, a path for rapidly duplicated functionality — as in the
+case of many Year 2000 efforts — must differ from the path to move an
+enterprise to a drastically different operational infrastructure.
+This capability of aligning expectations is formally incorporated in the
+AcceleratedSAP methodology to ensure that the project starts with clear
+objectives that can be successfully met in a rapid project time frame. Combined
+with accelerators like SAP R/3’s Business Engineer, the Project Estimator and
+the collaborative resources of SAP’s partners, AcceleratedSAP truly offers
+prospective R/3 users a program that can realize the value of an R/3 investment
+rapidly and with signiﬁcantly less redundancy than in past years.
+
+
+
+
+   AberdeenGroup,
+   Inc.
+   One Boston Place            Contact Information:
+   Boston,                     For further information on AberdeenGroup's
+   Massachusetts               products and services please contact us at
+   02108 USA                   info@aberdeen.com
+   Tel: 617.723.7890
+   Fax: 617.723.7897
+
+
+
+
+    This Document is for Electronic Distribution
+                       Only
+      -- REPRODUCTION PROHIBITED --
+Copyright 1997 Aberdeen Group, Inc., Boston, Massachusetts
+
+The trademarks and registered trademarks of the corporations mentioned in this
+publication are the property of their respective holders. Unless otherwise noted, the entire
+contents of this publication are copyrighted by Aberdeen Group, Inc. and may not be
+reproduced, stored in a retrieval system, or transmitted in any form or by any means
+without prior written consent of the publisher.
+

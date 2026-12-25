@@ -1,1 +1,40 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJVbmlmeSBWSVNJT046IFRoZSBGdXR1cmUgT2YgSGlnaC1FbmQgSW50ZXJuZXQgU29mdHdhcmUgRGV2ZWxvcG1lbnQiLAogICJkZXNjcmlwdGlvbiI6ICJBYmVyZGVlbiBHcm91cCdzIEFwcmlsIDE5OTcgUHJvZHVjdCBWaWV3cG9pbnQgZXZhbHVhdGVzIFVuaWZ5IFZJU0lPTiBhcyBhIGhpZ2gtZW5kIHNvZnR3YXJlIGRldmVsb3BtZW50IHRvb2xzZXQgY2FwYWJsZSBvZiBicmlkZ2luZyBtYXR1cmUgY2xpZW50LXNlcnZlciBmdW5jdGlvbmFsaXR5IHdpdGggZW1lcmdpbmcgSW50ZXJuZXQgYW5kIEphdmEgYXJjaGl0ZWN0dXJlcy4iLAogICJjcmVhdG9yIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIKICB9LAogICJkYXRlUHVibGlzaGVkIjogIjE5OTctMDQtMTEiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAiZGlzdHJpYnV0aW9uIjogWwogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgImNvbnRlbnRVcmwiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IgogICAgfQogIF0sCiAgImtleXdvcmRzIjogWwogICAgInNvZnR3YXJlIGRldmVsb3BtZW50IHRvb2xzIiwKICAgICI0R0wiLAogICAgIkphdmEiLAogICAgIlVuaWZ5IFZJU0lPTiIsCiAgICAibXVsdGktdGllciBhcmNoaXRlY3R1cmUiLAogICAgImVudGVycHJpc2Ugc29mdHdhcmUiLAogICAgIlJBRCIsCiAgICAiaW50ZXJuZXQgYXBwbGljYXRpb25zIiwKICAgICJBYmVyZGVlbiBHcm91cCIsCiAgICAiMTk5NyIKICBdLAogICJ0ZW1wb3JhbENvdmVyYWdlIjogIjE5OTciLAogICJ2YXJpYWJsZU1lYXN1cmVkIjogWwogICAgInN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uIiwKICAgICJ2aWFiaWxpdHktcHJlZGljdGlvbiIsCiAgICAidGVjaG5vbG9neS1hc3Nlc3NtZW50IiwKICAgICJiZW5jaG1hcmstcmVzdWx0IiwKICAgICJmcmFtZXdvcmstZmFjdG9yIgogIF0sCiAgInVybCI6ICJodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTIyMzQvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3ZpZXdwbnRzLzE5OTcvdjEwbjMvdjEwbjMuaHRtIgp9Cg==
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Unify VISION: The Future Of High-End Internet Software Development",
+  "description": "Aberdeen Group's April 1997 Product Viewpoint evaluates Unify VISION as a high-end software development toolset capable of bridging mature client-server functionality with emerging Internet and Java architectures.",
+  "creator": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "datePublished": "1997-04-11",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": [
+    "software development tools",
+    "4GL",
+    "Java",
+    "Unify VISION",
+    "multi-tier architecture",
+    "enterprise software",
+    "RAD",
+    "internet applications",
+    "Aberdeen Group",
+    "1997"
+  ],
+  "temporalCoverage": "1997",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "benchmark-result",
+    "framework-factor"
+  ],
+  "url": "https://web.archive.org/web/19970604112234/http://www.aberdeen.com:80/secure/viewpnts/1997/v10n3/v10n3.htm"
+}

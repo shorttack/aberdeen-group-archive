@@ -1,6 +1,6 @@
 entity_id,entity_name,entity_type,sector,status,successor,years_active,study_id,notes
 aberdeen-group,Aberdeen Group,firm,Market Research / IT Consulting,acquired,Aberdeen/Harte-Hanks,1988-present,securi~1-3e7ced,Author; Boston-based market research and consulting firm.
-axent-technologies,Axent Technologies,company,Network Security Software,unknown,unknown,1989-2000,securi~1-3e7ced,Network security management software; supplier abstract included. Acquired by Symantec 2000.
+axent,Axent Technologies,company,Network Security Software,unknown,unknown,1989-2000,securi~1-3e7ced,Network security management software; supplier abstract included. Acquired by Symantec 2000.
 bull-worldwide-systems,Bull Worldwide Systems,company,Enterprise IT / Security,unknown,unknown,1990s,securi~1-3e7ced,Multinational IT company with enterprise security offerings; supplier abstract included.
 check-point-software,Check Point Software Technologies Ltd.,company,Network Security,active,,1993-present,securi~1-3e7ced,Leading firewall and VPN vendor; supplier abstract included.
 entrust-technologies,Entrust Technologies,company,PKI / Identity Management,unknown,unknown,1994-present,securi~1-3e7ced,PKI and digital certificate infrastructure; supplier abstract included.

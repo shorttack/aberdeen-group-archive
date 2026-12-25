@@ -1,1 +1,95 @@
-IyBBYmVyZGVlbiBHcm91cCBSZWNvbW1lbmRhdGlvbjogSFAgOTAwMCBTZXJpZXMgODAwIGZvciBTQVAgUjMgYXQgSGVyY3VsZXMsIEluYy4gKDE5OTMpCgoqKkFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMg4oCUIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UqKgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKnN0dWR5X2lkKiogfCBgMTk5My1oZXJjdWxlcy1zYXAtMjgzNDRhYCB8CnwgKipUaXRsZSoqIHwgQWJlcmRlZW4gR3JvdXAgUmVjb21tZW5kYXRpb246IEhQIDkwMDAgU2VyaWVzIDgwMCBmb3IgU0FQIFIzIEltcGxlbWVudGF0aW9uIGF0IEhlcmN1bGVzLCBJbmMuIHwKfCAqKkF1dGhvcioqIHwgUGV0ZXIgUy4gS2FzdG5lciAvIEFiZXJkZWVuIEdyb3VwIChzaWduZWQgYnkgSm9obiBSLiBMb2dhbiwgVlApIHwKfCAqKkRhdGUqKiB8IDE5OTMtMDYtMTYgfAp8ICoqVHlwZSoqIHwgY29uc3VsdGluZy1yZXBvcnQgfAp8ICoqRG9tYWluKiogfCBFUlAtaW1wbGVtZW50YXRpb24sIFJJU0MtVW5peC1wbGF0Zm9ybS1zZWxlY3Rpb24gfAp8ICoqTWV0aG9kb2xvZ3kqKiB8IGZpZWxkLXJlc2VhcmNoLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGluZHVzdHJ5LWFuYWx5c2lzLCBiZW5jaG1hcmtpbmcgfAp8ICoqU291cmNlIEZpbGUqKiB8IGAxOTkzIEhlcmN1bGVzIFNBUC5wZGZgIHwKfCAqKkxpY2Vuc2UqKiB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CgotLS0KCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBldmFsdWF0ZXMgdGhyZWUgUklTQy9Vbml4IHBsYXRmb3JtIHN1cHBsaWVycyDigJQgRGlnaXRhbCBFcXVpcG1lbnQgQ29ycG9yYXRpb24gKERFQyksIElCTSwgYW5kIEhld2xldHQtUGFja2FyZCDigJQgZm9yIEhlcmN1bGVzIEluYy4ncyBwbGFubmVkIFNBUCBSMyBpbXBsZW1lbnRhdGlvbiBhbmQgcmVjb21tZW5kcyBIUCA5MDAwIFNlcmllcyA4MDAgYXMgdGhlIHNvbGUgc3VwcGxpZXIgYmFzZWQgb24gZml2ZSBjcml0ZXJpYTogYnJlYWR0aCBvZiBwcm9kdWN0IGxpbmUsIHN1cHBsaWVyIGV4cGVyaWVuY2UsIFVuaXggc3RhYmlsaXR5LCB1cGdyYWRlYWJsZSBSSVNDIHByb2Nlc3NvciwgYW5kIElTViBzdXBwb3J0LiBUaGUgcmVwb3J0IGFkdmlzZXMgYWdhaW5zdCBIZXJjdWxlcycgcGxhbm5lZCB0d28tdGllciBhcmNoaXRlY3R1cmUgYW5kIHJlY29tbWVuZHMgYSB0aHJlZS10aWVyLXBsdXMgdG9wb2xvZ3kgZm9yIGRpc3RyaWJ1dGVkIGVudGVycHJpc2UgY29tcHV0aW5nLiBBYmVyZGVlbiBhbHNvIHdhcm5zIHRoYXQgdGhlIHBsYXRmb3JtIGRlY2lzaW9uIHdpbGwgYmUgIndpbm5lci10YWtlLWFsbCIgZm9yIDMtNSB5ZWFycywgbWFraW5nIHRoZSBzZWxlY3Rpb24gY29uc2VxdWVudGlhbC4KCi0tLQoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgUmFyZSBwcmUtU0FQLWRvbWluYW5jZSBjb25zdWx0aW5nIGFydGlmYWN0IGRvY3VtZW50aW5nIHRoZSBoYXJkd2FyZSBwbGF0Zm9ybSBzZWxlY3Rpb24gcHJvY2VzcyBmb3IgYSBtYWpvciBGb3J0dW5lIDUwMCBjaGVtaWNhbCBjb21wYW55J3MgRVJQIGltcGxlbWVudGF0aW9uOyByZWZsZWN0cyB0aGUgY3JpdGljYWwgMTk5MyBqdW5jdHVyZSB3aGVuIFNBUCBSMyB3YXMgZmlyc3QgZ2FpbmluZyB0cmFjdGlvbiBvbiBVbml4IGFuZCBkaXNwbGFjaW5nIG1haW5mcmFtZXMuIHwKfCAqKlJlbGV2YW5jZSoqIHwgaGlnaCB8IFRoZSB2ZW5kb3Igc2VsZWN0aW9uIG1ldGhvZG9sb2d5IOKAlCBmaXZlLWNyaXRlcmlhIGNvbXBhcmF0aXZlIGFuYWx5c2lzIHdpdGggd2lubmVyLXRha2UtYWxsIGNvbW1pdG1lbnQgbG9naWMg4oCUIHJlbWFpbnMgZGlyZWN0bHkgYXBwbGljYWJsZSB0byBlbnRlcnByaXNlIHBsYXRmb3JtIGV2YWx1YXRpb25zOyBTQVAgUjMncyBldm9sdXRpb24gdG8gUy80SEFOQSBtYWtlcyB0aGUgb3JpZ2luYWwgaGFyZHdhcmUgY29udGV4dCBpbnN0cnVjdGl2ZSBmb3IgbWlncmF0aW9uIGhpc3RvcmlhbnMuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBIUCB3b24gYW5kIGRvbWluYXRlZCBjb21tZXJjaWFsIFJJU0MvVW5peCBtYXJrZXQgdGhyb3VnaCB0aGUgMTk5MHMgYXMgcHJlZGljdGVkOyBERUMgd2FzIGFjcXVpcmVkIGJ5IENvbXBhcSBpbiAxOTk4IChjb25maXJtaW5nIEFiZXJkZWVuJ3MgY29uY2VybnMpOyBJQk0gUlMvNjAwMCBBSVggaW5zdGFiaWxpdHkgd2FzIGxhdGVyIHJlc29sdmVkOyBTQVAgUjMgYmVjYW1lIHRoZSBkb21pbmFudCBFUlAgd29ybGR3aWRlLiB8CgotLS0KCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFN0dWRpZXMgfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwKfCBFbnRpdGllcyB8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCAxMiB8CnwgVGVjaG5vbG9naWVzIHwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCAxMiB8CnwgT2JzZXJ2YXRpb25zIHwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAyOCB8CnwgQ29kZXMgfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMTggfAoKLS0tCgojIyBPYnNlcnZhdGlvbiBCcmVha2Rvd24KCnwgVHlwZSB8IENvdW50IHwKfC0tLS0tLXwtLS0tLS0tfAp8IGZyYW1ld29yay1mYWN0b3IgfCA1IHwKfCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgfCA2IHwKfCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiB8IDUgfAp8IGFjdHVhbC1vdXRjb21lIHwgNCB8CnwgbWFya2V0LWRhdGEgfCAzIHwKfCBiZW5jaG1hcmstcmVzdWx0IHwgMiB8CnwgdmlhYmlsaXR5LXByZWRpY3Rpb24gfCAxIHwKfCBleHBlcnQtb3BpbmlvbiB8IDIgfAoKLS0tCgojIyBMb2FkIEV4YW1wbGUgKFB5dGhvbi9wYW5kYXMpCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZApiYXNlID0gIm91dHB1dC9rYXN0bmVyLWF1dGhvci8xOTkzLWhlcmN1bGVzLXNhcC0yODM0NGEiCm9icyA9IHBkLnJlYWRfY3N2KGYie2Jhc2V9L2RhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCnByaW50KG9ic1tvYnNbImVudGl0eV9pZCJdID09ICJoZXdsZXR0LXBhY2thcmQiXVtbIm9ic2VydmF0aW9uX3R5cGUiLCAibWV0cmljX25hbWUiLCAibWV0cmljX3ZhbHVlIl1dKQpgYGAKCi0tLQoKIyMgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCj4gS2FzdG5lciwgUGV0ZXIgUy4gLyBBYmVyZGVlbiBHcm91cC4gKDE5OTMtMDYtMTYpLiAqQWJlcmRlZW4gR3JvdXAgUmVjb21tZW5kYXRpb246IEhQIDkwMDAgU2VyaWVzIDgwMCBmb3IgU0FQIFIzIEltcGxlbWVudGF0aW9uIGF0IEhlcmN1bGVzLCBJbmMuKiBBYmVyZGVlbiBHcm91cC4gQXJjaGl2ZWQgYXMgZGF0YXNldCBgMTk5My1oZXJjdWxlcy1zYXAtMjgzNDRhYC4gRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0uIExpY2Vuc2U6IENDLUJZLTQuMC4KCi0tLQoKIyMgTWV0aG9kb2xvZ3kgU3VtbWFyeQoKQWJlcmRlZW4gR3JvdXAgYXBwbGllZCBhIHN0cnVjdHVyZWQgZml2ZS1jcml0ZXJpb24gZXZhbHVhdGlvbiBmcmFtZXdvcmsgdG8gY29tcGFyZSBERUMsIElCTSwgYW5kIEhQIGZvciBIZXJjdWxlcycgU0FQIFIzIFJJU0MvVW5peCBwbGF0Zm9ybSBzZWxlY3Rpb24uIFByaW1hcnkgZGF0YSBmcm9tIGludGVydmlld3Mgd2l0aCBIZXJjdWxlcyBJUyBleGVjdXRpdmVzIChyZXF1aXJlbWVudHMgZ2F0aGVyaW5nKS4gU2Vjb25kYXJ5IGRhdGEgZnJvbSBBYmVyZGVlbidzIGNvbnRpbnVvdXMgUklTQy9Vbml4IG1hcmtldCBtb25pdG9yaW5nIHNpbmNlIDE5OTAgYW5kIG11bHRpcGxlIFNBUCByZXNlYXJjaCBtZWV0aW5ncyBvdmVyIHR3byB5ZWFycy4gQ29tcGV0aXRpdmUgcHJvZmlsZXMgYXNzZW1ibGVkIHVzaW5nIEFiZXJkZWVuJ3Mgc3RhbmRhcmQgY3JpdGVyaWEgYXBwbGllZCB0byB2ZW5kb3IgZG9jdW1lbnRhdGlvbiwgSVNWIGludGVydmlld3MsIGFuZCBUUEMtQSBiZW5jaG1hcmsgcmVzdWx0cy4gVGhlIHJlcG9ydCBhbHNvIGxldmVyYWdlZCBhIGNvbXBhbmlvbiA0OC1wYWdlIHJlcG9ydCAiUmlzYywgVW5peCwgYW5kIHRoZSBNYWpvciBNdWx0aXVzZXIgQ29tbWVyY2lhbCBTdXBwbGllcnMiIChKdW5lIDExLCAxOTkzKSBwcmVwYXJlZCBmb3IgdGhlIGluaXRpYWwgV2lsbWluZ3RvbiBtZWV0aW5nLgoKKlByb2Nlc3NlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzIOKAlCAyMDI2LTAzLTE1Kgo=
+# Aberdeen Group Recommendation: HP 9000 Series 800 for SAP R3 at Hercules, Inc. (1993)
+
+**Archival Ingest Skill v13 — Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **study_id** | `1993-hercules-sap-28344a` |
+| **Title** | Aberdeen Group Recommendation: HP 9000 Series 800 for SAP R3 Implementation at Hercules, Inc. |
+| **Author** | Peter S. Kastner / Aberdeen Group (signed by John R. Logan, VP) |
+| **Date** | 1993-06-16 |
+| **Type** | consulting-report |
+| **Domain** | ERP-implementation, RISC-Unix-platform-selection |
+| **Methodology** | field-research, competitive-profiling, industry-analysis, benchmarking |
+| **Source File** | `1993 Hercules SAP.pdf` |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+---
+
+## Abstract
+
+Aberdeen Group evaluates three RISC/Unix platform suppliers — Digital Equipment Corporation (DEC), IBM, and Hewlett-Packard — for Hercules Inc.'s planned SAP R3 implementation and recommends HP 9000 Series 800 as the sole supplier based on five criteria: breadth of product line, supplier experience, Unix stability, upgradeable RISC processor, and ISV support. The report advises against Hercules' planned two-tier architecture and recommends a three-tier-plus topology for distributed enterprise computing. Aberdeen also warns that the platform decision will be "winner-take-all" for 3-5 years, making the selection consequential.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Rare pre-SAP-dominance consulting artifact documenting the hardware platform selection process for a major Fortune 500 chemical company's ERP implementation; reflects the critical 1993 juncture when SAP R3 was first gaining traction on Unix and displacing mainframes. |
+| **Relevance** | high | The vendor selection methodology — five-criteria comparative analysis with winner-take-all commitment logic — remains directly applicable to enterprise platform evaluations; SAP R3's evolution to S/4HANA makes the original hardware context instructive for migration historians. |
+| **Prescience** | high | HP won and dominated commercial RISC/Unix market through the 1990s as predicted; DEC was acquired by Compaq in 1998 (confirming Aberdeen's concerns); IBM RS/6000 AIX instability was later resolved; SAP R3 became the dominant ERP worldwide. |
+
+---
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | `data/studies.csv` | 1 |
+| Entities | `data/entities.csv` | 12 |
+| Technologies | `data/technologies.csv` | 12 |
+| Observations | `data/observations.csv` | 28 |
+| Codes | `data/codes.csv` | 18 |
+
+---
+
+## Observation Breakdown
+
+| Type | Count |
+|------|-------|
+| framework-factor | 5 |
+| technology-assessment | 6 |
+| strategy-classification | 5 |
+| actual-outcome | 4 |
+| market-data | 3 |
+| benchmark-result | 2 |
+| viability-prediction | 1 |
+| expert-opinion | 2 |
+
+---
+
+## Load Example (Python/pandas)
+
+```python
+import pandas as pd
+base = "output/kastner-author/1993-hercules-sap-28344a"
+obs = pd.read_csv(f"{base}/data/observations.csv")
+print(obs[obs["entity_id"] == "hewlett-packard"][["observation_type", "metric_name", "metric_value"]])
+```
+
+---
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Kastner, Peter S. / Aberdeen Group. (1993-06-16). *Aberdeen Group Recommendation: HP 9000 Series 800 for SAP R3 Implementation at Hercules, Inc.* Aberdeen Group. Archived as dataset `1993-hercules-sap-28344a`. DOI: [pending Zenodo deposit]. License: CC-BY-4.0.
+
+---
+
+## Methodology Summary
+
+Aberdeen Group applied a structured five-criterion evaluation framework to compare DEC, IBM, and HP for Hercules' SAP R3 RISC/Unix platform selection. Primary data from interviews with Hercules IS executives (requirements gathering). Secondary data from Aberdeen's continuous RISC/Unix market monitoring since 1990 and multiple SAP research meetings over two years. Competitive profiles assembled using Aberdeen's standard criteria applied to vendor documentation, ISV interviews, and TPC-A benchmark results. The report also leveraged a companion 48-page report "Risc, Unix, and the Major Multiuser Commercial Suppliers" (June 11, 1993) prepared for the initial Wilmington meeting.
+
+*Processed by Archival Ingest Skill v13 — 2026-03-15*

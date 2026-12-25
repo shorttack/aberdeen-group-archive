@@ -1,0 +1,33 @@
+The Wayback Machine - https://web.archive.org/web/19981201074009/http://www.aberdeen.com:80/research/abstract/97100188.htm
+
+                                                    Abstract: Proﬁle
+
+               Soft Mountain
+
+               Event Driven Java: The Super-Glue
+               Telecoms Require
+               For telecommunications carriers and Internet Service Providers
+               (ISPs), new revenue opportuni-ties and long term business
+               success depend on delivering new groupware, hosting and
+               intelligent network applications to users. The viability of
+               electronic commerce, intranet and other innovative services
+               hinges upon sophisticated transaction processing, fool-proof
+               security and reliability. Be-cause their networks are
+               increasingly decentralized and non-homogenous, network
+               operators are challenged in provisioning and delivering new
+               services and integrating these services with their existing
+               billing and management infrastructure.
+
+               Soft Mountain has developed a real-time, event driven
+               software solution that empowers network managers to
+               incorporate a variety of network elements, switching platforms
+               and information technologies into a cohesive whole. Built with
+               Java, the software has the ﬂexibility to combine legacy
+               infrastructure with new applications deployment.
+
+                        Request a copy of this Aberdeen publication
+
+                                                          Traver H. Kennedy
+
+                                                             Contact Aberdeen
+

@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-NOV-002","Active Directory","Directory Service","Microsoft","1999-present","announced","dominant","Microsoft directory service for Windows 2000. Aberdeen predicted release mid-1998; actually shipped February 2000. Became dominant enterprise directory.","internet-development-frameworks-ibm-micr-b89f05"
+"ibm-global-services","IBM Global Services","business-unit","IBM","1991-2021","mature","evolved-to-kyndryl","IBM's IT services arm; became world's largest IT services firm under Gerstner; spun off as Kyndryl 2021","internet-development-frameworks-ibm-micr-b89f05"

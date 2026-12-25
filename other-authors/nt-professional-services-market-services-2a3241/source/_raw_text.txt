@@ -1,0 +1,197 @@
+ Who is Aberdeen?
+ The NT Marketplace
+    NT Strengths/Weaknesses. Market Projections.
+     Requirement for Services
+
+ NT-related Professional Services
+    Design, deployment, and on-going lifecycle management of
+     NT-based systems and related applications
+
+ NT Professional Services Suppliers
+    Evaluation Criteria
+    Comparative Analysis
+
+ Summary Observations
+   Aberdeen -- Computer Research and Analysis
+     • Based in Boston, MA
+     • End user and supplier custom research (not a subscription
+       house)
+     • Profiles/Viewpoints/Impacts/Research Reports
+        – www.aberdeen.com
+ Publish What We Believe
+  • 1995 Viewpoint -- NT in server market (2200 tpm)
+  • 1996 Viewpoint -- NT roadmap with projections for 4-way
+    server growth to 18,000 tpm by 1999 & clusters
+  • 1996 Viewpoint -- made the call on Novell’s impending
+    implosion (Lack of applications capture equals disaster…)
+  • 1997 NT and Unix Market Perspectives and Projections
+  • 1998 -- Total Cost of Ownership/Risk Management
+ Primary Strength -- Single Operating
+    Environment that Spans the Enterprise
+    • From the desktop through the department -- and
+      eventually to the enterprise server level
+       – ISV’s love it -- one environment to build toward, test, qualify,
+         performance tune, and support
+       – IS managers will love it when it becomes more robust -- one
+         environment to support; consistency in the IS world
+       – IS buyers love it -- inexpensive, good enough computing --
+         with all of the leading ISV applications
+   Primary Weaknesses
+    • 5Ss -- Scalability, Stability, Systems Management,
+      Storage Management, Security
+    120
+
+    100
+B
+i   80
+l
+l                                                   NT Platforms
+    60
+i                                                   NT Services
+o
+n   40
+s
+    20
+
+     0
+          1996   1997   1998   1999   2000   2001
+   Yes, NT Server is a clear operating environment
+    winner
+    • Very high growth rates; Low acquisition/operations cost; for
+      good-enough, cheap computing
+   Version 5.0 (1999) or Version 6.0 (2000) may be
+    suitable for departmental-level business-critical
+    applications
+    • But will remain 32-bit with possible VLM extensions in Ver. 5.0
+   But limited for business-critical applications
+    use due to issues such as:
+    •   Stability (availability), Security, Scalability, System & Storage
+        Management, Transaction Headroom, Interoperability, 32-bit Database
+ IS managers tell Aberdeen that NT needs
+  improvements in Scalability and High Availability in
+  order to be utilized in mission critical environments
+ IS managers state that the deployment of NT
+  systems is complex
+    • Domain design, Directory Services, Clustering
+      Implementation (for HA), Interoperability Issues with other
+      Operating Environments (MVS, VMS, Unix, OS/400, …)
+   Expertise is usually not available within the
+    enterprise to resolve NT-related
+    deploy-ment/support issues efficiently
+    • IS managers are looking to MCSE’s for assistance
+        Project Management
+
+Systems Design/                       Training
+Integration
+- Assessment                          - IS Administration
+- Architecture                        - Technical Support
+- Systems and Network Design          - End-User Training
+- Integration Services                - Knowledge Transfer
+- Deployment
+- Systems Management
+
+
+
+
+      Lifecycle Management
+      - Ongoing Service and Support
+      - Hardware/Software updates
+      - ...
+
+                                       Source: AberdeenGroup, March, 1998
+   Four Categories of Suppliers
+    • Original Equipment Manufacturers (OEMs)
+       – Digital (Compaq); HP, IBM, NCR, Amdahl, Unisys
+    • Independent Professional Services Providers (IPSPs)
+       – Formerly Systems Integrators, these providers offer far more
+         than just integration services
+       – Big 5, EDS, CSC, etc.
+    • Software Solutions Providers
+       – Microsoft, SAP, Computer Associates, …
+    • Resellers
+       – Microage, Pioneer, Entex
+   OEMs
+    • Digital Equipment Corp. (soon part of Compaq)
+       – Extensive NT offerings; focus on Exchange (2.1 million seats);
+         most Microsoft Certified Systems Engineers
+    • Hewlett-Packard
+       – Where’s the beef?
+    • IBM
+       – Turnkey services w/emphasis on IBM NT packages
+    • Sun
+       – Who?
+    • NCR, Unisys, Amdahl, and Others
+   IPSPs
+    • The name of the game -- Differentiation through vertical
+      specialties
+       – Almost every major IPSP has NT-related services
+            • Those services are found under an functional specialty (for instance:
+              electronic commerce or ERP/Supply Chain)
+       – But the large IPSPs also specialize within these functional areas
+            • For instance, with vertical specialties in Mfg., Telecoms, others
+    • The best IPSPs for NT-related Services generally have
+      technical heritage
+       – EDS, CSS, Lockheed Martin, Perot, others
+   Software Solutions Providers
+    • Microsoft has its own Professional Services Organizations --
+       – Focus: Get familiar with the technologies -- knowledge transfer to
+         Professional Services Partners
+            • Not a profit Center; growth plan for 100,000 MCSEs externally
+    • SAP
+       – 3200 on-staff professional services providers
+       – NT is the high-growth operating environment
+    • Computer Associates
+       – Emphasis on Unicenter and enterprise is driving NT efforts
+       – Needs to grow the size of its Professional Services organization
+   Resellers
+    • Microage, Pioneer, Entex, and dozens more
+       – Hardware/Software margins shrinking
+       – Need to expand into higher margin businesses
+       – NT Foci: Systems/Desktop management, Asset Management,
+         Design/Deployment services, TCO by Streamlining of Buying
+         Process to Reduce Purchase Costs
+    • This is not the place to turn for sophisticated systems and
+      applications deployment and tuning -- but for rudimentary
+      systems deployment, Resellers have now found a new
+      niche
+   NT has some shortcomings -- especially at the
+    enterprise level
+    • Scalability, Availability are the big ones
+   Intimate knowledge of NT is required to efficiently
+    assess, architect, design, deploy, manage, train,
+    and continually update NT-based systems
+    • That knowledge base is not usually found within
+      enterprise walls
+    • Most enterprise IS managers will supplement their staffs
+      with external services providers
+   The NT Professional Services industry is HUGE!
+    • Microsoft is encouraging its Services Partners to grow the
+      size of their NT-responsible services organizations
+       – 100,000 MCSEs ASAP
+   The OEMs are in the Lead
+    • The first wave is systems and Microsoft turnkey solutions
+    • The next wave will be more custom -- and this is where
+      the IPSPs really shine
+    • Resellers have rediscovered services
+   For IS buyers -- External NT Professional Services
+    are definitely in your future
+    • Skill sets in High Availability and Systems/Desktop
+      management dictate this
+   The key to choosing the right partner will be based
+    upon your systems and applications requirements
+    •   The best at systems are OEMs
+    •   The best at custom or vertical appls are IPSPs
+    •   The best at specific application deployment/tuning are SSPs
+    •   The best at departmental level systems deployment and tracking are
+        Resellers.
+ Aberdeen Can Help in the Services Supplier
+ Selection Process
+  •   Develop Evaluation/Selection Criteria
+  •   Perform Competitive Analysis
+  •   Establish Project Management Roadmap
+  •   Measure Progress to Objectives
+  •   Link Tactical Projects to Strategic Objectives
+
+
+ Visit Aberdeen at WWW.Aberdeen.com
+

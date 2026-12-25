@@ -1,1 +1,114 @@
-IyBEZWxsIEFzc2V0IFJlY292ZXJ5IFNlcnZpY2VzOiBBbiBFZmZlY3RpdmUgU29sdXRpb24gdG8gYSBWZXJ5IFJlYWwgUHJvYmxlbQoKPiBBcmNoaXZhbCBJbmdlc3Qgb2YgQWJlcmRlZW4gR3JvdXAgRXhlY3V0aXZlIFdoaXRlIFBhcGVyIChKdWx5IDIwMDMpCgojIyBPdmVydmlldwoKVGhpcyBkYXRhc2V0IGlzIGEgc3RydWN0dXJlZCBhcmNoaXZhbCBpbmdlc3Qgb2YgYSAyMDAzIEFiZXJkZWVuIEdyb3VwIHdoaXRlIHBhcGVyIGFuYWx5emluZyBEZWxsJ3MgQXNzZXQgUmVjb3ZlcnkgU2VydmljZXMgKEFSUykgcHJvZ3JhbSBhbmQgdGhlIGVjb25vbWljcyBvZiBJVCBhc3NldCBlbmQtb2YtbGlmZSBtYW5hZ2VtZW50LiBUaGUgcGFwZXIgd2FzIG9uZSBvZiB0aGUgZWFybGllc3QgcXVhbnRpdGF0aXZlIGFuYWx5c2VzIG9mIElUIGRpc3Bvc2FsIGNvc3RzIGFuZCBtYWRlIHNldmVyYWwgcHJlc2NpZW50IHByZWRpY3Rpb25zIGFib3V0IGUtd2FzdGUgcmVndWxhdGlvbiBhbmQgSVRBRCBtYXJrZXQgY29uc29saWRhdGlvbi4KCioqU3R1ZHkgSUQqKjogYDIwMDMtZGVsbC1hcnMtd2hpdGUtcGFwZXItNTNkMTNkYAoqKlByb2Nlc3NlZCBieSoqOiBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCioqSW5nZXN0IGRhdGUqKjogMjAyNi0wMy0xNgoKIyMgS2V5IEZpbmRpbmdzIGZyb20gdGhlIE9yaWdpbmFsIFN0dWR5CgotICoqRElZIGRpc3Bvc2FsIGNvc3RzICQzODcrL3VuaXQqKiBhY3Jvc3MgYSA3LXN0ZXAgcHJvY2VzcyAoaWRlbnRpdHkgY2xlYW5zaW5nLCBkYXRhIGNsZWFuc2luZywgcGFja2luZy9tb3ZpbmcsIHJlY3ljbGluZywgc2FsZXMsIHZlcmlmaWNhdGlvbi9kb2N1bWVudGF0aW9uKQotICoqRGVsbCBBUlMgb2ZmZXJzIGZsYXQtcmF0ZSBhbHRlcm5hdGl2ZXMqKjogJDQ5L3VuaXQgZm9yIHJlY3ljbGluZywgJDY5L3VuaXQgZm9yIHZhbHVlIHJlY292ZXJ5Ci0gKipQQyBkZXByZWNpYXRpb24gcmF0ZSoqOiA5LjYlL21vbnRoIGJhc2VkIG9uIHJlc2FsZS9yZWN5Y2xpbmcgdmFsdWUKLSAqKjQwME0rIHRveGljIGRldmljZXMqKiBwcm9qZWN0ZWQgZm9yIGRpc3Bvc2FsIGluIDIwMDQKLSAqKkRpc3Bvc2FsIGNvc3RzIGV4Y2VlZCAyNSUqKiBvZiBpbml0aWFsIFBDIGFjcXVpc2l0aW9uIGNvc3QKLSAqKiQxTSsgYW5udWFsIHNhdmluZ3MqKiBhY2hpZXZhYmxlIGZvciBvcmdhbml6YXRpb25zIGRpc3Bvc2luZyBvZiAzLDAwMCsgdW5pdHMKCiMjIERhdGFzZXQgU3RydWN0dXJlCgpgYGAKMjAwMy1kZWxsLWFycy13aGl0ZS1wYXBlci01M2QxM2QvCuKUnOKUgOKUgCBSRUFETUUubWQgICAgICAgICAgICAgICAgICAgICMgVGhpcyBmaWxlCuKUnOKUgOKUgCBkYXRhcGFja2FnZS5qc29uICAgICAgICAgICAgICMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBkZXNjcmlwdG9yCuKUnOKUgOKUgCBkYXRhLwrilIIgICDilJzilIDilIAgc3R1ZGllcy5jc3YgICAgICAgICAgICAgICMgU3R1ZHkgbWV0YWRhdGEgKDEgcmVjb3JkKQrilIIgICDilJzilIDilIAgZW50aXRpZXMuY3N2ICAgICAgICAgICAgICMgT3JnYW5pemF0aW9ucyByZWZlcmVuY2VkICgxMCBlbnRpdGllcykK4pSCICAg4pSc4pSA4pSAIHRlY2hub2xvZ2llcy5jc3YgICAgICAgICAjIFRlY2hub2xvZ2llcyByZWZlcmVuY2VkICg5IHRlY2hub2xvZ2llcykK4pSCICAg4pSc4pSA4pSAIG9ic2VydmF0aW9ucy5jc3YgICAgICAgICAjIEV4dHJhY3RlZCBvYnNlcnZhdGlvbnMgKDQwIG9ic2VydmF0aW9ucykK4pSCICAg4pSU4pSA4pSAIGNvZGVzLmNzdiAgICAgICAgICAgICAgICAjIE1ldGhvZG9sb2d5IGFuZCBvYnNlcnZhdGlvbiB0eXBlIGNvZGVzICgxOCBjb2RlcykK4pSc4pSA4pSAIHNjaGVtYS8K4pSCICAg4pSU4pSA4pSAIHNjaGVtYV9vcmcuanNvbiAgICAgICAgICAjIFNjaGVtYS5vcmcgSlNPTi1MRCBtZXRhZGF0YQrilJzilIDilIAgc291cmNlLwrilIIgICDilJTilIDilIAgb3JpZ2luYWxfdGV4dC5tZCAgICAgICAgICMgRnVsbCBvcmlnaW5hbCBkb2N1bWVudCB0ZXh0IHdpdGggbWV0YWRhdGEK4pSU4pSA4pSAIHNjcmlwdHMvCiAgICDilJTilIDilIAgZGVtb19hbmFseXNpcy5weSAgICAgICAgICMgVmFsaWRhdGlvbiBhbmQgZGVtbyBhbmFseXNpcyBzY3JpcHQKYGBgCgojIyBEYXRhIEZpbGVzCgojIyMgc3R1ZGllcy5jc3YKU2luZ2xlIHJlY29yZCBjb250YWluaW5nIHN0dWR5IG1ldGFkYXRhIGluY2x1ZGluZyB0aXRsZSwgYXV0aG9yLCBkYXRlLCBhYnN0cmFjdCwgYW5kIGltcG9ydGFuY2UvcmVsZXZhbmNlL3ByZXNjaWVuY2UgcmF0aW5ncyAoMS0xMCBzY2FsZSkuCgojIyMgZW50aXRpZXMuY3N2CjEwIGVudGl0aWVzIHJlZmVyZW5jZWQgaW4gdGhlIHN0dWR5Ogp8IElEIHwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8CnwtLS0tfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwKfCBFTlQtMDAxIHwgRGVsbCBDb21wdXRlciBDb3JwLiB8IGNvbXBhbnkgfCByZW5hbWVkIChEZWxsIFRlY2hub2xvZ2llcykgfAp8IEVOVC0wMDIgfCBBYmVyZGVlbiBHcm91cCB8IGFuYWx5c3QtZmlybSB8IGFjcXVpcmVkIChTcGljZXdvcmtzIFppZmYgRGF2aXMpIHwKfCBFTlQtMDAzIHwgVS5TLiBWZXRlcmFucyBBZG1pbmlzdHJhdGlvbiB8IGdvdmVybm1lbnQtYWdlbmN5IHwgYWN0aXZlIHwKfCBFTlQtMDA0IHwgUGVubnN5bHZhbmlhIERlcHQuIG9mIExhYm9yIGFuZCBJbmR1c3RyeSB8IGdvdmVybm1lbnQtYWdlbmN5IHwgYWN0aXZlIHwKfCBFTlQtMDA1IHwgRG92ZUJpZCB8IGNvbXBhbnkgfCBhY3F1aXJlZCAoTGlxdWlkaXR5IFNlcnZpY2VzKSB8CnwgRU5ULTAwNiB8IFZpYW50IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGRlZnVuY3QgfAp8IEVOVC0wMDcgfCBQdXJkdWUgVW5pdmVyc2l0eSB8IHVuaXZlcnNpdHkgfCBhY3RpdmUgfAp8IEVOVC0wMDggfCBVLlMuIEVQQSB8IGdvdmVybm1lbnQtYWdlbmN5IHwgYWN0aXZlIHwKfCBFTlQtMDA5IHwgVS5TLiBEZXBhcnRtZW50IG9mIERlZmVuc2UgfCBnb3Zlcm5tZW50LWFnZW5jeSB8IGFjdGl2ZSB8CnwgRU5ULTAxMCB8IFdlc3Rlcm4gRGlnaXRhbCB8IGNvbXBhbnkgfCBhY3RpdmUgfAoKIyMjIHRlY2hub2xvZ2llcy5jc3YKOSB0ZWNobm9sb2dpZXMgcmVmZXJlbmNlZCBpbmNsdWRpbmcgRGVsbCBBUlMsIGRhdGEgc2FuaXRpemF0aW9uIHN0YW5kYXJkcywgaGFyZHdhcmUgY29tcG9uZW50cywgYW5kIElUIGxpZmVjeWNsZSBtYW5hZ2VtZW50IG1ldGhvZG9sb2dpZXMuCgojIyMgb2JzZXJ2YXRpb25zLmNzdgo0MCBvYnNlcnZhdGlvbnMgZXh0cmFjdGVkIGZyb20gdGhlIHN0dWR5IGFjcm9zcyA4IGNhbm9uaWNhbCB0eXBlczoKLSAqKmJlbmNobWFyay1yZXN1bHQqKiAoMTQpOiBRdWFudGl0YXRpdmUgY29zdCBmaWd1cmVzLCBwZXJmb3JtYW5jZSBtZXRyaWNzCi0gKiptYXJrZXQtZGF0YSoqICg3KTogTWFya2V0IHZvbHVtZXMsIHByaWNpbmcsIGRlcHJlY2lhdGlvbiByYXRlcwotICoqdmlhYmlsaXR5LXByZWRpY3Rpb24qKiAoNSk6IEZvcndhcmQtbG9va2luZyBwcmVkaWN0aW9ucyBhYm91dCBkaXNwb3NhbCBjb3N0cywgcmVndWxhdGlvbiwgYW5kIG1hcmtldCBjb25zb2xpZGF0aW9uCi0gKiphY3R1YWwtb3V0Y29tZSoqICg1KTogUmV0cm9zcGVjdGl2ZSB2YWxpZGF0aW9uIG9mIHByZWRpY3Rpb25zIGFnYWluc3Qga25vd24gb3V0Y29tZXMKLSAqKnRlY2hub2xvZ3ktYXNzZXNzbWVudCoqICgzKTogRXZhbHVhdGlvbnMgb2YgRGVsbCBBUlMgY29tcG9uZW50cyBhbmQgY2FwYWJpbGl0aWVzCi0gKipzdHJhdGVneS1jbGFzc2lmaWNhdGlvbioqICgyKTogUmVjb21tZW5kZWQgc3RyYXRlZ2llcyBhbmQgZGlzcG9zYWwgdGltaW5nCi0gKipmcmFtZXdvcmstZmFjdG9yKiogKDIpOiBQYXJ0bmVyIHNlbGVjdGlvbiBjcml0ZXJpYSBhbmQgVENPIG1vZGVsIGZhY3RvcnMKLSAqKmV4cGVydC1vcGluaW9uKiogKDIpOiBBYmVyZGVlbidzIHF1YWxpdGF0aXZlIGFzc2Vzc21lbnRzIGFuZCBjb25jbHVzaW9ucwoKIyMjIGNvZGVzLmNzdgoxOCBjb2RlcyBkZWZpbmluZyBtZXRob2RvbG9neSB0eXBlcyAoQ0FMQywgVkVORE9SLCBFU1QsIFFVQUwsIFJFQywgTUVBUywgTkVXUywgUkVUUk8sIFJFRywgTUtUREFUQSkgYW5kIG9ic2VydmF0aW9uIHR5cGUgZGVmaW5pdGlvbnMuCgojIyBQcmVzY2llbmNlIEFzc2Vzc21lbnQKClRoZSBwYXBlciBzY29yZWQgKio4LzEwIGZvciBwcmVzY2llbmNlKiouIEtleSBwcmVkaWN0aW9ucyBhbmQgdGhlaXIgb3V0Y29tZXM6Cgp8IFByZWRpY3Rpb24gfCBPdXRjb21lIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tLXwKfCBEaXNwb3NhbCBjb3N0cyB3aWxsIHJpc2UgYXMgJSBvZiBUQ08gfCBDb25maXJtZWQ6IElUQUQgaXMgbm93IGEgbXVsdGktYmlsbGlvbiBkb2xsYXIgZ2xvYmFsIGluZHVzdHJ5IHwKfCBTbWFsbCByZWN5Y2xlcnMgd2lsbCBzdHJ1Z2dsZSB0byBjb21wZXRlIHwgQ29uZmlybWVkOiBNYWpvciBjb25zb2xpZGF0aW9uOyBsYXJnZSBwbGF5ZXJzIGRvbWluYXRlIHwKfCBFLXdhc3RlIGR1bXBpbmcgd2lsbCBiZWNvbWUgaWxsZWdhbCBpbiBtb3N0IHN0YXRlcyB8IENvbmZpcm1lZDogMjUrIFVTIHN0YXRlcyBlbmFjdGVkIGUtd2FzdGUgbGVnaXNsYXRpb24gfAp8IERhdGEgYnJlYWNoIHJpc2sgZnJvbSBkaXNwb3NlZCBhc3NldHMgd2lsbCBpbmNyZWFzZSB8IENvbmZpcm1lZDogR0RQUiwgSElQQUEsIHN0YXRlIHByaXZhY3kgbGF3cyBtYW5kYXRlIGNlcnRpZmllZCBkZXN0cnVjdGlvbiB8CnwgRGVsbCAiWmVybyBMYW5kZmlsbCIgZ29hbCB8IFBhcnRpYWxseSBhY2hpZXZlZDogOTAlKyBkaXZlcnNpb24gYXQgbWFueSBmYWNpbGl0aWVzIHwKCiMjIFVzYWdlCgpgYGBiYXNoCiMgVmFsaWRhdGUgdGhlIGRhdGFzZXQKcHl0aG9uIHNjcmlwdHMvZGVtb19hbmFseXNpcy5weQoKIyBMb2FkIGluIFB5dGhvbgppbXBvcnQgY3N2CndpdGggb3BlbignZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykgYXMgZjoKICAgIHJlYWRlciA9IGNzdi5EaWN0UmVhZGVyKGYpCiAgICBmb3Igcm93IGluIHJlYWRlcjoKICAgICAgICBwcmludChmIntyb3dbJ29ic19pZCddfToge3Jvd1snbWV0cmljX25hbWUnXX0gPSB7cm93WydtZXRyaWNfdmFsdWUnXX0iKQpgYGAKCiMjIExpY2Vuc2UKClB1YmxpYyBkb21haW4uIFRoZSBvcmlnaW5hbCB3aGl0ZSBwYXBlciB3YXMgcHVibGlzaGVkIGJ5IEFiZXJkZWVuIEdyb3VwIGZvciBwdWJsaWMgZGlzdHJpYnV0aW9uLgoKIyMgUHJvY2Vzc2luZyBOb3RlcwoKLSBQcm9jZXNzZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMyBvbiAyMDI2LTAzLTE2Ci0gU291cmNlIGZpbGUgbGluZXMgMTA5KyAoUGVycGxleGl0eS1hcHBlbmRlZCBtZXRhZGF0YSkgZXhjbHVkZWQgZnJvbSBvcmlnaW5hbCB0ZXh0Ci0gV2ViIHNlYXJjaCB1c2VkIHRvIHZlcmlmeSBlbnRpdHkgc3RhdHVzZXMgYW5kIHRlY2hub2xvZ3kgb3V0Y29tZXMKLSBBbGwgb2JzZXJ2YXRpb24gdHlwZXMgdXNlIGNhbm9uaWNhbCA4LXZhbHVlIHRheG9ub215Cg==
+# Dell Asset Recovery Services: An Effective Solution to a Very Real Problem
+
+> Archival Ingest of Aberdeen Group Executive White Paper (July 2003)
+
+## Overview
+
+This dataset is a structured archival ingest of a 2003 Aberdeen Group white paper analyzing Dell's Asset Recovery Services (ARS) program and the economics of IT asset end-of-life management. The paper was one of the earliest quantitative analyses of IT disposal costs and made several prescient predictions about e-waste regulation and ITAD market consolidation.
+
+**Study ID**: `2003-dell-ars-white-paper-53d13d`
+**Processed by**: Archival Ingest Skill v13
+**Ingest date**: 2026-03-16
+
+## Key Findings from the Original Study
+
+- **DIY disposal costs $387+/unit** across a 7-step process (identity cleansing, data cleansing, packing/moving, recycling, sales, verification/documentation)
+- **Dell ARS offers flat-rate alternatives**: $49/unit for recycling, $69/unit for value recovery
+- **PC depreciation rate**: 9.6%/month based on resale/recycling value
+- **400M+ toxic devices** projected for disposal in 2004
+- **Disposal costs exceed 25%** of initial PC acquisition cost
+- **$1M+ annual savings** achievable for organizations disposing of 3,000+ units
+
+## Dataset Structure
+
+```
+2003-dell-ars-white-paper-53d13d/
+├── README.md                    # This file
+├── datapackage.json             # Frictionless Data Package descriptor
+├── data/
+│   ├── studies.csv              # Study metadata (1 record)
+│   ├── entities.csv             # Organizations referenced (10 entities)
+│   ├── technologies.csv         # Technologies referenced (9 technologies)
+│   ├── observations.csv         # Extracted observations (40 observations)
+│   └── codes.csv                # Methodology and observation type codes (18 codes)
+├── schema/
+│   └── schema_org.json          # Schema.org JSON-LD metadata
+├── source/
+│   └── original_text.md         # Full original document text with metadata
+└── scripts/
+    └── demo_analysis.py         # Validation and demo analysis script
+```
+
+## Data Files
+
+### studies.csv
+Single record containing study metadata including title, author, date, abstract, and importance/relevance/prescience ratings (1-10 scale).
+
+### entities.csv
+10 entities referenced in the study:
+| ID | Entity | Type | Status |
+|----|--------|------|--------|
+| ENT-001 | Dell Computer Corp. | company | renamed (Dell Technologies) |
+| ENT-002 | Aberdeen Group | analyst-firm | acquired (Spiceworks Ziff Davis) |
+| ENT-003 | U.S. Veterans Administration | government-agency | active |
+| ENT-004 | Pennsylvania Dept. of Labor and Industry | government-agency | active |
+| ENT-005 | DoveBid | company | acquired (Liquidity Services) |
+| ENT-006 | Viant Corporation | company | defunct |
+| ENT-007 | Purdue University | university | active |
+| ENT-008 | U.S. EPA | government-agency | active |
+| ENT-009 | U.S. Department of Defense | government-agency | active |
+| ENT-010 | Western Digital | company | active |
+
+### technologies.csv
+9 technologies referenced including Dell ARS, data sanitization standards, hardware components, and IT lifecycle management methodologies.
+
+### observations.csv
+40 observations extracted from the study across 8 canonical types:
+- **benchmark-result** (14): Quantitative cost figures, performance metrics
+- **market-data** (7): Market volumes, pricing, depreciation rates
+- **viability-prediction** (5): Forward-looking predictions about disposal costs, regulation, and market consolidation
+- **actual-outcome** (5): Retrospective validation of predictions against known outcomes
+- **technology-assessment** (3): Evaluations of Dell ARS components and capabilities
+- **strategy-classification** (2): Recommended strategies and disposal timing
+- **framework-factor** (2): Partner selection criteria and TCO model factors
+- **expert-opinion** (2): Aberdeen's qualitative assessments and conclusions
+
+### codes.csv
+18 codes defining methodology types (CALC, VENDOR, EST, QUAL, REC, MEAS, NEWS, RETRO, REG, MKTDATA) and observation type definitions.
+
+## Prescience Assessment
+
+The paper scored **8/10 for prescience**. Key predictions and their outcomes:
+
+| Prediction | Outcome |
+|-----------|---------|
+| Disposal costs will rise as % of TCO | Confirmed: ITAD is now a multi-billion dollar global industry |
+| Small recyclers will struggle to compete | Confirmed: Major consolidation; large players dominate |
+| E-waste dumping will become illegal in most states | Confirmed: 25+ US states enacted e-waste legislation |
+| Data breach risk from disposed assets will increase | Confirmed: GDPR, HIPAA, state privacy laws mandate certified destruction |
+| Dell "Zero Landfill" goal | Partially achieved: 90%+ diversion at many facilities |
+
+## Usage
+
+```bash
+# Validate the dataset
+python scripts/demo_analysis.py
+
+# Load in Python
+import csv
+with open('data/observations.csv') as f:
+    reader = csv.DictReader(f)
+    for row in reader:
+        print(f"{row['obs_id']}: {row['metric_name']} = {row['metric_value']}")
+```
+
+## License
+
+Public domain. The original white paper was published by Aberdeen Group for public distribution.
+
+## Processing Notes
+
+- Processed by Archival Ingest Skill v13 on 2026-03-16
+- Source file lines 109+ (Perplexity-appended metadata) excluded from original text
+- Web search used to verify entity statuses and technology outcomes
+- All observation types use canonical 8-value taxonomy

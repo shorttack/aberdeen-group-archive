@@ -1,1 +1,31 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJVbmRlcmN1dHRpbmcgYW5kIFVwc2VsbGluZzogRGVsbCdzIEZvcmF5IGludG8gdGhlIEhhbmRoZWxkIE1hcmtldCIsCiAgImRlc2NyaXB0aW9uIjogIlRoaXMgSW5TaWdodCBwcm9maWxlcyBEZWxsIENvbXB1dGVyIENvcnAuJ3MgYW50aWNpcGF0ZWQgZW50cnkgaW50byB0aGUgUERBIG1hcmtldCB3aXRoIGEgY29tcGV0aXRpdmVseSBwcmljZWQgUG9ja2V0IFBDIGRldmljZSBhbmQgYW5hbHl6ZXMgdGhlIGxpa2VseSB3aW5uZXJzIGFuZCBsb3NlcnMgaW4gdGhlIGVudGVycHJpc2UgaGFuZGhlbGQgc2VnbWVudC4gVGhlIHN0dWR5IGV4YW1pbmVzIERlbGwncyBwcm9iYWJsZSBwcmljaW5nIHN0cmF0ZWd5LCBidXNpbmVzcyBtb2RlbCwgYW5kIGNvbXBldGl0aXZlIGltcGxpY2F0aW9ucyBmb3IgaW5jdW1iZW50IHZlbmRvcnMgaW5jbHVkaW5nIFBhbG0sIEhhbmRzcHJpbmcsIGFuZCBTb255LiIsCiAgImNyZWF0b3IiOiB7IkB0eXBlIjogIlBlcnNvbiIsICJuYW1lIjogIklzYWFjIFJvLCBQZXRlciBLYXN0bmVyIn0sCiAgInB1Ymxpc2hlciI6IHsiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAifSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIyMDAyLTA4LTAxIiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsiRGVsbCIsICJQREEiLCAiUG9ja2V0IFBDIiwgIlBhbG0iLCAiSGFuZHNwcmluZyIsICJTb255IiwgImVudGVycHJpc2UgaGFuZGhlbGQiLCAibW9iaWxlIGNvbXB1dGluZyIsICJoYW5kaGVsZCBtYXJrZXQiLCAiMjAwMiJdLAogICJ0ZW1wb3JhbENvdmVyYWdlIjogIjIwMDIiLAogICJ2YXJpYWJsZU1lYXN1cmVkIjogWwogICAgInN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uIiwKICAgICJ2aWFiaWxpdHktcHJlZGljdGlvbiIsCiAgICAiYWN0dWFsLW91dGNvbWUiLAogICAgInRlY2hub2xvZ3ktYXNzZXNzbWVudCIsCiAgICAibWFya2V0LWRhdGEiLAogICAgImV4cGVydC1vcGluaW9uIgogIF0sCiAgImlzUGFydE9mIjogewogICAgIkB0eXBlIjogIkRhdGFDYXRhbG9nIiwKICAgICJuYW1lIjogIkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUgLSBBMjcgQmF0Y2ggMiIKICB9Cn0K
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Undercutting and Upselling: Dell's Foray into the Handheld Market",
+  "description": "This InSight profiles Dell Computer Corp.'s anticipated entry into the PDA market with a competitively priced Pocket PC device and analyzes the likely winners and losers in the enterprise handheld segment. The study examines Dell's probable pricing strategy, business model, and competitive implications for incumbent vendors including Palm, Handspring, and Sony.",
+  "creator": {"@type": "Person", "name": "Isaac Ro, Peter Kastner"},
+  "publisher": {"@type": "Organization", "name": "Aberdeen Group"},
+  "datePublished": "2002-08-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": ["Dell", "PDA", "Pocket PC", "Palm", "Handspring", "Sony", "enterprise handheld", "mobile computing", "handheld market", "2002"],
+  "temporalCoverage": "2002",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "actual-outcome",
+    "technology-assessment",
+    "market-data",
+    "expert-opinion"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Aberdeen Group Archive - A27 Batch 2"
+  }
+}

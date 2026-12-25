@@ -6,7 +6,7 @@ A structured archive of research studies, articles, memoirs, expert reports and 
 
 Every study is a self-contained [Frictionless Data Package](https://frictionlessdata.io/): structured CSV tables, a JSON descriptor, a Schema.org dataset descriptor and a human-readable README. Each forecast-bearing observation is scored for **prescience** against what actually happened, over the long horizon and at fixed 3- and 5-year windows.
 
-**Current counts** — studies, observations, entities, technologies and prescience distributions — are generated from the live database into [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md). This README does not repeat them.
+**Current counts** — studies, observations, entities, technologies and prescience distributions — are counted from the master CSVs into [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md). This README does not repeat them.
 
 ## Repository layout
 
@@ -22,7 +22,7 @@ Every study is a self-contained [Frictionless Data Package](https://frictionless
 | `_master_*.csv`, `_known_*.csv`, `_collection_stats.csv` | Corpus-wide master tables (at the root, where the pipeline reads them) |
 | [`alias-maps/`](./alias-maps/) | Per-vendor entity alias maps used by longitudinal studies |
 | [`_skills/`](./_skills/) | The Perplexity skills that ingest, score, rebuild and release the archive |
-| [`scripts/`](./scripts/) | Pipeline (`scripts/build/`, `pipeline_canonical_v4.sh`) and maintenance scripts |
+| [`scripts/`](./scripts/) | Pipeline (`scripts/build/`, `pipeline_canonical_v5.sh`) and maintenance scripts |
 | [`docs/`](./docs/) | Prescience scoring guide, design decisions, tools and the off-GitHub file register |
 | [`reports/`](./reports/) | Audit, validation and provenance outputs |
 | [`releases/`](./releases/) | Release notes and manifests |
@@ -248,7 +248,7 @@ python3 "$ASM" cache-update . <study_dir>
 
 Every study is audited at three layers: per-study referential integrity (A), CSV write validation (B) and cross-study cache integrity (C).
 
-The masters feed a six-phase rebuild of the companion wiki (`scripts/pipeline_canonical_v4.sh`, phases in `scripts/build/`) and the prescience passes. The skills in [`_skills/`](./_skills/) document each operation:
+The masters feed a six-phase rebuild of the companion wiki (`scripts/pipeline_canonical_v6.sh`, phases in `scripts/build/`) and the prescience passes. The skills in [`_skills/`](./_skills/) document each operation:
 
 | Skill | Purpose |
 |---|---|

@@ -1,1 +1,86 @@
-IyBGcm9udC1FbmRzIGFuZCBBcHBsZSBDb21wdXRlciBpbiB0aGUgMTk5MHMKCioqU3R1ZHkgSUQ6KiogYDE5OTEtYXBwbGUtYy1zLWU5ZmZkN2AgIAoqKkF1dGhvcjoqKiBQZXRlciBTLiBLYXN0bmVyIC8gQWJlcmRlZW4gR3JvdXAgIAoqKkRhdGU6KiogMTk5MS0wMS0wOSAgCioqVHlwZToqKiBjb25zdWx0aW5nLXJlcG9ydCAgCioqRG9tYWluOioqIGNsaWVudC1zZXJ2ZXItY29tcHV0aW5nLGVudGVycHJpc2UtUEMtc3RyYXRlZ3kgIAoqKk1ldGhvZG9sb2d5OioqIHVzZXItaW50ZXJ2aWV3cyxleHBlcnQtb3BpbmlvbixtYXJrZXQtc2l6aW5nLGNvbXBldGl0aXZlLWFuYWx5c2lzICAKKipTb3VyY2UgRmlsZToqKiAxOTkxIEFwcGxlIEMtUy5wZGYgIAoqKkxpY2Vuc2U6KiogW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pCgotLS0KCiMjIEFic3RyYWN0CgpUaGlzIEphbnVhcnkgMTk5MSBBYmVyZGVlbiBHcm91cCByZXBvcnQgZm9yIEFwcGxlIENvbXB1dGVyIFVTQSBzdXJ2ZXlzIGVsZXZlbiBtYWpvciBtYWluZnJhbWUgc2l0ZXMgb24gZnJvbnR3YXJlIGFuZCBjbGllbnQtc2VydmVyIGNvbXB1dGluZywgZmluZGluZyA+ODAlIE1JUyBjb21taXRtZW50IHRvIElCTSBQQywgZnJvbnR3YXJlIG1hcmtldCB1bmRlciAkNTBNICgxOTkwKSwgYW5kIHJlY29tbWVuZGluZyBBcHBsZSBwdXJzdWUgYWdncmVzc2l2ZSBkaXJlY3QgZW50ZXJwcmlzZSBtYXJrZXRpbmcgd2l0aCBjb21iaW5lZCBmcm9udHdhcmUvY2xpZW50LXNlcnZlciBtZXNzYWdpbmcuCgotLS0KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFJhcmUgcHJpbWFyeS1zb3VyY2UgdmVyYmF0aW0gZW50ZXJwcmlzZSBNSVMgaW50ZXJ2aWV3cyBhdCBGb3J0dW5lIDUwMCBzaXRlcyBpbmNsdWRpbmcgTWVycmlsbCBMeW5jaCwgRGVsdGEsIFVTQUEsIGFuZCBQcnVkZW50aWFsLUJhY2hlLiB8CnwgKipSZWxldmFuY2UqKiB8IGhpZ2ggfCBBcHBsZSBlbnRlcnByaXNlIGNvbXBldGl0aXZlIGR5bmFtaWNzIGFuZCBwb2xhcml6ZWQgYnV5ZXIgcGF0dGVybiBkb2N1bWVudGVkIGluIDE5OTEgcmVtYWluIHN0cnVjdHVyYWxseSByZWxldmFudCBpbiAyMDI2LiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgQWNjdXJhdGVseSBwcmVkaWN0ZWQgY2xpZW50LXNlcnZlciBtYXR1cml0eSBtaWQtMTk5MHMsIFdpbmRvd3MgZG9taW5hbmNlLCBhbmQgQXBwbGUncyBzdWItMTUlIGVudGVycHJpc2UgbWFya2V0IHNoYXJlLiB8CgotLS0KCiMjIERhdGEgVGFibGVzIFN1bW1hcnkKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgU3R1ZGllcyB8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwKfCBFbnRpdGllcyB8IGRhdGEvZW50aXRpZXMuY3N2IHwgMjAgfAp8IFRlY2hub2xvZ2llcyB8IGRhdGEvdGVjaG5vbG9naWVzLmNzdiB8IDE1IHwKfCBPYnNlcnZhdGlvbnMgfCBkYXRhL29ic2VydmF0aW9ucy5jc3YgfCAyNSB8CnwgQ29kZXMgfCBkYXRhL2NvZGVzLmNzdiB8IDE5IHwKCi0tLQoKIyMgUXVpY2sgTG9hZCAoUHl0aG9uIC8gcGFuZGFzKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpiYXNlID0gUGF0aCgiMTk5MS1hcHBsZS1jLXMtZTlmZmQ3IikKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9zdHVkaWVzLmNzdiIpCmVudGl0aWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL2VudGl0aWVzLmNzdiIpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS90ZWNobm9sb2dpZXMuY3N2IikKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL29ic2VydmF0aW9ucy5jc3YiKQpjb2RlcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9jb2Rlcy5jc3YiKQoKcHJpbnQoZiJPYnNlcnZhdGlvbnM6IHtsZW4ob2JzZXJ2YXRpb25zKX0iKQpwcmludChvYnNlcnZhdGlvbnMuZ3JvdXBieSgib2JzZXJ2YXRpb25fdHlwZSIpLnNpemUoKSkKYGBgCgotLS0KCiMjIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIENpdGF0aW9uCgpgYGAKUGV0ZXIgUy4gS2FzdG5lciAvIEFiZXJkZWVuIEdyb3VwICgxOTkxKS4gRnJvbnQtRW5kcyBhbmQgQXBwbGUgQ29tcHV0ZXIgaW4gdGhlIDE5OTBzLgpBcmNoaXZhbCBkYXRhc2V0IHByb2Nlc3NlZCB1bmRlciBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzLgpMaWNlbnNlOiBDQy1CWS00LjAuIERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdClNvdXJjZTogMTk5MSBBcHBsZSBDLVMucGRmCmBgYAoKLS0tCgojIyBNZXRob2RvbG9neQoKdXNlci1pbnRlcnZpZXdzLCBleHBlcnQtb3BpbmlvbiwgbWFya2V0LXNpemluZywgY29tcGV0aXRpdmUtYW5hbHlzaXMKCi0tLQoKKlByb2Nlc3NlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzIG9uIDIwMjYtMDMtMTUqCg==
+# Front-Ends and Apple Computer in the 1990s
+
+**Study ID:** `1991-apple-c-s-e9ffd7`  
+**Author:** Peter S. Kastner / Aberdeen Group  
+**Date:** 1991-01-09  
+**Type:** consulting-report  
+**Domain:** client-server-computing,enterprise-PC-strategy  
+**Methodology:** user-interviews,expert-opinion,market-sizing,competitive-analysis  
+**Source File:** 1991 Apple C-S.pdf  
+**License:** [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+
+---
+
+## Abstract
+
+This January 1991 Aberdeen Group report for Apple Computer USA surveys eleven major mainframe sites on frontware and client-server computing, finding >80% MIS commitment to IBM PC, frontware market under $50M (1990), and recommending Apple pursue aggressive direct enterprise marketing with combined frontware/client-server messaging.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Rare primary-source verbatim enterprise MIS interviews at Fortune 500 sites including Merrill Lynch, Delta, USAA, and Prudential-Bache. |
+| **Relevance** | high | Apple enterprise competitive dynamics and polarized buyer pattern documented in 1991 remain structurally relevant in 2026. |
+| **Prescience** | high | Accurately predicted client-server maturity mid-1990s, Windows dominance, and Apple's sub-15% enterprise market share. |
+
+---
+
+## Data Tables Summary
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 20 |
+| Technologies | data/technologies.csv | 15 |
+| Observations | data/observations.csv | 25 |
+| Codes | data/codes.csv | 19 |
+
+---
+
+## Quick Load (Python / pandas)
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path("1991-apple-c-s-e9ffd7")
+studies = pd.read_csv(base / "data/studies.csv")
+entities = pd.read_csv(base / "data/entities.csv")
+technologies = pd.read_csv(base / "data/technologies.csv")
+observations = pd.read_csv(base / "data/observations.csv")
+codes = pd.read_csv(base / "data/codes.csv")
+
+print(f"Observations: {len(observations)}")
+print(observations.groupby("observation_type").size())
+```
+
+---
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+```
+Peter S. Kastner / Aberdeen Group (1991). Front-Ends and Apple Computer in the 1990s.
+Archival dataset processed under Archival Ingest Skill v13.
+License: CC-BY-4.0. DOI: [pending Zenodo deposit]
+Source: 1991 Apple C-S.pdf
+```
+
+---
+
+## Methodology
+
+user-interviews, expert-opinion, market-sizing, competitive-analysis
+
+---
+
+*Processed by Archival Ingest Skill v13 on 2026-03-15*

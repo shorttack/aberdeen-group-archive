@@ -186,3 +186,20 @@ This guide can be placed at the repository root or inside an `/docs` directory a
 ```
 
 Script Author: Peter S. Kastner, February 2026
+
+## The evidence layer: one score per observation
+
+Study verdicts rest on observation scores, kept in two masters at the repo root:
+
+| File | What it holds |
+|---|---|
+| `_master_prescience_scores.csv` | One long-range score per observation: how the claim held up through today |
+| `_master_prescience_short_horizon.csv` | Scores at fixed 3-year and 5-year windows |
+
+Long-range scores run 1 (contradicted by events) to 5 (played out as stated). `0` means the scorer could not assess the claim. `-1` means
+the record was filtered out before scoring or the reply could not be read. In the short-range file `0` means wrong at that horizon,
+and `-1` and `-2` (window not over yet) are left out. Each row names the model, the scoring version and the reason for the score.
+
+A study's verdict is the mean of its observation scores: high at 3.5 or more, medium at 2.0 or more, low below that. About 600 verdicts
+carry a reason written for that study instead; the `prescience_rationale` column shows which kind each one is. Anyone can apply a
+different rule to the same scores.

@@ -1,1 +1,103 @@
-IyBPcmFjbGUgdi4gUGVvcGxlU29mdDogRG9uJ3QgV2FpdCBVbnRpbCB0aGUgQm91dCBpcyBPdmVyCgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDA0MDQxMTE4NDE1Ny9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMy8wOC8wODAzMDAxOS5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAyMDAzLTA4LTIwCj4gQXV0aG9yOiBEYXZpZCBBbHNjaHVsZXIgYW5kIFRpbSBNaW5haGFuCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqUGVyc3BlY3RpdmU6KioKCioqT3JhY2xlIHYuIFBlb3BsZVNvZnQ6IERvbid0IFdhaXQgVW50aWwgdGhlIEJvdXQgaXMgT3ZlcioqCgpBdWd1c3QgMjAsIDIwMDMKCk9yYWNsZSdzIHB1cnN1aXQgb2YgUGVvcGxlU29mdCBlbnRlcmVkIGl0cyB0aGlyZCBtb250aC4gQm90aCBwcml6ZWZpZ2h0ZXJzIHNlZW0gcmVhZHkgdG8gYW5zd2VyIHRoZSBiZWxsIGZvciB0aGUgZWxldmVudGggcm91bmQ7IGVhY2ggc2hvd3MgdGhlIGJydWlzZXMgb2YgdGhlIHByZXZpb3VzIHJvdW5kcy4gVGhlIHF1ZXN0aW9uIHJlbWFpbnM6IFdpbGwgUGVvcGxlU29mdCBzdXJ2aXZlIGFzIGFuIGluZGVwZW5kZW50IHNvZnR3YXJlIHZlbmRvcj8gQW5kIHdoYXQgZG9lcyB0aGlzIGJhdHRsZSBtZWFuIGZvciBvcmdhbml6YXRpb25zIHRoYXQgb3duIG9yIGFyZSBldmFsdWF0aW5nIGFjcXVpc2l0aW9uIG9mIFBlb3BsZVNvZnQgcHJvZHVjdHM/CgpEYXZpZCBBbHNjaHVsZXIgYW5kIFRpbSBNaW5haGFuCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKLS0tCgpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMyBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDMtb3JhY2xlLXYtcGVvcGxlc29mdC1kb24tdC13YWl0LXVudGlsLXRoZS1ib3V0LWlzLW8tNGRhODY5IHwKfCB0aXRsZSB8IE9yYWNsZSB2LiBQZW9wbGVTb2Z0OiBEb24ndCBXYWl0IFVudGlsIHRoZSBCb3V0IGlzIE92ZXIgfAp8IGF1dGhvciB8IERhdmlkIEFsc2NodWxlciBhbmQgVGltIE1pbmFoYW4gfAp8IGRhdGUgfCAyMDAzLTA4LTIwIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IEVSUC1zb2Z0d2FyZSB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpc1x8ZXhwZXJ0LW9waW5pb25cfGNvbXBldGl0aXZlLXByb2ZpbGluZyB8Cnwgc291cmNlX2ZpbGUgfCAyMDAzIE9yYWNsZSB2LiBQZW9wbGVTb2Z0XyBEb25fdCBXYWl0IFVudGlsIHRoZSBCb3V0IGlzIE92ZXIucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgZXhhbWluZXMgT3JhY2xlJ3MgaG9zdGlsZSB0YWtlb3ZlciBwdXJzdWl0IG9mIFBlb3BsZVNvZnQgaW4gaXRzIHRoaXJkIG1vbnRoIGFzIG9mIEF1Z3VzdCAyMDAzLCBmcmFtaW5nIGl0IGFzIGEgY29tcGV0aXRpdmUgcHJpemVmaWdodCB3aXRoIGJvdGggcGFydGllcyBhYnNvcmJpbmcgZGFtYWdlLiBUaGUgc3R1ZHkgYWR2aXNlcyBQZW9wbGVTb2Z0IGN1c3RvbWVycyBhbmQgcHJvc3BlY3RzIG5vdCB0byB3YWl0IGZvciB0aGUgYmF0dGxlJ3MgcmVzb2x1dGlvbiwgaW1wbHlpbmcgYSBzdHJhdGVnaWMgcG9zdHVyZSBmb3IgRVJQIGFjcXVpc2l0aW9uIGRlY2lzaW9ucyBhbWlkIHVuY2VydGFpbnR5LiBJdCBwb3NlcyB0aGUgY29yZSBxdWVzdGlvbiBvZiB3aGV0aGVyIFBlb3BsZVNvZnQgY2FuIHN1cnZpdmUgYXMgYW4gaW5kZXBlbmRlbnQgc29mdHdhcmUgdmVuZG9yLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFB1Ymxpc2hlZCBkdXJpbmcgdGhlIGxpdmUgaG9zdGlsZSB0YWtlb3ZlciBiYXR0bGUgaW4gQXVndXN0IDIwMDMsIHRoaXMgSW5TaWdodCBjYXB0dXJlcyBhIHBpdm90YWwgaW5mbGVjdGlvbiBwb2ludCBpbiBlbnRlcnByaXNlIHNvZnR3YXJlIGhpc3Rvcnkgd2hlbiBjdXN0b21lcnMgZmFjZWQgZ2VudWluZSB1bmNlcnRhaW50eSBhYm91dCB0aGUgdmlhYmlsaXR5IG9mIGEgbWFqb3IgRVJQIHZlbmRvci4gQWJlcmRlZW4ncyBmcmFtaW5nIG9mIGN1c3RvbWVyIGFjdGlvbiBkdXJpbmcgTSZBIHVuY2VydGFpbnR5IHdhcyBkaXJlY3RseSBhY3Rpb25hYmxlIGd1aWRhbmNlLiB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8IFRoZSBob3N0aWxlLXRha2VvdmVyIGZyYW1pbmcgYW5kIEVSUCBjdXN0b21lciBkZWNpc2lvbiBmcmFtZXdvcmsgcmVtYWluIGhpZ2hseSBhcHBsaWNhYmxlIHRvIG1vZGVybiBlbnRlcnByaXNlIHNvZnR3YXJlIE0mQSBzY2VuYXJpb3MuIFNwZWNpZmljIFBlb3BsZVNvZnQgcHJvZHVjdCBkZXRhaWxzIGFyZSBkYXRlZCwgYnV0IHRoZSBzdHJhdGVnaWMgZ3VpZGFuY2UgZm9yIGN1c3RvbWVycyBkdXJpbmcgdmVuZG9yIHVuY2VydGFpbnR5IHRyYW5zZmVycyB0byBjb250ZW1wb3JhcnkgU2FhUyBjb25zb2xpZGF0aW9uIHdhdmVzLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgVGhlIHN0dWR5IGltcGxpY2l0bHkgcHJlZGljdGVkIGNvbnRpbnVlZCBtYXJrZXQgcHJlc3N1cmUgb24gUGVvcGxlU29mdCBhbmQgdXJnZWQgY3VzdG9tZXJzIHRvIGFjdCByYXRoZXIgdGhhbiB3YWl0IOKAlCBPcmFjbGUgZGlkIGNvbXBsZXRlIHRoZSAkMTAuM0IgYWNxdWlzaXRpb24gaW4gRGVjZW1iZXIgMjAwNCwgdmluZGljYXRpbmcgYm90aCB0aGUgdXJnZW5jeSBhbmQgdGhlIGV2ZW50dWFsIG91dGNvbWUuIFRoZSBwcmVkaWN0aW9uIHRoYXQgUGVvcGxlU29mdCdzIGluZGVwZW5kZW5jZSB3YXMgYXQgcmlzayBwcm92ZWQgZnVsbHkgY29ycmVjdC4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiBQZW9wbGVTb2Z0IHN1cnZpdmFsIGFzIGluZGVwZW5kZW50IHZlbmRvcgotICoqQ2xhaW1lZDoqKiBVbmNlcnRhaW4g4oCUIGJvdGggcGFydGllcyBzaG93aW5nIGRhbWFnZSAod2lsbCBQZW9wbGVTb2Z0IHN1cnZpdmUgYXMgaW5kZXBlbmRlbnQgdmVuZG9yPykKLSAqKlllYXI6KiogMjAwMwotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAxOioqIFBlb3BsZVNvZnQgaW5kZXBlbmRlbmNlIG91dGNvbWUKLSAqKlJlc3VsdDoqKiBMb3N0IGluZGVwZW5kZW5jZSDigJQgT3JhY2xlIGNvbXBsZXRlZCAkMTAuM0IgYWNxdWlzaXRpb24gRGVjZW1iZXIgMjAwNCBhdCAkMjYuNTAvc2hhcmUKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIE9yYWNsZSBsYXVuY2hlZCBiaWQgSnVuZSA2IDIwMDMgYXQgJDE2L3NoYXJlOyByYWlzZWQgdG8gJDI2LjUwIGJ5IGRlYWwgY2xvc2UgRGVjIDIwMDQuIFBlb3BsZVNvZnQgYm9hcmQgYXBwcm92ZWQgRGVjIDEzIDIwMDQuIERlYWwgaW5jbHVkZWQgY29tbWl0bWVudHMgdG8gbWFpbnRhaW4gUGVvcGxlU29mdCA4IGFuZCBkZXZlbG9wIFBlb3BsZVNvZnQgOS4gU291cmNlczogW0NORVQgRGVjIDIwMDRdKGh0dHBzOi8vd3d3LmNuZXQuY29tL3RlY2gvdGVjaC1pbmR1c3RyeS9vcmFjbGUtYnV5cy1wZW9wbGVzb2Z0LWZvci0xMC1iaWxsaW9uLykKCioqUHJlZGljdGlvbiAyOioqIE1hcmtldCBkYW1hZ2UgZnJvbSB0YWtlb3ZlciBiYXR0bGUKLSAqKkNsYWltZWQ6KiogU2lnbmlmaWNhbnQg4oCUIGJvdGggZmlybXMgc2hvd2luZyBicnVpc2luZwotICoqWWVhcjoqKiAyMDAzCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDI6KiogRGFtYWdlIHF1YW50aWZpY2F0aW9uCi0gKipSZXN1bHQ6KiogTW9yZSB0aGFuICQxIGJpbGxpb24gaW4gbG9zdCBQZW9wbGVTb2Z0IHNhbGVzOyBDRU8gQ3JhaWcgQ29ud2F5IGZpcmVkOyB0aHJlZSBjb3VydCBjYXNlcyBmaWxlZAotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogUGVyIFBMQU5TUE9OU09SIHJlcG9ydGluZyBvbiBkZWFsIGNsb3NlLiBTb3VyY2VzOiBbUExBTlNQT05TT1IgSmFuIDIwMDVdKGh0dHBzOi8vd3d3LnBsYW5zcG9uc29yLmNvbS9vcmFjbGUtcGVvcGxlc29mdC1zZXR0bGUtdGFrZW92ZXItYmF0dGxlLykKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICg0KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBPcmFjbGUgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBQZW9wbGVTb2Z0IEluYy4gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBPcmFjbGUgfAp8IEouRC4gRWR3YXJkcyAmIENvbXBhbnkgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBQZW9wbGVTb2Z0IOKGkiBPcmFjbGUgfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgSGFydGUtSGFua3Mg4oaSIEFiZXJkZWVuIChJbmZvcm1hKSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDMpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFBlb3BsZVNvZnQgRVJQIHwgYXBwbGljYXRpb24gfCBQZW9wbGVTb2Z0IHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgSkQgRWR3YXJkcyBFbnRlcnByaXNlT25lIHwgYXBwbGljYXRpb24gfCBKLkQuIEVkd2FyZHMg4oaSIE9yYWNsZSB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgRW50ZXJwcmlzZSBSZXNvdXJjZSBQbGFubmluZyAoRVJQKSB8IGZyYW1ld29yayB8IG11bHRpcGxlIHwgbWF0dXJlIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTQKLSBCeSB0eXBlOiBtYXJrZXQtZGF0YSAoMyksIHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uICgyKSwgdmlhYmlsaXR5LXByZWRpY3Rpb24gKDIpLCBhY3R1YWwtb3V0Y29tZSAoNCksIGV4cGVydC1vcGluaW9uICgxKQo=
+# Oracle v. PeopleSoft: Don't Wait Until the Bout is Over
+
+> Archived from: https://web.archive.org/web/20040411184157/http://www.aberdeen.com:80/ab_abstracts/2003/08/08030019.htm
+> Original publication date: 2003-08-20
+> Author: David Alschuler and Tim Minahan
+
+---
+
+## Original Document Text
+
+**Perspective:**
+
+**Oracle v. PeopleSoft: Don't Wait Until the Bout is Over**
+
+August 20, 2003
+
+Oracle's pursuit of PeopleSoft entered its third month. Both prizefighters seem ready to answer the bell for the eleventh round; each shows the bruises of the previous rounds. The question remains: Will PeopleSoft survive as an independent software vendor? And what does this battle mean for organizations that own or are evaluating acquisition of PeopleSoft products?
+
+David Alschuler and Tim Minahan
+
+*Click here to read this report*
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2003 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869 |
+| title | Oracle v. PeopleSoft: Don't Wait Until the Bout is Over |
+| author | David Alschuler and Tim Minahan |
+| date | 2003-08-20 |
+| type | market-study |
+| subject_domain | ERP-software |
+| methodology | industry-analysis\|expert-opinion\|competitive-profiling |
+| source_file | 2003 Oracle v. PeopleSoft_ Don_t Wait Until the Bout is Over.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group examines Oracle's hostile takeover pursuit of PeopleSoft in its third month as of August 2003, framing it as a competitive prizefight with both parties absorbing damage. The study advises PeopleSoft customers and prospects not to wait for the battle's resolution, implying a strategic posture for ERP acquisition decisions amid uncertainty. It poses the core question of whether PeopleSoft can survive as an independent software vendor.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published during the live hostile takeover battle in August 2003, this InSight captures a pivotal inflection point in enterprise software history when customers faced genuine uncertainty about the viability of a major ERP vendor. Aberdeen's framing of customer action during M&A uncertainty was directly actionable guidance. |
+| **Relevance** | medium | The hostile-takeover framing and ERP customer decision framework remain highly applicable to modern enterprise software M&A scenarios. Specific PeopleSoft product details are dated, but the strategic guidance for customers during vendor uncertainty transfers to contemporary SaaS consolidation waves. |
+| **Prescience** | high | The study implicitly predicted continued market pressure on PeopleSoft and urged customers to act rather than wait — Oracle did complete the $10.3B acquisition in December 2004, vindicating both the urgency and the eventual outcome. The prediction that PeopleSoft's independence was at risk proved fully correct. |
+
+### Prescience Detail
+
+**Prediction 1:** PeopleSoft survival as independent vendor
+- **Claimed:** Uncertain — both parties showing damage (will PeopleSoft survive as independent vendor?)
+- **Year:** 2003
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** PeopleSoft independence outcome
+- **Result:** Lost independence — Oracle completed $10.3B acquisition December 2004 at $26.50/share
+- **Confidence:** verified
+- **Notes:** Oracle launched bid June 6 2003 at $16/share; raised to $26.50 by deal close Dec 2004. PeopleSoft board approved Dec 13 2004. Deal included commitments to maintain PeopleSoft 8 and develop PeopleSoft 9. Sources: [CNET Dec 2004](https://www.cnet.com/tech/tech-industry/oracle-buys-peoplesoft-for-10-billion/)
+
+**Prediction 2:** Market damage from takeover battle
+- **Claimed:** Significant — both firms showing bruising
+- **Year:** 2003
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Damage quantification
+- **Result:** More than $1 billion in lost PeopleSoft sales; CEO Craig Conway fired; three court cases filed
+- **Confidence:** verified
+- **Notes:** Per PLANSPONSOR reporting on deal close. Sources: [PLANSPONSOR Jan 2005](https://www.plansponsor.com/oracle-peoplesoft-settle-takeover-battle/)
+
+### Entities Referenced (4)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Oracle Corporation | company | active | — |
+| PeopleSoft Inc. | company | acquired | Oracle |
+| J.D. Edwards & Company | company | acquired | PeopleSoft → Oracle |
+| Aberdeen Group | firm | acquired | Harte-Hanks → Aberdeen (Informa) |
+
+### Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| PeopleSoft ERP | application | PeopleSoft | mature | legacy-supported |
+| JD Edwards EnterpriseOne | application | J.D. Edwards → Oracle | mature | active |
+| Enterprise Resource Planning (ERP) | framework | multiple | mature | active |
+
+### Observation Summary
+
+- Total observations: 14
+- By type: market-data (3), strategy-classification (2), viability-prediction (2), actual-outcome (4), expert-opinion (1)

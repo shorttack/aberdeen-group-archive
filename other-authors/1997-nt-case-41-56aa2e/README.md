@@ -1,1 +1,43 @@
-IyBOVCBDYXNlIDQxOiBNaWdyYXRpb24gTWlncmFpbmVzCgoqKlN0dWR5IElEOioqIDE5OTctbnQtY2FzZS00MS01NmFhMmUgIAoqKlB1Ymxpc2hlcjoqKiBBYmVyZGVlbiBHcm91cCwgSW5jLiAgCioqRGF0ZToqKiAxOTk3ICAKKipUeXBlOioqIENhc2UgU3R1ZHkgIAoqKlN1YmplY3QgRG9tYWluOioqIEVudGVycHJpc2UgT3BlcmF0aW5nIFN5c3RlbXMgLyBJVCBNaWdyYXRpb24gIAoqKkxpY2Vuc2U6KiogQ0MtQlktNC4wICAKCiMjIEFic3RyYWN0CgpBbiBBYmVyZGVlbiBHcm91cCBPblNpdGUgY2FzZSBzdHVkeSBkb2N1bWVudGluZyBhIEZvcnR1bmUgMTAwIGNvbXBhbnkncyBsYXJnZS1zY2FsZSBtaWdyYXRpb24gZnJvbSBJQk0gT1MvMiB0byBXaW5kb3dzIE5UIGFjcm9zcyBpdHMgY2FsbCBjZW50ZXIgb3BlcmF0aW9ucy4gVGhlIGNvbXBhbnkgKGFub255bWl6ZWQpIGhhZCB+MTIsMDAwIE9TLzItYmFzZWQgY2FsbCBjZW50ZXIgY2xpZW50cyBydW5uaW5nIHN0YWJseSBiZWZvcmUgYSAxOTk1IGV4ZWN1dGl2ZSBidXNpbmVzcyBkZWNpc2lvbiBtYW5kYXRlZCBhIGZ1bGwgTWljcm9zb2Z0IHNob3AuIFRoZSBtaWdyYXRpb24sIGJlZ3VuIGluIFNwcmluZyAxOTk2LCBtaXNzZWQgaXRzIG1pZC0xOTk3IGRlYWRsaW5lIHdpdGggNzAlIGNvbXBsZXRpb24gYW5kIHRoZSByZW1haW5pbmcgMzAlIGNvbnNpZGVyZWQgZXh0cmVtZWx5IGRpZmZpY3VsdC4gUmVzdWx0cyBpbmNsdWRlZCBhIG9uZS10aGlyZCBkZWNyZWFzZSBpbiBwZXJmb3JtYW5jZSwgYSA1MCUgaW5jcmVhc2UgaW4gbWFuYWdlbWVudCBjb3N0cywgbXVsdGlwbGUgU1FMIFNlcnZlciBjcmFzaGVzLCBkYWlseSB3b3Jrc3RhdGlvbiByZWJvb3RzLCBhbmQgYW4gZXhvZHVzIG9mIHNraWxsZWQgSVMgZW5naW5lZXJzLiBBYmVyZGVlbiBjb25jbHVkZXMgdGhhdCB0b3AtZG93biBidXNpbmVzcy1vbmx5IElUIG1hbmRhdGVzIOKAlCBieXBhc3NpbmcgSVMgZXhwZXJ0aXNlIOKAlCBhcmUgYSBjcml0aWNhbCBnb3Zlcm5hbmNlIGZhaWx1cmUgcGF0dGVybi4KCiMjIENvbnRlbnRzCgp8IEZpbGUgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSBhbmQgYXNzZXNzbWVudCB8CnwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IE9yZ2FuaXphdGlvbnMgYW5kIHByb2R1Y3RzIHJlZmVyZW5jZWQgfAp8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgVGVjaG5vbG9naWVzIGFzc2Vzc2VkIHwKfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IFN0cnVjdHVyZWQgb2JzZXJ2YXRpb25zIGZyb20gdGhlIHN0dWR5IHwKfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGNvZGVzIHwKfCBgc2NoZW1hL3NjaGVtYV9vcmcuanNvbmAgfCBTY2hlbWEub3JnIHN0cnVjdHVyZWQgZGF0YSB8CnwgYHNvdXJjZS9vcmlnaW5hbF90ZXh0Lm1kYCB8IEZ1bGwgb3JpZ2luYWwgZG9jdW1lbnQgdGV4dCB3aXRoIG1ldGFkYXRhIGFwcGVuZGl4IHwKfCBgc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5YCB8IFB5dGhvbiBhbmFseXNpcyBkZW1vbnN0cmF0aW9uIHwKCiMjIEtleSBGaW5kaW5ncwoKLSBGb3J0dW5lIDEwMCBjb21wYW55IHdpdGggMzUsMDAwIGRlc2t0b3BzIGFuZCAxMiwwMDAgY2FsbCBjZW50ZXIgT1MvMiBjbGllbnRzIG1pZ3JhdGluZyB0byBOVAotIDE5OTUgYnVzaW5lc3MgbWFuZGF0ZSAobm90IElTIGRlY2lzaW9uKSBkcm92ZSB0aGUgbWlncmF0aW9uCi0gT25lLXRoaXJkIGRlY3JlYXNlIGluIHBlcmZvcm1hbmNlICsgNTAlIGluY3JlYXNlIGluIG1hbmFnZW1lbnQgY29zdHMgcG9zdC1taWdyYXRpb24KLSBOVCBXb3Jrc3RhdGlvbnMgcmVxdWlyZWQgMi0zIHJlYm9vdHMgcGVyIGRheSBtaW5pbXVtCi0gU1FMIFNlcnZlciBzdWZmZXJlZCBkYXRhYmFzZSBjcmFzaGVzLCBjb3JydXB0aW9uLCBwb29yIHNjYWxhYmlsaXR5IHZzLiBjb21wZXRpbmcgREJNUwotIElTIHN0YWZmIGV4b2R1cyBjcmVhdGVkIGEgImRlYXRoIHNwaXJhbCIgb2Ygc2tpbGwgZGVncmFkYXRpb24KLSBBYmVyZGVlbiBmcmFtZXMgdGhpcyBhcyBhIGdvdmVybmFuY2UgZmFpbHVyZTogYnVzaW5lc3MgZXhlY3V0aXZlcyBkaWN0YXRpbmcgdGVjaG5vbG9neSBpbXBsZW1lbnRhdGlvbiBkZXRhaWxzCgojIyBBY3R1YWwgT3V0Y29tZXMgKFBvc3QtUHVibGljYXRpb24pCgpXaW5kb3dzIE5UIGNvbnRpbnVlZCB0byBncm93IGluIGVudGVycHJpc2UgYWRvcHRpb24gZGVzcGl0ZSBwcm9ibGVtcyBsaWtlIHRob3NlIGRlc2NyaWJlZC4gTWljcm9zb2Z0IGlzc3VlZCBOVCA0LjAgU2VydmljZSBQYWNrcyBhZGRyZXNzaW5nIHN0YWJpbGl0eSBpc3N1ZXM7IFdpbmRvd3MgMjAwMCAoMjAwMCkgYW5kIHN1YnNlcXVlbnQgdmVyc2lvbnMgKFNlcnZlciAyMDAzLCAyMDA4KSBzdWJzdGFudGlhbGx5IGltcHJvdmVkIGVudGVycHJpc2UgcmVsaWFiaWxpdHkuIFRoZSBPUy8yIHBsYXRmb3JtIHdhcyBldmVudHVhbGx5IGRpc2NvbnRpbnVlZCBieSBJQk0uIFRoZSBJVCBnb3Zlcm5hbmNlIGluc2lnaHQg4oCUIHRoYXQgYnVzaW5lc3MgZXhlY3V0aXZlcyBzaG91bGQgZGVmaW5lIHJlcXVpcmVtZW50cyB3aGlsZSBJUyBleGVjdXRpdmVzIGltcGxlbWVudCDigJQgYmVjYW1lIGEgd2lkZWx5LWFjY2VwdGVkIHByaW5jaXBsZSAoQ09CSVQsIElUSUwgZnJhbWV3b3JrcykuIFRoZSBjb21wYW55IGluIHRoaXMgc3R1ZHkgaXMgbm90IGlkZW50aWZpZWQ7IGl0cyBvdXRjb21lIGlzIHVua25vd24uCgojIyBTb3VyY2UKCk9yaWdpbmFsIGRvY3VtZW50IGFyY2hpdmVkIGF0OiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzEyMTAyMTE0MzgvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL29uc2l0ZS9jYXNlMS9ib2R5Lmh0bQo=
+# NT Case 41: Migration Migraines
+
+**Study ID:** 1997-nt-case-41-56aa2e  
+**Publisher:** Aberdeen Group, Inc.  
+**Date:** 1997  
+**Type:** Case Study  
+**Subject Domain:** Enterprise Operating Systems / IT Migration  
+**License:** CC-BY-4.0  
+
+## Abstract
+
+An Aberdeen Group OnSite case study documenting a Fortune 100 company's large-scale migration from IBM OS/2 to Windows NT across its call center operations. The company (anonymized) had ~12,000 OS/2-based call center clients running stably before a 1995 executive business decision mandated a full Microsoft shop. The migration, begun in Spring 1996, missed its mid-1997 deadline with 70% completion and the remaining 30% considered extremely difficult. Results included a one-third decrease in performance, a 50% increase in management costs, multiple SQL Server crashes, daily workstation reboots, and an exodus of skilled IS engineers. Aberdeen concludes that top-down business-only IT mandates — bypassing IS expertise — are a critical governance failure pattern.
+
+## Contents
+
+| File | Description |
+|------|-------------|
+| `data/studies.csv` | Study-level metadata and assessment |
+| `data/entities.csv` | Organizations and products referenced |
+| `data/technologies.csv` | Technologies assessed |
+| `data/observations.csv` | Structured observations from the study |
+| `data/codes.csv` | Controlled vocabulary codes |
+| `schema/schema_org.json` | Schema.org structured data |
+| `source/original_text.md` | Full original document text with metadata appendix |
+| `scripts/demo_analysis.py` | Python analysis demonstration |
+
+## Key Findings
+
+- Fortune 100 company with 35,000 desktops and 12,000 call center OS/2 clients migrating to NT
+- 1995 business mandate (not IS decision) drove the migration
+- One-third decrease in performance + 50% increase in management costs post-migration
+- NT Workstations required 2-3 reboots per day minimum
+- SQL Server suffered database crashes, corruption, poor scalability vs. competing DBMS
+- IS staff exodus created a "death spiral" of skill degradation
+- Aberdeen frames this as a governance failure: business executives dictating technology implementation details
+
+## Actual Outcomes (Post-Publication)
+
+Windows NT continued to grow in enterprise adoption despite problems like those described. Microsoft issued NT 4.0 Service Packs addressing stability issues; Windows 2000 (2000) and subsequent versions (Server 2003, 2008) substantially improved enterprise reliability. The OS/2 platform was eventually discontinued by IBM. The IT governance insight — that business executives should define requirements while IS executives implement — became a widely-accepted principle (COBIT, ITIL frameworks). The company in this study is not identified; its outcome is unknown.
+
+## Source
+
+Original document archived at: https://web.archive.org/web/19971210211438/http://www.aberdeen.com:80/secure/onsite/case1/body.htm

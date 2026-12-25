@@ -1,1 +1,72 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJEaXJlY3RvcnkgdG8gdGhlIE5ldHdvcmsg4oCUIEFiZXJkZWVuIEdyb3VwIFN0cmF0ZWdpYyBQcm9maWxlICgxOTk3KSIsCiAgImRlc2NyaXB0aW9uIjogIlN0cnVjdHVyZWQgZGF0YSBwYWNrYWdlIGFyY2hpdmluZyB0aGUgQWJlcmRlZW4gR3JvdXAgMTk5NyBzdHJhdGVnaWMgcHJvZmlsZSBvZiBOb3ZlbGwncyBORFMgZGlyZWN0b3J5IHNlcnZpY2VzIHN0cmF0ZWd5LiBJbmNsdWRlcyBlbnRpdGllcywgdGVjaG5vbG9naWVzLCBhbmQgb2JzZXJ2YXRpb25zIHdpdGggdmVyaWZpZWQgaGlzdG9yaWNhbCBvdXRjb21lcy4iLAogICJpZGVudGlmaWVyIjogIjE5OTctbm92ZWxsLWRpcmVjdG9yeS10by10aGUtbmV0d29yay1zdHItMDQ4YjA1IiwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIxOTk3LTA2LTAxIiwKICAiZGF0ZU1vZGlmaWVkIjogIjIwMjYtMDMtMTUiLAogICJjcmVhdG9yIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIsCiAgICAiYWRkcmVzcyI6IHsKICAgICAgIkB0eXBlIjogIlBvc3RhbEFkZHJlc3MiLAogICAgICAic3RyZWV0QWRkcmVzcyI6ICJPbmUgQm9zdG9uIFBsYWNlIiwKICAgICAgImFkZHJlc3NMb2NhbGl0eSI6ICJCb3N0b24iLAogICAgICAiYWRkcmVzc1JlZ2lvbiI6ICJNQSIsCiAgICAgICJwb3N0YWxDb2RlIjogIjAyMTA4IiwKICAgICAgImFkZHJlc3NDb3VudHJ5IjogIlVTIgogICAgfQogIH0sCiAgInB1Ymxpc2hlciI6IHsKICAgICJAdHlwZSI6ICJPcmdhbml6YXRpb24iLAogICAgIm5hbWUiOiAiQmx1ZUJyaWRnZSBHcm91cCBBcmNoaXZlIFByb2plY3QiCiAgfSwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgImtleXdvcmRzIjogWyJOb3ZlbGwiLCAiTkRTIiwgImRpcmVjdG9yeSBzZXJ2aWNlcyIsICJMREFQIiwgIk5ldFdhcmUiLCAiQWN0aXZlIERpcmVjdG9yeSIsICJlbnRlcnByaXNlIG5ldHdvcmtpbmciLCAiaWRlbnRpdHkgbWFuYWdlbWVudCIsICIxOTkwcyB0ZWNobm9sb2d5Il0sCiAgImFib3V0IjogWwogICAgewogICAgICAiQHR5cGUiOiAiU29mdHdhcmVBcHBsaWNhdGlvbiIsCiAgICAgICJuYW1lIjogIk5vdmVsbCBEaXJlY3RvcnkgU2VydmljZXMgKE5EUykiLAogICAgICAiYXBwbGljYXRpb25DYXRlZ29yeSI6ICJEaXJlY3RvcnkgU2VydmljZSIsCiAgICAgICJvcGVyYXRpbmdTeXN0ZW0iOiAiTmV0V2FyZSwgTlQgU2VydmVyLCBVbml4LCBMaW51eCIKICAgIH0sCiAgICB7CiAgICAgICJAdHlwZSI6ICJPcmdhbml6YXRpb24iLAogICAgICAibmFtZSI6ICJOb3ZlbGwgSW5jLiIsCiAgICAgICJmb3VuZGluZ0RhdGUiOiAiMTk4MyIsCiAgICAgICJkaXNzb2x1dGlvbkRhdGUiOiAiMjAxMSIsCiAgICAgICJ1cmwiOiAiaHR0cHM6Ly93d3cubm92ZWxsLmNvbSIKICAgIH0KICBdLAogICJzcGF0aWFsQ292ZXJhZ2UiOiAiR2xvYmFsIiwKICAidGVtcG9yYWxDb3ZlcmFnZSI6ICIxOTk3IiwKICAidmFyaWFibGVNZWFzdXJlZCI6IFsKICAgICJFbnRlcnByaXNlIGRpcmVjdG9yeSBhZG9wdGlvbiIsCiAgICAiTkRTIG1hcmtldCBzaGFyZSIsCiAgICAiTERBUCBwcm90b2NvbCBtYXR1cml0eSIsCiAgICAiQ29tcGV0aXRpdmUgcG9zaXRpb25pbmcgdnMgTWljcm9zb2Z0IEFjdGl2ZSBEaXJlY3RvcnkiCiAgXSwKICAiZGlzdHJpYnV0aW9uIjogWwogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgIm5hbWUiOiAic3R1ZGllcy5jc3YiCiAgICB9LAogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgIm5hbWUiOiAiZW50aXRpZXMuY3N2IgogICAgfSwKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJuYW1lIjogInRlY2hub2xvZ2llcy5jc3YiCiAgICB9LAogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgIm5hbWUiOiAib2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdCn0K
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Directory to the Network — Aberdeen Group Strategic Profile (1997)",
+  "description": "Structured data package archiving the Aberdeen Group 1997 strategic profile of Novell's NDS directory services strategy. Includes entities, technologies, and observations with verified historical outcomes.",
+  "identifier": "1997-novell-directory-to-the-network-str-048b05",
+  "datePublished": "1997-06-01",
+  "dateModified": "2026-03-15",
+  "creator": {
+    "@type": "Organization",
+    "name": "Aberdeen Group",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "One Boston Place",
+      "addressLocality": "Boston",
+      "addressRegion": "MA",
+      "postalCode": "02108",
+      "addressCountry": "US"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "BlueBridge Group Archive Project"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "keywords": ["Novell", "NDS", "directory services", "LDAP", "NetWare", "Active Directory", "enterprise networking", "identity management", "1990s technology"],
+  "about": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Novell Directory Services (NDS)",
+      "applicationCategory": "Directory Service",
+      "operatingSystem": "NetWare, NT Server, Unix, Linux"
+    },
+    {
+      "@type": "Organization",
+      "name": "Novell Inc.",
+      "foundingDate": "1983",
+      "dissolutionDate": "2011",
+      "url": "https://www.novell.com"
+    }
+  ],
+  "spatialCoverage": "Global",
+  "temporalCoverage": "1997",
+  "variableMeasured": [
+    "Enterprise directory adoption",
+    "NDS market share",
+    "LDAP protocol maturity",
+    "Competitive positioning vs Microsoft Active Directory"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "name": "studies.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "name": "entities.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "name": "technologies.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "name": "observations.csv"
+    }
+  ]
+}

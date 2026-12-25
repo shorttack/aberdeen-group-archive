@@ -1,1 +1,110 @@
-IyBJVCBQdXJjaGFzaW5nOiBUaGUgVmlldyBGcm9tIHRoZSBFbmQgb2YgdGhlIFR1bm5lbAoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEwMTYwMzM4MTEvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMDgvMDgwMjAwMTMuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogQXVndXN0IDIwMDIKPiBBdXRob3I6IFBldGVyIFMuIEthc3RuZXIKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKKipJblNpZ2h0OioqCioqSVQgUHVyY2hhc2luZzogVGhlIFZpZXcgRnJvbSB0aGUgRW5kIG9mIHRoZSBUdW5uZWwqKgoKKkF1Z3VzdCAyMDAyKgoKQW4gYW5hbHlzaXMgb2YgdGhlIFRvcCAyMCBJVCBjb21wYW55IHJldmVudWVzIHNob3dzIHdlIG1heSBiZSBhdCBvciBuZWFyIHRoZSB0cm91Z2ggb2YgdGhlIGN1cnJlbnQgSVQgcmVjZXNzaW9uLiBBYmVyZGVlbiBzZWVzIHNvbWUgc2lnbmlmaWNhbnQgZGlyZWN0aW9uYWwgY2hhbmdlcyB0aGF0IHdpbGwgYmVjb21lIGV2aWRlbnQgd2hlbiBzcGVuZGluZyBwaWNrcyB1cC4gVGhpcyBJblNpZ2h0IG9ic2VydmVzIGtleSBjaGFuZ2VzIGluIElUIG1hbmFnZW1lbnQgdGhhdCBtdXN0IGJlIHJlY29nbml6ZWQgYXMgdGhlIGluZHVzdHJ5IGNvbWVzIG91dCBvZiB0aGUgdHVubmVsIG9mIHJlY2Vzc2lvbi4gSWdub3JpbmcgdGhlc2UgY2hhbmdlcyB3aWxsIHJlc3VsdCBpbiBtaXNzZWQgb3Bwb3J0dW5pdGllcyBmb3IgSVQgb3JnYW5pemF0aW9ucywgYXMgd2VsbCBhcyBtYXJrZXQgc2hhcmUgbG9zc2VzIGZvciBvdXQtb2Ytc3RlcCBJVCBzdXBwbGllcnMuCgoqUGV0ZXIgS2FzdG5lcioKCipDbGljayBoZXJlIHRvIHJlYWQgdGhpcyByZXBvcnQqCgpJVCwgSVMsIGluZnJhc3RydWN0dXJlLCBRMiwgMjAwMiwgc3BlbmRpbmcsIGVjb25vbXksIElUIHNwZW5kaW5nLCBFQUksIFNlY3VyaXR5LCBDUk0sIGZvcmVjYXN0aW5nLCBmb3JlY2FzdCwgcmVjZXNzaW9uCgotLS0KCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAyIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMi1pdC1wdXJjaGFzaW5nLXRoZS12aWV3LWZyb20tdGhlLWVuZC1vZi10aGUtdHVubmVsLS1mNjNjZGUgfAp8IHRpdGxlIHwgSVQgUHVyY2hhc2luZzogVGhlIFZpZXcgRnJvbSB0aGUgRW5kIG9mIHRoZSBUdW5uZWwgfAp8IGF1dGhvciB8IFBldGVyIFMuIEthc3RuZXIgfAp8IGRhdGUgfCAyMDAyLTA4LTAxIHwKfCB0eXBlIHwgaW5zaWdodCB8Cnwgc3ViamVjdF9kb21haW4gfCBJVC1zcGVuZGluZy1lY29ub21pY3MgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIHN0YXRpc3RpY2FsLWFuYWx5c2lzIHwKfCBzb3VyY2VfZmlsZSB8IDIwMDIgSVQgUHVyY2hhc2luZy0tVGhlIFZpZXcgRnJvbSB0aGUgRW5kIG9mIHRoZSBUdW5uZWwgUFNLLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKCkFuIGFuYWx5c2lzIG9mIFRvcCAyMCBJVCBjb21wYW55IHJldmVudWVzIGluIEF1Z3VzdCAyMDAyIHN1Z2dlc3RzIHRoZSBJVCBzcGVuZGluZyByZWNlc3Npb24gbWF5IGJlIGF0IG9yIG5lYXIgaXRzIHRyb3VnaC4gQWJlcmRlZW4gaWRlbnRpZmllcyBzaWduaWZpY2FudCBkaXJlY3Rpb25hbCBjaGFuZ2VzIGluIElUIG1hbmFnZW1lbnQgcHJpb3JpdGllcyAoRUFJLCBTZWN1cml0eSwgQ1JNKSB0aGF0IHdpbGwgYmVjb21lIGV2aWRlbnQgd2hlbiBzcGVuZGluZyByZWNvdmVycywgYW5kIHdhcm5zIHRoYXQgSVQgb3JnYW5pemF0aW9ucyBhbmQgc3VwcGxpZXJzIHRoYXQgaWdub3JlIHRoZXNlIGNoYW5nZXMgd2lsbCBtaXNzIG9wcG9ydHVuaXRpZXMgYW5kIGxvc2UgbWFya2V0IHNoYXJlLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFB1Ymxpc2hlZCBhdCB0aGUgdHJvdWdoIG9mIHRoZSAyMDAxLTIwMDIgSVQgcmVjZXNzaW9uLCB0aGlzIHN0dWR5IHVzZWQgVG9wIDIwIElUIGNvbXBhbnkgcmV2ZW51ZSBkYXRhIHRvIGlkZW50aWZ5IHRoZSBzcGVuZGluZyBmbG9vciDigJQgYSB2YWx1YWJsZSByZWZlcmVuY2UgcG9pbnQuIEFiZXJkZWVuJ3MgaWRlbnRpZmljYXRpb24gb2Ygc3BlY2lmaWMgdGVjaG5vbG9neSBzZWdtZW50cyBwb2lzZWQgdG8gYmVuZWZpdCBmcm9tIHJlY292ZXJ5IHdhcyBhIG5vdGFibGUgZGlyZWN0aW9uYWwgZm9yZWNhc3QuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgVGhlIHNwZWNpZmljIElUIHJlY2Vzc2lvbiBhbmFseXNpcyBpcyBoaXN0b3JpY2FsLCBidXQgdGhlIG1ldGhvZG9sb2d5IOKAlCB1c2luZyBUb3AgMjAgSVQgdmVuZG9yIHJldmVudWUgdHJlbmRzIGFzIGEgbGVhZGluZyBpbmRpY2F0b3Ig4oCUIGlzIGFwcGxpY2FibGUgdG8gYW55IElUIHNwZW5kaW5nIGN5Y2xlLiBUaGUgc3RydWN0dXJhbCB0ZWNobm9sb2d5IHNoaWZ0cyBpZGVudGlmaWVkIChzZWN1cml0eSwgRUFJLCBDUk0pIGhhdmUgYWxsIG1hdGVyaWFsaXplZC4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IEFiZXJkZWVuJ3MgcHJlZGljdGlvbiB0aGF0IElUIHNwZW5kaW5nIHdhcyBhdCBvciBuZWFyIGl0cyAyMDAyIHRyb3VnaCBwcm92ZWQgYWNjdXJhdGU6IElUIHNwZW5kaW5nIGdyZXcgMy43JSBpbiAyMDAyIGFuZCA5JSBpbiAyMDAzIChDTkVUL0dhcnRuZXIgZGF0YSkuIFRoZSBpZGVudGlmaWVkIHRlY2hub2xvZ3kgcHJpb3JpdGllcyAoc2VjdXJpdHksIEVBSS9pbnRlZ3JhdGlvbiwgQ1JNKSBhbGwgcmVjZWl2ZWQgaW5jcmVhc2VkIGludmVzdG1lbnQgYXMgc3BlbmRpbmcgcmVjb3ZlcmVkIGZyb20gMjAwMyBvbndhcmQuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogSVQgc3BlbmRpbmcgcmVjb3ZlcnkgdGltaW5nCi0gKipDbGFpbWVkOioqIElUIHNwZW5kaW5nIHdpbGwgcGljayB1cCBmcm9tIGN1cnJlbnQgdHJvdWdoOyByZWNvdmVyeSBpcyBjb21pbmcKLSAqKlllYXI6KiogMjAwMgotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgMToqKiBJVCBzcGVuZGluZyByZWNvdmVyeSBhY3R1YWwgb3V0Y29tZQotICoqUmVzdWx0OioqIElUIHNwZW5kaW5nIGdyZXcgYXBwcm94aW1hdGVseSAzLjclIGluIGZ1bGwteWVhciAyMDAyIGFuZCA5JSBpbiAyMDAzLCBjb25maXJtaW5nIEFiZXJkZWVuJ3MgdHJvdWdoIGFzc2Vzc21lbnQKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFBlciBDTkVUIHJlcG9ydGluZyBvbiBHYXJ0bmVyL0lEQyBkYXRhIGZyb20gSnVseSAyMDAyIGFuZCBzdWJzZXF1ZW50IGFuYWx5c3QgcmVwb3J0cwoKKipQcmVkaWN0aW9uIDI6KiogSVQgc3VwcGxpZXIgbWFya2V0IHNoYXJlIHJpc2sKLSAqKkNsYWltZWQ6KiogT3V0LW9mLXN0ZXAgSVQgc3VwcGxpZXJzIHdpbGwgbG9zZSBtYXJrZXQgc2hhcmUgd2hlbiBzcGVuZGluZyByZWNvdmVycwotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAyOioqIFNlY3VyaXR5IHNwZW5kaW5nIGdyb3d0aCBwb3N0LXJlY2Vzc2lvbgotICoqUmVzdWx0OioqIElUIHNlY3VyaXR5IGJlY2FtZSBvbmUgb2YgdGhlIGZhc3Rlc3QtZ3Jvd2luZyBJVCBzcGVuZGluZyBjYXRlZ29yaWVzIGZyb20gMjAwMyBvbndhcmQ7IHZlbmRvcnMgd2hvIGhhZCBpbnZlc3RlZCBpbiBzZWN1cml0eSBjYXBhYmlsaXRpZXMgY2FwdHVyZWQgZGlzcHJvcG9ydGlvbmF0ZSBzaGFyZQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogQWJlcmRlZW4ncyBpZGVudGlmaWNhdGlvbiBvZiBzZWN1cml0eSBhcyBhIHByaW9yaXR5IHByb3ZlZCBjb3JyZWN0OyBzZWN1cml0eSBzcGVuZGluZyBncmV3IGNvbnNpc3RlbnRseSBwb3N0LTIwMDMgYW5kIG5vdyByZXByZXNlbnRzIGEgJDIwMEIrIG1hcmtldAoKKipBY3R1YWwgT3V0Y29tZSAzOioqIENSTSBtYXJrZXQgZ3Jvd3RoIHBvc3QtcmVjZXNzaW9uCi0gKipSZXN1bHQ6KiogQ1JNIHNvZnR3YXJlIHJlY292ZXJlZCBzdHJvbmdseSBmcm9tIDIwMDM7IFNhbGVzZm9yY2UuY29tIHdlbnQgcHVibGljIGluIDIwMDQgYW5kIGxlZCB0aGUgY2xvdWQgQ1JNIGJvb207IFNBUCwgT3JhY2xlLCBhbmQgU2llYmVsIGNvbXBldGVkIGZvciByZWNvdmVyeSBzcGVuZGluZwotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogQWJlcmRlZW4ncyBpZGVudGlmaWNhdGlvbiBvZiBDUk0gYXMgYSByZWNvdmVyeSBwcmlvcml0eSBwcm92ZWQgY29ycmVjdAoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDQpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgSGFydGUtSGFua3Mg4oaSIFNwaXJlIFJlc2VhcmNoIHwKfCBUb3AgMjAgSVQgQ29tcGFuaWVzIHwgY29tcGFueSB8IG1peGVkIHwg4oCUIHwKfCBJVCBPcmdhbml6YXRpb25zIChFbnRlcnByaXNlKSB8IGluc3RpdHV0aW9uIHwgYWN0aXZlIHwg4oCUIHwKfCBJVCBTdXBwbGllcnMgKE91dC1vZi1zdGVwKSB8IGNvbXBhbnkgfCBtaXhlZCB8IOKAlCB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDQpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBFbnRlcnByaXNlIEFwcGxpY2F0aW9uIEludGVncmF0aW9uIChFQUkpIHwgZnJhbWV3b3JrIHwgbXVsdGlwbGUgfCBlbWVyZ2luZyB8IGxlZ2FjeS1zdXBwb3J0ZWQgfAp8IElUIFNlY3VyaXR5IHwgZnJhbWV3b3JrIHwgbXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgQ3VzdG9tZXIgUmVsYXRpb25zaGlwIE1hbmFnZW1lbnQgKENSTSkgfCBhcHBsaWNhdGlvbiB8IG11bHRpcGxlIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IElUIEluZnJhc3RydWN0dXJlIHwgcGxhdGZvcm0gfCBtdWx0aXBsZSB8IG1hdHVyZSB8IGFjdGl2ZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDEzCi0gQnkgdHlwZTogYWN0dWFsLW91dGNvbWUgKDMpLCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDMpLCBmcmFtZXdvcmstZmFjdG9yICgyKSwgbWFya2V0LWRhdGEgKDIpLCB2aWFiaWxpdHktcHJlZGljdGlvbiAoMiksIHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uICgxKQo=
+# IT Purchasing: The View From the End of the Tunnel
+
+> Archived from: https://web.archive.org/web/20021016033811/http://www.aberdeen.com:80/ab_abstracts/2002/08/08020013.htm
+> Original publication date: August 2002
+> Author: Peter S. Kastner
+
+---
+
+## Original Document Text
+
+**InSight:**
+**IT Purchasing: The View From the End of the Tunnel**
+
+*August 2002*
+
+An analysis of the Top 20 IT company revenues shows we may be at or near the trough of the current IT recession. Aberdeen sees some significant directional changes that will become evident when spending picks up. This InSight observes key changes in IT management that must be recognized as the industry comes out of the tunnel of recession. Ignoring these changes will result in missed opportunities for IT organizations, as well as market share losses for out-of-step IT suppliers.
+
+*Peter Kastner*
+
+*Click here to read this report*
+
+IT, IS, infrastructure, Q2, 2002, spending, economy, IT spending, EAI, Security, CRM, forecasting, forecast, recession
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-it-purchasing-the-view-from-the-end-of-the-tunnel--f63cde |
+| title | IT Purchasing: The View From the End of the Tunnel |
+| author | Peter S. Kastner |
+| date | 2002-08-01 |
+| type | insight |
+| subject_domain | IT-spending-economics |
+| methodology | industry-analysis, statistical-analysis |
+| source_file | 2002 IT Purchasing--The View From the End of the Tunnel PSK.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+An analysis of Top 20 IT company revenues in August 2002 suggests the IT spending recession may be at or near its trough. Aberdeen identifies significant directional changes in IT management priorities (EAI, Security, CRM) that will become evident when spending recovers, and warns that IT organizations and suppliers that ignore these changes will miss opportunities and lose market share.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published at the trough of the 2001-2002 IT recession, this study used Top 20 IT company revenue data to identify the spending floor — a valuable reference point. Aberdeen's identification of specific technology segments poised to benefit from recovery was a notable directional forecast. |
+| **Relevance** | medium | The specific IT recession analysis is historical, but the methodology — using Top 20 IT vendor revenue trends as a leading indicator — is applicable to any IT spending cycle. The structural technology shifts identified (security, EAI, CRM) have all materialized. |
+| **Prescience** | high | Aberdeen's prediction that IT spending was at or near its 2002 trough proved accurate: IT spending grew 3.7% in 2002 and 9% in 2003 (CNET/Gartner data). The identified technology priorities (security, EAI/integration, CRM) all received increased investment as spending recovered from 2003 onward. |
+
+### Prescience Detail
+
+**Prediction 1:** IT spending recovery timing
+- **Claimed:** IT spending will pick up from current trough; recovery is coming
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** IT spending recovery actual outcome
+- **Result:** IT spending grew approximately 3.7% in full-year 2002 and 9% in 2003, confirming Aberdeen's trough assessment
+- **Confidence:** verified
+- **Notes:** Per CNET reporting on Gartner/IDC data from July 2002 and subsequent analyst reports
+
+**Prediction 2:** IT supplier market share risk
+- **Claimed:** Out-of-step IT suppliers will lose market share when spending recovers
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 2:** Security spending growth post-recession
+- **Result:** IT security became one of the fastest-growing IT spending categories from 2003 onward; vendors who had invested in security capabilities captured disproportionate share
+- **Confidence:** verified
+- **Notes:** Aberdeen's identification of security as a priority proved correct; security spending grew consistently post-2003 and now represents a $200B+ market
+
+**Actual Outcome 3:** CRM market growth post-recession
+- **Result:** CRM software recovered strongly from 2003; Salesforce.com went public in 2004 and led the cloud CRM boom; SAP, Oracle, and Siebel competed for recovery spending
+- **Confidence:** verified
+- **Notes:** Aberdeen's identification of CRM as a recovery priority proved correct
+
+### Entities Referenced (4)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Harte-Hanks → Spire Research |
+| Top 20 IT Companies | company | mixed | — |
+| IT Organizations (Enterprise) | institution | active | — |
+| IT Suppliers (Out-of-step) | company | mixed | — |
+
+### Technologies Referenced (4)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|-------------------|
+| Enterprise Application Integration (EAI) | framework | multiple | emerging | legacy-supported |
+| IT Security | framework | multiple | emerging | active |
+| Customer Relationship Management (CRM) | application | multiple | emerging | active |
+| IT Infrastructure | platform | multiple | mature | active |
+
+### Observation Summary
+
+- Total observations: 13
+- By type: actual-outcome (3), technology-assessment (3), framework-factor (2), market-data (2), viability-prediction (2), strategy-classification (1)

@@ -1,1 +1,96 @@
-IyBBIEtpbmRlciwgR2VudGxlciBMYXJyeSBFbGxpc29uPyBPcmFjbGUgUHJlc2VudHMgTmV3IEZhY2UgdG8gSXRzIFVzZXIgQ29tbXVuaXR5Cgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAzMDIxMDA1MDM0MC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wNS8wNTAyMDAwOS5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAyMDAyLTA1LTAxCj4gQXV0aG9yOiBLYXRoZXJpbmUgSm9uZXMKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKVGhlIFdheWJhY2sgTWFjaGluZSAtIGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAzMDIxMDA1MDM0MC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wNS8wNTAyMDAwOS5odG0KCkluU2lnaHQ6Ck9yYWNsZSBDb3Jwb3JhdGlvbgpBIEtpbmRlciwgR2VudGxlciBMYXJyeSBFbGxpc29uPwpPcmFjbGUgUHJlc2VudHMgTmV3IEZhY2UgdG8gSXRzIFVzZXIgQ29tbXVuaXR5CgpNYXkgMjAwMgoKVGhpcyBJblNpZ2h0IG9mZmVycyBhbiBvdmVydmlldyBvZiB0aGUgT3JhY2xlIEFwcHMgV29ybGQgY29uZmVyZW5jZSBoZWxkIHJlY2VudGx5IGluIFNhbiBEaWVnbywgd2hpY2ggaGFkIGEgZGlmZmVyZW50IGZlZWwgdGhpcyB5ZWFyLiBOZXcgcHJvZHVjdCBhbm5vdW5jZW1lbnRzIHdlcmUgbGFyZ2VseSBhYnNlbnQsIGJ1dCBhbiBlbXBoYXNpcyBvbiBpbnN0YWxsZWQgYmFzZSBzYXRpc2ZhY3Rpb24gd2FzIG1vcmUgZXZpZGVudC4gVGhpcyB1c2VyIG1lZXRpbmcgZm9jdXNlZCBvbiB1cGdyYWRlIHBhdGh3YXlzIGZvciB0aGUgY3VzdG9tZXIgYmFzZSB0byB0aGUgV2ViLWJhc2VkIGUtQnVzaW5lc3MgU3VpdGUsIE9yYWNsZSAxMWkuIFRoaXMgY2hhbmdlIHJlZmxlY3RzIHRoZSBzdGFyayByZWFsaXRpZXMgb2YgdGhlIGN1cnJlbnQgZW50ZXJwcmlzZSBzb2Z0d2FyZSBtYXJrZXQgLSBhbmQgdGhlIGZhY3QgdGhhdCB1cGdyYWRpbmcgdGhlIGluc3RhbGxlZCBiYXNlIHJlbWFpbnMgdGhlIGNvcmUgb2YgdGhlIG5ldyBsaWNlbnNlIHJldmVudWUgb3Bwb3J0dW5pdHkgZm9yIHRoZSBtb21lbnQuCgpLYXRoZXJpbmUgSm9uZXMKCkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydAoKT3JhY2xlLCBlcnAsIGVudGVycHJpc2UgYnVzaW5lc3MgYXBwbGljYXRpb25zLCBPQVVHLCBPcmFjbGUgYXBwbGljYXRpb25zIHVzZXJzIGdyb3VwLCBlLUJ1c2luZXNzIFN1aXRlLCBPcmFjbGUgMTFpLgoKQWJlcmRlZW4gR3JvdXAsIDI2MCBGcmFua2xpbiBTdHJlZXQsIFN1aXRlIDE3MDAsIEJvc3RvbiwgTUEgMDIxMTAKQWxsIG1hdGVyaWFsIGNvcHlyaWdodCDCqSAxOTk2LTIwMDIgYnkgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KVW5hdXRob3JpemVkIHVzZSBvciByZXByb2R1Y3Rpb24gaXMgZm9yYmlkZGVuLgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAyMDAyLWEta2luZGVyLWdlbnRsZXItbGFycnktZWxsaXNvbi1vcmFjbGUtcHJlc2VudHMtbmV3LWNiNjlmYiB8CnwgdGl0bGUgfCBBIEtpbmRlciwgR2VudGxlciBMYXJyeSBFbGxpc29uPyBPcmFjbGUgUHJlc2VudHMgTmV3IEZhY2UgdG8gSXRzIFVzZXIgQ29tbXVuaXR5IHwKfCBhdXRob3IgfCBLYXRoZXJpbmUgSm9uZXMgfAp8IGRhdGUgfCAyMDAyLTA1LTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IGVudGVycHJpc2Utc29mdHdhcmUgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGV4cGVydC1vcGluaW9uLCBkb2N1bWVudC1yZXZpZXcgfAp8IHNvdXJjZV9maWxlIHwgMjAwMiBBIEtpbmRlciwgR2VudGxlciBMYXJyeSBFbGxpc29uXyBPcmFjbGUgUHJlc2VudHMgTmV3IEZhY2UgdG8gSXRzIFVzZXIgQ29tbXVuaXR5LnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKClRoaXMgQWJlcmRlZW4gSW5TaWdodCwgcHVibGlzaGVkIE1heSAyMDAyLCByZXZpZXdzIHRoZSBPcmFjbGUgQXBwcyBXb3JsZCBjb25mZXJlbmNlIGhlbGQgaW4gU2FuIERpZWdvLiBUaGUgc3R1ZHkgb2JzZXJ2ZXMgYSBub3RhYmxlIHNoaWZ0IGluIE9yYWNsZSdzIHBvc3R1cmUgdG93YXJkIGl0cyBpbnN0YWxsZWQgYmFzZTogZmV3ZXIgbmV3IHByb2R1Y3QgYW5ub3VuY2VtZW50cywgaGVpZ2h0ZW5lZCBlbXBoYXNpcyBvbiBjdXN0b21lciBzYXRpc2ZhY3Rpb24sIGFuZCBhIHN0cmF0ZWdpYyBmb2N1cyBvbiBtaWdyYXRpbmcgY3VzdG9tZXJzIHRvIHRoZSB3ZWItYmFzZWQgZS1CdXNpbmVzcyBTdWl0ZSAoT3JhY2xlIDExaSkuIFRoZSBwaWVjZSBjb250ZXh0dWFsaXplcyB0aGlzIHNoaWZ0IHdpdGhpbiB0aGUgc3RhcmsgcmVhbGl0aWVzIG9mIHRoZSBwb3N0LWRvdC1jb20gZW50ZXJwcmlzZSBzb2Z0d2FyZSBtYXJrZXQuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBEb2N1bWVudHMgT3JhY2xlJ3Mgc3RyYXRlZ2ljIHBpdm90IHRvIGluc3RhbGxlZC1iYXNlIHJldGVudGlvbiBhdCBhIGNyaXRpY2FsIHBvc3QtZG90LWNvbSBtb21lbnQ7IHJlZmxlY3RzIGJyb2FkZXIgRVJQIGluZHVzdHJ5IGR5bmFtaWNzIHRoYXQgc2hhcGVkIHZlbmRvciBzdHJhdGVnaWVzIGZvciBhIGRlY2FkZS4gfAp8ICoqUmVsZXZhbmNlKiogfCBtZWRpdW0gfCBPcmFjbGUncyByZWN1cnJpbmcgY2hhbGxlbmdlIG9mIG1pZ3JhdGluZyBjdXN0b21lcnMgZnJvbSBsZWdhY3kgdmVyc2lvbnMgdG8gbmV3ZXIgcGxhdGZvcm1zIGlzIHBlcmVubmlhbGx5IHJlbGV2YW50OyB0aGUgaW5zdGFsbGVkLWJhc2UgbW9uZXRpemF0aW9uIHN0cmF0ZWd5IGRlc2NyaWJlZCBoZXJlIHJlbWFpbnMgYSBjb3JlIFNhYVMvRVJQIGluZHVzdHJ5IGR5bmFtaWMuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBUaGUgcHJlZGljdGlvbiB0aGF0IE9yYWNsZSB3b3VsZCBmb2N1cyBvbiBpbnN0YWxsZWQtYmFzZSB1cGdyYWRlcyBhcyBpdHMgcHJpbWFyeSByZXZlbnVlIG9wcG9ydHVuaXR5IHByb3ZlZCBjb3JyZWN0OyBPcmFjbGUgMTFpIHN1cHBvcnQgZXh0ZW5kZWQgdGhyb3VnaCAyMDEzKyBhbmQgdGhlIGNvbXBhbnkgc3VjY2Vzc2Z1bGx5IHRyYW5zaXRpb25lZCB0byBjbG91ZCBFUlAgKE9yYWNsZSBGdXNpb24pIG92ZXIgdGhlIHN1YnNlcXVlbnQgZGVjYWRlLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCgoqKlByZWRpY3Rpb24gMToqKiBPcmFjbGUgMTFpIGFzIHN0cmF0ZWdpYyB1cGdyYWRlIHBhdGggZm9yIGluc3RhbGxlZCBiYXNlCi0gKipDbGFpbWVkOioqIFByZWRpY3RlZCB0byBiZSB0aGUgY2VudHJhbCB1cGdyYWRlIHZlaGljbGUgZm9yIGV4aXN0aW5nIE9yYWNsZSBjdXN0b21lcnMKLSAqKlllYXI6KiogMjAwMgotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgMToqKiBPcmFjbGUgMTFpIGxpZmVjeWNsZSBvdXRjb21lCi0gKipSZXN1bHQ6KiogUHJlbWllciBTdXBwb3J0IGVuZGVkIERlY2VtYmVyIDIwMTM7IHN1c3RhaW5pbmcgc3VwcG9ydCBleHRlbmRlZCB0aHJvdWdoIERlY2VtYmVyIDIwMTQKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIE9yYWNsZSBleHRlbmRlZCBzdXBwb3J0IHRpbWVsaW5lIGNvbmZpcm1pbmcgMTFpIHdhcyBpbmRlZWQgdGhlIGtleSB1cGdyYWRlIHBsYXRmb3JtIHRocm91Z2ggbWlkLWRlY2FkZQoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDQpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IE9yYWNsZSBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IExhcnJ5IEVsbGlzb24gfCBwZXJzb24gfCBhY3RpdmUgfCDigJQgfAp8IE9yYWNsZSBBcHBsaWNhdGlvbnMgVXNlcnMgR3JvdXAgKE9BVUcpIHwgaW5zdGl0dXRpb24gfCBhY3RpdmUgfCBRdWVzdCAobWVyZ2VkIHdpdGggSU9VRykgfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgQWJlcmRlZW4gKEhhcnRlLUhhbmtzIHNwaW5vZmYpIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoMikKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgT3JhY2xlIGUtQnVzaW5lc3MgU3VpdGUgMTFpIHwgYXBwbGljYXRpb24gfCBPcmFjbGUgQ29ycG9yYXRpb24gfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBPcmFjbGUgRS1CdXNpbmVzcyBTdWl0ZSB8IGFwcGxpY2F0aW9uIHwgT3JhY2xlIENvcnBvcmF0aW9uIHwgZW1lcmdpbmcgfCBsZWdhY3ktc3VwcG9ydGVkIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTEKLSBCeSB0eXBlOiBhY3R1YWwtb3V0Y29tZTogMjsgZXhwZXJ0LW9waW5pb246IDI7IGZyYW1ld29yay1mYWN0b3I6IDE7IG1hcmtldC1kYXRhOiAyOyBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbjogMjsgdGVjaG5vbG9neS1hc3Nlc3NtZW50OiAxOyB2aWFiaWxpdHktcHJlZGljdGlvbjogMQo=
+# A Kinder, Gentler Larry Ellison? Oracle Presents New Face to Its User Community
+
+> Archived from: https://web.archive.org/web/20030210050340/http://www.aberdeen.com:80/ab_abstracts/2002/05/05020009.htm
+> Original publication date: 2002-05-01
+> Author: Katherine Jones
+
+---
+
+## Original Document Text
+
+The Wayback Machine - https://web.archive.org/web/20030210050340/http://www.aberdeen.com:80/ab_abstracts/2002/05/05020009.htm
+
+InSight:
+Oracle Corporation
+A Kinder, Gentler Larry Ellison?
+Oracle Presents New Face to Its User Community
+
+May 2002
+
+This InSight offers an overview of the Oracle Apps World conference held recently in San Diego, which had a different feel this year. New product announcements were largely absent, but an emphasis on installed base satisfaction was more evident. This user meeting focused on upgrade pathways for the customer base to the Web-based e-Business Suite, Oracle 11i. This change reflects the stark realities of the current enterprise software market - and the fact that upgrading the installed base remains the core of the new license revenue opportunity for the moment.
+
+Katherine Jones
+
+Click here to read this report
+
+Oracle, erp, enterprise business applications, OAUG, Oracle applications users group, e-Business Suite, Oracle 11i.
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-a-kinder-gentler-larry-ellison-oracle-presents-new-cb69fb |
+| title | A Kinder, Gentler Larry Ellison? Oracle Presents New Face to Its User Community |
+| author | Katherine Jones |
+| date | 2002-05-01 |
+| type | market-study |
+| subject_domain | enterprise-software |
+| methodology | industry-analysis, expert-opinion, document-review |
+| source_file | 2002 A Kinder, Gentler Larry Ellison_ Oracle Presents New Face to Its User Community.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen InSight, published May 2002, reviews the Oracle Apps World conference held in San Diego. The study observes a notable shift in Oracle's posture toward its installed base: fewer new product announcements, heightened emphasis on customer satisfaction, and a strategic focus on migrating customers to the web-based e-Business Suite (Oracle 11i). The piece contextualizes this shift within the stark realities of the post-dot-com enterprise software market.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Documents Oracle's strategic pivot to installed-base retention at a critical post-dot-com moment; reflects broader ERP industry dynamics that shaped vendor strategies for a decade. |
+| **Relevance** | medium | Oracle's recurring challenge of migrating customers from legacy versions to newer platforms is perennially relevant; the installed-base monetization strategy described here remains a core SaaS/ERP industry dynamic. |
+| **Prescience** | high | The prediction that Oracle would focus on installed-base upgrades as its primary revenue opportunity proved correct; Oracle 11i support extended through 2013+ and the company successfully transitioned to cloud ERP (Oracle Fusion) over the subsequent decade. |
+
+### Prescience Detail
+
+
+**Prediction 1:** Oracle 11i as strategic upgrade path for installed base
+- **Claimed:** Predicted to be the central upgrade vehicle for existing Oracle customers
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Oracle 11i lifecycle outcome
+- **Result:** Premier Support ended December 2013; sustaining support extended through December 2014
+- **Confidence:** verified
+- **Notes:** Oracle extended support timeline confirming 11i was indeed the key upgrade platform through mid-decade
+
+### Entities Referenced (4)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Oracle Corporation | company | active | — |
+| Larry Ellison | person | active | — |
+| Oracle Applications Users Group (OAUG) | institution | active | Quest (merged with IOUG) |
+| Aberdeen Group | firm | acquired | Aberdeen (Harte-Hanks spinoff) |
+
+### Technologies Referenced (2)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Oracle e-Business Suite 11i | application | Oracle Corporation | emerging | obsolete |
+| Oracle E-Business Suite | application | Oracle Corporation | emerging | legacy-supported |
+
+### Observation Summary
+
+- Total observations: 11
+- By type: actual-outcome: 2; expert-opinion: 2; framework-factor: 1; market-data: 2; strategy-classification: 2; technology-assessment: 1; viability-prediction: 1

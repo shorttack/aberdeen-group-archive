@@ -1,1 +1,179 @@
-IyBFbnRlcnByaXNlIEFwcGxpY2F0aW9uIEludGVncmF0aW9uOiBBZHZhbmNlZCBUZWNobm9sb2dpZXMgYW5kIGEgU2Vuc2Ugb2YgUHJvY2VzcwoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5OTEwMTIxMDA1NTIvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9jb21wYW55L2hvdHRvcGljcy9lYWkvZWFpLmh0bSAob3ZlcnZpZXcpIGFuZCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5ODEyMDUyMDQyNTkvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvcmVzZWFyY2gvcmVwb3J0cy9lYWlycHQxLmh0bSAocmVwb3J0IHBhZ2UpCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMTk5OC0xMi0wMQo+IEF1dGhvcnM6IFBldGVyIFMuIEthc3RuZXIsIEVkIEJsYWNrLCBKZWFuaW5lIEZvdXJuaWVyCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqRW50ZXJwcmlzZSBBcHBsaWNhdGlvbiBJbnRlZ3JhdGlvbjoqKgoqKkFkdmFuY2VkIFRlY2hub2xvZ2llcyBhbmQgYSBTZW5zZSBvZiBQcm9jZXNzKioKClByaWNlOiAkODk1IChyZWR1Y2VkIHRvICQ0OTUgYXQgdGltZSBvZiBhcmNoaXZhbCkKUHVibGlzaGVkOiBEZWNlbWJlciAxOTk4ClBhZ2VzOiA5NQoKQWJlcmRlZW4gR3JvdXAgcHJlZGljdHMgdGhhdCB0aGUgZW1lcmdpbmcgRW50ZXJwcmlzZSBBcHBsaWNhdGlvbiBNYXJrZXQgKEVBSSkgd2lsbCByZWFjaCAkMSBiaWxsaW9uIGJ5IHRoZSB5ZWFyIDIwMDAgZHVlIHRvIGEgZ3Jvd2luZyBkZW1hbmQgZm9yIGZsZXhpYmxlLCBjb3N0LWVmZmVjdGl2ZSwgZW50ZXJwcmlzZS13aWRlIGFwcGxpY2F0aW9uIGludGVncmF0aW9uIHNvbHV0aW9ucy4gQnkgaW1wbGVtZW50aW5nIEVBSSBzb2x1dGlvbnMsIGVudGVycHJpc2VzIGFyZSBhYmxlIHRvIGlzb2xhdGUgdGhlaXIgYXBwbGljYXRpb25zIGZyb20gdGhlIGV4dGVuc2l2ZSBkaWZmZXJlbmNlcyBpbiAiYmFjayBlbmQiIHNvZnR3YXJlIHN1Y2ggYXMgbmV0d29yayBwcm90b2NvbHMsIGRhdGFiYXNlcywgYW5kIG9wZXJhdGluZyBzeXN0ZW1zLgoKRUFJIHNvbHV0aW9ucyBhcmUgcmV2b2x1dGlvbmFyeSBiZWNhdXNlIHRoZXkgZm9jdXMgb24gaW50ZWdyYXRpbmcgdG9kYXkncyBwb3B1bGFyIGVudGVycHJpc2UgYXBwbGljYXRpb25zLCBub3QgZGF0YSBvciBhbiBhc3NvcnRtZW50IG9mIGRpZmZlcmVudCBhcHBsaWNhdGlvbiB0eXBlcy4gRUFJIHNvbHV0aW9ucyBleHRlbmQgYmV5b25kIHRyYWRpdGlvbmFsIG1pZGRsZXdhcmUsIHByb3ZpZGluZyBmbGV4aWJsZSBzb2x1dGlvbnMgYmFzZWQgb24gYSByZXVzYWJsZSBhcmNoaXRlY3R1cmUgcmF0aGVyIHRoYW4gb2ZmZXJpbmcgYSBvbmUtdGltZSwgcGVyLWFwcGxpY2F0aW9uICJpbnRlZ3JhdGlvbiBmaXguIiBFQUkgZW5hYmxlcyBJVCB0byByZXVzZSB0aGUgc29sdXRpb24gYWNyb3NzIGhldGVyb2dlbmVvdXMgcGxhdGZvcm1zIGFuZCBuZXR3b3JrcyBhbmQgYmV0d2VlbiBtdWx0aXBsZSBzdXBwbGllcnMgcGFja2FnZWQgYXBwbGljYXRpb25zLgoKKipFQUkgVmVyc3VzIE1pZGRsZXdhcmUqKgoKKlNvdXJjZTogQWJlcmRlZW4gR3JvdXAsIERlY2VtYmVyIDE5OTgqCgoqRW50ZXJwcmlzZSBBcHBsaWNhdGlvbiBJbnRlZ3JhdGlvbjogQWR2YW5jZWQgVGVjaG5vbG9naWVzIGFuZCBhIFNlbnNlIG9mIFByb2Nlc3MqIGV4cGxvcmVzIHRoZSBlbWVyZ2luZyBFQUkgbWFya2V0LiBJdCByZXZpZXdzIHRoZSBsYW5kc2NhcGUgb2YgRUFJIHVzZXJzIGFuZCBzdXBwbGllcnMgYW5kIGRlZmluZXMgdGhlIGVudGVycHJpc2UgdmFsdWUgb2YgdGhpcyBtYXJrZXQuIFRoZSByZXBvcnQgZXhhbWluZXMgdGVjaG5vbG9neSBzZWdtZW50YXRpb24sIG1hcmtldCBzaXplLCBncm93dGggcHJvamVjdGlvbnMsIGFuZCBmYWN0b3JzIGZvciB1c2VyIGFuZCBzdXBwbGllciBzdWNjZXNzLiBJdCBhbHNvIHByb2ZpbGVzIDIwIEVBSSBzdXBwbGllcnMgYW5kIGV4cGxvcmVzIGhvdyB0aGVpciBwcm9kdWN0cyBzdGFjayB1cCBhZ2FpbnN0IHZhcmlvdXMgYnVzaW5lc3MgcmVxdWlyZW1lbnRzLiBUaGUgcmVwb3J0IGFkZHJlc3NlcyBob3cgdG8gcGxhbiBhbiBlZmZlY3RpdmUgRUFJIGltcGxlbWVudGF0aW9uIHN0cmF0ZWd5IGFuZCBob3cgZGVwbG95aW5nIGFuIEVBSSBzb2x1dGlvbiB3aWxsIGltcGFjdCBhbiBlbnRlcnByaXNlJ3MgdG90YWwgYXBwbGljYXRpb24gcG9ydGZvbGlvIGFuZCBzdXBwbHkgY2hhaW4gcGxhbm5pbmcuCgpFbnRlcnByaXNlIEFwcGxpY2F0aW9uIEludGVncmF0aW9uIGlzIEFiZXJkZWVuJ3Mgc2Vjb25kIHJlcG9ydCBvbiB0aGUgZW1lcmdpbmcgRUFJIG1hcmtldCB0aGlzIHllYXIuIFRoZSBuZXcgcmVwb3J0IGluY2x1ZGVzIHNldmVyYWwgaW1wb3J0YW50IGFkZGl0aW9ucyB0byBpdHMgcHJlZGVjZXNzb3Igd2hpY2ggd2FzIHB1Ymxpc2hlZCBpbiBGZWJydWFyeSwgaW5jbHVkaW5nOgoKLSAqKlRlY2hub2xvZ3kgU2VnbWVudGF0aW9uKiog4oCUIGluZGljYXRlcyB2YXJpb3VzIHRlY2hub2xvZ3kgYXBwcm9hY2hlcyB0byBpbnRlZ3JhdGlvbiBhbmQgdGhlIHN1cHBsaWVycyBzdXBwb3J0aW5nIHRob3NlIHRlY2hub2xvZ2llczsKLSAqKk1hcmtldCBTaXplIGFuZCBHcm93dGggUHJvamVjdGlvbnMqKiDigJQgQWJlcmRlZW4ncyBtb3N0IHJlY2VudCBkYXRhIG9uIEVBSSBtYXJrZXQgc2l6ZSBhbmQgZ3Jvd3RoOwotICoqSXNzdWVzIGFuZCBDaGFsbGVuZ2VzIHNlY3Rpb24qKiDigJQgb3V0bGluZXMgYWRkaXRpb25hbCBpbmR1c3RyeSB0cmVuZHMgdGhhdCBhcmUgYWZmZWN0aW5nIEVBSSBpbml0aWF0aXZlczsKLSAqKlVzZXIgU3VjY2VzcyBGYWN0b3JzKiog4oCUIGhpZ2hsaWdodHMgbWFqb3IgZmFjdG9ycyB0aGF0IHdpbGwgYWZmZWN0IHN1cHBsaWVyJ3MgcG9zaXRpb24gYW5kIGV4aXN0ZW5jZSBpbiB0aGUgRUFJIG1hcmtldDsKLSAqKlN1cHBsaWVyIFN1Y2Nlc3MgRmFjdG9ycyoqIOKAlCBoaWdobGlnaHRzIGluaXRpYWwgZmFjdG9ycyB1c2VycyBuZWVkIHRvIGJlIGF3YXJlIG9mIHdoZW4gYWRvcHRpbmcgRUFJIHNvbHV0aW9uczsgYW5kLAotICoqQWRkaXRpb25hbCBTdXBwbGllciBQcm9maWxlcyoqIOKAlCBBYmVyZGVlbiBoYXMgYWRkZWQgbW9yZSB0aGFuIGEgZG96ZW4gc3VwcGxpZXJzIHRvIHRoaXMgcmVwb3J0LgoKVGhlIHJlcG9ydCBpcyB3cml0dGVuIGZvciBpbmZvcm1hdGlvbiB0ZWNobm9sb2d5IChJVCkgYW5kIGxpbmUtb2YtYnVzaW5lc3MgY29ycG9yYXRlIG1hbmFnZW1lbnQgcHJvZmVzc2lvbmFscyB3aG8gYXJlIHJlc3BvbnNpYmxlIGZvciBwbGFubmluZyBhbmQgbWFuYWdpbmcgaW5pdGlhdGl2ZXMgZm9yIGFwcGxpY2F0aW9uIGludGVncmF0aW9uIGFzIHdlbGwgYXMgdGhvc2UgY2hhcmdlZCB3aXRoIGNvbW11bmljYXRpbmcgZWZmZWN0aXZlbHkgd2l0aCBwb3RlbnRpYWwgZGlzdHJpYnV0b3JzIGFuZCBzdXBwbGllcnMuCgotLS0KCiMjIyBBZGRpdGlvbmFsIFNvdXJjZSBUZXh0IChFYXJsaWVyIEVkaXRpb24g4oCUIEZpcnN0IEVBSSBSZXBvcnQsIEZlYnJ1YXJ5IDE5OTgpCgoqKkVudGVycHJpc2UgQXBwbGljYXRpb24gSW50ZWdyYXRpb246IEFkdmFuY2VkIFRlY2hub2xvZ2llcyBhbmQgQSBTZW5zZSBvZiBQcm9jZXNzKioKCmJ5IEVkIEJsYWNrLCBKZWFuaW5lIEZvdXJuaWVyICYgUGV0ZXIgS2FzdG5lcgoKT3JkZXIgdGhpcyAzNSBwYWdlIHJlcG9ydCBub3cgZm9yICQ0OTUuCgojIyMjIEV4ZWN1dGl2ZSBTdW1tYXJ5CgpBYmVyZGVlbiBoYXMgaWRlbnRpZmllZCBFbnRlcnByaXNlIEFwcGxpY2F0aW9uIEludGVncmF0aW9uIChFQUkpIGFzIGEgbmV3IGFuZCBkaXN0aW5jdCBtYXJrZXQgaW4gdGhlIGVhcmx5IHN0YWdlcyBvZiBmb3JtYXRpb24uIFVuc3VycHJpc2luZ2x5LCBtYW55IG9mIHRoZSBzdXBwbGllcnMgcHJvZmlsZWQgaW4gdGhpcyByZXNlYXJjaCBhcmUgc3RhcnQtdXAgdmVudHVyZXMgc2Vla2luZyB0byBwYXJsYXkgYWR2YW5jZWQgdGVjaG5vbG9neS1iYXNlZCBzb2x1dGlvbnMgaW50byBsYXJnZSBzY2FsZSBlbnRlcnByaXNlIG9wcG9ydHVuaXRpZXMuIE92ZXIgdGhlIHBhc3QgbW9udGhzLCBuZXcgc3VwcGxpZXIgY29tcGFuaWVzLCBpbml0aWF0aXZlcyBhbmQgcHJvZHVjdHMgaGF2ZSBiZWVuIGFubm91bmNlZCBmcmVxdWVudGx5LiBXaGlsZSB0aGUgZW1lcmdlbmNlIG9mIHRoZSBFQUkgbWFya2V0IGhhcyByZWNlaXZlZCBtZWRpYSBhdHRlbnRpb24sIGl0cyBwb3B1bGFybHkgdW5kZXJzdG9vZCBjb25zdGl0dWVuY3kgYW5kIGVudGVycHJpc2UgdmFsdWUgcmVtYWlucywgYXQgYmVzdCwgbWlzdW5kZXJzdG9vZC4KClRoZSBpbnRlbmRlZCBhdWRpZW5jZSBmb3IgdGhpcyByZXBvcnQgaXMgaW5mb3JtYXRpb24gdGVjaG5vbG9neSAoSVQpIGFuZCBsaW5lLW9mLWJ1c2luZXNzIGNvcnBvcmF0ZSBtYW5hZ2VtZW50IHJlc3BvbnNpYmxlIGZvciBwbGFubmluZyBhbmQgbWFuYWdpbmcgaW5pdGlhdGl2ZXMgZm9yIGFwcGxpY2F0aW9uIGludGVncmF0aW9uIGFzIHdlbGwgYXMgY29tbXVuaWNhdGluZyBhbmQgaW50ZXJhY3RpbmcgZWZmZWN0aXZlbHkgd2l0aCBwb3RlbnRpYWwgZGlzdHJpYnV0b3JzIGFuZCBzdXBwbGllcnMuIEl0IGlzIGRlc2lnbmVkIHRvIGFpZCBpbiB0aGUgdW5kZXJzdGFuZGluZyBvZiB0aGUgcG90ZW50aWFsIGltcGFjdCBvZiBhcHBsaWNhdGlvbiBpbnRlZ3JhdGlvbiBvbjogYW4gRW50ZXJwcmlzZSdzIHRvdGFsIGFwcGxpY2F0aW9uIHBvcnRmb2xpbzsgc3VwcGx5IGNoYWluIHBsYW5uaW5nIGFuZCBleGVjdXRpb247IGFuZCB0aGUgdGVjaG5vbG9naWVzIGNhcGFibGUgb2YgZGVsaXZlcmluZyBlZmZlY3RpdmUgRUFJLiBNb3Jlb3ZlciwgdGhlIGtleSBzdXBwbGllcnMgYW5kIHByb2R1Y3RzIGluIHRoaXMgbWFya2V0IGFyZSBwcm9maWxlZC4gQWJlcmRlZW4gYmVsaWV2ZXMgdGhpcyByZXBvcnQgd2lsbCBhaWQgb3JnYW5pemF0aW9ucyBpbiBpZGVudGlmeWluZyB0aGUgdGVjaG5vbG9naWVzIGFuZCBhdHRyaWJ1dGVzIG9mIEVBSSBwcm9kdWN0cyB3aGljaCBjYW4gYmVzdCBmaXQgdGhlaXIgb3duIGJ1c2luZXNzIHJlcXVpcmVtZW50cywgYW5kIGluIGVmZmVjdGl2ZWx5IHBsYW5uaW5nIHRoZWlyIG93biBFQUkgYWNxdWlzaXRpb24gc3RyYXRlZ3kuCgpUaGlzIHJlcG9ydCByZWZsZWN0cyB0aGUgaW5pdGlhbCBmaW5kaW5ncyBvZiBhIGNvbnRpbnVpbmcgcmVzZWFyY2ggcHJvZ3JhbSwgY29uZHVjdGVkIGJ5IEFiZXJkZWVuIEdyb3VwLCBmb2N1c2VkIG9uIHRoZSBuYXNjZW50IEVudGVycHJpc2UgQXBwbGljYXRpb24gSW50ZWdyYXRpb24gbWFya2V0LiBUaGUgcmVzZWFyY2gsIGNvbmR1Y3RlZCBvdmVyIGEgZm91ciBtb250aCBwZXJpb2QsIHJlZmxlY3RzIGluZm9ybWF0aW9uIGdhdGhlcmVkIHRocm91Z2ggaW50ZXJ2aWV3cyB3aXRoIHRoZSBzdWJqZWN0IHN1cHBsaWVycywgc3VwcGxpZXJzIG9mIEVudGVycHJpc2UgQnVzaW5lc3MgQXBwbGljYXRpb25zIChFQkEpLCBwcm92aWRlcnMgb2YgY29uc3VsdGluZyBhbmQgaW50ZWdyYXRpb24gc2VydmljZXMgYW5kIHNvbWUgZWFybHktYWRvcHRlciB1c2VycyBvZiB0aGUgc29sdXRpb25zLgoKIyMjIyBUYWJsZSBvZiBDb250ZW50cyAoRmlyc3QgRWRpdGlvbikKCioqUGFydCBJOiBBbiBPdmVydmlldyBvZiB0aGUgRW50ZXJwcmlzZSBBcHBsaWNhdGlvbiBJbnRlZ3JhdGlvbiBNYXJrZXQqKgotIENoYXB0ZXIgMTogRXhlY3V0aXZlIFN1bW1hcnkKLSBDaGFwdGVyIDI6IFN1bW1hcnkgb2YgRmluZGluZ3MKLSBDaGFwdGVyIDM6IEVudGVycHJpc2UgQXBwbGljYXRpb24gSW50ZWdyYXRpb24gRGVmaW5lZAotIENoYXB0ZXIgNDogQWJlcmRlZW4gT2JzZXJ2YXRpb25zIGFuZCBDb25jbHVzaW9ucwoKKipQYXJ0IElJOiBPdmVydmlldyBvZiBTdXBwbGllcnMgb2YgRW50ZXJwcmlzZSBBcHBsaWNhdGlvbiBJbnRlZ3JhdGlvbioqCgpQcm9maWxlZCB2ZW5kb3JzIChmaXJzdCBlZGl0aW9uKToKLSBBY3RpdmUgU29mdHdhcmUKLSBDcm9zc1dvcmxkIFNvZnR3YXJlCi0gQ3Jvc3NSb3V0ZSBTb2Z0d2FyZQotIE5ldyBFcmEgb2YgTmV0d29ya3MgKE5FT04pCi0gT2Jlcm9uIFNvZnR3YXJlIEluYy4KLSBUSUJDTyBTb2Z0d2FyZSBJbmMuCi0gVFNJIFNvZnR3YXJlCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDE5OTgtZW50ZXJwcmlzZS1hcHBsaWNhdGlvbi1pbnRlZ3JhdGlvbi1hZHZhbmNlZC10ZWNobm8tNzE0OTZjIHwKfCB0aXRsZSB8IEVudGVycHJpc2UgQXBwbGljYXRpb24gSW50ZWdyYXRpb246IEFkdmFuY2VkIFRlY2hub2xvZ2llcyBhbmQgYSBTZW5zZSBvZiBQcm9jZXNzIHwKfCBhdXRob3IgfCBQZXRlciBTLiBLYXN0bmVyLCBFZCBCbGFjaywgSmVhbmluZSBGb3VybmllciB8CnwgZGF0ZSB8IDE5OTgtMTItMDEgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgZW50ZXJwcmlzZS1hcHBsaWNhdGlvbi1pbnRlZ3JhdGlvbiB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBmaWVsZC1yZXNlYXJjaCB8Cnwgc291cmNlX2ZpbGUgfCAxOTk4IEVudGVycHJpc2UgQXBwbGljYXRpb24gSW50ZWdyYXRpb24tIEFkdmFuY2VkIFRlY2hub2xvZ2llcyBhbmQgYSBTZW5zZSBvZiBQcm9jZXNzLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwJ3MgRGVjZW1iZXIgMTk5OCBzdHVkeSBkZWZpbmVkIEVudGVycHJpc2UgQXBwbGljYXRpb24gSW50ZWdyYXRpb24gKEVBSSkgYXMgYSBuZXcgYW5kIGRpc3RpbmN0IG1hcmtldCBpbiBpdHMgZWFybHkgZm9ybWF0aW9uIHN0YWdlLCBwcmVkaWN0aW5nIHRoZSBFQUkgbWFya2V0IHdvdWxkIHJlYWNoICQxIGJpbGxpb24gYnkgdGhlIHllYXIgMjAwMC4gQXV0aG9yZWQgYnkgRWQgQmxhY2ssIEplYW5pbmUgRm91cm5pZXIsIGFuZCBQZXRlciBLYXN0bmVyLCB0aGUgcmVwb3J0IHByb2ZpbGVkIDIwIEVBSSBzdXBwbGllcnMsIHNlZ21lbnRlZCB0aGUgdGVjaG5vbG9neSBsYW5kc2NhcGUsIGFzc2Vzc2VkIG1hcmtldCBzaXplIGFuZCBncm93dGggcHJvamVjdGlvbnMsIGFuZCBpZGVudGlmaWVkIGtleSB1c2VyIGFuZCBzdXBwbGllciBzdWNjZXNzIGZhY3RvcnMuIEl0IGFyZ3VlZCB0aGF0IEVBSSBzb2x1dGlvbnMgd2VudCBiZXlvbmQgdHJhZGl0aW9uYWwgbWlkZGxld2FyZSB0byBwcm92aWRlIHJldXNhYmxlIGFyY2hpdGVjdHVyZS1iYXNlZCBpbnRlZ3JhdGlvbiwgYW5kIGRvY3VtZW50ZWQgdGhlIGNvbnZlcmdlbmNlIHByZXNzdXJlcyBvbiBlbnRlcnByaXNlIGFwcGxpY2F0aW9uIHBvcnRmb2xpb3MgZnJvbSBoZXRlcm9nZW5lb3VzIHBsYXRmb3JtcyBhbmQgc3VwcGx5IGNoYWluIGludGVncmF0aW9uIHJlcXVpcmVtZW50cy4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBPbmUgb2YgdGhlIGZpcnN0IHN5c3RlbWF0aWMgYW5hbHlzdCByZXBvcnRzIHRvIGRlZmluZSBhbmQgbGVnaXRpbWl6ZSBFQUkgYXMgYSBkaXN0aW5jdCBtYXJrZXQgY2F0ZWdvcnksIHB1Ymxpc2hlZCBhdCB0aGUgbW9tZW50IHdoZW4gdGhlIGNhdGVnb3J5IHdhcyBlbWVyZ2luZyBmcm9tIG1pZGRsZXdhcmUuIEFiZXJkZWVuJ3MgcHJlZGljdGlvbiBvZiBhICQxQiBFQUkgbWFya2V0IGJ5IDIwMDAgYW5kIGlkZW50aWZpY2F0aW9uIG9mIFRJQkNPIGFuZCBBY3RpdmUgU29mdHdhcmUgYXMga2V5IHBsYXllcnMgcHJvdmVkIHByZXNjaWVudCDigJQgYm90aCBiZWNhbWUgbWFqb3IgYWNxdWlzaXRpb24gdGFyZ2V0cyB3b3J0aCBiaWxsaW9ucyB3aXRoaW4gMiB5ZWFycy4gfAp8ICoqUmVsZXZhbmNlKiogfCBoaWdoIHwgRUFJIGlzIGZvdW5kYXRpb25hbCB0byBtb2Rlcm4gaW50ZWdyYXRpb24gcGxhdGZvcm1zIChpUGFhUywgQVBJIG1hbmFnZW1lbnQsIG1pY3Jvc2VydmljZXMpLiBUaGUgdGVjaG5vbG9neSBzZWdtZW50YXRpb24gZnJhbWV3b3JrLCB1c2VyL3N1cHBsaWVyIHN1Y2Nlc3MgZmFjdG9ycywgYW5kIHN1cHBseSBjaGFpbiBpbnRlZ3JhdGlvbiBhbmFseXNpcyBkaXJlY3RseSBpbmZvcm0gY3VycmVudCBpbnRlZ3JhdGlvbiBhcmNoaXRlY3R1cmUgZGVjaXNpb25zLiBNYW55IEVBSSB2ZW5kb3JzIHByb2ZpbGVkIGV2b2x2ZWQgaW50byB0aGUgbW9kZXJuIGludGVncmF0aW9uIHN0YWNrIChUSUJDTyAtPiBDbG91ZCBTb2Z0d2FyZSBHcm91cDsgd2ViTWV0aG9kcyAtPiBJQk0pLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgQWJlcmRlZW4gcHJlZGljdGVkIHRoZSBFQUkgbWFya2V0IHdvdWxkIHJlYWNoICQxIGJpbGxpb24gYnkgMjAwMC4gQWN0aXZlIFNvZnR3YXJlIChwcm9maWxlZCkgd2FzIGFjcXVpcmVkIGJ5IHdlYk1ldGhvZHMgZm9yICQxLjNCIGluIDIwMDAuIFRJQkNPIChwcm9maWxlZCkgSVBPJ2QgaW4gMTk5OSBhbmQgd2FzIHVsdGltYXRlbHkgYWNxdWlyZWQgZm9yICQ0LjNCIGluIDIwMTQuIFRoZSBFQUkgbWFya2V0IHdhcyBlY2xpcHNlZCBieSB0aGUgYnJvYWRlciBpbnRlZ3JhdGlvbiBtYXJrZXQgZXhjZWVkaW5nICQ3Ljg1QiBieSAyMDE0LiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIEVBSSBtYXJrZXQgc2l6ZSBmb3JlY2FzdCB5ZWFyIDIwMDAKLSAqKkNsYWltZWQ6KiogRUFJIG1hcmtldCB3aWxsIHJlYWNoICQxIGJpbGxpb24gYnkgeWVhciAyMDAwCi0gKipZZWFyOioqIDE5OTgKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogRUFJL2ludGVncmF0aW9uIG1hcmtldCBzaXplIGFjdHVhbAotICoqUmVzdWx0OioqIEVBSS9pbnRlZ3JhdGlvbiBtYXJrZXQgZXhjZWVkZWQgJDcuODUgYmlsbGlvbiBieSAyMDE0IChtdWNoIGxhcmdlciB0aGFuIHByZWRpY3RlZCkKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIEFiZXJkZWVuJ3MgJDFCIGZvcmVjYXN0IHVuZGVyZXN0aW1hdGVkIGdyb3d0aDsgdGhlIEVBSSBjYXRlZ29yeSBleHBhbmRlZCBzaWduaWZpY2FudGx5LiBTb3VyY2U6IGh0dHBzOi8vd3d3Lm1hcmtldHNhbmRtYXJrZXRzLmNvbS9NYXJrZXQtUmVwb3J0cy9lbnRlcnByaXNlLWFwcGxpY2F0aW9uLWludGVncmF0aW9uLW1hcmtldC0yMDQ1NzYxOTkuaHRtbAoKKipQcmVkaWN0aW9uIDIgKGltcGxpY2l0KToqKiBBY3RpdmUgU29mdHdhcmUgYXMgbGVhZGluZyBFQUkgaW5mcmFzdHJ1Y3R1cmUgcHJvdmlkZXIKLSAqKkNsYWltZWQ6KiogQWN0aXZlIFNvZnR3YXJlIHByb2ZpbGVkIGFzIGtleSBFQUkgc3VwcGxpZXI7IHByb3ZpZGVyIG9mIGVudGVycHJpc2UgaW5mcmFzdHJ1Y3R1cmUgc29mdHdhcmUKLSAqKlllYXI6KiogMTk5OAotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgMjoqKiBBY3RpdmUgU29mdHdhcmUgYWNxdWlzaXRpb24gb3V0Y29tZQotICoqUmVzdWx0OioqIEFjcXVpcmVkIGJ5IHdlYk1ldGhvZHMgZm9yICQxLjMgYmlsbGlvbiBpbiBzdG9jayBpbiBBdWd1c3QgMjAwMAotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogU291cmNlOiBodHRwczovL3d3dy5jbmV0LmNvbS90ZWNoL3RlY2gtaW5kdXN0cnkvd2VibWV0aG9kcy10by1idXktYWN0aXZlLXNvZnR3YXJlLwoKKipQcmVkaWN0aW9uIDMgKGltcGxpY2l0KToqKiBUSUJDTyBhcyBsZWFkaW5nIEVBSS9taWRkbGV3YXJlIHZlbmRvcgotICoqQ2xhaW1lZDoqKiBUSUJDTyBwcm9maWxlZCBhcyBFQUkgc3VwcGxpZXI7IGluZm9ybWF0aW9uIGJ1cyBhcmNoaXRlY3R1cmUKLSAqKlllYXI6KiogMTk5OAotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgM2E6KiogVElCQ08gSVBPIG91dGNvbWUKLSAqKlJlc3VsdDoqKiBUSUJDTyBJUE8gb24gSnVseSAxNCwgMTk5OSwgcmFpc2luZyAkMTA5LjUgbWlsbGlvbgotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogU291cmNlOiBodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9USUJDT19Tb2Z0d2FyZQoKKipBY3R1YWwgT3V0Y29tZSAzYjoqKiBUSUJDTyBsb25nLXRlcm0gb3V0Y29tZQotICoqUmVzdWx0OioqIEFjcXVpcmVkIGJ5IFZpc3RhIEVxdWl0eSBQYXJ0bmVycyBmb3IgJDQuMyBiaWxsaW9uIGluIERlY2VtYmVyIDIwMTQKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFNvdXJjZTogaHR0cHM6Ly9maW5hbmNlLnlhaG9vLmNvbS9uZXdzL3RpYmNvLWFjcXVpcmVkLXZpc3RhLWVxdWl0eS1wYXJ0bmVycy0xMTMwMDAzMjIuaHRtbAoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDE0KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhhcnRlLUhhbmtzIC0+IEFiZXJkZWVuIHN0YW5kYWxvbmUgYnJhbmQgfAp8IFBldGVyIFMuIEthc3RuZXIgfCBwZXJzb24gfCBhY3RpdmUgfCBBYmVyZGVlbiBHcm91cCBzZW5pb3IgYW5hbHlzdCB8CnwgRWQgQmxhY2sgfCBwZXJzb24gfCB1bmtub3duIHwgQWJlcmRlZW4gR3JvdXAgYW5hbHlzdCB8CnwgSmVhbmluZSBGb3VybmllciB8IHBlcnNvbiB8IHVua25vd24gfCBBYmVyZGVlbiBHcm91cCBhbmFseXN0IHwKfCBBY3RpdmUgU29mdHdhcmUgSW5jLiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IHdlYk1ldGhvZHMgKCQxLjNCLCAyMDAwKSAtPiBTb2Z0d2FyZSBBRyAtPiBJQk0gKDIwMjQpIHwKfCBUSUJDTyBTb2Z0d2FyZSBJbmMuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgVmlzdGEgRXF1aXR5IFBhcnRuZXJzICgkNC4zQiwgMjAxNCkgLT4gQ2xvdWQgU29mdHdhcmUgR3JvdXAgfAp8IENyb3NzV29ybGQgU29mdHdhcmUgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBJQk0gKDIwMDEpIHwKfCBOZXcgRXJhIG9mIE5ldHdvcmtzIChORU9OKSB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFN5YmFzZSAtPiBTQVAgfAp8IFRTSSBTb2Z0d2FyZSB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IE1lcmNhdG9yIFNvZnR3YXJlIC0+IFN0ZXJsaW5nIENvbW1lcmNlIC0+IElCTSB8CnwgQ3Jvc3NSb3V0ZSBTb2Z0d2FyZSB8IGNvbXBhbnkgfCBkaXNzb2x2ZWQgfCBTdGF0dXMgdW5jZXJ0YWluOyBsaWtlbHkgZGlzc29sdmVkIDIwMDEtMjAwMiB8CnwgT2Jlcm9uIFNvZnR3YXJlIEluYy4gfCBjb21wYW55IHwgZGlzc29sdmVkIHwgTGlrZWx5IGRpc3NvbHZlZCBwb3N0LWRvdC1jb20gYnVzdCB8Cnwgd2ViTWV0aG9kcyBJbmMuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgU29mdHdhcmUgQUcgKCQ1NDZNLCAyMDA3KSAtPiBJQk0gKDIwMjQpIHwKfCBTQVAgU0UgfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBPcmFjbGUgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNykKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgRW50ZXJwcmlzZSBBcHBsaWNhdGlvbiBJbnRlZ3JhdGlvbiAoRUFJKSB8IGZyYW1ld29yayB8IG11bHRpcGxlIHwgZW1lcmdpbmcgfCBsZWdhY3ktc3VwcG9ydGVkIHwKfCBUcmFkaXRpb25hbCBNaWRkbGV3YXJlIHwgcGxhdGZvcm0gfCBtdWx0aXBsZSB8IG1hdHVyZSB8IGxlZ2FjeS1zdXBwb3J0ZWQgfAp8IE1lc3NhZ2UgQnJva2VyIChFQUkgTWVzc2FnZSBCdXMpIHwgcGxhdGZvcm0gfCBJQk0vVElCQ08vbXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgV29ya2Zsb3cgRW5naW5lIC8gUHJvY2VzcyBBdXRvbWF0aW9uIHwgYXBwbGljYXRpb24gfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBFUlAgQXBwbGljYXRpb24gSW50ZWdyYXRpb24gfCBmcmFtZXdvcmsgfCBTQVAvT3JhY2xlL211bHRpcGxlIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IFN1cHBseSBDaGFpbiBJbnRlZ3JhdGlvbiB8IGZyYW1ld29yayB8IG11bHRpcGxlIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IEhldGVyb2dlbmVvdXMgUGxhdGZvcm0gSW50ZWdyYXRpb24gfCBmcmFtZXdvcmsgfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTgKLSBCeSB0eXBlOiBtYXJrZXQtZGF0YSAoNSksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgxKSwgYWN0dWFsLW91dGNvbWUgKDQpLCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDQpLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMiksIGV4cGVydC1vcGluaW9uICgxKSwgZnJhbWV3b3JrLWZhY3RvciAoMCksIGJlbmNobWFyay1yZXN1bHQgKDApCg==
+# Enterprise Application Integration: Advanced Technologies and a Sense of Process
+
+> Archived from: https://web.archive.org/web/19991012100552/http://aberdeen.com:80/ab_company/hottopics/eai/eai.htm (overview) and https://web.archive.org/web/19981205204259/http://www.aberdeen.com:80/research/reports/eairpt1.htm (report page)
+> Original publication date: 1998-12-01
+> Authors: Peter S. Kastner, Ed Black, Jeanine Fournier
+
+---
+
+## Original Document Text
+
+**Enterprise Application Integration:**
+**Advanced Technologies and a Sense of Process**
+
+Price: $895 (reduced to $495 at time of archival)
+Published: December 1998
+Pages: 95
+
+Aberdeen Group predicts that the emerging Enterprise Application Market (EAI) will reach $1 billion by the year 2000 due to a growing demand for flexible, cost-effective, enterprise-wide application integration solutions. By implementing EAI solutions, enterprises are able to isolate their applications from the extensive differences in "back end" software such as network protocols, databases, and operating systems.
+
+EAI solutions are revolutionary because they focus on integrating today's popular enterprise applications, not data or an assortment of different application types. EAI solutions extend beyond traditional middleware, providing flexible solutions based on a reusable architecture rather than offering a one-time, per-application "integration fix." EAI enables IT to reuse the solution across heterogeneous platforms and networks and between multiple suppliers packaged applications.
+
+**EAI Versus Middleware**
+
+*Source: Aberdeen Group, December 1998*
+
+*Enterprise Application Integration: Advanced Technologies and a Sense of Process* explores the emerging EAI market. It reviews the landscape of EAI users and suppliers and defines the enterprise value of this market. The report examines technology segmentation, market size, growth projections, and factors for user and supplier success. It also profiles 20 EAI suppliers and explores how their products stack up against various business requirements. The report addresses how to plan an effective EAI implementation strategy and how deploying an EAI solution will impact an enterprise's total application portfolio and supply chain planning.
+
+Enterprise Application Integration is Aberdeen's second report on the emerging EAI market this year. The new report includes several important additions to its predecessor which was published in February, including:
+
+- **Technology Segmentation** — indicates various technology approaches to integration and the suppliers supporting those technologies;
+- **Market Size and Growth Projections** — Aberdeen's most recent data on EAI market size and growth;
+- **Issues and Challenges section** — outlines additional industry trends that are affecting EAI initiatives;
+- **User Success Factors** — highlights major factors that will affect supplier's position and existence in the EAI market;
+- **Supplier Success Factors** — highlights initial factors users need to be aware of when adopting EAI solutions; and,
+- **Additional Supplier Profiles** — Aberdeen has added more than a dozen suppliers to this report.
+
+The report is written for information technology (IT) and line-of-business corporate management professionals who are responsible for planning and managing initiatives for application integration as well as those charged with communicating effectively with potential distributors and suppliers.
+
+---
+
+### Additional Source Text (Earlier Edition — First EAI Report, February 1998)
+
+**Enterprise Application Integration: Advanced Technologies and A Sense of Process**
+
+by Ed Black, Jeanine Fournier & Peter Kastner
+
+Order this 35 page report now for $495.
+
+#### Executive Summary
+
+Aberdeen has identified Enterprise Application Integration (EAI) as a new and distinct market in the early stages of formation. Unsurprisingly, many of the suppliers profiled in this research are start-up ventures seeking to parlay advanced technology-based solutions into large scale enterprise opportunities. Over the past months, new supplier companies, initiatives and products have been announced frequently. While the emergence of the EAI market has received media attention, its popularly understood constituency and enterprise value remains, at best, misunderstood.
+
+The intended audience for this report is information technology (IT) and line-of-business corporate management responsible for planning and managing initiatives for application integration as well as communicating and interacting effectively with potential distributors and suppliers. It is designed to aid in the understanding of the potential impact of application integration on: an Enterprise's total application portfolio; supply chain planning and execution; and the technologies capable of delivering effective EAI. Moreover, the key suppliers and products in this market are profiled. Aberdeen believes this report will aid organizations in identifying the technologies and attributes of EAI products which can best fit their own business requirements, and in effectively planning their own EAI acquisition strategy.
+
+This report reflects the initial findings of a continuing research program, conducted by Aberdeen Group, focused on the nascent Enterprise Application Integration market. The research, conducted over a four month period, reflects information gathered through interviews with the subject suppliers, suppliers of Enterprise Business Applications (EBA), providers of consulting and integration services and some early-adopter users of the solutions.
+
+#### Table of Contents (First Edition)
+
+**Part I: An Overview of the Enterprise Application Integration Market**
+- Chapter 1: Executive Summary
+- Chapter 2: Summary of Findings
+- Chapter 3: Enterprise Application Integration Defined
+- Chapter 4: Aberdeen Observations and Conclusions
+
+**Part II: Overview of Suppliers of Enterprise Application Integration**
+
+Profiled vendors (first edition):
+- Active Software
+- CrossWorld Software
+- CrossRoute Software
+- New Era of Networks (NEON)
+- Oberon Software Inc.
+- TIBCO Software Inc.
+- TSI Software
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 1998-enterprise-application-integration-advanced-techno-71496c |
+| title | Enterprise Application Integration: Advanced Technologies and a Sense of Process |
+| author | Peter S. Kastner, Ed Black, Jeanine Fournier |
+| date | 1998-12-01 |
+| type | market-study |
+| subject_domain | enterprise-application-integration |
+| methodology | industry-analysis, competitive-profiling, field-research |
+| source_file | 1998 Enterprise Application Integration- Advanced Technologies and a Sense of Process.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group's December 1998 study defined Enterprise Application Integration (EAI) as a new and distinct market in its early formation stage, predicting the EAI market would reach $1 billion by the year 2000. Authored by Ed Black, Jeanine Fournier, and Peter Kastner, the report profiled 20 EAI suppliers, segmented the technology landscape, assessed market size and growth projections, and identified key user and supplier success factors. It argued that EAI solutions went beyond traditional middleware to provide reusable architecture-based integration, and documented the convergence pressures on enterprise application portfolios from heterogeneous platforms and supply chain integration requirements.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | One of the first systematic analyst reports to define and legitimize EAI as a distinct market category, published at the moment when the category was emerging from middleware. Aberdeen's prediction of a $1B EAI market by 2000 and identification of TIBCO and Active Software as key players proved prescient — both became major acquisition targets worth billions within 2 years. |
+| **Relevance** | high | EAI is foundational to modern integration platforms (iPaaS, API management, microservices). The technology segmentation framework, user/supplier success factors, and supply chain integration analysis directly inform current integration architecture decisions. Many EAI vendors profiled evolved into the modern integration stack (TIBCO -> Cloud Software Group; webMethods -> IBM). |
+| **Prescience** | high | Aberdeen predicted the EAI market would reach $1 billion by 2000. Active Software (profiled) was acquired by webMethods for $1.3B in 2000. TIBCO (profiled) IPO'd in 1999 and was ultimately acquired for $4.3B in 2014. The EAI market was eclipsed by the broader integration market exceeding $7.85B by 2014. |
+
+### Prescience Detail
+
+**Prediction 1:** EAI market size forecast year 2000
+- **Claimed:** EAI market will reach $1 billion by year 2000
+- **Year:** 1998
+- **Confidence at time:** high
+
+**Actual Outcome 1:** EAI/integration market size actual
+- **Result:** EAI/integration market exceeded $7.85 billion by 2014 (much larger than predicted)
+- **Confidence:** verified
+- **Notes:** Aberdeen's $1B forecast underestimated growth; the EAI category expanded significantly. Source: https://www.marketsandmarkets.com/Market-Reports/enterprise-application-integration-market-204576199.html
+
+**Prediction 2 (implicit):** Active Software as leading EAI infrastructure provider
+- **Claimed:** Active Software profiled as key EAI supplier; provider of enterprise infrastructure software
+- **Year:** 1998
+- **Confidence at time:** high
+
+**Actual Outcome 2:** Active Software acquisition outcome
+- **Result:** Acquired by webMethods for $1.3 billion in stock in August 2000
+- **Confidence:** verified
+- **Notes:** Source: https://www.cnet.com/tech/tech-industry/webmethods-to-buy-active-software/
+
+**Prediction 3 (implicit):** TIBCO as leading EAI/middleware vendor
+- **Claimed:** TIBCO profiled as EAI supplier; information bus architecture
+- **Year:** 1998
+- **Confidence at time:** high
+
+**Actual Outcome 3a:** TIBCO IPO outcome
+- **Result:** TIBCO IPO on July 14, 1999, raising $109.5 million
+- **Confidence:** verified
+- **Notes:** Source: https://en.wikipedia.org/wiki/TIBCO_Software
+
+**Actual Outcome 3b:** TIBCO long-term outcome
+- **Result:** Acquired by Vista Equity Partners for $4.3 billion in December 2014
+- **Confidence:** verified
+- **Notes:** Source: https://finance.yahoo.com/news/tibco-acquired-vista-equity-partners-113000322.html
+
+### Entities Referenced (14)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Harte-Hanks -> Aberdeen standalone brand |
+| Peter S. Kastner | person | active | Aberdeen Group senior analyst |
+| Ed Black | person | unknown | Aberdeen Group analyst |
+| Jeanine Fournier | person | unknown | Aberdeen Group analyst |
+| Active Software Inc. | company | acquired | webMethods ($1.3B, 2000) -> Software AG -> IBM (2024) |
+| TIBCO Software Inc. | company | acquired | Vista Equity Partners ($4.3B, 2014) -> Cloud Software Group |
+| CrossWorld Software | company | acquired | IBM (2001) |
+| New Era of Networks (NEON) | company | acquired | Sybase -> SAP |
+| TSI Software | company | acquired | Mercator Software -> Sterling Commerce -> IBM |
+| CrossRoute Software | company | dissolved | Status uncertain; likely dissolved 2001-2002 |
+| Oberon Software Inc. | company | dissolved | Likely dissolved post-dot-com bust |
+| webMethods Inc. | company | acquired | Software AG ($546M, 2007) -> IBM (2024) |
+| SAP SE | company | active | — |
+| Oracle Corporation | company | active | — |
+
+### Technologies Referenced (7)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Enterprise Application Integration (EAI) | framework | multiple | emerging | legacy-supported |
+| Traditional Middleware | platform | multiple | mature | legacy-supported |
+| Message Broker (EAI Message Bus) | platform | IBM/TIBCO/multiple | emerging | active |
+| Workflow Engine / Process Automation | application | multiple | emerging | active |
+| ERP Application Integration | framework | SAP/Oracle/multiple | emerging | active |
+| Supply Chain Integration | framework | multiple | emerging | active |
+| Heterogeneous Platform Integration | framework | multiple | emerging | active |
+
+### Observation Summary
+
+- Total observations: 18
+- By type: market-data (5), viability-prediction (1), actual-outcome (4), technology-assessment (4), strategy-classification (2), expert-opinion (1), framework-factor (0), benchmark-result (0)

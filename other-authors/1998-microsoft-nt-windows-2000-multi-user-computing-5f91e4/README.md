@@ -1,1 +1,63 @@
-IyBNaWNyb3NvZnQgTlQvV2luZG93cyAyMDAwIE11bHRpLVVzZXIgQ29tcHV0aW5nCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmFsIERhdGFzZXQqKgoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBBdXRob3IgfCBBYmVyZGVlbiBHcm91cCB8CnwgRGF0ZSB8IEFwcmlsIDE5OTggKHJlcG9ydCBwdWJsaXNoZWQgQXByaWwgMTk5OSkgfAp8IFR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IERvbWFpbiB8IHRoaW4tY2xpZW50LWNvbXB1dGluZyB8CnwgUGFnZXMgfCA5MCB8CnwgT3JpZ2luYWwgcHJpY2UgfCAkODk1IHwKfCBMaWNlbnNlIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCBBcmNoaXZlIHwgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDA1MDI1NzMzL2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfY29tcGFueS9ob3R0b3BpY3Mvd2luMjAwMG11bHRpL3dpbjIwMDBtdWx0aS5odG0gfAoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwJ3MgMTk5OC8xOTk5IHJlcG9ydCBleGFtaW5lcyB0aGUgZW1lcmdpbmcgbWFya2V0IGZvciB0aGluLWNsaWVudC9zZXJ2ZXItY2VudHJpYyBtdWx0aS11c2VyIGFyY2hpdGVjdHVyZXMgYnVpbHQgb24gTWljcm9zb2Z0IE5UIGFuZCBXaW5kb3dzIDIwMDAuIFRoZSByZXBvcnQgYXJndWVzIHRoYXQgdGVjaG5vbG9naWNhbCBpbXByb3ZlbWVudHMgaW4gbGF0ZSAxOTk3IGFuZCAxOTk4IGhhdmUgbWFkZSBtdWx0aS11c2VyIGFyY2hpdGVjdHVyZXMgdmlhYmxlIGNvbXBldGl0aXZlIHdlYXBvbnMgZm9yIGVudGVycHJpc2UgSVMgbWFuYWdlcnMuIEl0IHN1cnZleXMgSVMgbWFuYWdlcnMgYWxyZWFkeSBldmFsdWF0aW5nIE5UIG11bHRpLXVzZXIgY29tcHV0aW5nIGFuZCBwcm9maWxlcyB2ZW5kb3JzIHN1cHBseWluZyBjb21wb25lbnRzIGZvciBXaW5kb3dzIDIwMDAtYmFzZWQgbXVsdGktdXNlciBlbnZpcm9ubWVudHMuCgojIyBEYXRhIFRhYmxlcwoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBkYXRhL3N0dWRpZXMuY3N2IHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggaW1wb3J0YW5jZS9yZWxldmFuY2UvcHJlc2NpZW5jZSByYXRpbmdzIHwKfCBkYXRhL2VudGl0aWVzLmNzdiB8IDMgfCBPcmdhbml6YXRpb25zIHJlZmVyZW5jZWQgKEFiZXJkZWVuIEdyb3VwLCBNaWNyb3NvZnQsIENpdHJpeCkgfAp8IGRhdGEvdGVjaG5vbG9naWVzLmNzdiB8IDYgfCBUZWNobm9sb2dpZXMgY292ZXJlZCAoV2luZG93cyBOVCwgV2luMjAwMCwgVGVybWluYWwgU2VydmljZXMsIHRoaW4gY2xpZW50cykgfAp8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDE1IHwgQW5hbHl0aWNhbCBvYnNlcnZhdGlvbnM6IHN0cmF0ZWd5LCBwcmVkaWN0aW9ucywgb3V0Y29tZXMsIGFzc2Vzc21lbnRzIHwKfCBkYXRhL2NvZGVzLmNzdiB8IDE4IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGZvciBvYnNlcnZhdGlvbiB0eXBlcywgbWV0aG9kb2xvZ2llcywgY29uZmlkZW5jZSB8CgojIyBRdWljayBMb2FkIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL3N0dWRpZXMuY3N2JykKZW50aXRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9lbnRpdGllcy5jc3YnKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2NzdignZGF0YS90ZWNobm9sb2dpZXMuY3N2JykKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpCmNvZGVzID0gcGQucmVhZF9jc3YoJ2RhdGEvY29kZXMuY3N2JykKCnByaW50KGYiT2JzZXJ2YXRpb25zOiB7bGVuKG9ic2VydmF0aW9ucyl9IikKcHJpbnQob2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10udmFsdWVfY291bnRzKCkpCmBgYAoKIyMgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIFJ1biBEZW1vIEFuYWx5c2lzCgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cC4gKDE5OTgpLiAqTWljcm9zb2Z0IE5UL1dpbmRvd3MgMjAwMCBNdWx0aS1Vc2VyIENvbXB1dGluZyouIEFiZXJkZWVuIEdyb3VwLCBJbmMuLCBCb3N0b24sIE1BLiBBcmNoaXZlZCBhdCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5OTEwMDUwMjU3MzMvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9jb21wYW55L2hvdHRvcGljcy93aW4yMDAwbXVsdGkvd2luMjAwMG11bHRpLmh0bS4gUGFja2FnZWQgYXMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSwgQXJjaGl2ZS0yMiBCYXRjaCAxLCAyMDI2LiBET0k6IFtwZW5kaW5nXQoKIyMgTWV0aG9kb2xvZ3kKClRoaXMgc3R1ZHkgdXNlZCBpbmR1c3RyeSBhbmFseXNpcywgY29tcGV0aXRpdmUgcHJvZmlsaW5nLCBhbmQgZmllbGQgcmVzZWFyY2ggKHN1cnZleXMgb2YgZG96ZW5zIG9mIElTIG1hbmFnZXJzIGV2YWx1YXRpbmcgTlQgbXVsdGktdXNlciBjb21wdXRpbmcpLiBUaGUgOTAtcGFnZSBmdWxsIHJlcG9ydCAobm90IGZ1bGx5IHByZXNlcnZlZCBpbiB0aGlzIHRleHQgZXh0cmFjdCkgcHJvZmlsZWQgc3BlY2lmaWMgdmVuZG9ycyBhbmQgcHJvdmlkZWQgZGV0YWlsZWQgZXZhbHVhdGlvbiBtYXRyaWNlcy4K
+# Microsoft NT/Windows 2000 Multi-User Computing
+
+**Aberdeen Group Archival Dataset**
+
+| Field | Value |
+|-------|-------|
+| Author | Aberdeen Group |
+| Date | April 1998 (report published April 1999) |
+| Type | market-study |
+| Domain | thin-client-computing |
+| Pages | 90 |
+| Original price | $895 |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Archive | https://web.archive.org/web/19991005025733/http://aberdeen.com:80/ab_company/hottopics/win2000multi/win2000multi.htm |
+
+## Abstract
+
+Aberdeen Group's 1998/1999 report examines the emerging market for thin-client/server-centric multi-user architectures built on Microsoft NT and Windows 2000. The report argues that technological improvements in late 1997 and 1998 have made multi-user architectures viable competitive weapons for enterprise IS managers. It surveys IS managers already evaluating NT multi-user computing and profiles vendors supplying components for Windows 2000-based multi-user environments.
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| data/studies.csv | 1 | Study-level metadata with importance/relevance/prescience ratings |
+| data/entities.csv | 3 | Organizations referenced (Aberdeen Group, Microsoft, Citrix) |
+| data/technologies.csv | 6 | Technologies covered (Windows NT, Win2000, Terminal Services, thin clients) |
+| data/observations.csv | 15 | Analytical observations: strategy, predictions, outcomes, assessments |
+| data/codes.csv | 18 | Controlled vocabulary for observation types, methodologies, confidence |
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+entities = pd.read_csv('data/entities.csv')
+technologies = pd.read_csv('data/technologies.csv')
+observations = pd.read_csv('data/observations.csv')
+codes = pd.read_csv('data/codes.csv')
+
+print(f"Observations: {len(observations)}")
+print(observations['observation_type'].value_counts())
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Aberdeen Group. (1998). *Microsoft NT/Windows 2000 Multi-User Computing*. Aberdeen Group, Inc., Boston, MA. Archived at https://web.archive.org/web/19991005025733/http://aberdeen.com:80/ab_company/hottopics/win2000multi/win2000multi.htm. Packaged as Frictionless Data Package, Archive-22 Batch 1, 2026. DOI: [pending]
+
+## Methodology
+
+This study used industry analysis, competitive profiling, and field research (surveys of dozens of IS managers evaluating NT multi-user computing). The 90-page full report (not fully preserved in this text extract) profiled specific vendors and provided detailed evaluation matrices.

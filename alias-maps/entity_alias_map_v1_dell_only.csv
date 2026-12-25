@@ -1,0 +1,8 @@
+"alias_entity_id","alias_entity_name_as_stored","alias_occ","alias_study_refs","disposition","canonical_entity_id","confidence","source_rule","review_notes"
+"dell","Dell Computer Corporation","72","72","CANONICAL_SURVIVOR","dell","high","most_observations","2026-12-23; merge approved by Pete"
+"dell-computer","Dell Computer / Dell Inc.","8","8","MERGE_INTO","dell","high","same_name_or_placeholder_id","2026-12-23; merge approved by Pete"
+"dell-computer-corp","Dell Computer Corp.","2","2","MERGE_INTO","dell","high","same_name_or_placeholder_id","2026-12-23; merge approved by Pete"
+"dell-inc","Dell Inc.","1","1","MERGE_INTO","dell","high","same_name_or_placeholder_id","2026-12-23; merge approved by Pete"
+"e3-06","Dell Computer Corporation","1","1","MERGE_INTO","dell","high","same_name_or_placeholder_id","2026-12-23; merge approved by Pete"
+"ENT-S3-008","Dell Computer Corporation","0","0","MERGE_INTO","dell","high","same_name_or_placeholder_id","2026-12-23; merge approved by Pete"
+"dell-online","www.dell.com","0","0","KEEP_SEPARATE","dell-online","high","distinct_unit_or_party","2026-12-23; merge approved by Pete"

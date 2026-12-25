@@ -1,4 +1,4 @@
 "tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
-"enterprise-application-integration","Enterprise Application Integration (EAI)","framework","various","1998-2006","emerging","obsolete","2002-it-spending-shows-encouraging-signs-0d61cd","EAI category displaced by SOA and then API/microservices integration patterns"
+"eai","Enterprise Application Integration (EAI)","framework","various","1998-2006","emerging","obsolete","2002-it-spending-shows-encouraging-signs-0d61cd","EAI category displaced by SOA and then API/microservices integration patterns"
 "crm-software","Customer Relationship Management (CRM) software","application","various","1995-present","emerging","active","2002-it-spending-shows-encouraging-signs-0d61cd","CRM category remains active and large; Salesforce dominant since mid-2000s"
 "security-software","Enterprise Security Software","application","various","1995-present","emerging","active","2002-it-spending-shows-encouraging-signs-0d61cd","Security software spending has grown dramatically since 2002"

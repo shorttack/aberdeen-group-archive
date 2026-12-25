@@ -1,1 +1,69 @@
-IyBTb2Z0IE1vdW50YWluIC0tIEV2ZW50IERyaXZlbiBKYXZhOiBUaGUgU3VwZXItR2x1ZSBUZWxlY29tcyBSZXF1aXJlCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmFsIERhdGFzZXQqKgoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBBdXRob3IgfCBUcmF2ZXIgSC4gS2VubmVkeSAoQWJlcmRlZW4gR3JvdXApIHwKfCBEYXRlIHwgMTk5NyB8CnwgVHlwZSB8IG1hcmtldC1zdHVkeSB8CnwgRG9tYWluIHwgdGVsZWNvbS1taWRkbGV3YXJlIHwKfCBMaWNlbnNlIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCBTdHVkeSBJRCB8IGBzb2Z0LW1vdW50YWluLWphdmEtYTM5NmI1YCB8CnwgV29yZCBDb3VudCB8IH4xNTAgKGFic3RyYWN0KSB8CgojIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgcHJvZmlsZXMgU29mdCBNb3VudGFpbidzIHJlYWwtdGltZSBldmVudC1kcml2ZW4gSmF2YSBzb2Z0d2FyZSBwbGF0Zm9ybSBkZXNpZ25lZCB0byBoZWxwIHRlbGVjb21tdW5pY2F0aW9ucyBjYXJyaWVycyBhbmQgSVNQcyBpbnRlZ3JhdGUgaGV0ZXJvZ2VuZW91cyBuZXR3b3JrIGVsZW1lbnRzIGludG8gYSBjb2hlc2l2ZSBzZXJ2aWNlIGRlbGl2ZXJ5IGluZnJhc3RydWN0dXJlLiBUaGUgc29sdXRpb24gYWRkcmVzc2VzIHRoZSBjaGFsbGVuZ2Ugb2YgcHJvdmlzaW9uaW5nIG5ldyBzZXJ2aWNlcyBhY3Jvc3MgZGVjZW50cmFsaXplZCBub24taG9tb2dlbmVvdXMgbmV0d29ya3Mgd2hpbGUgaW50ZWdyYXRpbmcgd2l0aCBsZWdhY3kgYmlsbGluZyBhbmQgbWFuYWdlbWVudCBzeXN0ZW1zLgoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18CnwgSW1wb3J0YW5jZSB8IGxvdyB8CnwgUmVsZXZhbmNlIHwgbG93IHwKfCBQcmVzY2llbmNlIHwgKiptZWRpdW0qKiB8CgojIyBEYXRhIFRhYmxlcwoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCByYXRpbmdzIHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgMiB8IFNvZnQgTW91bnRhaW4sIEFiZXJkZWVuIEdyb3VwIHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDMgfCBKYXZhLCBTb2Z0IE1vdW50YWluIHBsYXRmb3JtLCBUZWxlY29tIE9TUy9CU1MgfAp8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgOSB8IFRlY2hub2xvZ3kgYXNzZXNzbWVudHMsIGV4cGVydCBvcGluaW9ucywgcHJlZGljdGlvbnMsIG91dGNvbWVzIHwKfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMjAgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKIyMgTG9hZCBFeGFtcGxlIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyAgICAgID0gcGQucmVhZF9jc3YoJ2RhdGEvc3R1ZGllcy5jc3YnKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdignZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykKcHJpbnQoc3R1ZGllc1tbJ3RpdGxlJywgJ2ltcG9ydGFuY2UnLCAncHJlc2NpZW5jZSddXS50b19zdHJpbmcoKSkKcHJpbnQoZiJcbk9ic2VydmF0aW9ucyBieSB0eXBlOlxue29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddLnZhbHVlX2NvdW50cygpfSIpCmBgYAoKIyMgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIERlbW8gQW5hbHlzaXMKCmBgYGJhc2gKcHl0aG9uIHNjcmlwdHMvZGVtb19hbmFseXNpcy5weQpgYGAKCiMjIENpdGF0aW9uCgo+IEtlbm5lZHksIFRyYXZlciBILiAoMTk5NykuICpTb2Z0IE1vdW50YWluIC0tIEV2ZW50IERyaXZlbiBKYXZhOiBUaGUgU3VwZXItR2x1ZSBUZWxlY29tcyBSZXF1aXJlKi4gQWJlcmRlZW4gR3JvdXAuCj4gQXJjaGl2ZWQgZGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQo+IFNvdXJjZSBVUkw6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MTIwMTA3NDAwOS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9hYnN0cmFjdC85NzEwMDE4OC5odG0KPiBBcmNoaXZhbCBJbmdlc3Q6IHYxMyB8IFByb2Nlc3NlZDogMjAyNi0wMy0xNQoKIyMgTWV0aG9kb2xvZ3kKClNob3J0IHZlbmRvciBwcm9maWxlIGFic3RyYWN0LiBBYmVyZGVlbiBhbmFseXN0IFRyYXZlciBILiBLZW5uZWR5IGlkZW50aWZpZXMgdGhlIHRlbGVjb20gbmV0d29yayBpbnRlZ3JhdGlvbiBwcm9ibGVtIGFuZCBwcm9maWxlcyBTb2Z0IE1vdW50YWluJ3MgSmF2YS1iYXNlZCBldmVudC1kcml2ZW4gc29sdXRpb24uIE5vIHF1YW50aXRhdGl2ZSBkYXRhIHByZXNlbnRlZDsgbWV0aG9kb2xvZ3kgaXMgcXVhbGl0YXRpdmUgZXhwZXJ0IG9waW5pb24gYW5kIGluZHVzdHJ5IGFuYWx5c2lzLgo=
+# Soft Mountain -- Event Driven Java: The Super-Glue Telecoms Require
+
+**Aberdeen Group Archival Dataset**
+
+| Field | Value |
+|-------|-------|
+| Author | Traver H. Kennedy (Aberdeen Group) |
+| Date | 1997 |
+| Type | market-study |
+| Domain | telecom-middleware |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Study ID | `soft-mountain-java-a396b5` |
+| Word Count | ~150 (abstract) |
+
+## Abstract
+
+Aberdeen Group profiles Soft Mountain's real-time event-driven Java software platform designed to help telecommunications carriers and ISPs integrate heterogeneous network elements into a cohesive service delivery infrastructure. The solution addresses the challenge of provisioning new services across decentralized non-homogeneous networks while integrating with legacy billing and management systems.
+
+## Document Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | low |
+| Relevance | low |
+| Prescience | **medium** |
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with ratings |
+| `data/entities.csv` | 2 | Soft Mountain, Aberdeen Group |
+| `data/technologies.csv` | 3 | Java, Soft Mountain platform, Telecom OSS/BSS |
+| `data/observations.csv` | 9 | Technology assessments, expert opinions, predictions, outcomes |
+| `data/codes.csv` | 20 | Controlled vocabulary |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+
+studies      = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+print(studies[['title', 'importance', 'prescience']].to_string())
+print(f"\nObservations by type:\n{observations['observation_type'].value_counts()}")
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Kennedy, Traver H. (1997). *Soft Mountain -- Event Driven Java: The Super-Glue Telecoms Require*. Aberdeen Group.
+> Archived dataset DOI: [pending Zenodo deposit]
+> Source URL: https://web.archive.org/web/19981201074009/http://www.aberdeen.com:80/research/abstract/97100188.htm
+> Archival Ingest: v13 | Processed: 2026-03-15
+
+## Methodology
+
+Short vendor profile abstract. Aberdeen analyst Traver H. Kennedy identifies the telecom network integration problem and profiles Soft Mountain's Java-based event-driven solution. No quantitative data presented; methodology is qualitative expert opinion and industry analysis.

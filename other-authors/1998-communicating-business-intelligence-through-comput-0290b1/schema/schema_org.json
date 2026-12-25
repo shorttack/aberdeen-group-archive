@@ -1,1 +1,38 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJDb21tdW5pY2F0aW5nIEJ1c2luZXNzIEludGVsbGlnZW5jZSBUaHJvdWdoIENvbXB1dGVyLVRlbGVwaG9ueSBJbnRlZ3JhdGlvbiIsCiAgImRlc2NyaXB0aW9uIjogIkFiZXJkZWVuIEdyb3VwJ3MgMTk5OCBzdHVkeSBvbiBDb21wdXRlci1UZWxlcGhvbnkgSW50ZWdyYXRpb24gKENUSSkgZG9jdW1lbnRlZCB0aGUgc2hpZnQgb2YgQ1RJIGZyb20gZGVkaWNhdGVkIGNhbGwgY2VudGVycyB0byBlbnRlcnByaXNlLXdpZGUgZGVwbG95bWVudCwgcHJlZGljdGluZyBDVEkgd291bGQgcmVkZWZpbmUgb24tcHJlbWlzZSB0ZWxlcGhvbnkgbmV0d29yayBhcmNoaXRlY3R1cmUgYW5kIHNpZ25pZmljYW50bHkgaW1wYWN0IHRoZSBQQlggbWFya2V0LiBUaGUgNzktcGFnZSByZXBvcnQgcHJvZmlsZWQgMTYgQ1RJIHN1cHBsaWVycy4iLAogICJjcmVhdG9yIjogewogICAgIkB0eXBlIjogIlBlcnNvbiIsCiAgICAibmFtZSI6ICJCaWxsIEhpbGxzIgogIH0sCiAgInB1Ymxpc2hlciI6IHsKICAgICJAdHlwZSI6ICJPcmdhbml6YXRpb24iLAogICAgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAiLAogICAgImFkZHJlc3MiOiAiT25lIEJvc3RvbiBQbGFjZSwgQm9zdG9uLCBNQSAwMjEwOCIKICB9LAogICJkYXRlUHVibGlzaGVkIjogIjE5OTgtMDEtMDEiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAidXJsIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk5MTAwNzE2NTUwNC9odHRwOi8vYWJlcmRlZW4uY29tOjgwL2FiX3JlcG9ydHMvY3RpLmh0bSIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsiQ1RJIiwgImNvbXB1dGVyLXRlbGVwaG9ueSBpbnRlZ3JhdGlvbiIsICJQQlgiLCAiY2FsbCBjZW50ZXIiLCAiVm9JUCIsICJ1bmlmaWVkIG1lc3NhZ2luZyIsICJwYWNrZXQtc3dpdGNoZWQgdGVsZXBob255IiwgIjE5OTgiLCAiQWJlcmRlZW4gR3JvdXAiLCAidGVsZWNvbW11bmljYXRpb25zIl0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMTk5OC8yMDE1IiwKICAidmFyaWFibGVNZWFzdXJlZCI6IFsKICAgICJ2aWFiaWxpdHktcHJlZGljdGlvbiIsCiAgICAiYWN0dWFsLW91dGNvbWUiLAogICAgInRlY2hub2xvZ3ktYXNzZXNzbWVudCIsCiAgICAiZnJhbWV3b3JrLWZhY3RvciIsCiAgICAibWFya2V0LWRhdGEiCiAgXSwKICAiaXNQYXJ0T2YiOiB7CiAgICAiQHR5cGUiOiAiRGF0YUNhdGFsb2ciLAogICAgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAgSGlzdG9yaWNhbCBSZXNlYXJjaCBBcmNoaXZlIgogIH0KfQo=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Communicating Business Intelligence Through Computer-Telephony Integration",
+  "description": "Aberdeen Group's 1998 study on Computer-Telephony Integration (CTI) documented the shift of CTI from dedicated call centers to enterprise-wide deployment, predicting CTI would redefine on-premise telephony network architecture and significantly impact the PBX market. The 79-page report profiled 16 CTI suppliers.",
+  "creator": {
+    "@type": "Person",
+    "name": "Bill Hills"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aberdeen Group",
+    "address": "One Boston Place, Boston, MA 02108"
+  },
+  "datePublished": "1998-01-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://web.archive.org/web/19991007165504/http://aberdeen.com:80/ab_reports/cti.htm",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": ["CTI", "computer-telephony integration", "PBX", "call center", "VoIP", "unified messaging", "packet-switched telephony", "1998", "Aberdeen Group", "telecommunications"],
+  "temporalCoverage": "1998/2015",
+  "variableMeasured": [
+    "viability-prediction",
+    "actual-outcome",
+    "technology-assessment",
+    "framework-factor",
+    "market-data"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Aberdeen Group Historical Research Archive"
+  }
+}

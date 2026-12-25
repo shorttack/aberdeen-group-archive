@@ -1,1 +1,100 @@
-IyBBTUQncyBHaWdhaGVydHogRXF1aXZhbGVuY3k6IEluZXhwZXJpZW5jZWQgQnV5ZXJzIEFjY2VwdCBCYWQgU2NpZW5jZQoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMzAyMDcxOTIzNTMvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfY29tcGFueS9ob3R0b3BpY3MvYW1kL2RlZmF1bHQuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMjAwMi0wMy0wMQo+IEF1dGhvcjogUGV0ZXIgUy4gS2FzdG5lcgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgpUaGUgV2F5YmFjayBNYWNoaW5lIC0gaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDMwMjA3MTkyMzUzL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2NvbXBhbnkvaG90dG9waWNzL2FtZC9kZWZhdWx0Lmh0bQoKQWR2YW5jZWQgTWljcm8gRGV2aWNlcwpBTUQncyBHaWdhaGVydHogRXF1aXZhbGVuY3k6CkluZXhwZXJpZW5jZWQgQnV5ZXJzIEFjY2VwdCBCYWQgU2NpZW5jZQoKQnk6IFBldGVyIEthc3RuZXIKTWFyY2gsIDIwMDIKClRoaXMgV2hpdGUgUGFwZXIgZm9jdXNlcyBvbiBBZHZhbmNlZCBNaWNybyBEZXZpY2VzIChBTUQpIGFuZCBkZXRhaWxzIGhvdyB0aGUgY29tcGFueSBpcyB0YWtpbmcgYSBzdGVwIGRvd24gYSBzbGlwcGVyeSBzbG9wZSBvZiBiYWQgc2NpZW5jZS4gU3BlY2lmaWNhbGx5LCBBTUQgaXMgbmFtaW5nIGl0cyBBdGhsb24gWFAgbGluZSBvZiBtaWNyb3Byb2Nlc3NvciBtb2RlbHMgdXNpbmcgY2xvY2stc3BlZWQgZ2lnYWhlcnR6IHJhdGluZ3MgZXF1aXZhbGVudCB0byBJbnRlbCdzIGNvbXBldGluZyBQZW50aXVtIDQgLSBiYXNlZCBvbiBhIHNldCBvZiBhcHBsaWNhdGlvbiBiZW5jaG1hcmtzLiBBYmVyZGVlbidzIHJlc2VhcmNoIHN1Z2dlc3RzIHRoYXQgQU1EJ3MgcHJvY2Vzc29yIGVxdWl2YWxlbmN5IG1ldGhvZG9sb2d5IGlzIHNlcmlvdXNseSBmbGF3ZWQ6IEl0IGFzc3VtZXMgYSBzcGVjaWZpYyBhcHBsaWNhdGlvbiB1c2FnZSBtb2RlbCB0aGF0IGRvZXMgbm90IGFwcGx5IHRvIG1hbnkgdXNlcnM7IGl0IGlzIHBsYXRmb3JtLXNwZWNpZmljLCBpZ25vcmluZyBjcml0aWNhbCBkaWZmZXJlbmNlcyBzdWNoIGFzIG1lbW9yeSB0eXBlOyBhbmQgaXQgaXMgaW5jb25zaXN0ZW50IGJldHdlZW4gbW9iaWxlIGFuZCBkZXNrdG9wIHByb2Nlc3NvcnMuIE1vcmVvdmVyLCB0aGUgbWV0aG9kb2xvZ3kgdXNlcyBzeXN0ZW0tbGV2ZWwgYmVuY2htYXJrcyBpbmNsdWRpbmcgSW5wdXQvT3V0cHV0LCBhbiBhcHByb2FjaCB0aGF0IGlzIG5vdCB1c2VkIGJ5IHRoZSBpbmR1c3RyeSB0byBtZWFzdXJlIHByb2Nlc3NvcnMgYWxvbmUuCgpDbGljayBoZXJlIHRvIGFjY2VzcyB0aGlzIHB1YmxpY2F0aW9uCgpJbiBvcmRlciB0byByZWFkIHRoaXMgZG9jdW1lbnQsIHlvdSBtdXN0IGJlIHJlZ2lzdGVyZWQgd2l0aCBBYmVyZGVlbi5jb20uIEJ5IGFjY2Vzc2luZyB0aGlzIHB1YmxpY2F0aW9uLCB5b3UgYWdyZWUgdG8gbGV0IEFiZXJkZWVuIHNoYXJlIHJlZ2lzdHJhdGlvbiBkZXRhaWxzIHdpdGggc3BvbnNvcnMgb2YgdGhlIGRvY3VtZW50LiBUaGlzIGVuYWJsZXMgQWJlcmRlZW4gdG8gYnJpbmcgeW91IHRoaXMgcmVzZWFyY2ggYXQgbm8gY2hhcmdlLgoKQm9zdG9uIC0gUGFsbyBBbHRvIC0gRm9ydCBDb2xsaW5zCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAzIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4gU2l0ZSBEaXNjbGFpbWVyLgoKRm9yIG1vcmUgaW5mb3JtYXRpb24gYWJvdXQgQWJlcmRlZW4gR3JvdXA6CkVtYWlsIFVzCnBob25lIDYxNy03MjMtNzg5MAoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAyMDAyLWFtZC1zLWdpZ2FoZXJ0ei1lcXVpdmEtbmV4cGVyaWVuY2VkLWJ1eWVycy1hY2NlcHQtLTZmNjA1MCB8CnwgdGl0bGUgfCBBTUQncyBHaWdhaGVydHogRXF1aXZhbGVuY3k6IEluZXhwZXJpZW5jZWQgQnV5ZXJzIEFjY2VwdCBCYWQgU2NpZW5jZSB8CnwgYXV0aG9yIHwgUGV0ZXIgUy4gS2FzdG5lciB8CnwgZGF0ZSB8IDIwMDItMDMtMDEgfAp8IHR5cGUgfCB3aGl0ZS1wYXBlciB8Cnwgc3ViamVjdF9kb21haW4gfCBQQy1wcm9jZXNzb3JzIHwKfCBtZXRob2RvbG9neSB8IGJlbmNobWFya2luZywgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8IHNvdXJjZV9maWxlIHwgMjAwMiBBTURfcyBHaWdhaGVydHogRXF1aXZhLi4ubmV4cGVyaWVuY2VkIEJ1eWVycyBBY2NlcHQgQmFkIFNjaWVuY2UgUFNLLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKClRoaXMgQWJlcmRlZW4gV2hpdGUgUGFwZXIgYnkgUGV0ZXIgUy4gS2FzdG5lciwgcHVibGlzaGVkIE1hcmNoIDIwMDIsIGNyaXRpcXVlcyBBTUQncyBtZXRob2RvbG9neSBmb3IgbmFtaW5nIGl0cyBBdGhsb24gWFAgcHJvY2Vzc29ycyB1c2luZyBHaWdhaGVydHogRXF1aXZhbGVuY3kgcmF0aW5ncyBwZWdnZWQgdG8gSW50ZWwgUGVudGl1bSA0IGNsb2NrIHNwZWVkcy4gS2FzdG5lciBhcmd1ZXMgdGhlIGFwcHJvYWNoIGlzIGZ1bmRhbWVudGFsbHkgZmxhd2VkOiBpdCBhc3N1bWVzIGFuIHVucmVhbGlzdGljIGFwcGxpY2F0aW9uIHVzYWdlIG1vZGVsLCBpcyBwbGF0Zm9ybS1zcGVjaWZpYyB3aGlsZSBpZ25vcmluZyBtZW1vcnkgdHlwZSBkaWZmZXJlbmNlcywgaXMgaW5jb25zaXN0ZW50IGJldHdlZW4gbW9iaWxlIGFuZCBkZXNrdG9wIHByb2Nlc3NvcnMsIGFuZCBpbXByb3Blcmx5IHVzZXMgc3lzdGVtLWxldmVsIEkvTyBiZW5jaG1hcmtzIHRvIG1lYXN1cmUgcHJvY2Vzc29yLW9ubHkgcGVyZm9ybWFuY2UuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgUmVwcmVzZW50cyBhbiBpbmRlcGVuZGVudCwgY3JlZGVudGlhbGVkIGFuYWx5c3QgY3JpdGlxdWUgb2YgQU1EJ3MgbWFya2V0aW5nIG1ldGhvZG9sb2d5IGF0IGEgcGl2b3RhbCBjb21wZXRpdGl2ZSBtb21lbnQgaW4gdGhlIENQVSBtYXJrZXQ7IEFiZXJkZWVuJ3MgY3JpdGlxdWUgY29udHJpYnV0ZWQgdG8gaW5kdXN0cnkgZGViYXRlIGFib3V0IGJlbmNobWFyayB0cmFuc3BhcmVuY3kgdGhhdCBzdGlsbCByZXNvbmF0ZXMgaW4gcHJvY2Vzc29yIG1hcmtldGluZy4gfAp8ICoqUmVsZXZhbmNlKiogfCBoaWdoIHwgVGhlIG1ldGhvZG9sb2dpY2FsIGNyaXRpcXVlIG9mIHBlcmZvcm1hbmNlIHJhdGluZyBzeXN0ZW1zIHJlbWFpbnMgZGlyZWN0bHkgcmVsZXZhbnQ6IGJlbmNobWFyayBtYW5pcHVsYXRpb24gYW5kIG1pc2xlYWRpbmcgcGVyZm9ybWFuY2UgY2xhaW1zIGNvbnRpbnVlIHRvIGJlIGRlYmF0ZWQgZm9yIG1vZGVybiBDUFVzLCBHUFVzLCBhbmQgQUkgYWNjZWxlcmF0b3JzLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgS2FzdG5lcidzIHByZWRpY3Rpb24gdGhhdCB0aGUgR2lnYWhlcnR6IEVxdWl2YWxlbmN5IG1ldGhvZG9sb2d5IHdhcyBmbGF3ZWQgYW5kIHVuc3VzdGFpbmFibGUgcHJvdmVkIGNvcnJlY3Q6IEFNRCBhYmFuZG9uZWQgdGhlIFBSIG51bWJlcmluZyBzeXN0ZW0gd2l0aCB0aGUgQXRobG9uIDY0IGxhdW5jaCBpbiAyMDAzLCBhbmQgaW5kdXN0cnkgYmVuY2htYXJraW5nIHByYWN0aWNlcyBzdWJzZXF1ZW50bHkgbW92ZWQgdG93YXJkIHdvcmtsb2FkLXNwZWNpZmljIHRlc3RpbmcuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKCioqUHJlZGljdGlvbiAxOioqIFN1c3RhaW5hYmlsaXR5IG9mIEdIeiBFcXVpdmFsZW5jeSBuYW1pbmcgbWV0aG9kb2xvZ3kKLSAqKkNsYWltZWQ6KiogTWV0aG9kb2xvZ3kgaXMgZnVuZGFtZW50YWxseSBmbGF3ZWQgYW5kIHVubGlrZWx5IHRvIGJlIHN1c3RhaW5lZAotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAxOioqIEFNRCBhYmFuZG9ubWVudCBvZiBBdGhsb24gWFAgUFIgbnVtYmVyaW5nIHN5c3RlbQotICoqUmVzdWx0OioqIEFNRCBsYXVuY2hlZCBBdGhsb24gNjQgaW4gU2VwdGVtYmVyIDIwMDMgd2l0aG91dCBHSHotRXF1aXZhbGVuY3kgUFIgcmF0aW5ncwotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogQXRobG9uIDY0IHVzZWQgYWN0dWFsIGNsb2NrIHNwZWVkcyAoZS5nLiwgMzIwMCsgcmVmZXJyZWQgdG8gcGh5c2ljYWwgc3BlZWQpOyBQUiBzeXN0ZW0gcXVpZXRseSBkcm9wcGVkCgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoNCkKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQWR2YW5jZWQgTWljcm8gRGV2aWNlcyAoQU1EKSB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEludGVsIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBBYmVyZGVlbiAoSGFydGUtSGFua3MpIHwKfCBQZXRlciBTLiBLYXN0bmVyIHwgcGVyc29uIHwgYWN0aXZlIHwg4oCUIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoMykKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgQU1EIEF0aGxvbiBYUCB8IHBsYXRmb3JtIHwgQWR2YW5jZWQgTWljcm8gRGV2aWNlcyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IEludGVsIFBlbnRpdW0gNCB8IHBsYXRmb3JtIHwgSW50ZWwgQ29ycG9yYXRpb24gfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgQU1EIEdpZ2FoZXJ0eiBFcXVpdmFsZW5jeSAoR0h6LUUpIHwgZnJhbWV3b3JrIHwgQWR2YW5jZWQgTWljcm8gRGV2aWNlcyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxMwotIEJ5IHR5cGU6IGFjdHVhbC1vdXRjb21lOiAxOyBiZW5jaG1hcmstcmVzdWx0OiAxOyBleHBlcnQtb3BpbmlvbjogMzsgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb246IDI7IHRlY2hub2xvZ3ktYXNzZXNzbWVudDogNTsgdmlhYmlsaXR5LXByZWRpY3Rpb246IDEK
+# AMD's Gigahertz Equivalency: Inexperienced Buyers Accept Bad Science
+
+> Archived from: https://web.archive.org/web/20030207192353/http://www.aberdeen.com:80/ab_company/hottopics/amd/default.htm
+> Original publication date: 2002-03-01
+> Author: Peter S. Kastner
+
+---
+
+## Original Document Text
+
+The Wayback Machine - https://web.archive.org/web/20030207192353/http://www.aberdeen.com:80/ab_company/hottopics/amd/default.htm
+
+Advanced Micro Devices
+AMD's Gigahertz Equivalency:
+Inexperienced Buyers Accept Bad Science
+
+By: Peter Kastner
+March, 2002
+
+This White Paper focuses on Advanced Micro Devices (AMD) and details how the company is taking a step down a slippery slope of bad science. Specifically, AMD is naming its Athlon XP line of microprocessor models using clock-speed gigahertz ratings equivalent to Intel's competing Pentium 4 - based on a set of application benchmarks. Aberdeen's research suggests that AMD's processor equivalency methodology is seriously flawed: It assumes a specific application usage model that does not apply to many users; it is platform-specific, ignoring critical differences such as memory type; and it is inconsistent between mobile and desktop processors. Moreover, the methodology uses system-level benchmarks including Input/Output, an approach that is not used by the industry to measure processors alone.
+
+Click here to access this publication
+
+In order to read this document, you must be registered with Aberdeen.com. By accessing this publication, you agree to let Aberdeen share registration details with sponsors of the document. This enables Aberdeen to bring you this research at no charge.
+
+Boston - Palo Alto - Fort Collins
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2003 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden. Site Disclaimer.
+
+For more information about Aberdeen Group:
+Email Us
+phone 617-723-7890
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-amd-s-gigahertz-equiva-nexperienced-buyers-accept--6f6050 |
+| title | AMD's Gigahertz Equivalency: Inexperienced Buyers Accept Bad Science |
+| author | Peter S. Kastner |
+| date | 2002-03-01 |
+| type | white-paper |
+| subject_domain | PC-processors |
+| methodology | benchmarking, industry-analysis, competitive-profiling, expert-opinion |
+| source_file | 2002 AMD_s Gigahertz Equiva...nexperienced Buyers Accept Bad Science PSK.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen White Paper by Peter S. Kastner, published March 2002, critiques AMD's methodology for naming its Athlon XP processors using Gigahertz Equivalency ratings pegged to Intel Pentium 4 clock speeds. Kastner argues the approach is fundamentally flawed: it assumes an unrealistic application usage model, is platform-specific while ignoring memory type differences, is inconsistent between mobile and desktop processors, and improperly uses system-level I/O benchmarks to measure processor-only performance.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Represents an independent, credentialed analyst critique of AMD's marketing methodology at a pivotal competitive moment in the CPU market; Aberdeen's critique contributed to industry debate about benchmark transparency that still resonates in processor marketing. |
+| **Relevance** | high | The methodological critique of performance rating systems remains directly relevant: benchmark manipulation and misleading performance claims continue to be debated for modern CPUs, GPUs, and AI accelerators. |
+| **Prescience** | high | Kastner's prediction that the Gigahertz Equivalency methodology was flawed and unsustainable proved correct: AMD abandoned the PR numbering system with the Athlon 64 launch in 2003, and industry benchmarking practices subsequently moved toward workload-specific testing. |
+
+### Prescience Detail
+
+
+**Prediction 1:** Sustainability of GHz Equivalency naming methodology
+- **Claimed:** Methodology is fundamentally flawed and unlikely to be sustained
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** AMD abandonment of Athlon XP PR numbering system
+- **Result:** AMD launched Athlon 64 in September 2003 without GHz-Equivalency PR ratings
+- **Confidence:** verified
+- **Notes:** Athlon 64 used actual clock speeds (e.g., 3200+ referred to physical speed); PR system quietly dropped
+
+### Entities Referenced (4)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Advanced Micro Devices (AMD) | company | active | — |
+| Intel Corporation | company | active | — |
+| Aberdeen Group | firm | acquired | Aberdeen (Harte-Hanks) |
+| Peter S. Kastner | person | active | — |
+
+### Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| AMD Athlon XP | platform | Advanced Micro Devices | emerging | obsolete |
+| Intel Pentium 4 | platform | Intel Corporation | mature | obsolete |
+| AMD Gigahertz Equivalency (GHz-E) | framework | Advanced Micro Devices | emerging | obsolete |
+
+### Observation Summary
+
+- Total observations: 13
+- By type: actual-outcome: 1; benchmark-result: 1; expert-opinion: 3; strategy-classification: 2; technology-assessment: 5; viability-prediction: 1

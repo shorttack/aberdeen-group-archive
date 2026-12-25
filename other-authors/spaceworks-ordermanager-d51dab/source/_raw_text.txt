@@ -1,0 +1,34 @@
+The Wayback Machine - https://web.archive.org/web/19981201045502/http://www.aberdeen.com:80/research/abstract/97100191.htm
+
+                                                      Abstract: Proﬁle
+
+               SpaceWorks OrderManager: An
+               Electronic Sales Channel for Wholesale
+               Distributors
+               SpaceWorks is a supplier of Internet-enabled, business-to-
+               business electronic commerce applications which manage
+               virtual sales channels and automate sales-to-order processes.
+               The OrderManager product family includes support for real-
+               time transaction processing inter-operation between a web-
+               based sales channel and legacy systems. It is suitable for
+               hosted, multi-seller Commerce Server Provider (CSP)
+               environments and has demonstrated good scalability in its
+               early implementations.
+
+               SpaceWorks OrderManager has been developed for the
+               wholesale distribution industry -- particularly computer
+               products, food and beverage, pharmaceutical and medical
+               supplies, and industrial parts and equipment -- as well as
+               consumer electronics manufacturers. The product is positioned
+               based on its attributes of completeness, rapid implementation,
+               and integration with existing enterprise business applications.
+               Its functionality and pricing establishes it as a product for mid-
+               to-large sized organizations as well as Commerce Service
+               Providers offering electronic commerce hosting capabilities.
+
+                         Request a copy of this Aberdeen publication
+
+                                                                David Alschuler
+
+                                                                Contact Aberdeen
+

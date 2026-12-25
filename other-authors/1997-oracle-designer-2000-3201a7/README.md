@@ -1,1 +1,80 @@
-IyBPcmFjbGUgRGVzaWduZXIvMjAwMAoKKipBcmNoaXZhbCBEYXRhc2V0IOKAlCBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCwgMTk5NyoqCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDE5OTctb3JhY2xlLWRlc2lnbmVyLTIwMDAtMzIwMWE3IHwKfCAqKlRpdGxlKiogfCBPcmFjbGUgRGVzaWduZXIvMjAwMCB8CnwgKipBdXRob3IqKiB8IEFiZXJkZWVuIEdyb3VwIHwKfCAqKkRhdGUqKiB8IDE5OTctMDYtMDQgfAp8ICoqVHlwZSoqIHwgbWFya2V0LXN0dWR5IHwKfCAqKlN1YmplY3QgRG9tYWluKiogfCBhcHBsaWNhdGlvbi1kZXZlbG9wbWVudCB8CnwgKipNZXRob2RvbG9neSoqIHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8ICoqU291cmNlIEZpbGUqKiB8IDE5OTcgT3JhY2xlIERlc2lnbmVyXzIwMDAgcHIucGRmIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipXYXliYWNrIFVSTCoqIHwgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcwNjA0MTEzMDM5L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS9wcm9maWxlcy8xOTk3L29yYWNsZTIvYm9keS5odG0gfAoKLS0tCgojIyBBYnN0cmFjdAoKVGhpcyAxOTk3IEFiZXJkZWVuIEdyb3VwIHByb2ZpbGUgZXZhbHVhdGVzIE9yYWNsZSBEZXNpZ25lci8yMDAwLCBPcmFjbGUncyBmbGFnc2hpcCBDQVNFIGFuZCBhcHBsaWNhdGlvbiBtb2RlbGluZyB0b29sLiBBYmVyZGVlbiBmaW5kcyB0aGF0IHRoZSBtYXJrZXQgaGFzIHNoaWZ0ZWQgZnJvbSB1cHBlci1DQVNFIG1ldGhvZG9sb2d5IHRvb2xzIHRvd2FyZCBzZWNvbmQtZ2VuZXJhdGlvbiBDbGllbnQtc2VydmVyIEFwcGxpY2F0aW9uIERldmVsb3BtZW50IEVudmlyb25tZW50cyAoQ0FERXMpLCBhbmQgcG9zaXRpb25zIERlc2lnbmVyLzIwMDAgYXMgdGhlIGxlYWRpbmcgZGF0YS1mb2N1c2VkIGRlc2lnbiB0b29sc2V0IGR1ZSB0byBpdHMgZGVlcCBpbnRlZ3JhdGlvbiB3aXRoIERldmVsb3Blci8yMDAwLCBzdXBwb3J0IGZvciBJbnRlcm5ldCBhcHBsaWNhdGlvbiBnZW5lcmF0aW9uLCBhbmQgY29kZSBnZW5lcmF0aW9uIGNhcGFiaWxpdGllcyBmb3IgbXVsdGlwbGUgdGFyZ2V0IGVudmlyb25tZW50cy4KCi0tLQoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgQWJlcmRlZW4ncyBhc3Nlc3NtZW50IG9mIHRoZSBDQVNFLXRvLUNBREUgdHJhbnNpdGlvbiB3YXMgYSBwaXZvdGFsIG1hcmtldCBzaWduYWwgaW4gMTk5NzsgdGhpcyBzdHVkeSBkZWZpbmVkIHRoZSBldmFsdWF0aW9uIGZyYW1ld29yayB0aGF0IElTIHNob3BzIHVzZWQgdG8gc2VsZWN0IGRlc2lnbiB0b29sc2V0cyBkdXJpbmcgdGhlIGNsaWVudC1zZXJ2ZXIgYW5kIGVhcmx5IHdlYiBlcmEuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbG93IHwgT3JhY2xlIERlc2lnbmVyLzIwMDAgcmVhY2hlZCBlbmQgb2YgbGlmZSBpbiBBcHJpbCAyMDE4OyB0aGUgY2xpZW50LXNlcnZlciBhcHBsaWNhdGlvbiBkZXZlbG9wbWVudCBwYXJhZGlnbSBpdCByZXByZXNlbnRlZCBoYXMgYmVlbiBlbnRpcmVseSBzdXBlcnNlZGVkIGJ5IHdlYiBmcmFtZXdvcmtzLCBjbG91ZC1uYXRpdmUgZGV2ZWxvcG1lbnQsIGFuZCBsb3ctY29kZSBwbGF0Zm9ybXMuIHwKfCAqKlByZXNjaWVuY2UqKiB8IG1lZGl1bSB8IEFiZXJkZWVuIHByZWRpY3RlZCBEZXNpZ25lci8yMDAwIHdvdWxkIGhlbHAgT3JhY2xlIGRvbWluYXRlIEludGVybmV0IGRldmVsb3BtZW50IHRvb2xpbmfigJR0aGlzIHByb3ZlZCBpbmNvcnJlY3QgYXMgSmF2YS9KMkVFLCBvcGVuIHNvdXJjZSBmcmFtZXdvcmtzLCBhbmQgbGF0ZXIgd2ViIGZyYW1ld29ya3MgZGlzcGxhY2VkIE9yYWNsZSdzIHByb3ByaWV0YXJ5IHRvb2xjaGFpbiBieSB0aGUgbWlkLTIwMDBzLiB8CgotLS0KCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBTdHVkaWVzIHwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIHJhdGluZ3MgfAp8IEVudGl0aWVzIHwgZGF0YS9lbnRpdGllcy5jc3YgfCA3IHwgQ29tcGFuaWVzIGFuZCBvcmdhbml6YXRpb25zIHwKfCBUZWNobm9sb2dpZXMgfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCA4IHwgVGVjaG5vbG9naWVzIHJlZmVyZW5jZWQgfAp8IE9ic2VydmF0aW9ucyB8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDE4IHwgQW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMgYW5kIHByZWRpY3Rpb25zIHwKfCBDb2RlcyB8IGRhdGEvY29kZXMuY3N2IHwgMjAgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKLS0tCgojIyBRdWljayBMb2FkIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZApzdHVkaWVzID0gcGQucmVhZF9jc3YoJ2RhdGEvc3R1ZGllcy5jc3YnKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdignZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykKcHJpbnQoZiJTdHVkeToge3N0dWRpZXNbJ3RpdGxlJ10uaWxvY1swXX0iKQpwcmludChmIk9ic2VydmF0aW9uczoge2xlbihvYnNlcnZhdGlvbnMpfSIpCmBgYAoKLS0tCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCj4gQWJlcmRlZW4gR3JvdXAuICgxOTk3KS4gKk9yYWNsZSBEZXNpZ25lci8yMDAwKi4gQWJlcmRlZW4gR3JvdXAgUmVzZWFyY2guCj4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMzAzOS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny9vcmFjbGUyL2JvZHkuaHRtCj4gRGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQoKLS0tCgoqQXJjaGl2ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMyDigJQgMjAyNi0wMy0xNSoK
+# Oracle Designer/2000
+
+**Archival Dataset — Aberdeen Group Research, 1997**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 1997-oracle-designer-2000-3201a7 |
+| **Title** | Oracle Designer/2000 |
+| **Author** | Aberdeen Group |
+| **Date** | 1997-06-04 |
+| **Type** | market-study |
+| **Subject Domain** | application-development |
+| **Methodology** | industry-analysis, competitive-profiling, expert-opinion |
+| **Source File** | 1997 Oracle Designer_2000 pr.pdf |
+| **License** | CC-BY-4.0 |
+| **Wayback URL** | https://web.archive.org/web/19970604113039/http://www.aberdeen.com:80/secure/profiles/1997/oracle2/body.htm |
+
+---
+
+## Abstract
+
+This 1997 Aberdeen Group profile evaluates Oracle Designer/2000, Oracle's flagship CASE and application modeling tool. Aberdeen finds that the market has shifted from upper-CASE methodology tools toward second-generation Client-server Application Development Environments (CADEs), and positions Designer/2000 as the leading data-focused design toolset due to its deep integration with Developer/2000, support for Internet application generation, and code generation capabilities for multiple target environments.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Aberdeen's assessment of the CASE-to-CADE transition was a pivotal market signal in 1997; this study defined the evaluation framework that IS shops used to select design toolsets during the client-server and early web era. |
+| **Relevance** | low | Oracle Designer/2000 reached end of life in April 2018; the client-server application development paradigm it represented has been entirely superseded by web frameworks, cloud-native development, and low-code platforms. |
+| **Prescience** | medium | Aberdeen predicted Designer/2000 would help Oracle dominate Internet development tooling—this proved incorrect as Java/J2EE, open source frameworks, and later web frameworks displaced Oracle's proprietary toolchain by the mid-2000s. |
+
+---
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | data/studies.csv | 1 | Study-level metadata with ratings |
+| Entities | data/entities.csv | 7 | Companies and organizations |
+| Technologies | data/technologies.csv | 8 | Technologies referenced |
+| Observations | data/observations.csv | 18 | Analytical observations and predictions |
+| Codes | data/codes.csv | 20 | Controlled vocabulary |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Observations: {len(observations)}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. (1997). *Oracle Designer/2000*. Aberdeen Group Research.
+> Archived: https://web.archive.org/web/19970604113039/http://www.aberdeen.com:80/secure/profiles/1997/oracle2/body.htm
+> Dataset DOI: [pending Zenodo deposit]
+
+---
+
+*Archived by Archival Ingest Skill v13 — 2026-03-15*

@@ -1,1 +1,70 @@
-IyBQZXJmb3JtYW5jZSBCcmVha3Rocm91Z2hzOiBUaGUgQmVuY2htYXJraW5nIEZhbmF0aWNzIEFyZSBTdGlsbCBhdCBJdAoKKipBYmVyZGVlbiBHcm91cCBQZXJzcGVjdGl2ZSB8IE9jdG9iZXIgMjAwMioqCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBTdHVkeSBJRCB8IDIwMDItcGVyZm9ybWFuY2UtYnJlYWt0aHJvdWdocy10aGUtYmVuY2htYXJraW5nLWZhbmF0aWMtNmQ0MWZhIHwKfCBBdXRob3IocykgfCBSb2JlcnQgRG9yaW4gfAp8IERhdGUgfCAyMDAyLTEwLTAxIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBzZXJ2ZXItYmVuY2htYXJraW5nIHwKfCBNZXRob2RvbG9neSB8IGJlbmNobWFya2luZyB8CnwgTGljZW5zZSB8IENDLUJZLTQuMCB8CnwgSW1wb3J0YW5jZSB8IG1lZGl1bSB8CnwgUmVsZXZhbmNlIHwgbG93IHwKfCBQcmVzY2llbmNlIHwgbWVkaXVtIHwKCiMjIEFic3RyYWN0CgpTZXZlcmFsIGtleSBTQVAgYW5kIFRQQyBiZW5jaG1hcmtzIHJlbGVhc2VkIGluIHN1bW1lciAyMDAyIHJlcHJlc2VudCBoaWdoLWVuZCBzZXJ2ZXIgcGVyZm9ybWFuY2UgYnJlYWt0aHJvdWdocyBmb3IgSFAsIElCTSwgYW5kIEludGVsICh2aWEgTkVDKS4gRGVzcGl0ZSBhIGN1cnJlbnQgaGFyZHdhcmUgc2FsZXMgc2x1bXAsIG1ham9yIHNlcnZlciBzdXBwbGllcnMgYXJlIHByZXBhcmluZyBmb3IgYSBtYXJrZXQgc2hhcmUgYmF0dGxlIGV4cGVjdGVkIHRvIHJlc3VtZSB3aGVuIElUIGJ1eWVycyByZS1lbmdhZ2UuIFRoZSBzdHVkeSBjb3ZlcnMgSXRhbml1bSAyLCBIUCBTdXBlcmRvbWUsIElCTSwgTkVDLCBEQjIsIFNBUCwgVFBDLUMgYW5kIFRQQy1IIHJlc3VsdHMuCgojIyBEYXRhIFRhYmxlcyBTdW1tYXJ5Cgp8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCBhc3Nlc3NtZW50cyB8CnwgZGF0YS9lbnRpdGllcy5jc3YgfCA2IHwgT3JnYW5pemF0aW9uczogSFAsIElCTSwgSW50ZWwsIE5FQywgU0FQLCBBYmVyZGVlbiB8CnwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgNiB8IFRlY2hub2xvZ2llczogSXRhbml1bSAyLCBTdXBlcmRvbWUsIERCMiwgU0FQIFIvMywgVFBDLUMsIFRQQy1IIHwKfCBkYXRhL29ic2VydmF0aW9ucy5jc3YgfCAxMyB8IEJlbmNobWFyayByZXN1bHRzLCBwcmVkaWN0aW9ucywgYW5kIHZlcmlmaWVkIG91dGNvbWVzIHwKfCBkYXRhL2NvZGVzLmNzdiB8IDE4IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IHwKCiMjIFB5dGhvbiBMb2FkIEV4YW1wbGUKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmltcG9ydCBvcwoKYmFzZSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9zdHVkaWVzLmNzdicpKQplbnRpdGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9lbnRpdGllcy5jc3YnKSkKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL3RlY2hub2xvZ2llcy5jc3YnKSkKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL29ic2VydmF0aW9ucy5jc3YnKSkKY29kZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvY29kZXMuY3N2JykpCgpwcmludChmIlN0dWR5OiB7c3R1ZGllc1sndGl0bGUnXS5pbG9jWzBdfSIpCiMgQ2hlY2sgd2hpY2ggdGVjaG5vbG9naWVzIGJlY2FtZSBvYnNvbGV0ZQp0ZWNoc19vYnNvbGV0ZSA9IHRlY2hub2xvZ2llc1t0ZWNobm9sb2dpZXNbJ2xpZmVjeWNsZV9jdXJyZW50J10gPT0gJ29ic29sZXRlJ10KcHJpbnQoZiJUZWNobm9sb2dpZXMgbm93IG9ic29sZXRlOiB7bGVuKHRlY2hzX29ic29sZXRlKX0iKQpwcmludCh0ZWNoc19vYnNvbGV0ZVtbJ3RlY2hfbmFtZScsICdsaWZlY3ljbGVfYXRfc3R1ZHknLCAnbGlmZWN5Y2xlX2N1cnJlbnQnXV0pCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBNZXRob2RvbG9neQoKVGhpcyBQZXJzcGVjdGl2ZSBpcyBhbiBhYnN0cmFjdC9zdW1tYXJ5IG9mIGEgZnVsbCBBYmVyZGVlbiByZXBvcnQgb24gaGlnaC1lbmQgc2VydmVyIGJlbmNobWFya2luZy4gVGhlIHN0dWR5IHVzZXMgc3VtbWVyIDIwMDIgU0FQIGFuZCBUUEMgYmVuY2htYXJrIHJlc3VsdHMgYXMgYSBwcm94eSBmb3IgdmVuZG9yIG1hcmtldCBwb3NpdGlvbmluZyBkdXJpbmcgdGhlIElUIHNwZW5kaW5nIHNsdW1wLgoKIyMgQ2l0YXRpb24KCj4gRG9yaW4sIFIuICgyMDAyLCBPY3RvYmVyKS4gKlBlcmZvcm1hbmNlIEJyZWFrdGhyb3VnaHM6IFRoZSBCZW5jaG1hcmtpbmcgRmFuYXRpY3MgQXJlIFN0aWxsIGF0IEl0Ki4gQWJlcmRlZW4gR3JvdXAgUGVyc3BlY3RpdmUuIEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMzAyMTQxMzIxMzMvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMTAvMTAwMjAwMDcuaHRtCj4KPiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCj4gTGljZW5zZTogQ0MtQlktNC4wIOKAlCBodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLwo=
+# Performance Breakthroughs: The Benchmarking Fanatics Are Still at It
+
+**Aberdeen Group Perspective | October 2002**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa |
+| Author(s) | Robert Dorin |
+| Date | 2002-10-01 |
+| Type | market-study |
+| Domain | server-benchmarking |
+| Methodology | benchmarking |
+| License | CC-BY-4.0 |
+| Importance | medium |
+| Relevance | low |
+| Prescience | medium |
+
+## Abstract
+
+Several key SAP and TPC benchmarks released in summer 2002 represent high-end server performance breakthroughs for HP, IBM, and Intel (via NEC). Despite a current hardware sales slump, major server suppliers are preparing for a market share battle expected to resume when IT buyers re-engage. The study covers Itanium 2, HP Superdome, IBM, NEC, DB2, SAP, TPC-C and TPC-H results.
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| data/studies.csv | 1 | Study-level metadata with assessments |
+| data/entities.csv | 6 | Organizations: HP, IBM, Intel, NEC, SAP, Aberdeen |
+| data/technologies.csv | 6 | Technologies: Itanium 2, Superdome, DB2, SAP R/3, TPC-C, TPC-H |
+| data/observations.csv | 13 | Benchmark results, predictions, and verified outcomes |
+| data/codes.csv | 18 | Controlled vocabulary |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+print(f"Study: {studies['title'].iloc[0]}")
+# Check which technologies became obsolete
+techs_obsolete = technologies[technologies['lifecycle_current'] == 'obsolete']
+print(f"Technologies now obsolete: {len(techs_obsolete)}")
+print(techs_obsolete[['tech_name', 'lifecycle_at_study', 'lifecycle_current']])
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Methodology
+
+This Perspective is an abstract/summary of a full Aberdeen report on high-end server benchmarking. The study uses summer 2002 SAP and TPC benchmark results as a proxy for vendor market positioning during the IT spending slump.
+
+## Citation
+
+> Dorin, R. (2002, October). *Performance Breakthroughs: The Benchmarking Fanatics Are Still at It*. Aberdeen Group Perspective. Archived: https://web.archive.org/web/20030214132133/http://www.aberdeen.com:80/ab_abstracts/2002/10/10020007.htm
+>
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/

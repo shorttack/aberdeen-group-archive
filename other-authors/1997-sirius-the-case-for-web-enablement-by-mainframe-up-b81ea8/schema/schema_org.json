@@ -1,1 +1,48 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJTaXJpdXMgXHUyMDEzIFRoZSBDYXNlIEZvciBXZWIgRW5hYmxlbWVudCBCeSBNYWluZnJhbWUgVXBncmFkZSIsCiAgImRlc2NyaXB0aW9uIjogIkFiZXJkZWVuIEdyb3VwIGFyZ3VlcyB0aGF0IHRoZSBhZHZlbnQgb2YgdGhlIEludGVybmV0IHBhcmFkb3hpY2FsbHkgc3RyZW5ndGhlbmVkIHRoZSBtYWluZnJhbWUgY2FzZTogcmF0aGVyIHRoYW4gZm9yY2luZyBtaWdyYXRpb24gb3IgcmV3cml0ZSBvZiBidXNpbmVzcy1jcml0aWNhbCBhcHBsaWNhdGlvbnMsIGVudGVycHJpc2VzIGNvdWxkIHdlYi1lbmFibGUgaW4gcGxhY2UgdXNpbmcgdG9vbHMgbGlrZSBTaXJpdXMgU29mdHdhcmUncyBKYW51cyBXZWIgU2VydmVyLiIsCiAgImNyZWF0b3IiOiB7CiAgICAiQHR5cGUiOiAiUGVyc29uIiwKICAgICJuYW1lIjogIldheW5lIEtlcm5vY2hhbiIsCiAgICAiYWZmaWxpYXRpb24iOiB7CiAgICAgICJAdHlwZSI6ICJPcmdhbml6YXRpb24iLAogICAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIKICAgIH0KICB9LAogICJkYXRlUHVibGlzaGVkIjogIjE5OTctMDEtMDEiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAiZGlzdHJpYnV0aW9uIjogWwogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgImNvbnRlbnRVcmwiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IgogICAgfQogIF0sCiAgImtleXdvcmRzIjogWwogICAgIm1haW5mcmFtZSIsCiAgICAid2ViIGVuYWJsZW1lbnQiLAogICAgIklCTSIsCiAgICAiTW9kZWwgMjA0IiwKICAgICJKYW51cyBXZWIgU2VydmVyIiwKICAgICJTaXJpdXMgU29mdHdhcmUiLAogICAgImxlZ2FjeSBtb2Rlcm5pemF0aW9uIiwKICAgICJJbnRlcm5ldCIsCiAgICAiMTk5NyIsCiAgICAiQWJlcmRlZW4gR3JvdXAiCiAgXSwKICAidGVtcG9yYWxDb3ZlcmFnZSI6ICIxOTk3IiwKICAiaXNCYXNlZE9uIjogewogICAgIkB0eXBlIjogIkNyZWF0aXZlV29yayIsCiAgICAibmFtZSI6ICIxOTk3IFNpcml1cyBcdTIwMTMgVGhlIENhc2UgRm9yIFdlYiBFbmFibGVtZW50IEJ5IE1haW5mcmFtZSBVcGdyYWRlIHByLnBkZiIsCiAgICAidXJsIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tLyIKICB9LAogICJ2YXJpYWJsZU1lYXN1cmVkIjogWwogICAgInN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uIiwKICAgICJ2aWFiaWxpdHktcHJlZGljdGlvbiIsCiAgICAiYWN0dWFsLW91dGNvbWUiLAogICAgInRlY2hub2xvZ3ktYXNzZXNzbWVudCIsCiAgICAiZXhwZXJ0LW9waW5pb24iCiAgXQp9Cg==
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Sirius \u2013 The Case For Web Enablement By Mainframe Upgrade",
+  "description": "Aberdeen Group argues that the advent of the Internet paradoxically strengthened the mainframe case: rather than forcing migration or rewrite of business-critical applications, enterprises could web-enable in place using tools like Sirius Software's Janus Web Server.",
+  "creator": {
+    "@type": "Person",
+    "name": "Wayne Kernochan",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Aberdeen Group"
+    }
+  },
+  "datePublished": "1997-01-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": [
+    "mainframe",
+    "web enablement",
+    "IBM",
+    "Model 204",
+    "Janus Web Server",
+    "Sirius Software",
+    "legacy modernization",
+    "Internet",
+    "1997",
+    "Aberdeen Group"
+  ],
+  "temporalCoverage": "1997",
+  "isBasedOn": {
+    "@type": "CreativeWork",
+    "name": "1997 Sirius \u2013 The Case For Web Enablement By Mainframe Upgrade pr.pdf",
+    "url": "https://web.archive.org/web/1997/http://www.aberdeen.com/"
+  },
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "actual-outcome",
+    "technology-assessment",
+    "expert-opinion"
+  ]
+}

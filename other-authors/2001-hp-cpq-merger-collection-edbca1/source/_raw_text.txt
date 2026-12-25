@@ -1,0 +1,303 @@
+The Wayback Machine - https://web.archive.org/web/20021215194329/http://www.aberdeen.com:80/ab_company/freeresearch/hp_compaq.htm
+
+
+
+
+        Recent Publications                                  For more
+                                                             information about
+                                                             Aberdeen Group:
+                                                                 Email Us
+                                                                phone 800-577-
+                                                             7891
+                                                                outside the US:
+                                                             +1 617    854-5312
+
+        HP's Acquisition of Compaq: Beyond the
+       Naysayers, the Promise and the Opportunity
+  Aberdeen Closely Examines the Acquisition from Multiple Industry, Customer,
+                       and Competitive Perspectives
+
+ "While there are numerous naysayers, Aberdeen sees a significant
+ upside potential for synergy in many areas of the HP/Compaq
+ business that should not be ignored," said Peter Kastner, Chief
+ Research Officer at Aberdeen. "To reach that goal, the combined
+ company's primary focus must result in a clarity of message and
+ execution excellence at a level that surpasses the pre-merger efforts
+ of either company. Make no mistake, the combination of HP and
+ Compaq could indeed create an industry powerhouse."
+
+ Corporate Overview: The HP/Compaq Merger: If There's a Will,
+ There's a Way
+
+ Business Perspective: Integrating HP and Compaq: Success Must
+ Stem from the PC Business
+
+ Windows Perspective: New HP Should Adopt Compaq's Wintel
+ Strategy
+
+ Unix Perspective: Creating Order in HP/Compaq's High-End and Unix
+ Platform Strategy
+
+ Linux Perspective: HP Acquisition of Compaq Enhances Linux Business
+ for the New Company
+
+ Storage Perspective: HP/Compaq: A Prescription for Storage Success
+
+ Services Perspective: HP/Compaq's Combined IT Services: What Will
+ the Mix Offer Besides Size?
+
+ Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+ All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+ Unauthorized use or reproduction is forbidden.
+The Wayback Machine - https://web.archive.org/web/20021216035926/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010008.htm
+
+
+
+
+                       InSight:
+                       Hewlett-Packard / Compaq
+                       The HP/Compaq Merger: If
+                       There's a Will, There's a Way
+                       September 2001
+                       HP and Compaq customers are worried that the new HP will take too
+                       long to communicate critical product choices to its loyal customer
+                       base. To succeed, HP/ Compaq must focus on customer outreach,
+                       clarity of messages, and marketing execution excellence, all of which
+                       have been largely absent for nearly two years. Moreover, the new
+                       company's outreach programs should start immediately and be
+                       delivered by a retrained sales force.
+                       By focusing its outreach and spending marketing and sales dollars
+                       wisely HP/Compaq could indeed create a powerhouse. In this InSight,
+                       Aberdeen offers advice on how to set such a strategy at the new
+                       HP/Compaq.
+
+                                                           Peter Kastner and Robert Dorin
+
+                                            Click here to read this report
+
+                           Windows, mergers, acquisitions, Compaq, HP, sales marketing,
+                                     market spending, IT customer outreach
+
+
+
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+The Wayback Machine - https://web.archive.org/web/20021216030714/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010005.htm
+
+
+
+
+                       InSight:
+                       Hewlett-Packard / Compaq
+                       Integrating HP and Compaq:
+                       Success Must Stem from the PC
+                       Business
+                       September 2001
+                       Without a healthy PC business, there is no viable long-term future in
+                       HP's acquisition of Compaq. Though some critics may argue that the
+                       newly merged HP/Compaq should divest the PC business as a
+                       millstone, the enterprise and consumer PC business is fundamental to
+                       the success of the acquisition.
+
+                       Aberdeen estimates that Compaq and HP lost more than $300 million
+                       on PCs in Q2 of this year, even while losing market share - an
+                       untenable long-term position. And while most observers focus on the
+                       endless PC industry price war, insiders know the war will be won or
+                       lost on cost containment. This InSight examines HP/Compaq's
+                       emerging consumer IT opportunity, and its cost-reducing integration
+                       plan, which is already underway.
+
+                                                                                  Peter Kastner
+
+                                            Click here to read this report
+
+                       PC, Hewlett Packard, Compaq, consumer IT market
+                       Coverage Area: Personal Information Technology
+
+
+
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+The Wayback Machine - https://web.archive.org/web/20021216031816/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010007.htm
+
+
+
+
+                       InSight:
+                       Hewlett-Packard / Compaq
+                       New HP Should Adopt Compaq's
+                       Wintel Strategy
+                       September 2001
+                       This InSight suggests that HP/Compaq should develop a Wintel
+                       strategy that builds heavily on Compaq's existing Wintel strategy. The
+                       reasons for this suggestion are based on Compaq's strong
+                       relationship with Microsoft, Compaq's position as the world's number
+                       one Intel server vendor, and Compaq's great worldwide Wintel
+                       channel. This strategy, augmented by HP's capabilities in the Wintel
+                       marketplace, should position the new company to displace Dell as the
+                       leader in the Intel server space.
+
+                                                            Tom Manter and Peter Kastner
+
+                                            Click here to read this report
+
+                                    Windows, Wintel, Intel servers, Compaq, HP
+
+
+
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+The Wayback Machine - https://web.archive.org/web/20021216025913/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010002.htm
+
+
+
+
+                       InSight:
+                       Hewlett-Packard / Compaq
+                       Creating Order in HP/Compaq's
+                       High-End and Unix Platform
+                       Strategy
+                       September 2001
+                       The proposed acquisition of Compaq by HP requires some timely
+                       decisions on which operating systems from the group of HP-UX, Tru64
+                       UNIX, OpenVMS, and NonStop Kernel to move forward to the
+                       common Intel Itanium processor platform. Both companies have
+                       already committed to that platform.
+
+                       This InSight suggests a strategy that Aberdeen believes HP/Compaq
+                       should follow - provided that the acquisition is approved - to address
+                       key installed base concerns while charting a deliberate and focused
+                       path to a profitable future. HP-UX has a much larger market share
+                       than Compaq's Tru64 UNIX, and therefore should be the sole strategic
+                       Unix operating system of the merged company. Although OpenVMS
+                       has a large installed base that the new company wants very much to
+                       protect, its maturity limits the probable adoption of that operating
+                       system on a brand-new processor platform. NonStop Kernel, the
+                       operating system for the NonStop Himalaya line of servers, should be
+                       ported to Itanium to continue to leverage its unique attributes.
+                       Collectively, these actions - some admittedly difficult - will deliver the
+                       greatest net benefit to both the company and the bulk of its installed
+                       base.
+
+                                                            Bill Claybrook and Gordon Haff
+
+                                            Click here to read this report
+
+                                 Unix, operating systems, acquisition, Compaq, HP
+
+
+
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+The Wayback Machine - https://web.archive.org/web/20021216040217/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010004.htm
+
+
+
+
+                       InSight:
+                       Hewlett-Packard / Compaq
+                       HP Acquisition of Compaq
+                       Enhances Linux Business for
+                       the New Company
+                       September 2001
+                       The proposed acquisition of Compaq by HP should give a boost to the
+                       Linux and Linux/Unix affinity strategies. While the acquisition appears
+                       to leave HP/Compaq with considerable overlap across Linux and open
+                       source programs, this should not be problematic. With the
+                       appropriate selection of the strongest capabilities from each company,
+                       HP/Compaq can develop a winning competitive Linux program that
+                       can provides advantages that IBM does not currently offer. Moreover,
+                       it would allow the new HP/Compaq to compete head-on with IBM,
+                       benefiting Linux and future customers.
+
+                       This InSight provides a potential strategy that combines the best
+                       capabilities from HP and Compaq and suggests which organizations
+                       from each company should drive the new Linux Program.
+
+                                                                                  Bill Claybrook
+
+                                            Click here to read this report
+
+                             Linux, Linux/Unix affinity, operating systems, HP, Compaq
+
+
+
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+The Wayback Machine - https://web.archive.org/web/20021216031051/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010006.htm
+
+
+
+
+                       InSight:
+                       Hewlett-Packard / Compaq
+                       HP / Compaq: A Prescription for
+                       Storage Success
+                       September 2001
+                       As a result of the proposed HP acquisition of Compaq, combined HP
+                       /Compaq storage could become a net plus to IT buyers, if the right
+                       storage moves are made sooner not later. This InSight discusses what
+                       could and should be done for maximum benefit to storage IT buyers.
+                       A synthesized architectural vision could yield a better roadmap than
+                       either HP or Compaq has on its own. Customers could get a stronger
+                       enterprise and midrange disk storage product lines, and virtualization
+                       and IP-based storage networking benefits far sooner.
+
+                                                                 David Hill and Dan Tanner
+
+                                            Click here to read this report
+
+                        storage, virtualization, IP storage networking, storage management,
+                                                      HP, Compaq
+
+
+
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+The Wayback Machine - https://web.archive.org/web/20021214212604/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010003.htm
+
+
+
+
+                       InSight:
+                       Hewlett-Packard / Compaq
+                       HP/Compaq's Combined IT
+                       Services: What Will the Mix Offer
+                       Besides Size?
+                       September 2001
+                       Although both HP and Compaq have strong IT infrastructure service
+                       offerings, both have been playing catch-up to chief rival IBM in
+                       solutions consulting and systems integration. This Aberdeen InSight
+                       analyzes the significant potential for HP/Compaq to play a major role
+                       in enterprise solutions initiatives and increase both its product and
+                       service revenues in the near term. Additionally, this InSight examines
+                       what kind of supplier HP/Compaq plans to be, current and potential
+                       strategies to become a dominant player in IT services, and how the
+                       company plans to pursue its goal of being "the partner of choice."
+
+                                                                                  Steve Lane
+
+                                            Click here to read this report
+
+                             IT services, consulting, HP, Compaq, acquisitions, systems
+                                            integration, support services
+
+
+
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+

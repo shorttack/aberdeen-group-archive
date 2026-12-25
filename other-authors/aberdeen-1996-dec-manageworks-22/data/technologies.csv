@@ -6,4 +6,4 @@
 "polycenter","POLYCENTER Manager on NetView","application","Digital Equipment Corporation","1990-1998","mature","obsolete","aberdeen-1996-dec-manageworks-22","Higher-end enterprise SNMP platform; ManageWORKS acted as mid-level manager feeding POLYCENTER"
 "hp-openview","HP OpenView","application","Hewlett-Packard","1988-2010","mature","obsolete","aberdeen-1996-dec-manageworks-22","Enterprise SNMP management platform; ManageWORKS could forward traps to OpenView"
 "intel-landesk","Intel LANDesk","application","Intel","1992-present","emerging","active","aberdeen-1996-dec-manageworks-22","Desktop management partner integrated with ManageWORKS; later became LANDESK Software (now Ivanti)"
-"digital-pathworks","Digital PATHWORKS","platform","Digital Equipment Corporation","1987-1998","mature","obsolete","aberdeen-1996-dec-manageworks-22","DEC network OS for VAX/Alpha environments; managed by ManageWORKS"
+"pathworks","Digital PATHWORKS","platform","Digital Equipment Corporation","1987-1998","mature","obsolete","aberdeen-1996-dec-manageworks-22","DEC network OS for VAX/Alpha environments; managed by ManageWORKS"

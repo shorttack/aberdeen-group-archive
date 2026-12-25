@@ -1,5 +1,5 @@
 "tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
-"windows-nt4","Windows NT 4.0","platform","Microsoft","1996-2000","mature","obsolete","2000-is-windows-nt-windows-2000-enterprise-ready-91f2cb","Predecessor to Windows 2000; mainstream support ended 2002"
+"windows-nt-4-0","Windows NT 4.0","platform","Microsoft","1996-2000","mature","obsolete","2000-is-windows-nt-windows-2000-enterprise-ready-91f2cb","Predecessor to Windows 2000; mainstream support ended 2002"
 "windows-2000","Windows 2000","platform","Microsoft","2000-2007","emerging","obsolete","2000-is-windows-nt-windows-2000-enterprise-ready-91f2cb","Released Feb 2000; extended support ended July 2010"
 "active-directory","Active Directory","framework","Microsoft","2000-present","emerging","active","2000-is-windows-nt-windows-2000-enterprise-ready-91f2cb","Introduced in Windows 2000; now dominant enterprise directory service"
 "unix","Unix","platform","Various (IBM AIX, Sun Solaris, HP-UX)","1969-present","mature","legacy-supported","2000-is-windows-nt-windows-2000-enterprise-ready-91f2cb","Enterprise baseline against which NT/2000 was benchmarked"

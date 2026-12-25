@@ -1,0 +1,367 @@
+The Wayback Machine - https://web.archive.org/web/19970604113207/http://www.aberdeen.com:80/secure/proﬁles/1997/tandem/body.htm
+
+
+
+
+                                                  Tandem Computers Incorporated
+                                                  19191 Vallco Parkway
+                                                  Cupertino, CA 95014-2525
+                                                  (408) 285-6000
+
+                                                      Tandem Object Relational Data Mining
+                                                   Architecture: Making The Data Mining Promise
+                                                                     A Reality
+                                                  February 11, 1997 — While many data mining suppliers paint a picture of the
+                                                  impressive power of data mining algorithms, even the best of these tools will
+                                                  fail unless its power is combined with properly cleansed and formatted data and
+                                                  with hardware and software powerful enough to handle compute-intensive data
+                                                  mining applications.
+
+                                                  Recognizing these data mining fundamentals through years of experience in
+                                                  such core information-intensive industries as ﬁnance, retail, insurance, and
+                                                  telecommunications, Tandem has launched the Tandem Object Relational Data
+                                                  Mining architecture. This combination of products and services responds to
+                                                  (and removes) the current labor-intensive need to continually create and
+                                                  maintain specialized data mining databases, and anticipates future requirements
+                                                  to place new data types under the scrutiny of data mining tools.
+
+                                                  At the heart of the announcement is Tandem’s laudable goal of easing the
+                                                  adoption of data mining software into the many opportunity-rich areas of the
+                                                  enterprise. Tandem is creating what could become a de facto standard SQL
+                                                  interface (using SQL extensions) between the data mining tools and the
+                                                  database, whether an object-relational or relational database, and whether
+                                                  Tandem’s NonStop/SQL or a merchant database. Moreover, the company is
+                                                  ﬂeshing out its objectives by
+
+                                                       • Partnering with ﬁve data mining suppliers to integrate best-of-breed data
+                                                       mining software with a relational database;
+
+                                                       • Initiating a series of Object Relational Data Mining solutions packages
+                                                       for credit card marketing, micromerchandising, and claims analysis; and
+
+                                                       • Offering Object Relational Data Mining consulting through its
+                                                       Directional Consulting services organization and a partnership with data
+                                                       mining systems integrator MRJ Technology Solutions.
+
+                                                  This initiative, Aberdeen believes, would drive the algorithm primitives of
+                                                  particular (and different) data mining tools into the database, potentially
+                                                  improving the performance of the data mining tools while saving the data
+                                                  mining suppliers from having to write code. Not only would the Object
+                                                  Relational Data Mining architecture increase the overall reliability of supplier
+                                                  code (a boon to users), it would also encourage data mining suppliers to
+                                                  allocate their resources to more value-added functions than currently possible.
+                                                  Moreover, such an initiative would likely entice more data mining suppliers to
+                                                  get on the fast track to deliver more functionality to their users. And while
+                                                  Tandem’s initiative will not completely eliminate some types of data mining
+                                                  legwork, Aberdeen believes that Tandem’s Object Relational Data Mining
+                                                  architecture would facilitate the enterprise’s ability to substitute tools based on
+                                                  the appropriateness of the algorithm to the particular problem the enterprise is
+                                                  trying to solve.
+
+                                                  The Object Relational Data Mining Architecture
+                                                  Figure 1: Object Relational Data Mining Architecture
+Source: Tandem Computers Incorporated, February 1997
+
+With its Object Relational Data Mining architecture (refer to Figure 1) Tandem
+leverages the strength of its parallel-scalable hardware and software and
+removes many (but not all) of the previously mandatory data management
+hassles that have inhibited most enterprises from adopting data mining and
+reaping its potential rewards. Before most data mining tools can begin to
+observe patterns and relationships in data, enterprise technologists have had to
+extract the data into a separate database, typically as a ﬂat ﬁle, then settle for
+running their chosen tool on a mere subset of enterprise data. As part of the
+process, enterprises have had to massage the data in different ways depending
+on the data mining algorithm in use.
+
+While many data mining algorithms work well, perhaps at their best, against
+small subsets of data, others become more valuable in proportion to the amount
+of data on which they run. Yielding in most cases to either the weakness of the
+tool or the inability of RDBMSs to work in concert with the data mining
+software, enterprises have had to settle for less than a complete answer — and
+just how incomplete is open to interpretation (which should undermine the
+enterprise’s conﬁdence in the results of their data mining exploration).
+
+The Tandem Object Relational Data Mining architecture removes this
+insecurity. The Tandem architecture introduces data-manipulation functions
+into the RDBMS, allowing the enterprise to execute directly against the data
+within the data warehouse, and therefore run the data mining analysis against as
+much data as needed for a particular type of problem. Since Tandem’s data
+mining architecture is based on the Tandem parallel-scalable architecture,
+enterprises can scale up from a Symmetrical Parallel Processing (SMP) to
+Massively Parallel Processing (MPP) platform as the data mining exercise
+demands more performance. The net result is the vastly increased likelihood
+that the enterprise will achieve valid results and deeper insights with the data
+mining effort and the selected data mining tools.
+
+The Value of Integration
+By tying together complex technologies, Tandem’s Object Relational Data
+Mining architecture will lessen the enterprise’s installation burden and jump
+start its data mining initiative. Aberdeen believes that enterprises will be getting
+results sooner than possible with many other data mining architectures.
+
+Toward that end, Tandem has selected ﬁve partners — Angoss Software, Data
+Distilleries, Magnify, NeoVista Solutions, and Syllogic. By integrating this
+breadth of data mining algorithms into the Tandem Object Relational Data
+Mining architecture and thus into the Tandem parallel-scalable architecture, the
+company has created a way to supply one-stop data mining to support
+customers. With Tandem solutions packages and consulting services
+surrounding the architecture, Tandem should be able to satisfy each customer’s
+unique requirements and contribute to transforming data mining into a
+systematic or automated process.
+
+Focus On Database Creation and Maintenance
+Tandem’s Object Relational Data Mining Architecture transforms knowledge
+discovery into a systematic process that also leverages the labor invested in
+related data warehousing projects. With Tandem’s Object Relational Data
+Mining architecture, knowledge discovery and data warehousing can share a
+common, complementary set of tools, methods, and skills. Not only will
+enterprises be able to leverage, for example, transformations from operational
+systems to the data warehouse, the data warehouse can beneﬁt from the data
+scrubbing, or removing data and ﬁeld inconsistencies, among other procedures,
+used for data mining.
+
+Moreover, data mining is only a small part of the overall knowledge discovery
+process. Most of the knowledge discovery process precedes the running of an
+algorithm, consumes the majority of design and implementation resources, and
+ultimately determines whether or not the data mining effort will be successful.
+These crucial parts of the process should include determining what data that
+will likely return the best results; data scrubbing; and "coding" the data, that is,
+formatting the data to work best with an algorithm.
+
+After running the algorithms, enterprises typically review on-screen ﬁndings
+and determine a course of action, which can include re-tuning the data mining
+model and re-running the algorithm.
+Since data mining is a work in progress, database creation is ongoing,
+eventually becoming maintenance. Data mining is iterative, with business users
+revising and changing the model to obtain the best results. Because enterprises
+do not typically turn to data mining for a onetime set of permanent answers,
+data mining results need revalidation periodically, say quarterly or
+semiannually, as updated data becomes available. Data mining is evolutionary;
+new types of data, for example, from an external source, may join with old data
+types in a data mining project. In addition, new algorithms may tackle new
+applications or may work on old applications from a fresh perspective.
+Database maintenance is easier if the architecture can use a portion of the work
+already done.
+
+Since Tandem’s Object Relational Data Mining architecture is tightly coupled
+with Tandem’s ServerWare database, enterprises will not need to learn and use
+a new set of tools, methods, and skills for database creation and maintenance.
+In contrast, managing ﬂat ﬁles requires continual manipulation.
+
+Data Mining Platforms
+Aberdeen ﬁeld experience indicates that enterprises go through a data mining
+life-cycle that is similar to a decision support system’s life-cycle. Projects
+frequently start small and grow as they deliver results, increasing the quantity
+of data and the time to process it. Tandem’s Object Relational Data Mining
+architecture scales to handle this growth process. When available in the third
+quarter of 1997, the Object Relational Data Mining architecture will run on the
+Tandem ServerWare database, which runs on Microsoft Windows NT servers
+— from Tandem or another vendor — or on Tandem NonStop Himalaya
+servers. Enterprises can select the processing size best tailored to their current
+phase in the data mining life-cycle.
+
+Tandem supports RDBMSs from Oracle, Informix, and Microsoft on Tandem’s
+NT servers. Tandem would like these merchant database suppliers to accept the
+proposed Object Relational Data Mining standard, but those suppliers have yet
+to announce their directions.
+
+In the future, Tandem will make the Object Relational Data Mining architecture
+handle complex data types, including such multimedia objects as image, voice,
+and video. Tandem has aligned with Informix to integrate Informix/Illustra
+DataBlade object relational technology on both Windows NT server and
+Himalaya server platforms. Tandem will be compatible to the new ANSI SQL
+standards when released.
+
+Data Mining Services
+Against a backdrop of an increasing need to zero-in on real customer
+motivations and dynamics, many enterprises are nevertheless apprehensive
+about adopting data mining. Not the least of the reasons is data mining’s history
+as an arcane technology usable only by specialists.
+
+Although Tandem’s Object Relational Data Mining architecture will
+signiﬁcantly increase data mining’s mainstream penetration, it can not eliminate
+the enterprise’s need for data mining skills, both business and technological.
+Moreover, enterprises should be wary of inadvertently lowering beneﬁts or
+causing outright project failure.
+
+To help enterprises with these concerns, Tandem rounds out its end-to-end data
+mining solution with Directional Consulting. Because Tandem’s Directional
+Consultants understand the problems and opportunities of data mining, they
+have been able to design and build a data mining environment within 90 days.
+Enterprises work with Directional Consulting throughout the data mining life-
+cycle to establish business direction, deﬁne the project, determine a proof-of-
+concept, perform project tasks, and put the data mining system into production.
+
+Directional Consulting’s charter is knowledge transfer rather than prolonged
+consulting engagements. In addition to seeding the enterprise with the
+intellectual wherewithal to continue the knowledge discovery process, Tandem
+Directional Consultants also leave a software and data-design toolbox, which
+include logical data models and report formats. The enterprise can use these
+tools, which the Directional Consultants used to customize the data mining
+applications, as a guide in other data mining projects.
+
+Moreover, Tandem partners with MRJ Technology Solutions, an integrator
+specializing in the data mining and knowledge discovery process and that has
+enhanced the Directional Consulting Methodology for data mining. With four
+years of commercial data mining experience, MRJ Technology Solutions has a
+core competency in data mining, including a portfolio of data mining tools and
+algorithms. MRJ Technology Solutions applies its technology and methodology
+for the ﬁnancial services, retail, and telecommunications industries. Using these
+skills as the foundation, the integrator is working closely with Tandem to
+implement and market three solutions packages — credit card marketing,
+micromerchandising, and claims analysis (see below). In addition, Tandem and
+MRJ Technology Solutions are working together with several international
+customers on data mining projects.
+
+Target Industries Beneﬁt
+Continuing competitive pressures squeeze margins and compel enterprises to
+search for new ways to increase proﬁtability. To do this, enterprises can use
+data mining techniques against large databases to help develop valuable and
+actionable ideas. In particular, large customer databases, such as those found
+with credit card issuers, retailers, and insurance companies, are fertile ground
+for applying data mining technology. The potential beneﬁt to each of these
+three industries, combined with Tandem’s expertise in each industry, has lead
+Tandem to target credit card marketing, micromerchandising and claims
+analysis for the ﬁrst three Tandem Object Relational Data Mining solutions
+packages.
+
+The solutions packages combine the enterprise’s choice of data mining tools,
+the ServerWare database, a Windows NT or Himalaya hardware platform, and
+Tandem’s consulting services. In addition to a methodology, Directional
+Consulting and MRJ Technology Solutions bring software and data models
+tailored to a speciﬁc vertical industry; these serve as the foundation for
+customization, thus speeding up the time required to get the solution up and
+running.
+
+The consultants help line-of-business users focus on business-driven data
+mining. For example, a series of pre-built sample marketing reports for credit
+card issuers serves as a starting point for helping enterprises think through
+speciﬁc application requirements. Technologists use this information to create a
+logical data model for customer-speciﬁc requirements and then create a
+physical data model tuned for performance. These serve as the foundation to
+uncovering correlations and patterns left unrevealed by more traditional
+applications in this segment. Moreover, each of the three solutions packages
+requires running data mining algorithms against large databases. The Object
+Relational Data Mining architecture facilitates running this large data-set
+analysis and eliminates the performance bottlenecks that would prohibit the
+exploration.
+
+Although Tandem is working on other solutions, it currently offers the
+following three solutions packages:
+
+Credit card marketing tackles the numerous proﬁtability issues of credit card
+issuers who want to stimulate card use in targeted markets, prevent proﬁtable
+customers from defecting to competitors, price services higher for customers
+who have a higher risk, and improve marketing-campaign response rates.
+
+Micromerchandising performs market basket analysis (showing what products
+customers often purchase together) for cross-selling promotions and for
+conveniently grouping items in a store.
+
+Claims Analysis provides the means for the claims business unit of an insurance
+company to process claims more efﬁciently, as well as help ﬁnd the optimum
+settlement for each claim, detect fraud, and more accurately access risk.
+
+Credit card marketing, micromerchandising, and claims analysis will be
+available with the Object Relational Data Mining technology in the third
+quarter of 1997, but are available now without the SQL extensions.
+
+Tandem’s Data Mining Partners
+Tandem selected its ﬁve initial partners to give enterprises a full spectrum of
+data mining algorithms that are able to use Tandem’s parallel-scalable
+environment. Each of Tandem’s data mining partners includes a different mix
+of algorithms and target applications. In addition to this already comprehensive
+set of tools, Tandem is preparing to work with other data mining algorithms as
+well as customers’ own algorithms. The ﬁrst partners are
+
+     • ANGOSS Software (KnowledgeSEEKER), decision-tree algorithms for
+     applications such as fraud detection, target marketing, and risk
+     management;
+
+     • Data Distilleries (Data Surveyor), decision-tree algorithms for database
+     marketing;
+
+     • Magnify (PATTERN: Detect), for detecting fraud, and PATTERN: Proﬁt,
+     for predicting the delinquency, bankruptcy, credit usage, and proﬁtability
+     of customers, focuses on ﬁnancial services using data mining algorithms
+     with very large data sets;
+
+     • NeoVista Solutions (Decision Series suite), pattern discovery tools for the
+     retail, insurance, telecommunications, and healthcare markets; and
+
+     • Syllogic (Syllogic Datamining Tool/MP), a set of data mining algorithms
+     focused on ﬁnance, transportation, and government.
+
+Solving many data mining problems often requires the interrelated work of
+more than one data mining algorithm. The strength of the Object Relational
+Data Mining architecture is its ability to include within the architecture
+numerous data mining tools from suppliers (and customers’ in-house-built
+algorithms). Within the spectrum of data mining tools provided by Tandem’s
+partners, enterprises should be able to ﬁnd the algorithm appropriate for the
+task.
+Summary Observations
+Tandem’s announcement of the Object Relational Data Mining architecture
+signals that the path is now clear to apply the knowledge discovery process
+with the ease that business users expect elsewhere. This process can be labor-
+intensive, demanding sophisticated data management techniques. Moreover,
+data mining results are directly linked to the enterprise’s ability to manage
+large, perhaps more complex, data sets and to applying various algorithms to
+the project.
+
+Enterprises want a solution to their knowledge discovery needs — not a set of
+disparate technologies that they can cobble together but only with great
+difﬁculty. With its Object Relational Data Mining architecture, Tandem is
+confronting data knowledge problem areas and offering users and suppliers of
+data mining tools the opportunity to embrace its architecture as a de facto
+standard. Moreover, Tandem is offering up its SQL extensions to merchant
+RDBMS suppliers.
+
+Tandem couples its original strengths in parallel architectures with a strong mix
+of data mining supplier partnerships, application-speciﬁc packages, and
+consulting services. Aberdeen believes that Tandem’s Object Relational Data
+Mining architecture will be particularly effective for knowledge discovery and
+data mining that requires large data sets, typically representing a complex
+business, and that may yield results to a variety of data mining algorithms.
+However, the Object Relational Data Mining architecture will deliver
+signiﬁcant beneﬁts to enterprises with various types of data a sets — from
+large, relatively simple data to small complex data sets. Using the Tandem
+ServerWare database, the Object Relational Data Mining architecture scales in
+cost-sensitive increments from Windows NT to high-end parallel-scalable
+Himalaya systems.
+
+Those enterprises considering knowledge discovery and data mining, Aberdeen
+believes, can look to Tandem’s Object Relational Data Mining architecture as
+an end-to-end enterprise weapon for preparing the data and gleaning business-
+enhancing insights for competitive advantage.
+
+
+
+
+   AberdeenGroup,
+                               Contact Information:
+   Inc.
+                               Susan Rinehart, Client Services Manager(direct #:
+   One Boston Place
+                               617.854.5212)
+   Boston,
+                               David Borde, Marketing Manager (direct #:
+   Massachusetts
+                               617.854.5226)
+   02108 USA
+                               Email: rinehart@aberdeen.com or
+   Tel: 617.723.7890
+                               borde@aberdeen.com
+   Fax: 617.723.7897
+
+
+
+     This Document is for Electronic Distribution
+                        Only
+       -- REPRODUCTION PROHIBITED --
+Copyright 1997 Aberdeen Group, Inc., Boston, Massachusetts
+The trademarks and registered trademarks of the corporations mentioned in this publication are
+the property of their respective holders. Unless otherwise noted, the entire contents of this
+publication are copyrighted by Aberdeen Group, Inc. and may not be reproduced, stored in a
+retrieval system, or transmitted in any form or by any means without prior written consent of
+the publisher.
+

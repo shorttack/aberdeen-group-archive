@@ -1,0 +1,320 @@
+The Wayback Machine - https://web.archive.org/web/19991004043403/http://aberdeen.com:80/ab_company/hottopics/itusage/itusage.htm
+
+
+
+
+ Overview                Industry Dynamics in U.S. IT Usage and Spending, 1998
+ Table of                Price: $995
+ Contents                Published: December 1998
+                         Pages: 106
+ Executive
+ Summary                 In a new 106-page report, Industry Dynamics in U.S. IT Usage and Spending, 1998, Aberdeen analyzes the commercial use of information technology by vertical
+                         industry and reveals how much each industry is spending on IT. Combining qualitative and quantitative research, the report delineates IT trends in the following vertical
+ Vertical Markets        industries:
+ Profiled
+                               Financial services
+                               Process manufacturing
+ Links
+                               Discrete manufacturing
+                               Retail and hospitality
+ Order this
+                               Wholesale trade
+ Report
+                               Transportation and travel
+                               Communications and information
+                               Energy and utilities
+                               Health and social services
+                               Business services
+                               Other commercial IT spending
+
+                         For each of these industries, Aberdeen presents
+
+                               A correlation of overall IT spending and IT as a proportion of total revenue to other industry groups;
+                               A dissection of industry spending by type (internal vs. external, hardware vs. software and services);
+                               An analysis of industry spending by size of enterprise; and,
+                               A discussion of key trends in each industry covered.
+
+                         The report introduces unique Aberdeen barometers that track use of the Internet, mainframes, and outsourcing; the deployment of new technologies; and the short-term
+                         growth potential for IT spending.
+
+                         Research for Industry Dynamics in U.S. IT Usage and Spending, 1998 was based on a combination of primary and secondary sources, including a special phone, fax,
+                         and Internet survey administered in the autumn of 1998.
+
+                         Average IT Spending/Revenue Ratio by Industry
+
+
+
+
+                                                                                                                                                                Source: Aberdeen, December 1998
+
+                                                                                            Order this report by clicking here
+                                                                                  or order by phone by calling toll free (800) 577 7891.
+
+
+
+Aberdeen Group, One Boston Place, Boston, MA 02108
+All material copyright © 1996-1999 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+The Wayback Machine - https://web.archive.org/web/20000407225212/http://aberdeen.com:80/ab_company/hottopics/itusage/itusage_toc.htm
+
+
+
+
+Overview           Industry Dynamics in U.S. IT Usage and Spending, 1998
+Table of           Executive Summary
+Contents           Key Aberdeen Findings
+                   Financial Services
+Executive                Market Overview
+Summary                  IT Characteristics
+                         IT Barometers
+                   Process Manufacturing
+Vertical Markets         Market Overview
+Profiled                 IT Characteristics
+                         IT Barometers
+Links              Discrete Manufacturing
+                         Market Overview
+Order this               IT Characteristics
+Report                   IT Barometers
+                   Retail and Hospitality
+                         Market Overview
+                         IT Characteristics
+                         IT Barometers
+                   Wholesale Trade
+                         Market Overview
+                         IT Characteristics
+                         IT Barometers
+                   Transportation and Travel
+                         Market Overview
+                         IT Characteristics
+                         IT Barometers
+                   Communications and Information
+                         Market Overview
+                         IT Characteristics
+                         IT Barometers
+                   Energy and Utilities
+                         Market Overview
+                         IT Characteristics
+                         IT Barometers
+                   Health and Social Services
+                         Market Overview
+                         IT Characteristics
+                         IT Barometers
+                   Business Services
+                         Market Overview
+                         IT Characteristics
+                         IT Barometers
+                   Other Commercial IT Spending
+                         Market Overview
+                         IT Characteristics
+                         IT Barometers
+
+                   Aberdeen Vertical Market Groupings by 1997 North American Industry Classification System (NAICS) Codes
+
+                   Aberdeen Vertical Market Groupings by 1987 Standard Industry Classification (SIC) Codes
+
+                   Survey Instrument for Aberdeen Industry IT Usage and Spending Survey (Autumn 1998)
+
+                   List of Figures
+
+                   Figure 1: U.S. Commercial IT Spending by Industry Group and Type (1998)
+                   Figure 2: U.S. IT Spending by Commercial Industry Group (1998)
+
+                   Figure 3: U.S. External Commercial IT Spending by Industry Group (1998)
+
+                   Figure 4: U.S. Company Revenue by Commercial Industry Group (1998)
+
+                   Figure 5: Average IT Spending/Revenue by Industry Group (1998)
+
+                   Figure 6: Total U.S. Commercial Revenue by Enterprise Size (1998)
+
+                   Figure 7: U.S. Commercial IT Spending by Enterprise Size (1998)
+
+                   Figure 8: Total U.S. Tier One IT Spending by Industry Group (1998)
+
+                   Figure 9: Total U.S. Tier Two IT Spending by Industry Group (1998)
+
+                   Figure 10: Total U.S. Tier Three IT Spending by Industry Group (1998)
+
+                   Figure 11: U.S. Commercial IT Spending by Budget Area (1998)
+
+                   Figure 12: Aberdeen Barometer for Internet Use by U.S. Commercial Industry Group (1998)
+
+                   Figure 13: Aberdeen Barometer for New Technology Use by U.S. Commercial Industry Group (1998)
+
+                   Figure 14: Aberdeen Barometer for Mainframe Use by U.S. Commercial Industry Group (1998)
+
+                   Figure 15: Aberdeen Barometer for Outsourcing Use by U.S. Commercial Industry Group (1998)
+
+                   Figure 16: Aberdeen Barometer for Short-Term IT Budget Growth Potential by U.S. Commercial Industry Group (1998)
+Figure 17: U.S. Financial Services Revenue by Enterprise Size (1998)
+
+Figure 18: U.S. Financial Services IT Spending by Enterprise Size (1998)
+
+Figure 19: U.S. IT/Revenue for Financial Services Vs. Commercial Average (1998)
+
+Figure 20: U.S. Financial Services IT Spending by Budget Area (1998)
+
+Figure 21: Aberdeen IT Barometers for Financial Services (1998)
+
+Figure 22: U.S. Process Manufacturing Revenue by Enterprise Size (1998)&#9;
+
+Figure 23: U.S. Process Manufacturing IT Spending by Enterprise Size (1998)
+
+Figure 24: U.S. IT/Revenue for Process Manufacturing Vs. Commercial Average (1998)
+
+Figure 25: U.S. Process Manufacturing IT Spending by Budget Area (1998)
+
+Figure 26: Aberdeen IT Barometers for Process Manufacturing (1998)
+
+Figure 27: U.S. Discrete Manufacturing Revenue by Enterprise Size (1998)
+
+Figure 28: U.S. Discrete Manufacturing IT Spending by Enterprise Size (1998)
+
+Figure 29: U.S. IT/Revenue for Discrete Manufacturing Vs. Commercial Average (1998)
+
+Figure 30: U.S. Discrete Manufacturing IT Spending by Budget Area (1998)
+
+Figure 31: Aberdeen IT Barometers for Discrete Manufacturing (1998)
+
+Figure 32: U.S. Retail and Hospitality Revenue by Enterprise Size (1998)
+
+Figure 33: U.S. Retail and Hospitality IT Spending by Enterprise Size (1998)
+
+Figure 34: U.S. IT/Revenue for Retail and Hospitality Vs. Commercial Average (1998)
+
+Figure 35: U.S. Retail and Hospitality IT Spending by Budget Area (1998)&#9;
+
+Figure 36: Aberdeen IT Barometers for Retail and Hospitality (1998)
+
+Figure 38: U.S. Wholesale Trade Revenue by Enterprise Size (1998)
+
+Figure 38: U.S. Wholesale Trade IT Spending by Enterprise Size (1998)
+
+Figure 39: U.S. IT/Revenue for Wholesale Trade Vs. Commercial Average (1998)
+
+Figure 40: U.S. Wholesale Trade IT Spending by Budget Area (1998)
+
+Figure 41: Aberdeen IT Barometers for Wholesale Trade (1998)
+
+Figure 42: U.S. Transportation and Travel Revenue by Enterprise Size (1998)
+
+Figure 43: U.S. Transportation and Travel IT Spending by Enterprise Size (1998)
+
+Figure 44: U.S. IT/Revenue for Transportation and Travel Vs. Commercial Average (1998)
+
+Figure 45: U.S. Transportation and Travel IT Spending by Budget Area (1998)
+
+Figure 46: Aberdeen IT Barometers for Transportation and Travel (1998)
+
+Figure 47: U.S. Communications and Information Revenue by Enterprise Size (1998)
+
+Figure 48: U.S. Communications and Information IT Spending by Enterprise Size (1998)
+
+Figure 49: U.S. IT/Revenue for Communications and Information Vs. Commercial Average (1998)
+
+Figure 50: U.S. Communications and Information IT Spending by Budget Area (1998)
+
+Figure 51: Aberdeen IT Barometers for Communications and Information (1998)
+
+Figure 52: U.S. Energy and Utilities Revenue by Enterprise Size (1998)
+
+Figure 53: U.S. Energy and Utilities IT Spending by Enterprise Size (1998)
+
+Figure 54: U.S. IT/Revenue for Energy and Utilities Vs. Commercial Average (1998)
+
+Figure 55: U.S. Energy and Utilities IT Spending by Budget Area (1998)
+
+Figure 56: Aberdeen IT Barometers for Energy and Utilities (1998)
+
+Figure 57: U.S. Healthcare and Social Services Revenue by Enterprise Size (1998)
+
+Figure 58: U.S. Healthcare and Social Services IT Spending by Enterprise Size (1998)
+
+Figure 59: U.S. IT/Revenue for Healthcare and Social Services Vs. Commercial Average (1998)
+
+Figure 60: U.S. Healthcare and Social Services IT Spending by Budget Area (1998)
+
+Figure 61: Aberdeen IT Barometers for Healthcare and Social Services (1998)
+
+Figure 62: U.S. Business Services Revenue by Enterprise Size (1998)
+
+Figure 63: U.S. Business Services IT Spending by Enterprise Size (1998)
+
+Figure 64: U.S. IT/Revenue for Business Services Vs. Commercial Average (1998)
+
+Figure 65: U.S. Business Services IT Spending by Budget Area (1998)
+                         Figure 66: Aberdeen IT Barometers for Business Services (1998)
+
+                         Figure 67: U.S. Other Commercial Revenue by Enterprise Size (1998)
+
+                         Figure 68: U.S. Other Commercial IT Spending by Enterprise Size (1998)
+
+                         Figure 69: U.S. IT/Revenue for Other Commercial Vs. Commercial Average (1998)
+
+                         Figure 70: U.S. Other Commercial IT Spending by Budget Area (1998)
+
+                         Figure 71: Aberdeen IT Barometers for Other Commercial Enterprises (1998)
+
+                                                                    Order this report by clicking here
+                                                          or order by phone by calling toll free (800) 577 7891.
+
+
+
+Aberdeen Group, One Boston Place, Boston, MA 02108
+All material copyright © 1996-1999 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+The Wayback Machine - https://web.archive.org/web/20000407163000/http://aberdeen.com:80/ab_company/hottopics/itusage/itusage_about.htm
+
+
+
+
+ Overview                 Industry Dynamics in U.S. IT Usage and Spending, 1998
+ Table of                 This Report presents an overview of commercial computing in the United States by industry. It offers readers:
+ Contents
+                                A breakdown of U.S. information technology (IT) spending by industry;
+ Executive                      A dissection of industry spending by type (internal vs. external, hardware vs. software and services);
+ Summary                        An analysis of industry spending by size of enterprise; and,
+                                Discussions of key trends in each industry covered, including unique Aberdeen barometers that track use of the Internet, mainframes, and outsourcing; the
+ Vertical Markets               deployment of new technologies; and the short-term growth potential for IT spending.
+ Profiled
+                          The Report represents the latest installment in Aberdeen’s commitment to analyzing and articulating a major transition in the development of IT. Over the decade that
+                          Aberdeen has been analyzing the business uses of IT, we have noted the growing, increasingly widespread attention to the industries in which the users of IT participate.
+ Links                    We believe that several factors have combined to generate this interest:
+
+ Order this                     IT has become more than a tool to effect certain ends — it is now the medium through which much of the U.S. economy flows. As IT becomes more central to the
+ Report                         functioning of companies, unique industry-specific business processes become inexorably intertwined with the operation of technology.
+                                In the late 1980s and 1990s, concerns about a perceived gap between technology investments and productivity gains led many CEOs to press their information
+                                systems (IS) managers to learn more about the businesses they served. Although the "productivity paradox" argument apparently stalled in the breakdown lane of the
+                                "information superhighway" metaphor, it has nevertheless nurtured a new breed of IT leaders closely attuned to the business requirements of their companies.
+                                The turmoil among traditional full-service systems suppliers has prompted them to organize their sales, marketing, and development efforts to keep closer to their
+                                customers. IBM, for example, shifted from a geographic to an industry alignment for its sales force, and even assigned members of its vaunted R&D arm to industry
+                                teams to focus development efforts to meet specific business needs.
+                                Other systems suppliers could no longer afford to service all segments of the economy and have tightened their focus on industries where they have been successful
+                                in the past. NCR, for example, has over the past two years effected a transition from "general-purpose" vendor to a specialist in the financial, retail, and
+                                communications industries.
+                                The passage from proprietary to industry-standard operating environments and from mainframe-centric shops to distributed enterprise computing (coupled with a
+                                nudge from the Y2K crisis) has shifted the emphasis from homegrown code to packaged software. As a consequence, industry expertise that had previously been the
+                                responsibility of each individual IS organization now had to be built into software products. The 1990s have therefore seen an explosion of industry-specific software
+                                companies with applications designed to solve one or more specific business issues.
+                                While the recent efflorescence of Enterprise Business Applications (EBAs), especially Enterprise Resource Planning (ERP) programs, has sometimes seemed to
+                                move in the opposite direction from the emphasis on industry-specific point products, it has also reinforced the new vertical accent in applications. The designers and
+                                implementers of ERP programs are now aware that they need to integrate activities unique to each business in addition to the horizontal processes that all
+                                organizations share (e.g., finance and human resources). Major suppliers such as SAP, PeopleSoft, Baan, and Oracle have therefore introduced a broad spectrum of
+                                industry-related subsets to their principal product lines. Similarly, the professional services companies specializing in EBA implementation are typically organized
+                                along industry lines.
+
+                          In recognition of this trend, Aberdeen has established Aberdeen Industry Service (AIS) modules in addition to its traditional technology-oriented practice areas. Currently
+                          Aberdeen offers practices specializing in the healthcare, utilities, retail, and telecommunications industries.
+
+                          This Report establishes benchmarks for future AIS research at Aberdeen. A separate report is scheduled for early 1999, profiling major suppliers’ vertical market
+                          organizations and strategies.
+
+                                                                                            Order this report by clicking here
+                                                                                  or order by phone by calling toll free (800) 577 7891.
+
+
+
+Aberdeen Group, One Boston Place, Boston, MA 02108
+All material copyright © 1996-1999 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+

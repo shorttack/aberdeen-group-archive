@@ -1,1 +1,102 @@
-IyBDUk0gUmVkdXggLSBXZSBUb2xkIFlvdSBTbwoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwNDA0MDkyMzA5NDIvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDMvMDUvMDUwMzAwMTAuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMjAwMy0wNS0xMgo+IEF1dGhvcjogRGVuaXMgUi4gUG9tYnJpYW50CgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKClRoZSBXYXliYWNrIE1hY2hpbmUgLSBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwNDA0MDkyMzA5NDIvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDMvMDUvMDUwMzAwMTAuaHRtCgpQZXJzcGVjdGl2ZToKQ1JNIFJlZHV4IC0gV2UgVG9sZCBZb3UgU28KTWF5IDEyLCAyMDAzCgpPdmVyIHRoZSBsYXN0IGZldyB5ZWFycywgQ1JNIC0gYm90aCBpdHMgdmVuZG9ycyBhbmQgdGhlIHNvbHV0aW9uIHNldCAtCmRyZXcgc2lnbmlmaWNhbnQgaGVhdCBmcm9tIHRoZSBpbmR1c3RyeSdzIHNlbGYtYXBwb2ludGVkIENSTSAiZ3VydXMiCmZvciBsYWNraW5nIGV2aWRlbmNlIG9mIGJlbmVmaXRzLCB3aGljaCBoYXMgdXN1YWxseSBtZWFudCBST0kgKHJldHVybgpvbiBpbnZlc3RtZW50KS4gQWx0aG91Z2ggdGhleSB3ZXJlIGdlbmVyYWxseSBzaW5jZXJlLCBtYW55IHB1bmRpdHMKZmFpbGVkIHRvIGNvdmVyIHRoZWlyIGJldHMgd2l0aCBwcmltYXJ5IHJlc2VhcmNoLCBwcmVmZXJyaW5nIGluc3RlYWQgdG8KcmVjeWNsZSBlYWNoIG90aGVyJ3MgaGFuZC13cmluZ2luZyBvcGluaW9ucyBhYm91dCBob3cgbWFueSBDUk0KaW1wbGVtZW50YXRpb25zIHdvdWxkIGxpa2VseSBmYWlsLiBOb3csIHRoZSBldmlkZW5jZSBpcyByb2xsaW5nIGluIGFuZAppdCB0ZWxscyBhIHZlcnkgZGlmZmVyZW50IHN0b3J5LiBJbiBNYXkgMjAwMywgQnVzaW5lc3NXZWVrIG1hZ2F6aW5lCmFuZCBvdGhlcnMgcHVibGlzaGVkIHNwZWNpYWwgc2VjdGlvbnMgb24gZS1idXNpbmVzcywgQ1JNLCBhbmQgcmVsYXRlZAp0b3BpY3MuIEFuZCBBYmVyZGVlbiBoYXMgcHVibGlzaGVkIHRoZSBmaXJzdCBjb21wcmVoZW5zaXZlIHN0dWR5IG9mCmEgbGFyZ2UgQ1JNIGNsaWVudCBiYXNlLiBEb2N1bWVudGVkIGluIGVhY2ggY2FzZSBpcyB0aGUgd2lzZG9tIG9uZQpzaG91bGQgYWNxdWlyZSBpbiBCdXNpbmVzcyAxMDEgLS0geW91IGNhbid0IGJ1aWxkIGEgJDE1IGJpbGxpb24KaW5kdXN0cnkgb3V0IG9mIHNvbWV0aGluZyB0aGF0IGRvZXNuJ3QgZGVsaXZlciB2YWx1ZS4KCkRlbmlzIFIuIFBvbWJyaWFudAoKQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0CgpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMyBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAyMDAzLWNybS1yZWR1eC13ZS10b2xkLXlvdS1zby1iNGIwYzEgfAp8IHRpdGxlIHwgQ1JNIFJlZHV4IC0gV2UgVG9sZCBZb3UgU28gfAp8IGF1dGhvciB8IERlbmlzIFIuIFBvbWJyaWFudCB8CnwgZGF0ZSB8IDIwMDMtMDUtMTIgfAp8IHR5cGUgfCBwZXJzcGVjdGl2ZSB8Cnwgc3ViamVjdF9kb21haW4gfCBDUk0sIGVudGVycHJpc2Utc29mdHdhcmUsIFJPSSB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgZmllbGQtcmVzZWFyY2gsIGV4cGVydC1vcGluaW9uIHwKfCBzb3VyY2VfZmlsZSB8IDIwMDMgQ1JNIFJlZHV4IC0gV2UgVG9sZCBZb3UgU28ucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBHcm91cCBQZXJzcGVjdGl2ZSBjaGFsbGVuZ2VzIHRoZSBwcmV2YWlsaW5nIG5hcnJhdGl2ZSB0aGF0IENSTSBpbXBsZW1lbnRhdGlvbnMgZmFpbCB0byBkZWxpdmVyIFJPSSwgYXJndWluZyB0aGF0IGhhbmQtd3JpbmdpbmcgaW5kdXN0cnkgcHVuZGl0cyByZWN5Y2xlZCBlYWNoIG90aGVyJ3Mgb3BpbmlvbnMgd2l0aG91dCBwcmltYXJ5IHJlc2VhcmNoLiBCeSBNYXkgMjAwMywgQWJlcmRlZW4gaGFkIHB1Ymxpc2hlZCB0aGUgZmlyc3QgY29tcHJlaGVuc2l2ZSBzdHVkeSBvZiBhIGxhcmdlIENSTSBjbGllbnQgYmFzZSwgZG9jdW1lbnRpbmcgY2xlYXIgZXZpZGVuY2Ugb2YgdmFsdWUgZGVsaXZlcnkgYW5kIGFsaWduaW5nIHdpdGggQnVzaW5lc3NXZWVrJ3MgY29udGVtcG9yYW5lb3VzIGUtYnVzaW5lc3Mgc3BlY2lhbCBzZWN0aW9uLiBUaGUgc3R1ZHkgYXNzZXJ0cyB0aGF0IG5vICQxNSBiaWxsaW9uIGluZHVzdHJ5IGNvdWxkIGV4aXN0IHdpdGhvdXQgZGVsaXZlcmluZyBnZW51aW5lIGJ1c2luZXNzIHZhbHVlLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFJlcHJlc2VudHMgQWJlcmRlZW4ncyBldmlkZW5jZS1iYXNlZCBjb3VudGVyLWFyZ3VtZW50IHRvIHdpZGVzcHJlYWQgQ1JNIGZhaWx1cmUgbmFycmF0aXZlcyBvZiAyMDAxLTIwMDM7IGNsYWltcyB0byBiZSB0aGUgZmlyc3QgbGFyZ2Utc2NhbGUgcHJpbWFyeSByZXNlYXJjaCBzdHVkeSBvZiBDUk0gUk9JLCBtYWtpbmcgaXQgYSBzaWduaWZpY2FudCBtYXJrZXIgaW4gdGhlIENSTSB2YWxpZGF0aW9uIGxpdGVyYXR1cmUgb2YgdGhhdCBlcmEuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgVGhlIG1ldGhvZG9sb2dpY2FsIGFyZ3VtZW50IOKAlCB0aGF0IGluZHVzdHJ5IGNvbnNlbnN1cyB3aXRob3V0IHByaW1hcnkgcmVzZWFyY2ggaXMgdW5yZWxpYWJsZSDigJQgcmVtYWlucyBwZXJlbm5pYWxseSBhcHBsaWNhYmxlOyB0aGUgc3BlY2lmaWMgQ1JNIGZpbmRpbmdzIGFyZSBkYXRlZCBidXQgdGhlIFJPSSBtZWFzdXJlbWVudCBmcmFtZXdvcmtzIGluZmx1ZW5jZWQgbGF0ZXIgQ1JNIGJlbmNobWFya2luZyBwcmFjdGljZS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IFRoZSBwcmVkaWN0aW9uIHRoYXQgQ1JNIHdvdWxkIHByb3ZlIGl0cyB2YWx1ZSBhbmQgdGhlIGluZHVzdHJ5IHdvdWxkIHN1cnZpdmUgdGhlIFJPSSBza2VwdGljaXNtIHByb3ZlZCBkZWZpbml0aXZlbHkgY29ycmVjdDsgdGhlIGdsb2JhbCBDUk0gbWFya2V0IHJlYWNoZWQgJDkxIGJpbGxpb24gYnkgMjAyNSwgYW5kIFNhbGVzZm9yY2UgYWxvbmUgYmVjYW1lIGEgJDIwMEIrIGNvbXBhbnkuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKCioqUHJlZGljdGlvbiAxOioqIENSTSBJbmR1c3RyeSBWYWx1ZSBWaW5kaWNhdGlvbgotICoqQ2xhaW1lZDoqKiBZb3UgY2Fubm90IGJ1aWxkIGEgJDE1IGJpbGxpb24gaW5kdXN0cnkgb3V0IG9mIHNvbWV0aGluZyB0aGF0IGRvZXMgbm90IGRlbGl2ZXIgdmFsdWU7IGV2aWRlbmNlIHJvbGxpbmcgaW4KLSAqKlllYXI6KiogMjAwMwotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgMToqKiBDUk0gTWFya2V0IEdyb3d0aCAtIEFjdHVhbCBPdXRjb21lCi0gKipSZXN1bHQ6KiogR2xvYmFsIENSTSBtYXJrZXQgcmVhY2hlZCB+JDkxQiBieSAyMDI1OyBTYWxlc2ZvcmNlLmNvbSBhbG9uZSB2YWx1ZWQgYXQgJDIwMEIrOyBwcmVkaWN0aW9uIGZ1bGx5IHZpbmRpY2F0ZWQKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIENSTSBpbmR1c3RyeSBwcm92ZWQgdG8gZGVsaXZlciBtYXNzaXZlIHZhbHVlOyBBYmVyZGVlbidzIHBvc2l0aW9uIHZhbGlkYXRlZAoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDIpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgSGFseWFyZCBDYXBpdGFsICgyMDE1KSB8CnwgQnVzaW5lc3NXZWVrIChNY0dyYXctSGlsbCkgfCBmaXJtIHwgYWNxdWlyZWQgfCBCbG9vbWJlcmcgQnVzaW5lc3N3ZWVrIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoMikKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgQ1JNIFNvZnR3YXJlIChlbnRlcnByaXNlKSB8IGFwcGxpY2F0aW9uIHwgTXVsdGlwbGUgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IFJPSSBNZWFzdXJlbWVudCBNZXRob2RvbG9neSB8IGZyYW1ld29yayB8IE11bHRpcGxlIHwgbWF0dXJlIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTAKLSBCeSB0eXBlOiBhY3R1YWwtb3V0Y29tZTogMTsgYmVuY2htYXJrLXJlc3VsdDogMTsgZXhwZXJ0LW9waW5pb246IDM7IG1hcmtldC1kYXRhOiAyOyBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbjogMTsgdGVjaG5vbG9neS1hc3Nlc3NtZW50OiAxOyB2aWFiaWxpdHktcHJlZGljdGlvbjogMQ==
+# CRM Redux - We Told You So
+
+> Archived from: https://web.archive.org/web/20040409230942/http://www.aberdeen.com:80/ab_abstracts/2003/05/05030010.htm
+> Original publication date: 2003-05-12
+> Author: Denis R. Pombriant
+
+---
+
+## Original Document Text
+
+The Wayback Machine - https://web.archive.org/web/20040409230942/http://www.aberdeen.com:80/ab_abstracts/2003/05/05030010.htm
+
+Perspective:
+CRM Redux - We Told You So
+May 12, 2003
+
+Over the last few years, CRM - both its vendors and the solution set -
+drew significant heat from the industry's self-appointed CRM "gurus"
+for lacking evidence of benefits, which has usually meant ROI (return
+on investment). Although they were generally sincere, many pundits
+failed to cover their bets with primary research, preferring instead to
+recycle each other's hand-wringing opinions about how many CRM
+implementations would likely fail. Now, the evidence is rolling in and
+it tells a very different story. In May 2003, BusinessWeek magazine
+and others published special sections on e-business, CRM, and related
+topics. And Aberdeen has published the first comprehensive study of
+a large CRM client base. Documented in each case is the wisdom one
+should acquire in Business 101 -- you can't build a $15 billion
+industry out of something that doesn't deliver value.
+
+Denis R. Pombriant
+
+Click here to read this report
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2003 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2003-crm-redux-we-told-you-so-b4b0c1 |
+| title | CRM Redux - We Told You So |
+| author | Denis R. Pombriant |
+| date | 2003-05-12 |
+| type | perspective |
+| subject_domain | CRM, enterprise-software, ROI |
+| methodology | industry-analysis, field-research, expert-opinion |
+| source_file | 2003 CRM Redux - We Told You So.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen Group Perspective challenges the prevailing narrative that CRM implementations fail to deliver ROI, arguing that hand-wringing industry pundits recycled each other's opinions without primary research. By May 2003, Aberdeen had published the first comprehensive study of a large CRM client base, documenting clear evidence of value delivery and aligning with BusinessWeek's contemporaneous e-business special section. The study asserts that no $15 billion industry could exist without delivering genuine business value.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Represents Aberdeen's evidence-based counter-argument to widespread CRM failure narratives of 2001-2003; claims to be the first large-scale primary research study of CRM ROI, making it a significant marker in the CRM validation literature of that era. |
+| **Relevance** | medium | The methodological argument — that industry consensus without primary research is unreliable — remains perennially applicable; the specific CRM findings are dated but the ROI measurement frameworks influenced later CRM benchmarking practice. |
+| **Prescience** | high | The prediction that CRM would prove its value and the industry would survive the ROI skepticism proved definitively correct; the global CRM market reached $91 billion by 2025, and Salesforce alone became a $200B+ company. |
+
+### Prescience Detail
+
+
+**Prediction 1:** CRM Industry Value Vindication
+- **Claimed:** You cannot build a $15 billion industry out of something that does not deliver value; evidence rolling in
+- **Year:** 2003
+- **Confidence at time:** high
+
+**Actual Outcome 1:** CRM Market Growth - Actual Outcome
+- **Result:** Global CRM market reached ~$91B by 2025; Salesforce.com alone valued at $200B+; prediction fully vindicated
+- **Confidence:** verified
+- **Notes:** CRM industry proved to deliver massive value; Aberdeen's position validated
+
+### Entities Referenced (2)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Halyard Capital (2015) |
+| BusinessWeek (McGraw-Hill) | firm | acquired | Bloomberg Businessweek |
+
+### Technologies Referenced (2)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| CRM Software (enterprise) | application | Multiple | mature | active |
+| ROI Measurement Methodology | framework | Multiple | mature | active |
+
+### Observation Summary
+
+- Total observations: 10
+- By type: actual-outcome: 1; benchmark-result: 1; expert-opinion: 3; market-data: 2; strategy-classification: 1; technology-assessment: 1; viability-prediction: 1

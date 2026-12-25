@@ -5,7 +5,7 @@
 # it never commits, never pushes, never touches Git LFS (lfs: false).
 #
 # Gate (fails the run):
-#   audit_master_integrity_v3.py --baseline  — fails only on REGRESSION vs the
+#   audit_master_integrity_v4.py --baseline  — fails only on REGRESSION vs the
 #   frozen baseline (new ERROR/WARN check, a check count that rose, or a master
 #   row count that fell). Known pre-existing findings do not fail the run.
 # Informational (never fails the run):
@@ -13,7 +13,7 @@
 #   that no longer resolve in this repo's history.
 #
 # Re-freeze the baseline after approved fixes (on the Mac):
-#   /usr/local/bin/python3 scripts/audit_master_integrity_v3.py --archive . \
+#   /usr/local/bin/python3 scripts/audit_master_integrity_v4.py --archive . \
 #     --write-baseline scripts/ci/master_integrity_baseline_v1.json
 # (bump to _v2.json if you want to keep the old one.)
 
@@ -50,7 +50,7 @@ jobs:
 
       - name: Master CSV integrity gate (baseline)
         run: |
-          python scripts/audit_master_integrity_v3.py \
+          python scripts/audit_master_integrity_v4.py \
             --archive . \
             --baseline scripts/ci/master_integrity_baseline_v1.json \
             --out audit_out

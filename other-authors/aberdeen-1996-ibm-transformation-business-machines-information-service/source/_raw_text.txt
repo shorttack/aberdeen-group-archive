@@ -1,0 +1,310 @@
+The Wayback Machine - https://web.archive.org/web/19970112011435/http://www.aberdeen.com:80/secure/proﬁles/ibm_stra/ibm_stra.htm
+
+
+
+
+IBM Corporation
+One Old Orchard Road
+Armonk, NY 10504
+(914) 765-1900
+http://www.ibm.com
+
+
+   IBM: The Transformation From Business Machines To Information-Service Solutions
+Preface
+IBM is a survivor and a builder. Over its long history, IBM has shown that rather than being wedded to a speciﬁc technology, it focuses on meeting the expanding needs of its key customer
+base — information technology executives within Global 500 enterprises. However, rapid industry and business changes have forced both IBM and its key customers to the precarious
+position of redeﬁning IBM — what services and products it should deliver and how. In this Strategy Proﬁle, Aberdeen describes IBM's transformation to being a service-focused supplier.
+
+Executive Overview
+When Lou Gerstner, IBM's chairman, joined the company in 1993, he quickly began investing in IBM's services areas to proﬁtably satisfy what he rightly saw as unmet customer needs.
+While many traditional IBM executives viewed services as merely a means to selling hardware and maintaining account control, or as an ancillary offering that was included in the price of
+expensive proprietary computer systems, the new management team saw services as both a revenue generating and growth opportunity. However, to take full advantage of this opportunity
+has required a transformation of IBM's strategy and vision accompanied by the business policy discontinuities and organizational upheavals required to implement such a dramatic change.
+
+To set the stage for launching its services-based strategy, the company established IBM Global Services as the umbrella delivery organization, invested in the people and technologies
+required to deliver complex, multi-tier information systems, lowered proprietary systems pricing but charged for services that were once free, and re-invented IBM's corporate culture to be
+outwardly and customer-solutions focused. Initial results in 1994 were encouraging and in 1995 very positive.
+
+But to make this strategy really work, IBM needed a unifying vision of how and what the next-generation information world should be. And this vision needed to be relevant and
+comprehensive so that it could be communicated clearly to the customer base and delivered through Global Services. The resulting vision is IBM's commitment to be the Network Computing
+supplier-of-choice for enterprises of any size throughout the world. IBM believes this is a once-in-a-generation opportunity to lead its customers in changing their methods of operating.
+Network Computing — using today's open, network-centric information technologies to connect individuals-to-individuals and individuals-to-organizations — will change IBM's customers'
+internal business processes as well as communications methods by its customers with their customers, their suppliers, government regulatory agencies, and any other participants within an
+extended enterprise. Very importantly, IBM believes that senior executives will recognize that Network Computing will provide them with the internal management tools they need to better
+direct and control their operations — even when employees are located throughout the world. This is the critical element — management buy-in — necessary to trigger large-scale Network
+Computing acquisitions.
+
+And while the beneﬁts of Network Computing are the carrots to encourage its customer base to acquire more services from IBM, the Year 2000 Puzzle is the stick. Quite simply, there is no
+clear determination about what will happen to enterprises' mission-critical computing complexes on 1/1/2000. Will an enterprise's computing hardware, systems software, communications,
+and applications code components all function properly and work together? Probably not unless each is re-acquired between now and 1999 with the component supplier's certiﬁcation that its
+product is Year 2000 safe. Rather than simply replicating older systems with Year 2000 clean ones, IBM believes that many — maybe most — enterprises will upgrade the functionality of
+their information infrastructure using Network Computing technology and management principles.
+
+Migration to Network Computing will require huge amounts of third-party services. Not only must new information systems be designed and implemented but also current production
+applications must be maintained until cutover. And all this is occurring at a time when IBM's customers' information systems organizations cannot ﬁnd qualiﬁed personnel to meet their
+current requirements. As a result, IBM Global Service will be critical for assisting customers.
+
+IBM's transformation to becoming a service-driven supplier is paying off. IBM's 1995 revenues of $72 billion are the highest in its history — almost $8 billion more than in 1994. And its
+1995 proﬁt of $4.2 billion was the best in recent memory. IBM has established an insightful strategy that it is uniquely capable of executing and the positive results should now be obvious to
+customers, employees, business partners, and investors.
+
+Strategic Objectives and Supporting Processes
+IBM's primary strategic objective is to be the ﬁrst source its installed base customers look to for their next-generation information solutions. Its secondary objective is to create new
+customers by automating the enterprises and training the emerging professional IS staffs of China, the former Soviet Union, and other countries now entering the modern and global
+information age. If IBM can accomplish these objectives while properly managing its proﬁtability, it will continue to be one of the biggest, fastest growing (in absolute revenue terms), and
+proﬁtable companies in the world.
+
+The strategic principal IBM is employing to achieve these objectives is to be the "Just Say Yes Company" to customer and prospect requests for information-service solutions while creating
+new levels of demand by establishing a common vision among enterprise leaders of universal connectivity — Network Computing.
+
+Global Services
+The "Just Say Yes" arm of IBM is Global Services. The Global Services organization, which had 1995 revenues of $20.1 billion and a backlog of $29 billion, now has 100,000 employees —
+on-track to have 110,000 by the end of 1996 — out of IBM's 225,000. While $7.4 billion of this revenue was obtained for maintenance services, IBM proudly points to the $12.7 billion in
+professional fees obtained from systems integration, application customization, outsourcing, consulting, global networking services, and education. This customer-intimate portion of the
+Global Services business has been growing on average 30% per year for the last 4 years — compared to the essentially no-growth maintenance portion of the business.
+
+Key to Global Services' success is meeting customer requirements — whatever they might be and however challenging. This includes not only providing new services, such as enabling
+mainframes to publish data on the Internet, but also implementing application-solutions based on rivals' products, such as Hewlett-Packard's UNIX servers or Microsoft's BackOfﬁce. In
+other words, Global Services is going where IBM has never gone before.
+An excellent example of the new challenges Global Services is undertaking is its efforts with car manufacturer Mercedes-Benz. IBM not only has ﬁeld personnel but also headquarters R&D
+staff assigned to working with Mercedes-Benz to network all the processors in the next-generation Mercedes-Benz automobile together while designing the car-system to function as a node
+in a LAN (local area network) for maintenance diagnostics.
+
+And as the markets for client-server applications, Year 2000 systems cleansing, data warehousing assistance, internet and intranet deployment, network management, facilities outsourcing,
+and training are limited by supply, not demand, Global Services' future looks very positive.
+
+Replicating Successes With Proven Industry Solutions
+The supporting process that is key for IBM to execute its information-service solutions strategy is the ability to replicate any and all types of successful customer implementation projects
+with additional customers throughout the world. The majority of IBM's customer base and new target prospects are much less interested in being pioneers and unique than obtaining reliable
+solutions that have been developed over time in real production environments. For example, in the Mercedes-Benz project described above, the key to Global Services' business success is
+that it will take the learning from this project and then attempt to sell its unique and newly acquired skills to other auto manufacturers.
+
+To accomplish this supporting process, IBM has both established and staffed 12 global industry solution groups and torn down its former country-management structure. The global industry
+solution groups, whose responsibilities are to replicate successful functional applications implementations from one customer to another while at the same time co-investing at a prudent level
+with customer-partners in new IS capabilities, are:
+
+     Banking, Finance and Securities       Manufacturing
+     Distribution                          Petroleum
+     Education                             Process
+     Government                            Telecommunications and Media
+     Healthcare                            Travel and Transportation
+     Insurance                             Utilities and Energy Services
+
+
+IBM claims that these 12 groups can now replicate customers' application requirements in over 140 functional areas and it will increase this number to over 170 functional areas in the
+intermediate future. Very importantly, IBM projects that replication of application implementations combined with Network Computing migration will allow it to increase revenues by more
+than $8 billion per year in the foreseeable future.
+
+One Face To the Customer
+IBM wants customers to see only one uniﬁed IBM. This uniﬁed IBM will propose the best possible information-service solutions that it can replicate from previous engagements to meet
+customer needs — and the hardware, software, communications and other technology components will merely be derivatives of the appropriate services-based recommendation. This is a
+change from the past when the different competing hardware divisions (S/390, AS/400, RS/6000, and PC server) would publicly ﬁght with each other in front of customers.
+
+While IBM's customer representatives are still instructed to recommend IBM's products ﬁrst — and for the very good reason that Global Services has the most experience with them and the
+components have typically been designed to be more easily integrated together than with third-party offerings — IBM will accommodate a customer's insistence for what it considers to be
+best-in-class-but-not-IBM technology.
+
+Finally, just a few short years ago IBM used to give away or take large discounts on service offerings to customers who would buy its proprietary hardware. Now, with one face to the
+customer, IBM tends to hold the pricing line on services while often steeply discounting hardware to capture contracts and establish long-term trusted-supplier relationships.
+
+Changing Personnel and Compensation Incentives
+While IBM has been encouraging the last of its "blue-suited road warriors" to leave the sales organization, it has been hiring a combination of college graduates and experienced IS
+professionals into Global Services. And where commissions were the key incentive for the blue suits, the new Global Services members are compensated with a combination of salaries that
+are competitive with large, independent professional service providers, bonuses for achieving objectives, and stock options to encourage long-term loyalty.
+
+In addition, senior IBM executive bonuses are based on achieving a combination of customer satisfaction (closely monitored through quarterly surveys) and marketshare objectives. Rewards
+for pushing on customers IBM's products-of-the-year, whether they could provide real and substantial beneﬁts or not, have been discontinued.
+
+The result is that IBM's personnel reward system is aligned with customers' success — as it should be in a services-based company.
+
+Strategic Acquisitions
+To provide Global Services with critical technology tools to create replicable information-service solutions, IBM will pull out its checkbook and outbid others to acquire key companies, their
+technologies, and, most importantly, their people.
+
+To gain a functional and technology advantage in Network Computing that it could clearly demonstrate to business unit executives in its customer base, it acquired Lotus for its collaborative
+groupware product, Notes. Knowing that in the typical enterprise 20% of the personnel — usually the 20% that are most involved with delivering products and services to customers or
+managing the highest value-added internal processes — could beneﬁt from Notes, IBM paid what many considered to be a premium for a company whose ﬂagship product, 1-2-3, was
+quickly losing market relevance. But IBM was able to build on the value of Notes (selling more licenses for it in the ﬁrst 6 months of ownership than Lotus had in the previous 6 years) by
+adding it to its information-services solutions. And with the recently released internet-enabled version, Domino Notes, IBM anticipates increasing even further its customer satisfaction levels
+for this aspect of its Network Computing offering.
+
+The relatively recent acquisition of Tivoli was a requirement for IBM to be able to provide network management services in today's open computing environment.
+
+Aberdeen and the rest of the industry are sure IBM will be ready to make similar acquisitions to further its Global Services business when and where it sees a strategic requirement or
+opening. But not to merely prop up its existing hardware and software product line revenues for a few short quarters.
+
+Strategic and Relative Advantages
+IBM has numerous advantages to be successful in implementing its information-services solution strategy that simply are not available to others.
+
+The ﬁrst and most important is that IBM develops and sells the most complete line of information technology products of any company in the world. The Global Services organization is part
+of this source of technology supply. It gets to see what IBM's technology components can and cannot do before others, including customers, and in greater depth. Very importantly, 25% of
+IBM's R&D staff is required each year to work with customers through Global Services so there is a direct feedback loop between what customers want and what the scientists are
+developing. Note that several ﬁnancial and industry analysts have suggested that IBM spin-off Global Services to increase total shareholder value, but such a divestiture would cut-off the
+organization's most important competitive advantage and, in the long term, prove crippling.
+
+The second most signiﬁcant relative advantage is that IBM is closer than any of its competitors to becoming a truly global organization. There is a difference between having individual
+ﬁefdoms — each with different business policies and focuses — in over 100 countries and having a uniﬁed industry information solutions group that treats a global customer's operations in
+different countries as part of one large, uniﬁed information technology implementation project. In addition, IBM has a local presence in smaller metropolitan areas where many of its
+customers are also located. Many of IBM's competitors have ofﬁces in only the largest city in a region and cannot quickly provide the day-to-day service — hand-holding — users seek as
+they migrate to newer information technologies, applications and systems.
+
+The third advantage is that IBM's current employees have been hardened by the lay-offs and ﬁnancial hard times of the early 1990s. These employees understand that the world does not owe
+them a living because they are part of IBM — but realize that they will have to prove that they are better in every area compared to the competition. The majority of IBM's employees are
+sufﬁciently motivated to make the new strategy successful.
+
+Finally, IBM systems are installed and running in almost every Global 500 datacenter. IBM knows its customers — their current information infrastructures, individual professional IS staff
+members, and key business objectives and processes. The time and resources individual customers are required to expend to get an IBM Global Services team up to speed in helping them
+implement new information-services solutions should be minimal compared to alternative sources of assistance.
+
+Structural Shortcomings and Vulnerabilities
+The most signiﬁcant downside of the information-service solution strategy is that IBM is losing its focus on delivering best-in-class point products. One example of this is hardware
+performance — competitive hardware suppliers are offering better performance and price/performance across the entire spectrum of IBM's product offerings. Another example is innovative
+database functionality — the DB2 family of relational database management systems (RDBMSs) would generally be considered a follower in terms of functionality and performance
+compared to alternative RDBMS engines supplied by leading independent suppliers. IS decision makers value best-in-class products and have the objective of acquiring them for their
+organizations. And while IBM says at the corporate level it will support other suppliers' products — at the ﬁeld level many user-IS managers simply do not yet ﬁnd this promise believable.
+
+The second concern is that IBM often prizes technology component integration over what end users see as key requirements. A well publicized example here is OS/2. OS/2 is an excellent
+operating environment for Global Services to use on the desktop to implement and manage custom, enterprise-wide, integrated, multi-tier client-server applications — but it does not have the
+level of independent software vendor support, such as the ability to run Microsoft's Ofﬁce 95, that most end users demand. The perception that IBM is still trying to follow a proprietary
+strategy when in reality it is more concerned with the IS concerns of interoperability and manageability still haunts IBM. As a result, many business unit executives do not share their IS
+counterparts' enthusiasm for IBM-dominated solutions.
+
+A third vulnerability, and one that is well recognized within IBM, is that IBM could lose the support of key technology-based business partners, such as independent professional-service
+providers and ISVs (independent software vendors). As the independent professional-service providers see Global Services competing against them for systems integration, outsourcing,
+application implementation, and business consulting, they will be motivated to downplay IBM's offerings in recommendations to their clients. And the ISVs, such as Computer Associates,
+Oracle, Microsoft, SAP, Netscape, and numerous others, will continue to view IBM as a potential competitor and untrustworthy ally. While IBM is very large and inﬂuential, the key ISVs are
+even more so.
+
+Competitive Environment
+With a change in strategy, IBM faces a different set of competitors. Where IBM used to battle hardware suppliers on a daily basis and rile against software providers looking to capture
+customers' IS budget dollars that it thought should be its own, IBM's new primary competitors are former professional service organization customers and allies.
+
+Because they are large, approach customers in a way similar to IBM, and are highly knowledgeable about the same information solutions sets as IBM, the key competitors are now EDS,
+Andersen Consulting, Cap Gemini, Computer Sciences Corporation, Deloitte & Touche, Ernst & Young, Price Waterhouse, SHL System House, and Perot Systems. Or, since these ﬁrms rely
+so extensively on IBM technology, maybe they should be classiﬁed as co-opetitors — that special combination of customer, cooperative partner, and competitor. In any event, these ﬁrms are
+now ﬁghting each other for qualiﬁed professional staff, the next-generation of solutions, methodologies, and concepts that enterprises will want to acquire, and customers.
+
+Signiﬁcantly, but to a much lesser degree, IBM's information-services solution strategy faces competition from its traditional systems rivals — Unisys, Digital Equipment Corporation,
+Hewlett-Packard, Fujitsu, NEC, Bull, Siemens-Nixdorf, NCR and ICL. However, none of these ﬁrms has made the depth of commitment to "Just Say Yes" to customers' requests for
+assistance, has the market breadth or depth, or has established the coordinated, global, organizational structure necessary to pose a major challenge to IBM's Global Services for enterprise-
+wide migration assistance within Global 500-size enterprises.
+
+Finally, IBM executives frequently refer to Microsoft as their chief competitor. While Microsoft's own professional services offering consists primarily of outrageously priced technicians
+who will jump on airplanes and go help customers make Microsoft's own products operate as expected, its shrink-wrapped software offerings in the hands of its thousands of distribution
+allies do pose both a real current and future potential threat. The threat is both from a marketing perspective — Microsoft portrays itself as symbolizing the future and end-user freedom while
+IBM is depicted as representing the past and central IS control, and a technology hindrance — Microsoft will not allow IBM (or any other customer) to modify its application program
+interfaces in order that IBM can better integrate and manage Microsoft's products within a comprehensive IBM-delivered customer solution. And Microsoft's siren song to user organizations:
+"You can do anything with Microsoft products," undercuts the combined hardware, software, and services messages of IBM.
+
+Financial Highlights and Implications
+For calendar and ﬁscal 1995, IBM reported revenues of $71.9 billion and net earnings of $4.2 billion. This was a 12.1% revenue increase and 38.3% earnings increase from the previous year.
+For the ﬁrst 6 months of 1996, revenues are up 4.4% over 1995 and net earnings down 14.9%. But highly signiﬁcantly, hardware revenues declined .6% during this latest 6-month period
+while service revenues (not including maintenance) increased 26.4%. Aberdeen estimates that without the increased emphasis on services during the previous two years, IBM's hardware
+revenue decline would have been closer to 12% for this period and software revenues would have been ﬂat. In other words, Global Services has already become a major pull-through factor
+for IBM's hardware group.
+
+The following table for January through June 1996 provides a snapshot of IBM's current operations:
+
+
+
+
+Source: IBM and AberdeenGroup, September 1996
+
+The transformation to an information services strategy from being primarily a hardware supplier may have the following signiﬁcant affects on IBM's ﬁnancial management and results:
+
+     Gross margins will be lower but returns on assets employed should increase;
+     Long-term bookings, such as 10-year facilities management contracts, will increase (note IBM's current $29 billion backlog for services) — improving the stability of the Global
+     Services revenue stream;
+     IBM will be less exposed to commodity price ﬂuctuations in such areas as memory chips, merchant market microprocessors, 3 1/2" disk drives, etc., as hardware as a percentage of total
+     revenue declines;
+     Intermediate proﬁtability goals can be achieved through the downsizing of hardware development and sales staffs;
+     Long-term people-related liabilities for pensions, medical beneﬁts, and severance pay will increase;
+     Changes in Global Services revenues will be an even greater leading indicator of pull-through hardware, software, and maintenance revenues.
+
+The investment community may begin to evaluate IBM more like it does other service providers and reward it with a higher P/E ratio than it bestows on what it perceives to be lower-growth,
+higher-risk hardware companies.
+Key Strategic Executives' Responsibilities
+The following IBM executives are responsible for establishing and delivering the new service-focused strategy:
+
+Lou Gerstner, chairman and CEO, is leading the changes required to transform IBM into an information-services solution company. As the chief advocate of the Network Computing vision,
+he is taking responsibility for galvanizing the entire IBM organization around this approach of identifying real customer requirements, investing in developing comprehensive solutions, and
+then replicating the solutions for customers around the world with similar needs.
+
+Ned Lautenbach, senior vice-president — worldwide sales and services, manages the current customer revenue stream while overseeing the organizational and business policy changes
+required to support IBM's strategic transformation.
+
+Dennie Welsh, general manager — Global Services, is charged with making the services-based strategy work, growing it aggressively — and be proﬁtable.
+
+William Etherington, general manager — industries, is responsible for the delivery of global industry solutions and selects which new solutions to invest in, develop, and market.
+
+John M. Thompson, senior vice president — software group, must deliver the tools — systems software — required for Global Services to have a competitive technology advantage over its
+more technology-based rivals as well as manage sensitive but key ISV co-opetitor relationships.
+
+Bruce Harreld, senior vice president — strategy, is acting both as IBM's CIO (chief information ofﬁcer) as well as strategy guru. From this dual perspective — major customer reengineering
+and rebuilding IBM's own information infrastructure and chief strategist, he is responsible for ﬁne-tuning the current strategy, building consensus in which new areas to invest in or not, and
+modifying the strategy as customer requirements and market conditions change.
+
+Richard Thoman, senior vice president — ﬁnance, is responsible for ﬁne tuning the mix of revenues, expenses, and proﬁtability of IBM as it makes the transformation to be a services-based
+supplier.
+
+Aberdeen Observations and Conclusions
+
+The Year 2000 Problem Is Real — and a Global Services Opportunity
+Aberdeen still sees a major disconnect between what the majority of IS professionals believe will be the very nasty consequences of not dealing with the Year 2000 issues as soon as possible
+and what the overwhelming majority of senior enterprise managers, especially in the government sector, are willing to invest to ﬁx the real — not potential — problem.
+
+The Year 2000 problem is due to the fact that way back when memory and disk storage was very expensive and very limited in availability, programmers discarded the "19" in year dates and
+assumed that their systems would be replaced by the year 2000 — a year-date that most of today's existing production computing systems read as 1900. Unfortunately, through module reuse,
+their subroutines have found homes buried in subsequent systems and applications software and have yet to be identiﬁed — much less ﬁxed.
+
+Aberdeen believes that it is highly probable that the majority of senior enterprise managers will understand the severity of this problem at the same time early in 1997. The result will be
+enterprises initiating crash buying sprees starting in mid-1997 to ensure that Year 2000 compliant systems have been installed, tested, and are running their business critical applications by
+mid-1999. Professional service providers of Year 2000 solutions are already planning to increase their fees in 1997, 1998, and 1999 as the lack of qualiﬁed personnel becomes even more
+acute.
+
+Following the information-services solutions strategy, IBM will ﬁnd itself ideally positioned to take advantage of the Year 2000 quagmire. Its Global Services staff can review and ﬁx
+customers' internally developed application code; it can outsource the running of applications on its Year 2000 compliant systems while customers attempt to acquire and install their own; it
+can help customers implement totally new client-server, network-centric applications to replace the older Year 2000 dirty applications, etc.
+
+While the Network Computing opportunity today is big and exciting for IBM, the Year 2000 opportunity may be even bigger and much more proﬁtable.
+
+Real Commitment To Information-Service Solutions Is Key
+To make the transformation from business machines to information-service solutions requires a real commitment — not merely marketing declarations. IBM has taken the actions — "walked
+the walk, not just talked the talk" — over the last two years to successfully execute the new strategy. The combination of a major ﬁeld-force structural reorganization that had the potential of
+signiﬁcantly reducing revenues for several quarters, aggressive reduction in hardware prices, signiﬁcant increase in new personnel, and a major cultural metamorphosis have all been high-
+risk business policy changes that were required to make the transformation — and all that IBM has successfully instituted.
+
+IBM is being reconstituted as a nimble, customer-responsive supplier of high-technology services. 45% of its employees are employed in Global Services and this is the fastest growing
+portion of the company. 25% of IBM's 3,000 R&D personnel are assigned to working directly with customers to co-invent new solutions. The sales organization is directed to focus on selling
+information-service solutions ﬁrst and relegate mere hardware sales to third-party business partners. And the software division's focus is on providing the integrated software solution sets
+required for Global Services to implement and manage enterprise-wide information infrastructures. With this massive redeployment of resources, IBM has shown real commitment to
+becoming an information-services solution supplier.
+
+Conclusions
+IBM is being recreated — and for the better. It has survived a very trying period in the late 1980s and early 1990s when it frustratingly tried to both satisfy its installed base's IS requirements
+for older, but well understood, technology and capture new customers using its formerly successful model of creating closed, proprietary systems but with new technology. As an
+information-services solution company it can better meet the larger needs of the entire enterprise, no matter what the customer's, or prospect's, technology and implementation requirements
+may be.
+
+With the large potential demand for new application functionality to make enterprises more competitive and Year 2000 assistance merely to ensure that they will be able to operate on
+1/1/2000, IBM's future indeed looks very bright. And IBM's unique combination of technology development and global service delivery capability will minimize head-to-head competitive
+attacks for a long time.
+
+IBM is the largest business phoenix — rising and soaring from near disaster — we may ever have the pleasure to observe.
+                                                           AberdeenGroup, Inc.
+                                                           One Boston Place               Contact Information:
+                                                           Boston, Massachusetts          Susan Rinehart, Client Services Manager (direct #: 617.854.5212)
+                                                           02108 USA                      David Borde, Marketing Manager (direct #: 617.854.5226)
+                                                           Tel: 617.723.7890              Email: rinehart@aberdeen.com or borde@aberdeen.com
+                                                           Fax: 617.723.7897
+
+
+The trademarks and registered trademarks of the corporations mentioned in this publication are the property of their respective holders. Unless otherwise noted, the entire contents of this publication are copyrighted by Aberdeen
+Group, Inc. and may not be reproduced, stored in a retrieval system, or transmitted in any form or by any means without prior written consent of the publisher.
+
+Copyright © 1996 Aberdeen Group, Inc., Boston, Massachussetts
+
+                                                                  This Document is for Electronic Distribution Only
+                                                                              -- DO NOT COPY --
+

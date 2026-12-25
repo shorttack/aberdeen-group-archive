@@ -1,1 +1,106 @@
-IyBQb3dlcmZ1bCBOZXR3b3JrIE1hbmFnZW1lbnQgTWFkZSBFYXN5CgoqKkFyY2hpdmFsIERhdGEgUGFja2FnZSoqIHwgQWJlcmRlZW4gR3JvdXAgUmVzZWFyY2ggU3R1ZHkgfCB2MTMgSW5nZXN0CgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IHBvd2VyZnVsLW5ldHdvcmstbWFuYWdlbWVudC00Y2IxMjUgfAp8ICoqVGl0bGUqKiB8IFBvd2VyZnVsIE5ldHdvcmsgTWFuYWdlbWVudCBNYWRlIEVhc3kgfAp8ICoqQXV0aG9yKiogfCBBYmVyZGVlbiBHcm91cCB8CnwgKipEYXRlKiogfCAxOTk3LTEwLTEwIHwKfCAqKlB1YmxpY2F0aW9uKiogfCBBYmVyZGVlbiBWaWV3cG9pbnQsIFZvbHVtZSAxMCAvIE51bWJlciAxNyB8CnwgKipUeXBlKiogfCBtYXJrZXQtc3R1ZHkgfAp8ICoqU3ViamVjdCBEb21haW4qKiB8IG5ldHdvcmstc3lzdGVtcy1tYW5hZ2VtZW50IHwKfCAqKk1ldGhvZG9sb2d5KiogfCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGJlbmNobWFya2luZywgZXhwZXJ0LW9waW5pb24gfAp8ICoqU291cmNlIEZpbGUqKiB8IDE5OTcgUG93ZXJmdWwgTmV0d29yayBNYW5hZ2VtZW50IE1hZGUgRWFzeSBwdnAucGRmIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipXYXliYWNrIE1hY2hpbmUgVVJMKiogfCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5ODAxMzEwNTM5MjcvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvcmVzZWFyY2gvY29tcC92aWV3cG50cy8xOTk3L3YxMG4xNy85NzEwMDE5NS5odG0gfAoKLS0tCgojIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgY29tcGFyZXMgVGl2b2xpJ3MgVE1FIDEwIE5ldFZpZXcgNS4wIChvbiBOVCkgYWdhaW5zdCBIZXdsZXR0LVBhY2thcmQncyBPcGVuVmlldyBOZXR3b3JrIE5vZGUgTWFuYWdlciAoTk5NKSA1LjAgZm9yIG1hbmFnaW5nIG5ldHdvcmtzIGZyb20gTlQgc2VydmVycy4gQWJlcmRlZW4gZXZhbHVhdGVzIGJvdGggcHJvZHVjdHMgYWNyb3NzIGZvdXIgY3JpdGVyaWE6IGVhc2Ugb2YgdXNlLCBhYmlsaXR5IHRvIGRyaWxsIGRvd24gdG8gcHJvYmxlbXMgcXVpY2tseSwgY29zdC1lZmZlY3RpdmUgbWFuYWdlbWVudCwgYW5kIElQIGFkZHJlc3MgbWFuYWdlbWVudC4gQWJlcmRlZW4gc3Ryb25nbHkgcmVjb21tZW5kcyBUaXZvbGkncyBUTUUgMTAgTmV0VmlldyBmb3IgYnJhbmNoLW9mZmljZSBhbmQgZGlzdHJpYnV0ZWQgTlQgZW52aXJvbm1lbnRzLCBjaXRpbmcgaXRzIHN1cGVyaW9yIFdpbmRvd3MtbmF0aXZlIEdVSSwgTWlkLUxldmVsIE1hbmFnZXIgYWdlbnQgYXJjaGl0ZWN0dXJlLCBESENQIHN1cHBvcnQsIGFuZCBTbWFydFNldHMgY2FwYWJpbGl0eS4KCi0tLQoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgVGhpcyBWaWV3cG9pbnQgZG9jdW1lbnRzIEFiZXJkZWVuJ3MgZGlyZWN0IGhlYWQtdG8taGVhZCBjb21wZXRpdGl2ZSBhc3Nlc3NtZW50IG9mIHRoZSB0d28gZG9taW5hbnQgTlQgbmV0d29yayBtYW5hZ2VtZW50IHBsYXRmb3JtcyBhdCB0aGUgaGVpZ2h0IG9mIHRoZSBXaW5kb3dzIE5UIFNlcnZlciBhZG9wdGlvbiB3YXZlOyBwaXZvdGFsIG1vbWVudCB3aGVuIG5ldHdvcmsgbWFuYWdlbWVudCBtaWdyYXRlZCBmcm9tIFVuaXgtY2VudHJpYyB0byBwbGF0Zm9ybS1pbmRlcGVuZGVudC4gfAp8ICoqUmVsZXZhbmNlKiogfCBsb3cgfCBCb3RoIHByb2R1Y3RzIGFyZSBvYnNvbGV0ZTsgdGhlIHNwZWNpZmljIHByb2R1Y3QgY29tcGFyaXNvbiBpcyBkYXRlZCBidXQgdGhlIGZvdXItZmFjdG9yIGV2YWx1YXRpb24gZnJhbWV3b3JrIChlYXNlIG9mIHVzZSAvIGRyaWxsLWRvd24gc3BlZWQgLyBjb3N0IC8gSVAgbWFuYWdlbWVudCkgcmVtYWlucyBhcHBsaWNhYmxlIHRvIG1vZGVybiBuZXR3b3JrIG1vbml0b3JpbmcgdG9vbCBldmFsdWF0aW9ucy4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IEFiZXJkZWVuIHByZWRpY3RlZCBUaXZvbGkgVE1FIDEwIE5ldFZpZXcgd291bGQgbGVhZCB3aGlsZSBIUCBOTk0gd291bGQgZmFsbCBmdXJ0aGVyIGJlaGluZCB1bmxlc3MgSFAgY2hhbmdlZCBjb3Vyc2U7IElCTS9UaXZvbGkgYmVjYW1lIGRvbWluYW50IGluIGVudGVycHJpc2UgbmV0d29yayBtYW5hZ2VtZW50IHRocm91Z2ggMjAwMHM7IEhQIGV2ZW50dWFsbHkgc29sZCBpdHMgc29mdHdhcmUgZGl2aXNpb24gdG8gTWljcm9Gb2N1cyAoMjAxNykgdGhlbiBPcGVuVGV4dCAoMjAyMikuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBUYWJsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IHN0dWRpZXMuY3N2IHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIGFuZCBhc3Nlc3NtZW50cyB8CnwgZW50aXRpZXMuY3N2IHwgOCB8IFRpdm9saSwgSUJNLCBIUCwgQ29tcHV0ZXIgQXNzb2NpYXRlcywgU3VuLCBVbmlwcmlzZSwgQWJlcmRlZW4gR3JvdXAsIERlbGwgfAp8IHRlY2hub2xvZ2llcy5jc3YgfCAxNCB8IFRNRSAxMCBOZXRWaWV3LCBIUCBOTk0sIFRNRSBGcmFtZXdvcmssIFdpbmRvd3MgTlQsIElJUywgREhDUCwgU05NUCwgSmF2YSwgSFRNTCwgTVMgT2ZmaWNlLCBBSVgsIFNvbGFyaXMsIEhQLVVYLCBEaWdpdGFsIFVOSVggfAp8IG9ic2VydmF0aW9ucy5jc3YgfCAyNyB8IEV4dHJhY3RlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB8CnwgY29kZXMuY3N2IHwgMjEgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKLS0tCgojIyBGb3VyLUZhY3RvciBFdmFsdWF0aW9uIEZyYW1ld29yawoKQWJlcmRlZW4gc3RydWN0dXJlZCBpdHMgY29tcGFyaXNvbiBhcm91bmQgZm91ciBjcml0ZXJpYSwgYWxsIGZhdm9yaW5nIFRpdm9saToKCnwgQ3JpdGVyaW9uIHwgVGl2b2xpIFRNRSAxMCBOZXRWaWV3IHwgSFAgTk5NIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS18CnwgRWFzZSBvZiB1c2UgfCBXaW5kb3dzLW5hdGl2ZSBHVUksIE9mZmljZS1wYXJhbGxlbCBtZW51cywgZHJhZy1hbmQtZHJvcCB8IFRleHQtYmFzZWQsIHJlcXVpcmVzIG11bHRpcGxlIHdpbmRvdyBuYXZpZ2F0aW9uIHwKfCBEcmlsbC1kb3duIHNwZWVkIHwgU2luZ2xlLWNsaWNrIHByZWJ1aWx0IHJlcG9ydHMsIFNtYXJ0U2V0cywgZHluYW1pYyB1cGRhdGVzIHwgTWFudWFsIHJlZnJlc2ggcmVxdWlyZWQsIGV4cG9ydHMgdG8gRXhjZWwgZm9yIGN1c3RvbSBxdWVyaWVzIHwKfCBDb3N0LWVmZmVjdGl2ZSBtYW5hZ2VtZW50IHwgUmVnaW9uYWwgTmV0VmlldyBzbWFsbCBmb290cHJpbnQsIE1pZC1MZXZlbCBNYW5hZ2VycyB8IEZ1bGwgaW1wbGVtZW50YXRpb24gcmVxdWlyZWQgYXQgZWFjaCBzaXRlIHwKfCBJUCBhZGRyZXNzIG1hbmFnZW1lbnQgfCBGaXJzdCB0byBhZG9wdCBESENQOyBkaXN0aW5ndWlzaGVzIG9mZiB2cy4gYnJva2VuIHwgSGlnaGVyIGZhbHNlIGFsYXJtIHJhdGUgd2l0aG91dCBESENQIHwKCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykpCgojIEZyYW1ld29yayBmYWN0b3JzCmZyYW1ld29yayA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnZnJhbWV3b3JrLWZhY3RvciddCnByaW50KGZyYW1ld29ya1tbJ21ldHJpY19uYW1lJywgJ21ldHJpY192YWx1ZSddXSkKCiMgUHJlZGljdGlvbnMgdnMgb3V0Y29tZXMKcHJlZHMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ3ZpYWJpbGl0eS1wcmVkaWN0aW9uJ10Kb3V0Y29tZXMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2FjdHVhbC1vdXRjb21lJ10KcHJpbnQoZiJcblByZWRpY3Rpb25zOiB7bGVuKHByZWRzKX0gfCBPdXRjb21lczoge2xlbihvdXRjb21lcyl9IikKYGBgCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCnBpcCBpbnN0YWxsIGZyaWN0aW9ubGVzcwpmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCj4gQWJlcmRlZW4gR3JvdXAuICgxOTk3LCBPY3RvYmVyIDEwKS4gKlBvd2VyZnVsIE5ldHdvcmsgTWFuYWdlbWVudCBNYWRlIEVhc3kqLiBBYmVyZGVlbiBWaWV3cG9pbnQsIDEwKDE3KS4KPiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTgwMTMxMDUzOTI3L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3Jlc2VhcmNoL2NvbXAvdmlld3BudHMvMTk5Ny92MTBuMTcvOTcxMDAxOTUuaHRtCj4gQXJjaGl2YWwgcGFja2FnZSBET0k6IFtQRU5ESU5HIOKAlCBhc3NpZ24gdmlhIFplbm9kb10KCi0tLQoKIyMgTWV0aG9kb2xvZ3kgU3VtbWFyeQoKQWJlcmRlZW4gVmlld3BvaW50IGZvcm1hdDogc3RydWN0dXJlZCBjb21wZXRpdGl2ZSBwcm9kdWN0IGNvbXBhcmlzb24gd2l0aCBmb3VyIG5hbWVkIGV2YWx1YXRpb24gY3JpdGVyaWEuIFByaW1hcnkgbWV0aG9kb2xvZ3kgaXMgY29tcGV0aXRpdmUgcHJvZmlsaW5nIGFuZCBiZW5jaG1hcmtpbmcgYmFzZWQgb24gQWJlcmRlZW4ncyBkaXJlY3QgcHJvZHVjdCBldmFsdWF0aW9uIGFuZCBleHBlcnQgb3Bpbmlvbi4gTm8gY3VzdG9tZXIgc3VydmV5IGRhdGEgaXMgcmVwb3J0ZWQ7IHRoZSBhc3Nlc3NtZW50IHJlbGllcyBvbiBBYmVyZGVlbidzIGFuYWx5c3QganVkZ21lbnQgb2YgcHJvZHVjdCBjYXBhYmlsaXRpZXMgYW5kIG1hcmtldCBkeW5hbWljcy4K
+# Powerful Network Management Made Easy
+
+**Archival Data Package** | Aberdeen Group Research Study | v13 Ingest
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | powerful-network-management-4cb125 |
+| **Title** | Powerful Network Management Made Easy |
+| **Author** | Aberdeen Group |
+| **Date** | 1997-10-10 |
+| **Publication** | Aberdeen Viewpoint, Volume 10 / Number 17 |
+| **Type** | market-study |
+| **Subject Domain** | network-systems-management |
+| **Methodology** | competitive-profiling, benchmarking, expert-opinion |
+| **Source File** | 1997 Powerful Network Management Made Easy pvp.pdf |
+| **License** | CC-BY-4.0 |
+| **Wayback Machine URL** | https://web.archive.org/web/19980131053927/http://www.aberdeen.com:80/research/comp/viewpnts/1997/v10n17/97100195.htm |
+
+---
+
+## Abstract
+
+Aberdeen Group compares Tivoli's TME 10 NetView 5.0 (on NT) against Hewlett-Packard's OpenView Network Node Manager (NNM) 5.0 for managing networks from NT servers. Aberdeen evaluates both products across four criteria: ease of use, ability to drill down to problems quickly, cost-effective management, and IP address management. Aberdeen strongly recommends Tivoli's TME 10 NetView for branch-office and distributed NT environments, citing its superior Windows-native GUI, Mid-Level Manager agent architecture, DHCP support, and SmartSets capability.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | This Viewpoint documents Aberdeen's direct head-to-head competitive assessment of the two dominant NT network management platforms at the height of the Windows NT Server adoption wave; pivotal moment when network management migrated from Unix-centric to platform-independent. |
+| **Relevance** | low | Both products are obsolete; the specific product comparison is dated but the four-factor evaluation framework (ease of use / drill-down speed / cost / IP management) remains applicable to modern network monitoring tool evaluations. |
+| **Prescience** | high | Aberdeen predicted Tivoli TME 10 NetView would lead while HP NNM would fall further behind unless HP changed course; IBM/Tivoli became dominant in enterprise network management through 2000s; HP eventually sold its software division to MicroFocus (2017) then OpenText (2022). |
+
+---
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata and assessments |
+| entities.csv | 8 | Tivoli, IBM, HP, Computer Associates, Sun, Uniprise, Aberdeen Group, Dell |
+| technologies.csv | 14 | TME 10 NetView, HP NNM, TME Framework, Windows NT, IIS, DHCP, SNMP, Java, HTML, MS Office, AIX, Solaris, HP-UX, Digital UNIX |
+| observations.csv | 27 | Extracted analytical observations |
+| codes.csv | 21 | Controlled vocabulary definitions |
+
+---
+
+## Four-Factor Evaluation Framework
+
+Aberdeen structured its comparison around four criteria, all favoring Tivoli:
+
+| Criterion | Tivoli TME 10 NetView | HP NNM |
+|-----------|----------------------|--------|
+| Ease of use | Windows-native GUI, Office-parallel menus, drag-and-drop | Text-based, requires multiple window navigation |
+| Drill-down speed | Single-click prebuilt reports, SmartSets, dynamic updates | Manual refresh required, exports to Excel for custom queries |
+| Cost-effective management | Regional NetView small footprint, Mid-Level Managers | Full implementation required at each site |
+| IP address management | First to adopt DHCP; distinguishes off vs. broken | Higher false alarm rate without DHCP |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+# Framework factors
+framework = observations[observations['observation_type'] == 'framework-factor']
+print(framework[['metric_name', 'metric_value']])
+
+# Predictions vs outcomes
+preds = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"\nPredictions: {len(preds)} | Outcomes: {len(outcomes)}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. (1997, October 10). *Powerful Network Management Made Easy*. Aberdeen Viewpoint, 10(17).
+> Archived: https://web.archive.org/web/19980131053927/http://www.aberdeen.com:80/research/comp/viewpnts/1997/v10n17/97100195.htm
+> Archival package DOI: [PENDING — assign via Zenodo]
+
+---
+
+## Methodology Summary
+
+Aberdeen Viewpoint format: structured competitive product comparison with four named evaluation criteria. Primary methodology is competitive profiling and benchmarking based on Aberdeen's direct product evaluation and expert opinion. No customer survey data is reported; the assessment relies on Aberdeen's analyst judgment of product capabilities and market dynamics.

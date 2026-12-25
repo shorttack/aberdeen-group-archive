@@ -1,1 +1,85 @@
-IyBTQVAgUi8zIG9uIFdpbnRlbCBTZXJ2ZXJzOiBUbyBOVCBvciBOb3QgdG8gTlQuLi5UaGF0IGlzIHRoZSBRdWVzdGlvbgoKKipBcmNoaXZhbCBEYXRhc2V0IOKAlCBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCBTdHVkeSAoMTk5NykqKgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKlN0dWR5IElEKiogfCBzYXAtci0zLW9uLXdpbnRlbC1zZXJ2ZXJzLTcxMjk4NiB8CnwgKipBdXRob3IqKiB8IEFiZXJkZWVuIEdyb3VwIHwKfCAqKkRhdGUqKiB8IE1hcmNoIDE5OTcgfAp8ICoqVHlwZSoqIHwgUGVyZm9ybWFuY2UgQmVuY2htYXJrIC8gTWFya2V0IFN0dWR5IHwKfCAqKkRvbWFpbioqIHwgRW50ZXJwcmlzZSBSZXNvdXJjZSBQbGFubmluZyAoRVJQKSB8CnwgKipMaWNlbnNlKiogfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAp8ICoqU291cmNlKiogfCBbV2F5YmFjayBNYWNoaW5lXShodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTMwMjUvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvc2FwL3NhcC5odG0pIHwKfCAqKldvcmQgQ291bnQqKiB8IH4yLDk1OCB8CgotLS0KCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBhbmFseXplcyBTQVAgUi8zIFNEIGJlbmNobWFyayByZXN1bHRzIG9uIFdpbmRvd3MgTlQvSW50ZWwgc2VydmVycy4gUmV2aWV3cyB0aHJlZSBTQVAtY2VydGlmaWVkIGJlbmNobWFya3MgZnJvbSBIUCBhbmQgRGF0YSBHZW5lcmFsICg5MDArIHVzZXJzOyA0LDcxNyBTQVBTIHBlYWspLCBhc3Nlc3NlcyBOVCByZWFkaW5lc3MgZm9yIDI1MC01MDAgdXNlciBkZXBsb3ltZW50cywgY29tcGFyZXMgV2ludGVsIGFnYWluc3QgVW5peCBwcmljZS1wZXJmb3JtYW5jZSwgYW5kIHByZWRpY3RzIE5UIHdpbGwgY2hhbGxlbmdlIFVuaXggYWNyb3NzIGFsbCBwZXJmb3JtYW5jZSB0aWVycyB3aXRoaW4gMTItMTggbW9udGhzLgoKLS0tCgojIyBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwKfCBJbXBvcnRhbmNlIHwgaGlnaCB8CnwgUmVsZXZhbmNlIHwgbWVkaXVtIHwKfCBQcmVzY2llbmNlIHwgaGlnaCB8CgotLS0KCiMjIEtleSBCZW5jaG1hcmsgRGF0YQoKfCBTeXN0ZW0gfCBVc2VycyB8IFNBUFMgfCBEQiB8IE9TIHwKfC0tLS0tLS0tfC0tLS0tLS18LS0tLS0tfC0tLS18LS0tLXwKfCBEYXRhIEdlbmVyYWwgQXZpb24gNDkwMCAoNC13YXkgUFAyMDApIHwgOTM2IHwgNCw3MTcgfCBPcmFjbGUgNy4yLjIuNCB8IFdpbk5UIDMuNTEgfAp8IEhQIE5ldFNlcnZlciBMWCBQcm8gKDQtd2F5IFBQMjAwKSB8IDkwMCB8IDQsNTQ0IHwgT3JhY2xlIDcuMiB8IFdpbk5UIDMuNTEgfAp8IEhQIE5ldFNlcnZlciBMWCBQcm8gKDQtd2F5IFBQMjAwKSB8IDc3NCB8IDMsOTAwIHwgU1FMIFNlcnZlciA2LjUgfCBXaW5OVCA0LjAgfAp8IFN1biBVbHRyYUU2MDAwICgyMC13YXkgVWx0cmFTUEFSQykgfCAxLDgwMCB8IH45LDAwMCsgfCBPcmFjbGUgNyB8IFNvbGFyaXMgfAoKLS0tCgojIyBEYXRhIFRhYmxlcwoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwKfCBTdHVkaWVzIHwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfAp8IEVudGl0aWVzIHwgZGF0YS9lbnRpdGllcy5jc3YgfCAxMyB8CnwgVGVjaG5vbG9naWVzIHwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgMTAgfAp8IE9ic2VydmF0aW9ucyB8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDIzIHwKfCBDb2RlcyB8IGRhdGEvY29kZXMuY3N2IHwgMTggfAoKLS0tCgojIyBRdWljayBMb2FkIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL3N0dWRpZXMuY3N2JykKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpCgpiZW5jaG1hcmtzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddID09ICdiZW5jaG1hcmstcmVzdWx0J10KcHJpbnQoYmVuY2htYXJrc1tbJ21ldHJpY19uYW1lJywgJ21ldHJpY192YWx1ZSddXS50b19zdHJpbmcoKSkKYGBgCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cC4gKlNBUCBSLzMgb24gV2ludGVsIFNlcnZlcnM6IFRvIE5UIG9yIE5vdCB0byBOVC4uLlRoYXQgaXMgdGhlIFF1ZXN0aW9uKi4gQWJlcmRlZW4gR3JvdXAsIE1hcmNoIDE5OTcuIEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTMwMjUvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvc2FwL3NhcC5odG0uIEFyY2hpdmFsIGRhdGFzZXQgRE9JOiBbUEVORElORyDigJQgYXNzaWduIHZpYSBaZW5vZG9dLgo=
+# SAP R/3 on Wintel Servers: To NT or Not to NT...That is the Question
+
+**Archival Dataset — Aberdeen Group Research Study (1997)**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | sap-r-3-on-wintel-servers-712986 |
+| **Author** | Aberdeen Group |
+| **Date** | March 1997 |
+| **Type** | Performance Benchmark / Market Study |
+| **Domain** | Enterprise Resource Planning (ERP) |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Source** | [Wayback Machine](https://web.archive.org/web/19970604113025/http://www.aberdeen.com:80/secure/profiles/1997/sap/sap.htm) |
+| **Word Count** | ~2,958 |
+
+---
+
+## Abstract
+
+Aberdeen Group analyzes SAP R/3 SD benchmark results on Windows NT/Intel servers. Reviews three SAP-certified benchmarks from HP and Data General (900+ users; 4,717 SAPS peak), assesses NT readiness for 250-500 user deployments, compares Wintel against Unix price-performance, and predicts NT will challenge Unix across all performance tiers within 12-18 months.
+
+---
+
+## Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | high |
+| Relevance | medium |
+| Prescience | high |
+
+---
+
+## Key Benchmark Data
+
+| System | Users | SAPS | DB | OS |
+|--------|-------|------|----|----|
+| Data General Avion 4900 (4-way PP200) | 936 | 4,717 | Oracle 7.2.2.4 | WinNT 3.51 |
+| HP NetServer LX Pro (4-way PP200) | 900 | 4,544 | Oracle 7.2 | WinNT 3.51 |
+| HP NetServer LX Pro (4-way PP200) | 774 | 3,900 | SQL Server 6.5 | WinNT 4.0 |
+| Sun UltraE6000 (20-way UltraSPARC) | 1,800 | ~9,000+ | Oracle 7 | Solaris |
+
+---
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 13 |
+| Technologies | data/technologies.csv | 10 |
+| Observations | data/observations.csv | 23 |
+| Codes | data/codes.csv | 18 |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+
+benchmarks = observations[observations['observation_type'] == 'benchmark-result']
+print(benchmarks[['metric_name', 'metric_value']].to_string())
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. *SAP R/3 on Wintel Servers: To NT or Not to NT...That is the Question*. Aberdeen Group, March 1997. Archived: https://web.archive.org/web/19970604113025/http://www.aberdeen.com:80/secure/profiles/1997/sap/sap.htm. Archival dataset DOI: [PENDING — assign via Zenodo].

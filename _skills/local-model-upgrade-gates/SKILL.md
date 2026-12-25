@@ -1,12 +1,12 @@
 ---
 name: local-model-upgrade-gates
-description: "Five-gate decision flow for evaluating ANY candidate local LLM (Qwen, Gemma, Llama, Mistral, etc.) before pulling and refactoring. Use when Pete receives a Perplexity Events notification about a new local model, asks 'should I upgrade to model X', mentions a new Ollama release, or proposes swapping the LOCAL_MODEL constant in _llm_helper. Codifies the lesson from §11q (2026-06-02): a 20 GB Qwen 3.6 pull + 4 hours of bug-chasing was avoidable with 5 minutes of paper review. Gate 0 (added 2026-06-14) requires reading Perplexity_Reference/OLLAMA_GOTCHAS.md so institutional memory enters the evaluation before benchmark reading. Locks identical fixtures (Phase 3 wiki gen + kw_ask synthesis + Pass C scoring) across all future evaluations so models are comparable apples-to-apples regardless of family."
+description: "Five-gate decision flow for evaluating ANY candidate local LLM (Qwen, Gemma, Llama, Mistral, etc.) before pulling and refactoring. Use when Pete receives a Perplexity Events notification about a new local model, asks 'should I upgrade to model X', mentions a new Ollama release, or proposes changing a pick in local_models_v1.py. Codifies the lesson from §11q (2026-06-02): a 20 GB Qwen 3.6 pull + 4 hours of bug-chasing was avoidable with 5 minutes of paper review. Gate 0 (added 2026-06-14) requires reading Perplexity_Reference/OLLAMA_GOTCHAS.md so institutional memory enters the evaluation before benchmark reading. Locks identical fixtures (Phase 3 wiki gen + kw_ask synthesis + Pass C scoring) across all future evaluations so models are comparable apples-to-apples regardless of family."
 metadata:
   author: pete-kastner
-  version: '1.4'
+  version: '1.6'
   created: '2026-06-02'
-  updated: '2026-09-28'
-  changelog: 'v1.4 (2026-09-28) records the workload-4 bakeoff verdict (Ollama qwen3.6:35b-mlx incumbent), updates Gate 6 so Ollama writes and Hybrid/PPLX never writes, and demotes sidecar/anchor pre-filters to a separate validation pass; v1.3 (2026-09-06) added workload-4 protocol requirements from the Hybrid smoke test; v1.2 (2026-06-14) rescales Pass C fixture to canonical 1-5 (matches master); v1.1 added Gate 0'
+  updated: '2026-12-24'
+  changelog: 'v1.5 (2026-12-24) adds the December bakeoff picks, freeze rule and test files, and corrects the hardware; v1.4 (2026-09-28) records the workload-4 bakeoff verdict (Ollama qwen3.6:35b-mlx incumbent), updates Gate 6 so Ollama writes and Hybrid/PPLX never writes, and demotes sidecar/anchor pre-filters to a separate validation pass; v1.3 (2026-09-06) added workload-4 protocol requirements from the Hybrid smoke test; v1.2 (2026-06-14) rescales Pass C fixture to canonical 1-5 (matches master); v1.1 added Gate 0'
   scope: kastner-aberdeen-archive
 ---
 
@@ -18,7 +18,7 @@ Activate whenever Pete is considering swapping the local LLM that powers any of 
 
 - "Perplexity Events notified me about Qwen X / Gemma X / Llama X / Mistral X"
 - "Should I upgrade to <model>?"
-- "Should we bump LOCAL_MODEL?"
+- "Should we change the kw ask / wiki / sorting model?"
 - "New <family> model dropped"
 - "Worth pulling <tag>?"
 - Pete pastes an Ollama tag URL and asks "what do you think"
@@ -39,6 +39,27 @@ This bias exists because the cost asymmetry is real:
 - **Cost of pulling an upgrade we shouldn't have made:** 20 GB download + N hours of refactor + N hotfixes + a rollback session (see §11q, 2026-06-02)
 
 We measured the second cost on 2026-06-02. The first cost is theoretical.
+
+## Current picks (frozen until 2027-03-24)
+
+`scripts/local_models_v1.py` in the archive repo is the only place a model is named. Read it before advising; do not edit a helper constant.
+
+| Job | Pick | Backup |
+|---|---|---|
+| Sorting forecasts | `nemotron-3.5-decision:8b` | `qwen3.6:27b-mlx` |
+| Source check | `nemotron-3.5-decision:8b`, flags rechecked by `qwen3.8:27b-mlx` | `qwen3.8:27b-mlx` |
+| `kw ask`, wiki summaries | `qwen3.6:27b-mlx` | `qwen3.5:27b-mlx` for `kw ask`, `qwen3.8:27b-mlx` for the wiki |
+| Kastner-voice drafting | `qwen3.6:35b-mlx` | none |
+| Reading hard microfilm pages (`reel_ocr_v3`) | `qwen3.6:35b-mlx` | `qwen3.8:27b-mlx` |
+| Prescience scoring | no local model | none |
+
+Change a pick early only if it repeats an error that matters in real work, or a new model beats it on the same files by at least three records on the source check, or makes no more mistakes at twice the speed. A release or published benchmark is not a reason.
+
+Test a newcomer from `~/Archive/Perplexity_Only/bakeoff_20261224/`: `run_v1.py MODEL`, then `score_v1.py` and `regrade_v1.py`. Results: `BAKEOFF_RESULTS_v2.md`. This replaces the Gate 3 and 4 fixtures for sorting, source checks, `kw ask` and wiki summaries.
+
+Before removing any model, search `~/Archive/scripts`, `~/Archive/aberdeen-group-archive/scripts` and `~/Repos` for its tag. The reel OCR tool names its own readers.
+
+Models are stored on `/Volumes/Hub/Models/ollama`, never the internal drive. Run `local_models_v1.py` before pulling anything: it reports the storage location. Remove test models that lose.
 
 ## The Five Gates
 
@@ -138,7 +159,7 @@ v1.3 made 2 and 3 disqualify a contestant before ranking. No contestant passed, 
 2. If "no" on any row → STOP. The candidate doesn't help that workload.
 3. If "yes" on at least one row → proceed to Gate 3 ONLY for the workloads where the answer was yes. Don't burn fixture time on workloads the candidate can't improve.
 
-**Hardware ceiling note (added 2026-09-01).** Pete's M4 Pro Mac mini has 32GB unified memory, which caps comfortable MLX residency at ~27B-parameter dense models. **A 64GB M5 Pro Mac mini is arriving October 2026** and raises that ceiling substantially — MLX candidates in the 40-70B range that were previously out of scope become viable Gate-1 sources. After the M5 Pro cutover: re-open any candidate that failed Gate 2 solely because its target size didn't fit 32GB, and re-run the Layer-2 paired fixture for any Pass C candidate that couldn't be evaluated at full precision on M4. Do not carry M4-era "too big to test" verdicts across the hardware change without a fresh probe.
+**Hardware.** Pete's Mac mini is an M5 Pro with 64 GB. The MLX runner can grow past 40 GB on long jobs: watch peak memory as well as speed, and unload a model with `keep_alive: 0` when its job ends. Do not carry over "too big to test" verdicts from the 32 GB M4.
 
 **Stop-conditions at Gate 2 (any one of these = abort):**
 
@@ -261,7 +282,7 @@ Special-case source, not a regular family. PPLX Qwen 3.6 35B A3B MLX (`pplx-comp
 
 ### Apple-Silicon-specific note
 
-For all families, prefer MLX-native tags over GGUF on Pete's M4 Pro Mac mini. MLX tags preserve the Apple Silicon matmul paths; GGUF Q4_K_M variants typically run 1.5-2× slower on the same hardware. When the tag page shows both, the MLX variant is the default candidate. Honor the standing rule: **abort if no MLX**.
+For all families, prefer MLX-native tags over GGUF on Pete's M5 Pro Mac mini. MLX tags preserve the Apple Silicon matmul paths; GGUF Q4_K_M variants typically run 1.5-2× slower on the same hardware. When the tag page shows both, the MLX variant is the default candidate. Honor the standing rule: **abort if no MLX**.
 
 ## Gate 6 — Runtime candidacy (added 2026-09-01)
 
@@ -272,17 +293,17 @@ For all families, prefer MLX-native tags over GGUF on Pete's M4 Pro Mac mini. ML
 | Runtime | What it is | Fits which workloads | Fixture history |
 |---|---|---|---|
 | **Ollama on Mac** | Direct Ollama server, MLX-native tags preferred, incumbent for all archive workloads | Phase 3, `kw_ask`, Pass C, and Kastner-voice narrative drafting (workload 4 incumbent: `qwen3.6:35b-mlx`). The only runtime with a locked fixture regime today. | Pass C has Layer-2 κ history at 0.331 (Qwen 3.5 27B MLX); workload 4 has the 2026-09-07 blind-ranking baseline. |
-| **Hybrid / PPLX** | Cloud-orchestrated with local model (PPLX Qwen 3.6 35B A3B MLX) invoked for gated steps. App-managed; no Terminal, no Ollama. | Interactive Computer sessions where cloud planning + one-shot local reads are the shape of the work. Not scriptable from `pipeline_canonical_v4.sh`. | Workload 4 only: ranked 3rd of 5 (2026-09-07). |
+| **Hybrid / PPLX** | Cloud-orchestrated with local model (PPLX Qwen 3.6 35B A3B MLX) invoked for gated steps. App-managed; no Terminal, no Ollama. | Interactive Computer sessions where cloud planning + one-shot local reads are the shape of the work. Not scriptable from `pipeline_canonical_v7.sh`. | Workload 4 only: ranked 3rd of 5 (2026-09-07). |
 | **Cloud** | Frontier cloud models via Computer | Orchestration, web and restricted-source retrieval, assimilation and QA, Phase 1/2 interpretive synthesis, secondary narrative critique over public archive content, any workload needing cross-archive breadth. | Not applicable to this skill's regime. |
 
 **Decision rule:**
 
-1. **Batch, scripted, reproducibility-critical work (Phase 3 wiki gen, Pass C, `kw_ask` at scale)** → **Ollama on Mac.** Hybrid's orchestration model does not support unattended overnight runs driven by `pipeline_canonical_v4.sh`, and its lack of fixture history means adopting it for Pass C would invalidate prescience-score comparability. This is not a quality claim about PPLX; it is a claim about the runtime's fit to the surrounding tooling.
+1. **Batch, scripted, reproducibility-critical work (Phase 3 wiki gen, Pass C, `kw_ask` at scale)** → **Ollama on Mac.** Hybrid's orchestration model does not support unattended overnight runs driven by `pipeline_canonical_v7.sh`, and its lack of fixture history means adopting it for Pass C would invalidate prescience-score comparability. This is not a quality claim about PPLX; it is a claim about the runtime's fit to the surrounding tooling.
 2. **Interactive, one-shot, human-in-the-loop work (Phase 2 v2 ingest, narrow verification passes, ad-hoc `kw ask`-like questions when the bridge sandbox blocks localhost)** → **Hybrid/PPLX is a legitimate first-class option.** Zero cloud credits, runs entirely on the Mac, sensible when the question is bounded and the answer is not headed for a master CSV. Hybrid/PPLX never writes Kastner-voice prose.
 3. **Narrative drafting (workload 4)** → **Ollama `qwen3.6:35b-mlx`.** Ollama writes; cloud and Hybrid/PPLX orchestrate, research, and critique. For serious research, gather independent perspectives from the top four bakeoff contestants and synthesize before the Ollama writing pass. `kastner-build-study-on-mac` implements this split.
 4. **Never mix runtimes on a single load-bearing pipeline invocation.** A Pass C run is Ollama end-to-end or it is not a Pass C run; a Hybrid narrative pass is Hybrid end-to-end.
 
-**Post-M5-Pro-cutover (October 2026):** re-run the workload-4 bakeoff on the same locked dossier and prompt, with `qwen3.6:35b-mlx` as the M4 baseline to beat plus any 40-70B MLX candidate that clears Gates 0-2. Score sidecar and anchor compliance separately from Pete's blind ranking. Do not assume the runtime split above is stable across hardware changes.
+**Workload 4 on the M5 Pro:** the voice pick has not been retested since the move from the M4. Rerun the same locked dossier and prompt, judged blind by Pete, before replacing `qwen3.6:35b-mlx`.
 
 ## Anti-Patterns (don't repeat §11q)
 

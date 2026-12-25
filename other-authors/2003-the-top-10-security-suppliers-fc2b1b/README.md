@@ -1,1 +1,68 @@
-IyBUaGUgVG9wIDEwIFNlY3VyaXR5IFN1cHBsaWVycwoKKipBYmVyZGVlbiBHcm91cCBBcmNoaXZlIOKAlCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIHYxMyoqCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBTdHVkeSBJRCB8IDIwMDMtdGhlLXRvcC0xMC1zZWN1cml0eS1zdXBwbGllcnMtZmMyYjFiIHwKfCBBdXRob3IgfCBKaW0gSHVybGV5IHwKfCBEYXRlIHwgMjAwMy0wNy0wMSB8CnwgVHlwZSB8IG1hcmtldC1zdHVkeSB8CnwgRG9tYWluIHwgSVQtc2VjdXJpdHkgfAp8IE1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgc3RhdGlzdGljYWwtYW5hbHlzaXMgfAp8IExpY2Vuc2UgfCBDQy1CWS00LjAgfAp8IEltcG9ydGFuY2UgfCAqKmhpZ2gqKiB8CnwgUmVsZXZhbmNlIHwgKiptZWRpdW0qKiB8CnwgUHJlc2NpZW5jZSB8ICoqbWVkaXVtKiogfAoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwIGFuYWx5c3QgSmltIEh1cmxleSBxdWFudGlmaWVzIHRoZSBJVCBzZWN1cml0eSBtYXJrZXQgbGFuZHNjYXBlIGluIDIwMDIsIGZpbmRpbmcgdGhhdCB0aGUgdG9wIDEwIHNlY3VyaXR5IHN1cHBsaWVycyBlYXJuZWQgNTQlIG9mIHRvdGFsIHNwZW5kaW5nICgkMTYuMyBiaWxsaW9uKSB3aGlsZSA2MCBhZGRpdGlvbmFsIHN1cHBsaWVycyBjYXB0dXJlZCAzNiUgYW5kIG92ZXIgMzUwIHByaXZhdGVseSBoZWxkIHN1cHBsaWVycyBzaGFyZWQgdGhlIHJlbWFpbmluZyAxMCUuIFRoZSBzdHVkeSBub3RlcyB0aGUgZXJhIG9mIDE2JSB1bmlmb3JtIGdyb3d0aCBhY3Jvc3MgYWxsIHNvbHV0aW9uIHNlY3RvcnMgaGFzIGVuZGVkLCBhbmQgcHJvamVjdHMgdGhhdCBmdXR1cmUgc3VwcGxpZXIgZ3Jvd3RoIHdpbGwgY29tZSBmcm9tIGNvbWJpbmF0aW9ucyBvZiBzb2x1dGlvbnMsIGdlb2dyYXBoaWVzLCBjaGFubmVscywgaW5kdXN0cmllcywgYW5kIGNoYW5uZWxzLXRvLW1hcmtldC4KCiMjIERhdGEgVGFibGVzIFN1bW1hcnkKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgU3R1ZGllcyB8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwKfCBFbnRpdGllcyB8IGRhdGEvZW50aXRpZXMuY3N2IHwgOSB8CnwgVGVjaG5vbG9naWVzIHwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgNCB8CnwgT2JzZXJ2YXRpb25zIHwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMTUgfAp8IENvZGVzIHwgZGF0YS9jb2Rlcy5jc3YgfCAxOCB8CgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvc3R1ZGllcy5jc3YnKSkKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL29ic2VydmF0aW9ucy5jc3YnKSkKZW50aXRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvZW50aXRpZXMuY3N2JykpCgpwcmludChmIlN0dWR5OiB7c3R1ZGllc1sndGl0bGUnXS5pbG9jWzBdfSIpCm1hcmtldCA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnbWFya2V0LWRhdGEnXQpwcmludChmIlxuTWFya2V0IGRhdGEgcG9pbnRzOlxue21hcmtldFtbJ21ldHJpY19uYW1lJywnbWV0cmljX3ZhbHVlJ11dLnRvX3N0cmluZygpfSIpCmBgYAoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBDaXRhdGlvbgoKPiBIdXJsZXksIEppbS4gIlRoZSBUb3AgMTAgU2VjdXJpdHkgU3VwcGxpZXJzLiIgQWJlcmRlZW4gR3JvdXAgSW5TaWdodCwgSnVseSAyMDAzLiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDQwNDA5MjAwOTAwL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAzLzA3LzA3MDMwMDIwLmh0bS4gUGFja2FnZWQgdW5kZXIgQ0MtQlktNC4wLiBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQoKIyMgS2V5IE1hcmtldCBGYWN0cyAoMjAwMiBCYXNlbGluZSkKCi0gVG90YWwgSVQgc2VjdXJpdHkgbWFya2V0OiAqKiQxNi4zIGJpbGxpb24qKiAocHJvZHVjdHMgKyBzZXJ2aWNlcykKLSBUb3AgMTAgc3VwcGxpZXJzOiAqKjU0JSoqIG9mIHNwZW5kCi0gTmV4dCA2MCBzdXBwbGllcnM6ICoqMzYlKiogb2Ygc3BlbmQKLSAzNTArIHByaXZhdGUgc3VwcGxpZXJzOiAqKjEwJSoqIG9mIHNwZW5kCi0gUHJpb3IgZ3Jvd3RoIGVyYTogMTYlIGFjcm9zcyBhbGwgc2VjdG9ycyAoZW5kZWQpCi0gTmV0d29yayBzZWN1cml0eSBhcHBsaWFuY2UgbWFya2V0IGdyZXcgKiozMCUqKiBpbiAyMDA0IHRvICQzLjdCLCB2YWxpZGF0aW5nIEh1cmxleSdzIGhpZ2gtZ3Jvd3RoLXNlY3RvciBwcmVkaWN0aW9uCg==
+# The Top 10 Security Suppliers
+
+**Aberdeen Group Archive — Frictionless Data Package v13**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2003-the-top-10-security-suppliers-fc2b1b |
+| Author | Jim Hurley |
+| Date | 2003-07-01 |
+| Type | market-study |
+| Domain | IT-security |
+| Methodology | industry-analysis, competitive-profiling, statistical-analysis |
+| License | CC-BY-4.0 |
+| Importance | **high** |
+| Relevance | **medium** |
+| Prescience | **medium** |
+
+## Abstract
+
+Aberdeen Group analyst Jim Hurley quantifies the IT security market landscape in 2002, finding that the top 10 security suppliers earned 54% of total spending ($16.3 billion) while 60 additional suppliers captured 36% and over 350 privately held suppliers shared the remaining 10%. The study notes the era of 16% uniform growth across all solution sectors has ended, and projects that future supplier growth will come from combinations of solutions, geographies, channels, industries, and channels-to-market.
+
+## Data Tables Summary
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 9 |
+| Technologies | data/technologies.csv | 4 |
+| Observations | data/observations.csv | 15 |
+| Codes | data/codes.csv | 18 |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+
+print(f"Study: {studies['title'].iloc[0]}")
+market = observations[observations['observation_type'] == 'market-data']
+print(f"\nMarket data points:\n{market[['metric_name','metric_value']].to_string()}")
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Hurley, Jim. "The Top 10 Security Suppliers." Aberdeen Group InSight, July 2003. Archived: https://web.archive.org/web/20040409200900/http://www.aberdeen.com:80/ab_abstracts/2003/07/07030020.htm. Packaged under CC-BY-4.0. DOI: [pending Zenodo deposit]
+
+## Key Market Facts (2002 Baseline)
+
+- Total IT security market: **$16.3 billion** (products + services)
+- Top 10 suppliers: **54%** of spend
+- Next 60 suppliers: **36%** of spend
+- 350+ private suppliers: **10%** of spend
+- Prior growth era: 16% across all sectors (ended)
+- Network security appliance market grew **30%** in 2004 to $3.7B, validating Hurley's high-growth-sector prediction

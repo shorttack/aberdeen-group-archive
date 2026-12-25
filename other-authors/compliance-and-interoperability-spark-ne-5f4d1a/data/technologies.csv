@@ -1,0 +1,4 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"metadata-management","Metadata Management","data-management","Multiple","","","","Record reset 2026-12-23: its fields had described a different technology.
+---
+[merged from TECH-PS-008] Aberdeen identifies metadata as the key to DW scalability; modern data catalogs (Collibra Alation Atlan) validate this insight","compliance-and-interoperability-spark-ne-5f4d1a"

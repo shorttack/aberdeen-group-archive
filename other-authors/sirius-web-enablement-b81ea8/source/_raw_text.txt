@@ -1,0 +1,49 @@
+The Wayback Machine - https://web.archive.org/web/19981202040554/http://www.aberdeen.com:80/research/abstract/97090163.htm
+
+                                                       Abstract: Proﬁle
+
+               Sirius – The Case For Web Enablement By
+               Mainframe Upgrade
+
+               IS should think carefully about the risks of migrating business-
+               critical mainframe applications to the Internet. Today's
+               enterprises typically consider three choices:
+
+                  1. rewrite (write an application on the Web server
+                     performing the same functions as the mainframe one);
+                  2. migrate and then upgrade (move the mainframe
+                     application somehow to the Web server and then Web-
+                     enable it), or
+                  3. upgrade in place (Web-enable the mainframe application
+                     while keeping it on the mainframe).
+
+               Aberdeen ﬁnds that the advent of the Internet has had a
+               mainframe effect directly opposite what one might expect.
+               Instead of making it pay to deep-six performance-critical and
+               similar mainframe applications by rewriting them on Web
+               servers or migrating them, it makes it easier for enterprises to
+               "have their cake and eat it too": to Web-enable in place, adding
+               cost-effective Internet connectivity and application
+               deployment with minimal impact on the enterprise's
+               production environment. One key reason for this effect is that
+               migrating or rewriting these mainframe applications is much
+               more difﬁcult than users might expect, and often results in
+               applications that are less scalable and robust. A second key
+               reason is that the tools for upgrading and Web-enabling
+               mainframe applications, such as Sirius Software's Janus Web
+               Server, are arriving and improving.
+               Aberdeen recommends that senior IS managers thinking of
+               rewriting or migrating mainframe applications for Internet
+               purposes think again. Rather than having to continually
+               question the need for mainframe applications, IS can use the
+               new mainframe-software realities to upgrade much of its
+               mainframe software to meet the new enterprise Internet needs,
+               with minimal negative impact on the systems running the
+               business.
+
+                                                              Wayne Kernochan
+
+                            Click to see the full text of this report
+
+                                                                 Contact Aberdeen
+

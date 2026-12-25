@@ -1,1 +1,79 @@
-IyBXaW5uaW5nIHRoZSBFbnRlcnByaXNlOiBQb2NrZXQgUEMgV2lsbCBCZSB0aGUgUGVydmFzaXZlIEhhbmRoZWxkIFBsYXRmb3JtIGJ5IDIwMDUKCioqQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSDigJQgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSoqCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDIwMDEtd2lubmluZy10aGUtZW50ZXJwcmlzZS1wb2NrZXQtcGMtd2lsbC1oZS1wZXJ2YXNpdmUtNzY4NmIyIHwKfCAqKkF1dGhvcioqIHwgSXNhYWMgUm87IERhdmlkIFdyaWdodDsgQ2hyaXN0b3BoZXIgRmxldGNoZXIgfAp8ICoqRGF0ZSoqIHwgU2VwdGVtYmVyIDIwMDEgfAp8ICoqVHlwZSoqIHwgTWFya2V0IFN0dWR5IChJblNpZ2h0KSB8CnwgKipEb21haW4qKiB8IE1vYmlsZSBDb21wdXRpbmcgLyBFbnRlcnByaXNlIEhhbmRoZWxkIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipTb3VyY2UqKiB8IEFiZXJkZWVuIEdyb3VwIHwKfCAqKldheWJhY2sgVVJMKiogfCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEwMTcxOTI1NTIvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDEvMDkvMDkwMTAwMTEuaHRtIHwKCi0tLQoKIyMgQWJzdHJhY3QKCkluIFNlcHRlbWJlciAyMDAxLCBBYmVyZGVlbiBHcm91cCBhbmFseXplZCBlbnRlcnByaXNlIFBEQSBhZG9wdGlvbiB0cmVuZHMgYW5kIG1hZGUgdGhlIGRlZmluaXRpdmUgcHJlZGljdGlvbiB0aGF0IFBvY2tldCBQQyB3b3VsZCBlY2xpcHNlIFBhbG0gT1MgYXMgdGhlIGxlYWRpbmcgaGFuZGhlbGQgcGxhdGZvcm0gYnkgMjAwNS4gVGhlIHN0dWR5IGFyZ3VlcyB0aGF0IGVudGVycHJpc2UgYWRvcHRpb24gcmF0ZXMg4oCUIG5vdCBjb25zdW1lciBtYXJrZXQgc2hhcmUg4oCUIHdvdWxkIGRyaXZlIHRoZSBvdXRjb21lLCBhbmQgdGhhdCBQb2NrZXQgUEMncyBNaWNyb3NvZnQgaGVyaXRhZ2UgZ2F2ZSBpdCBhIHN0cnVjdHVyYWwgZW50ZXJwcmlzZSBhZHZhbnRhZ2UuIFRoaXMgcHJlZGljdGlvbiBwcm92ZWQgaW5jb3JyZWN0OiB0aGUgaVBob25lIGxhdW5jaGVkIGluIDIwMDcgbWFkZSBib3RoIHBsYXRmb3JtcyBpcnJlbGV2YW50LgoKLS0tCgojIyBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBPbmUgb2YgdGhlIG1vc3QgY2l0ZWQgZWFybHktMjAwMHMgdGVjaG5vbG9neSBwcmVkaWN0aW9uczsgaXRzIGZhaWx1cmUgaXMgaGlzdG9yaWNhbGx5IHNpZ25pZmljYW50LiB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8IE1ldGhvZG9sb2dpY2FsbHkgaW5zdHJ1Y3RpdmUgY2F1dGlvbmFyeSBjYXNlIHN0dWR5IGluIHBsYXRmb3JtIGRpc3J1cHRpb24gYmxpbmRuZXNzLiB8CnwgKipQcmVzY2llbmNlKiogfCAqKmxvdyoqIHwgVGhlIGlQaG9uZSAoMjAwNykgZGlzcnVwdGVkIHRoZSBlbnRpcmUgaGFuZGhlbGQgY2F0ZWdvcnkgYmVmb3JlIHRoZSAyMDA1IHRhcmdldDsgbmVpdGhlciBQb2NrZXQgUEMgbm9yIFBhbG0gT1Mgd29uLiB8Cgo+ICoqTm90ZToqKiBUaGlzIHN0dWR5IGlzIGEgY2Fub25pY2FsIGV4YW1wbGUgb2YgYWNjdXJhdGUgbmVhci10ZXJtIGFuYWx5c2lzIChlbnRlcnByaXNlIHZzIGNvbnN1bWVyIGFkb3B0aW9uKSBjb21iaW5lZCB3aXRoIGNhdGFzdHJvcGhpYyBmYWlsdXJlIHRvIGFudGljaXBhdGUgZGlzcnVwdGl2ZSBpbm5vdmF0aW9uLiBQb2NrZXQgUEMgZGlkIHNob3cgaGlnaGVyIGVudGVycHJpc2UgYWRvcHRpb24gcmF0ZXMgdGhhbiBQYWxtIE9TIGluIDIwMDEtMjAwNCwgYnV0IHRoZSBpUGhvbmUncyAyMDA3IGxhdW5jaCBtYWRlIGJvdGggcGxhdGZvcm1zIG9ic29sZXRlLgoKLS0tCgojIyBEYXRhIFRhYmxlcwoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCByYXRpbmdzIHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgNSB8IFBhbG0sIE1pY3Jvc29mdCwgQ29tcGFxLCBBcHBsZSwgQWJlcmRlZW4gfAp8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgNSB8IFBvY2tldCBQQywgUGFsbSBPUywgV2luZG93cyBDRSwgaU9TLCBBbmRyb2lkIHwKfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDEyIHwgU3RydWN0dXJlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDE4IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKCmJhc2UgPSAicGF0aC90by8yMDAxLXdpbm5pbmctdGhlLWVudGVycHJpc2UtcG9ja2V0LXBjLXdpbGwtaGUtcGVydmFzaXZlLTc2ODZiMiIKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoZiJ7YmFzZX0vZGF0YS9vYnNlcnZhdGlvbnMuY3N2IikKCiMgUHJlZGljdGlvbiB2cyBhY3R1YWwKcHJlZHMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zLm9ic2VydmF0aW9uX3R5cGUgPT0gInZpYWJpbGl0eS1wcmVkaWN0aW9uIl0KYWN0dWFscyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnMub2JzZXJ2YXRpb25fdHlwZSA9PSAiYWN0dWFsLW91dGNvbWUiXQpwcmludCgiUFJFRElDVElPTlM6IikKcHJpbnQocHJlZHNbWyJtZXRyaWNfbmFtZSIsIm1ldHJpY192YWx1ZSIsImNvbmZpZGVuY2UiXV0pCnByaW50KCJcbkFDVFVBTCBPVVRDT01FUzoiKQpwcmludChhY3R1YWxzW1sibWV0cmljX25hbWUiLCJtZXRyaWNfdmFsdWUiLCJjb25maWRlbmNlIl1dKQpgYGAKCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBSbywgSXNhYWM7IFdyaWdodCwgRGF2aWQ7IEZsZXRjaGVyLCBDaHJpc3RvcGhlci4gKldpbm5pbmcgdGhlIEVudGVycHJpc2U6IFBvY2tldCBQQyBXaWxsIEJlIHRoZSBQZXJ2YXNpdmUgSGFuZGhlbGQgUGxhdGZvcm0gYnkgMjAwNSouIEFiZXJkZWVuIEdyb3VwIEluU2lnaHQsIFNlcHRlbWJlciAyMDAxLiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMDE3MTkyNTUyL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAxLzA5LzA5MDEwMDExLmh0bS4gUmUtcGFja2FnZWQgdW5kZXIgQ0MtQlktNC4wIGJ5IHRoZSBBYmVyZGVlbiBHcm91cCBBcmNoaXZlIHByb2plY3QsIDIwMjYuIERPSTogW3BlbmRpbmddCg==
+# Winning the Enterprise: Pocket PC Will Be the Pervasive Handheld Platform by 2005
+
+**Aberdeen Group Archive — Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 2001-winning-the-enterprise-pocket-pc-will-he-pervasive-7686b2 |
+| **Author** | Isaac Ro; David Wright; Christopher Fletcher |
+| **Date** | September 2001 |
+| **Type** | Market Study (InSight) |
+| **Domain** | Mobile Computing / Enterprise Handheld |
+| **License** | CC-BY-4.0 |
+| **Source** | Aberdeen Group |
+| **Wayback URL** | https://web.archive.org/web/20021017192552/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010011.htm |
+
+---
+
+## Abstract
+
+In September 2001, Aberdeen Group analyzed enterprise PDA adoption trends and made the definitive prediction that Pocket PC would eclipse Palm OS as the leading handheld platform by 2005. The study argues that enterprise adoption rates — not consumer market share — would drive the outcome, and that Pocket PC's Microsoft heritage gave it a structural enterprise advantage. This prediction proved incorrect: the iPhone launched in 2007 made both platforms irrelevant.
+
+---
+
+## Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | One of the most cited early-2000s technology predictions; its failure is historically significant. |
+| **Relevance** | medium | Methodologically instructive cautionary case study in platform disruption blindness. |
+| **Prescience** | **low** | The iPhone (2007) disrupted the entire handheld category before the 2005 target; neither Pocket PC nor Palm OS won. |
+
+> **Note:** This study is a canonical example of accurate near-term analysis (enterprise vs consumer adoption) combined with catastrophic failure to anticipate disruptive innovation. Pocket PC did show higher enterprise adoption rates than Palm OS in 2001-2004, but the iPhone's 2007 launch made both platforms obsolete.
+
+---
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with ratings |
+| `data/entities.csv` | 5 | Palm, Microsoft, Compaq, Apple, Aberdeen |
+| `data/technologies.csv` | 5 | Pocket PC, Palm OS, Windows CE, iOS, Android |
+| `data/observations.csv` | 12 | Structured analytical observations |
+| `data/codes.csv` | 18 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+
+base = "path/to/2001-winning-the-enterprise-pocket-pc-will-he-pervasive-7686b2"
+observations = pd.read_csv(f"{base}/data/observations.csv")
+
+# Prediction vs actual
+preds = observations[observations.observation_type == "viability-prediction"]
+actuals = observations[observations.observation_type == "actual-outcome"]
+print("PREDICTIONS:")
+print(preds[["metric_name","metric_value","confidence"]])
+print("\nACTUAL OUTCOMES:")
+print(actuals[["metric_name","metric_value","confidence"]])
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Ro, Isaac; Wright, David; Fletcher, Christopher. *Winning the Enterprise: Pocket PC Will Be the Pervasive Handheld Platform by 2005*. Aberdeen Group InSight, September 2001. Archived: https://web.archive.org/web/20021017192552/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010011.htm. Re-packaged under CC-BY-4.0 by the Aberdeen Group Archive project, 2026. DOI: [pending]

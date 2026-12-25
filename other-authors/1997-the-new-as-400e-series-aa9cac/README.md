@@ -1,1 +1,62 @@
-IyBUaGUgTmV3IEFTLzQwMGUgc2VyaWVzOiBCcmVha2luZyBDdXJyZW50IEVudGVycHJpc2UgU2NhbGFiaWxpdHkgQmFycmllcnMgQW5kIEhpc3RvcmljIFBlcmNlcHRpb25zCgoqKkFyY2hpdmFsIERhdGEgUGFja2FnZSoqIHwgQWJlcmRlZW4gR3JvdXAsIEF1Z3VzdCAxOSwgMTk5NyB8IEFyY2hpdmVkIGJ5IEFyY2hpdmUtMTkgQmF0Y2ggMgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKlN0dWR5IElEKiogfCBgMTk5Ny10aGUtbmV3LWFzLTQwMGUtc2VyaWVzLWFhOWNhY2AgfAp8ICoqQXV0aG9yKiogfCBBYmVyZGVlbiBHcm91cCB8CnwgKipEYXRlKiogfCBBdWd1c3QgMTksIDE5OTcgKGRheSBvZiBJQk0gYW5ub3VuY2VtZW50KSB8CnwgKipUeXBlKiogfCBBbm5vdW5jZW1lbnQgUHJvZmlsZSB8CnwgKipEb21haW4qKiB8IElCTSBNaWRyYW5nZSBDb21wdXRpbmcgLyBFbnRlcnByaXNlIFNlcnZlciB8CnwgKipMaWNlbnNlKiogfCBDQy1CWS00LjAgfAp8ICoqU291cmNlIEZpbGUqKiB8IDE5OTcgVGhlIE5ldyBBU180MDBlIHNlcmllcyBhcHIucGRmIHwKfCAqKldvcmQgQ291bnQqKiB8IDMsODQzIHwKfCAqKldheWJhY2sgVVJMKiogfCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzEwMDcxNTU5MDQvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvaWJtL2JvZHkuaHRtIHwKCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBwcm92aWRlcyBhIGRheS1vZi1hbm5vdW5jZW1lbnQgYW5hbHlzaXMgb2YgSUJNJ3MgbmV3IEFTLzQwMGUgc2VyaWVzLCBldmFsdWF0aW5nIGl0cyBicmVha3Rocm91Z2ggMTItd2F5IFBvd2VyUEMgU01QIGFyY2hpdGVjdHVyZSwgT1MvNDAwIFY0LjEsIGFuZCBiZW5jaG1hcmsgcmVzdWx0cyBzaG93aW5nIG92ZXIgMjUsMDAwIFRQQy1DIHRwbSDigJQgZXhjZWVkaW5nIHRoZSBTdW4gVWx0cmFFbnRlcnByaXNlIDYwMDAgKDE2LUNQVSkgYXQgMjMsMDAwIHRwbS4gQWJlcmRlZW4gY29uY2x1ZGVzIHRoZSBBUy80MDBlIHNlcmllcyBoYXMgZml4ZWQgdGhlIHBsYXRmb3JtJ3MgbW9zdCBnbGFyaW5nIGxpbWl0YXRpb24gYW5kIHBvc2l0aW9ucyBJQk0gdG8gcmUtaWduaXRlIEFTLzQwMCByZXZlbnVlIGdyb3d0aCBhdCAyMCUrIGFubnVhbGx5LCB3aXRoIGNvbXBlbGxpbmcgY2FzZXMgZm9yIGUtYnVzaW5lc3MsIFkySyByZXBsYWNlbWVudCwgYW5kIFNBUCBSLzMgZGVwbG95bWVudHMuCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBQdWJsaXNoZWQgb24gSUJNIGFubm91bmNlbWVudCBkYXksIHRoaXMgaXMgdGhlIHByaW1hcnkgaW5kZXBlbmRlbnQgYW5hbHl0aWNhbCByZWNvcmQgb2YgdGhlIEFTLzQwMGUgdHJhbnNpdGlvbiDigJQgdGhlIG1vbWVudCBJQk0gYnJva2UgdGhlIDQtQ1BVIHNjYWxhYmlsaXR5IGNlaWxpbmcgd2l0aCBkZXRhaWxlZCBiZW5jaG1hcmsgZGF0YSB1bmF2YWlsYWJsZSBpbiBJQk0gbWFya2V0aW5nIG1hdGVyaWFscy4gfAp8ICoqUmVsZXZhbmNlKiogfCBoaWdoIHwgVGhlIGFyY2hpdGVjdHVyYWwgZGVjaXNpb25zICg2NC1iaXQgUG93ZXJQQywgU01QIHNjYWxhYmlsaXR5LCBUSU1JIHBvcnRhYmlsaXR5KSBkb2N1bWVudGVkIGhlcmUgdW5kZXJwaW4gdGhlIElCTSBpL1Bvd2VyIFN5c3RlbXMgcGxhdGZvcm0gc3RpbGwgaW4gYWN0aXZlIHByb2R1Y3Rpb24gdG9kYXkgd2l0aCBJQk0gaSA3LjUgKDIwMjIpLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgQWJlcmRlZW4ncyBwcmVkaWN0aW9uIG9mIEFTLzQwMCByZXZlbnVlIHJlLWlnbml0aW9uIHByb3ZlZCBjb3JyZWN0IOKAlCB0aGUgcGxhdGZvcm0gc3Vydml2ZWQgdGhyb3VnaCBtdWx0aXBsZSByZWJyYW5kcyB0byBJQk0gaSAoYWN0aXZlIDIwMjYpOyB0aGUgNzAlIGVuZC0xOTk4IHBlcmZvcm1hbmNlIGltcHJvdmVtZW50IGNsYWltIHdhcyBjb25zaXN0ZW50IHdpdGggSUJNJ3Mgc3Vic2VxdWVudCByb2FkbWFwLiB8CgojIyBEYXRhIFRhYmxlcwoKfCBUYWJsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IHN0dWRpZXMuY3N2IHwgMSB8IFN0dWR5IG1ldGFkYXRhIHdpdGggcmF0aW5ncyB8CnwgZW50aXRpZXMuY3N2IHwgMTEgfCBJQk0sIFN1biwgSFAsIFNHSSwgREVDLCBOZXRzY2FwZSwgU0FQLCBKLkQuIEVkd2FyZHMsIFNTQSwgTG90dXMsIEFiZXJkZWVuIHwKfCB0ZWNobm9sb2dpZXMuY3N2IHwgMTEgfCBBUy80MDBlLCBPUy80MDAgVjRSMSwgUG93ZXJQQyBBUywgU0FQIFIvMywgRG9taW5vLCBKYXZhLCBUUEMtQywgREIyLzQwMCwgZXRjLiB8Cnwgb2JzZXJ2YXRpb25zLmNzdiB8IDI2IHwgQmVuY2htYXJrcywgcHJlZGljdGlvbnMsIGZyYW1ld29yayBmYWN0b3JzLCBhY3R1YWwgb3V0Y29tZXMgfAp8IGNvZGVzLmNzdiB8IDIzIHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IHwKCiMjIEtleSBCZW5jaG1hcmtzCgp8IE1ldHJpYyB8IEFTLzQwMGUgNjUwICgxMi13YXkpIHwgU3VuIFVsdHJhRW50ZXJwcmlzZSA2MDAwICgxNi1DUFUpIHwKfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBUUEMtQyB0cG0gfCA+MjUsMDAwIHwgfjIzLDAwMCB8CnwgU0FQIFIvMyBTRCB1c2VycyB8IDIsNDAwIHwgQ29tcGFyYWJsZSB8CnwgTWVtb3J5IG1heCB8IDIwIEdCIHwgMi00IEdCICgzMi1iaXQgbGltaXQpIHwKCiMjIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKb2JzID0gcGQucmVhZF9jc3YoImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCmJlbmNobWFya3MgPSBvYnNbb2JzWyJvYnNlcnZhdGlvbl90eXBlIl0gPT0gImJlbmNobWFyay1yZXN1bHQiXQpwcmludChiZW5jaG1hcmtzW1sibWV0cmljX25hbWUiLCJtZXRyaWNfdmFsdWUiLCJ5ZWFyX29ic2VydmVkIl1dKQpgYGAKCiMjIENpdGF0aW9uCgo+IEFiZXJkZWVuIEdyb3VwLiAoMTk5NywgQXVndXN0IDE5KS4gKlRoZSBOZXcgQVMvNDAwZSBzZXJpZXM6IEJyZWFraW5nIEN1cnJlbnQgRW50ZXJwcmlzZSBTY2FsYWJpbGl0eSBCYXJyaWVycyBBbmQgSGlzdG9yaWMgUGVyY2VwdGlvbnMqLiBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaC4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MTAwNzE1NTkwNC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny9pYm0vYm9keS5odG0uIERhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0K
+# The New AS/400e series: Breaking Current Enterprise Scalability Barriers And Historic Perceptions
+
+**Archival Data Package** | Aberdeen Group, August 19, 1997 | Archived by Archive-19 Batch 2
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | `1997-the-new-as-400e-series-aa9cac` |
+| **Author** | Aberdeen Group |
+| **Date** | August 19, 1997 (day of IBM announcement) |
+| **Type** | Announcement Profile |
+| **Domain** | IBM Midrange Computing / Enterprise Server |
+| **License** | CC-BY-4.0 |
+| **Source File** | 1997 The New AS_400e series apr.pdf |
+| **Word Count** | 3,843 |
+| **Wayback URL** | https://web.archive.org/web/19971007155904/http://www.aberdeen.com:80/secure/profiles/1997/ibm/body.htm |
+
+## Abstract
+
+Aberdeen Group provides a day-of-announcement analysis of IBM's new AS/400e series, evaluating its breakthrough 12-way PowerPC SMP architecture, OS/400 V4.1, and benchmark results showing over 25,000 TPC-C tpm — exceeding the Sun UltraEnterprise 6000 (16-CPU) at 23,000 tpm. Aberdeen concludes the AS/400e series has fixed the platform's most glaring limitation and positions IBM to re-ignite AS/400 revenue growth at 20%+ annually, with compelling cases for e-business, Y2K replacement, and SAP R/3 deployments.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published on IBM announcement day, this is the primary independent analytical record of the AS/400e transition — the moment IBM broke the 4-CPU scalability ceiling with detailed benchmark data unavailable in IBM marketing materials. |
+| **Relevance** | high | The architectural decisions (64-bit PowerPC, SMP scalability, TIMI portability) documented here underpin the IBM i/Power Systems platform still in active production today with IBM i 7.5 (2022). |
+| **Prescience** | high | Aberdeen's prediction of AS/400 revenue re-ignition proved correct — the platform survived through multiple rebrands to IBM i (active 2026); the 70% end-1998 performance improvement claim was consistent with IBM's subsequent roadmap. |
+
+## Data Tables
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study metadata with ratings |
+| entities.csv | 11 | IBM, Sun, HP, SGI, DEC, Netscape, SAP, J.D. Edwards, SSA, Lotus, Aberdeen |
+| technologies.csv | 11 | AS/400e, OS/400 V4R1, PowerPC AS, SAP R/3, Domino, Java, TPC-C, DB2/400, etc. |
+| observations.csv | 26 | Benchmarks, predictions, framework factors, actual outcomes |
+| codes.csv | 23 | Controlled vocabulary |
+
+## Key Benchmarks
+
+| Metric | AS/400e 650 (12-way) | Sun UltraEnterprise 6000 (16-CPU) |
+|--------|---------------------|-----------------------------------|
+| TPC-C tpm | >25,000 | ~23,000 |
+| SAP R/3 SD users | 2,400 | Comparable |
+| Memory max | 20 GB | 2-4 GB (32-bit limit) |
+
+## Load Example
+
+```python
+import pandas as pd
+obs = pd.read_csv("data/observations.csv")
+benchmarks = obs[obs["observation_type"] == "benchmark-result"]
+print(benchmarks[["metric_name","metric_value","year_observed"]])
+```
+
+## Citation
+
+> Aberdeen Group. (1997, August 19). *The New AS/400e series: Breaking Current Enterprise Scalability Barriers And Historic Perceptions*. Aberdeen Group Research. Archived: https://web.archive.org/web/19971007155904/http://www.aberdeen.com:80/secure/profiles/1997/ibm/body.htm. Dataset DOI: [pending Zenodo deposit]

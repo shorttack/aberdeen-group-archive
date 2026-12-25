@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-EC-002","Internet Commerce (IC)","Business Model / Technology","Multi-vendor","1990s","Emerging","Dominant/Universal","Aberdeen's term for fusion of EC and Internet technologies; became the dominant paradigm for all commerce by 2005","new-market-winners-144ae4"
+"network-computer","Network Computer (NC)","platform","Oracle/Sun-led coalition","1996-2000","emerging","legacy-failed","Thin-client architecture; failed to displace Wintel.
+---
+[merged from oracle-nc] Sub-$500 diskless Java terminal; Ellison's PC-killer device; market rejected; concept lived on in Chromebook era","new-market-winners-144ae4"

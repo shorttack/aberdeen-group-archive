@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"itanium-ia64","Intel Itanium (IA-64)","hardware","Intel","2001-2010s","declining","{'lifecycle_current': 'discontinued', 'notes': 'Intel Itanium (IA-64) architecture was officially discontinued. Last Itanium 9700 series shipped in 2021. HP-UX on Itanium reached end of support. The IA-64 architecture is fully discontinued.', 'source': 'General knowledge / Intel announcements'}","#2 architecture for mission-critical; not instruction-compatible with IA x86; RAS DNA feeds into Xeon.
+---
+[merged from titanium-ia64] Madison Itanium 2 released mid-2003; E8870 chipset; winning benchmark tests vs. RISC/Unix.","64-bit-computing-59b60f"
+"opteron","AMD Opteron","processor","AMD","2003-2017","emerging","discontinued","64-bit x86 alternative; viewed as less real-world-tested; AMD64 architecture ultimately won","64-bit-computing-59b60f"

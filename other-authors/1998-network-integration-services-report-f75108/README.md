@@ -1,1 +1,70 @@
-IyBUcmFuc2l0aW9ucyBpbiBOZXR3b3JrIEludGVncmF0aW9uIFNlcnZpY2VzCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmFsIERhdGFzZXQqKgoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBBdXRob3IgfCBBbXkgU2FjaHJpc29uLCBBYmVyZGVlbiBHcm91cCB8CnwgRGF0ZSB8IDE5OTggfAp8IFR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IERvbWFpbiB8IG5ldHdvcmstaW50ZWdyYXRpb24tc2VydmljZXMgfAp8IE9yaWdpbmFsIHByaWNlIHwgJDg5NSB8CnwgTGljZW5zZSB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgQXJjaGl2ZSB8IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MTIwNzA3MzYxNy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9yZXBvcnRzL25pcy5odG0gfAoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwIGFuYWx5c3QgQW15IFNhY2hyaXNvbidzIHJlcG9ydCBleGFtaW5lcyB0aGUgZXZvbHZpbmcgbWFya2V0IGZvciBOZXR3b3JrIEludGVncmF0aW9uIFNlcnZpY2VzIGFzIGVudGVycHJpc2VzIHRyYW5zaXRpb24gZnJvbSBwcml2YXRlIGxlYXNlZC1saW5lIFRETSBuZXR3b3JrcyB0byBwdWJsaWMgcGFja2V0IHNlcnZpY2VzIChYLjI1LCBGcmFtZSBSZWxheSwgQVRNKS4gVGhlIHJlcG9ydCBwcm92aWRlcyBhIFBESU0gZnJhbWV3b3JrLCBmb3VyIGVuZC11c2VyIGNhc2Ugc3R1ZGllcyAoQVQmVCBTb2x1dGlvbnMvVGV4dHJvbiwgTHVjZW50IE5ldENhcmUvQ29tbWVyY2lhbCBGaW5hbmNpYWwgU2VydmljZXMsIFNTRFMvV2FrZSBDb3VudHkgU2Nob29scywgQkFOSS9BdGxhbnRpYyBDaXR5IENvbnZlbnRpb24gQ2VudGVyKSwgYW5kIHByb2ZpbGVzIDIxIG5ldHdvcmsgaW50ZWdyYXRvciB2ZW5kb3JzLgoKIyMgRGF0YSBUYWJsZXMKCnwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18CnwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIGltcG9ydGFuY2UvcmVsZXZhbmNlL3ByZXNjaWVuY2UgcmF0aW5ncyB8CnwgZGF0YS9lbnRpdGllcy5jc3YgfCAyNCB8IDIxIHByb2ZpbGVkIHZlbmRvcnMgKyBBYmVyZGVlbiArIEFteSBTYWNocmlzb24gKyAxIGNhc2Ugc3R1ZHkgY2xpZW50IHwKfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCA4IHwgTmV0d29yayBwcm90b2NvbHMgYW5kIGZyYW1ld29ya3MgKEZyYW1lIFJlbGF5LCBBVE0sIFguMjUsIFRDUC9JUCwgU05BLCBNUExTKSB8CnwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMjIgfCBUZWNobm9sb2d5IGFzc2Vzc21lbnRzLCBjYXNlIHN0dWRpZXMsIGVudGl0eSBvdXRjb21lcywgZnJhbWV3b3JrIGZhY3RvcnMgfAp8IGRhdGEvY29kZXMuY3N2IHwgMTggfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKIyMgTm90YWJsZSBWZW5kb3IgT3V0Y29tZXMgKHBvc3QtMTk5OCkKCnwgVmVuZG9yIHwgRXZlbnQgfCBZZWFyIHwKfC0tLS0tLS0tfC0tLS0tLS18LS0tLS0tfAp8IFZhbnN0YXIgfCBBY3F1aXJlZCBieSBJbmFjb20gKH4kNDY1TSkgfCAxOTk4IHwKfCBEaWdpdGFsIEVxdWlwbWVudCBDb3JwIHwgQWNxdWlyZWQgYnkgQ29tcGFxIHwgMTk5OCB8CnwgTUNJIFN5c3RlbWhvdXNlIHwgQWNxdWlyZWQgYnkgRURTICgkMS42NUIpIHwgMTk5OSB8CnwgV2FuZyBHbG9iYWwgfCBBY3F1aXJlZCBieSBHZXRyb25pY3MgfCAxOTk5IHwKfCBJbnRlcm5hdGlvbmFsIE5ldHdvcmsgU2VydmljZXMgfCBBY3F1aXJlZCBieSBMdWNlbnQgfCAxOTk5IHwKfCBFbnRleCB8IEFjcXVpcmVkIGJ5IFNpZW1lbnMgKH4kMTA1TSkgfCAyMDAwIHwKfCBMdWNlbnQgTmV0Q2FyZSB8IEJlY2FtZSBBdmF5YSB8IDIwMDAgfAp8IFdvcmxkQ29tIHwgRmlsZWQgZm9yIGJhbmtydXB0Y3kgKCQxMUIgZnJhdWQpIHwgMjAwMiB8CnwgTm9ydGVsIE5ldHdvcmtzIHwgRmlsZWQgZm9yIGJhbmtydXB0Y3kgfCAyMDA5IHwKCiMjIFF1aWNrIExvYWQgKFB5dGhvbikKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCgplbnRpdGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL2VudGl0aWVzLmNzdicpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KCdkYXRhL29ic2VydmF0aW9ucy5jc3YnKQoKIyBTaG93IGFsbCB2ZW5kb3IgZmF0ZXMKb3V0Y29tZXMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2FjdHVhbC1vdXRjb21lJ10KcHJpbnQob3V0Y29tZXNbWydlbnRpdHlfaWQnLCAnbWV0cmljX3ZhbHVlJywgJ3llYXJfb2JzZXJ2ZWQnXV0udG9fc3RyaW5nKCkpCmBgYAoKIyMgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIFJ1biBEZW1vIEFuYWx5c2lzCgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgojIyBDaXRhdGlvbgoKPiBTYWNocmlzb24sIEEuICgxOTk4KS4gKlRyYW5zaXRpb25zIGluIE5ldHdvcmsgSW50ZWdyYXRpb24gU2VydmljZXMqLiBBYmVyZGVlbiBHcm91cCwgSW5jLiBBcmNoaXZlZCBhdCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5ODEyMDcwNzM2MTcvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvcmVzZWFyY2gvcmVwb3J0cy9uaXMuaHRtLiBQYWNrYWdlZCBhcyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlLCBBcmNoaXZlLTIyIEJhdGNoIDEsIDIwMjYuIERPSTogW3BlbmRpbmddCg==
+# Transitions in Network Integration Services
+
+**Aberdeen Group Archival Dataset**
+
+| Field | Value |
+|-------|-------|
+| Author | Amy Sachrison, Aberdeen Group |
+| Date | 1998 |
+| Type | market-study |
+| Domain | network-integration-services |
+| Original price | $895 |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Archive | https://web.archive.org/web/19981207073617/http://www.aberdeen.com:80/research/reports/nis.htm |
+
+## Abstract
+
+Aberdeen Group analyst Amy Sachrison's report examines the evolving market for Network Integration Services as enterprises transition from private leased-line TDM networks to public packet services (X.25, Frame Relay, ATM). The report provides a PDIM framework, four end-user case studies (AT&T Solutions/Textron, Lucent NetCare/Commercial Financial Services, SSDS/Wake County Schools, BANI/Atlantic City Convention Center), and profiles 21 network integrator vendors.
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| data/studies.csv | 1 | Study-level metadata with importance/relevance/prescience ratings |
+| data/entities.csv | 24 | 21 profiled vendors + Aberdeen + Amy Sachrison + 1 case study client |
+| data/technologies.csv | 8 | Network protocols and frameworks (Frame Relay, ATM, X.25, TCP/IP, SNA, MPLS) |
+| data/observations.csv | 22 | Technology assessments, case studies, entity outcomes, framework factors |
+| data/codes.csv | 18 | Controlled vocabulary |
+
+## Notable Vendor Outcomes (post-1998)
+
+| Vendor | Event | Year |
+|--------|-------|------|
+| Vanstar | Acquired by Inacom (~$465M) | 1998 |
+| Digital Equipment Corp | Acquired by Compaq | 1998 |
+| MCI Systemhouse | Acquired by EDS ($1.65B) | 1999 |
+| Wang Global | Acquired by Getronics | 1999 |
+| International Network Services | Acquired by Lucent | 1999 |
+| Entex | Acquired by Siemens (~$105M) | 2000 |
+| Lucent NetCare | Became Avaya | 2000 |
+| WorldCom | Filed for bankruptcy ($11B fraud) | 2002 |
+| Nortel Networks | Filed for bankruptcy | 2009 |
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+entities = pd.read_csv('data/entities.csv')
+observations = pd.read_csv('data/observations.csv')
+
+# Show all vendor fates
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(outcomes[['entity_id', 'metric_value', 'year_observed']].to_string())
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Sachrison, A. (1998). *Transitions in Network Integration Services*. Aberdeen Group, Inc. Archived at https://web.archive.org/web/19981207073617/http://www.aberdeen.com:80/research/reports/nis.htm. Packaged as Frictionless Data Package, Archive-22 Batch 1, 2026. DOI: [pending]

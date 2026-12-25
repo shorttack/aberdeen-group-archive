@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "The Fault-Tolerant Wars, and The Last Call: NonStop, Stratus, System/88, DECtp, and Tandem's Engineered Exit",
+  "description": "A first-person history of fault-tolerant computing from 1970s public-safety fail-over through the Tandem/Stratus/System-88/DECtp battles, plus 'The Last Call' account of Tandem's 1992-1997 decline and the 1994 board presentation Kastner gave. NonStop technology outlived the company.",
+  "creator": {
+    "@type": "Person",
+    "name": "Peter S. Kastner"
+  },
+  "datePublished": "2026-07-14",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ]
+}

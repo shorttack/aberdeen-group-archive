@@ -1,1 +1,37 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJUaGUgRUMgQ29tcGFueTogTm90IFlvdXIgRmF0aGVyJ3MgRURJIiwKICAiZGVzY3JpcHRpb24iOiAiQWJlcmRlZW4gR3JvdXAgcHJvZmlsZSBvZiBUaGUgRUMgQ29tcGFueSwgYSAxOTk3IEVESSBzdGFydC11cCB0YXJnZXRpbmcgdGhlIG1pZC1tYXJrZXQgc3VwcGx5IGNoYWluIHdpdGggZGlzcnVwdGl2ZSBwcmljaW5nIGFuZCBhIGh1Yi1jZW50cmljIGludGVybmV0IGFyY2hpdGVjdHVyZS4iLAogICJjcmVhdG9yIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIKICB9LAogICJkYXRlUHVibGlzaGVkIjogIjE5OTctMDUtMDEiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAiZGlzdHJpYnV0aW9uIjogWwogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgImNvbnRlbnRVcmwiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IgogICAgfQogIF0sCiAgImtleXdvcmRzIjogWwogICAgIkVESSIsCiAgICAiZWxlY3Ryb25pYyBkYXRhIGludGVyY2hhbmdlIiwKICAgICJzdXBwbHkgY2hhaW4iLAogICAgIlZBTiIsCiAgICAiQjJCIGludGVncmF0aW9uIiwKICAgICJlbGVjdHJvbmljIGNvbW1lcmNlIiwKICAgICJtaWQtbWFya2V0IiwKICAgICJpbnRlcm5ldCBFREkiLAogICAgIkVDIENvbXBhbnkiCiAgXSwKICAidGVtcG9yYWxDb3ZlcmFnZSI6ICIxOTk3IiwKICAidmFyaWFibGVNZWFzdXJlZCI6IFsKICAgICJzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiIsCiAgICAidmlhYmlsaXR5LXByZWRpY3Rpb24iLAogICAgInRlY2hub2xvZ3ktYXNzZXNzbWVudCIsCiAgICAiYmVuY2htYXJrLXJlc3VsdCIKICBdCn0=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "The EC Company: Not Your Father's EDI",
+  "description": "Aberdeen Group profile of The EC Company, a 1997 EDI start-up targeting the mid-market supply chain with disruptive pricing and a hub-centric internet architecture.",
+  "creator": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "datePublished": "1997-05-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": [
+    "EDI",
+    "electronic data interchange",
+    "supply chain",
+    "VAN",
+    "B2B integration",
+    "electronic commerce",
+    "mid-market",
+    "internet EDI",
+    "EC Company"
+  ],
+  "temporalCoverage": "1997",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "benchmark-result"
+  ]
+}

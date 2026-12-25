@@ -1,1 +1,54 @@
-IyBFbnRlcnByaXNlIEFwcGxpY2F0aW9uIEludGVncmF0aW9uOiBFdm9sdmluZyB0byBNZWV0IGUtQnVzaW5lc3MgRGVtYW5kcwoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgKipTdHVkeSBJRCoqIHwgMjAwMC1lbnRlcnByaXNlLWFwcGxpY2F0aW9uLWludGVncmF0aW9uMS05ZTFlY2EgfAp8ICoqQXV0aG9yKiogfCBUb20gRHd5ZXIgfAp8ICoqRGF0ZSoqIHwgRmVicnVhcnkgMjAwMCB8CnwgKipUeXBlKiogfCBtYXJrZXQtc3R1ZHkgfAp8ICoqRG9tYWluKiogfCBlbnRlcnByaXNlLWFwcGxpY2F0aW9uLWludGVncmF0aW9uIHwKfCAqKk1ldGhvZG9sb2d5KiogfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBtYXJrZXQtZGF0YSB8CnwgKipMaWNlbnNlKiogfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwKfCAqKlNvdXJjZSBub3RlKiogfCBCcmllZiBleGVjdXRpdmUgc3VtbWFyeSAvIHByb21vdGlvbmFsIHBhZ2UgKDIsMDAyIGNoYXJzKS4gRnVsbCAyMDMtcGFnZSByZXBvcnQgbm90IGNhcHR1cmVkLiB8CgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBHcm91cCByZXBvcnQgKFRoaXJkIEVkaXRpb24pIGV4YW1pbmVzIHRoZSBFbnRlcnByaXNlIEFwcGxpY2F0aW9uIEludGVncmF0aW9uIChFQUkpIG1hcmtldCBhcyBpdCBldm9sdmVzIHRvIG1lZXQgZS1CdXNpbmVzcyBkZW1hbmRzIGluIGVhcmx5IDIwMDAuIFRoZSByZXBvcnQgYXJndWVzIHRoYXQgRUFJIGFuZCBlLUNvbW1lcmNlIGFyZSB0aGUgdHdvIG1vc3QgaW1wb3J0YW50IENJTyBpbml0aWF0aXZlcyBpbiB0aGUgR2xvYmFsIDIwMDAgZm9yIDIwMDAsIGFuYWx5emVzIHRoZSBjb252ZXJnZW5jZSBvZiBlLUJ1c2luZXNzIEludGVncmF0aW9uIChlQkkpIHdpdGggdHJhZGl0aW9uYWwgRUFJLCBhbmQgcHJvZmlsZXMgNTAgRUFJIHN1cHBsaWVycyAodXAgZnJvbSAxOSBpbiB0aGUgcHJpb3IgZWRpdGlvbikuIFRoZSByZXBvcnQgcmV2aWV3cyAxOTk4IHByZWRpY3Rpb25zIGZvciAxOTk5IG91dGNvbWVzIGFuZCBtYWtlcyBuZXcgcHJlZGljdGlvbnMgZm9yIDIwMDAuCgojIyBEYXRhIFRhYmxlcyBTdW1tYXJ5Cgp8IFRhYmxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18Cnwgc3R1ZGllcy5jc3YgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCBpbXBvcnRhbmNlL3JlbGV2YW5jZS9wcmVzY2llbmNlIHJhdGluZ3MgfAp8IGVudGl0aWVzLmNzdiB8IDkgfCBDb21wYW5pZXMgYW5kIG9yZ2FuaXphdGlvbnMgcmVmZXJlbmNlZCB8CnwgdGVjaG5vbG9naWVzLmNzdiB8IDUgfCBUZWNobm9sb2dpZXMgYW5hbHl6ZWQgaW5jbHVkaW5nIGxpZmVjeWNsZSBhc3Nlc3NtZW50cyB8Cnwgb2JzZXJ2YXRpb25zLmNzdiB8IDEwIHwgRXh0cmFjdGVkIGNsYWltcyBhbmQgb3V0Y29tZXMgKGxpbWl0ZWQgYnkgYnJpZWYgc291cmNlIHRleHQpIHwKfCBjb2Rlcy5jc3YgfCAxOSB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSB8CgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKZGF0YV9kaXIgPSBvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEnKQoKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGRhdGFfZGlyLCAnb2JzZXJ2YXRpb25zLmNzdicpKQpwcmludChvYnNlcnZhdGlvbnNbWydvYnNlcnZhdGlvbl90eXBlJywgJ21ldHJpY19uYW1lJywgJ21ldHJpY192YWx1ZSddXS50b19zdHJpbmcoKSkKYGBgCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIENpdGF0aW9uCgo+IER3eWVyLCBULiAoMjAwMCwgRmVicnVhcnkpLiAqRW50ZXJwcmlzZSBBcHBsaWNhdGlvbiBJbnRlZ3JhdGlvbjogRXZvbHZpbmcgdG8gTWVldCBlLUJ1c2luZXNzIERlbWFuZHMqICgzcmQgZWQuKS4gQWJlcmRlZW4gR3JvdXAsIEluYy4sIEJvc3RvbiwgTUEuIEFyY2hpdmVkIGFzOiAyMDAwLWVudGVycHJpc2UtYXBwbGljYXRpb24taW50ZWdyYXRpb24xLTllMWVjYS4gTGljZW5zZTogQ0MtQlktNC4wLiBET0k6IFtwZW5kaW5nIFplbm9kbyBhc3NpZ25tZW50XS4K
+# Enterprise Application Integration: Evolving to Meet e-Business Demands
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 2000-enterprise-application-integration1-9e1eca |
+| **Author** | Tom Dwyer |
+| **Date** | February 2000 |
+| **Type** | market-study |
+| **Domain** | enterprise-application-integration |
+| **Methodology** | industry-analysis, competitive-profiling, market-data |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Importance** | high |
+| **Relevance** | medium |
+| **Prescience** | high |
+| **Source note** | Brief executive summary / promotional page (2,002 chars). Full 203-page report not captured. |
+
+## Abstract
+
+This Aberdeen Group report (Third Edition) examines the Enterprise Application Integration (EAI) market as it evolves to meet e-Business demands in early 2000. The report argues that EAI and e-Commerce are the two most important CIO initiatives in the Global 2000 for 2000, analyzes the convergence of e-Business Integration (eBI) with traditional EAI, and profiles 50 EAI suppliers (up from 19 in the prior edition). The report reviews 1998 predictions for 1999 outcomes and makes new predictions for 2000.
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata with importance/relevance/prescience ratings |
+| entities.csv | 9 | Companies and organizations referenced |
+| technologies.csv | 5 | Technologies analyzed including lifecycle assessments |
+| observations.csv | 10 | Extracted claims and outcomes (limited by brief source text) |
+| codes.csv | 19 | Controlled vocabulary |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+data_dir = os.path.join(base, 'data')
+
+observations = pd.read_csv(os.path.join(data_dir, 'observations.csv'))
+print(observations[['observation_type', 'metric_name', 'metric_value']].to_string())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Dwyer, T. (2000, February). *Enterprise Application Integration: Evolving to Meet e-Business Demands* (3rd ed.). Aberdeen Group, Inc., Boston, MA. Archived as: 2000-enterprise-application-integration1-9e1eca. License: CC-BY-4.0. DOI: [pending Zenodo assignment].

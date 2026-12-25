@@ -1,1 +1,75 @@
-IyBVcGdyYWRpbmcgdG8gV2luZG93cyBYUDogQSBMb25nIGFuZCBXaW5kaW5nIFJvYWQKCioqQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSDigJQgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSoqCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDIwMDEtdXBncmFkaW5nLXRvLXdpbmRvd3MteHAtYS1sb25nLWFuZC13aW5kaW5nLXJvYWQtcHMtODFlMDkwIHwKfCAqKkF1dGhvcioqIHwgUGV0ZXIgUy4gS2FzdG5lciB8CnwgKipEYXRlKiogfCBOb3ZlbWJlciAyMDAxIHwKfCAqKlR5cGUqKiB8IE1hcmtldCBTdHVkeSAoSW5TaWdodCkgfAp8ICoqRG9tYWluKiogfCBEZXNrdG9wIENvbXB1dGluZyAvIFNPSE8gfAp8ICoqTGljZW5zZSoqIHwgQ0MtQlktNC4wIHwKfCAqKlNvdXJjZSoqIHwgQWJlcmRlZW4gR3JvdXAgfAp8ICoqV2F5YmFjayBVUkwqKiB8IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMDkxNjAzNDE1Ni9odHRwOi8vYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAxLzExLzExMDEwMDEzLmh0bSB8CgotLS0KCiMjIEFic3RyYWN0CgpQdWJsaXNoZWQgYXQgdGhlIGxhdW5jaCBvZiBXaW5kb3dzIFhQIGluIE5vdmVtYmVyIDIwMDEsIHRoaXMgQWJlcmRlZW4gSW5TaWdodCBkb2N1bWVudHMgUGV0ZXIgS2FzdG5lcidzIGZpcnN0aGFuZCBleHBlcmllbmNlIHVwZ3JhZGluZyBQQ3MgdG8gV2luZG93cyBYUC4gVGhlIHN0dWR5IGNvbmNsdWRlcyB0aGF0IHVwZ3JhZGluZyBleGlzdGluZyBtYWNoaW5lcyBpcyBhZHZpc2FibGUgb25seSBmb3Igc2tpbGxlZCB0ZWNobmljaWFucywgYW5kIHJlY29tbWVuZHMgdGhhdCBtb3N0IGNvbnN1bWVycyBhbmQgc21hbGwgYnVzaW5lc3NlcyBvYnRhaW4gV2luZG93cyBYUCBwcmUtaW5zdGFsbGVkIG9uIGEgbmV3IFBDIGF0IGFwcHJveGltYXRlbHkgJDEsMDAwLiBUaGUgc3R1ZHkgaXMgbm90YWJsZSBmb3IgZXZhbHVhdGluZyBYUCdzIHdpcmVsZXNzIG5ldHdvcmtpbmcgc3VwcG9ydCAoQWdlcmUvT1JpTk9DTyksIG1lZGlhIGNhcGFiaWxpdGllcywgYW5kIFNPSE8gYXBwbGljYWJpbGl0eS4KCi0tLQoKIyMgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgSW5kZXBlbmRlbnQgZmllbGQtdGVzdCBhdCBXaW5kb3dzIFhQIGxhdW5jaDsgcHJvdmlkZWQgY2F1dGlvdXMgZ3VpZGFuY2UgYWdhaW5zdCB0aGUgJDIwME0gTWljcm9zb2Z0IG1hcmtldGluZyBwdXNoLiB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8IFhQIHJlYWNoZWQgRU9MIEFwcmlsIDIwMTQ7IHNwZWNpZmljIGd1aWRhbmNlIG9ic29sZXRlIGJ1dCBmaWVsZC10ZXN0IG1ldGhvZG9sb2d5IGZvciBPUyB1cGdyYWRlcyB0cmFuc2ZlcnMgd2VsbC4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IE5ldy1oYXJkd2FyZS1maXJzdCByZWNvbW1lbmRhdGlvbiBwcm92ZWQgY29ycmVjdDsgWFAgcGVha2VkIGF0IH43NiUgZGVza3RvcCBzaGFyZSBvbiBmYWN0b3J5LWluc3RhbGxlZCBQQ3MuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMKCnwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18CnwgYGRhdGEvc3R1ZGllcy5jc3ZgIHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggcmF0aW5ncyB8CnwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IDEwIHwgT3JnYW5pemF0aW9uczogTWljcm9zb2Z0LCBQQyBtYWtlcnMsIHdpcmVsZXNzIHZlbmRvcnMgfAp8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgNSB8IFdpbmRvd3MgWFAsIFdpbjIwMDAsIFdFUCwgT1JpTk9DTywgV2luZG93cyBNZWRpYSBQbGF5ZXIgfAp8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgMTIgfCBTdHJ1Y3R1cmVkIGFuYWx5dGljYWwgb2JzZXJ2YXRpb25zIHwKfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMTggfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKLS0tCgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKYmFzZSA9ICJwYXRoL3RvLzIwMDEtdXBncmFkaW5nLXRvLXdpbmRvd3MteHAtYS1sb25nLWFuZC13aW5kaW5nLXJvYWQtcHMtODFlMDkwIgpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdihmIntiYXNlfS9kYXRhL29ic2VydmF0aW9ucy5jc3YiKQoKIyBQcmVkaWN0aW9ucyB2cyBvdXRjb21lcwpwcmVkcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnMub2JzZXJ2YXRpb25fdHlwZSA9PSAidmlhYmlsaXR5LXByZWRpY3Rpb24iXQphY3R1YWxzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9ucy5vYnNlcnZhdGlvbl90eXBlID09ICJhY3R1YWwtb3V0Y29tZSJdCnByaW50KHByZWRzW1sibWV0cmljX25hbWUiLCJtZXRyaWNfdmFsdWUiXV0pCnByaW50KGFjdHVhbHNbWyJtZXRyaWNfbmFtZSIsIm1ldHJpY192YWx1ZSJdXSkKYGBgCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCj4gS2FzdG5lciwgUGV0ZXIgUy4gKlVwZ3JhZGluZyB0byBXaW5kb3dzIFhQOiBBIExvbmcgYW5kIFdpbmRpbmcgUm9hZCouIEFiZXJkZWVuIEdyb3VwIEluU2lnaHQsIE5vdmVtYmVyIDIwMDEuIEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjA5MTYwMzQxNTYvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMS8xMS8xMTAxMDAxMy5odG0uIFJlLXBhY2thZ2VkIHVuZGVyIENDLUJZLTQuMCBieSB0aGUgQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSBwcm9qZWN0LCAyMDI2LiBET0k6IFtwZW5kaW5nXQo=
+# Upgrading to Windows XP: A Long and Winding Road
+
+**Aberdeen Group Archive — Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090 |
+| **Author** | Peter S. Kastner |
+| **Date** | November 2001 |
+| **Type** | Market Study (InSight) |
+| **Domain** | Desktop Computing / SOHO |
+| **License** | CC-BY-4.0 |
+| **Source** | Aberdeen Group |
+| **Wayback URL** | https://web.archive.org/web/20020916034156/http://aberdeen.com:80/ab_abstracts/2001/11/11010013.htm |
+
+---
+
+## Abstract
+
+Published at the launch of Windows XP in November 2001, this Aberdeen InSight documents Peter Kastner's firsthand experience upgrading PCs to Windows XP. The study concludes that upgrading existing machines is advisable only for skilled technicians, and recommends that most consumers and small businesses obtain Windows XP pre-installed on a new PC at approximately $1,000. The study is notable for evaluating XP's wireless networking support (Agere/ORiNOCO), media capabilities, and SOHO applicability.
+
+---
+
+## Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Independent field-test at Windows XP launch; provided cautious guidance against the $200M Microsoft marketing push. |
+| **Relevance** | medium | XP reached EOL April 2014; specific guidance obsolete but field-test methodology for OS upgrades transfers well. |
+| **Prescience** | high | New-hardware-first recommendation proved correct; XP peaked at ~76% desktop share on factory-installed PCs. |
+
+---
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with ratings |
+| `data/entities.csv` | 10 | Organizations: Microsoft, PC makers, wireless vendors |
+| `data/technologies.csv` | 5 | Windows XP, Win2000, WEP, ORiNOCO, Windows Media Player |
+| `data/observations.csv` | 12 | Structured analytical observations |
+| `data/codes.csv` | 18 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+
+base = "path/to/2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090"
+observations = pd.read_csv(f"{base}/data/observations.csv")
+
+# Predictions vs outcomes
+preds = observations[observations.observation_type == "viability-prediction"]
+actuals = observations[observations.observation_type == "actual-outcome"]
+print(preds[["metric_name","metric_value"]])
+print(actuals[["metric_name","metric_value"]])
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Kastner, Peter S. *Upgrading to Windows XP: A Long and Winding Road*. Aberdeen Group InSight, November 2001. Archived: https://web.archive.org/web/20020916034156/http://aberdeen.com:80/ab_abstracts/2001/11/11010013.htm. Re-packaged under CC-BY-4.0 by the Aberdeen Group Archive project, 2026. DOI: [pending]

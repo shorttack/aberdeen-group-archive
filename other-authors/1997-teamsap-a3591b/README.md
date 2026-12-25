@@ -1,1 +1,55 @@
-IyBUZWFtU0FQOiBTQVAncyBNYW50cmEgRm9yIEFzc3VyaW5nIEN1c3RvbWVyIFN1Y2Nlc3MKCioqQXJjaGl2YWwgRGF0YSBQYWNrYWdlKiogfCBBYmVyZGVlbiBHcm91cCwgQXVndXN0IDE5OTcgfCBBcmNoaXZlZCBieSBBcmNoaXZlLTE5IEJhdGNoIDIKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgKipTdHVkeSBJRCoqIHwgYDE5OTctdGVhbXNhcC1hMzU5MWJgIHwKfCAqKkF1dGhvcioqIHwgQWJlcmRlZW4gR3JvdXAgfAp8ICoqRGF0ZSoqIHwgQXVndXN0IDE5OTcgfAp8ICoqVHlwZSoqIHwgRXhlY3V0aXZlIFdoaXRlIFBhcGVyIHwKfCAqKkRvbWFpbioqIHwgRVJQIEltcGxlbWVudGF0aW9uIC8gU0FQIFBhcnRuZXIgRWNvc3lzdGVtIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipTb3VyY2UgRmlsZSoqIHwgMTk5NyB0ZWFtc2FwIHdwLnBkZiB8CnwgKipXb3JkIENvdW50KiogfCAyLDc5OCB8CnwgKipXYXliYWNrIFVSTCoqIHwgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcxMDA3MTU1MzQ3L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS93aHRwYXBlci8xOTk3L3NhcC9ib2R5Lmh0bSB8CgojIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgZXZhbHVhdGVzIFNBUCdzIFRlYW1TQVAgaW5pdGlhdGl2ZSwgYSBjb29yZGluYXRlZCBmcmFtZXdvcmsgZGVzaWduZWQgdG8gaW1wcm92ZSBSLzMgaW1wbGVtZW50YXRpb24gc3VjY2Vzcy4gVGhlIHBhcGVyIGFuYWx5emVzIHRocmVlIHBpbGxhcnM6IEJ1c2luZXNzIEZyYW1ld29yayAocHJvZHVjdCksIEFjY2VsZXJhdGVkU0FQIFByb2dyYW1zIChwcm9jZXNzKSwgYW5kIFNvbHV0aW9ucyBFeHBlcnRpc2UgKHBlb3BsZSkuIEFiZXJkZWVuIGlkZW50aWZpZXMgdHdvIGNoYWxsZW5nZXMg4oCUIGRlZmluaW5nIFNBUCdzIHByb2Zlc3Npb25hbCBzZXJ2aWNlcyByb2xlIHJlbGF0aXZlIHRvIEdsb2JhbCBMb2dvIFBhcnRuZXJzLCBhbmQgcG90ZW50aWFsIHBhcnRuZXIgcmVzaXN0YW5jZSDigJQgd2hpbGUgZW5kb3JzaW5nIFRlYW1TQVAgYXMgYSBtZWFuaW5nZnVsIHN0ZXAgdG93YXJkIHJlZHVjaW5nIEVSUCBpbXBsZW1lbnRhdGlvbiByaXNrLgoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgVGVhbVNBUCBhZGRyZXNzZWQgdGhlIG1vc3QgdmlzaWJsZSBjcmlzaXMgaW4gZW50ZXJwcmlzZSBzb2Z0d2FyZSBpbiAxOTk3IOKAlCBsYXJnZS1zY2FsZSBSLzMgaW1wbGVtZW50YXRpb24gZmFpbHVyZXMg4oCUIGF0IHRoZSBwZWFrIG9mIFNBUCdzIGdyb3d0aCAoNDAlKyByZXZlbnVlIGdyb3d0aCwgPjcsMDAwIGN1c3RvbWVycykuIHwKfCAqKlJlbGV2YW5jZSoqIHwgaGlnaCB8IFRoZSBUZWFtU0FQIGZyYW1ld29yayBhbnRpY2lwYXRlcyBtb2Rlcm4gcGFydG5lciBlY29zeXN0ZW0gb3JjaGVzdHJhdGlvbiwgaW1wbGVtZW50YXRpb24gbWV0aG9kb2xvZ3kgY2VydGlmaWNhdGlvbiwgYW5kIHZlbmRvciBhY2NvdW50YWJpbGl0eSBtb2RlbHMgcmVsZXZhbnQgdG8gU2FsZXNmb3JjZSwgUy80SEFOQSwgYW5kIGNsb3VkIEVSUCByaXNrIG1hbmFnZW1lbnQgdG9kYXkuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBBY2NlbGVyYXRlZFNBUCBiZWNhbWUgdGhlIGZvdW5kYXRpb24gb2YgU0FQJ3MgbWV0aG9kb2xvZ3kgdGhyb3VnaCBtdWx0aXBsZSBnZW5lcmF0aW9ucyAoQVNBUCwgU0FQIEFjdGl2YXRlKTsgcGFydG5lciBjZXJ0aWZpY2F0aW9uIGVjb3N5c3RlbSBncmV3IGludG8gYSBtdWx0aS1iaWxsaW9uLWRvbGxhciBpbmR1c3RyeTsgU0FQJ3MgZ3Jvd3RoIGNvbnRpbnVlZCB3ZWxsIGJleW9uZCAxOTk3LiB8CgojIyBEYXRhIFRhYmxlcwoKfCBUYWJsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IHN0dWRpZXMuY3N2IHwgMSB8IFN0dWR5IG1ldGFkYXRhIHdpdGggcmF0aW5ncyB8CnwgZW50aXRpZXMuY3N2IHwgNyB8IFNBUCwgQWJlcmRlZW4sIEFuZGVyc2VuIENvbnN1bHRpbmcsIFB3QywgS1BNRywgRGVsb2l0dGUsIElCTSBHbG9iYWwgU2VydmljZXMgfAp8IHRlY2hub2xvZ2llcy5jc3YgfCA3IHwgU0FQIFIvMywgQWNjZWxlcmF0ZWRTQVAsIEJ1c2luZXNzIEZyYW1ld29yaywgU0FQTmV0LCBFYXJseVdhdGNoLCBTLzRIQU5BIChwb3N0LXB1YikgfAp8IG9ic2VydmF0aW9ucy5jc3YgfCAyMyB8IE1hcmtldCBkYXRhLCBmcmFtZXdvcmsgZmFjdG9ycywgcHJlZGljdGlvbnMsIG91dGNvbWVzIHwKfCBjb2Rlcy5jc3YgfCAyMyB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSB8CgojIyBMb2FkIEV4YW1wbGUKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCm9icyA9IHBkLnJlYWRfY3N2KCJkYXRhL29ic2VydmF0aW9ucy5jc3YiKQpwcmVkaWN0aW9ucyA9IG9ic1tvYnNbIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAidmlhYmlsaXR5LXByZWRpY3Rpb24iXQpvdXRjb21lcyAgICA9IG9ic1tvYnNbIm9ic2VydmF0aW9uX3R5cGUiXSA9PSAiYWN0dWFsLW91dGNvbWUiXQpwcmludChmIlByZWRpY3Rpb25zOiB7bGVuKHByZWRpY3Rpb25zKX0sIE91dGNvbWVzOiB7bGVuKG91dGNvbWVzKX0iKQpgYGAKCiMjIENpdGF0aW9uCgo+IEFiZXJkZWVuIEdyb3VwLiAoMTk5NywgQXVndXN0KS4gKlRlYW1TQVA6IFNBUCdzIE1hbnRyYSBGb3IgQXNzdXJpbmcgQ3VzdG9tZXIgU3VjY2VzcyogKEV4ZWN1dGl2ZSBXaGl0ZSBQYXBlcikuIEFiZXJkZWVuIEdyb3VwIFJlc2VhcmNoLiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcxMDA3MTU1MzQ3L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS93aHRwYXBlci8xOTk3L3NhcC9ib2R5Lmh0bS4gRGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQo=
+# TeamSAP: SAP's Mantra For Assuring Customer Success
+
+**Archival Data Package** | Aberdeen Group, August 1997 | Archived by Archive-19 Batch 2
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | `1997-teamsap-a3591b` |
+| **Author** | Aberdeen Group |
+| **Date** | August 1997 |
+| **Type** | Executive White Paper |
+| **Domain** | ERP Implementation / SAP Partner Ecosystem |
+| **License** | CC-BY-4.0 |
+| **Source File** | 1997 teamsap wp.pdf |
+| **Word Count** | 2,798 |
+| **Wayback URL** | https://web.archive.org/web/19971007155347/http://www.aberdeen.com:80/secure/whtpaper/1997/sap/body.htm |
+
+## Abstract
+
+Aberdeen Group evaluates SAP's TeamSAP initiative, a coordinated framework designed to improve R/3 implementation success. The paper analyzes three pillars: Business Framework (product), AcceleratedSAP Programs (process), and Solutions Expertise (people). Aberdeen identifies two challenges — defining SAP's professional services role relative to Global Logo Partners, and potential partner resistance — while endorsing TeamSAP as a meaningful step toward reducing ERP implementation risk.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | TeamSAP addressed the most visible crisis in enterprise software in 1997 — large-scale R/3 implementation failures — at the peak of SAP's growth (40%+ revenue growth, >7,000 customers). |
+| **Relevance** | high | The TeamSAP framework anticipates modern partner ecosystem orchestration, implementation methodology certification, and vendor accountability models relevant to Salesforce, S/4HANA, and cloud ERP risk management today. |
+| **Prescience** | high | AcceleratedSAP became the foundation of SAP's methodology through multiple generations (ASAP, SAP Activate); partner certification ecosystem grew into a multi-billion-dollar industry; SAP's growth continued well beyond 1997. |
+
+## Data Tables
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study metadata with ratings |
+| entities.csv | 7 | SAP, Aberdeen, Andersen Consulting, PwC, KPMG, Deloitte, IBM Global Services |
+| technologies.csv | 7 | SAP R/3, AcceleratedSAP, Business Framework, SAPNet, EarlyWatch, S/4HANA (post-pub) |
+| observations.csv | 23 | Market data, framework factors, predictions, outcomes |
+| codes.csv | 23 | Controlled vocabulary |
+
+## Load Example
+
+```python
+import pandas as pd
+obs = pd.read_csv("data/observations.csv")
+predictions = obs[obs["observation_type"] == "viability-prediction"]
+outcomes    = obs[obs["observation_type"] == "actual-outcome"]
+print(f"Predictions: {len(predictions)}, Outcomes: {len(outcomes)}")
+```
+
+## Citation
+
+> Aberdeen Group. (1997, August). *TeamSAP: SAP's Mantra For Assuring Customer Success* (Executive White Paper). Aberdeen Group Research. Archived: https://web.archive.org/web/19971007155347/http://www.aberdeen.com:80/secure/whtpaper/1997/sap/body.htm. Dataset DOI: [pending Zenodo deposit]

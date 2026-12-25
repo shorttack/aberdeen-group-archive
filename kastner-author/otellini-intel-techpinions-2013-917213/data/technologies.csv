@@ -8,7 +8,7 @@
 "intel-14nm","Intel 14nm Process","platform","Intel","2014-present","emerging","mature","otellini-intel-techpinions-2013-917213",""
 "high-k-metal-gate","High-K Metal Gate transistors","platform","Intel","2007-present","emerging","mature","otellini-intel-techpinions-2013-917213","Debuted at 45nm"
 "3d-tri-gate","3D Tri-Gate transistors","platform","Intel","2012-present","emerging","mature","otellini-intel-techpinions-2013-917213","Debuted at 22nm"
-"moore-law","Moore's Law","platform","Industry","1965-present","mature","mature","otellini-intel-techpinions-2013-917213","Cited as the operating paradigm"
+"moores-law","Moore's Law","platform","Industry","1965-present","mature","mature","otellini-intel-techpinions-2013-917213","Cited as the operating paradigm"
 "android","Android","platform","Google","2008-present","mature","mature","otellini-intel-techpinions-2013-917213",""
 "tizen","Tizen","platform","Samsung/Linux Foundation","2012-present","emerging","legacy-supported","otellini-intel-techpinions-2013-917213","Intel optimized"
 "wind-river","Wind River (VxWorks RTOS)","platform","Intel","2009-present","mature","active (spun out from Intel 2018)","otellini-intel-techpinions-2013-917213","Real-time OS; Intel acquisition 2009 ($884M) to grow embedded/IoT footprint"

@@ -1,0 +1,41 @@
+The Wayback Machine - https://web.archive.org/web/19981205105514/http://www.aberdeen.com:80/research/abstract/97100189.htm
+
+                                                    Abstract: Proﬁle
+
+               NCR: Bringing Highly-Available NT to
+               Transaction-Intensive Production Environments
+
+               In a world where many NT servers ostensibly look alike (the
+               same fundamental hardware components running Microsoft's
+               Windows NT Server operating environment), Information
+               Systems (IS) decision makers are ﬁnding tremendous
+               differences in the robustness of various NT server platforms
+               — and in the quality and availability of related NT service and
+               support programs. And gathering the detailed comparative
+               information needed to determine the best supplier to meet an
+               organization's needs can be time consuming — potentially
+               adding weeks or months to the NT supplier selection process.
+               To assist IS decision makers in discerning the differences
+               between various NT platform and service offerings, Aberdeen
+               conducted a series of in-depth interviews with IS managers
+               who have already deployed NT servers. We spoke to NCR NT
+               customers — and to users of NT platforms supported by
+               alternative suppliers. And, based-upon these interviews,
+               Aberdeen has found that NCR's NT products can readily be
+               distinguished in terms of processing power, applications focus,
+               and service/support availability from those of other leading
+               NT platform providers.
+               In this Proﬁle, Aberdeen examines NCR's NT platform,
+               applications, and services offerings ¾ and contrasts these
+               offerings with those of Compaq, Hewlett-Packard, and IBM.
+               And, Aberdeen concludes that IS decision makers looking for
+               leading-edge High Availability Transaction Processing (HATP)
+               servers — and the support services needed to deploy
+               transaction-intensive NT applications — would be well-served
+               to evaluate NCR's NT services for NT transaction processing
+               needs.
+
+                                                               James Gruener
+
+                                                              Contact Aberdeen
+

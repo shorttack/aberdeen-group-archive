@@ -8,7 +8,7 @@
 "microsoft-isapi","Microsoft ISAPI","framework","Microsoft","1996-present","emerging","active","pilot-internet-publisher-51e601","Internet Server Application Programming Interface; faster than CGI; Pilot chose this for query performance"
 "activex","ActiveX","framework","Microsoft","1996-2015","emerging","obsolete","pilot-internet-publisher-51e601","Pilot used ActiveX for chart objects; ActiveX largely obsoleted by modern web standards"
 "javascript","JavaScript","language","Netscape","1995-present","emerging","active","pilot-internet-publisher-51e601","Used in Pilot's web interface"
-"java","Java","language","Sun Microsystems","1995-present","emerging","active","pilot-internet-publisher-51e601","Pilot planned advanced Selector Object using Java; mid-1997 delivery target"
+"java-platform","Java","language","Sun Microsystems","1995-present","emerging","active","pilot-internet-publisher-51e601","Pilot planned advanced Selector Object using Java; mid-1997 delivery target"
 "html","HTML (Hypertext Markup Language)","protocol","W3C","1991-present","mature","active","pilot-internet-publisher-51e601","Delivery format for Pilot Internet Publisher output"
 "oracle-db","Oracle Database","platform","Oracle Corporation","1979-present","mature","active","pilot-internet-publisher-51e601","Native connection supported by Pilot Analysis Server"
 "sybase","Sybase SQL Server","platform","Sybase Inc.","1987-2015","mature","acquired","pilot-internet-publisher-51e601","Native connection supported by Pilot Analysis Server; Sybase acquired by SAP 2010"

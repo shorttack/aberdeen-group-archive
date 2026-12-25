@@ -1,1 +1,108 @@
-IyBCbGFkZXM6IEFuIEV2b2x1dGlvbiBpbiBTZXJ2ZXIgRGVuc2l0eQoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEyMDUxMzQ4NDIvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfY29tcGFueS9ob3R0b3BpY3MvYmxhZGVzL2JsYWRlczIuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMjAwMS0xMS0wMQo+IEF1dGhvcjogVG9tIE1hbnRlcgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgpCbGFkZXM6IEFuIEV2b2x1dGlvbiBpbiBTZXJ2ZXIgRGVuc2l0eQoKTm92ZW1iZXIsIDIwMDEKCkJsYWRlIHNlcnZlcnMg4oCUIGkuZS4sIHBsdWctaW4gc2VydmVyIGNhcmRzIOKAlCBvZmZlciBuZXcgYmVuZWZpdHMgdGhhdCBwcm9taXNlIGJldHRlciBjb250cm9sIGFuZCB1dGlsaXphdGlvbiBvZiBwcm9jZXNzaW5nIHBvd2VyLCBhcyB3ZWxsIGFzIHNvbWUgZWNvbm9taWMgcmVsaWVmIGZvciBJVCBleGVjdXRpdmVzLiBGaXJzdC1nZW5lcmF0aW9uIGJsYWRlIHNlcnZlcnMgYXJlIHNpZ25pZmljYW50IGJlY2F1c2UsIHdoZW4gdGhleSdyZSBkZXBsb3llZCBhcyBhbiAiZWRnZSIgc29sdXRpb24sIHRoZXkgY2FuIGRlbGl2ZXIgMzAlIHRvIDUwJSBjb3N0IHNhdmluZ3Mgb3ZlciBjb252ZW50aW9uYWwgZGVzaWducy4KClRoaXMgQWJlcmRlZW4gSW5TaWdodCBkaXNjdXNzZXMgdGhlICJibGFkZSBzZXJ2ZXIgcGFyYWRpZ20iOyBpdCBhbHNvIHN1Z2dlc3RzIHRoYXQgdGhlIHVsdGltYXRlIHN1Y2Nlc3Mgb2YgYmxhZGUgc2VydmVycyB3aWxsIGRlcGVuZCBvbiBob3cgZWZmZWN0aXZlbHkgc3VwcGxpZXJzIGFuZCBJUyBidXllcnMgZGVzaWduIGJsYWRlLXNlcnZlciBhbmQgYmFjay1lbmQgc3RvcmFnZSBhcmNoaXRlY3R1cmVzLgoKQ2xpY2sgaGVyZSB0byBhY2Nlc3MgdGhpcyBwdWJsaWNhdGlvbgoKSW4gb3JkZXIgdG8gcmVhZCB0aGlzIGRvY3VtZW50LCB5b3UgbXVzdCBiZSByZWdpc3RlcmVkIHdpdGggQWJlcmRlZW4uY29tLiBCeSBhY2Nlc3NpbmcgdGhpcyBwdWJsaWNhdGlvbiwgeW91IGFncmVlIHRvIGxldCBBYmVyZGVlbiBzaGFyZSByZWdpc3RyYXRpb24gZGV0YWlscyB3aXRoIHNwb25zb3JzIG9mIHRoZSBkb2N1bWVudC4gVGhpcyBlbmFibGVzIEFiZXJkZWVuIHRvIGJyaW5nIHlvdSB0aGlzIHJlc2VhcmNoIGF0IG5vIGNoYXJnZS4KCkJvc3RvbiAtIFBhbG8gQWx0byAtIEFtc3RlcmRhbSAtIEZvcnQgQ29sbGlucwpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMiBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgoqKkFsc28gU2VlOioqIEJsYWRlIFNlcnZlcnMgYW5kIFNBTiBWaXJ0dWFsaXphdGlvbjogUGxhbm5pbmcgdGhlIE51cHRpYWxzCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDEtYWJlcmRlZW4tZ3JvdXAtYmxhZGVzLWFuLWV2b2x1dGlvbi1pbi1zZXJ2ZXItZGVuc2ktYjU2NTU3IHwKfCB0aXRsZSB8IEJsYWRlczogQW4gRXZvbHV0aW9uIGluIFNlcnZlciBEZW5zaXR5IHwKfCBhdXRob3IgfCBUb20gTWFudGVyIHwKfCBkYXRlIHwgMjAwMS0xMS0wMSB8CnwgdHlwZSB8IG1hcmtldC1zdHVkeSB8Cnwgc3ViamVjdF9kb21haW4gfCBzZXJ2ZXItaGFyZHdhcmUgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGV4cGVydC1vcGluaW9uIHwKfCBzb3VyY2VfZmlsZSB8IDIwMDEgQWJlcmRlZW4gR3JvdXAgXyBCbGFkZXNfIEFuIEV2b2x1dGlvbiBpbiBTZXJ2ZXIgRGVuc2l0eS5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEluU2lnaHQgZXhhbWluZXMgYmxhZGUgc2VydmVycyBhcyBhbiBlbWVyZ2luZyBmb3JtIGZhY3RvciBvZmZlcmluZyAzMC01MCUgY29zdCBzYXZpbmdzIG92ZXIgY29udmVudGlvbmFsIHJhY2sgZGVzaWducyB3aGVuIGRlcGxveWVkIGFzIGVkZ2Ugc29sdXRpb25zLiBUaGUgc3R1ZHkgZXZhbHVhdGVzIHRoZSBibGFkZSBzZXJ2ZXIgcGFyYWRpZ20gYW5kIGFzc2VydHMgdGhhdCBsb25nLXRlcm0gc3VjY2VzcyB3aWxsIGRlcGVuZCBvbiBob3cgZWZmZWN0aXZlbHkgc3VwcGxpZXJzIGFuZCBJUyBidXllcnMgZGVzaWduIGJsYWRlLXNlcnZlciBhbmQgYmFjay1lbmQgc3RvcmFnZSBhcmNoaXRlY3R1cmVzLiBQdWJsaXNoZWQgTm92ZW1iZXIgMjAwMSwgaXQgaXMgYW1vbmcgdGhlIGVhcmxpZXN0IGFuYWx5c3QgYXNzZXNzbWVudHMgb2YgdGhlIGJsYWRlIHNlcnZlciBjYXRlZ29yeS4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBPbmUgb2YgdGhlIGVhcmxpZXN0IGluZHVzdHJ5IGFuYWx5c3QgYXNzZXNzbWVudHMgb2YgYmxhZGUgc2VydmVycywgcHVibGlzaGVkIGF0IHRoZWlyIGNvbW1lcmNpYWwgaW5jZXB0aW9uIGluIGxhdGUgMjAwMTsgQWJlcmRlZW4ncyBlYXJseSBjb3ZlcmFnZSBoZWxwZWQgdmFsaWRhdGUgdGhlIGNhdGVnb3J5IGZvciBlbnRlcnByaXNlIElUIGJ1eWVycy4gfAp8ICoqUmVsZXZhbmNlKiogfCBtZWRpdW0gfCBCbGFkZSBzZXJ2ZXJzIGJlY2FtZSBhIGRvbWluYW50IGRhdGEtY2VudGVyIGZvcm0gZmFjdG9yOyB0aGlzIHN0dWR5IGRvY3VtZW50cyB0aGUgZm91bmRhdGlvbmFsIHZhbHVlIHByb3Bvc2l0aW9uLiBTcGVjaWZpYyB2ZW5kb3IgcmVmZXJlbmNlcyBhcmUgZGF0ZWQsIGJ1dCB0aGUgY29zdC1kZW5zaXR5IGFuYWx5c2lzIHJlbWFpbnMgYSB1c2VmdWwgaGlzdG9yaWNhbCBiYXNlbGluZS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IFRoZSBwcmVkaWN0aW9uIG9mIDMwLTUwJSBjb3N0IHNhdmluZ3MgZm9yIGVkZ2UgZGVwbG95bWVudHMgYW5kIHRoZSBmb3JlY2FzdCBvZiBibGFkZSBzZXJ2ZXIgbWFpbnN0cmVhbSBhZG9wdGlvbiBwcm92ZWQgY29ycmVjdCDigJQgYmxhZGUgc2VydmVycyBncmV3IHRvIHJlcHJlc2VudCBvdmVyIDE1JSBvZiB3b3JsZHdpZGUgc2VydmVyIHJldmVudWUgYnkgMjAxMS4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiBibGFkZSBzZXJ2ZXIgbWFpbnN0cmVhbSBzdWNjZXNzIGRlcGVuZGVuY3kKLSAqKkNsYWltZWQ6KiogU3VjY2VzcyBkZXBlbmRzIG9uIGVmZmVjdGl2ZSBzdXBwbGllciBhbmQgSVMgYnV5ZXIgZGVzaWduIG9mIGJsYWRlLXNlcnZlciBhbmQgYmFjay1lbmQgc3RvcmFnZSBhcmNoaXRlY3R1cmVzCi0gKipZZWFyOioqIDIwMDEKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMToqKiBibGFkZSBzZXJ2ZXIgbWFya2V0IHNoYXJlIG9mIHdvcmxkd2lkZSBzZXJ2ZXIgcmV2ZW51ZQotICoqUmVzdWx0OioqIDE1LjIlIG9mIHF1YXJ0ZXJseSB3b3JsZHdpZGUgc2VydmVyIHJldmVudWVzIGJ5IFExIDIwMTE7IEhQIGhlbGQgNTAlIGJsYWRlIG1hcmtldCBzaGFyZQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogU3RvcmFnZSBhcmNoaXRlY3R1cmUgaW50ZWdyYXRpb24gKFNBTikgcHJvdmVkIHRvIGJlIGV4YWN0bHkgdGhlIGNyaXRpY2FsIHBhaXJpbmcgQWJlcmRlZW4gaWRlbnRpZmllZC4gU291cmNlczogSURDIFExIDIwMTEgZGF0YSB2aWEgYmxhZGVzbWFkZXNpbXBsZS5jb207IFRoZSBSZWdpc3RlciAoSFAgYWNxdWlyZXMgUkxYLCAyMDA1KQoKKipQcmVkaWN0aW9uIDI6KiogYmxhZGUgc2VydmVyIGNvc3Qgc2F2aW5ncyB2cyBjb252ZW50aW9uYWwKLSAqKkNsYWltZWQ6KiogMzAlIHRvIDUwJSBjb3N0IHNhdmluZ3MgZm9yIGVkZ2UgZGVwbG95bWVudHMKLSAqKlllYXI6KiogMjAwMQotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAyOioqIEhQIGJsYWRlIHNlcnZlciBtYXJrZXQgbGVhZGVyc2hpcAotICoqUmVzdWx0OioqIEhQIGRvbWluYXRlZCBibGFkZSBtYXJrZXQgYXQgNTAlIHNoYXJlIGJ5IDIwMTEsIHZhbGlkYXRpbmcgY29zdC1lZmZpY2llbmN5IHZhbHVlIHByb3Bvc2l0aW9uCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBUaGUgY29zdCBzYXZpbmdzIGNsYWltIHdhcyB0aGUgcHJpbWFyeSBtYXJrZXQgZHJpdmVyIHRoYXQgZW5hYmxlZCBIUCdzIG1hcmtldCBsZWFkZXJzaGlwCgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoNikKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBBYmVyZGVlbiBHcm91cCAtPiBBYmVyZGVlbiBTdHJhdGVneSAmIFJlc2VhcmNoIHwKfCBSTFggVGVjaG5vbG9naWVzIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgUkxYIFRlY2hub2xvZ2llcyAtPiBIUCAoMjAwNSkgfAp8IEhld2xldHQtUGFja2FyZCB8IGNvbXBhbnkgfCBhY3RpdmUgfCBIUCBJbmMuIC8gSFBFIChzcGxpdCAyMDE1KSB8CnwgSUJNIHwgY29tcGFueSB8IGFjdGl2ZSB8IHwKfCBDb21wYXEgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBDb21wYXEgLT4gSFAgKDIwMDIpIHwKfCBEZWxsIHwgY29tcGFueSB8IGFjdGl2ZSB8IHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNSkKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgQmxhZGUgU2VydmVyIHwgcGxhdGZvcm0gfCBNdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBSYWNrLU1vdW50IFNlcnZlciB8IHBsYXRmb3JtIHwgTXVsdGlwbGUgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IFN0b3JhZ2UgQXJlYSBOZXR3b3JrIChTQU4pIHwgcGxhdGZvcm0gfCBNdWx0aXBsZSB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgU0FOIFZpcnR1YWxpemF0aW9uIHwgZnJhbWV3b3JrIHwgTXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgV2luZG93cyBOVC9XaW5kb3dzIDIwMDAgfCBwbGF0Zm9ybSB8IE1pY3Jvc29mdCB8IG1hdHVyZSB8IG9ic29sZXRlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTAKLSBCeSB0eXBlOiB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDIpLCB2aWFiaWxpdHktcHJlZGljdGlvbiAoMSksIGFjdHVhbC1vdXRjb21lICgzKSwgZXhwZXJ0LW9waW5pb24gKDMpLCBtYXJrZXQtZGF0YSAoMSkK
+# Blades: An Evolution in Server Density
+
+> Archived from: https://web.archive.org/web/20021205134842/http://www.aberdeen.com:80/ab_company/hottopics/blades/blades2.htm
+> Original publication date: 2001-11-01
+> Author: Tom Manter
+
+---
+
+## Original Document Text
+
+Blades: An Evolution in Server Density
+
+November, 2001
+
+Blade servers — i.e., plug-in server cards — offer new benefits that promise better control and utilization of processing power, as well as some economic relief for IT executives. First-generation blade servers are significant because, when they're deployed as an "edge" solution, they can deliver 30% to 50% cost savings over conventional designs.
+
+This Aberdeen InSight discusses the "blade server paradigm"; it also suggests that the ultimate success of blade servers will depend on how effectively suppliers and IS buyers design blade-server and back-end storage architectures.
+
+Click here to access this publication
+
+In order to read this document, you must be registered with Aberdeen.com. By accessing this publication, you agree to let Aberdeen share registration details with sponsors of the document. This enables Aberdeen to bring you this research at no charge.
+
+Boston - Palo Alto - Amsterdam - Fort Collins
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+**Also See:** Blade Servers and SAN Virtualization: Planning the Nuptials
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557 |
+| title | Blades: An Evolution in Server Density |
+| author | Tom Manter |
+| date | 2001-11-01 |
+| type | market-study |
+| subject_domain | server-hardware |
+| methodology | industry-analysis, expert-opinion |
+| source_file | 2001 Aberdeen Group _ Blades_ An Evolution in Server Density.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen InSight examines blade servers as an emerging form factor offering 30-50% cost savings over conventional rack designs when deployed as edge solutions. The study evaluates the blade server paradigm and asserts that long-term success will depend on how effectively suppliers and IS buyers design blade-server and back-end storage architectures. Published November 2001, it is among the earliest analyst assessments of the blade server category.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | One of the earliest industry analyst assessments of blade servers, published at their commercial inception in late 2001; Aberdeen's early coverage helped validate the category for enterprise IT buyers. |
+| **Relevance** | medium | Blade servers became a dominant data-center form factor; this study documents the foundational value proposition. Specific vendor references are dated, but the cost-density analysis remains a useful historical baseline. |
+| **Prescience** | high | The prediction of 30-50% cost savings for edge deployments and the forecast of blade server mainstream adoption proved correct — blade servers grew to represent over 15% of worldwide server revenue by 2011. |
+
+### Prescience Detail
+
+**Prediction 1:** blade server mainstream success dependency
+- **Claimed:** Success depends on effective supplier and IS buyer design of blade-server and back-end storage architectures
+- **Year:** 2001
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** blade server market share of worldwide server revenue
+- **Result:** 15.2% of quarterly worldwide server revenues by Q1 2011; HP held 50% blade market share
+- **Confidence:** verified
+- **Notes:** Storage architecture integration (SAN) proved to be exactly the critical pairing Aberdeen identified. Sources: IDC Q1 2011 data via bladesmadesimple.com; The Register (HP acquires RLX, 2005)
+
+**Prediction 2:** blade server cost savings vs conventional
+- **Claimed:** 30% to 50% cost savings for edge deployments
+- **Year:** 2001
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** HP blade server market leadership
+- **Result:** HP dominated blade market at 50% share by 2011, validating cost-efficiency value proposition
+- **Confidence:** verified
+- **Notes:** The cost savings claim was the primary market driver that enabled HP's market leadership
+
+### Entities Referenced (6)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Aberdeen Group -> Aberdeen Strategy & Research |
+| RLX Technologies | company | acquired | RLX Technologies -> HP (2005) |
+| Hewlett-Packard | company | active | HP Inc. / HPE (split 2015) |
+| IBM | company | active | |
+| Compaq | company | acquired | Compaq -> HP (2002) |
+| Dell | company | active | |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Blade Server | platform | Multiple | emerging | active |
+| Rack-Mount Server | platform | Multiple | mature | active |
+| Storage Area Network (SAN) | platform | Multiple | mature | active |
+| SAN Virtualization | framework | Multiple | emerging | active |
+| Windows NT/Windows 2000 | platform | Microsoft | mature | obsolete |
+
+### Observation Summary
+
+- Total observations: 10
+- By type: technology-assessment (2), viability-prediction (1), actual-outcome (3), expert-opinion (3), market-data (1)

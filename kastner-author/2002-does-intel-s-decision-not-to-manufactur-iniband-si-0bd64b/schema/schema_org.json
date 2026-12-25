@@ -1,1 +1,34 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJEb2VzIEludGVsJ3MgRGVjaXNpb24gTm90IFRvIE1hbnVmYWN0dXJlIEluZmluaUJhbmQgU2lsaWNvbiBEYW1hZ2UgdGhlIEluaXRpYXRpdmU/IiwKICAiZGVzY3JpcHRpb24iOiAiQWJlcmRlZW4gSW5TaWdodCBhbmFseXppbmcgSW50ZWwncyAyMDAyIGNhbmNlbGxhdGlvbiBvZiBJbmZpbmlCYW5kIHNpbGljb24gcGxhbnMgYW5kIGFyZ3VpbmcgY29udHJhcmlseSB0aGF0IHRoZSBtb3ZlIHdhcyBiZW5lZmljaWFsIGZvciBJbnRlbCBhbmQgdGhlIEluZmluaUJhbmQgZWNvc3lzdGVtLiBUaGUgcHJlZGljdGlvbiBwcm92ZWQgYWNjdXJhdGUgYXMgTWVsbGFub3ggVGVjaG5vbG9naWVzIGZpbGxlZCB0aGUgZ2FwIGFuZCBJbmZpbmlCYW5kIGJlY2FtZSB0aGUgZG9taW5hbnQgSFBDL0FJIGludGVyY29ubmVjdC4iLAogICJjcmVhdG9yIjogWwogICAgeyJAdHlwZSI6ICJQZXJzb24iLCAibmFtZSI6ICJSdXNzIENyYWlnIn0sCiAgICB7IkB0eXBlIjogIlBlcnNvbiIsICJuYW1lIjogIlBldGVyIFMuIEthc3RuZXIifQogIF0sCiAgInB1Ymxpc2hlciI6IHsiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAifSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIyMDAyLTA4LTAxIiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsiSW5maW5pQmFuZCIsICJJbnRlbCIsICJkYXRhIGNlbnRlciIsICJJL08iLCAiaW50ZXJjb25uZWN0IiwgIk1lbGxhbm94IiwgIk5WSURJQSIsICJIUEMiLCAiUENJIEV4cHJlc3MiLCAiQWJlcmRlZW4gR3JvdXAiLCAiMjAwMiJdLAogICJ0ZW1wb3JhbENvdmVyYWdlIjogIjIwMDIvMjAwMiIsCiAgInZhcmlhYmxlTWVhc3VyZWQiOiBbCiAgICAic3RyYXRlZ3ktY2xhc3NpZmljYXRpb24iLAogICAgInZpYWJpbGl0eS1wcmVkaWN0aW9uIiwKICAgICJhY3R1YWwtb3V0Y29tZSIsCiAgICAidGVjaG5vbG9neS1hc3Nlc3NtZW50IiwKICAgICJleHBlcnQtb3BpbmlvbiIsCiAgICAibWFya2V0LWRhdGEiCiAgXSwKICAiaXNQYXJ0T2YiOiB7CiAgICAiQHR5cGUiOiAiRGF0YUNhdGFsb2ciLAogICAgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSAtIEEyNiBCYXRjaCAyIgogIH0KfQo=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Does Intel's Decision Not To Manufacture InfiniBand Silicon Damage the Initiative?",
+  "description": "Aberdeen InSight analyzing Intel's 2002 cancellation of InfiniBand silicon plans and arguing contrarily that the move was beneficial for Intel and the InfiniBand ecosystem. The prediction proved accurate as Mellanox Technologies filled the gap and InfiniBand became the dominant HPC/AI interconnect.",
+  "creator": [
+    {"@type": "Person", "name": "Russ Craig"},
+    {"@type": "Person", "name": "Peter S. Kastner"}
+  ],
+  "publisher": {"@type": "Organization", "name": "Aberdeen Group"},
+  "datePublished": "2002-08-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": ["InfiniBand", "Intel", "data center", "I/O", "interconnect", "Mellanox", "NVIDIA", "HPC", "PCI Express", "Aberdeen Group", "2002"],
+  "temporalCoverage": "2002/2002",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "actual-outcome",
+    "technology-assessment",
+    "expert-opinion",
+    "market-data"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Aberdeen Group Archive - A26 Batch 2"
+  }
+}

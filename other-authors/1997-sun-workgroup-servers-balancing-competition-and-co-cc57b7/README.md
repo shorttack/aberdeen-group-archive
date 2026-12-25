@@ -1,1 +1,83 @@
-IyBTdW4gV29ya2dyb3VwIFNlcnZlcnM6IEJhbGFuY2luZyBDb21wZXRpdGlvbiBhbmQgQ29leGlzdGVuY2UgV2l0aCBXaW50ZWwgUml2YWxzCgoqKkFiZXJkZWVuIEdyb3VwIFJlc2VhcmNoIEFyY2hpdmUg4oCUIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UqKgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBBdXRob3IgfCBBYmVyZGVlbiBHcm91cCAoUm9iZXJ0IERvcmluKSB8CnwgRGF0ZSB8IFNlcHRlbWJlciAxOTk3IHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBVbml4LXNlcnZlci1zdHJhdGVneSB8CnwgTGljZW5zZSB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgU291cmNlIHwgW1dheWJhY2sgTWFjaGluZV0oaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTgwMTMxMDYxMzM2L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3Jlc2VhcmNoL2Fic3RyYWN0Lzk3MDkwMTYwLmh0bSkgfAp8IFdvcmQgQ291bnQgfCAyMjIgKGFic3RyYWN0IG9ubHkpIHwKCi0tLQoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwIGV2YWx1YXRlcyBTdW4ncyBFbnRlcnByaXNlIDQ1MCB3b3JrZ3JvdXAgc2VydmVyIGFnYWluc3QgV2ludGVsIGNvbXBldGl0b3JzIGZyb20gQ29tcGFxLCBEZWxsLCBIUCwgYW5kIElCTSBhY3Jvc3Mgc2V2ZW4gZGltZW5zaW9ucyBpbmNsdWRpbmcgcGVyZm9ybWFuY2UsIHJlbGlhYmlsaXR5LCBhbmQgcHJpY2UuIFRoZSBzdHVkeSBjb25jbHVkZXMgU3VuJ3MgbGF0ZXN0IG9mZmVyaW5ncyBhcmUgY29tcGV0aXRpdmUgYW5kIHRoYXQgU3VuJ3MgYWJpbGl0eSB0byBjb2V4aXN0IHdpdGggV2luZG93cyBjbGllbnRzIGdpdmVzIGl0IGFuIGFkdmFudGFnZSBvdmVyIG90aGVyIFVuaXggc3VwcGxpZXJzLiBBYmVyZGVlbiBwcmVkaWN0cyBTdW4gY2FuIGJlY29tZSB0aGUgbGVhZGluZyBVbml4IHN0YW5kYXJkIGZvciA2NC1iaXQgY29tcHV0aW5nIGJ5IGVtYnJhY2luZyBJbnRlbCBpbnRlcm9wZXJhYmlsaXR5IHJhdGhlciB0aGFuIGZpZ2h0aW5nIGl0LgoKLS0tCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwKfCBJbXBvcnRhbmNlIHwgbWVkaXVtIHwKfCBSZWxldmFuY2UgfCBsb3cgfAp8IFByZXNjaWVuY2UgfCBtZWRpdW0gfAoKLS0tCgojIyBEYXRhIFRhYmxlcwoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18Cnwgc3R1ZGllcyB8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCByYXRpbmdzIHwKfCBlbnRpdGllcyB8IGRhdGEvZW50aXRpZXMuY3N2IHwgOCB8IE5hbWVkIG9yZ2FuaXphdGlvbnMgd2l0aCBjdXJyZW50IHN0YXR1cyB8CnwgdGVjaG5vbG9naWVzIHwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgNSB8IFRlY2hub2xvZ2llcyB3aXRoIGxpZmVjeWNsZSBzdGF0dXMgfAp8IG9ic2VydmF0aW9ucyB8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDExIHwgU3RydWN0dXJlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB8CnwgY29kZXMgfCBkYXRhL2NvZGVzLmNzdiB8IDE4IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKCnN0dWRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9zdHVkaWVzLmNzdicpCmVudGl0aWVzID0gcGQucmVhZF9jc3YoJ2RhdGEvZW50aXRpZXMuY3N2JykKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3YoJ2RhdGEvdGVjaG5vbG9naWVzLmNzdicpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KCdkYXRhL29ic2VydmF0aW9ucy5jc3YnKQpjb2RlcyA9IHBkLnJlYWRfY3N2KCdkYXRhL2NvZGVzLmNzdicpCgpwcmludChmIlN0dWR5OiB7c3R1ZGllc1sndGl0bGUnXS5pbG9jWzBdfSIpCnByaW50KGYiT2JzZXJ2YXRpb25zOiB7bGVuKG9ic2VydmF0aW9ucyl9IikKcHJpbnQob2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10udmFsdWVfY291bnRzKCkpCmBgYAoKLS0tCgojIyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cCAoUm9iZXJ0IERvcmluKS4gKDE5OTcpLiAqU3VuIFdvcmtncm91cCBTZXJ2ZXJzOiBCYWxhbmNpbmcgQ29tcGV0aXRpb24gYW5kIENvZXhpc3RlbmNlIFdpdGggV2ludGVsIFJpdmFscyouIEFiZXJkZWVuIEdyb3VwIFByb2R1Y3QgVmlld3BvaW50LCBWb2wuIDEwL05vLiAxOS4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MDEzMTA2MTMzNi9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9hYnN0cmFjdC85NzA5MDE2MC5odG0uIFBhY2thZ2VkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMsIDIwMjYuIERPSTogW3BlbmRpbmddCgotLS0KCiMjIE1ldGhvZG9sb2d5CgpUaGlzIHN0dWR5IHVzZXMgaW5kdXN0cnkgYW5hbHlzaXMsIGNvbXBldGl0aXZlIHByb2ZpbGluZywgYW5kIGV4cGVydCBvcGluaW9uIHRvIGV2YWx1YXRlIFN1bidzIHdvcmtncm91cCBzZXJ2ZXIgc3RyYXRlZ3kuIEFiZXJkZWVuIGFzc2Vzc2VkIHRoZSBFbnRlcnByaXNlIDQ1MCBhY3Jvc3Mgc2V2ZW4gY29tcGV0aXRpdmUgZGltZW5zaW9ucyBhZ2FpbnN0IEludGVsLWJhc2VkIHNlcnZlcnMuIE5vdGU6IHRoaXMgZGF0YXNldCBpcyBkZXJpdmVkIGZyb20gdGhlIHB1Ymxpc2hlZCBhYnN0cmFjdCBvbmx5ICgyMjIgd29yZHMpOyB0aGUgZnVsbCBQcm9kdWN0IFZpZXdwb2ludCByZXBvcnQgdGV4dCB3YXMgbm90IHJlY292ZXJlZCBmcm9tIGFyY2hpdmFsIHNvdXJjZXMuCg==
+# Sun Workgroup Servers: Balancing Competition and Coexistence With Wintel Rivals
+
+**Aberdeen Group Research Archive — Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Author | Aberdeen Group (Robert Dorin) |
+| Date | September 1997 |
+| Type | market-study |
+| Domain | Unix-server-strategy |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source | [Wayback Machine](https://web.archive.org/web/19980131061336/http://www.aberdeen.com:80/research/abstract/97090160.htm) |
+| Word Count | 222 (abstract only) |
+
+---
+
+## Abstract
+
+Aberdeen Group evaluates Sun's Enterprise 450 workgroup server against Wintel competitors from Compaq, Dell, HP, and IBM across seven dimensions including performance, reliability, and price. The study concludes Sun's latest offerings are competitive and that Sun's ability to coexist with Windows clients gives it an advantage over other Unix suppliers. Aberdeen predicts Sun can become the leading Unix standard for 64-bit computing by embracing Intel interoperability rather than fighting it.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | medium |
+| Relevance | low |
+| Prescience | medium |
+
+---
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| studies | data/studies.csv | 1 | Study-level metadata with ratings |
+| entities | data/entities.csv | 8 | Named organizations with current status |
+| technologies | data/technologies.csv | 5 | Technologies with lifecycle status |
+| observations | data/observations.csv | 11 | Structured analytical observations |
+| codes | data/codes.csv | 18 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+entities = pd.read_csv('data/entities.csv')
+technologies = pd.read_csv('data/technologies.csv')
+observations = pd.read_csv('data/observations.csv')
+codes = pd.read_csv('data/codes.csv')
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Observations: {len(observations)}")
+print(observations['observation_type'].value_counts())
+```
+
+---
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group (Robert Dorin). (1997). *Sun Workgroup Servers: Balancing Competition and Coexistence With Wintel Rivals*. Aberdeen Group Product Viewpoint, Vol. 10/No. 19. Archived: https://web.archive.org/web/19980131061336/http://www.aberdeen.com:80/research/abstract/97090160.htm. Packaged by Archival Ingest Skill v13, 2026. DOI: [pending]
+
+---
+
+## Methodology
+
+This study uses industry analysis, competitive profiling, and expert opinion to evaluate Sun's workgroup server strategy. Aberdeen assessed the Enterprise 450 across seven competitive dimensions against Intel-based servers. Note: this dataset is derived from the published abstract only (222 words); the full Product Viewpoint report text was not recovered from archival sources.

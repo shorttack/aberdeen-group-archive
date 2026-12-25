@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "The Long Fall: Compaq Computer, 1997-2002",
+  "description": "A first-person account of Compaq's 1997-2002 decline arguing the Tandem/DEC acquisitions were flight from an already-lost PC race, not its cause. Covers the Pieper episode, the DEC integration, the Pfeiffer ouster, the Capellas stabilization, and the HP merger, ending in May 2002.",
+  "creator": {
+    "@type": "Person",
+    "name": "Peter S. Kastner"
+  },
+  "datePublished": "2026-07-14",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ]
+}

@@ -1,1 +1,137 @@
-IyBDcmVhdGluZyBhIFN1Y2Nlc3NmdWwgZG90LmNvbTogVGhlIERldmlsIElzIGluIHRoZSBEZXRhaWxzCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUtMjQgfCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIHYxLjAuMCoqCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IFN0dWR5IElEIHwgYDIwMDAta3BtZy1jcmVhdGluZy1hLXN1Y2Nlc3NmdWwtZG90LWNvbS10aGUtZGV2aWwtaXMtaW4tOWRlYTI0YCB8CnwgQXV0aG9yIHwgU3RlcGhlbiBMYW5lIHwKfCBEYXRlIHwgMjAwMC0wMi0xNSB8CnwgVHlwZSB8IHdoaXRlLXBhcGVyIHwKfCBTdWJqZWN0IERvbWFpbiB8IGUtYnVzaW5lc3Mtc3RyYXRlZ3kgfAp8IE1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGV4cGVydC1vcGluaW9uLCBkb2N1bWVudC1yZXZpZXcgfAp8IFNvdXJjZSBGaWxlIHwgYDIwMDAgS1BNRyBDcmVhdGluZyBhIFN1Y2Nlc3NmdWwgZG90LmNvbV8gVGhlIERldmlsIElzIGluIHRoZSBEZXRhaWxzLnBkZmAgfAp8IExpY2Vuc2UgfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAoKLS0tCgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBXaGl0ZSBQYXBlciwgc3BvbnNvcmVkIGJ5IEtQTUcgQ29uc3VsdGluZyBMTEMsIGV4YW1pbmVzIHRoZSBjcml0aWNhbCBzdWNjZXNzIGZhY3RvcnMgZm9yIGUtYnVzaW5lc3MgYWRvcHRpb24gaW4gRmVicnVhcnkgMjAwMCDigJQgdGhlIHBlYWsgb2YgZG90LWNvbSBldXBob3JpYS4gSXQgYWRkcmVzc2VzIGNoYWxsZW5nZXMgZmFjaW5nIGJyaWNrLWFuZC1tb3J0YXIgZmlybXMgdHJhbnNpdGlvbmluZyBvbmxpbmUsIEludGVybmV0IHN0YXJ0dXBzLCBhbmQgZmlyc3QtbW92ZXIgZG90LWNvbXMsIGFuZCBjb250ZXh0dWFsaXplcyBob3cgcHJvZmVzc2lvbmFsIHNlcnZpY2VzIGZpcm1zIOKAlCBzcGVjaWZpY2FsbHkgS1BNRydzIG5ldyBNaWNyb3NvZnQgRG90LmNvbSBQcmFjdGljZSDigJQgd2VyZSByZWFsaWduaW5nIHRvIHNlcnZlIHRoZSBlbWVyZ2luZyBJbnRlcm5ldCBlY29ub215LgoKLS0tCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8ICoqbWVkaXVtKiogfCBQdWJsaXNoZWQgYXQgdGhlIGhlaWdodCBvZiBkb3QtY29tIG1hbmlhIGluIEZlYnJ1YXJ5IDIwMDAgKHR3byBtb250aHMgYmVmb3JlIHRoZSBOQVNEQVEgcGVhayksIHRoaXMgdmVuZG9yLXNwb25zb3JlZCB3aGl0ZSBwYXBlciBpcyByZXByZXNlbnRhdGl2ZSBvZiB0aGUgZXJhJ3MgY29uc3VsdGluZy1kcml2ZW4gZS1idXNpbmVzcyBlbnRodXNpYXNtLiBJdCBpcyBwcmltYXJpbHkgYSBLUE1HIG1hcmtldGluZyBkb2N1bWVudCByYXRoZXIgdGhhbiBpbmRlcGVuZGVudCByZXNlYXJjaCwgbGltaXRpbmcgaXRzIGFuYWx5dGljYWwgd2VpZ2h0LiB8CnwgKipSZWxldmFuY2UqKiB8ICoqbG93KiogfCBUaGUgc3BlY2lmaWMgZG90LWNvbSB0cmFuc2l0aW9uIGNoYWxsZW5nZXMgZGVzY3JpYmVkIGFyZSBoaXN0b3JpY2FsbHkgcmVzb2x2ZWQg4oCUIHRoZSBJbnRlcm5ldCBlY29ub215IG1hdHVyZWQgYW5kIHRoZSAnYnJpY2stYW5kLW1vcnRhciB2cy4gZG90LWNvbScgZnJhbWluZyBpcyBvYnNvbGV0ZS4gVGhlIGRvY3VtZW50IHJldGFpbnMgdmFsdWUgcHJpbWFyaWx5IGFzIGEgcHJpbWFyeSBzb3VyY2UgYXJ0aWZhY3QgZG9jdW1lbnRpbmcgcGVhayBkb3QtY29tIGVyYSBjb25zdWx0aW5nIG5hcnJhdGl2ZXMuIHwKfCAqKlByZXNjaWVuY2UqKiB8ICoqbG93KiogfCBUaGUgcGFwZXIncyBpbXBsaWNpdCBhc3N1bXB0aW9uIHRoYXQgdGhlIGRvdC1jb20gYm9vbSB3b3VsZCBjb250aW51ZSBhbmQgdGhhdCBicmljay1hbmQtbW9ydGFyIGZpcm1zIGZhY2VkIGV4aXN0ZW50aWFsIHVyZ2VuY3kgcHJvdmVkIHBhcnRpYWxseSB3cm9uZyDigJQgdGhlIE5BU0RBUSBjcmFzaGVkIGluIEFwcmlsIDIwMDAsIHR3byBtb250aHMgYWZ0ZXIgcHVibGljYXRpb24sIGFuZCBtb3N0IGRvdC1jb20gc3RhcnR1cHMgZGVzY3JpYmVkIGFzIGZpcnN0LW1vdmVycyBmYWlsZWQgd2l0aGluIDE4IG1vbnRocy4gfAoKLS0tCgojIyBEYXRhIFRhYmxlcyBTdW1tYXJ5Cgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFN0dWRpZXMgfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwKfCBFbnRpdGllcyB8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCA0IHwKfCBUZWNobm9sb2dpZXMgfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDMgfAp8IE9ic2VydmF0aW9ucyB8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgMTAgfAp8IENvZGVzIHwgYGRhdGEvY29kZXMuY3N2YCB8IDI2IHwKCioqT2JzZXJ2YXRpb24gdHlwZXM6KiogYWN0dWFsLW91dGNvbWU6IDI7IGV4cGVydC1vcGluaW9uOiAxOyBmcmFtZXdvcmstZmFjdG9yOiAzOyBtYXJrZXQtZGF0YTogMTsgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb246IDI7IHZpYWJpbGl0eS1wcmVkaWN0aW9uOiAxCgoqKlByZWRpY3Rpb25zIG1hZGU6KiogMSB8ICoqQWN0dWFsIG91dGNvbWVzIGRvY3VtZW50ZWQ6KiogMgoKLS0tCgojIyBFbnRpdGllcyBSZWZlcmVuY2VkICg0KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBLUE1HIENvbnN1bHRpbmcgTExDIHwgZmlybSB8IGRpc3NvbHZlZCB8IEJlYXJpbmdQb2ludCAoMjAwMikg4oaSIEJlYXJpbmdQb2ludCBJbmMuIGJhbmtydXB0IDIwMDk7IEV1cm9wZWFuIE1CTyBzdXJ2aXZlcyBhcyBCZWFyaW5nUG9pbnQgfAp8IE1pY3Jvc29mdCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEtQTUcgTExQIHwgZmlybSB8IGFjdGl2ZSB8IOKAlCB8CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBTcGljZXdvcmtzIFppZmYgRGF2aXMgKDIwMjApIHwKCi0tLQoKIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDMpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFdpbmRvd3MgMjAwMCB8IHBsYXRmb3JtIHwgTWljcm9zb2Z0IHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgSW50ZXJuZXQgQ29tbWVyY2UgUGxhdGZvcm0gKGdlbmVyaWMpIHwgYXBwbGljYXRpb24gfCBWYXJpb3VzIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgRVJQLUludGVybmV0IEludGVncmF0aW9uIHwgZnJhbWV3b3JrIHwgVmFyaW91cyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAoKLS0tCgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgImRhdGEvc3R1ZGllcy5jc3YiKSkKZW50aXRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgImRhdGEvZW50aXRpZXMuY3N2IikpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAiZGF0YS90ZWNobm9sb2dpZXMuY3N2IikpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IikpCmNvZGVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICJkYXRhL2NvZGVzLmNzdiIpKQoKcHJpbnQoZiJTdHVkeToge3N0dWRpZXMuaWxvY1swXVsndGl0bGUnXX0iKQpwcmludChmIk9ic2VydmF0aW9uczoge2xlbihvYnNlcnZhdGlvbnMpfSIpCnByaW50KGYiRW50aXRpZXM6IHtsZW4oZW50aXRpZXMpfSIpCnByaW50KGYiVGVjaG5vbG9naWVzOiB7bGVuKHRlY2hub2xvZ2llcyl9IikKCiMgRmlsdGVyIHZpYWJpbGl0eSBwcmVkaWN0aW9ucwpwcmVkaWN0aW9ucyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAndmlhYmlsaXR5LXByZWRpY3Rpb24nXQpvdXRjb21lcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYWN0dWFsLW91dGNvbWUnXQpwcmludChmIlByZWRpY3Rpb25zOiB7bGVuKHByZWRpY3Rpb25zKX0gfCBPdXRjb21lcyBkb2N1bWVudGVkOiB7bGVuKG91dGNvbWVzKX0iKQpgYGAKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKcGlwIGluc3RhbGwgZnJpY3Rpb25sZXNzCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBSdW4gRGVtbyBBbmFseXNpcwoKYGBgYmFzaApweXRob24gc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5CmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKYGBgClN0ZXBoZW4gTGFuZSAoMjAwMCkuIENyZWF0aW5nIGEgU3VjY2Vzc2Z1bCBkb3QuY29tOiBUaGUgRGV2aWwgSXMgaW4gdGhlIERldGFpbHMuCkFiZXJkZWVuIEdyb3VwLiBBcmNoaXZlZCBpbiBBYmVyZGVlbiBHcm91cCBBcmNoaXZlLTI0LgpTb3VyY2UgZmlsZTogMjAwMCBLUE1HIENyZWF0aW5nIGEgU3VjY2Vzc2Z1bCBkb3QuY29tXyBUaGUgRGV2aWwgSXMgaW4gdGhlIERldGFpbHMucGRmCkxpY2Vuc2U6IENDLUJZLTQuMCBodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLwpBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvCkRhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gcmVnaXN0cmF0aW9uXQpgYGAKCi0tLQoKIyMgTWV0aG9kb2xvZ3kKCmluZHVzdHJ5LWFuYWx5c2lzLCBleHBlcnQtb3BpbmlvbiwgZG9jdW1lbnQtcmV2aWV3CgoqQXJjaGl2YWwgcHJvY2Vzc2luZyBwZXJmb3JtZWQgYnkgQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZS0yNCBwaXBlbGluZSAoQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMykuIApFbnRpdHkgc3RhdHVzIGFuZCBwcmVkaWN0aW9uIG91dGNvbWVzIHZlcmlmaWVkIHZpYSB3ZWIgc2VhcmNoIGFzIG9mIE1hcmNoIDIwMjYuKgo=
+# Creating a Successful dot.com: The Devil Is in the Details
+
+**Aberdeen Group Archive-24 | Frictionless Data Package v1.0.0**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2000-kpmg-creating-a-successful-dot-com-the-devil-is-in-9dea24` |
+| Author | Stephen Lane |
+| Date | 2000-02-15 |
+| Type | white-paper |
+| Subject Domain | e-business-strategy |
+| Methodology | industry-analysis, expert-opinion, document-review |
+| Source File | `2000 KPMG Creating a Successful dot.com_ The Devil Is in the Details.pdf` |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+---
+
+## Abstract
+
+This Aberdeen White Paper, sponsored by KPMG Consulting LLC, examines the critical success factors for e-business adoption in February 2000 — the peak of dot-com euphoria. It addresses challenges facing brick-and-mortar firms transitioning online, Internet startups, and first-mover dot-coms, and contextualizes how professional services firms — specifically KPMG's new Microsoft Dot.com Practice — were realigning to serve the emerging Internet economy.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **medium** | Published at the height of dot-com mania in February 2000 (two months before the NASDAQ peak), this vendor-sponsored white paper is representative of the era's consulting-driven e-business enthusiasm. It is primarily a KPMG marketing document rather than independent research, limiting its analytical weight. |
+| **Relevance** | **low** | The specific dot-com transition challenges described are historically resolved — the Internet economy matured and the 'brick-and-mortar vs. dot-com' framing is obsolete. The document retains value primarily as a primary source artifact documenting peak dot-com era consulting narratives. |
+| **Prescience** | **low** | The paper's implicit assumption that the dot-com boom would continue and that brick-and-mortar firms faced existential urgency proved partially wrong — the NASDAQ crashed in April 2000, two months after publication, and most dot-com startups described as first-movers failed within 18 months. |
+
+---
+
+## Data Tables Summary
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | `data/studies.csv` | 1 |
+| Entities | `data/entities.csv` | 4 |
+| Technologies | `data/technologies.csv` | 3 |
+| Observations | `data/observations.csv` | 10 |
+| Codes | `data/codes.csv` | 26 |
+
+**Observation types:** actual-outcome: 2; expert-opinion: 1; framework-factor: 3; market-data: 1; strategy-classification: 2; viability-prediction: 1
+
+**Predictions made:** 1 | **Actual outcomes documented:** 2
+
+---
+
+## Entities Referenced (4)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| KPMG Consulting LLC | firm | dissolved | BearingPoint (2002) → BearingPoint Inc. bankrupt 2009; European MBO survives as BearingPoint |
+| Microsoft Corporation | company | active | — |
+| KPMG LLP | firm | active | — |
+| Aberdeen Group | firm | acquired | Spiceworks Ziff Davis (2020) |
+
+---
+
+## Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Windows 2000 | platform | Microsoft | emerging | obsolete |
+| Internet Commerce Platform (generic) | application | Various | emerging | obsolete |
+| ERP-Internet Integration | framework | Various | emerging | obsolete |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, "data/studies.csv"))
+entities = pd.read_csv(os.path.join(base, "data/entities.csv"))
+technologies = pd.read_csv(os.path.join(base, "data/technologies.csv"))
+observations = pd.read_csv(os.path.join(base, "data/observations.csv"))
+codes = pd.read_csv(os.path.join(base, "data/codes.csv"))
+
+print(f"Study: {studies.iloc[0]['title']}")
+print(f"Observations: {len(observations)}")
+print(f"Entities: {len(entities)}")
+print(f"Technologies: {len(technologies)}")
+
+# Filter viability predictions
+predictions = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(predictions)} | Outcomes documented: {len(outcomes)}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+---
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+---
+
+## Citation
+
+```
+Stephen Lane (2000). Creating a Successful dot.com: The Devil Is in the Details.
+Aberdeen Group. Archived in Aberdeen Group Archive-24.
+Source file: 2000 KPMG Creating a Successful dot.com_ The Devil Is in the Details.pdf
+License: CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+Archived: https://web.archive.org/
+Dataset DOI: [pending Zenodo registration]
+```
+
+---
+
+## Methodology
+
+industry-analysis, expert-opinion, document-review
+
+*Archival processing performed by Aberdeen Group Archive-24 pipeline (Archival Ingest Skill v13). 
+Entity status and prediction outcomes verified via web search as of March 2026.*

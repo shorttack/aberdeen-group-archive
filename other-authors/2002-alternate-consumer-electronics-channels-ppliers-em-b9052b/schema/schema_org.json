@@ -1,1 +1,44 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJBbHRlcm5hdGUgQ29uc3VtZXIgRWxlY3Ryb25pY3MgQ2hhbm5lbHMgYW5kIFN1cHBsaWVycyBFbWVyZ2UsIFRocmVhdGVuaW5nIEluY3VtYmVudHMiLAogICJkZXNjcmlwdGlvbiI6ICJUaGlzIEFiZXJkZWVuIEluU2lnaHQsIHB1Ymxpc2hlZCBKdWx5IDIwMDIsIGV4YW1pbmVzIGhvdyBjYWJsZSBvcGVyYXRvcnMsIHRlbGVjb20gY29tcGFuaWVzLCBhbmQgZGlyZWN0LWJyb2FkY2FzdCBzYXRlbGxpdGUgcHJvdmlkZXJzIHdlcmUgZW1lcmdpbmcgYXMgYWx0ZXJuYXRpdmUgY29uc3VtZXIgZWxlY3Ryb25pY3MgY2hhbm5lbHMsIHRocmVhdGVuaW5nIGluY3VtYmVudHMgbGlrZSBCZXN0IEJ1eSwgQ2lyY3VpdCBDaXR5LCBTb255LCBhbmQgUGFuYXNvbmljLiBUaGUgc3R1ZHkgYXJndWVzIHRoYXQgc2VydmljZSBhbmQgY29udGVudCBwcm92aWRlcnMgd2VyZSBsZXZlcmFnaW5nIGhhcmR3YXJlIGJ1bmRsZXMgdG8gZGVlcGVuIGN1c3RvbWVyIGxvY2staW4sIGFuZCBwcm9qZWN0cyB0aGF0IGVtZXJnaW5nIHRlY2hub2xvZ2llcyB3b3VsZCBhbXBsaWZ5IGxvbmctdGVybSBkaXNydXB0aW9uIG9mIHRyYWRpdGlvbmFsIENFIHJldGFpbCBjaGFubmVscy4iLAogICJjcmVhdG9yIjogewogICAgIkB0eXBlIjogIlBlcnNvbiIsCiAgICAibmFtZSI6ICJSdXNzIENyYWlnIgogIH0sCiAgInB1Ymxpc2hlciI6IHsKICAgICJAdHlwZSI6ICJPcmdhbml6YXRpb24iLAogICAgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAiCiAgfSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIyMDAyLTA3LTExIiwKICAiZGF0ZU1vZGlmaWVkIjogIjIwMjYtMDMtMTUiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAiaXNBY2Nlc3NpYmxlRm9yRnJlZSI6IHRydWUsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0sCiAgICB7CiAgICAgICJAdHlwZSI6ICJEYXRhRG93bmxvYWQiLAogICAgICAiZW5jb2RpbmdGb3JtYXQiOiAidGV4dC9jc3YiLAogICAgICAiY29udGVudFVybCI6ICJkYXRhL3N0dWRpZXMuY3N2IgogICAgfQogIF0sCiAgImtleXdvcmRzIjogWwogICAgImNvbnN1bWVyLWVsZWN0cm9uaWNzIiwKICAgICJEaXJlY3QgQnJvYWRjYXN0IFNhdGVsbGl0ZSAoREJTKSIsCiAgICAiQ2FibGUgU2V0LVRvcCBCb3giLAogICAgIklMRUMgRFNMIC8gVGVsY28gQnJvYWRiYW5kIgogIF0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMjAwMiIsCiAgInZhcmlhYmxlTWVhc3VyZWQiOiBbCiAgICAic3RyYXRlZ3ktY2xhc3NpZmljYXRpb24iLAogICAgInZpYWJpbGl0eS1wcmVkaWN0aW9uIiwKICAgICJ0ZWNobm9sb2d5LWFzc2Vzc21lbnQiLAogICAgImJlbmNobWFyay1yZXN1bHQiCiAgXSwKICAidXJsIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTAwMzExMDkzMC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wNy8wNzAyMDAwOC5odG0iCn0=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Alternate Consumer Electronics Channels and Suppliers Emerge, Threatening Incumbents",
+  "description": "This Aberdeen InSight, published July 2002, examines how cable operators, telecom companies, and direct-broadcast satellite providers were emerging as alternative consumer electronics channels, threatening incumbents like Best Buy, Circuit City, Sony, and Panasonic. The study argues that service and content providers were leveraging hardware bundles to deepen customer lock-in, and projects that emerging technologies would amplify long-term disruption of traditional CE retail channels.",
+  "creator": {
+    "@type": "Person",
+    "name": "Russ Craig"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "datePublished": "2002-07-11",
+  "dateModified": "2026-03-15",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/studies.csv"
+    }
+  ],
+  "keywords": [
+    "consumer-electronics",
+    "Direct Broadcast Satellite (DBS)",
+    "Cable Set-Top Box",
+    "ILEC DSL / Telco Broadband"
+  ],
+  "temporalCoverage": "2002",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "benchmark-result"
+  ],
+  "url": "https://web.archive.org/web/20021003110930/http://www.aberdeen.com:80/ab_abstracts/2002/07/07020008.htm"
+}

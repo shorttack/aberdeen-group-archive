@@ -1,1 +1,138 @@
-IyBUaGUgZS1CdXNpbmVzcyBTdXBwbHkgQ2hhaW46IE1lZXRpbmcgQ3VzdG9tZXIgUmVxdWlyZW1lbnRzIGluIHRoZSBJbnRlcm5ldCBFY29ub215CgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUtMjQgfCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIHYxLjAuMCoqCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IFN0dWR5IElEIHwgYDIwMDAtb3JhY2xlLXRoZS1lLWJ1c2luZXNzLXN1cHBseS1jaGFpbi1tZWV0aW5nLWN1LXItcmUtMWE3MmVmYCB8CnwgQXV0aG9yIHwgVGltIEEuIE1pbmFoYW4gfAp8IERhdGUgfCAyMDAwLTAxLTE1IHwKfCBUeXBlIHwgd2hpdGUtcGFwZXIgfAp8IFN1YmplY3QgRG9tYWluIHwgZS1idXNpbmVzcy1zdXBwbHktY2hhaW4gfAp8IE1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGV4cGVydC1vcGluaW9uLCBkb2N1bWVudC1yZXZpZXcgfAp8IFNvdXJjZSBGaWxlIHwgYDIwMDAgT3JhY2xlIFRoZSBlLUJ1c2luZXNzIFN1cHBseSBDaGFpbl8gTWVldGluZyBDdS4uLnIgUmVxdWlyZW1lbnRzIGluIHRoZSBJbnRlcm5ldCBFY29ub215LnBkZmAgfAp8IExpY2Vuc2UgfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAoKLS0tCgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBXaGl0ZSBQYXBlciwgc3BvbnNvcmVkIGJ5IE9yYWNsZSBDb3Jwb3JhdGlvbiwgZGVmaW5lcyB0aGUgcmVxdWlyZW1lbnRzIGZvciBhIGNvbXByZWhlbnNpdmUgZS1CdXNpbmVzcyBzdXBwbHkgY2hhaW4gc29sdXRpb24gaW4gdGhlIGVtZXJnaW5nIEludGVybmV0IGVjb25vbXkuIEFiZXJkZWVuIEdyb3VwIGFuYWx5c2lzIGlkZW50aWZpZXMgZWlnaHQgY3JpdGVyaWEgZm9yIGFuIGVmZmVjdGl2ZSBlLUJ1c2luZXNzIHN1cHBseS1jaGFpbiBzb2x1dGlvbiDigJQgZnJvbSBJbnRlcm5ldCBjb21wdXRpbmcgYXJjaGl0ZWN0dXJlIHRvIG1vZHVsYXIgZGVzaWduIOKAlCBhbmQgY29uY2x1ZGVzIHRoYXQgT3JhY2xlIGlzIHdlbGwtcG9zaXRpb25lZCB0byBkZWxpdmVyIGEgY29tcHJlaGVuc2l2ZSwgaW50ZWdyYXRlZCBJbnRlcm5ldC1iYXNlZCBzdXBwbHktY2hhaW4gc3VpdGUuCgotLS0KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgKiptZWRpdW0qKiB8IFB1Ymxpc2hlZCBpbiBKYW51YXJ5IDIwMDAgYXQgcGVhayBkb3QtY29tIGludmVzdG1lbnQgaW4gc3VwcGx5LWNoYWluIGRpZ2l0aXphdGlvbiwgdGhpcyB2ZW5kb3Itc3BvbnNvcmVkIHdoaXRlIHBhcGVyIGJ5IEFiZXJkZWVuJ3Mgc3VwcGx5LWNoYWluIGFuYWx5c3QgVGltIE1pbmFoYW4gYXJ0aWN1bGF0ZWQgYW4gZWlnaHQtY3JpdGVyaWEgZnJhbWV3b3JrIHRoYXQgaW5mbHVlbmNlZCBlbnRlcnByaXNlIGV2YWx1YXRpb24gb2YgZS1wcm9jdXJlbWVudCBhbmQgc3VwcGx5LWNoYWluIHBsYXRmb3Jtcy4gQXMgYSB2ZW5kb3Itc3BvbnNvcmVkIGRvY3VtZW50LCBpdHMgaW5kZXBlbmRlbmNlIGlzIGxpbWl0ZWQuIHwKfCAqKlJlbGV2YW5jZSoqIHwgKiptZWRpdW0qKiB8IFRoZSBlaWdodC1jcml0ZXJpYSBmcmFtZXdvcmsgZm9yIGUtQnVzaW5lc3Mgc3VwcGx5IGNoYWluIChJbnRlcm5ldCBhcmNoaXRlY3R1cmUsIHNlbGYtc2VydmljZSwgZGVtYW5kLWRyaXZlbiwgY29tbW9uIGRhdGEgbW9kZWwsIGFuYWx5dGljcywgaW50ZWdyYXRpb24sIG9wZW4gcGxhdGZvcm0sIG1vZHVsYXJpdHkpIG1hcHMgY2xvc2VseSB0byBtb2Rlcm4gc3VwcGx5IGNoYWluIHBsYXRmb3JtIGV2YWx1YXRpb24gY3JpdGVyaWEuIE9yYWNsZSBFLUJ1c2luZXNzIFN1aXRlIHJlbWFpbnMgaW4gYWN0aXZlIHVzZSB0aHJvdWdoIDIwMzUuIHwKfCAqKlByZXNjaWVuY2UqKiB8ICoqbWVkaXVtKiogfCBPcmFjbGUncyBwcmVkaWN0aW9uIG9mIHN1cHBseS1jaGFpbiBpbnRlcm5ldCBpbnRlZ3JhdGlvbiBoYXMgcHJvdmVuIGRpcmVjdGlvbmFsbHkgY29ycmVjdCDigJQgT3JhY2xlIEUtQnVzaW5lc3MgU3VpdGUgaGFzIGJlZW4gYSBsZWFkaW5nIHBsYXRmb3JtIGZvciAyNSB5ZWFycyAoZXh0ZW5kZWQgc3VwcG9ydCB0aHJvdWdoIDIwMzUpLiBIb3dldmVyLCB0aGUgZG90LWNvbS1lcmEgZnJhbWluZyBtaXNzZWQgdGhlIHJpc2Ugb2YgU2FhUy9jbG91ZCBFUlAgKFNhbGVzZm9yY2UsIFdvcmtkYXksIFNBUCBTLzRIQU5BKSB0aGF0IGhhcyBkaXNydXB0ZWQgb24tcHJlbWlzZSBFUlAgc2luY2UgMjAxMC4gfAoKLS0tCgojIyBEYXRhIFRhYmxlcyBTdW1tYXJ5Cgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFN0dWRpZXMgfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwKfCBFbnRpdGllcyB8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCA0IHwKfCBUZWNobm9sb2dpZXMgfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDQgfAp8IE9ic2VydmF0aW9ucyB8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgMTMgfAp8IENvZGVzIHwgYGRhdGEvY29kZXMuY3N2YCB8IDI2IHwKCioqT2JzZXJ2YXRpb24gdHlwZXM6KiogYWN0dWFsLW91dGNvbWU6IDI7IGV4cGVydC1vcGluaW9uOiAxOyBmcmFtZXdvcmstZmFjdG9yOiA4OyB0ZWNobm9sb2d5LWFzc2Vzc21lbnQ6IDE7IHZpYWJpbGl0eS1wcmVkaWN0aW9uOiAxCgoqKlByZWRpY3Rpb25zIG1hZGU6KiogMSB8ICoqQWN0dWFsIG91dGNvbWVzIGRvY3VtZW50ZWQ6KiogMgoKLS0tCgojIyBFbnRpdGllcyBSZWZlcmVuY2VkICg0KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBPcmFjbGUgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IFNwaWNld29ya3MgWmlmZiBEYXZpcyAoMjAyMCkgfAp8IFNBUCBTRSB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEFyaWJhIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgU0FQIEFyaWJhICgyMDEyKSB8CgotLS0KCiMjIFRlY2hub2xvZ2llcyBSZWZlcmVuY2VkICg0KQoKfCBUZWNobm9sb2d5IHwgQ2F0ZWdvcnkgfCBWZW5kb3IgfCBMaWZlY3ljbGUgKGF0IHN0dWR5KSB8IExpZmVjeWNsZSAoY3VycmVudCkgfAp8LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBPcmFjbGUgRS1CdXNpbmVzcyBTdWl0ZSB8IGFwcGxpY2F0aW9uIHwgT3JhY2xlIHwgZW1lcmdpbmcgfCBsZWdhY3ktc3VwcG9ydGVkIHwKfCBJbnRlcm5ldC1CYXNlZCBFUlAgQXJjaGl0ZWN0dXJlIHwgZnJhbWV3b3JrIHwgVmFyaW91cyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFN1cHBseSBOZXQgKGR5bmFtaWMgc3VwcGx5IGNoYWluKSB8IGZyYW1ld29yayB8IENvbmNlcHQgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBYTUwvSW50ZXJuZXQgRURJIHwgcHJvdG9jb2wgfCBWYXJpb3VzIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CgotLS0KCiMjIFB5dGhvbiBMb2FkIEV4YW1wbGUKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmltcG9ydCBvcwoKYmFzZSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAiZGF0YS9zdHVkaWVzLmNzdiIpKQplbnRpdGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAiZGF0YS9lbnRpdGllcy5jc3YiKSkKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICJkYXRhL3RlY2hub2xvZ2llcy5jc3YiKSkKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICJkYXRhL29ic2VydmF0aW9ucy5jc3YiKSkKY29kZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgImRhdGEvY29kZXMuY3N2IikpCgpwcmludChmIlN0dWR5OiB7c3R1ZGllcy5pbG9jWzBdWyd0aXRsZSddfSIpCnByaW50KGYiT2JzZXJ2YXRpb25zOiB7bGVuKG9ic2VydmF0aW9ucyl9IikKcHJpbnQoZiJFbnRpdGllczoge2xlbihlbnRpdGllcyl9IikKcHJpbnQoZiJUZWNobm9sb2dpZXM6IHtsZW4odGVjaG5vbG9naWVzKX0iKQoKIyBGaWx0ZXIgdmlhYmlsaXR5IHByZWRpY3Rpb25zCnByZWRpY3Rpb25zID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddID09ICd2aWFiaWxpdHktcHJlZGljdGlvbiddCm91dGNvbWVzID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddID09ICdhY3R1YWwtb3V0Y29tZSddCnByaW50KGYiUHJlZGljdGlvbnM6IHtsZW4ocHJlZGljdGlvbnMpfSB8IE91dGNvbWVzIGRvY3VtZW50ZWQ6IHtsZW4ob3V0Y29tZXMpfSIpCmBgYAoKLS0tCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApwaXAgaW5zdGFsbCBmcmljdGlvbmxlc3MKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIFJ1biBEZW1vIEFuYWx5c2lzCgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgotLS0KCiMjIENpdGF0aW9uCgpgYGAKVGltIEEuIE1pbmFoYW4gKDIwMDApLiBUaGUgZS1CdXNpbmVzcyBTdXBwbHkgQ2hhaW46IE1lZXRpbmcgQ3VzdG9tZXIgUmVxdWlyZW1lbnRzIGluIHRoZSBJbnRlcm5ldCBFY29ub215LgpBYmVyZGVlbiBHcm91cC4gQXJjaGl2ZWQgaW4gQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZS0yNC4KU291cmNlIGZpbGU6IDIwMDAgT3JhY2xlIFRoZSBlLUJ1c2luZXNzIFN1cHBseSBDaGFpbl8gTWVldGluZyBDdS4uLnIgUmVxdWlyZW1lbnRzIGluIHRoZSBJbnRlcm5ldCBFY29ub215LnBkZgpMaWNlbnNlOiBDQy1CWS00LjAgaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8KQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnLwpEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIHJlZ2lzdHJhdGlvbl0KYGBgCgotLS0KCiMjIE1ldGhvZG9sb2d5CgppbmR1c3RyeS1hbmFseXNpcywgZXhwZXJ0LW9waW5pb24sIGRvY3VtZW50LXJldmlldwoKKkFyY2hpdmFsIHByb2Nlc3NpbmcgcGVyZm9ybWVkIGJ5IEFiZXJkZWVuIEdyb3VwIEFyY2hpdmUtMjQgcGlwZWxpbmUgKEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMpLiAKRW50aXR5IHN0YXR1cyBhbmQgcHJlZGljdGlvbiBvdXRjb21lcyB2ZXJpZmllZCB2aWEgd2ViIHNlYXJjaCBhcyBvZiBNYXJjaCAyMDI2LioK
+# The e-Business Supply Chain: Meeting Customer Requirements in the Internet Economy
+
+**Aberdeen Group Archive-24 | Frictionless Data Package v1.0.0**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2000-oracle-the-e-business-supply-chain-meeting-cu-r-re-1a72ef` |
+| Author | Tim A. Minahan |
+| Date | 2000-01-15 |
+| Type | white-paper |
+| Subject Domain | e-business-supply-chain |
+| Methodology | industry-analysis, expert-opinion, document-review |
+| Source File | `2000 Oracle The e-Business Supply Chain_ Meeting Cu...r Requirements in the Internet Economy.pdf` |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+---
+
+## Abstract
+
+This Aberdeen White Paper, sponsored by Oracle Corporation, defines the requirements for a comprehensive e-Business supply chain solution in the emerging Internet economy. Aberdeen Group analysis identifies eight criteria for an effective e-Business supply-chain solution — from Internet computing architecture to modular design — and concludes that Oracle is well-positioned to deliver a comprehensive, integrated Internet-based supply-chain suite.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **medium** | Published in January 2000 at peak dot-com investment in supply-chain digitization, this vendor-sponsored white paper by Aberdeen's supply-chain analyst Tim Minahan articulated an eight-criteria framework that influenced enterprise evaluation of e-procurement and supply-chain platforms. As a vendor-sponsored document, its independence is limited. |
+| **Relevance** | **medium** | The eight-criteria framework for e-Business supply chain (Internet architecture, self-service, demand-driven, common data model, analytics, integration, open platform, modularity) maps closely to modern supply chain platform evaluation criteria. Oracle E-Business Suite remains in active use through 2035. |
+| **Prescience** | **medium** | Oracle's prediction of supply-chain internet integration has proven directionally correct — Oracle E-Business Suite has been a leading platform for 25 years (extended support through 2035). However, the dot-com-era framing missed the rise of SaaS/cloud ERP (Salesforce, Workday, SAP S/4HANA) that has disrupted on-premise ERP since 2010. |
+
+---
+
+## Data Tables Summary
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | `data/studies.csv` | 1 |
+| Entities | `data/entities.csv` | 4 |
+| Technologies | `data/technologies.csv` | 4 |
+| Observations | `data/observations.csv` | 13 |
+| Codes | `data/codes.csv` | 26 |
+
+**Observation types:** actual-outcome: 2; expert-opinion: 1; framework-factor: 8; technology-assessment: 1; viability-prediction: 1
+
+**Predictions made:** 1 | **Actual outcomes documented:** 2
+
+---
+
+## Entities Referenced (4)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Oracle Corporation | company | active | — |
+| Aberdeen Group | firm | acquired | Spiceworks Ziff Davis (2020) |
+| SAP SE | company | active | — |
+| Ariba | company | acquired | SAP Ariba (2012) |
+
+---
+
+## Technologies Referenced (4)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Oracle E-Business Suite | application | Oracle | emerging | legacy-supported |
+| Internet-Based ERP Architecture | framework | Various | emerging | obsolete |
+| Supply Net (dynamic supply chain) | framework | Concept | emerging | obsolete |
+| XML/Internet EDI | protocol | Various | emerging | obsolete |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, "data/studies.csv"))
+entities = pd.read_csv(os.path.join(base, "data/entities.csv"))
+technologies = pd.read_csv(os.path.join(base, "data/technologies.csv"))
+observations = pd.read_csv(os.path.join(base, "data/observations.csv"))
+codes = pd.read_csv(os.path.join(base, "data/codes.csv"))
+
+print(f"Study: {studies.iloc[0]['title']}")
+print(f"Observations: {len(observations)}")
+print(f"Entities: {len(entities)}")
+print(f"Technologies: {len(technologies)}")
+
+# Filter viability predictions
+predictions = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(predictions)} | Outcomes documented: {len(outcomes)}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+---
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+---
+
+## Citation
+
+```
+Tim A. Minahan (2000). The e-Business Supply Chain: Meeting Customer Requirements in the Internet Economy.
+Aberdeen Group. Archived in Aberdeen Group Archive-24.
+Source file: 2000 Oracle The e-Business Supply Chain_ Meeting Cu...r Requirements in the Internet Economy.pdf
+License: CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+Archived: https://web.archive.org/
+Dataset DOI: [pending Zenodo registration]
+```
+
+---
+
+## Methodology
+
+industry-analysis, expert-opinion, document-review
+
+*Archival processing performed by Aberdeen Group Archive-24 pipeline (Archival Ingest Skill v13). 
+Entity status and prediction outcomes verified via web search as of March 2026.*

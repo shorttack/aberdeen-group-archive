@@ -1,1 +1,78 @@
-IyBJbmZvcm1hdGlvbiBUZWNobm9sb2d5IGluIHRoZSBSZXRhaWwgU2VjdG9yOiBUaGUgSW50ZWdyYXRpb24gSW1wZXJhdGl2ZQoKKipGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlKiogfCBBcmNoaXZhbCBJbmdlc3QgdjEzIHwgQXJjaGl2ZS0yMSBCYXRjaCAyCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqQXV0aG9ycyoqIHwgU3VzYW4gUmluZWhhcnQgYW5kIERvbmFsZCBCZWxsb215IChBYmVyZGVlbiBHcm91cCkgfAp8ICoqRGF0ZSoqIHwgMTk5OCB8CnwgKipUeXBlKiogfCBNYXJrZXQgU3R1ZHkgfAp8ICoqRG9tYWluKiogfCBSZXRhaWwgSVQgU3RyYXRlZ3kgfAp8ICoqTGljZW5zZSoqIHwgQ0MtQlktNC4wIHwKfCAqKlNvdXJjZSoqIHwgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDA4MDAxMzMxL2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfcmVwb3J0cy9yZXRhaWwuaHRtIHwKfCAqKlN0dWR5IElEKiogfCBgMTk5OC1pbmZvcm1hdGlvbi10ZWNobm9sb2d5LWluLXRoZS1yZXRhaWwtc2VjdG9yLXRoZS1pbi0zM2RjNTRgIHwKCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCdzIDEyMC1wYWdlIHJlcG9ydCBleGFtaW5lcyBob3cgVS5TLiByZXRhaWwgb3JnYW5pemF0aW9ucyBjYW4gdHJhbnNmb3JtIElUIGludmVzdG1lbnQgZnJvbSBhIGNvc3QgY2VudGVyIGludG8gYSBzdHJhdGVnaWMgY29tcGV0aXRpdmUgYXNzZXQsIGVzdGltYXRpbmcgdGhlIHJldGFpbCBzZWN0b3Igc3BlbnQgJDExLjEgYmlsbGlvbiBvbiBJVCBpbiAxOTk3LiBUaGUgc3R1ZHkgbWFwcyBJVCBzcGVuZGluZyBhY3Jvc3MgdGhlIGZpdmUgZGl2aXNpb25zIG9mIHJldGFpbCBvcGVyYXRpb25zIOKAlCBzdXBwbHkgY2hhaW4gbWFuYWdlbWVudCwgbWVyY2hhbmRpc2UgbWFuYWdlbWVudCwgaW4tc3RvcmUgc3lzdGVtcywgZGVjaXNpb24gc3VwcG9ydCwgYW5kIGNvcnBvcmF0ZSBhZG1pbmlzdHJhdGlvbiDigJQgYW5kIGJlbmNobWFya3MgYXBwbGljYXRpb24gYWRvcHRpb24gYnkgcmV0YWlsZXIgY2F0ZWdvcnkuIEl0IGludHJvZHVjZXMgdGhlICdpbnRlZ3JhdGlvbiBpbXBlcmF0aXZlJyB0aGVzaXMgdGhhdCBzaWxvZWQgcmV0YWlsIElUIHN5c3RlbXMgbXVzdCBiZSB1bmlmaWVkIHRvIGVuYWJsZSBkYXRhLWRyaXZlbiBtZXJjaGFuZGlzaW5nIGFuZCBlZmZpY2llbnQgc3VwcGx5IGNoYWlucy4KCiMjIEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfAp8IEltcG9ydGFuY2UgfCAqKmhpZ2gqKiB8CnwgUmVsZXZhbmNlIHwgKipoaWdoKiogfAp8IFByZXNjaWVuY2UgfCAqKmhpZ2gqKiB8CgojIyBEYXRhIFRhYmxlcwoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHkgcmVjb3JkIHdpdGggMTYgbWV0YWRhdGEgZmllbGRzIHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgOSB8IE9yZ2FuaXphdGlvbnMgaW5jbHVkaW5nIFdhbG1hcnQsIEttYXJ0LCBBbWF6b24sIFNlYXJzIHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDcgfCBSZXRhaWwgSVQgcGxhdGZvcm1zIGFuZCBhcHBsaWNhdGlvbnMgfAp8IGBkYXRhL29ic2VydmF0aW9ucy5jc3ZgIHwgMjQgfCBNYXJrZXQgZGF0YSwgcHJlZGljdGlvbnMsIGFuZCB2ZXJpZmllZCBvdXRjb21lcyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDIzIHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCiMjIFF1aWNrIExvYWQgKFB5dGhvbikKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmltcG9ydCBvcwoKYmFzZSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KGYie2Jhc2V9L2RhdGEvc3R1ZGllcy5jc3YiKQplbnRpdGllcyA9IHBkLnJlYWRfY3N2KGYie2Jhc2V9L2RhdGEvZW50aXRpZXMuY3N2IikKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3YoZiJ7YmFzZX0vZGF0YS90ZWNobm9sb2dpZXMuY3N2IikKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoZiJ7YmFzZX0vZGF0YS9vYnNlcnZhdGlvbnMuY3N2IikKY29kZXMgPSBwZC5yZWFkX2NzdihmIntiYXNlfS9kYXRhL2NvZGVzLmNzdiIpCgojIFNob3cgcHJlZGljdGlvbiBhY2N1cmFjeQpwcmVkaWN0aW9ucyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAndmlhYmlsaXR5LXByZWRpY3Rpb24nXQpvdXRjb21lcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYWN0dWFsLW91dGNvbWUnXQpwcmludChmIlByZWRpY3Rpb25zOiB7bGVuKHByZWRpY3Rpb25zKX0sIE91dGNvbWVzOiB7bGVuKG91dGNvbWVzKX0iKQpgYGAKCiMjIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBDaXRhdGlvbgoKYGBgClJpbmVoYXJ0LCBTdXNhbiBhbmQgRG9uYWxkIEJlbGxvbXkuICgxOTk4KS4gSW5mb3JtYXRpb24gVGVjaG5vbG9neSBpbiB0aGUgUmV0YWlsIFNlY3RvcjoKVGhlIEludGVncmF0aW9uIEltcGVyYXRpdmUuIEFiZXJkZWVuIEdyb3VwLCBCb3N0b24sIE1BLgpBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDA4MDAxMzMxL2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfcmVwb3J0cy9yZXRhaWwuaHRtCkRhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gcmVnaXN0cmF0aW9uXQpgYGAKCiMjIE1ldGhvZG9sb2d5CgpJbmR1c3RyeSBhbmFseXNpcyBjb21iaW5pbmcgcHJpbWFyeSByZXNlYXJjaCAocmV0YWlsIElUIG1hbmFnZXIgc3VydmV5cyBhbmQgdmVuZG9yIGludGVydmlld3MpIHdpdGggc2Vjb25kYXJ5IGRhdGEgb24gaW5kdXN0cnkgc3BlbmRpbmcuIEFiZXJkZWVuJ3MgZml2ZS1kaXZpc2lvbiByZXRhaWwgdGF4b25vbXkgKFNDTSwgbWVyY2hhbmRpc2UgbWFuYWdlbWVudCwgaW4tc3RvcmUgc3lzdGVtcywgZGVjaXNpb24gc3VwcG9ydCwgY29ycG9yYXRlIGFkbWluKSBwcm92aWRlcyB0aGUgYW5hbHl0aWNhbCBmcmFtZXdvcmsuIElUIHNwZW5kaW5nIGJhc2VsaW5lOiAkMTEuMUIgZm9yIFUuUy4gcmV0YWlsIGluIDE5OTcuCg==
+# Information Technology in the Retail Sector: The Integration Imperative
+
+**Frictionless Data Package** | Archival Ingest v13 | Archive-21 Batch 2
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Authors** | Susan Rinehart and Donald Bellomy (Aberdeen Group) |
+| **Date** | 1998 |
+| **Type** | Market Study |
+| **Domain** | Retail IT Strategy |
+| **License** | CC-BY-4.0 |
+| **Source** | https://web.archive.org/web/19991008001331/http://aberdeen.com:80/ab_reports/retail.htm |
+| **Study ID** | `1998-information-technology-in-the-retail-sector-the-in-33dc54` |
+
+## Abstract
+
+Aberdeen Group's 120-page report examines how U.S. retail organizations can transform IT investment from a cost center into a strategic competitive asset, estimating the retail sector spent $11.1 billion on IT in 1997. The study maps IT spending across the five divisions of retail operations — supply chain management, merchandise management, in-store systems, decision support, and corporate administration — and benchmarks application adoption by retailer category. It introduces the 'integration imperative' thesis that siloed retail IT systems must be unified to enable data-driven merchandising and efficient supply chains.
+
+## Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | **high** |
+| Relevance | **high** |
+| Prescience | **high** |
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study record with 16 metadata fields |
+| `data/entities.csv` | 9 | Organizations including Walmart, Kmart, Amazon, Sears |
+| `data/technologies.csv` | 7 | Retail IT platforms and applications |
+| `data/observations.csv` | 24 | Market data, predictions, and verified outcomes |
+| `data/codes.csv` | 23 | Controlled vocabulary definitions |
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(f"{base}/data/studies.csv")
+entities = pd.read_csv(f"{base}/data/entities.csv")
+technologies = pd.read_csv(f"{base}/data/technologies.csv")
+observations = pd.read_csv(f"{base}/data/observations.csv")
+codes = pd.read_csv(f"{base}/data/codes.csv")
+
+# Show prediction accuracy
+predictions = observations[observations['observation_type'] == 'viability-prediction']
+outcomes = observations[observations['observation_type'] == 'actual-outcome']
+print(f"Predictions: {len(predictions)}, Outcomes: {len(outcomes)}")
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+```
+Rinehart, Susan and Donald Bellomy. (1998). Information Technology in the Retail Sector:
+The Integration Imperative. Aberdeen Group, Boston, MA.
+Archived: https://web.archive.org/web/19991008001331/http://aberdeen.com:80/ab_reports/retail.htm
+Dataset DOI: [pending Zenodo registration]
+```
+
+## Methodology
+
+Industry analysis combining primary research (retail IT manager surveys and vendor interviews) with secondary data on industry spending. Aberdeen's five-division retail taxonomy (SCM, merchandise management, in-store systems, decision support, corporate admin) provides the analytical framework. IT spending baseline: $11.1B for U.S. retail in 1997.

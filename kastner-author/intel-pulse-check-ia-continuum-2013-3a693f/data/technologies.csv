@@ -13,5 +13,5 @@
 "ios","Apple iOS","platform","Apple","2007-present","mature","mature","intel-pulse-check-ia-continuum-2013-3a693f",""
 "android","Android","platform","Google","2008-present","mature","mature","intel-pulse-check-ia-continuum-2013-3a693f",""
 "linux","Linux","platform","Open Source","1991-present","mature","mature","intel-pulse-check-ia-continuum-2013-3a693f",""
-"java","Java","language","Oracle (Sun)","1995-present","mature","mature","intel-pulse-check-ia-continuum-2013-3a693f",""
-"windows-microsoft","Microsoft Windows","platform","Microsoft","1985-present","mature","mature","intel-pulse-check-ia-continuum-2013-3a693f",""
+"java-platform","Java","language","Oracle (Sun)","1995-present","mature","mature","intel-pulse-check-ia-continuum-2013-3a693f",""
+"windows","Microsoft Windows","platform","Microsoft","1985-present","mature","mature","intel-pulse-check-ia-continuum-2013-3a693f",""

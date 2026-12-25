@@ -5,6 +5,6 @@
 "oracle-nca","Oracle Network Computing Architecture","framework","Oracle","1997-2002","emerging","obsolete","1997-oracle8-the-database-for-network-computing-674c9d","Three-tier cartridge architecture; Oracle8 was its database component"
 "object-relational-db","Object-Relational Database","framework","multiple","1994-present","emerging","active","1997-oracle8-the-database-for-network-computing-674c9d","OR-DBMS paradigm; Oracle8 was major commercial implementation; PostgreSQL also implements"
 "plsql","PL/SQL","language","Oracle","1991-present","mature","active","1997-oracle8-the-database-for-network-computing-674c9d","Oracle's procedural SQL extension; extended in Oracle8 for object support"
-"java","Java","language","Sun Microsystems","1995-present","emerging","active","1997-oracle8-the-database-for-network-computing-674c9d","Oracle8.1 to add Java access; became central via Oracle8i JVM"
+"java-platform","Java","language","Sun Microsystems","1995-present","emerging","active","1997-oracle8-the-database-for-network-computing-674c9d","Oracle8.1 to add Java access; became central via Oracle8i JVM"
 "corba","CORBA","protocol","OMG","1991-2010","emerging","obsolete","1997-oracle8-the-database-for-network-computing-674c9d","Standard referenced in NCA; distributed object standard; declined with rise of web services"
 "advanced-queuing","Oracle Advanced Queuing","application","Oracle","1997-present","emerging","active","1997-oracle8-the-database-for-network-computing-674c9d","Database-native messaging; still available in modern Oracle Database"

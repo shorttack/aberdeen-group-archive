@@ -1,0 +1,138 @@
+ AberdeenGroup
+
+
+
+
+                              InSight
+                                                                        September 17, 2001
+
+                          The New HP Should Adopt
+                          Compaq’s Wintel Strategy
+        Hewlett-Packard (HP) and Compaq can — and should — morph their Wintel programs
+             to develop a Wintel strategy that will help the new company dominate Dell.
+
+Center of Focus: Windows and Intel                 •   Compaq has a great worldwide Wintel
+The largest share of Compaq’s profits over             channel already in place;
+the past three years has come from its             •   Compaq has focused on the Intel
+enterprise server business (Himalaya and               market for many years; and
+Alpha-based OpenVMS and Tru64
+                                                   •   HP has treated Intel servers as a
+UNIX). During that time, HP has focused
+                                                       stepchild, preferring to focus R&D and
+primarily on its PA-RISC-based HP-UX
+                                                       marketing on HP-UX/PA-RISC.
+business. However, the bread and butter
+of the new HP may very well reside in its          HP’s initial success with Intel-based
+Wintel business — that is, if the new HP           products came because of the company’s
+adopts most of Compaq’s Wintel strategy.           strong presence and reputation as an
+And that means building on its superior            Information Technology (IT) supplier.
+channel and Intel server product line.             Unlike Compaq’s plan, HP’s Wintel
+                                                   strategy has focused on keeping R&D at a
+So, why should the new HP focus on                 minimum by “OEMing” Intel hardware. As
+Compaq’s Wintel strategy when HP has a             a result, HP has slipped to the number four
+Windows strategy and has worked with Intel         or five position in the Wintel marketplace.
+to design the Itanium Product Family
+(IPF)? Following are several good reasons:         It’s Not Just Compaq’s Party
+•   Compaq is the number-one Intel                 HP does have something to contribute to a
+    server vendor worldwide, in large part         Wintel strategy. According to Aberdeen
+    because of the success of its ProLiant         research, the biggest contribution that HP
+    server line;                                   can make to the new strategy is its Multi-
+                                                   Operating System (Multi-OS) strategy.
+•   Compaq has been Microsoft’s premier            Windows, HP-UX, and Linux, all on
+    partner — even testifying for Microsoft        Itanium, are the components of the Multi-
+    in its anti-trust trial with the U.S.          OS strategy.
+    Department of Justice;
+
+
+
+
+© 2001 Aberdeen Group, Inc.                                               Telephone: 617 723 7890
+One Boston Place                                                                Fax: 617 723 7897
+Boston, Massachusetts 02108                                                    www.aberdeen.com
+                                                                            The New HP Should Adopt Compaq’s Wintel Strategy
+InSight                                                                                                                         Page 2
+
+
+
+The Multi-OS strategy provides a common                                  also sold many more Linux Intel-based
+software infrastructure (management                                      servers than did Dell (or HP) in 2000.
+software, middleware, directory services,
+                                                                         While HP has worked with Intel for the
+etc.) across HP-UX, Linux, and Windows.
+                                                                         past several years developing the IPF, the
+Moreover, coupled with Compaq’s
+                                                                         market share battle with Dell over the next
+leadership in the Intel server marketplace
+                                                                         two to three years will be fought with IA-
+and Compaq’s worldwide Intel channel,
+                                                                         32 servers. Beyond that, HP’s experience
+the strategy should propel the new HP’s
+                                                                         with IPF should provide the new company
+Wintel business forward at a rate that
+                                                                         with some potentially sustainable
+could leave Dell in the dust. Thus, given
+                                                                         engineering advantages over Dell
+its merits, there is no doubt that HP’s
+                                                                         (and IBM) in designing Intel servers.
+Multi-OS strategy should remain intact.
+                                                                         Aberdeen Conclusions
+Taking on Dell                                                           HP’s acquisition of Compaq brings together
+Dell is the only vendor capable of
+                                                                         two companies that have very different
+thwarting the new HP’s total domination
+                                                                         relationships with Microsoft. HP has been
+of the Wintel marketplace. Recently, Dell
+                                                                         a less-recognized partner for Microsoft,
+replaced Compaq as the number-one Intel
+                                                                         whereas Compaq has been Microsoft’s best
+server vendor in the U.S. (for servers
+                                                                         visible partner. If the new company adopts
+under $25,000) — although Compaq
+                                                                         Compaq’s relationship with Microsoft as
+remains number one worldwide. The
+                                                                         well as Compaq’s line of Intel-based
+combined Intel server market shares of
+                                                                         servers, then the new HP should prove to be
+Compaq and HP in the U.S. will enable
+                                                                         too strong a competitor for Dell to handle.
+the new HP to rival Dell for the lead.
+                                                                         From a profit standpoint, the new HP
+For low-end servers, Dell clobbers
+                                                                         cannot let Dell or any other enterprise
+everybody. The new HP must do a better
+                                                                         move past it in the low-end Intel server
+job of cutting costs — below those of Dell
+                                                                         (8-way and smaller) marketplace, as too
+— in this market. As Compaq practically
+                                                                         much can be sold along with low-end
+invented the rack-mounted server concept,
+                                                                         servers. For the time being, there is no
+there is no reason the new HP should not
+                                                                         real high-end Intel market worth fighting
+dominate here. In fact, it is simply a
+                                                                         for. With HP’s solid Intel-based Linux
+matter of marketing, not engineering.
+                                                                         strategy and Compaq’s industry-leading
+Compaq’s ProLiant 8-way server already
+                                                                         Wintel position, the new HP is positioned
+dominates its segment of the Intel server
+                                                                         to dominate the Intel server space.
+market. And, don’t forget that Compaq
+                                                                                                 Tom Manter and Peter Kastner
+
+Analyst Names: Tom Manter; Peter Kastner                             AberdeenGroup is a leading market analysis and positioning
+Practice Area: Windows                                               services firm that helps Information Technology vendors establish
+                                                                     leadership in emerging markets. Steeped in technology and
+Aberdeen Group                                                       armed with end-user field research, Aberdeen analysts answer
+One Boston Place                                                     clients’ critical business and technology questions in the context
+Boston, MA 02108                                                     of the Internet economy and across the product lifecycle.
+www.aberdeen.com
+                                                                     Phone: (617) 854-5339; (617) 854-5221
+                                                                     email the authors: manter@aberdeen.com;
+                                                                                        kastner@aberdeen.com
+
+The information contained in this publication has been obtained from sources Aberdeen believes to be reliable, but is not warranted by
+Aberdeen. InSight opinions reflect the analyst’s judgment at the time and are subject to change without notice. Unless otherwise
+noted, the entire contents of this publication are copyrighted by Aberdeen Group, Inc., and may not be reproduced, stored in a retrieval
+system, or transmitted in any form or by any means without prior written consent by Aberdeen Group, Inc.
+

@@ -1,0 +1,44 @@
+The Wayback Machine - https://web.archive.org/web/19980131061459/http://www.aberdeen.com:80/research/abstract/97070133.htm
+
+                                   Abstract: Product Viewpoint
+
+               Volume 10/Number 18
+               Silicon Graphics Origin Servers: A Highly
+               Scalable Product With Potential For The
+               Enterprise
+
+               Users implementing today's data-intensive competitive-
+               advantage solutions such as data warehouses, Web sites, and
+               application servers are ﬁnding that scalability is their key
+               constraint. Moreover, the new applications demand more
+               support for complex data and objects – increasing system loads
+               yet further. Since RDBMSs, development toolsets, and
+               packaged applications are moving rapidly to incorporate the
+               latest in scalability and object technology, the scalability
+               bottleneck is beginning to be the server hardware.
+               Enter Silicon Graphics, Inc., a long-time powerhouse in the
+               technical workstation arena that is leveraging its technology
+               strengths in desktop and supercomputing markets to deliver
+               powerful new server technology, including VLM and complex-
+               data support, a high-bandwidth bus, and fusion technology.
+               Users view Silicon Graphics' servers as exceptionally high-
+               performance and scalable – and a recent barnburner TPC-C
+               benchmark proves the point. Recognizing its increasing shift to
+               commercial revenues, Silicon Graphics is beginning an all-out
+               push to focus more on enterprise-scale business customers,
+               including improvements in IS support and service and more
+               customization for vertical markets where it is particularly
+               strong, such as ﬁnancial and telecommunications.
+               As it overcomes its experience and past technical-workstation
+               culture, Silicon Graphics servers could become an attractive
+               alternative in such key new high-end applications as data
+               warehouses, Web servers, and enterprise applications built
+               using object-relational DBMSs. Therefore, Aberdeen suggests
+               that IS buyers keep a closer eye on Silicon Graphics servers
+               and solutions in their buying decisions for which performance
+               is the main criterion.
+
+                                                            Wayne Kernochan
+
+                                                              Contact Aberdeen
+

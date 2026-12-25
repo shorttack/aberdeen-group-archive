@@ -1,0 +1,455 @@
+AberdeenGroup
+
+
+
+
+e-Learning
+in the Enterprise
+
+
+
+
+November 1999
+
+
+
+
+Aberdeen Group, Inc.
+One Boston Place
+Boston, Massachusetts 02108 USA
+Telephone: 617 723 7890
+Fax: 617 723 7897
+www.aberdeen.com
+Aberdeen Group, Inc.
+Aberdeen Group is a Boston-based computer and communications consulting
+and market-research organization.
+Aberdeen Group performs specific projects for a select group of domestic and
+international clients. Each project requires a combination of strategic advice
+and pragmatic, experience-based action plans. Assignments range from
+corporate and product positioning and organizational planning to in-depth
+market segment research. Aberdeen consults on mergers and acquisitions,
+corporate positioning and investor relations, and transaction-processing
+benchmarks; in addition, it offers special expertise in software and midrange
+computer markets.
+In carrying out assignments, Aberdeen uses a proprietary, comprehensive,
+analytical framework providing fresh insight into the complex future of
+computing and communications, both from technological and market-dynamics
+perspectives. Aberdeen also offers retainer-fee programs to a group of
+continuing clients.
+Aberdeen principals and staff are recognized industry figures with hundreds of
+years of combined high-tech industry, research, and financial community
+experience among them. They are quoted extensively in industry trade and
+business publications. Each staff member is a frequent conference and seminar
+speaker.
+In addition to client-related research and consulting, Aberdeen publishes
+several periodicals, Aberdeen Viewpoints, and Profiles, which summarize its
+analysis and research findings.
+
+
+Information contained in this publication has been obtained from sources we believe to be
+reliable, but is not warranted by us. Opinions reflect judgment at the time of publication and
+are subject to change without notice.
+The trademarks and registered trademarks of the corporations mentioned in this publication
+are the property of their respective holders.
+Warning: This publication is protected by United States copyright law and international
+treaties. Unless otherwise noted, the entire contents of this publication are copyrighted by
+Aberdeen Group, Inc. and may not be reproduced, stored in a retrieval system, or transmitted
+in any form or by any means without prior written consent. Unauthorized reproduction or
+distribution of this publication, or any portion of it, may result in severe civil and criminal
+penalties, and will be prosecuted to the maximum extent necessary to protect the rights of the
+publisher.
+© 1999 Aberdeen Group, Inc., Boston, Massachusetts
+                                                   AberdeenGroup
+
+                             e-Learning in the Enterprise
+
+
+ C          O           N         T       E        N      T        S
+Chapter One          Executive Summary                              1
+     Changing Training Methods                                      3
+     Why e-Learning Is Gaining Popularity                           4
+
+Chapter Two          Key Findings                                   7
+
+Chapter Three        The Importance of Training                    10
+
+Chapter Four         Training in the Enterprise                    14
+     Training in the Enterprise                                    15
+     Classroom Training                                            16
+     Web-based Training (Asynchronous)                             17
+       Training with WBT                                           19
+     Web-based Training (Synchronous)                              21
+       Collaborative Training                                      23
+       Real-Time Synchronous WBT Tools                             24
+     Computer-based Training                                       25
+     Electronic Performance Support Systems                        26
+     Learning Management Systems                                   27
+     Authoring Tools                                               27
+     Courseware                                                    28
+     Integrated Online Learning Systems                            28
+     Certification                                                 29
+     Assessment                                                    31
+     Application Service Provider (ASP) Services                   31
+     Training and Information Portals                              31
+     e-Books                                                       31
+     Learning Objects                                              32
+
+
+                                                       AberdeenGroup i
+AberdeenGroup
+
+e-Learning in the Enterprise
+
+
+ C          O          N        T        E           N   T   S
+    Learning Through Knowledge Management                     33
+     Hybrid Training                                          34
+
+Chapter Five          e-Learning in the Enterprise            36
+     The Training and Education Market                        41
+     Universities and e-Learning                              44
+     e-Learning Points to Remember                            45
+     Future e-Learning Improvements                           46
+
+Chapter Six           Summary Observations                    48
+     The Future Dominance of e-Learning                       50
+     The Bottom Line                                          51
+
+Chapter Seven         Vendor Profiles                         53
+     Arthur Andersen Virtual Learning Network                 54
+     click2learn.com                                          60
+     DPEC, Inc.                                               69
+     Eloquent, Inc.                                           77
+     HyCurve, Inc.                                            86
+     LearnLinc Corporation                                    92
+     Lotus Development Corporation                           101
+     Macromedia Inc.                                         110
+     Pathlore Software Corporation                           116
+     SmartForce                                              123
+     TechOnLine, Inc.                                        132
+
+Appendix                                                     139
+
+Author Profile                                               143
+
+
+AberdeenGroup ii
+                                                   AberdeenGroup
+
+                             e-Learning in the Enterprise
+
+
+       F          I      G           U         R        E          S
+
+Figure 1:   e-Learning Defined                                           2
+Figure 2:   Training Delivery Methods                                    4
+Figure 3:   Types of Training in the Enterprise                         16
+Figure 4:   Worldwide Certified IT Professionals by Category            29
+Figure 5:   Training Methods in the Enterprise                          35
+Figure 6:   1998 Training by Sector                                     42
+Figure 7:   U.S. Corporate and Government Training in the 1990s         42
+Figure 8:   The Fragmented e-Learning Market                            44
+Figure 9:   Arthur Andersen’s Integrated Learning Approach              56
+Figure 10: The TBT and Online Learning Market                           62
+Figure 11: The click2learn.com Learning Solution                        64
+Figure 12: Eloquent’s Online Turnkey Communication Solution            80
+Figure 13: Presenter! Layout                                            82
+Figure 14: HyCurve Internet Professional Tracks                         89
+Figure 15: LearnLinc’s Architecture                                     94
+Figure 16: SmartForce’s e-Learning Solution                            125
+
+
+              T        A         B         L        E          S
+
+Table 1: e-Learning Compared to Classroom Training                       6
+Table 2: Training Methods                                               15
+Table 3: WBT Advantages, Disadvantages, and Concerns                    18
+Table 4: Potential e-Learning Benefits                                  39
+Table 5: HyCurve Value Propositions                                     87
+Table 6: Authoring Product Matrix                                      112
+Table 7: TechOnLine Value Propositions                                 133
+
+
+
+                                                        AberdeenGroup iii
+                                             e-Learning in the Enterprise
+
+
+
+Chapter One
+
+Executive Summary
+
+Employee training is a major issue — and expense — for today’s enter-
+prises, which increasingly recognize that their competitive economic
+advantage is related to education, knowledge, and training. As a result,
+there is a heightened focus on developing technical, professional, and
+managerial skills through the use of training and education, causing
+enterprises to invest increasing amounts of time, money, and effort in
+employee training. To keep up with stiff global competition and today’s
+fast-changing technology in an Information Age economy, enterprises
+are trying to quickly and effectively train employees, while keeping
+expenses within reasonable limits.
+The pace of change in technology is making continuous learning both
+more critical and more difficult. The nature of learning has changed in
+that enterprises must continuously and quickly train and update the
+skills of their employees, especially in critical professions such as infor-
+mation technology (IT), to keep pace with all the changes. The market
+is demanding true enterprise-level training and education solutions.
+Traditional classroom training methods simply cannot keep up with the
+vastly increased speed and flexibility needed to meet training and educa-
+tion requirements for businesses running on Internet time. Nonethe-
+less, all of this training is expensive, and training organizations are often
+finding themselves under pressure to lower their costs by more effi-
+ciently delivering training.
+For these reasons, enterprises are seeking alternatives to traditional
+classroom training, especially technology-based training (TBT) alterna-
+tives, such as e-Learning, computer training, and satellite video broad-
+casts. “TBT” refers to training through technological media that takes
+place in venues other than a classroom, including computers, television,
+audiotape, and videotape. Of the TBT alternatives, e-Learning is the
+most attractive alternative for enterprises and individual consumers
+because of its flexibility, convenience, cost-effectiveness, real-time inter-
+activity and ability to leverage the power of the Internet.
+e-Learning provides training and education opportunities that remove
+time, place, and situational barriers. e-Learning can assume many forms,
+but they all have a common thread: the physical separation between a
+student and an instructor for most, if not all, of the instructional interac-
+tion. This approach offers great flexibility for enterprises and their
+
+
+                                                          AberdeenGroup 1
+e-Learning in the Enterprise
+
+
+
+employees to meet the increasing training demands. The capacity to
+support instruction in groups, individual learning, and synchronous and
+asynchronous learning environments creates many diverse forms of
+online learning.
+
+Figure 1: e-Learning Defined
+
+
+
+
+                                     e-Learning
+                                         A knowledge and
+                                     information infrastructure
+                                     that leverages the power
+                                     of the Internet to provide
+                                      timely, effective training
+                                        and education in an
+                                      increasingly fast-paced
+                                    and rapidly changing world
+
+
+
+        SYNCHRONOUS                                                        ASYNCHRONOUS
+         Instructor-led,                                                      Self-paced,
+          Collaborative                                                    Anytime/Anyplace
+
+                                   E-LEARNING FEATURES
+                            Online Mentoring, Student Tracking, Multiple
+                           Communication Channels (e-mail, chat, FAQs)
+
+                           BENEFITS OVER CLASSROOM TRAINING
+                              Price, Convenience, Consistency, Rapid
+                                  Deployment, Continuous Process
+
+                                                Source: Aberdeen Group, November 1999
+
+Information and telecommunication technologies are having a profound
+effect on teaching and learning. The pervasiveness of the Internet and
+personal computers in the enterprise allows for instructional technology
+to move increasingly toward a multimedia, Web-based, any-time/any-
+place approach. Already more than 70% of corporations offer their
+employees computer- or Web-based training options. And 60% of insti-
+tutions of higher education now offer online learning courses. Within a
+few years, that number should increase to about 90% in corporate,
+government, and higher education settings.
+Expense is probably the biggest factor in enterprises’ increasing willing-
+ness to try non-traditional methods of training. The total costs of train-
+ing include the up-front costs of developing the training and the on-
+going costs of delivering the training, as well as travel-related expenses
+— with travel costs consuming up to 40% of the average corporate
+
+
+AberdeenGroup 2
+                                           e-Learning in the Enterprise
+
+
+
+“training” budget. Besides the actual costs of travel (airfare, hotel, per
+diem, nonbillable time, etc.), there are also lost opportunity costs, which
+occur when employees cannot work because they are traveling and par-
+ticipating in classroom training. Not only is e-Learning generally less
+expensive than classroom training, but it also lends itself to being taught
+modularly, meaning that students do not have to commit long stretches
+of their time to get through a course.
+This Aberdeen report discusses many of the ways that enterprises are
+conducting training and why an increasing number of enterprises are
+using various e-Learning solutions that act as a substitute for or as a
+supplement to traditional training. This report also profiles suppliers
+that offer a wide variety of learning services and solutions.
+Aberdeen’s Training and Education Services practice closely follows the
+training and education market, examining the needs of enterprises try-
+ing to keep their employees’ skills sets up to par with those of competi-
+tors. We closely scrutinize the providers of the rapidly growing technol-
+ogy-based training market as well as providers of training related to
+technology.
+Changing Training Methods
+One of the areas most affected by the emergence of the Web has been
+training and education. e-Learning growth is following Web growth —
+billions of dollars should be flowing from classroom training into online
+learning during the next few years, leading to a shift in learning meth-
+odologies as classroom training is rapidly being replaced by online
+learning in many enterprises. Whereas traditional classroom training
+once dominated the training and education market, enterprises are
+increasingly turning to Web-based training solutions to educate their
+workers. In 1996, about 90% of the enterprise training opportunities
+used the traditional classroom method. In 1998, the traditional class-
+room method decreased to about 70% of training situations, whereas
+TBT provided about 25% of the other training opportunities. By 2002,
+traditional classroom training and TBT should be about equal in filling
+training opportunities, based on recent corporate surveys that Aberdeen
+has reviewed. The worldwide market for e-Learning software, services,
+and content has moved from near zero in 1996 to the point where it
+should be worth well over $10 billion by 2002. e-Learning’s share will
+have about one-third of the training market by 2002, derived from the
+market share of TBT. Figure 2 shows the decline in classroom training
+and the growth of technology-based training methods from 1995 to
+1998, offering projections from 1999 to 2002.
+
+
+
+
+                                                        AberdeenGroup 3
+               e-Learning in the Enterprise
+
+
+
+               Figure 2: Training Delivery Methods
+
+
+                          90%
+                          80%
+
+
+
+
+Portion of Total Market
+                          70%
+                          60%
+                          50%
+                          40%
+                          30%
+                          20%
+                          10%
+                          0%
+                                1995    1996   1997     1998 1999E 2000E 2001E 2002E
+
+                                       Classroom      Technology-based      Other (E=Estimated)
+                                                             Source: Aberdeen Group, November 1999
+
+               Why e-Learning Is Gaining Popularity
+               Although many enterprises are quick to change products and processes
+               to keep up with competitors in today’s fast-paced economy, they do not
+               always have a similar ability to rapidly transfer knowledge and update
+               skills. With more and more enterprises working on “Internet time,”
+               short time-to-market imperatives and continually changing technologies
+               and business processes, updating worker and channel partner knowl-
+               edge and improving skills are more important than ever. The need to
+               increase training opportunities while maintaining cost control has
+               increasingly forced enterprises to consider other training solutions
+               beyond that of traditional classroom training and caused a fundamental
+               shift in training and education. Continued corporate prosperity
+               depends on major education change to maintain a highly qualified,
+               competitive work force. To succeed, employees need to know different
+               information from what they used to need to know. Developments in
+               technology and the world economy have changed the needs of employ-
+               ers for a well-developed, trained, and educated work force.
+
+               But, although the traditional classroom method is in many ways still the
+               best way to train employees, it is also generally slower than technologi-
+               cal change. Thus, classroom training meant to keep workers up to date
+               on the latest technology may be “old” by the time some workers get it.
+
+
+               AberdeenGroup 4
+                                             e-Learning in the Enterprise
+
+
+
+Although many enterprises can quickly change products and processes,
+they do not always have a similar ability to rapidly distribute knowledge.
+The increase in the popularity of e-Learning in many corporate, govern-
+ment, and higher education settings is due to the fact that e-Learning,
+when used properly, can be highly effective at teaching critically needed
+skills at much less cost than traditional training. Technology cost
+decreases, high travel costs, and collaborative approaches are putting
+e-Learning options within the reach of more enterprises than ever.
+e-Learning, by contrast, with its ability to deliver training to the desktop,
+helps to greatly reduce training-associated travel from corporate training
+budgets. And e-Learning can also provide for more training opportuni-
+ties, especially for employees in smaller enterprises or workers in the
+more distant corners of larger worldwide enterprises.
+Many companies are turning to e-Learning solutions to cut costs and
+improve educational services for employees, partners, and customers
+alike. Using e-Learning solutions, in which students and teachers are
+connected by technology rather than a classroom, as a key part of train-
+ing allows enterprises to quickly (and relatively inexpensively) get the
+latest educational programs, technical knowledge, and business process
+changes to its staff. Staff members gain access to the latest training
+materials at their desktops when they need them.
+
+Table 1 compares e-Learning and classroom training against some of the
+leading training challenges in many enterprises.
+
+
+
+
+                                                          AberdeenGroup 5
+e-Learning in the Enterprise
+
+
+
+Table 1: e-Learning Compared to Classroom Training
+
+
+Challenge            Classroom Training                  e-Learning
+Dispersed        •   Congregate instructor       •   Virtual learning delivery
+target               and students in one             eliminates travel
+audience             location                        expenses and leaves
+                 •   Expensive due to travel         students in place,
+                     and lost opportunity            minimizing lost
+                     costs                           opportunity costs
+                 •   Difficult or expensive to   •   Easy access to experts
+                     get access to experts
+Diverse target   •   Generalized training        •   Personalized learning
+audience                                             curricula
+Fast changing    •   Extremely difficult to
+                                                 •   Rapid deployment
+environment          keep training up to
+                     date
+                                                 •   Continuous evolution
+More complex     •   Just-in-case training       •   Just-in-time modular
+jobs                 where student is                training providing only
+                     expected to absorb              necessary information
+                     large quantities of             and given in smaller
+                     information, whether or         learning blocks for
+                     not all information is          improved knowledge
+                     relevant                        retention
+
+                 •   Longer training             •   Access to experts and
+                     programs                        community for long-
+                                                     distance collaboration
+                 •   Individuals replaced
+                     with teams
+                                         Source: Aberdeen Group, November 1999
+
+
+
+
+AberdeenGroup 6
+

@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"blade-servers","Blade Servers","hardware","multi-vendor","2001-present","emerging","active","Cited as part of datacenter deconstruction: 'deconstructed datacenters that will gradually become JBOR (just a bunch of racks)' with compute and storage separated.","blade-servers-wait-til-next-year-c23e32"

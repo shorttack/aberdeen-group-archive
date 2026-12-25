@@ -8,6 +8,6 @@
 "ibm-as400-d70","IBM AS/400 D70","platform","IBM","1991-1994","production","obsolete","aberdeen-dops-tpc-1992-deck-bbe78e","~$920K TPC-A at 40 tps — highest 5-yr TCO"
 "ibm-rs6000-530h","IBM RS/6000 530H","platform","IBM","1991-1994","production","obsolete","aberdeen-dops-tpc-1992-deck-bbe78e","~$620K TPC-A at 40 tps"
 "hp-9000-957lx","HP 9000 957LX","platform","Hewlett-Packard","1991-1993","production","obsolete","aberdeen-dops-tpc-1992-deck-bbe78e","49 tps TPC-A at ~$680K (starred in chart)"
-"bull-dpx-2","Bull DPX/2","platform","Bull","1990-1994","production","obsolete","aberdeen-dops-tpc-1992-deck-bbe78e","Lowest-cost TPC-A at 40 tps-A: ~$450K"
+"bull-dpx2","Bull DPX/2","platform","Bull","1990-1994","production","obsolete","aberdeen-dops-tpc-1992-deck-bbe78e","Lowest-cost TPC-A at 40 tps-A: ~$450K"
 "olds","OLDS — Online Decision Support","framework","industry","1990s","emerging","legacy","aberdeen-dops-tpc-1992-deck-bbe78e","Companion to OLTP in DOPS mixed-workload environments"
 "runamuck-db","Runamuck database category","framework","Aberdeen Group","1990s","emerging","obsolete","aberdeen-dops-tpc-1992-deck-bbe78e","Kastner's informal DB category alongside Production/Snapshot/Test"

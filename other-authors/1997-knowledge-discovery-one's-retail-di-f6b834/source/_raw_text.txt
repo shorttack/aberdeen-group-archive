@@ -1,0 +1,46 @@
+The Wayback Machine - https://web.archive.org/web/19980131062739/http://www.aberdeen.com:80/research/abstract/97110227.htm
+
+                                                       Abstract: Proﬁle
+
+               Knowledge Discovery One
+               Knowledge Discovery One’s Retail Discovery
+               Suite:
+               Promoting Retail Data Mining Applications
+
+               To raise revenues, improve margins, and reduce costs, retail
+               professionals need tools to help them make value-added
+               decisions based on the vast amounts of information contained
+               within their continuously changing point of sale (POS) data.
+               This retailers’ reality is now taking on new dimensions as
+               buyer-loyalty patterns increase competition and require
+               retailers to understand and predict customer behavior and then
+               target toward that behavior.
+               To face these challenges, retailers to date have had two — not
+               fully adequate — choices. They could select from among
+               several comprehensive retail solutions, which have strong data
+               analysis functions that help with inventory and ﬁnancial
+               planning, but lack the ability to drill into, and make
+               comparisons at, the detail-data level. The other solution is data
+               mining, which delivers the analytic depth but requires
+               substantial, on-going labor and expense to prepare and use the
+               sys-tem. Moreover, data mining tools have not become
+               proﬁcient at delivering results to all of the retail professionals
+               charged with daily decision making.
+               This Proﬁle examines Knowledge Discovery One (KD1) and
+               its Retail Discovery Suite (RDS). While providing the
+               analytical depth needed for retail applications, the RDS
+               architecture elimi-nates much of the labor until now required
+               to create a retail data mining system. Moreover, RDS’s parallel
+               processing techniques will allow the system to scale-up and
+               speedup as the retailer brings more data into the system for
+               analysis. And by removing the need for data mining special-
+               ists to constantly interact with the system before giving the
+               results to users, RDS will be able to bring the beneﬁts of data
+               mining to a wider range of retail professionals.
+
+                                                                        David Hill
+
+                            Click to see the full text of this report
+
+                                                                 Contact Aberdeen
+

@@ -1,0 +1,473 @@
+The Wayback Machine - https://web.archive.org/web/19970112010942/http://www.aberdeen.com:80/secure/whtpaper/apet/apet.htm
+
+
+
+
+                                                                       Advanced Planning Engine Technologies:
+                                                         Can Capital-Generating Technology Change the Face of Manufacturing?
+
+
+                                                                                    Aberdeen Group, Inc.
+                                                                                  An Executive White Paper
+                                                                                       February 1996
+
+     Preface
+     Executive Summary
+     Key Success Factors
+     Short cycle time to implement.
+     Integration with existing data systems
+     Rapid beneﬁt realization (typically in weeks)
+     Impressive ROI (measured in months not years).
+     Cost Savings Helps Fund Other Projects
+     Lifting The Hood On Planning Engine Technologies
+     How APET Systems Work
+     Typical System Conﬁgurations:
+     Where To Go For A Test Drive
+     APET: Market Snapshot
+     Technical Criteria for APET Evaluation
+     Conclusions
+
+
+Preface
+Aberdeen research ﬁnds that reliable technology is available today to the manufacturing, logistics and distribution community that can interoperate with existing systems while making ready
+for the globally-enabled enterprise client-server systems of tomorrow. These products have a quantiﬁable track record for their ability to be rapidly implemented, produce nearly immediate
+beneﬁcial results and have had order of magnitude return on investment (ROI) reported.
+
+This paper discusses advanced planning engine technologies and their industry beneﬁts. When properly applied, these technologies have produced signiﬁcant cost reductions -- signiﬁcant
+enough to be able to provide funding for additional reengineering efforts essential to carrying ﬁrms into the global economy of the 21st century.
+
+Today’s manufacturing management is being tasked with matching consumer demand, reducing inventories and cycle times, improving product quality and customer satisfaction -- all while
+reducing overall costs. The obstacle is that the majority of manufacturing software systems in use today have continued fundamentally unchanged for the past twenty years. Back in the
+1970s, manufacturers were in a headlong-rush to implement Material Requirements Planning (MRP) and Inventory Control Systems (ICS). The promise of these systems was better control
+and increased predictability of the production environment, hopefully culminating in increased bottom-line proﬁts. What these management systems did well was improve cost accounting by
+providing the capability to:
+
+• Count and track the production process;
+• Establish standard setup and operating costs; and
+• Obtain a better picture of the true costs associated with producing product.
+
+Today, the problem facing competitive manufacturers is that these now-antiquated systems have not delivered the expected efﬁciencies and margin improvements.
+
+MRP systems were never architected to provide demand forecasting or production planning and scheduling based on capacity. The focus of those ﬁrst-generation systems was targeted at
+managing the ﬂow of materials, providing little insight into the overall manufacturing process. A critical component and output of MRP is the Master Production Schedule (MPS) -- used to
+deﬁne the week's build-plan for the factory. This plan becomes less accurate as the week progresses due to the inability of plant management and line personnel to feed changes back into the
+plan as events occur on the production ﬂoor -- day-to-day, line-to-line, build-to-build.
+
+Inﬁnite plant capacities were assumed with no provision to optimize the actual production process. On the other hand, materials management was handled better than ever before -- delivering
+the primary production beneﬁt of reduced stock outs with lower inventory costs. Other areas within the plant, from procurement to trafﬁc, had little or no visibility to the MPS plan or actual
+production status. Thus, those areas were left with no way of monitoring nor managing the effect of plan change on plant internal processes as well as inbound and outbound logistics. That's
+why there are lots of water-cooler chats at manufacturing plants. Plant managers need to keep up with line reality, not the too soon out of date MPS.
+
+An even more widespread issue exists. That is, that over time, this dichotomy between what MRP did well and what it basically did not do at all has become further exacerbated as
+manufacturers struggle to keep up with escalating customer-driven demands and continued pressure to reduce costs. They have found that the driving issue was more than just the lack of
+ability to plan the receipt of goods and the shipment of products from a single-site or -plant perspective. Broader market and economic factors and the increasing implications of multi-site
+and tiered manufacturing relationships were also having considerable effect. Collectively these foundation-shaking demands have put manufacturers in the untenable position of having to
+change in order just to remain competitive -- failing to do so results in the real possibility of being driven out of the business. Aberdeen believes that new technology holds the key to
+bridging the MRP gaps and putting manufacturers ahead of the demand-curve through better planning capabilities -- production planning capabilities that can potentially address the entire
+inter- and intra-company process. Aberdeen refers to this technology as Advanced Planning Engine Technologies (APET).
+
+
+Executive Summary
+Manufacturers today are being confronted with the most competitive and challenging business environment ever experienced. They must contend with competition on a global scale and the
+demand it places on improving quality and customer satisfaction. Simultaneously, they must grapple with the realities of shrinking margins, compressed product lifecycles, coupled with the
+need to better manage inbound and outbound logistics of raw materials and ﬁnished goods. To persevere in the new global economy, manufacturing facilities must attain the management and
+production ﬂexibility needed to proactively respond to real-time changes on the production ﬂoor, and more importantly, to variations in customer and market demand.
+
+Clients have reported ﬁrst round "wins" on the enterprise reengineering front utilizing APET. They report better control of existing costs through vastly improved planning and scheduling
+activities which has led to substantially reducing bottom-line costs -- thus generating needed funding for continued reengineering projects.
+
+Aberdeen believes that for manufacturing enterprises to better compete in the global market, advanced planning engine technologies should be the ﬁrst solution acquisition and deployment
+on the way to a fully reengineered and reautomated operation.
+Key Success Factors
+Aberdeen has identiﬁed 10 key success factors and areas for improvement being targeted by leading-edge manufacturers:
+
+• Synchronized production ﬂow -- sharing planning information for improved visibility by all those involved. Empowering the workers;
+• Reduced raw materials inventories -- increased inventory turns, freeing much needed capital for other strategic purposes;
+• Build to order and not build to stock. Finished goods inventories approach zero;
+• Reduced production line down time due to parts outages -- plant has more continuous run at or near capacity due to better scheduling of inbound suppliers goods;
+• Reduced lot sizes -- improves ﬂexibility to adjust product mix based on change in customer order or market demand ﬂuctuations;
+• Setup Scheduling -- reduced downtime caused by poorly sequenced setup activities;
+• Reduced Work In Process (WIP) inventories -- fewer partial builds, frees up corporate resources.
+• Better scheduling of transportation logistics -- reduced transportation costs, reduced warehousing needs, improved utilization of labor resources, more cross-docking and fewer less than
+full truckloads, better cost-of-delivery to market;
+• Yields improved on-time delivery -- Better customer satisfaction (What needs to be there, when it needs to be there and where it needs to be);
+• Cooperative sharing of information -- improves materials movement coordination both inside and outside the organization.
+
+Early adopters of APET have reported unexpectedly good results:
+
+Short cycle time to implement.
+One company in the consumer products industry reported that only 2 1/2 weeks after receiving the software their initial pilot project was up and running. This company chose to target their
+transportation needs, and at the end of 3 months reported substantial cost reductions. They also reported that more time could be devoted to planning for their transportation needs rather than
+reacting in a constant ﬁre-ﬁghting mode to meet the promised customer delivery dates. Shipping went from less than full truckloads and UPS to tightly scheduled, full truckloads that
+combined inbound and outbound materials movement and cross-docking. The company estimates its annual shipping costs of over $1.2M have been reduced by 17%.
+
+Integration with existing data systems
+A discrete manufacturer in the packaging industry was able to integrate APET into their existing legacy systems for their shop ﬂoor activities. The existing manufacturing data was loaded
+into the new system via a vendor-supplied conversion program. At that point, the new planning and scheduling systems were able to handle all of the shop ﬂoor activities until it was time to
+feed the production data back into the existing costing and tracking systems for continued batch processing. Dramatic improvements in manufacturing productivity of greater than 150%
+within the ﬁrst 8 weeks of system installation were reported. A savings of over $900,000 is expected in the ﬁrst year.
+
+Rapid beneﬁt realization (typically in weeks)
+An enterprise with a vast internal distribution network became aware very quickly that a substantial portion of their logistics costs were involved with transporting goods to/from distribution
+centers. Traditionally, ﬁnished goods were sent from the factory to each of the distribution centers and then additional movement occurred between centers as demand for products was
+fulﬁlled. More careful monitoring provided insight into which products were ﬂowing from which distribution center to ﬁnal customer. The big surprise came when the planners realized
+within 3 or 4 weeks that a large number of products were not actually selling but were merely being trucked from one center to another. This new insight into customer demand and
+unnecessary product movement allowed the manufacturer to remove several hundred non-selling products from production. This enterprise also recognized that better control of the inbound
+and outbound trafﬁc would allow for substantial cross-docking and reduce the total number of trucks needed to move materials. The APET system improved the company's ability to put the
+goods where they were needed -- when they were needed. The cost savings to the bottom-line was more than $5.5 million.
+
+Impressive ROI (measured in months not years).
+A manufacturer of lighting products operated for years using several autonomous production facilities to produce component parts for ﬁnal assembly. The component plants produced parts
+using large-quantity production runs. These runs were designed to produce the parts at the lowest possible cost. However, the result was to place most of the output in stock -- in anticipation
+that the parts needed by the assembly plants would be available from their stockpiles. This model positioned each of the facilities to operate on the basis of bulk-raw-materials availability for
+their plants and kept them "in the dark" as to demands being placed on the assembly plants. Because the assembly plants required parts from several component plants to produce a single
+ﬁnished product, without coordination between the plants there were frequent shortages.
+
+The APET system provides an enterprise "global" view of the ﬁnal build plan. The APET system produces a plan that can be pushed back to the downstream suppliers for adjustment of each
+plant's component production to better align with customer demands. The ability to produce more to demand rather than to stock is now possible and the raw materials stockpiles were
+reduced as suppliers were required to deliver smaller shipments at more frequent intervals. The APET software provided the necessary information to render substantial cost savings by
+reducing inventories of materials all along the multi-plant production process while providing better on-time delivery of ﬁnished product to customers. In the ﬁrst 6 months of operation the
+cost of orders fell by some 70% -- putting a 12% gross margin improvement to the bottom-line.
+
+
+Cost Savings Helps Fund Other Projects
+Early adopters are using these realized savings to provide much of the needed funding for Enterprise Reengineering efforts essential to remain competitive. Companies are also adjusting the
+traditional vertically departmentalized functions into a more horizontal shared-information process -- no longer delimited by departmental boundaries of ﬁnance, purchasing, sales,
+manufacturing and distribution -- furnishing a better foundation for decision making by enabling cooperative impact-analysis.
+
+
+Lifting The Hood On Planning Engine Technologies
+The basic underpinnings of APET involve open systems Client-Server Solutions (CSS) technology presented to the user in a graphical manner. The solutions are network-enabled and
+provide access to existing data and information systems as well as integration with relational database management systems (RDBMSs). Many APET products are designed and implemented
+with the latest object-oriented technologies, improving the overall usability and ﬂexibility of these systems.
+
+The advanced planning engine technologies cover a wide variety of areas within the manufacturing-supply industry. Some target the manufacturing process at the shop ﬂoor control level
+while others do a terriﬁc job of taking aim at shipping, trafﬁc and logistics issues with an eye on capacity constraints and reduced inventory levels. All APET suppliers are positioning to
+handle the entire spectrum of the manufacturing process -- from incoming raw goods through outbound ﬁnal product on an inter- and intra-company basis. Evaluators are most likely familiar
+with the many terms that have come to be associated with this technology in the market place. The most prevalent to the implementation of planning engines are usually categorized as:
+
+• supply chain management;
+• demand process management;
+• materials ﬂow management; or
+• manufacturing process synchronization.
+
+Advancements in computer technology, implementation of standards and the continually improving price/performance curve have enabled these technologies to provide planning and
+scheduling capabilities that were not possible with the counting and tracking MRP systems of twenty years ago. Typical APET-enabled conﬁgurations are comprised of multiple computers
+connected over networks that can distribute the processing load and facilitate end-to-end plant-wide communications. These technologies can now supply information to a wide variety of
+until now uninvolved personnel that experience, generate and also must manage the changes to the production plan.
+
+
+How APET Systems Work
+The APET can use and incorporate legacy system-based data. Typically, data is extracted or retrieved from the existing automated and computerized manufacturing and ﬁnancial application
+systems. The APET processes and models the data into a comprehensive plan, then inputs the newly generated APET data back into the legacy system at a point downstream -- much like a
+heart bypass procedure.
+
+As Figure 1 shows, this method is signiﬁcant because it permits the new capabilities to be deployed with minimal disruption to existing data and system ﬂows, and more importantly, may be
+targeted selectively at critical-path, high-return operational areas. An additional beneﬁt of this approach is that the Legacy A-B connection can be re-established at any time.
+
+APET integration methods are often governed more by the available processing capacity of the existing computer system than any limitation of the APET.
+
+Data is provided to APET using combinations of the following methods:
+• Bulk data transfer -- dump existing data and transform it to what the APET needs
+• Direct interactive access -- APET reads existing data as needed in real-time
+• Event monitoring -- APET has process agents that constantly look for changes
+• Transactional movement -- existing applications are modiﬁed to send data to APET
+• Event driven activity -- rules-based database triggers cause data to be sent to APET
+
+
+
+
+Figure 1: Legacy system integration with APET
+
+Once APET has the available data from the existing systems, it utilizes additional inputs speciﬁc to its own planning and scheduling processes. Data that include hard- and soft-demand
+information, plant capacities, supplier schedules, and a variety of process speciﬁc constraints. By utilizing advanced and complex mathematical models, a plan can be constructed by
+processing the data based on many hundreds or thousands of variables to produce an optimized plan and synchronized schedule. The newly generated plans may now be fed back into the
+legacy system for continued processing as shown in Figure 1.
+
+APET beneﬁt from today's systems with ultrafast microprocessors and large memories. They are able to perform extensive calculations with amazing speed -- a variety of planning scenarios
+can be modeled or simulated. These "what if" planning scenarios make it both possible and feasible to ascertain the impact of an event in near real-time. Business decisions that can lead to
+production schedule overrides may now be made based on empirical data. Further, the ramiﬁcations of those decisions may then be instantly shared among affected departments. The
+signiﬁcant management payback is the removal of artiﬁcial information barriers that historically led to decisionmaking in isolation -- without knowledge of the impact on the business or
+repercussions of unplanned build changes.
+
+APET systems are deployable in client-server architectures consisting primarily of networked workstations and servers.
+
+The graphical client may be a either:
+
+• An Intel-based PC running Windows (3.1x, 95 or NT), OS/2, or Unix; or
+
+• A RISC-based workstation running UNIX (Motif) or Windows NT.
+
+The server may be either:
+
+• A robustly conﬁgured Intel PC running NT Server, OS/2 or UNIX
+
+• A RISC-based server running UNIX or NT Server.
+
+A local area network (LAN) using Ethernet TCP/IP is used to connect the units. See Figure 2 for an example of a networked conﬁguration.
+
+Optionally Relational Database Management Systems (RDBMS) such as Informix, Oracle, and Sybase are typically supported components for sharing data beyond the APET environment.
+
+
+
+
+Figure 2: Networked APET Conﬁguration
+
+
+Typical System Conﬁgurations:
+A client PC (minimum) is a 486-66 with 16+MB RAM and 1 GB Disk. A client workstation would have at least 32+MB RAM and 2GB Disk.
+
+A server PC (minimum) is Pentium with 32+MB RAM and 2GB Disk. A Unix server (minimum) would need 64MB to 128MB RAM and 4GB of disk. Evaluators should note server
+requirements for optimal performance are based more on the total number of products or stock keeping units (SKUs) being managed than the number of users on the system.
+
+
+Where To Go For A Test Drive
+Aberdeen has identiﬁed the key suppliers aggressively competing for mind- and market-share in the APET market. Presented in alphabetical order, the key suppliers are:
+
+American Software Internet=http://www.amsoftware.com
+
+
+of Atlanta, Georgia, founded in 1970, is publicly traded on NASDAQ as AMSWA. 1995 total revenues of $79.5M (APET approximately $20M) with 300+ installed sites. Announced
+partnerships include -- Stone & Webster (integration with Production Schedule Advisor for constraint-based planning), Distribution Sciences Inc. (transportation) and COGNOS (data
+warehouse/EIS solutions).
+
+American Software has been providing the industry with statistical forecasting and planning tools for over 25 years. These tools are integrated with a variety of execution systems on multiple
+platforms.
+
+Products are compatible with: Unix, Windows 3.x, Windows95 and WindowsNT.
+
+Supply Chain Planning -- combines demand planning, inventory history and replenishment planning, promotional management, distribution requirements planning (DRP), load-building
+and vendor managed inventory (VMI).
+
+Visual Planning Workstation -- provides enhanced graphical drag-and-drop planning adjustment combined with hybrid-data/graphical views of history, system forecast and simulation.
+
+Flow Manufacturing -- is targeted at MRP II replacement. Flow Manufacturing supports demand-pull manufacturing techniques used on ﬂow manufacturing lines; provides for line design
+and line balancing of shared processes within a family of products; provides daily demand management and line scheduling, and integrated costing and reporting. Flow manufacturing
+provides the software tools to design and manage repetitive ﬂow manufacturing lines with Just In Time (JIT) inventory control, using KANBAN pull signals.
+
+FACT, Inc. Internet=http://www.FACTinc.com
+
+
+of Norcross, Georgia, founded in 1986 is privately held. 1995 estimated revenues of $10M with 180 installed sites. Announced partnerships include -- Intermec (data collection), Grant-
+Thornton (implementation services), George Group (business process reengineering), and TSW (maintenance management).
+
+Fact's EnSync family of products -- are client/server systems that provide optimized planning and ﬁnite scheduling integrated with real-time manufacturing and logistics operations.
+Centered around the Bill of Process (BOP) database which keeps all business process information (activities, materials, resources and process rules). The system furnishes internal support
+organizations with real-time visibility of the manufacturing process and their ability to meet the schedule.
+
+Products are compatible with: UNIX and Windows95.
+
+EnSync Synchronizer -- Constantly reevaluates real-time operational status data, identiﬁes variances and their impact on the schedule as they occur. Reschedules throughout the day and
+resynchronizes all impacted operating activities.
+
+EnSync Coordinator -- Identiﬁes all the support activities needed to plan, build and deliver a customer order on time. Presents support staff with the schedule and its requirements and
+accepts feed back.
+
+EnSync Operator -- Monitors shop ﬂoor and other operational activities, analyzes order status and communicates the information to the entire organization.
+
+EnSync Optimizer -- Determines optimal strategies, plans and operating. schedules based on user-established business objectives, constraints and process rules.
+
+i2 Technologies Internet=http://www.metronet.com/~intell/
+
+
+of Dallas, Texas, founded in 1988 is privately held. 1995 estimated revenues of $27M with 300+ installed sites. Announced partnerships include -- SAP, Baan, Oracle Manufacturing, Avalon,
+Datalogix, SSA, Think Systems, Concentra, Anderson Consulting, CSC, Deloitte & Touche, ICS, Price Waterhouse, SHL System House.
+
+The Rhythm family of APET products provides for real-time decision support that can maximize responsiveness to change and minimize production costs. The Rhythm family is a fully
+integrated solution that allows multiple functionality-based "windows" into the core planning engine.
+
+Products are compatible with: IBM RS/6000; HP 9000; Sun; DEC Alpha.
+
+Rhythm Master Planner -- Enables and controls multi-plant master scheduling with input derived from forecast, target inventory levels and other demands. Provides decision support
+capabilities by allowing the user to browse and modify demands to test the feasibility requirements of material and production capacity variations.
+
+Rhythm Distribution Planner -- Provides multiple distribution center planning and coordinates the activities across the entire distribution network by considering all demand
+simultaneously while maintaining visibility of demand priority for propagation upstream.
+
+Rhythm Factory Planner -- Provides the ability to manage complex manufacturing operations in real time; generates a feasible production plan for any level of operation while optimizing
+the performance of that operation. It functionally replaces Master Production Scheduling, Capacity Requirements Planning and Materials Requirement Planning modules within existing
+MRP II systems.
+
+Rhythm Advanced Scheduler (AS) -- Provides detailed sequencing of the plans produced by the Factory Planner to optimally sequence the operations at each resource.
+
+Rhythm Forecast Planner -- Provides product forecasts that accommodate a variety of modeling options; allows for the selection of a forecast technique that will satisfy (top-down, bottom-
+up or middle-out approaches) while allowing for adjustments in the plan to be made based on market conditions.
+
+Rhythm Available-to-Promise -- Provides assistance to order entry and customer service organizations by supplying real-time visibility into the supply chain and coordinating their
+activities with rest of the Rhythm system for such things as product availability and production capacity.
+
+Manugistics Internet=not available at time of publication
+
+
+of Rockville, Maryland, founded in 1969 is publicly traded on NASDAQ as MANU. 1995 Reported total revenues $50M (estimated 60% APET)with 300+ installed sites. Announced
+partnerships include -- SAP, Datalogix, Oracle Manufacturing, IMI, A.C. Nielsen, Price Waterhouse, Booz-Allen, Ernst & Young, Andersen Consulting
+
+Manugistics product planning family provides an integrated planning environment. A combination of marketing information, sales history and statistical techniques are used to develop
+product demand forecasts. Offers ﬂexible network capabilities, what-if simulation, strategies, exception-management routines, interactive graphics and provide users with enterprise-wide
+visibility.
+
+Products are compatible with: RS/6000 AIX; DEC Alpha; HP-UX; OS/2; Windows95.
+
+Manugistics Demand Planning -- For forecasting supply chain demands. Integrates statistical model based on history with management overrides to produce forecasts; evaluates changes in
+demand that require attention.
+
+Manugistics Manufacturing Planning -- Manages multiple manufacturing facilities and synchronizes operations providing master scheduling, capacity planning and what-if capabilities.
+Manugistics Transportation Planning -- Transportation planning modules match transportation resources to requirements. Consolidates loads, tracks equipment status and on-time carrier
+performance.
+
+Manugistics Distribution Planning -- Enterprise logistics planning system for distribution resource planning and control. Simulating effects of different inventory policies.
+
+Numetrix Internet=http://www.numetrix.com
+
+of Toronto, Ontario, founded in 1977 is privately held. 1995 estimated revenues of $30M with 285 installed sites. Announced partnerships include -- SAP and Business Objects.
+
+Products are compatible with: HP 9000; IBM RS/6000; DEC Alpha.
+
+The Numetrix Solution family of products includes ﬁve modules that provide decision support tools for optimizing production and distribution planning.. Provides execution-level scheduling
+for ﬁnite capacity schedules. The tools integrate with other manufacturing support systems including MRP, DRP and forecasting.
+
+Linx -- Tool for optimizing production and distribution planning. Evaluates sourcing, production and distribution data including capacities, costs and priority factors.
+
+Planx -- Master production planning tool that supports what-if simulations to assist production plan optimization within set capacity. Schedules within ﬁnite production capacity.
+
+Schedulex -- Planning and scheduling system provides ﬁnite capacity schedules for process manufacturing and a variety of discrete manufacturing operations.
+
+SCI/SCV -- Linked functionality of Supply Chain Integrator (SCI) and Supply Chain Visibility (SCV). SCI integrates execution and planning information from distributed disparate systems
+and can support collaborative decision-making. SCV designed with a messaging-based architecture, provides for a visual representation of real-time supply chain events with customizable
+event-driven user alerts.
+
+3D (Dynamic Deployment & Distribution) -- Supports Dynamic Distribution Planning (DDP), Dynamic Deployment Scheduling (DDS) and Vehicle Loading (VL). DDP targets cost and
+constraint-based distribution planning to generate manufacturing requirements that drive an enterprise's production plan. DDS for inventory management determines when, where and how to
+optimally deploy inventory and manage unanticipated demand or disruptions across a distribution network. VL considers costs of multiple modes of transportation, vehicle loading
+constraints as well as line to dock logistics to achieve best-case deployment
+
+Red Pepper Software Company Internet=http://www.pepper.com
+
+
+of San Mateo, California, founded in 1993 is privately held. Product shipments began in 1995. 1995 estimated of $5.0M with 50 installed sites. Announced partnerships include --
+PeopleSoft, Oracle, SSA, SAP, Computer Associates and American Software, Andersen Consulting, Price Waterhouse and CSC.
+
+The company's supply chain optimization software uses advanced agent-based technology. Their ResponseAgent family of APET products were designed to complement and integrate with
+existing transaction systems and enable real-time responsiveness. ResponseAgents integrate plant or enterprise-wide materials, capacity and customer demand information, then apply
+optimization technology to generate plans and detailed schedules.
+
+Products are compatible with: SUN, HP, X-Windows clients, Windows 95 clients and NT Server.
+
+Production ResponseAgent -- Integrated planning and scheduling for production facilities. Provides integrated capacity scheduling and materials planning, master scheduling.
+
+Enterprise ResponseAgent --Enterprise-wide supply chain optimization including manufacturing and distribution. Creates optimized plans, designed to assist manage decisions for
+improved capacity, material availability, and on-time delivery.
+
+Sales ResponseAgent -- On-line sales order entry agent that checks actual enterprise-wide plant capacity, materials availability and distribution routing before returning a promise date and
+delivery cost. This in-memory agent integrates to existing order entry systems to provide improved available-to-promise capability.
+
+
+APET: Market Snapshot
+One way to ascertain the suppliers' value proposition is to view their applicability to the various components of the standard raw-goods-to-ﬁnished-product supply chain. This view is shown
+in Figure 3.
+
+
+
+
+Figure 3: APET Leaders Across The Supply Chain
+
+From the manufacturing perspective, APET should manage the following types of manufacturing: make to order; make to stock; repetitive, batch and continuous. These types address the
+most prevalent modes of manufacture used from discrete to process operations. As stated previously, all APET suppliers seek to span the entire manufacturing environment. Each, however,
+originated with specialization in one or perhaps two differing types of manufacturing. Positioning for an extensible future the suppliers existing strengths break-out as follows. ASI, i2,
+Manugistics and Red Pepper all handle make to stock and repetitive discrete operations. Red Pepper and i2 additionally manages make to order and Fact speciﬁcally addresses repetitive on
+the shop ﬂoor. Numetrix targets the process industries with support for batch and continuous planning modes while i2 also has extended it reach with batch capabilities into the process
+industry.
+
+
+Technical Criteria for APET Evaluation
+Aberdeen advises its clients investigating APET that in addition to their business and functional requirements analysis that they also include the following technology criteria as part of their
+evaluation:
+
+• What tools were used to produce the application and are they available?
+* Standard products
+* Home-grown tools (produced by application supplier
+* Object technology
+• What networks are supported?
+* TCP/IP
+* Token Ring
+* SNA
+* IPX/SPX
+
+• What presentation methods are supported?
+* Graphical User Interface (GUI)
+* Character-based
+
+• What databases are supported?
+* For intermediate data needed by the engine
+* For access of existing legacy data
+* For future data systems integration
+
+• What additional tools or functions are provided beyond the application itself?
+
+• What service and support is provided by vendor?
+
+• Who are the consulting partners?
+
+• Ease of setup for integration to/from existing data systems (data translation)?
+
+• How is existing data accessed by the planning engine?
+* Batch
+* Transaction based
+* Event driven
+* Continuous monitoring
+
+• How are the results of the planning engine feed back into the existing systems?
+* Batch feed
+* Interactive
+* Event driven
+* Continuous feed
+
+• Is there a migration path from use with existing systems to integration with any planned reengineered enterprise-wide solutions?
+
+Additionally, Aberdeen research with manufacturing clients that are evaluating and acquiring APET products demonstrates that the most successful are those organizations that form cross-
+functional teams for working through the process. These teams break down hierarchical boundaries and convince disparate disciplines within the organization to collaborate. Clients indicated
+that a view to the overall business is required if maximum beneﬁt is to be gained through the exploitation of the new planning capabilities.
+
+
+Conclusions
+The APET suppliers are all positioning to “span the enterprise” but at this time no one supplier is capable of such a monumental task. However, excellent solutions are available and
+deployable into speciﬁc areas within a manufacturing operation. All solutions having the potential to positively impact operations and the bottom-line -- be it in the area of distribution,
+production, procurement, inbound/outbound logistics, shop ﬂoor control, inventory tracking, or quality assurance.
+
+Aberdeen research shows tangible and demonstrable beneﬁts are being delivered to manufacturers using advanced planning engine technologies. Among the major beneﬁts reported are:
+
+˜7 increased inventory turns;
+• reduced cycle time
+• reduced raw goods and WIP inventories;
+• increased visibility to actual demand vs. forecast;
+• increased visibility to problem situations; and
+• improved intra- and inter- plant logistics coordination.
+
+The past years' fervor for reengineering the manufacturing enterprise and the future prospects of continuous improvement has put a spotlight on Enterprise Resource Planning (ERP)
+suppliers and their line-of-business CSS. Designed to provide a truly integrated best business practices platform, these ERP CSS are increasingly deployed with complementary APET
+systems -- especially when beat-the-competition planning capabilities are required.
+
+Aberdeen has found that enterprises have been greatly rewarded by implementing APET, either with new CSS technologies or as a step-wise improvement of legacy-based systems. In both
+circumstances, research has shown substantial APET-driven contributions toward reducing near-term bottom-line costs and much improved utilization of exists assets. These capital-
+generating technologies can fund planned or continued reengineering efforts, and even CSS acquisition and implementation. Frequently production capacity capital expenditures can be
+deferred or even eliminated due to better asset utilization.
+
+Aberdeen believes that in order for manufacturing enterprises to achieve success over ever increasing market and business challenges, advanced planning engine technologies should be
+seriously considered as a priority component of any fully integrated solution and reengineered manufacturing, logistics or distribution operation.
+
+Advanced planning engine technology can be a strategic weapon improving competitiveness, proﬁtability, productivity and customer satisfaction. With these new technologies, the true
+empowerment of key plant decisionmakers and knowledge workers is achieved by having the ability to make real-time production decisions and plan changes. Those manufactures seeking to
+quickly and substantially realize operational and management efﬁciencies previously thought to be attainable only at great cost and expense, are strongly encouraged to evaluate and take
+advantage of the here-and-now capabilities and beneﬁts offered by today's advanced planning engine technologies.
+
+Aberdeen Group, Inc.
+One Boston Place
+Boston, Massachusetts 02108
+UNITED STATES
+
+Telephone: 617/ 723/ 7890
+FAX: 617/ 723/ 7897
+Internet: www.aberdeen.com
+
+                                                                        FOR ELECTRONIC DISTRIBUTION ONLY
+

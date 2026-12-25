@@ -1,0 +1,456 @@
+The Wayback Machine - https://web.archive.org/web/19970604112825/http://www.aberdeen.com:80/secure/proﬁles/1997/lawson/body.htm
+
+
+
+
+                                                  Lawson Software
+                                                  1300 Godward Street
+                                                  Minneapolis, MN 55413
+                                                  (800) 477-1357
+                                                  http://www.lawson.com
+
+                                                      Lawson Insight: Where Process-Orientation
+                                                                      Makes A
+                                                        Difference For Business Management
+                                                  Preface
+
+                                                  The past ﬁve years has witnessed more dramatic and fundamental change in the
+                                                  market for Enterprise Business Applications (EBAs) than in any prior period. In
+                                                  that time, enterprises have driven suppliers to rapidly integrate new more
+                                                  ﬂexible approaches and capabilities into their business solutions. These same
+                                                  suppliers were also measured on advanced technology exploitation both in
+                                                  terms of how well and with which ones. This time of change is also
+                                                  characterized the emergence of new management-driven interests, among them:
+                                                  business process reengineering (BPR); supply chain management; business best
+                                                  practices; open systems; client-server architectures; and the Internet.
+
+                                                  This changing market requirements and technology dynamism has challenged
+                                                  many heritage suppliers and shown to be a difﬁcult course to traverse.
+                                                  Conversely, over this same time frame, new suppliers leveraging technology to
+                                                  overcome barriers of market entry have now become the dominant players. Of
+                                                  all the suppliers that Aberdeen follows, Lawson Software continues to stand out
+                                                  as a company able to continually reinvent itself, its business solutions, its
+                                                  integration of leading-edge technology and its market value proposition. This
+                                                  Proﬁle will further examine Lawson Software across these dimensions.
+
+                                                  Executive Summary
+
+                                                  Lawson Software has consistently recognized key emerging business and
+                                                  technology trends - especially those that would serve to add value beyond core
+                                                  business functionality. This recognition is evident today in the company's
+                                                  leadership in delivering true Web-deployable business-extending applications
+                                                  and continues to result in many tangible beneﬁts for Lawson customers.
+
+                                                  Over the past ﬁve years Lawson customers have been able to take advantage of:
+                                                  the ﬂexibility and distributed processing options resulting from open systems
+                                                  and client-server architectures; the best-practice-driven process orientation and
+                                                  productivity available with solutions that can provide multi-level cross-
+                                                  organizational workﬂow; and, with the introduction of the Lawson Insight
+                                                  Business Management System, a unique business solution that provides the
+                                                  basis for supporting new ways for enterprises to approach their business
+                                                  operations and competitive market capabilities.
+
+                                                  The four cornerstones of the Lawson Insight Business Management System are:
+
+                                                       Process Orientation;
+
+                                                       Event-based Management;
+
+                                                       Continual Improvement; and
+
+                                                       Ubiquitous Information Access.
+
+                                                  Lawson Insight's process orientation is manifested in the company's Lawson
+                                                  Process Suites. Leading enterprises have concluded that the functional
+                                                  orientation of yesterday's business applications prevented them from effectively
+                                                  integrating their critical business operations and their information and stood as
+                                                  a roadblock in the pursuit of competitive industry best practices. Aberdeen
+                                                  research shows that the high-value lesson of BPR is that business operations are
+                                                  cross-functional activities and that enterprise business applications need to be
+                                                  designed and deployable across that operational landscape. The Lawson
+                                                  Process Suites - Financials, Human Resources, Procurement and Supply Chain
+                                                  - meet those enterprise requirements head-on. See Figure 1.
+
+                                                  Figure 1: Lawson Insight Process Suites
+                     Click on graphic for higher resolution.
+
+                   Source: AberdeenGroup and Lawson Software, May 1997
+
+Moving to new business processes and operations requires new management
+practices and means of ascertaining and measuring their productivity and
+effectiveness. This new management approach is known as Activity-Based
+Management (ABM). Cross-functional business processes are event-based;
+therefore, to be effective, ABM needs to take into account both ﬁnancial and
+process data in order to deliver the appropriate decision support and
+management information. Lawson Insight provides for these new measurement
+needs through its fully integrated Activity-Based Management functionality.
+
+The adoption of process orientation which crosses functional business activities
+drives enterprises to also ﬁnd new means of managing and evolving those
+business processes. This focus on continuous business improvement requires
+both new management tools and the ability to affect decisions, once made, in
+the enterprise business application environment. Lawson serves this
+requirement with its multi-level, cross-organizational workﬂow. Lawson's
+workﬂow encompasses the personal, collaborative (workgroup) and enterprise
+capabilities expected in a process-centric business and application environment.
+
+While process and practice can be considered the engines that drive next-
+century ready enterprises, it is the access to vital business information that
+courses through those systems that will make the difference as the enterprise
+turns outward to work more closely with its business partners and face the
+competition in the market. Lawson - long recognized for its enterprise Drill-
+Around (tm) analysis and inquiry functionality - now also provides for
+advanced OLAP (online analytical processing) services and early-to-market
+web-deployable options for the Lawson Insight Business Management System.
+
+Market Position and Strategy
+
+Over the past ﬁve years, Lawson Software has been successfully executing a
+go-up-market business and technology strategy. However, the success of the
+company's efforts is not measured solely in its year-over-year positive revenue
+growth - having joined the over $100 million club in ﬁscal 1996. Aberdeen has
+also observed other, perhaps more telling, market-oriented achievements. As
+Lawson has effectively repositioned itself in the market, competitors often have
+been caught ﬂat-footed in sales opportunities by having clung too long to
+outdated categorizations of Lawson and its solutions. Anecdotally, Lawson has
+become more frequently referenced by competitors in sales situations as a
+competitive force with which to reckon.
+
+Aberdeen believes that Lawson is well positioned to address the non-
+manufacturing, ﬂexible, process-oriented business management requirements of
+enterprises across the economic spectrum. From this core competency, the
+company has honed its messages and capabilities by focusing on exploiting key
+vertical markets. The ﬁrst and highly successful vertical industry efforts have
+been devoted to the healthcare market. This is a market keenly aware, and in
+need of business applications and business management methodologies that
+enable quick response to fast-changing business conditions and supporting
+process-based best practices to drive management activity measurement and
+response. Aberdeen understands that Lawson's vertical strategy will diversify in
+1997 to address multi-tier retail, hospitality and leisure, and publishing markets
+- markets that demand ﬂexibility and process orientation to establish
+competitive edge.
+
+Key Technologies and Products
+
+The evolving capabilities of Lawson Insight are built upon a ﬁve-pillar
+technology foundation that supports process-centric applications, activity based
+management, Web-deployable self service and business commerce, integrated
+workﬂow and systems platform independence. Aberdeen has previously
+reported on the company's strategy and technology regarding Lawson's
+workﬂow and open systems desktop and platform efforts in the Aberdeen
+Viewpoint: Lawson Software Delivers the Desktop and Workﬂow Combination
+One-Two-Punch (Volume 9, Number 1). Since then, Lawson has broken new
+ground in the Enterprise Business Application (EBA) market with the
+introduction of the Lawson Insight Business Management Series and a major
+product release, Version 7.0. To achieve this new level of functionality Lawson
+has fundamentally rearchitected its product. See Figure 2.
+
+Figure 2: Lawson Insight Release 7.0 Process-centric
+Architecture
+                               Undisplayed Graphic
+
+
+
+
+                     Click on graphic for higher resolution.
+
+                   Source: AberdeenGroup and Lawson Software, May 1997
+
+As previously referenced, Aberdeen research shows that enterprise
+requirements are once again shifting between the poles of fully-integrated and
+best-of-breed EBA solutions. Prospective customers no longer pursue single-
+function, stovepiped applications nor total solution alternatives with
+implementation time frames so lengthy as to forestall achieving the near-term
+beneﬁts of reengineered business processes. Rather, enterprises now
+increasingly seek solutions like procurement operations that directly address
+critical business needs, recognize the cross-organizational nature of the activity,
+and provide for ease of integration into other existing or planned applications.
+Aberdeen believes that the deﬁnition of best-of-breed EBA has now changed
+and the solution once vertically deﬁned by function, e.g., Accounts Payable, is
+now horizontally deﬁned as a business process, e.g., Procurement. Moreover,
+Aberdeen recognizes Lawson as an early leader among EBA suppliers in
+remaking its business value proposition and rearchitecting its products to more
+fully address the most current requirements of competitive enterprises.
+
+The Release 7.0 features and technologies that make Lawson's process-centric
+approach work begin with the Active Object Repository. The Repository
+maintains the methods that deﬁne the Lawson Insight business objects. These
+objects are shared across the multiple application suites. The combination of
+these business objects with the integrated multi-level workﬂow provide the best
+practice business process models, the control of processes across the
+organizational boundaries, and the ﬂexibility to reengineer processes quickly.
+
+Activity-Based Management and the Intelligent Data Warehouse
+
+A dilemma for many organizations is effectively reconciling ﬁnancial and
+operational information for the purpose of making critical business decisions.
+Synchronizing event-based process data with hierarchical accounting data is
+difﬁcult enough to establish initially, and highly complex to modify
+downstream as dynamic processes change in response to innovation or business
+circumstances. Lawson has attacked the problem from a combined business
+practice and technology perspective. It begins with the implementation of
+Activity-Based Costing (ABC) which makes new and more powerful
+management methods available across a much broader range of business
+activities. It's much more than project or resource costing functionality with
+which many enterprises are currently familiar. As Lawson describes, "ABC
+creates a sophisticated and more accurate reﬂection of resource costing by
+allocating any costs back to an activity or event based on drivers,
+distribution/allocation rules and pools based on cost deﬁnition. This approach
+recognizes non-value add components and reduces the risk of inaccuracies and
+errors that are common with traditional costing methods."
+
+Lawson Insight's implementation of ABC is supported by ﬁve key
+technologies:
+
+     Client-server computing architecture - for ﬂexibility in application
+     integration and data acquisition;
+
+     Activity management - the ability for single source information to be
+     reﬂected across and throughout the business system and managed or
+     analyzed centrally;
+
+     Data Warehousing - the consolidation point for disparate yet related
+     enterprise ABC information;
+
+     Decision-support systems - the tools and utilities by which the information
+     is professionally viewed and analyzed; and
+
+     Workﬂow and agents - the critical component in assuring the proper
+     information to support activity-based management is delivered, as deﬁned
+     or in response to events, to the right decisionmakers.
+
+Aberdeen's analysis of Lawson's ABM architecture reveals an insightful and
+unique implementation. Other suppliers have chosen to subvert and potentially
+degrade their General Ledgers (GLs) with potentially extensive quantities of
+ABC data. This quick-ﬁx approach makes it easier to perform simple chart of
+account (COA) or time period ABC analysis, but does not have the inherent
+ﬂexibility to easily or reliably perform process-oriented measurement. When
+the goal is business capacity utilization, process-based activity management can
+actually be constrained if the COA and time factors dictate how and what may
+be measured. To resolve this dilemma, Lawson has created an Activity
+Repository that functions essentially has an intelligent data warehouse -
+synchronized for simultaneous update with GL transactions, yet unconstrained
+by the metadata model of the ledger or any other business feeder systems. This
+approach supports process-based ABM analysis and creates ﬂexibility in
+deriving new measures as business processes rapidly change in response to
+initiative or competition; it is also an approach that avoids degradation of GL
+transaction performance throughput.
+
+Web-deployable Applications
+
+Aberdeen research shows that just as systems and network management
+provided the ﬁrst technical context for the deployment of object-oriented
+technologies, the Internet will provide the ﬁrst business context for the
+widespread adoption of object-oriented line-of-business solutions. Now that the
+long-anticipated distributed interprocess communications and connectivity
+technologies - like OLE Automation and Controls (OCX/ActiveX), CORBA
+and JAVA - are reaching the market, the realization of distributed, component-
+based, on-the-ﬂy applications is within reach. Moreover, the availability of
+these technologies also indicates the arrival of a new and fundamental shift that
+will cause enterprises to:
+
+     reexamine and change how they organize and operate their businesses; and
+
+     accelerate evaluations and acquisitions of application solutions that are
+     inherently Internet-enabled, object-oriented and architecturally support a
+     network computing architecture.
+
+Aberdeen ﬁnds that Lawson is leading its competitors in anticipating this
+watershed event and delivering products that allow enterprises to gain
+advantage through the combination of advanced technology and ﬂexible
+business processes orientation.
+
+Due to its distributable layered architecture, Lawson Insight is ideally suited for
+Internet or Intranet implementations. This is demonstrated in the unique
+capabilities offered by the WebDesktop, Web Service Centers and the advanced
+technology development environment that makes them possible.
+
+Now in its second release, the WebDesktop allows Insight users to access the
+full range of Business Management System functionality from their web
+browser of choice. Insight transaction screens are delivered as JAVA forms.
+Though support of JAVA Script the WebDesktop can enable the integration and
+extension of Lawson Insight with browser and desktop utilities and desktop
+applications such as Microsoft Ofﬁce.
+
+Lawson is also delivering ready-to-go, pre-built web applications to allow its
+customers to immediately take advantage of Internet-driven business and self
+service efﬁciencies. See Table 1.
+
+Table 1: Lawson Insight Web Service Centers
+
+      Web Application                         Description
+     Employee Service      Maintain personal employee and beneﬁt
+     Center                information
+     Supervisor Service    Managerial access to personnel and payroll
+     Center                information
+     Internal           Requests for maintenance, repair and operating
+     Procurement Center supplies (MROs)
+     Customer           Customer access to order status and interactive
+     Information Center order entry
+     Vendor Information Vendor access to invoice payment, inventory
+     Center             status and supplier proﬁle information
+     Financial          Management access to ﬁnancial reports, and
+     Information Center GL, budget, ratios and ABM data information
+
+Aberdeen understands that the company is actively engaged in an effort to
+combine, integrate and make available to its customers, a unique mulit-
+functional product. This product will exploit the key Internet-enabling
+technologies that have made its WebDesktop and Web Service Center
+applications so successful and extend business Web usage to as of yet untapped
+critical enterprise users.
+
+Phase II of Lawson's Internet strategy will include JAVA Server support that
+will make possible true dynamic, interactive electronic commerce transactions
+for both business-to-business and business-to-consumer solutions. To be able to
+dynamically assess the client status and deploy either the client-server desktop
+environment or, in the case of a browser, dispatch the transaction in multiple
+forms - HTML page, Java applet, ActiveX component or object - is the ﬂexible
+and productive development/deployment environment Aberdeen's enterprise
+clients tell us that they seek.
+
+Competition
+Because of the evolution of Lawson Software from the perspective of its
+business, its application solutions and its exploitation of advanced technologies,
+it has become difﬁcult for competitors to easily categorize the company.
+However, Aberdeen notes that over the past few years a growing number of
+solutions suppliers - desktop to midrange to enterprise - are more frequently
+identifying Lawson as a factor in customer evaluation and acquisition
+opportunities.
+
+Enterprise suppliers like, Oracle, PeopleSoft, and SAP, are getting surprised.
+Lawson has been able to anticipate key business trends and requirements and
+deliver solutions and technology to market ahead of its high-end competitors -
+many of whom are still developing or sporadically introducing products today.
+Future goals for competitors like process orientation, event-based management,
+continual improvement, and ubiquitous information access are the cornerstones
+of the Lawson's deliverable-today solutions.
+
+Competitive midrange suppliers like System Software Associates, J.D.
+Edwards, and Ross, have a dual quandary. First, Lawson's successful product
+migration to open systems in the late 1980's gives them nearly a decade more
+experience in advanced, distributable multi-tier technologies and architectures.
+Second, Lawson has been able to provide an evolutionary technology path for
+its midrange customers that does not present high-risk, disruptive business- or
+multi-generational technology-changing choices to achieve business-beneﬁting
+application solutions.
+
+Desktop-oriented suppliers, like Great Plains, State Of The Art and Solomon,
+with desires to move up the enterprise food chain through their focus and
+commitment to Windows NT and primarily offering ﬁnancial products, site
+Lawson as a key competitor. This is telling because it speaks to the strength of
+Lawson's open systems and Windows NT products and moreover, its ability to
+cost effectively sell in the small to medium sized business market - an ability
+highly coveted, yet unfulﬁlled by Lawson's enterprise-class competitors.
+
+The other key differentiator is Lawson's focus and drive-to-dominate key
+vertical markets with solutions and partnerships that provide specialized value-
+added functionality critical to the success of those vertical market customers.
+The Healthcare initiative, begun nearly three years ago, is an excellent
+example. Lastly, having broken into the $100-million-and-up-club, Lawson
+now has the R&D investment capacity to deliver new functionality even more
+effectively than previously possible.
+
+Organizational Structure
+
+     William Lawson, CEO and President
+
+     Mike Milbrandt, COO
+
+     Susan Dun, CFO
+
+     Don Slusarski, Executive Vice President, Field Operations
+
+     Dan Metzger, Executive Vice President, Marketing
+
+     Richard Patton, Executive Vice President, Research and Development
+
+Sales and Distribution
+
+Lawson Software, sells directly through fourteen ofﬁces in North America, a
+subsidiary operation in the UK, seven international distributors and an
+expanding number of international afﬁliates. The company now employs over
+800.
+
+Financials
+
+Founded in 1975 as a custom-application consulting organization, Lawson
+Software introduced its ﬁrst packaged application in 1978, its ﬁrst open systems
+implementations in 1989, and its ﬁrst web-deployable solution in early-1996.
+The company is privately held with a ﬁscal year ending on May 31. Corporate
+ﬁscal year revenues for 1996 were reported as $101.8 million, an increase of
+46% over the prior year. The company has over 2300 customers operating
+across a full spectrum of operating environments from the IBM AS/400, to
+leading Unix systems, and an increasing base of sites operating Microsoft
+Windows NT.
+
+Aberdeen Conclusions
+
+Lawson Software stands out as a company able to continually reinvent itself, its
+business solutions, its integration of leading-edge technology and its market
+value proposition. The company has consistently recognized key emerging
+business and technology trends - especially those that add value beyond core
+business functionality - using this recognition to drive business beneﬁts for its
+customers.
+
+Aberdeen believes that Lawson is well positioned to address the non-
+manufacturing, ﬂexible, process-oriented business management requirements of
+enterprises across the economic spectrum. This position is uniquely established
+on the four cornerstones of the Lawson Insight Business Management System:
+
+     Process Orientation;
+
+     Event-based Management;
+
+     Continual Improvement; and
+
+     Ubiquitous Information Access.
+
+Evaluators of Lawson Insight will ﬁnd an architectural and technological
+foundation supporting Lawson's market and business value proposition, its:
+intrinsically process-centric applications; fully integrated support for activity
+based management; business commerce and self service Web-deployability;
+multi-level and cross-organizational integrated workﬂow; and n-tier,
+distributable architecture and systems platform independence.
+
+As Aberdeen research has demonstrated, forward-looking enterprises are
+driving Enterprise Business Application suppliers to rapidly adopt new, more
+ﬂexible approaches toward meeting critical business requirements, provide
+solutions that incorporate extensible value-added business capabilities and to
+do it all with the latest in advanced technologies. Aberdeen believes that line-
+of-business executives and their information technology (IT) peers will ﬁnd
+that Lawson Software and the Lawson Insight Business Management System
+measure up well against these demanding criteria.
+
+
+
+
+   AberdeenGroup,
+                              Contact Information:
+   Inc.
+                              Susan Rinehart, Client Services Manager(direct #:
+   One Boston Place
+                              617.854.5212)
+   Boston,
+                              David Borde, Marketing Manager (direct #:
+   Massachusetts
+                              617.854.5226)
+   02108 USA
+                              Email: rinehart@aberdeen.com or
+   Tel: 617.723.7890
+                              borde@aberdeen.com
+   Fax: 617.723.7897
+
+
+
+
+    This Document is for Electronic Distribution
+                       Only
+      -- REPRODUCTION PROHIBITED --
+Copyright 1997 Aberdeen Group, Inc., Boston, Massachusetts
+
+The trademarks and registered trademarks of the corporations mentioned in this
+publication are the property of their respective holders. Unless otherwise noted, the entire
+contents of this publication are copyrighted by Aberdeen Group, Inc. and may not be
+reproduced, stored in a retrieval system, or transmitted in any form or by any means
+without prior written consent of the publisher.
+

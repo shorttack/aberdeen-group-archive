@@ -1,1 +1,64 @@
-IyBUaGUgQ29tcGFxIFNpZWJlbCBHbG9iYWwgQWxsaWFuY2U6IEFuIEVudGVycHJpc2UgQXBwcm9hY2ggdG8gQ3VzdG9tZXIgSW50ZXJhY3Rpb24gU29mdHdhcmUKCioqQXJjaGl2YWwgRGF0YSBQYWNrYWdlKiogfCBBYmVyZGVlbiBHcm91cCwgMTk5NyB8IEFyY2hpdmVkIGJ5IEFyY2hpdmUtMTkgQmF0Y2ggMgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKlN0dWR5IElEKiogfCBgMTk5Ny10aGUtY29tcGFxLXNpZWJlbC1nbG9iYWwtYWxsaWFuY2UtYW4tZS1yb2FjaC10by1jdS00NThjMzVgIHwKfCAqKkF1dGhvcioqIHwgQWJlcmRlZW4gR3JvdXAgfAp8ICoqRGF0ZSoqIHwgTm92ZW1iZXIgMTk5NyB8CnwgKipUeXBlKiogfCBTdHJhdGVneSBQcm9maWxlIChBYnN0cmFjdCkgfAp8ICoqRG9tYWluKiogfCBDUk0gLyBFbnRlcnByaXNlIFNvZnR3YXJlIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipTb3VyY2UgRmlsZSoqIHwgMTk5NyBUaGUgQ29tcGFxIFNpZWJlbCBHbG9iYWwgQWxsaWFuY2VfIEFuIEUuLi5yb2FjaCB0byBDdXN0b21lciBJbnRlcmFjdGlvbiBTb2Z0d2FyZSBwcmEucGRmIHwKfCAqKldvcmQgQ291bnQqKiB8IDE0MSAoYWJzdHJhY3Qgb25seSkgfAp8ICoqV2F5YmFjayBVUkwqKiB8IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MTIwMzAwMjEwMy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9hYnN0cmFjdC85NzExMDIxNi5odG0gfAoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwIGV2YWx1YXRlcyB0aGUgQ29tcGFxIFNpZWJlbCBHbG9iYWwgQWxsaWFuY2UsIGEgcGFydG5lcnNoaXAgcHJvZ3JhbSB0YXJnZXRpbmcgdGhlIGxhcmdlLXNjYWxlIGVudGVycHJpc2UgQ3VzdG9tZXIgSW50ZXJhY3Rpb24gU29mdHdhcmUgKENJUykgbWFya2V0LiBUaGUgcHJvZ3JhbSBidW5kbGVzIHByZS1zYWxlcywgcG9zdC1zYWxlcywgYW5kIGltcGxlbWVudGF0aW9uIHN1cHBvcnQgZm9yIFNpZWJlbCBFbnRlcnByaXNlIEFwcGxpY2F0aW9ucyBvbiBDb21wYXEgaGFyZHdhcmUuIEFiZXJkZWVuIGNvbmNsdWRlcyB0aGUgYWxsaWFuY2UgcHJvdmlkZXMgc2lnbmlmaWNhbnQgYWR2YW50YWdlcyB0byBvcmdhbml6YXRpb25zIHNlZWtpbmcgdG8gcmVkdWNlIHRoZSByaXNrLCBjb3N0LCBhbmQgaW1wbGVtZW50YXRpb24gdGltZSBvZiBDSVMgZGVwbG95bWVudHMuCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IG1lZGl1bSB8IFZlbmRvciBhbGxpYW5jZSBwcm9maWxlcyB3ZXJlIGNvbW1vbiBBYmVyZGVlbiBvdXRwdXQgaW4gMTk5NzsgdGhpcyBhYnN0cmFjdCBjYXB0dXJlcyBhIHBpdm90YWwgbW9tZW50IGZvciBTaWViZWwncyBoYXJkd2FyZS1wYXJ0bmVyIHN0cmF0ZWd5IGF0IHRoZSBzdGFydCBvZiB0aGUgQ1JNIG1hcmtldCdzIGV4cGxvc2l2ZSBncm93dGguIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgVGhlIFNpZWJlbC9Db21wYXEgYWxsaWFuY2UgaWxsdXN0cmF0ZXMgZWFybHkgQ1JNIGVjb3N5c3RlbSBkeW5hbWljczsgcmVsZXZhbnQgdG8gaGlzdG9yaWFucyBvZiBlbnRlcnByaXNlIHNvZnR3YXJlIHBhcnRuZXJzaGlwcyBhbmQgQ1JNIG1hcmtldCBjb25zb2xpZGF0aW9uLCB0aG91Z2ggYm90aCBjb21wYW5pZXMgbm8gbG9uZ2VyIGV4aXN0IGluZGVwZW5kZW50bHkuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBBYmVyZGVlbiBwcmVkaWN0ZWQgdGhlIGFsbGlhbmNlIHdvdWxkIGRlbGl2ZXIgbWVhbmluZ2Z1bCBpbXBsZW1lbnRhdGlvbiByaXNrIHJlZHVjdGlvbiDigJQgU2llYmVsIGdyZXcgdG8gNDUlIENSTSBtYXJrZXQgc2hhcmUgYnkgMjAwMiBhbmQgd2FzIGFjcXVpcmVkIGJ5IE9yYWNsZSBmb3IgJDUuODUgYmlsbGlvbiBpbiAyMDA2LCB2YWxpZGF0aW5nIGl0cyBlbnRlcnByaXNlIHRyYWplY3RvcnkuIHwKCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18Cnwgc3R1ZGllcy5jc3YgfCAxIHwgU3R1ZHkgbWV0YWRhdGEgd2l0aCByYXRpbmdzIHwKfCBlbnRpdGllcy5jc3YgfCAzIHwgQ29tcGFxLCBTaWViZWwgU3lzdGVtcywgQWJlcmRlZW4gR3JvdXAgfAp8IHRlY2hub2xvZ2llcy5jc3YgfCAzIHwgU2llYmVsIEVudGVycHJpc2UgQXBwcywgUHJvTGlhbnQsIENJUyBjYXRlZ29yeSB8Cnwgb2JzZXJ2YXRpb25zLmNzdiB8IDkgfCBTdHJhdGVneSwgdmlhYmlsaXR5IHByZWRpY3Rpb25zLCBhY3R1YWwgb3V0Y29tZXMgfAp8IGNvZGVzLmNzdiB8IDIzIHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IHwKCiMjIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCJkYXRhL3N0dWRpZXMuY3N2IikKb2JzICAgICA9IHBkLnJlYWRfY3N2KCJkYXRhL29ic2VydmF0aW9ucy5jc3YiKQpwcmludChvYnMuZ3JvdXBieSgib2JzZXJ2YXRpb25fdHlwZSIpWyJvYnNfaWQiXS5jb3VudCgpKQpgYGAKCiMjIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cC4gKDE5OTcpLiAqVGhlIENvbXBhcSBTaWViZWwgR2xvYmFsIEFsbGlhbmNlOiBBbiBFbnRlcnByaXNlIEFwcHJvYWNoIHRvIEN1c3RvbWVyIEludGVyYWN0aW9uIFNvZnR3YXJlKi4gQWJlcmRlZW4gR3JvdXAgUmVzZWFyY2guIEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5ODEyMDMwMDIxMDMvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvcmVzZWFyY2gvYWJzdHJhY3QvOTcxMTAyMTYuaHRtLiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCgojIyBOb3RlcwoKVGhpcyBkb2N1bWVudCBpcyBhbiAqKmFic3RyYWN0IG9ubHkqKiAoMTQxIHdvcmRzKTsgdGhlIGZ1bGwgcmVwb3J0IHRleHQgd2FzIG5vdCBwdWJsaWNseSBhY2Nlc3NpYmxlIGluIHRoZSBXYXliYWNrIE1hY2hpbmUgY2FwdHVyZS4gT2JzZXJ2YXRpb25zIGFyZSBkZXJpdmVkIGZyb20gdGhlIGFic3RyYWN0IGNvbnRlbnQgcGx1cyB2ZXJpZmllZCBwb3N0LXB1YmxpY2F0aW9uIG91dGNvbWVzLgo=
+# The Compaq Siebel Global Alliance: An Enterprise Approach to Customer Interaction Software
+
+**Archival Data Package** | Aberdeen Group, 1997 | Archived by Archive-19 Batch 2
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | `1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35` |
+| **Author** | Aberdeen Group |
+| **Date** | November 1997 |
+| **Type** | Strategy Profile (Abstract) |
+| **Domain** | CRM / Enterprise Software |
+| **License** | CC-BY-4.0 |
+| **Source File** | 1997 The Compaq Siebel Global Alliance_ An E...roach to Customer Interaction Software pra.pdf |
+| **Word Count** | 141 (abstract only) |
+| **Wayback URL** | https://web.archive.org/web/19981203002103/http://www.aberdeen.com:80/research/abstract/97110216.htm |
+
+## Abstract
+
+Aberdeen Group evaluates the Compaq Siebel Global Alliance, a partnership program targeting the large-scale enterprise Customer Interaction Software (CIS) market. The program bundles pre-sales, post-sales, and implementation support for Siebel Enterprise Applications on Compaq hardware. Aberdeen concludes the alliance provides significant advantages to organizations seeking to reduce the risk, cost, and implementation time of CIS deployments.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Vendor alliance profiles were common Aberdeen output in 1997; this abstract captures a pivotal moment for Siebel's hardware-partner strategy at the start of the CRM market's explosive growth. |
+| **Relevance** | medium | The Siebel/Compaq alliance illustrates early CRM ecosystem dynamics; relevant to historians of enterprise software partnerships and CRM market consolidation, though both companies no longer exist independently. |
+| **Prescience** | high | Aberdeen predicted the alliance would deliver meaningful implementation risk reduction — Siebel grew to 45% CRM market share by 2002 and was acquired by Oracle for $5.85 billion in 2006, validating its enterprise trajectory. |
+
+## Data Tables
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study metadata with ratings |
+| entities.csv | 3 | Compaq, Siebel Systems, Aberdeen Group |
+| technologies.csv | 3 | Siebel Enterprise Apps, ProLiant, CIS category |
+| observations.csv | 9 | Strategy, viability predictions, actual outcomes |
+| codes.csv | 23 | Controlled vocabulary |
+
+## Load Example
+
+```python
+import pandas as pd
+studies = pd.read_csv("data/studies.csv")
+obs     = pd.read_csv("data/observations.csv")
+print(obs.groupby("observation_type")["obs_id"].count())
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Aberdeen Group. (1997). *The Compaq Siebel Global Alliance: An Enterprise Approach to Customer Interaction Software*. Aberdeen Group Research. Archived: https://web.archive.org/web/19981203002103/http://www.aberdeen.com:80/research/abstract/97110216.htm. Dataset DOI: [pending Zenodo deposit]
+
+## Notes
+
+This document is an **abstract only** (141 words); the full report text was not publicly accessible in the Wayback Machine capture. Observations are derived from the abstract content plus verified post-publication outcomes.

@@ -1,1 +1,26 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJTQVA6IFRoZSBPbmNlIGFuZCBGdXR1cmUgS2luZyIsCiAgImRlc2NyaXB0aW9uIjogIkJhc2VkIG9uIG9ic2VydmF0aW9ucyBhdCBTQVAncyAyMDAxIFNBUFBISVJFIGNvbmZlcmVuY2UgaW4gT3JsYW5kbywgdGhpcyBBYmVyZGVlbiBJblNpZ2h0IGFyZ3VlcyB0aGF0IFNBUCdzIHRocmVlLXllYXIgdHJhbnNmb3JtYXRpb24gZWZmb3J0IGhhcyB5aWVsZGVkIGEgbWF0dXJlIGFuZCBnZW51aW5lbHkgaW50ZWdyYXRlZCBwcm9kdWN0IGZhbWlseS4gVGhlIHN0dWR5IHByZWRpY3RzIHRoYXQgU0FQIHdpbGwgcmV0YWluIEVSUCBoZWdlbW9ueS4iLAogICJjcmVhdG9yIjogeyJAdHlwZSI6ICJQZXJzb24iLCAibmFtZSI6ICJEYXZpZCBBbHNjaHVsZXI7IEJpbGwgQnJhbmRlbDsgQ2hyaXMgRmxldGNoZXI7IFRpbSBNaW5haGFuIn0sCiAgInB1Ymxpc2hlciI6IHsiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAifSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIyMDAxLTA3LTAxIiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsiU0FQIiwgIkVSUCIsICJteVNBUC5jb20iLCAiQ1JNIiwgIlNDTSIsICJQTE0iLCAiU0FQUEhJUkUiLCAiZW50ZXJwcmlzZSBzb2Z0d2FyZSIsICJBYmVyZGVlbiBHcm91cCIsICIyMDAxIl0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMjAwMSIsCiAgInZhcmlhYmxlTWVhc3VyZWQiOiBbCiAgICAidGVjaG5vbG9neS1hc3Nlc3NtZW50IiwKICAgICJ2aWFiaWxpdHktcHJlZGljdGlvbiIsCiAgICAiZXhwZXJ0LW9waW5pb24iLAogICAgImFjdHVhbC1vdXRjb21lIgogIF0sCiAgInVybCI6ICJodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEwMDMxMDQ5MDgvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDEvMDcvMDcwMTAwMDEuaHRtIgp9Cg==
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "SAP: The Once and Future King",
+  "description": "Based on observations at SAP's 2001 SAPPHIRE conference in Orlando, this Aberdeen InSight argues that SAP's three-year transformation effort has yielded a mature and genuinely integrated product family. The study predicts that SAP will retain ERP hegemony.",
+  "creator": {"@type": "Person", "name": "David Alschuler; Bill Brandel; Chris Fletcher; Tim Minahan"},
+  "publisher": {"@type": "Organization", "name": "Aberdeen Group"},
+  "datePublished": "2001-07-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": ["SAP", "ERP", "mySAP.com", "CRM", "SCM", "PLM", "SAPPHIRE", "enterprise software", "Aberdeen Group", "2001"],
+  "temporalCoverage": "2001",
+  "variableMeasured": [
+    "technology-assessment",
+    "viability-prediction",
+    "expert-opinion",
+    "actual-outcome"
+  ],
+  "url": "https://web.archive.org/web/20021003104908/http://www.aberdeen.com:80/ab_abstracts/2001/07/07010001.htm"
+}

@@ -1,1 +1,68 @@
-IyBNaWNyb3NvZnQgV2luZG93cyBOVCA1LjA6IEEgUGxhbm5pbmcgR3VpZGUKCioqQWJlcmRlZW4gR3JvdXAgQXJjaGl2YWwgRGF0YXNldCoqCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IEF1dGhvciB8IEFiZXJkZWVuIEdyb3VwIChXYXluZSBLZXJub2NoYW4sIGxlYWQ7IDExIGNvbnRyaWJ1dGluZyBhbmFseXN0cykgfAp8IERhdGUgfCBPY3RvYmVyIDE5OTggfAp8IFR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IERvbWFpbiB8IGVudGVycHJpc2Utb3BlcmF0aW5nLXN5c3RlbXMgfAp8IFBhZ2VzIHwgNDAgfAp8IE9yaWdpbmFsIHByaWNlIHwgJDI5NSB8CnwgTGljZW5zZSB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgQXJjaGl2ZSB8IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAwMDMyNTAzMzI0OC9odHRwOi8vYWJlcmRlZW4uY29tOjgwL2FiX2NvbXBhbnkvaG90dG9waWNzL250NS9udDUuaHRtIHwKCiMjIEFic3RyYWN0CgpUaGlzIGNvbXByZWhlbnNpdmUgbXVsdGktZGlzY2lwbGluYXJ5IEFiZXJkZWVuIEdyb3VwIHJlcG9ydCDigJQgY29tcGlsZWQgYnkgMTIgYW5hbHlzdHMg4oCUIGFuYWx5emVzIE1pY3Jvc29mdCBXaW5kb3dzIE5UIDUuMCAocmVuYW1lZCBXaW5kb3dzIDIwMDApIGFjcm9zcyB0ZW4gZGltZW5zaW9ucyBpbmNsdWRpbmcgc2NhbGFiaWxpdHksIHJlbGlhYmlsaXR5LCBkZXZlbG9wbWVudCwgYWRtaW5pc3RyYXRpb24sIHNlY3VyaXR5LCBkaXJlY3Rvcnkgc2VydmljZXMsIHRoZSBJbnRlcm5ldCwgZGVza3RvcCwgYW5kIHN0b3JhZ2UgbWFuYWdlbWVudC4gUHVibGlzaGVkIE9jdG9iZXIgMTk5OCwgaXQgcHJlZGljdHMgTlQgNS4wIHdpbGwgc2hpcCBsYXRlIDE5OTksIHdhcm5zIG9mIHVuZXZlbiBiZW5lZml0cyBhbmQgc2xvdyBhcnJpdmFsLCBhbmQgY291bnNlbHMgY2FyZWZ1bCBlbnRlcnByaXNlIHBsYW5uaW5nIGJlZm9yZSBkZXBsb3ltZW50LgoKIyMgRGF0YSBUYWJsZXMKCnwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18CnwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIGltcG9ydGFuY2UvcmVsZXZhbmNlL3ByZXNjaWVuY2UgcmF0aW5ncyB8CnwgZGF0YS9lbnRpdGllcy5jc3YgfCA0IHwgT3JnYW5pemF0aW9ucy9wZXJzb25zIHJlZmVyZW5jZWQgKEFiZXJkZWVuLCBNaWNyb3NvZnQsIEludGVsLCBLZXJub2NoYW4pIHwKfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCAxMiB8IFRlY2hub2xvZ2llcyBjb3ZlcmVkIChOVCA1LjAsIEFjdGl2ZSBEaXJlY3RvcnksIFpBVywgSUEtNjQsIE1NQywgZXRjLikgfAp8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDI1IHwgQW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMgYWNyb3NzIDkgcGxhbm5pbmcgZGltZW5zaW9ucyB8CnwgZGF0YS9jb2Rlcy5jc3YgfCAxOSB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSB8CgojIyBLZXkgRmluZGluZ3MKCi0gQWJlcmRlZW4gcHJlZGljdGVkIE5UIDUuMCByZWxlYXNlIGluIGxhdGUgMTk5OSDihpIgKipWZXJpZmllZCoqIChSVE0gRGVjIDE1LCAxOTk5KQotIFByZWRpY3RlZCBiZW5lZml0cyB3b3VsZCBiZSBzbG93IGFuZCB1bmV2ZW4g4oaSICoqVmVyaWZpZWQqKiAoc3VwZXJzZWRlZCBieSBYUCB3aXRoaW4gMyB5ZWFycykKLSBXYXJuZWQgSUEtNjQgTWVyY2VkIGNvbmRpdGlvbmFsIG9uIG1hc3MgbWFya2V0IOKGkiAqKlZlcmlmaWVkKiogKEl0YW5pdW0gbmV2ZXIgYWNoaWV2ZWQgbWFzcyBtYXJrZXQ7IGRpc2NvbnRpbnVlZCAyMDIxKQotIDktZGltZW5zaW9uIHBsYW5uaW5nIGZyYW1ld29yayByZW1haW5zIGEgdHJhbnNmZXJhYmxlIE9TIG1pZ3JhdGlvbiBtZXRob2RvbG9neQoKIyMgUXVpY2sgTG9hZCAoUHl0aG9uKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKCnN0dWRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9zdHVkaWVzLmNzdicpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KCdkYXRhL29ic2VydmF0aW9ucy5jc3YnKQoKIyBTaG93IGZyYW1ld29yayBmYWN0b3JzICh0aGUgOS1kaW1lbnNpb24gcGxhbm5pbmcgZ3VpZGUpCmZhY3RvcnMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2ZyYW1ld29yay1mYWN0b3InXQpwcmludChmYWN0b3JzW1snbWV0cmljX25hbWUnLCAnbWV0cmljX3ZhbHVlJ11dLnRvX3N0cmluZygpKQpgYGAKCiMjIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBSdW4gRGVtbyBBbmFseXNpcwoKYGBgYmFzaApweXRob24gc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5CmBgYAoKIyMgQ2l0YXRpb24KCj4gQWJlcmRlZW4gR3JvdXAuICgxOTk4KS4gKk1pY3Jvc29mdCBXaW5kb3dzIE5UIDUuMDogQSBQbGFubmluZyBHdWlkZSouIEFiZXJkZWVuIEdyb3VwLCBJbmMuLCBCb3N0b24sIE1BLiBBcmNoaXZlZCBhdCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMDAzMjUwMzMyNDgvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9jb21wYW55L2hvdHRvcGljcy9udDUvbnQ1Lmh0bS4gUGFja2FnZWQgYXMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSwgQXJjaGl2ZS0yMiBCYXRjaCAxLCAyMDI2LiBET0k6IFtwZW5kaW5nXQoKIyMgTWV0aG9kb2xvZ3kKClRoaXMgc3R1ZHkgdXNlZCBtdWx0aS1kaXNjaXBsaW5hcnkgZXhwZXJ0IGFuYWx5c2lzIGFjcm9zcyAxMSBkb21haW5zLCBzdXBwbGVtZW50ZWQgYnkgTWljcm9zb2Z0IGJyaWVmaW5ncywgTlQgNS4wIGJldGEgY29kZSByZXZpZXcsIGFuZCBkaXNjdXNzaW9ucyB3aXRoIE5UIHN0YWtlaG9sZGVyIHVzZXJzIGFuZCBzdXBwbGllcnMuIEl0IHJlcHJlc2VudHMgb25lIG9mIHRoZSBtb3N0IHJpZ29yb3VzIGluZGVwZW5kZW50IHByZS1yZWxlYXNlIGFuYWx5c2VzIG9mIGEgbWFqb3IgT1MgdXBncmFkZSBwdWJsaXNoZWQgYnkgYSByZXNlYXJjaCBmaXJtIGluIHRoZSAxOTkwcy4K
+# Microsoft Windows NT 5.0: A Planning Guide
+
+**Aberdeen Group Archival Dataset**
+
+| Field | Value |
+|-------|-------|
+| Author | Aberdeen Group (Wayne Kernochan, lead; 11 contributing analysts) |
+| Date | October 1998 |
+| Type | market-study |
+| Domain | enterprise-operating-systems |
+| Pages | 40 |
+| Original price | $295 |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Archive | https://web.archive.org/web/20000325033248/http://aberdeen.com:80/ab_company/hottopics/nt5/nt5.htm |
+
+## Abstract
+
+This comprehensive multi-disciplinary Aberdeen Group report — compiled by 12 analysts — analyzes Microsoft Windows NT 5.0 (renamed Windows 2000) across ten dimensions including scalability, reliability, development, administration, security, directory services, the Internet, desktop, and storage management. Published October 1998, it predicts NT 5.0 will ship late 1999, warns of uneven benefits and slow arrival, and counsels careful enterprise planning before deployment.
+
+## Data Tables
+
+| File | Rows | Description |
+|------|------|-------------|
+| data/studies.csv | 1 | Study-level metadata with importance/relevance/prescience ratings |
+| data/entities.csv | 4 | Organizations/persons referenced (Aberdeen, Microsoft, Intel, Kernochan) |
+| data/technologies.csv | 12 | Technologies covered (NT 5.0, Active Directory, ZAW, IA-64, MMC, etc.) |
+| data/observations.csv | 25 | Analytical observations across 9 planning dimensions |
+| data/codes.csv | 19 | Controlled vocabulary |
+
+## Key Findings
+
+- Aberdeen predicted NT 5.0 release in late 1999 → **Verified** (RTM Dec 15, 1999)
+- Predicted benefits would be slow and uneven → **Verified** (superseded by XP within 3 years)
+- Warned IA-64 Merced conditional on mass market → **Verified** (Itanium never achieved mass market; discontinued 2021)
+- 9-dimension planning framework remains a transferable OS migration methodology
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+
+# Show framework factors (the 9-dimension planning guide)
+factors = observations[observations['observation_type'] == 'framework-factor']
+print(factors[['metric_name', 'metric_value']].to_string())
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+> Aberdeen Group. (1998). *Microsoft Windows NT 5.0: A Planning Guide*. Aberdeen Group, Inc., Boston, MA. Archived at https://web.archive.org/web/20000325033248/http://aberdeen.com:80/ab_company/hottopics/nt5/nt5.htm. Packaged as Frictionless Data Package, Archive-22 Batch 1, 2026. DOI: [pending]
+
+## Methodology
+
+This study used multi-disciplinary expert analysis across 11 domains, supplemented by Microsoft briefings, NT 5.0 beta code review, and discussions with NT stakeholder users and suppliers. It represents one of the most rigorous independent pre-release analyses of a major OS upgrade published by a research firm in the 1990s.

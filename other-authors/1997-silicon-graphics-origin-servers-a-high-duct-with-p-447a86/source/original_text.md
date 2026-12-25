@@ -1,1 +1,89 @@
-IyBTaWxpY29uIEdyYXBoaWNzIE9yaWdpbiBTZXJ2ZXJzOiBBIEhpZ2hseSBTY2FsYWJsZSBQcm9kdWN0IFdpdGggUG90ZW50aWFsIEZvciBUaGUgRW50ZXJwcmlzZQoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzEwMTUwMDAwMDAqL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3Jlc2VhcmNoL2Fic3RyYWN0LyAoVm9sdW1lIDEwL051bWJlciAxOCkKPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAxOTk3LTAxLTAxCj4gQXV0aG9yOiBBYmVyZGVlbiBHcm91cCAoV2F5bmUgS2Vybm9jaGFuKQoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0Cgo+ICoqW09DUiBxdWFsaXR5OiBhYnN0cmFjdC1vbmx5IOKAlCBzb3VyY2UgZG9jdW1lbnQgaXMgYSBzaG9ydCBhYnN0cmFjdCAoMjY3IHdvcmRzKTsgZnVsbCBzdHVkeSB0ZXh0IHdhcyBub3QgY2FwdHVyZWQgaW4gdGhlIGFyY2hpdmVkIHBhZ2UuIFRoZSBXYXliYWNrIE1hY2hpbmUgVVJMIGluIHRoZSBzb3VyY2UgZmlsZSB3YXMgdHJ1bmNhdGVkLl0qKgoKIyMjIEFic3RyYWN0OiBQcm9kdWN0IFZpZXdwb2ludApWb2x1bWUgMTAvTnVtYmVyIDE4CgoqKlNpbGljb24gR3JhcGhpY3MgT3JpZ2luIFNlcnZlcnM6IEEgSGlnaGx5IFNjYWxhYmxlIFByb2R1Y3QgV2l0aCBQb3RlbnRpYWwgRm9yIFRoZSBFbnRlcnByaXNlKioKClVzZXJzIGltcGxlbWVudGluZyB0b2RheSdzIGRhdGEtaW50ZW5zaXZlIGNvbXBldGl0aXZlLWFkdmFudGFnZSBzb2x1dGlvbnMgc3VjaCBhcyBkYXRhIHdhcmVob3VzZXMsIFdlYiBzaXRlcywgYW5kIGFwcGxpY2F0aW9uIHNlcnZlcnMgYXJlIGZpbmRpbmcgdGhhdCBzY2FsYWJpbGl0eSBpcyB0aGVpciBrZXkgY29uc3RyYWludC4gTW9yZW92ZXIsIHRoZSBuZXcgYXBwbGljYXRpb25zIGRlbWFuZCBtb3JlIHN1cHBvcnQgZm9yIGNvbXBsZXggZGF0YSBhbmQgb2JqZWN0cyDigJQgaW5jcmVhc2luZyBzeXN0ZW0gbG9hZHMgeWV0IGZ1cnRoZXIuIFNpbmNlIFJEQk1TcywgZGV2ZWxvcG1lbnQgdG9vbHNldHMsIGFuZCBwYWNrYWdlZCBhcHBsaWNhdGlvbnMgYXJlIG1vdmluZyByYXBpZGx5IHRvIGluY29ycG9yYXRlIHRoZSBsYXRlc3QgaW4gc2NhbGFiaWxpdHkgYW5kIG9iamVjdCB0ZWNobm9sb2d5LCB0aGUgc2NhbGFiaWxpdHkgYm90dGxlbmVjayBpcyBiZWdpbm5pbmcgdG8gYmUgdGhlIHNlcnZlciBoYXJkd2FyZS4KCkVudGVyIFNpbGljb24gR3JhcGhpY3MsIEluYy4sIGEgbG9uZy10aW1lIHBvd2VyaG91c2UgaW4gdGhlIHRlY2huaWNhbCB3b3Jrc3RhdGlvbiBhcmVuYSB0aGF0IGlzIGxldmVyYWdpbmcgaXRzIHRlY2hub2xvZ3kgc3RyZW5ndGhzIGluIGRlc2t0b3AgYW5kIHN1cGVyY29tcHV0aW5nIG1hcmtldHMgdG8gZGVsaXZlciBwb3dlcmZ1bCBuZXcgc2VydmVyIHRlY2hub2xvZ3ksIGluY2x1ZGluZyBWTE0gYW5kIGNvbXBsZXgtZGF0YSBzdXBwb3J0LCBhIGhpZ2gtYmFuZHdpZHRoIGJ1cywgYW5kIGZ1c2lvbiB0ZWNobm9sb2d5LiBVc2VycyB2aWV3IFNpbGljb24gR3JhcGhpY3MnIHNlcnZlcnMgYXMgZXhjZXB0aW9uYWxseSBoaWdoLXBlcmZvcm1hbmNlIGFuZCBzY2FsYWJsZSDigJQgYW5kIGEgcmVjZW50IGJhcm5idXJuZXIgVFBDLUMgYmVuY2htYXJrIHByb3ZlcyB0aGUgcG9pbnQuIFJlY29nbml6aW5nIGl0cyBpbmNyZWFzaW5nIHNoaWZ0IHRvIGNvbW1lcmNpYWwgcmV2ZW51ZXMsIFNpbGljb24gR3JhcGhpY3MgaXMgYmVnaW5uaW5nIGFuIGFsbC1vdXQgcHVzaCB0byBmb2N1cyBtb3JlIG9uIGVudGVycHJpc2Utc2NhbGUgYnVzaW5lc3MgY3VzdG9tZXJzLCBpbmNsdWRpbmcgaW1wcm92ZW1lbnRzIGluIElTIHN1cHBvcnQgYW5kIHNlcnZpY2UgYW5kIG1vcmUgY3VzdG9taXphdGlvbiBmb3IgdmVydGljYWwgbWFya2V0cyB3aGVyZSBpdCBpcyBwYXJ0aWN1bGFybHkgc3Ryb25nLCBzdWNoIGFzIGZpbmFuY2lhbCBhbmQgdGVsZWNvbW11bmljYXRpb25zLgoKQXMgaXQgb3ZlcmNvbWVzIGl0cyBleHBlcmllbmNlIGFuZCBwYXN0IHRlY2huaWNhbC13b3Jrc3RhdGlvbiBjdWx0dXJlLCBTaWxpY29uIEdyYXBoaWNzIHNlcnZlcnMgY291bGQgYmVjb21lIGFuIGF0dHJhY3RpdmUgYWx0ZXJuYXRpdmUgaW4gc3VjaCBrZXkgbmV3IGhpZ2gtZW5kIGFwcGxpY2F0aW9ucyBhcyBkYXRhIHdhcmVob3VzZXMsIFdlYiBzZXJ2ZXJzLCBhbmQgZW50ZXJwcmlzZSBhcHBsaWNhdGlvbnMgYnVpbHQgdXNpbmcgb2JqZWN0LXJlbGF0aW9uYWwgREJNU3MuIFRoZXJlZm9yZSwgQWJlcmRlZW4gc3VnZ2VzdHMgdGhhdCBJUyBidXllcnMga2VlcCBhIGNsb3NlciBleWUgb24gU2lsaWNvbiBHcmFwaGljcyBzZXJ2ZXJzIGFuZCBzb2x1dGlvbnMgaW4gdGhlaXIgYnV5aW5nIGRlY2lzaW9ucyBmb3Igd2hpY2ggcGVyZm9ybWFuY2UgaXMgdGhlIG1haW4gY3JpdGVyaW9uLgoKKipXYXluZSBLZXJub2NoYW4qKgpDb250YWN0IEFiZXJkZWVuCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IHNpbGljb24tZ3JhcGhpY3Mtb3JpZ2luLXNlcnZlcnMtYS1oaWdoLWR1Y3Qtd2l0aC1wLTQ0N2E4NiB8CnwgdGl0bGUgfCBTaWxpY29uIEdyYXBoaWNzIE9yaWdpbiBTZXJ2ZXJzOiBBIEhpZ2hseSBTY2FsYWJsZSBQcm9kdWN0IFdpdGggUG90ZW50aWFsIEZvciBUaGUgRW50ZXJwcmlzZSB8CnwgYXV0aG9yIHwgQWJlcmRlZW4gR3JvdXAgKFdheW5lIEtlcm5vY2hhbikgfAp8IGRhdGUgfCAxOTk3LTAxLTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IGVudGVycHJpc2Utc2VydmVyLWFyY2hpdGVjdHVyZXMgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMgfAp8IHNvdXJjZV9maWxlIHwgMTk5NyBTaWxpY29uIEdyYXBoaWNzIE9yaWdpbiBTZXJ2ZXJzXyBBIEhpZ2guLi5kdWN0IFdpdGggUG90ZW50aWFsIEZvciBUaGUgRW50ZXJwcmlzZSBwdnAucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgYXNzZXNzZXMgU2lsaWNvbiBHcmFwaGljcycgT3JpZ2luIHNlcnZlciBsaW5lIGFzIGEgaGlnaGx5IHNjYWxhYmxlIHBsYXRmb3JtIHdpdGggc2lnbmlmaWNhbnQgcG90ZW50aWFsIGZvciBjb21tZXJjaWFsIGVudGVycHJpc2UgdXNlIGNhc2VzIGluY2x1ZGluZyBkYXRhIHdhcmVob3VzZXMsIHdlYiBzZXJ2ZXJzLCBhbmQgb2JqZWN0LXJlbGF0aW9uYWwgZGF0YWJhc2UgYXBwbGljYXRpb25zLiBBYmVyZGVlbiBjaXRlcyBTR0kncyBUUEMtQyBiZW5jaG1hcmsgcmVzdWx0cyBhbmQgVkxNL2NvbXBsZXgtZGF0YSBjYXBhYmlsaXRpZXMgYXMgdGVjaG5pY2FsIHN0cmVuZ3RocywgYnV0IG5vdGVzIFNHSSBtdXN0IG92ZXJjb21lIGl0cyB0ZWNobmljYWwtd29ya3N0YXRpb24gY3VsdHVyZSBhbmQgaW1wcm92ZSBJUyBzdXBwb3J0L3NlcnZpY2UgdG8gY29tcGV0ZSBpbiBjb21tZXJjaWFsIGVudGVycHJpc2UgbWFya2V0cy4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IG1lZGl1bSB8IEFiZXJkZWVuJ3MgZWFybHkgYXNzZXNzbWVudCBvZiBTR0kgT3JpZ2luIHNlcnZlcnMgZm9yIGNvbW1lcmNpYWwgZW50ZXJwcmlzZSB1c2Ugd2FzIGhpc3RvcmljYWxseSBzaWduaWZpY2FudCDigJQgaXQgaWRlbnRpZmllZCBTR0kncyBjb3JlIHRlY2huaWNhbCBzdHJlbmd0aHMgYnV0IGFsc28gdGhlIGN1bHR1cmFsL2dvLXRvLW1hcmtldCBiYXJyaWVycyB0aGF0IHVsdGltYXRlbHkgbGltaXRlZCBjb21tZXJjaWFsIHN1Y2Nlc3MuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbG93IHwgU0dJIGZpbGVkIENoYXB0ZXIgMTEgYmFua3J1cHRjeSBpbiAyMDA2LCB3YXMgYWNxdWlyZWQgYnkgUmFja2FibGUgU3lzdGVtcyBpbiAyMDA5LCBhbmQgYWNxdWlyZWQgYnkgSFBFIGluIDIwMTY7IHRoZSBzcGVjaWZpYyBPcmlnaW4gc2VydmVyIGxpbmUgaXMgbG9uZyBvYnNvbGV0ZS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbWVkaXVtIHwgQWJlcmRlZW4gcHJlZGljdGVkIFNHSSBzZXJ2ZXJzIGNvdWxkIGJlY29tZSBhdHRyYWN0aXZlIGZvciBoaWdoLWVuZCBkYXRhIHdhcmVob3VzZS93ZWIvT1JEQk1TIGFwcGxpY2F0aW9ucyBpZiBTR0kgb3ZlcmNhbWUgaXRzIHdvcmtzdGF0aW9uIGN1bHR1cmUg4oCUIFNHSSBmYWlsZWQgdG8gb3ZlcmNvbWUgdGhlc2UgYmFycmllcnMgYW5kIHdlbnQgYmFua3J1cHQ7IHRoZSB0ZWNobmljYWwgcHJlZGljdGlvbiB3YXMgY29ycmVjdCBidXQgdGhlIGdvLXRvLW1hcmtldCBwcmVkaWN0aW9uIHByb3ZlZCBvcHRpbWlzdGljLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIFNHSSBlbnRlcnByaXNlIHZpYWJpbGl0eQotICoqQ2xhaW1lZDoqKiBTR0kgc2VydmVycyBjb3VsZCBiZWNvbWUgYW4gYXR0cmFjdGl2ZSBhbHRlcm5hdGl2ZSBmb3IgZGF0YSB3YXJlaG91c2VzLCB3ZWIgc2VydmVycywgYW5kIE9SREJNUyBhcHBsaWNhdGlvbnMgYXMgU0dJIG92ZXJjb21lcyBpdHMgd29ya3N0YXRpb24gY3VsdHVyZQotICoqWWVhcjoqKiAxOTk3Ci0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogU0dJIGVudGVycHJpc2UgbWFya2V0IG91dGNvbWUKLSAqKlJlc3VsdDoqKiBTR0kgZmlsZWQgQ2hhcHRlciAxMSBiYW5rcnVwdGN5IE1heSAyMDA2OyBmYWlsZWQgdG8gb3ZlcmNvbWUgd29ya3N0YXRpb24tY3VsdHVyZSBhbmQgZW50ZXJwcmlzZSBzdXBwb3J0IGJhcnJpZXJzOyBjb21tb2RpdHkgTGludXgvSW50ZWwgY2x1c3RlcnMgZGlzcGxhY2VkIGhpZ2gtZW5kIFVuaXggc2VydmVyczsgYWNxdWlyZWQgYnkgUmFja2FibGUgU3lzdGVtcyAyMDA5LCB0aGVuIEhQRSAyMDE2Ci0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBBYmVyZGVlbiBjb3JyZWN0bHkgaWRlbnRpZmllZCB0aGUgYmFycmllcnM7IFNHSSB3YXMgdW5hYmxlIHRvIHN1cm1vdW50IHRoZW07IHRoZSBjb25kaXRpb25hbCBwcmVkaWN0aW9uIHByb3ZlZCBwZXNzaW1pc3RpYyB3YXMgY29ycmVjdAoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDIpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IFNpbGljb24gR3JhcGhpY3MgSW5jLiAoU0dJKSB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFJhY2thYmxlIFN5c3RlbXMgKDIwMDkpIOKGkiBIUEUgKDIwMTYpIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhDTCBUZWNobm9sb2dpZXMgLyBIYXJ0ZS1IYW5rcyB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDMpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFNHSSBPcmlnaW4gU2VydmVycyB8IHBsYXRmb3JtIHwgU0dJIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgT2JqZWN0LVJlbGF0aW9uYWwgREJNUyB8IGFwcGxpY2F0aW9uIHwgTXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgVFBDLUMgQmVuY2htYXJrIHwgZnJhbWV3b3JrIHwgVFBDIHwgbWF0dXJlIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTEKLSBCeSB0eXBlOiB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDIpLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMSksIGZyYW1ld29yay1mYWN0b3IgKDMpLCB2aWFiaWxpdHktcHJlZGljdGlvbiAoMSksIGFjdHVhbC1vdXRjb21lICgxKSwgZXhwZXJ0LW9waW5pb24gKDEpLCBiZW5jaG1hcmstcmVzdWx0ICgxKSwgbWFya2V0LWRhdGEgKDEpCg==
+# Silicon Graphics Origin Servers: A Highly Scalable Product With Potential For The Enterprise
+
+> Archived from: https://web.archive.org/web/19971015000000*/http://www.aberdeen.com:80/research/abstract/ (Volume 10/Number 18)
+> Original publication date: 1997-01-01
+> Author: Aberdeen Group (Wayne Kernochan)
+
+---
+
+## Original Document Text
+
+> **[OCR quality: abstract-only — source document is a short abstract (267 words); full study text was not captured in the archived page. The Wayback Machine URL in the source file was truncated.]**
+
+### Abstract: Product Viewpoint
+Volume 10/Number 18
+
+**Silicon Graphics Origin Servers: A Highly Scalable Product With Potential For The Enterprise**
+
+Users implementing today's data-intensive competitive-advantage solutions such as data warehouses, Web sites, and application servers are finding that scalability is their key constraint. Moreover, the new applications demand more support for complex data and objects — increasing system loads yet further. Since RDBMSs, development toolsets, and packaged applications are moving rapidly to incorporate the latest in scalability and object technology, the scalability bottleneck is beginning to be the server hardware.
+
+Enter Silicon Graphics, Inc., a long-time powerhouse in the technical workstation arena that is leveraging its technology strengths in desktop and supercomputing markets to deliver powerful new server technology, including VLM and complex-data support, a high-bandwidth bus, and fusion technology. Users view Silicon Graphics' servers as exceptionally high-performance and scalable — and a recent barnburner TPC-C benchmark proves the point. Recognizing its increasing shift to commercial revenues, Silicon Graphics is beginning an all-out push to focus more on enterprise-scale business customers, including improvements in IS support and service and more customization for vertical markets where it is particularly strong, such as financial and telecommunications.
+
+As it overcomes its experience and past technical-workstation culture, Silicon Graphics servers could become an attractive alternative in such key new high-end applications as data warehouses, Web servers, and enterprise applications built using object-relational DBMSs. Therefore, Aberdeen suggests that IS buyers keep a closer eye on Silicon Graphics servers and solutions in their buying decisions for which performance is the main criterion.
+
+**Wayne Kernochan**
+Contact Aberdeen
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | silicon-graphics-origin-servers-a-high-duct-with-p-447a86 |
+| title | Silicon Graphics Origin Servers: A Highly Scalable Product With Potential For The Enterprise |
+| author | Aberdeen Group (Wayne Kernochan) |
+| date | 1997-01-01 |
+| type | market-study |
+| subject_domain | enterprise-server-architectures |
+| methodology | industry-analysis |
+| source_file | 1997 Silicon Graphics Origin Servers_ A High...duct With Potential For The Enterprise pvp.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group assesses Silicon Graphics' Origin server line as a highly scalable platform with significant potential for commercial enterprise use cases including data warehouses, web servers, and object-relational database applications. Aberdeen cites SGI's TPC-C benchmark results and VLM/complex-data capabilities as technical strengths, but notes SGI must overcome its technical-workstation culture and improve IS support/service to compete in commercial enterprise markets.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Aberdeen's early assessment of SGI Origin servers for commercial enterprise use was historically significant — it identified SGI's core technical strengths but also the cultural/go-to-market barriers that ultimately limited commercial success. |
+| **Relevance** | low | SGI filed Chapter 11 bankruptcy in 2006, was acquired by Rackable Systems in 2009, and acquired by HPE in 2016; the specific Origin server line is long obsolete. |
+| **Prescience** | medium | Aberdeen predicted SGI servers could become attractive for high-end data warehouse/web/ORDBMS applications if SGI overcame its workstation culture — SGI failed to overcome these barriers and went bankrupt; the technical prediction was correct but the go-to-market prediction proved optimistic. |
+
+### Prescience Detail
+
+**Prediction 1:** SGI enterprise viability
+- **Claimed:** SGI servers could become an attractive alternative for data warehouses, web servers, and ORDBMS applications as SGI overcomes its workstation culture
+- **Year:** 1997
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** SGI enterprise market outcome
+- **Result:** SGI filed Chapter 11 bankruptcy May 2006; failed to overcome workstation-culture and enterprise support barriers; commodity Linux/Intel clusters displaced high-end Unix servers; acquired by Rackable Systems 2009, then HPE 2016
+- **Confidence:** verified
+- **Notes:** Aberdeen correctly identified the barriers; SGI was unable to surmount them; the conditional prediction proved pessimistic was correct
+
+### Entities Referenced (2)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Silicon Graphics Inc. (SGI) | company | acquired | Rackable Systems (2009) → HPE (2016) |
+| Aberdeen Group | firm | acquired | HCL Technologies / Harte-Hanks |
+
+### Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| SGI Origin Servers | platform | SGI | emerging | obsolete |
+| Object-Relational DBMS | application | Multiple | emerging | active |
+| TPC-C Benchmark | framework | TPC | mature | active |
+
+### Observation Summary
+
+- Total observations: 11
+- By type: technology-assessment (2), strategy-classification (1), framework-factor (3), viability-prediction (1), actual-outcome (1), expert-opinion (1), benchmark-result (1), market-data (1)

@@ -3,6 +3,6 @@
 "intel-pentium-4-prescott","Intel Pentium 4 Prescott (90nm)","platform","Intel","2004-2007","emerging","obsolete","intel-idf-pk-notes-3-6666da","Demoed with PCI Express graphics; Q4 ship."
 "btx-form-factor","Balanced Technology Extended (BTX)","platform","Intel","2004-2007","emerging","obsolete","intel-idf-pk-notes-3-6666da","Quiet, small form factor 'Bigwater'; instant on-off; resilient power. Failed commercially."
 "pci-express","PCI Express","protocol","PCI-SIG","2004-present","emerging","active","intel-idf-pk-notes-3-6666da","Graphics demonstrated with Prescott."
-"mpeg2","MPEG-2 video codec","protocol","MPEG/ISO","1994-present","mature","legacy","intel-idf-pk-notes-3-6666da","Source format being transcoded in iCube demo."
+"mpeg2-compression","MPEG-2 video codec","protocol","MPEG/ISO","1994-present","mature","legacy","intel-idf-pk-notes-3-6666da","Source format being transcoded in iCube demo."
 "mpeg4","MPEG-4 video codec","protocol","MPEG/ISO","2000-present","emerging","mature","intel-idf-pk-notes-3-6666da","Target format for real-time transcoding."
 "dtcp-ip","DTCP over IP (Digital Transmission Content Protection)","protocol","DTLA","2003-present","emerging","active","intel-idf-pk-notes-3-6666da","PKI-based authentication → unlock → unscramble → decompress for home network video."

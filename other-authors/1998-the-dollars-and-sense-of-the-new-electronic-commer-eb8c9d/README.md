@@ -1,1 +1,73 @@
-IyBUaGUgRG9sbGFycyBhbmQgU2Vuc2Ugb2YgdGhlIE5ldyBFbGVjdHJvbmljIENvbW1lcmNlOiBCdXNpbmVzcy10by1CdXNpbmVzcyBFbGVjdHJvbmljIENvbW1lcmNlIGluIFRyYW5zaXRpb24KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IGRvbGxhcnMtYW5kLXNlbnNlLWIyYi1lYy1lYjhjOWQgfAp8ICoqQXV0aG9yKiogfCBBYmVyZGVlbiBHcm91cCAoRGF2aWQgQWxzY2h1bGVyKSB8CnwgKipEYXRlKiogfCAxOTk4IHwKfCAqKlR5cGUqKiB8IE1hcmtldCBTdHVkeSB8CnwgKipEb21haW4qKiB8IEIyQiBFbGVjdHJvbmljIENvbW1lcmNlIHwKfCAqKkxpY2Vuc2UqKiB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgKipTb3VyY2UgQXJjaGl2ZSoqIHwgW1dheWJhY2sgTWFjaGluZV0oaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDEyMDQ0OTU2L2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfcmVwb3J0cy9lY29tYS5odG0pIHwKCiMjIEFic3RyYWN0CgpUaGlzIDExNS1wYWdlIEFiZXJkZWVuIEdyb3VwIHJlcG9ydCBieSBhbmFseXN0IERhdmlkIEFsc2NodWxlciBleGFtaW5lcyB0aGUgdHJhbnNpdGlvbiBpbiBCMkIgZWxlY3Ryb25pYyBjb21tZXJjZSBmcm9tIHRyYWRpdGlvbmFsIEVESS9FRlQgc3lzdGVtcyB0byBpbnRlcm5ldC1iYXNlZCBjb21tZXJjZSBwbGF0Zm9ybXMuIFRoZSBzdHVkeSBwcm9maWxlcyAxNyBzdXBwbGllciBvcmdhbml6YXRpb25zIHdpdGhpbiBhbiBhbmFseXRpY2FsIGZyYW1ld29yayBvZiBFQyBjYXBhYmlsaXRpZXMsIGNvdmVyaW5nIHRoZSBmdWxsIHRlY2hub2xvZ3kgc3BlY3RydW0gZnJvbSBFREkgVkFOcyB0aHJvdWdoIGVtZXJnaW5nIGludGVybmV0IGNvbW1lcmNlIHBsYXRmb3Jtcy4gSXQgaW50cm9kdWNlZCB0aGUgY29uY2VwdCBvZiBJbmZpbml0ZSBSZXNvdXJjZSBQbGFubmluZyBhcyB0aGUgcHJvbWlzZSBvZiB0aGUgbmV3IEVDLgoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgRG9jdW1lbnRlZCB0aGUgcGl2b3RhbCAxOTk4IEVESS10by1pbnRlcm5ldCBCMkIgY29tbWVyY2UgdHJhbnNpdGlvbiBhdCB0aGUgaW5mbGVjdGlvbiBwb2ludDsgZmlyc3QgY29tcHJlaGVuc2l2ZSBBYmVyZGVlbiBmcmFtZXdvcmsgZm9yIGV2YWx1YXRpbmcgbmFzY2VudCBpbnRlcm5ldCBFQyBtYXJrZXQuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgRnJhbWV3b3JrIGRpc3Rpbmd1aXNoaW5nIHRyYWRpdGlvbmFsIEVESSBmcm9tIGludGVybmV0LWJhc2VkIEVDIHJlbWFpbnMgaGlzdG9yaWNhbGx5IGluc3RydWN0aXZlOyBkaXJlY3RseSBhbmNlc3RyYWwgdG8gbW9kZXJuIEVESS9BUEkgaW50ZWdyYXRpb24gcGxhdGZvcm1zLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgSW50ZXJuZXQgY29tbWVyY2UgZGlzcGxhY2VkIEVESSBhcyBwcmVkaWN0ZWQ7IENvbW1lcmNlIE9uZSB3ZW50IGJhbmtydXB0ICgyMDA0KTsgQXJpYmEgYWNxdWlyZWQgYnkgU0FQICgyMDEyKTsgdHJhZGluZyBwYXJ0bmVyIGludGVncmF0aW9uIGNvbXBsZXhpdHkgcHJvdmVkIHRvIGJlIHRoZSBjZW50cmFsIGNoYWxsZW5nZS4gfAoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IFN0dWRpZXMgfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHkgbWV0YWRhdGEgd2l0aCBhc3Nlc3NtZW50cyB8CnwgRW50aXRpZXMgfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgMjEgfCBPcmdhbml6YXRpb25zIG1lbnRpb25lZCB8CnwgVGVjaG5vbG9naWVzIHwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCA4IHwgVGVjaG5vbG9naWVzIGFuYWx5emVkIHwKfCBPYnNlcnZhdGlvbnMgfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDI1IHwgRXh0cmFjdGVkIGFuYWx5dGljYWwgY2xhaW1zIHwKfCBDb2RlcyB8IGBkYXRhL2NvZGVzLmNzdmAgfCAxOCB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSB8CgojIyBMb2FkIEV4YW1wbGUgKFB5dGhvbikKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCgpzdHVkaWVzID0gcGQucmVhZF9jc3YoJ2RhdGEvc3R1ZGllcy5jc3YnKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdignZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykKCnByaW50KGYiU3R1ZHk6IHtzdHVkaWVzLmlsb2NbMF1bJ3RpdGxlJ119IikKcHJpbnQoZiJQcmVzY2llbmNlOiB7c3R1ZGllcy5pbG9jWzBdWydwcmVzY2llbmNlJ119IikKcHJpbnQob2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10udmFsdWVfY291bnRzKCkpCmBgYAoKIyMgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIFJ1biBEZW1vIEFuYWx5c2lzCgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgojIyBDaXRhdGlvbgoKYGBgCkFsc2NodWxlciwgRC4gLyBBYmVyZGVlbiBHcm91cC4gKDE5OTgpLiBUaGUgRG9sbGFycyBhbmQgU2Vuc2Ugb2YgdGhlIE5ldyBFbGVjdHJvbmljIENvbW1lcmNlOgpCdXNpbmVzcy10by1CdXNpbmVzcyBFbGVjdHJvbmljIENvbW1lcmNlIGluIFRyYW5zaXRpb24uIEFiZXJkZWVuIEdyb3VwLCBPbmUgQm9zdG9uIFBsYWNlLCBCb3N0b24sIE1BIDAyMTA4LgpBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDEyMDQ0OTU2L2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfcmVwb3J0cy9lY29tYS5odG0KRGF0YXNldCBET0k6IFtwZW5kaW5nIFplbm9kbyBkZXBvc2l0XQpgYGAKCiMjIE1ldGhvZG9sb2d5CgpGb3VyIG1vbnRocyBvZiBwcmltYXJ5IGZpZWxkIHJlc2VhcmNoIChpbnRlcnZpZXdzIHdpdGggMTcrIEVDIHN1cHBsaWVycyBhbmQgZW5kLXVzZXIgb3JnYW5pemF0aW9ucyk7IGNvbXBldGl0aXZlIHByb2ZpbGluZyBvZiAxNyBFQyBhdXRvbWF0aW9uIHN1cHBsaWVyczsgaW5kdXN0cnkgYW5hbHlzaXMgb2YgRURJL2ludGVybmV0IGNvbW1lcmNlIG1hcmtldCB0cmFuc2l0aW9uOyBpbmNsdWRlcyBxdWFudGl0YXRpdmUgRURJIG1hcmtldCBzaXppbmcgKEZpZ3VyZSA2LCA3LCA4KS4K
+# The Dollars and Sense of the New Electronic Commerce: Business-to-Business Electronic Commerce in Transition
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | dollars-and-sense-b2b-ec-eb8c9d |
+| **Author** | Aberdeen Group (David Alschuler) |
+| **Date** | 1998 |
+| **Type** | Market Study |
+| **Domain** | B2B Electronic Commerce |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Source Archive** | [Wayback Machine](https://web.archive.org/web/19991012044956/http://aberdeen.com:80/ab_reports/ecoma.htm) |
+
+## Abstract
+
+This 115-page Aberdeen Group report by analyst David Alschuler examines the transition in B2B electronic commerce from traditional EDI/EFT systems to internet-based commerce platforms. The study profiles 17 supplier organizations within an analytical framework of EC capabilities, covering the full technology spectrum from EDI VANs through emerging internet commerce platforms. It introduced the concept of Infinite Resource Planning as the promise of the new EC.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Documented the pivotal 1998 EDI-to-internet B2B commerce transition at the inflection point; first comprehensive Aberdeen framework for evaluating nascent internet EC market. |
+| **Relevance** | medium | Framework distinguishing traditional EDI from internet-based EC remains historically instructive; directly ancestral to modern EDI/API integration platforms. |
+| **Prescience** | high | Internet commerce displaced EDI as predicted; Commerce One went bankrupt (2004); Ariba acquired by SAP (2012); trading partner integration complexity proved to be the central challenge. |
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | `data/studies.csv` | 1 | Study metadata with assessments |
+| Entities | `data/entities.csv` | 21 | Organizations mentioned |
+| Technologies | `data/technologies.csv` | 8 | Technologies analyzed |
+| Observations | `data/observations.csv` | 25 | Extracted analytical claims |
+| Codes | `data/codes.csv` | 18 | Controlled vocabulary |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+
+print(f"Study: {studies.iloc[0]['title']}")
+print(f"Prescience: {studies.iloc[0]['prescience']}")
+print(observations['observation_type'].value_counts())
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+```
+Alschuler, D. / Aberdeen Group. (1998). The Dollars and Sense of the New Electronic Commerce:
+Business-to-Business Electronic Commerce in Transition. Aberdeen Group, One Boston Place, Boston, MA 02108.
+Archived: https://web.archive.org/web/19991012044956/http://aberdeen.com:80/ab_reports/ecoma.htm
+Dataset DOI: [pending Zenodo deposit]
+```
+
+## Methodology
+
+Four months of primary field research (interviews with 17+ EC suppliers and end-user organizations); competitive profiling of 17 EC automation suppliers; industry analysis of EDI/internet commerce market transition; includes quantitative EDI market sizing (Figure 6, 7, 8).

@@ -1,5 +1,5 @@
 "tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
-"t88-01","IBM 3090 Mainframe","mainframe-computer","IBM","1985-1994","current","legacy/retired","1988-encore-oltp-market-tps-needs-deee45","IBM 3090-180J cited at $8M 5-year lifecycle cost; ~40 TPS with CICS/DB2. Replaced by System 390/zSeries."
+"ibm-3090","IBM 3090 Mainframe","mainframe-computer","IBM","1985-1994","current","legacy/retired","1988-encore-oltp-market-tps-needs-deee45","IBM 3090-180J cited at $8M 5-year lifecycle cost; ~40 TPS with CICS/DB2. Replaced by System 390/zSeries."
 "t88-02","Encore Series 90 (Commercial)","parallel-minicomputer","Encore Computer","1988-1994","pre-release","discontinued","1988-encore-oltp-market-tps-needs-deee45","Proposed commercial OLTP system based on 32-way UNIX SMP. Never achieved commercial success."
 "t88-03","CICS","transaction-processing-monitor","IBM","1968-present","current","active","1988-encore-oltp-market-tps-needs-deee45","IBM Customer Information Control System; dominant TP monitor for mainframe OLTP."
 "t88-04","DB2","relational-database","IBM","1983-present","current","active","1988-encore-oltp-market-tps-needs-deee45","IBM's mainframe relational database; performance limitations cited for decision support workloads at time."

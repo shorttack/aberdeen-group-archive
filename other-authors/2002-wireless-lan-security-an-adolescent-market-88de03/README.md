@@ -1,1 +1,78 @@
-IyBXaXJlbGVzcyBMQU4gU2VjdXJpdHk6IEFuIEFkb2xlc2NlbnQgTWFya2V0CgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUg4oCUIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgdjEzKioKCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IFN0dWR5IElEIHwgMjAwMi13aXJlbGVzcy1sYW4tc2VjdXJpdHktYW4tYWRvbGVzY2VudC1tYXJrZXQtODhkZTAzIHwKfCBUaXRsZSB8IFdpcmVsZXNzIExBTiBTZWN1cml0eTogQW4gQWRvbGVzY2VudCBNYXJrZXQgfAp8IEF1dGhvciB8IEVyaWMgSGVtbWVuZGluZ2VyIHwKfCBEYXRlIHwgT2N0b2JlciAyMDAyIHwKfCBUeXBlIHwgbWFya2V0LXN0dWR5IHwKfCBEb21haW4gfCBuZXR3b3JrLXNlY3VyaXR5IHwKfCBNZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIHRlY2hub2xvZ3ktYXNzZXNzbWVudCwgZXhwZXJ0LW9waW5pb24gfAp8IExpY2Vuc2UgfCBDQy1CWS00LjAgfAp8IEltcG9ydGFuY2UgfCBoaWdoIHwKfCBSZWxldmFuY2UgfCBtZWRpdW0gfAp8IFByZXNjaWVuY2UgfCBtZWRpdW0gfAoKIyMgQWJzdHJhY3QKClRoaXMgSW5TaWdodCBhZGRyZXNzZXMgdGhlIGNoYWxsZW5nZSBJVCBkZWNpc2lvbi1tYWtlcnMgZmFjZSBpbiBzZWN1cmluZyB3aXJlbGVzcyBMQU4gZW52aXJvbm1lbnRzIGFuZCBpZGVudGlmaWVzIHRocmVlIGNyaXRpY2FsIGNhcGFiaWxpdGllczogVlBOcywgcGVyc29uYWwgZmlyZXdhbGxzLCBhbmQgc2VhbWxlc3MgV0FQIGhhbmQtb2ZmIHNvbHV0aW9ucy4gVGhlIHN0dWR5IHByb2ZpbGVzIHRoZSBlbWVyZ2luZyBXTEFOIHNlY3VyaXR5IHZlbmRvciBsYW5kc2NhcGUgaW5jbHVkaW5nIEFpckRlZmVuc2UsIEJsdWUgU29ja2V0LCBDcmFuaXRlLCBFY3V0ZWwsIEZvcnRyZXNzIFRlY2hub2xvZ2llcywgUmVlZkVkZ2UsIGFuZCBvdGhlcnMsIGZyYW1pbmcgV0xBTiBzZWN1cml0eSBhcyBhbiBhZG9sZXNjZW50IG1hcmtldCBpbiBuZWVkIG9mIG1hdHVyYXRpb24uCgoqKk5vdGFibGU6KiogVGhpcyBzdHVkeSBwcm9maWxlcyAxMSBzZWN1cml0eSBzdGFydHVwcywgbW9zdCBvZiB3aGljaCB3ZXJlIGFjcXVpcmVkIG9yIGRpc3NvbHZlZCBieSAyMDExLiBJdCByZXByZXNlbnRzIGEgY29tcHJlaGVuc2l2ZSBzbmFwc2hvdCBvZiB0aGUgV0xBTiBzZWN1cml0eSBzdGFydHVwIGVjb3N5c3RlbSBhdCBpdHMgcGVhaywgYmVmb3JlIENpc2NvLCBBcnViYSwgYW5kIE1vdG9yb2xhIGNvbnNvbGlkYXRlZCB0aGUgbWFya2V0LgoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBUYWJsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IHN0dWRpZXMuY3N2IHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggYXNzZXNzbWVudCByYXRpbmdzIHwKfCBlbnRpdGllcy5jc3YgfCAxNiB8IE5hbWVkIG9yZ2FuaXphdGlvbnMgaW5jbHVkaW5nIDExIHNlY3VyaXR5IHN0YXJ0dXBzIHwKfCB0ZWNobm9sb2dpZXMuY3N2IHwgOCB8IFRlY2hub2xvZ2llcyBldmFsdWF0ZWQgaW5jbHVkaW5nIFdFUCwgV1BBLCBWUE4sIFBLSSB8Cnwgb2JzZXJ2YXRpb25zLmNzdiB8IDE4IHwgU3RydWN0dXJlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB3aXRoIG91dGNvbWVzIHwKfCBjb2Rlcy5jc3YgfCAxOSB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSBkZWZpbml0aW9ucyB8CgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvc3R1ZGllcy5jc3YnKSkKZW50aXRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvZW50aXRpZXMuY3N2JykpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS90ZWNobm9sb2dpZXMuY3N2JykpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykpCmNvZGVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL2NvZGVzLmNzdicpKQoKIyBTaG93IHZlbmRvciBmYXRlIHN1bW1hcnkKc3RhdHVzX2NvdW50cyA9IGVudGl0aWVzWydzdGF0dXMnXS52YWx1ZV9jb3VudHMoKQpwcmludCgiRW50aXR5IHN0YXR1cyBicmVha2Rvd246IikKcHJpbnQoc3RhdHVzX2NvdW50cykKCiMgRnJhbWV3b3JrIGZhY3RvcnMKZnJhbWV3b3JrID0gb2JzZXJ2YXRpb25zW29ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddID09ICdmcmFtZXdvcmstZmFjdG9yJ10KcHJpbnQoZiJcblRocmVlLWNhcGFiaWxpdHkgZnJhbWV3b3JrOiIpCmZvciBfLCByb3cgaW4gZnJhbWV3b3JrLml0ZXJyb3dzKCk6CiAgICBwcmludChmIiAgLSB7cm93WydtZXRyaWNfbmFtZSddfToge3Jvd1snbWV0cmljX3ZhbHVlJ119IikKYGBgCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIENpdGF0aW9uCgo+IEhlbW1lbmRpbmdlciwgRS4gKDIwMDIpLiAqV2lyZWxlc3MgTEFOIFNlY3VyaXR5OiBBbiBBZG9sZXNjZW50IE1hcmtldCouIEFiZXJkZWVuIEdyb3VwIEluU2lnaHQsIE9jdG9iZXIgMjAwMi4KPiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMDIwMDkyMjQ4L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzEwLzEwMDIwMDE3Lmh0bQo+IERhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gcmVnaXN0cmF0aW9uXQo+IExpY2Vuc2U6IENDLUJZLTQuMCBodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLwoKIyMgTWV0aG9kb2xvZ3kgU3VtbWFyeQoKVGhpcyBBYmVyZGVlbiBJblNpZ2h0IGVtcGxveWVkIGNvbXBldGl0aXZlIHByb2ZpbGluZyBhbmQgaW5kdXN0cnkgYW5hbHlzaXMgdG8gZXZhbHVhdGUgdGhlIGZyYWdtZW50ZWQgV0xBTiBzZWN1cml0eSB2ZW5kb3IgbGFuZHNjYXBlIGluIE9jdG9iZXIgMjAwMi4gVGhlIHN0dWR5J3MgdGhyZWUtY2FwYWJpbGl0eSBmcmFtZXdvcmsgKFZQTiArIHBlcnNvbmFsIGZpcmV3YWxsICsgc2VhbWxlc3MgV0FQIGhhbmRvZmYpIHByb3ZpZGVkIGEgc3RydWN0dXJlZCBwcm9jdXJlbWVudCBndWlkZSBmb3IgSVQgZGVjaXNpb24tbWFrZXJzLiBUaGUgc3R1ZHkgY29ycmVjdGx5IGFudGljaXBhdGVkIG1hcmtldCBjb25zb2xpZGF0aW9uLCB3aXRoIG1vc3QgaWRlbnRpZmllZCBzdGFydHVwcyBhYnNvcmJlZCBieSBpbmN1bWJlbnRzIHdpdGhpbiBhIGRlY2FkZS4K
+# Wireless LAN Security: An Adolescent Market
+
+**Aberdeen Group Archive — Frictionless Data Package v13**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2002-wireless-lan-security-an-adolescent-market-88de03 |
+| Title | Wireless LAN Security: An Adolescent Market |
+| Author | Eric Hemmendinger |
+| Date | October 2002 |
+| Type | market-study |
+| Domain | network-security |
+| Methodology | industry-analysis, competitive-profiling, technology-assessment, expert-opinion |
+| License | CC-BY-4.0 |
+| Importance | high |
+| Relevance | medium |
+| Prescience | medium |
+
+## Abstract
+
+This InSight addresses the challenge IT decision-makers face in securing wireless LAN environments and identifies three critical capabilities: VPNs, personal firewalls, and seamless WAP hand-off solutions. The study profiles the emerging WLAN security vendor landscape including AirDefense, Blue Socket, Cranite, Ecutel, Fortress Technologies, ReefEdge, and others, framing WLAN security as an adolescent market in need of maturation.
+
+**Notable:** This study profiles 11 security startups, most of which were acquired or dissolved by 2011. It represents a comprehensive snapshot of the WLAN security startup ecosystem at its peak, before Cisco, Aruba, and Motorola consolidated the market.
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata with assessment ratings |
+| entities.csv | 16 | Named organizations including 11 security startups |
+| technologies.csv | 8 | Technologies evaluated including WEP, WPA, VPN, PKI |
+| observations.csv | 18 | Structured analytical observations with outcomes |
+| codes.csv | 19 | Controlled vocabulary definitions |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+# Show vendor fate summary
+status_counts = entities['status'].value_counts()
+print("Entity status breakdown:")
+print(status_counts)
+
+# Framework factors
+framework = observations[observations['observation_type'] == 'framework-factor']
+print(f"\nThree-capability framework:")
+for _, row in framework.iterrows():
+    print(f"  - {row['metric_name']}: {row['metric_value']}")
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Hemmendinger, E. (2002). *Wireless LAN Security: An Adolescent Market*. Aberdeen Group InSight, October 2002.
+> Archived: https://web.archive.org/web/20021020092248/http://www.aberdeen.com:80/ab_abstracts/2002/10/10020017.htm
+> Dataset DOI: [pending Zenodo registration]
+> License: CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+
+## Methodology Summary
+
+This Aberdeen InSight employed competitive profiling and industry analysis to evaluate the fragmented WLAN security vendor landscape in October 2002. The study's three-capability framework (VPN + personal firewall + seamless WAP handoff) provided a structured procurement guide for IT decision-makers. The study correctly anticipated market consolidation, with most identified startups absorbed by incumbents within a decade.

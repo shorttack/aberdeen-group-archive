@@ -1,1 +1,110 @@
-ewogICJuYW1lIjogIndoZW4tZG9lcy1yZW1vdGUtY29udHJvbC1iZW5lZml0LTliZDZlNCIsCiAgInRpdGxlIjogIldoZW4gRG9lcyBSZW1vdGUgQ29udHJvbCBCZW5lZml0IFJlbW90ZSBOb2RlIEFyY2hpdGVjdHVyZT8iLAogICJkZXNjcmlwdGlvbiI6ICJUaGlzIDE5OTcgQWJlcmRlZW4gR3JvdXAgaW1wYWN0IHN0dWR5IGV4YW1pbmVzIHRoZSB0cmFkZS1vZmZzIGJldHdlZW4gcmVtb3RlIG5vZGUgYW5kIHJlbW90ZSBjb250cm9sIGFyY2hpdGVjdHVyZXMgZm9yIGNvcnBvcmF0ZSByZW1vdGUgYWNjZXNzIGF0IHRoZSAyOC44a2JwcyBtb2RlbSBlcmEuIEFiZXJkZWVuJ3MgZW5kLXVzZXIgcmVzZWFyY2ggaWRlbnRpZmllcyBmaXZlIGRlcGxveW1lbnQgY29uZGl0aW9ucyB3aGVyZSByZW1vdGUgY29udHJvbCBvdmVyIHJlbW90ZSBub2RlIGlzIGFkdmFudGFnZW91cywgYW5kIGVuZG9yc2VzIFRyYXZlbGluZyBTb2Z0d2FyZSdzIExhcExpbmsgYXMgdGhlIGVuYWJsaW5nIGh5YnJpZCBzb2x1dGlvbi4iLAogICJ2ZXJzaW9uIjogIjEuMC4wIiwKICAiY3JlYXRlZCI6ICIyMDI2LTAzLTE1IiwKICAibGljZW5zZXMiOiBbeyJuYW1lIjogIkNDLUJZLTQuMCIsICJwYXRoIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIn1dLAogICJjb250cmlidXRvcnMiOiBbCiAgICB7InRpdGxlIjogIkFiZXJkZWVuIEdyb3VwIiwgInJvbGUiOiAiYXV0aG9yIn0sCiAgICB7InRpdGxlIjogIlZpcmdpbmlhIEJyb29rcyIsICJyb2xlIjogImF1dGhvciJ9CiAgXSwKICAic291cmNlcyI6IFsKICAgIHsKICAgICAgInRpdGxlIjogIldheWJhY2sgTWFjaGluZSBBcmNoaXZlIiwKICAgICAgInBhdGgiOiAiaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcwNjA0MTE0MjQyL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS9pbXBhY3RzLzE5OTcvbGFwbGluazIvYm9keS5odG0iCiAgICB9CiAgXSwKICAicmVzb3VyY2VzIjogWwogICAgewogICAgICAibmFtZSI6ICJzdHVkaWVzIiwKICAgICAgInBhdGgiOiAiZGF0YS9zdHVkaWVzLmNzdiIsCiAgICAgICJzY2hlbWEiOiB7CiAgICAgICAgImZpZWxkcyI6IFsKICAgICAgICAgIHsibmFtZSI6ICJzdHVkeV9pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInRpdGxlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiYXV0aG9yIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiZGF0ZSIsICJ0eXBlIjogImRhdGUifSwKICAgICAgICAgIHsibmFtZSI6ICJ0eXBlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic3ViamVjdF9kb21haW4iLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJtZXRob2RvbG9neSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInNvdXJjZV9maWxlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiYWJzdHJhY3QiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJsaWNlbnNlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiaW1wb3J0YW5jZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImltcG9ydGFuY2VfcmF0aW9uYWxlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAicmVsZXZhbmNlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAicmVsZXZhbmNlX3JhdGlvbmFsZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInByZXNjaWVuY2UiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJwcmVzY2llbmNlX3JhdGlvbmFsZSIsICJ0eXBlIjogInN0cmluZyJ9CiAgICAgICAgXQogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJlbnRpdGllcyIsCiAgICAgICJwYXRoIjogImRhdGEvZW50aXRpZXMuY3N2IiwKICAgICAgInNjaGVtYSI6IHsKICAgICAgICAiZmllbGRzIjogWwogICAgICAgICAgeyJuYW1lIjogImVudGl0eV9pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImVudGl0eV9uYW1lIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiZW50aXR5X3R5cGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzZWN0b3IiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzdGF0dXMiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzdWNjZXNzb3IiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ5ZWFyc19hY3RpdmUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzdHVkeV9pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm5vdGVzIiwgInR5cGUiOiAic3RyaW5nIn0KICAgICAgICBdCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogInRlY2hub2xvZ2llcyIsCiAgICAgICJwYXRoIjogImRhdGEvdGVjaG5vbG9naWVzLmNzdiIsCiAgICAgICJzY2hlbWEiOiB7CiAgICAgICAgImZpZWxkcyI6IFsKICAgICAgICAgIHsibmFtZSI6ICJ0ZWNoX2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAidGVjaF9uYW1lIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiY2F0ZWdvcnkiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ2ZW5kb3IiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJlcmEiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJsaWZlY3ljbGVfYXRfc3R1ZHkiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJsaWZlY3ljbGVfY3VycmVudCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN0dWR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibm90ZXMiLCAidHlwZSI6ICJzdHJpbmcifQogICAgICAgIF0KICAgICAgfQogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAib2JzZXJ2YXRpb25zIiwKICAgICAgInBhdGgiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IiwKICAgICAgInNjaGVtYSI6IHsKICAgICAgICAiZmllbGRzIjogWwogICAgICAgICAgeyJuYW1lIjogIm9ic19pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN0dWR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiZW50aXR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAidGVjaF9pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm9ic2VydmF0aW9uX3R5cGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ5ZWFyX29ic2VydmVkIiwgInR5cGUiOiAieWVhciJ9LAogICAgICAgICAgeyJuYW1lIjogIm1ldHJpY19uYW1lIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibWV0cmljX3ZhbHVlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiY29uZmlkZW5jZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm1ldGhvZG9sb2d5X2NvZGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzb3VyY2VfcGFnZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm5vdGVzIiwgInR5cGUiOiAic3RyaW5nIn0KICAgICAgICBdCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogImNvZGVzIiwKICAgICAgInBhdGgiOiAiZGF0YS9jb2Rlcy5jc3YiLAogICAgICAic2NoZW1hIjogewogICAgICAgICJmaWVsZHMiOiBbCiAgICAgICAgICB7Im5hbWUiOiAiY29kZV9pZCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImNvZGVfdHlwZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImxhYmVsIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiZGVmaW5pdGlvbiIsICJ0eXBlIjogInN0cmluZyJ9CiAgICAgICAgXQogICAgICB9CiAgICB9CiAgXQp9Cg==
+{
+  "name": "when-does-remote-control-benefit-9bd6e4",
+  "title": "When Does Remote Control Benefit Remote Node Architecture?",
+  "description": "This 1997 Aberdeen Group impact study examines the trade-offs between remote node and remote control architectures for corporate remote access at the 28.8kbps modem era. Aberdeen's end-user research identifies five deployment conditions where remote control over remote node is advantageous, and endorses Traveling Software's LapLink as the enabling hybrid solution.",
+  "version": "1.0.0",
+  "created": "2026-03-15",
+  "licenses": [{"name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/"}],
+  "contributors": [
+    {"title": "Aberdeen Group", "role": "author"},
+    {"title": "Virginia Brooks", "role": "author"}
+  ],
+  "sources": [
+    {
+      "title": "Wayback Machine Archive",
+      "path": "https://web.archive.org/web/19970604114242/http://www.aberdeen.com:80/secure/impacts/1997/laplink2/body.htm"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv",
+      "schema": {
+        "fields": [
+          {"name": "study_id", "type": "string"},
+          {"name": "title", "type": "string"},
+          {"name": "author", "type": "string"},
+          {"name": "date", "type": "date"},
+          {"name": "type", "type": "string"},
+          {"name": "subject_domain", "type": "string"},
+          {"name": "methodology", "type": "string"},
+          {"name": "source_file", "type": "string"},
+          {"name": "abstract", "type": "string"},
+          {"name": "license", "type": "string"},
+          {"name": "importance", "type": "string"},
+          {"name": "importance_rationale", "type": "string"},
+          {"name": "relevance", "type": "string"},
+          {"name": "relevance_rationale", "type": "string"},
+          {"name": "prescience", "type": "string"},
+          {"name": "prescience_rationale", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv",
+      "schema": {
+        "fields": [
+          {"name": "entity_id", "type": "string"},
+          {"name": "entity_name", "type": "string"},
+          {"name": "entity_type", "type": "string"},
+          {"name": "sector", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "successor", "type": "string"},
+          {"name": "years_active", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv",
+      "schema": {
+        "fields": [
+          {"name": "tech_id", "type": "string"},
+          {"name": "tech_name", "type": "string"},
+          {"name": "category", "type": "string"},
+          {"name": "vendor", "type": "string"},
+          {"name": "era", "type": "string"},
+          {"name": "lifecycle_at_study", "type": "string"},
+          {"name": "lifecycle_current", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv",
+      "schema": {
+        "fields": [
+          {"name": "obs_id", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "entity_id", "type": "string"},
+          {"name": "tech_id", "type": "string"},
+          {"name": "observation_type", "type": "string"},
+          {"name": "year_observed", "type": "year"},
+          {"name": "metric_name", "type": "string"},
+          {"name": "metric_value", "type": "string"},
+          {"name": "confidence", "type": "string"},
+          {"name": "methodology_code", "type": "string"},
+          {"name": "source_page", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "codes",
+      "path": "data/codes.csv",
+      "schema": {
+        "fields": [
+          {"name": "code_id", "type": "string"},
+          {"name": "code_type", "type": "string"},
+          {"name": "label", "type": "string"},
+          {"name": "definition", "type": "string"}
+        ]
+      }
+    }
+  ]
+}

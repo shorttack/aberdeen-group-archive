@@ -1,1 +1,193 @@
-IyBUcmFuc2l0aW9ucyBpbiBOZXR3b3JrIEludGVncmF0aW9uIFNlcnZpY2VzCgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MTIwNzA3MzYxNy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9yZXBvcnRzL25pcy5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAxOTk4LTAxLTAxCj4gQXV0aG9yOiBBbXkgU2FjaHJpc29uLCBBYmVyZGVlbiBHcm91cAoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgojIyMgVHJhbnNpdGlvbnMgaW4gTmV0d29yayBJbnRlZ3JhdGlvbiBTZXJ2aWNlcwoKKmJ5IEFteSBTYWNocmlzb24qCgoqKk9yZGVyIHRoaXMgcmVwb3J0IG5vdyBmb3IgJDg5NS4qKgoKIyMjIyBQcmVmYWNlCgpGb3IgbWFueSB5ZWFycywgY29ycG9yYXRpb25zIGhhdmUgYnVpbHQgcHJpdmF0ZS9sZWFzZWQgbGluZSBuZXR3b3JrcyBmb3IgdGhlaXIgY29tbXVuaWNhdGlvbnMuIFRoZXNlIG5ldHdvcmtzIGhhdmUgdXNlZCB0aW1lLWRpdmlzaW9uIG11bHRpLXBsZXhlZCB0ZWNobm9sb2d5IHRvIGNhcnJ5IGEgY29tYmluYXRpb24gb2Ygdm9pY2UsIGZheCwgYW5kIGNvbXB1dGVyIGRhdGEgdHJhZmZpYy4gQmVjYXVzZSBvZiB0aGUgdGVjaG5vbG9naWVzIGludm9sdmVkLCBwcml2YXRlIGNvcnBvcmF0ZSBuZXR3b3JrcyBhcmUgZWNvbm9taWMgZm9yIG9ubHkgdGhlIGxhcmdlc3Qgb2YgZW50ZXJwcmlzZXMuCgpCZWdpbm5pbmcgd2l0aCB0aGUgaW50cm9kdWN0aW9uIG9mIFguMjUsIHB1YmxpYyBwYWNrZXQgbmV0d29yayBzZXJ2aWNlcyBoYXZlIGNoYW5nZWQgdGhlIG5hdHVyZSBvZiBjb3Jwb3JhdGUgZGF0YSBuZXR3b3Jrcy4gUHVibGljIG5ldHdvcmsgc2VydmljZXMgYXJlIG9wZXJhdGVkIGJ5IGEgdGVsZWNvbW11bmljYXRpb25zIHNlcnZpY2UgcHJvdmlkZXIuIEJlY2F1c2UgcGFja2V0IHNlcnZpY2VzIGFyZSBzaGFyZWQgYnkgYSBsYXJnZSBncm91cCBvZiB1c2VycywgdGhlc2UgbmV0d29ya3MgYXJlIGZhciBtb3JlIGNvc3QtZWZmZWN0aXZlIHRoYW4gdHJhZGl0aW9uYWwgcHJpdmF0ZSBsaW5lIG5ldHdvcmtzIOKAlCB0aHVzIGVuYWJsaW5nIHNtYWxsIHRvIG1lZGl1bS1zaXplZCBlbnRlcnByaXNlcyB0byBidWlsZCBjb3Jwb3JhdGUgbmV0d29ya3MgYWNyb3NzIGEgd2lkZSBhcmVhLgoKVGhlIGFkZGl0aW9uIG9mIGRpZ2l0YWwgc2VydmljZXMsIHN1Y2ggYXMgRnJhbWUgUmVsYXkgYW5kIEFzeW5jaHJvbm91cyBUcmFuc2ZlciBNb2RlLCBoYXMgY29tYmluZWQgdm9pY2UgYW5kIGRhdGEgbmV0d29ya3Mgb250byBhIHNpbmdsZSBwdWJsaWMgbmV0d29yayBjb25uZWN0aW9uLiBCdXQsIHRoZSBpbmNyZWFzZSBpbiBlcXVpcG1lbnQgYW5kIHNlcnZpY2Ugb3B0aW9ucyBtYWtlcyBpdCBtb3JlIGRpZmZpY3VsdCBmb3IgZW50ZXJwcmlzZXMgdG8gY2hvb3NlIHNvbHV0aW9ucyBmb3IgY29ubmVjdGluZyB0aGVpciBvZmZpY2VzIG9uIGEgbmF0aW9uYWwgYW5kIGdsb2JhbCBzY2FsZS4KCldpdGggdGhlIGdyb3d0aCBvZiBwdWJsaWMgbmV0d29yayBzZXJ2aWNlcywgZmV3ZXIgZGVjaXNpb24tbWFrZXJzIGFyZSBhYmxlIHRvIG1hbmFnZSB0aGUgY29tcGxleGl0eSBvZiB1c2luZyB0aGVzZSBzZXJ2aWNlcyB0byBidWlsZCBhIGNvcnBvcmF0ZSBuZXR3b3JrLiBBYmVyZGVlbiBoYXMgd2l0bmVzc2VkIHRoZSBncm93dGggb2YgYW4gaW5kdXN0cnkgdG8gc3VwcG9ydCB0aGUgaW5jb3Jwb3JhdGlvbiBvZiBwdWJsaWMgbmV0d29yayBzZXJ2aWNlcyBhbmQgdGVjaG5vbG9neS4gTmV0d29yayBJbnRlZ3JhdGlvbiBTZXJ2aWNlcyBwcm92aWRlIGVudGVycHJpc2VzIHdpdGggdGhlIGxhYm9yIGFuZCBleHBlcnRpc2UgbmVjZXNzYXJ5IHRvIGNvbWJpbmUgbmV0d29yayB0ZWNobm9sb2d5IGFuZCBwdWJsaWMgc2VydmljZXMgaW50byBhIGNvaGVzaXZlIGNvcnBvcmF0ZSBuZXR3b3JrLgoKSW5mb3JtYXRpb24gdGVjaG5vbG9neSBleGVjdXRpdmVzIGFyZSBhc2tpbmcgdG91Z2ggcXVlc3Rpb25zIGFzIHRoZXkgY29udGVtcGxhdGUgbmV3IHRlY2hub2xvZ3kgYW5kIG5ldHdvcmsgb3Bwb3J0dW5pdGllcywgaW5jbHVkaW5nOiBMQU4tV0FOIGludGVncmF0aW9uLCBwcml2YXRlIElQIG5ldHdvcmtzLCBUQ1AvSVAtU05BIGludGVncmF0aW9uLCBhbmQgZXZlbiBuZXR3b3JrIG91dHNvdXJjaW5nIGFsdGVybmF0aXZlcy4gVGhleSBhc2sgQWJlcmRlZW4gd2hhdCBzZXJ2aWNlcyBhcmUgYXZhaWxhYmxlPyBIb3cgZG8gd2UgZXZhbHVhdGUgcG90ZW50aWFsIHNlcnZpY2UgcHJvdmlkZXJzPyBNb3Jlb3ZlciwgaG93IGRvIHdlIGRldGVybWluZSB3aGljaCBzb2x1dGlvbnMgYXJlIG9wdGltYWw/CgpUaGlzIEFiZXJkZWVuIHJlcG9ydCBpcyBpbnRlbmRlZCB0byBwcm92aWRlIGEgZnJhbWV3b3JrIGZvciB1bmRlcnN0YW5kaW5nIGFuZCBpbnRlcnByZXRpbmcgdGhlIGNoYW5naW5nIGxhbmRzY2FwZSBvZiB0aGUgbmV0d29yayBpbnRlZ3JhdGlvbiBpbmR1c3RyeS4gSXQgaXMgb3VyIGhvcGUgdGhhdCAqVHJhbnNpdGlvbnMgaW4gTmV0d29yayBJbnRlZ3JhdGlvbiBTZXJ2aWNlcyogd2lsbCBlbXBvd2VyIHJlYWRlcnMgdG8gYWRhcHQgdG8gdGVjaG5vbG9naWNhbCBjaGFuZ2UgYW5kIHRvIG1heGltaXplIHRoZWlyIGJ1c2luZXNzIG9wcG9ydHVuaXRpZXMgd2hpbGUgbWluaW1pemluZyB0aGVpciBpbnZlc3RtZW50IGFuZCB0ZWNobm9sb2d5IHJpc2tzLgoKLS0tCgojIyMgVGFibGUgb2YgQ29udGVudHMKCioqQ2hhcHRlciBPbmUg4oCUIEV4ZWN1dGl2ZSBTdW1tYXJ5KioKCioqQ2hhcHRlciBUd28g4oCUIEtleSBBYmVyZGVlbiBGaW5kaW5ncyoqCi0gTmV0d29yayBDb25nZXN0aW9uCi0gTWFya2V0IER5bmFtaWNzCi0gVGhlIEludGVybmV0IFBoZW5vbWVub24KLSBQcml2YXRlIElQIE5ldHdvcmsgdmVyc3VzIFB1YmxpYyBJbnRlcm5ldAotIEFkb3B0aW9uIG9mIFB1YmxpYyBOZXR3b3JrIFNlcnZpY2VzCi0gV0FOIFNraWxscyBhbmQgU2VydmljZSBQcmVtaXVtcwotIFdoeSBPdXRzb3VyY2U/Ci0gVGhlIFRocmVlIE1vc3QgSW1wb3J0YW50IFdvcmRzIGFyZSBJbnRlZ3JhdGlvbiwgSW50ZWdyYXRpb24sIEludGVncmF0aW9uCi0gVGhlcmUgQXJlIE5vICJDb29raWUgQ3V0dGVyIiBBcHByb2FjaGVzIHRvIE5ldHdvcmsgU2VydmljZXMgQ3VzdG9tZXIgU2F0aXNmYWN0aW9uCgoqKkNoYXB0ZXIgVGhyZWUg4oCUIEludGVncmF0aW9uIFNlcnZpY2VzIERlZmluZWQqKgotIFBESU0gKFBsYW5uaW5nLCBEZXNpZ24sIEltcGxlbWVudGF0aW9uLCBNYW5hZ2VtZW50KQotIE5ldHdvcmsgVHJhbnNmb3JtYXRpb24vTWlncmF0aW9uCi0gQ29ubmVjdGl2aXR5IGFuZCBUcmFuc3BvcnQKLSBBcHBsaWNhdGlvbnMgRGV2ZWxvcG1lbnQvRGVwbG95bWVudAotIEVkdWNhdGlvbiBhbmQgVHJhaW5pbmcKCioqQ2hhcHRlciBGb3VyIOKAlCBFbmQgVXNlciBDYXNlIFN0dWRpZXMqKgotIEFUJlQgU29sdXRpb25zOiBUZXh0cm9uCi0gTHVjZW50IE5ldENhcmU6IENvbW1lcmNpYWwgRmluYW5jaWFsIFNlcnZpY2VzCi0gU1NEUzogV2FrZSBDb3VudHkgUHVibGljIFNjaG9vbCBTeXN0ZW0KLSBCQU5JOiBBdGxhbnRpYyBDaXR5IENvbnZlbnRpb24gQ2VudGVyIGFuZCBWaXNpdG9ycycgQnVyZWF1CgoqKkNoYXB0ZXIgRml2ZSDigJQgTmV0d29yayBJbnRlZ3JhdG9yIFByb2ZpbGVzICgyOSBwYWdlcykqKgoKKklubm92YXRpdmUgU2VydmljZXMg4oCUIENvbXBhcmF0aXZlIEFuYWx5c2lzKgoKKipGaWd1cmUgNzogTWF0cml4IG9mIFN1cHBsaWVycyoqCgp8IFZlbmRvciB8CnwtLS0tLS0tLXwKfCAhTlRFUlBSSVNFIHwKfCBBQ1MgfAp8IEFUJlQgU29sdXRpb25zIHwKfCBCZWxsIEF0bGFudGljIE5ldHdvcmsgSW50ZWdyYXRpb24sIEluYy4gfAp8IENhbWJyaWRnZSBUZWNobm9sb2d5IFBhcnRuZXJzIHwKfCBEZWNpc2lvbk9uZSB8CnwgRGlnaXRhbCBFcXVpcG1lbnQgQ29ycG9yYXRpb24gfAp8IEVsZWN0cm9uaWMgRGF0YSBTeXN0ZW1zIHwKfCBFbnRleCB8CnwgSGV3bGV0dCBQYWNrYXJkIFByb2Zlc3Npb25hbCBTZXJ2aWNlcyBPcmdhbml6YXRpb24gfAp8IElCTSB8CnwgSUtPTiB8CnwgSW50ZXJuYXRpb25hbCBOZXR3b3JrIFNlcnZpY2VzIHwKfCBJVFMgfAp8IEx1Y2VudCBOZXRDYXJlIHwKfCBNQ0kgU3lzdGVtaG91c2UgfAp8IE5vcnRlbCBFbnRlcnByaXNlIE5ldHdvcmtzLCBOZXR3b3JrIFRyYW5zZm9ybWF0aW9uIEdyb3VwIHwKfCBTcHJpbnQgUGFyYW5ldCB8CnwgU1NEUyB8CnwgVmFuc3RhciB8CnwgV2FuZyBMYWJvcmF0b3JpZXMgfAp8IFdvcmxkQ29tIHwKCioqR2xvc3NhcnkqKiDigJQgSW5kdXN0cnkgVGVybXMgYW5kIEFjcm9ueW1zCgotLS0KCkFiZXJkZWVuIEdyb3VwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMTk5OC1uZXR3b3JrLWludGVncmF0aW9uLXNlcnZpY2VzLXJlcG9ydC1mNzUxMDggfAp8IHRpdGxlIHwgVHJhbnNpdGlvbnMgaW4gTmV0d29yayBJbnRlZ3JhdGlvbiBTZXJ2aWNlcyB8CnwgYXV0aG9yIHwgQW15IFNhY2hyaXNvbiwgQWJlcmRlZW4gR3JvdXAgfAp8IGRhdGUgfCAxOTk4LTAxLTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IG5ldHdvcmstaW50ZWdyYXRpb24tc2VydmljZXMgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZmllbGQtcmVzZWFyY2ggfAp8IHNvdXJjZV9maWxlIHwgMTk5OCBOZXR3b3JrIEludGVncmF0aW9uIFNlcnZpY2VzIFJlcG9ydC5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBhbmFseXN0IEFteSBTYWNocmlzb24ncyByZXBvcnQgZXhhbWluZXMgdGhlIGV2b2x2aW5nIG1hcmtldCBmb3IgTmV0d29yayBJbnRlZ3JhdGlvbiBTZXJ2aWNlcyBhcyBlbnRlcnByaXNlcyB0cmFuc2l0aW9uIGZyb20gcHJpdmF0ZSBsZWFzZWQtbGluZSBuZXR3b3JrcyB0byBwdWJsaWMgcGFja2V0IHNlcnZpY2VzIChYLjI1LCBGcmFtZSBSZWxheSwgQVRNKSBhbmQgZmFjZSBncm93aW5nIGNvbXBsZXhpdHkgaW4gTEFOLVdBTiBpbnRlZ3JhdGlvbiwgcHJpdmF0ZSBJUCBuZXR3b3JrcywgYW5kIFRDUC9JUC1TTkEgaW50ZWdyYXRpb24uIFRoZSByZXBvcnQgcHJvdmlkZXMgYSBmcmFtZXdvcmsgZm9yIHVuZGVyc3RhbmRpbmcgdGhlIG5ldHdvcmsgaW50ZWdyYXRpb24gaW5kdXN0cnksIGRlZmluZXMgc2VydmljZSBjYXRlZ29yaWVzIChQRElNLCBuZXR3b3JrIHRyYW5zZm9ybWF0aW9uLCBjb25uZWN0aXZpdHkgYW5kIHRyYW5zcG9ydCwgYXBwbGljYXRpb25zLCB0cmFpbmluZyksIHByZXNlbnRzIGZvdXIgZW5kLXVzZXIgY2FzZSBzdHVkaWVzLCBhbmQgcHJvZmlsZXMgMjEgbmV0d29yayBpbnRlZ3JhdG9yIHZlbmRvcnMuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBUaGlzIHJlcG9ydCBjYXB0dXJlZCBhIHBpdm90YWwgaW5kdXN0cnkgdHJhbnNpdGlvbiBtb21lbnQg4oCUIGZyb20gcHJpdmF0ZSBURE0gbmV0d29ya3MgdG8gc2hhcmVkIHB1YmxpYyBwYWNrZXQgc2VydmljZXMg4oCUIGFuZCBwcm92aWRlZCBJUyBkZWNpc2lvbi1tYWtlcnMgd2l0aCB0aGUgZmlyc3QgY29tcHJlaGVuc2l2ZSBmcmFtZXdvcmsgZm9yIGV2YWx1YXRpbmcgbmV0d29yayBpbnRlZ3JhdGlvbiBzZXJ2aWNlIHByb3ZpZGVycyBpbiB0aGUgbWlkLTE5OTBzIHB1YmxpYyBuZXR3b3JrIGVyYS4gfAp8ICoqUmVsZXZhbmNlKiogfCBsb3cgfCBUaGUgc3BlY2lmaWMgdGVjaG5vbG9naWVzIChGcmFtZSBSZWxheSwgQVRNLCBYLjI1LCBTTkEpIGFyZSBsYXJnZWx5IG9ic29sZXRlOyB0aGUgcmVwb3J0J3MgdmFsdWUgdG9kYXkgaXMgcHJpbWFyaWx5IGhpc3RvcmljYWwgZG9jdW1lbnRhdGlvbiBvZiB0aGUgbmV0d29yayBzZXJ2aWNlcyB0cmFuc2l0aW9uIGVyYS4gVGhlIGRlY2lzaW9uIGZyYW1ld29yayByZXRhaW5zIHNvbWUgc3RydWN0dXJhbCB2YWx1ZS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbWVkaXVtIHwgQWJlcmRlZW4gY29ycmVjdGx5IGlkZW50aWZpZWQgbmV0d29yayBvdXRzb3VyY2luZyBhbmQgaW50ZWdyYXRpb24gc2VydmljZXMgYXMgZ3Jvd3RoIG1hcmtldHM7IGhvd2V2ZXIsIG1vc3QgcHJvZmlsZWQgdmVuZG9ycyB1bmRlcndlbnQgcmFwaWQgY29uc29saWRhdGlvbiAoTUNJIFN5c3RlbWhvdXNl4oaSRURTIDE5OTk7IFZhbnN0YXLihpJJbmFjb20gMTk5ODsgV2FuZ+KGkkdldHJvbmljcyAxOTk5OyBXb3JsZENvbSBiYW5rcnVwdGN5IDIwMDIpLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIE5ldHdvcmsgSW50ZWdyYXRpb24gU2VydmljZXMgbWFya2V0IGdyb3d0aAotICoqQ2xhaW1lZDoqKiBOSVMgbWFya2V0IGV4cGVjdGVkIHRvIGdyb3cgYXMgZW50ZXJwcmlzZXMgYWRvcHQgbW9yZSBwdWJsaWMgcGFja2V0IHNlcnZpY2VzIGFuZCBjb21wbGV4aXR5IGluY3JlYXNlcwotICoqWWVhcjoqKiAxOTk4Ci0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogRnJhbWUgUmVsYXkgYW5kIEFUTSBmYXRlCi0gKipSZXN1bHQ6KiogRnJhbWUgUmVsYXkgcmVwbGFjZWQgYnkgTVBMUyBhbmQgYnJvYWRiYW5kIGJ5IG1pZC0yMDAwczsgQVRNIG5ldmVyIGFjaGlldmVkIG1hc3MgZW50ZXJwcmlzZSBhZG9wdGlvbjsgYm90aCBsYXJnZWx5IG9ic29sZXRlIGJ5IDIwMTAKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFRoZSBOSVMgbWFya2V0IGRpZCBncm93IGJ1dCBzaGlmdGVkIGRyYW1hdGljYWxseSB0byBJUC1iYXNlZCBzZXJ2aWNlczsgdmVuZG9yIGNvbnNvbGlkYXRpb24gd2FzIGZhc3RlciB0aGFuIGV4cGVjdGVkCgoqKkFjdHVhbCBPdXRjb21lIDI6KiogUHJvZmlsZWQgdmVuZG9yIGNvbnNvbGlkYXRpb24gd2F2ZQotICoqUmVzdWx0OioqIE1DSSBTeXN0ZW1ob3VzZeKGkkVEUyAoMTk5OSwgJDEuNjVCKTsgVmFuc3RhcuKGkkluYWNvbSAoMTk5OCwgJDQ2NU0pOyBXYW5nIEdsb2JhbOKGkkdldHJvbmljcyAoMTk5OSk7IFdvcmxkQ29tIGJhbmtydXB0Y3kgKDIwMDIpOyBERUPihpJDb21wYXEgKDE5OTgpOyBJTlPihpJMdWNlbnQgKDE5OTkpOyBOb3J0ZWwgYmFua3J1cHRjeSAoMjAwOSkKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFRoZSBzcGVlZCBhbmQgc2NhbGUgb2YgY29uc29saWRhdGlvbiBleGNlZWRlZCB3aGF0IHRoZSByZXBvcnQncyB2ZW5kb3IgbWF0cml4IGltcGxpZWQgYWJvdXQgbWFya2V0IHN0YWJpbGl0eQoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDI0KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhDTCBUZWNobm9sb2dpZXMgfAp8IEFteSBTYWNocmlzb24gfCBwZXJzb24gfCB1bmtub3duIHwg4oCUIHwKfCAhTlRFUlBSSVNFIHwgY29tcGFueSB8IHVua25vd24gfCDigJQgfAp8IEFDUyB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFhlcm94ICgyMDEwKSDihpIgQ29uZHVlbnQgKDIwMTcpIHwKfCBBVCZUIFNvbHV0aW9ucyB8IGNvbXBhbnkgfCBtZXJnZWQgfCBBVCZUIChyZS1hYnNvcmJlZCkgfAp8IEJlbGwgQXRsYW50aWMgTmV0d29yayBJbnRlZ3JhdGlvbiB8IGNvbXBhbnkgfCBtZXJnZWQgfCBWZXJpem9uICgyMDAwKSB8CnwgQ2FtYnJpZGdlIFRlY2hub2xvZ3kgUGFydG5lcnMgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBOb3ZlbGwgKDIwMDEpIHwKfCBEZWNpc2lvbk9uZSB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IERpZ2l0YWwgRXF1aXBtZW50IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgQ29tcGFxICgxOTk4KSB8CnwgRURTIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSFAgKDIwMDgpIHwKfCBFbnRleCB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFNpZW1lbnMgKDIwMDApIHwKfCBIUCBQcm9mZXNzaW9uYWwgU2VydmljZXMgfCBjb21wYW55IHwgYWN0aXZlIChhcyBIUEUpIHwg4oCUIHwKfCBJQk0gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBJS09OIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgUmljb2ggKDIwMDgpIHwKfCBJbnRlcm5hdGlvbmFsIE5ldHdvcmsgU2VydmljZXMgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBMdWNlbnQgKDE5OTkpIHwKfCBJVFMgfCBjb21wYW55IHwgdW5rbm93biB8IOKAlCB8CnwgTHVjZW50IE5ldENhcmUgfCBjb21wYW55IHwgbWVyZ2VkIHwgQXZheWEgKDIwMDApIHwKfCBNQ0kgU3lzdGVtaG91c2UgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBFRFMgKDE5OTkpIHwKfCBOb3J0ZWwgTmV0d29ya3MgfCBjb21wYW55IHwgYmFua3J1cHQgfCDigJQgKDIwMDkpIHwKfCBTcHJpbnQgUGFyYW5ldCB8IGNvbXBhbnkgfCBkaXNzb2x2ZWQgfCBTcHJpbnQgKH4yMDAxKSB8CnwgU1NEUyB8IGNvbXBhbnkgfCB1bmtub3duIHwg4oCUIHwKfCBWYW5zdGFyIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSW5hY29tICgxOTk4KSB8CnwgV2FuZyBMYWJvcmF0b3JpZXMgLyBXYW5nIEdsb2JhbCB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IEdldHJvbmljcyAoMTk5OSkgfAp8IFdvcmxkQ29tIHwgY29tcGFueSB8IGJhbmtydXB0IHwg4oCUICgyMDAyKSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDgpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFguMjUgUGFja2V0IFN3aXRjaGluZyB8IHByb3RvY29sIHwgQ0NJVFQvSVRVIHwgZGVjbGluaW5nIHwgb2Jzb2xldGUgfAp8IEZyYW1lIFJlbGF5IHwgcHJvdG9jb2wgfCBNdWx0aXBsZSBjYXJyaWVycyB8IG1hdHVyZSB8IG9ic29sZXRlIHwKfCBBVE0gKEFzeW5jaHJvbm91cyBUcmFuc2ZlciBNb2RlKSB8IHByb3RvY29sIHwgTXVsdGlwbGUgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBURE0gKFRpbWUtRGl2aXNpb24gTXVsdGlwbGV4aW5nKSB8IHByb3RvY29sIHwgVGVsY29zIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgVENQL0lQIHwgcHJvdG9jb2wgfCBJRVRGIHwgbWF0dXJlIHwgYWN0aXZlIHwKfCBJQk0gU05BIHwgcHJvdG9jb2wgfCBJQk0gfCBkZWNsaW5pbmcgfCBvYnNvbGV0ZSB8CnwgTEFOLVdBTiBJbnRlZ3JhdGlvbiB8IGZyYW1ld29yayB8IE11bHRpcGxlIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IE1QTFMgfCBwcm90b2NvbCB8IElFVEYgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDIyCi0gQnkgdHlwZTogZnJhbWV3b3JrLWZhY3RvciAoNSksIGFjdHVhbC1vdXRjb21lICg2KSwgdGVjaG5vbG9neS1hc3Nlc3NtZW50ICgzKSwgYmVuY2htYXJrLXJlc3VsdCAoNCksIG1hcmtldC1kYXRhICgxKSwgZXhwZXJ0LW9waW5pb24gKDEpLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMSksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgxKQo=
+# Transitions in Network Integration Services
+
+> Archived from: https://web.archive.org/web/19981207073617/http://www.aberdeen.com:80/research/reports/nis.htm
+> Original publication date: 1998-01-01
+> Author: Amy Sachrison, Aberdeen Group
+
+---
+
+## Original Document Text
+
+### Transitions in Network Integration Services
+
+*by Amy Sachrison*
+
+**Order this report now for $895.**
+
+#### Preface
+
+For many years, corporations have built private/leased line networks for their communications. These networks have used time-division multi-plexed technology to carry a combination of voice, fax, and computer data traffic. Because of the technologies involved, private corporate networks are economic for only the largest of enterprises.
+
+Beginning with the introduction of X.25, public packet network services have changed the nature of corporate data networks. Public network services are operated by a telecommunications service provider. Because packet services are shared by a large group of users, these networks are far more cost-effective than traditional private line networks — thus enabling small to medium-sized enterprises to build corporate networks across a wide area.
+
+The addition of digital services, such as Frame Relay and Asynchronous Transfer Mode, has combined voice and data networks onto a single public network connection. But, the increase in equipment and service options makes it more difficult for enterprises to choose solutions for connecting their offices on a national and global scale.
+
+With the growth of public network services, fewer decision-makers are able to manage the complexity of using these services to build a corporate network. Aberdeen has witnessed the growth of an industry to support the incorporation of public network services and technology. Network Integration Services provide enterprises with the labor and expertise necessary to combine network technology and public services into a cohesive corporate network.
+
+Information technology executives are asking tough questions as they contemplate new technology and network opportunities, including: LAN-WAN integration, private IP networks, TCP/IP-SNA integration, and even network outsourcing alternatives. They ask Aberdeen what services are available? How do we evaluate potential service providers? Moreover, how do we determine which solutions are optimal?
+
+This Aberdeen report is intended to provide a framework for understanding and interpreting the changing landscape of the network integration industry. It is our hope that *Transitions in Network Integration Services* will empower readers to adapt to technological change and to maximize their business opportunities while minimizing their investment and technology risks.
+
+---
+
+### Table of Contents
+
+**Chapter One — Executive Summary**
+
+**Chapter Two — Key Aberdeen Findings**
+- Network Congestion
+- Market Dynamics
+- The Internet Phenomenon
+- Private IP Network versus Public Internet
+- Adoption of Public Network Services
+- WAN Skills and Service Premiums
+- Why Outsource?
+- The Three Most Important Words are Integration, Integration, Integration
+- There Are No "Cookie Cutter" Approaches to Network Services Customer Satisfaction
+
+**Chapter Three — Integration Services Defined**
+- PDIM (Planning, Design, Implementation, Management)
+- Network Transformation/Migration
+- Connectivity and Transport
+- Applications Development/Deployment
+- Education and Training
+
+**Chapter Four — End User Case Studies**
+- AT&T Solutions: Textron
+- Lucent NetCare: Commercial Financial Services
+- SSDS: Wake County Public School System
+- BANI: Atlantic City Convention Center and Visitors' Bureau
+
+**Chapter Five — Network Integrator Profiles (29 pages)**
+
+*Innovative Services — Comparative Analysis*
+
+**Figure 7: Matrix of Suppliers**
+
+| Vendor |
+|--------|
+| !NTERPRISE |
+| ACS |
+| AT&T Solutions |
+| Bell Atlantic Network Integration, Inc. |
+| Cambridge Technology Partners |
+| DecisionOne |
+| Digital Equipment Corporation |
+| Electronic Data Systems |
+| Entex |
+| Hewlett Packard Professional Services Organization |
+| IBM |
+| IKON |
+| International Network Services |
+| ITS |
+| Lucent NetCare |
+| MCI Systemhouse |
+| Nortel Enterprise Networks, Network Transformation Group |
+| Sprint Paranet |
+| SSDS |
+| Vanstar |
+| Wang Laboratories |
+| WorldCom |
+
+**Glossary** — Industry Terms and Acronyms
+
+---
+
+Aberdeen Group
+All material copyright Aberdeen Group, Inc. All rights reserved.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 1998-network-integration-services-report-f75108 |
+| title | Transitions in Network Integration Services |
+| author | Amy Sachrison, Aberdeen Group |
+| date | 1998-01-01 |
+| type | market-study |
+| subject_domain | network-integration-services |
+| methodology | industry-analysis, competitive-profiling, field-research |
+| source_file | 1998 Network Integration Services Report.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group analyst Amy Sachrison's report examines the evolving market for Network Integration Services as enterprises transition from private leased-line networks to public packet services (X.25, Frame Relay, ATM) and face growing complexity in LAN-WAN integration, private IP networks, and TCP/IP-SNA integration. The report provides a framework for understanding the network integration industry, defines service categories (PDIM, network transformation, connectivity and transport, applications, training), presents four end-user case studies, and profiles 21 network integrator vendors.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | This report captured a pivotal industry transition moment — from private TDM networks to shared public packet services — and provided IS decision-makers with the first comprehensive framework for evaluating network integration service providers in the mid-1990s public network era. |
+| **Relevance** | low | The specific technologies (Frame Relay, ATM, X.25, SNA) are largely obsolete; the report's value today is primarily historical documentation of the network services transition era. The decision framework retains some structural value. |
+| **Prescience** | medium | Aberdeen correctly identified network outsourcing and integration services as growth markets; however, most profiled vendors underwent rapid consolidation (MCI Systemhouse→EDS 1999; Vanstar→Inacom 1998; Wang→Getronics 1999; WorldCom bankruptcy 2002). |
+
+### Prescience Detail
+
+**Prediction 1:** Network Integration Services market growth
+- **Claimed:** NIS market expected to grow as enterprises adopt more public packet services and complexity increases
+- **Year:** 1998
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** Frame Relay and ATM fate
+- **Result:** Frame Relay replaced by MPLS and broadband by mid-2000s; ATM never achieved mass enterprise adoption; both largely obsolete by 2010
+- **Confidence:** verified
+- **Notes:** The NIS market did grow but shifted dramatically to IP-based services; vendor consolidation was faster than expected
+
+**Actual Outcome 2:** Profiled vendor consolidation wave
+- **Result:** MCI Systemhouse→EDS (1999, $1.65B); Vanstar→Inacom (1998, $465M); Wang Global→Getronics (1999); WorldCom bankruptcy (2002); DEC→Compaq (1998); INS→Lucent (1999); Nortel bankruptcy (2009)
+- **Confidence:** verified
+- **Notes:** The speed and scale of consolidation exceeded what the report's vendor matrix implied about market stability
+
+### Entities Referenced (24)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | HCL Technologies |
+| Amy Sachrison | person | unknown | — |
+| !NTERPRISE | company | unknown | — |
+| ACS | company | acquired | Xerox (2010) → Conduent (2017) |
+| AT&T Solutions | company | merged | AT&T (re-absorbed) |
+| Bell Atlantic Network Integration | company | merged | Verizon (2000) |
+| Cambridge Technology Partners | company | acquired | Novell (2001) |
+| DecisionOne | company | active | — |
+| Digital Equipment Corporation | company | acquired | Compaq (1998) |
+| EDS | company | acquired | HP (2008) |
+| Entex | company | acquired | Siemens (2000) |
+| HP Professional Services | company | active (as HPE) | — |
+| IBM | company | active | — |
+| IKON | company | acquired | Ricoh (2008) |
+| International Network Services | company | acquired | Lucent (1999) |
+| ITS | company | unknown | — |
+| Lucent NetCare | company | merged | Avaya (2000) |
+| MCI Systemhouse | company | acquired | EDS (1999) |
+| Nortel Networks | company | bankrupt | — (2009) |
+| Sprint Paranet | company | dissolved | Sprint (~2001) |
+| SSDS | company | unknown | — |
+| Vanstar Corporation | company | acquired | Inacom (1998) |
+| Wang Laboratories / Wang Global | company | acquired | Getronics (1999) |
+| WorldCom | company | bankrupt | — (2002) |
+
+### Technologies Referenced (8)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| X.25 Packet Switching | protocol | CCITT/ITU | declining | obsolete |
+| Frame Relay | protocol | Multiple carriers | mature | obsolete |
+| ATM (Asynchronous Transfer Mode) | protocol | Multiple | emerging | obsolete |
+| TDM (Time-Division Multiplexing) | protocol | Telcos | mature | legacy-supported |
+| TCP/IP | protocol | IETF | mature | active |
+| IBM SNA | protocol | IBM | declining | obsolete |
+| LAN-WAN Integration | framework | Multiple | emerging | active |
+| MPLS | protocol | IETF | emerging | active |
+
+### Observation Summary
+
+- Total observations: 22
+- By type: framework-factor (5), actual-outcome (6), technology-assessment (3), benchmark-result (4), market-data (1), expert-opinion (1), strategy-classification (1), viability-prediction (1)

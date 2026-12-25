@@ -1,1 +1,200 @@
-IyBUaGUgRG9sbGFycyBhbmQgU2Vuc2Ugb2YgdGhlIE5ldyBFbGVjdHJvbmljIENvbW1lcmNlOiBCdXNpbmVzcy10by1CdXNpbmVzcyBFbGVjdHJvbmljIENvbW1lcmNlIGluIFRyYW5zaXRpb24KCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDEyMDQ0OTU2L2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfcmVwb3J0cy9lY29tYS5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAxOTk4LTAxLTAxCj4gQXV0aG9yOiBBYmVyZGVlbiBHcm91cCAoRGF2aWQgQWxzY2h1bGVyKQoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKk9yZGVyIHRoaXMgMTE1LXBhZ2UgcmVwb3J0IG5vdyBmb3IgJDEsNDk1LiBUaGlzIHJlcG9ydCBpbmNsdWRlcyAxNSBleHBsYW5hdG9yeSBpbGx1c3RyYXRpb25zLioqCgpUaGUgRG9sbGFycyBhbmQgU2Vuc2Ugb2YgdGhlIE5ldyBFbGVjdHJvbmljIENvbW1lcmNlOgpCdXNpbmVzcy10by1CdXNpbmVzcyBFbGVjdHJvbmljIENvbW1lcmNlIGluIFRyYW5zaXRpb24KCipieSBEYXZpZCBBbHNjaHVsZXIqCgojIyMgT3ZlcnZpZXcKCkVsZWN0cm9uaWMgQ29tbWVyY2UgKEVDKSBpcyBhIG1hcmtldCBpbiB0cmFuc2l0aW9uLiBNYW55IG9mIHRoZSBzdXBwbGllcnMgYW5kIHByb2R1Y3RzIHByb2ZpbGVkIGluIHRoaXMgcmVzZWFyY2ggYXJlIG5ldyBvcmdhbml6YXRpb25zIHdobyBhcmUgYnJlYWtpbmcgbmV3IGdyb3VuZC4gQW5kIG1hbnkgb2YgdGhlIHRyYWRpdGlvbmFsIHN1cHBsaWVycyBvZiBFQyBhdXRvbWF0aW9uIGhhdmUgbGF1bmNoZWQgc2lnbmlmaWNhbnQgaW5pdGlhdGl2ZXMgcmVmbGVjdGluZyBkaWZmZXJlbnQgdGVjaG5pY2FsIGFuZCBidXNpbmVzcyBtb2RlbHMgYW5kIGZvY3VzZWQgb24gdGhpcyBzYW1lIG5ldyBncm91bmQg4oCUIGFzIGhhdmUgbW9zdCBvZiB0aGUgRW50ZXJwcmlzZSBSZXNvdXJjZSBQbGFubmluZyAoRVJQKSBzdXBwbGllcnMuIE5ldyBpbml0aWF0aXZlcyBhbmQgbmV3IHByb2R1Y3RzIGhhdmUgYmVlbiBhbm5vdW5jZWQgZXZlcnkgd2VlayBzaW5jZSB0aGlzIHJlc2VhcmNoIGZpcnN0IGJlZ2FuIGluIE1hcmNoLiBUaGUgdHJhZGUgcHJlc3MgaGFzIGdpdmVuIHNpZ25pZmljYW50IGF0dGVudGlvbiB0byB0aGUgbm90YWJsZSBzdWNjZXNzZXMgYXMgd2VsbCB0aGUgbm90YWJsZSBmYWlsdXJlcy4gSXQgaXMgYSBwZXJpb2Qgb2YgY2hhbmdlIOKAlCBvZiBvcHBvcnR1bml0eSBhbmQgcmlzayBjbG9zZWx5IGVudHdpbmVkLgoKVGhlIHJlcG9ydCBpcyBpbnRlbmRlZCBmb3IgYW4gYXVkaWVuY2Ugb2YgY29ycG9yYXRlIG1hbmFnZW1lbnQgcmVzcG9uc2libGUgZm9yIHBsYW5uaW5nIGFuZCBtYW5hZ2luZyBpbml0aWF0aXZlcyBmb3IgZWxlY3Ryb25pYyBjb21tZXJjZSwgc3RyYXRlZ2ljIG1hcmtldGluZywgY3VzdG9tZXIgc2F0aXNmYWN0aW9uLCBhbmQgdGVjaG5vbG9neSBwbGFubmluZy4gSXQgaXMgZGVzaWduZWQgdG8gaGVscCB0aGVzZSBtYW5hZ2VycyB1bmRlcnN0YW5kIHRoZSBwb3RlbnRpYWwgaW1wYWN0IG9mIGVsZWN0cm9uaWMgY29tbWVyY2Ugb24gdGhlaXIgYnVzaW5lc3NlcywgcHJvdmlkZSBhbiBvdmVydmlldyBvZiB0aGUgdGVjaG5vbG9naWVzIGNhcGFibGUgb2YgZGVsaXZlcmluZyB0aGUgYmVuZWZpdHMgcHJvbWlzZWQgYnkgZWxlY3Ryb25pYyBjb21tZXJjZSwgYW5kIHByb2ZpbGUgdGhlIGtleSBzdXBwbGllcnMgYW5kIHByb2R1Y3RzIGluIHRoaXMgbWFya2V0LiBBbiBhbmFseXRpY2FsIGZyYW1ld29yayBpcyBvZmZlcmVkIHRocm91Z2ggd2hpY2ggdGhlIGRpZmZlcmVudCBjYXBhYmlsaXRpZXMgb2YgcHJvZHVjdHMgY2FuIGJlIHVuZGVyc3Rvb2QgYW5kIGNvbXBhcmVkLiBTZXZlbnRlZW4gc3VwcGxpZXIgb3JnYW5pemF0aW9ucyBhcmUgYnJpZWZseSBwcm9maWxlZCBpbiB0aGUgY29udGV4dCBvZiB0aGlzIGZyYW1ld29yay4gV2UgYmVsaWV2ZSB0aGlzIHdpbGwgaGVscCBvcmdhbml6YXRpb25zIGlkZW50aWZ5IHRoZSB0ZWNobm9sb2dpZXMgYW5kIGF0dHJpYnV0ZXMgb2YgRUMgcHJvZHVjdHMgd2hpY2ggYXJlIHJlbGV2YW50IHRvIHRoZWlyIG93biBidXNpbmVzcyByZXF1aXJlbWVudHMsIHNvIHRoYXQgdGhleSBjYW4gbW9yZSBlZmZlY3RpdmVseSBwbGFuIHRoZWlyIG93biBFQyBzdHJhdGVneS4KClRoaXMgcmVwb3J0IHJlZmxlY3RzIHRoZSBpbml0aWFsIGZpbmRpbmdzIG9mIGEgY29udGludWluZyByZXNlYXJjaCBwcm9ncmFtIGNvbmR1Y3RlZCBieSB0aGUgQWJlcmRlZW4gR3JvdXAgZm9jdXNlZCBvbiB0aGUgYnVzaW5lc3MtdG8tYnVzaW5lc3MgZWxlY3Ryb25pYyBjb21tZXJjZSBtYXJrZXQuIEl0IHJlcHJlc2VudHMgdGhlIG91dHB1dCBvZiBmb3VyIG1vbnRocyBvZiBlZmZvcnQgZHVyaW5nIHdoaWNoIGludGVydmlld3Mgd2VyZSBjb25kdWN0ZWQgd2l0aCB0aGUgbWFqb3Igc3VwcGxpZXJzIG9mIEVDIGFuZCBzb2Z0d2FyZSBhbmQgZW5kIHVzZXIgb3JnYW5pemF0aW9ucyB3aG8gYXJlIGN1cnJlbnQgb3IgcHJvc3BlY3RpdmUgdXNlcnMgb2YgRUMgYXV0b21hdGlvbi4KCkFiZXJkZWVuIEdyb3VwIGhhcyByZWNlbnRseSBwdWJsaXNoZWQgb3RoZXIgcmVwb3J0cyB3aGljaCBwcm92aWRlIGFkZGl0aW9uYWwgYW5hbHlzaXMgb24gdG9waWNzIHdoaWNoIGFyZSBkaXNjdXNzZWQgaW4gdGhpcyByZXBvcnQ6CgotIEJ1c2luZXNzLXRvLUNvbnN1bWVyIEVsZWN0cm9uaWMgQ29tbWVyY2U6ICpJbnRlcm5ldCBDb21tZXJjZTogVmlydHVhbCBDb3Jwb3JhdGlvbnMsIFJlYWwgUHJvZml0cyogKEFiZXJkZWVuIEdyb3VwLCBKdW5lIDE5OTcpLgotIEN1c3RvbWVyIFNlcnZpY2UvSGVscCBEZXNrIEF1dG9tYXRpb24vU2FsZXMgRm9yY2UgQXV0b21hdGlvbjogKk1hbmFnaW5nIEN1c3RvbWVycyB3aXRoIE5leHQtR2VuZXJhdGlvbiBTb2Z0d2FyZSBBcHBsaWNhdGlvbnM6IDE5OTYgRWRpdGlvbiogKEFiZXJkZWVuIEdyb3VwLCBKdW5lIDE5OTYpLgotIFN1cHBseSBDaGFpbiBBdXRvbWF0aW9uOiAqSW5maW5pdGUgUmVzb3VyY2UgUGxhbm5pbmcg4oCUIEEgTWFuaWZlc3RvIGZvciAyMXN0IENlbnR1cnkgRW50ZXJwcmlzZSBBcHBsaWNhdGlvbnMqIChBYmVyZGVlbiBHcm91cCwgSnVuZSAxOTk3KS4KCiMjIyBUYWJsZSBvZiBDb250ZW50cwoKKipQYXJ0IEk6IEFuIE92ZXJ2aWV3IG9mIHRoZSBFbGVjdHJvbmljIENvbW1lcmNlIE1hcmtldCoqCgotIENoYXB0ZXIgMTogRXhlY3V0aXZlIFN1bW1hcnkKLSBDaGFwdGVyIDI6IFdoYXQgaXMgdGhlIE5ldyBFbGVjdHJvbmljIENvbW1lcmNlPwotIENoYXB0ZXIgMzogVGhlIFBheW9mZjogVGhlIEJlbmVmaXRzIG9mIEJ1c2luZXNzLXRvLUJ1c2luZXNzIEVsZWN0cm9uaWMgQ29tbWVyY2UKLSBDaGFwdGVyIDQ6IFRyYWRpdGlvbmFsIEVsZWN0cm9uaWMgQ29tbWVyY2U6IEVESSBhbmQgRUZUCi0gQ2hhcHRlciA1OiBUaGUgSW50ZXJuZXQsIFRoZSBOZXcgRUMsIGFuZCB0aGUgRnV0dXJlIG9mIEVESQotIENoYXB0ZXIgNjogVGhlIFByb21pc2Ugb2YgVGhlIE5ldyBFQzogSW5maW5pdGUgUmVzb3VyY2UgUGxhbm5pbmcKLSBDaGFwdGVyIDc6IE5hdmlnYXRpb24gb24gYSBDaHVybmluZyBPY2VhbjogQ2hvb3NpbmcgRUMgVGVjaG5vbG9neSBQYXJ0bmVycwoKKipQYXJ0IElJOiBPdmVydmlldyBvZiBTdXBwbGllcnMgb2YgRUMgQXV0b21hdGlvbioqCgotIEFjdHJhIEJ1c2luZXNzIFN5c3RlbXMKLSBBcmliYSBUZWNobm9sb2dpZXMKLSBBc3BlY3QgRGV2ZWxvcG1lbnQKLSBDb21tZXJjZSBPbmUKLSBDb25uZWN0Ci0gRUxFS09NCi0gRnVsY3J1bSBUZWNobm9sb2dpZXMKLSBHZW5lcmFsIEVsZWN0cmljIEluZm9ybWF0aW9uIFNlcnZpY2VzCi0gSGFyYmluZ2VyIENvcnBvcmF0aW9uCi0gTWljcm9zb2Z0Ci0gT3BlbiBNYXJrZXQKLSBQcmVtZW5vcwotIFNwYWNlV29ya3MKLSBTdGVybGluZyBDb21tZXJjZQotIFRoZSBFQyBDb21wYW55Ci0gVFJBREUnZXgKLSBUU0kgSW50ZXJuYXRpb25hbAotIFVTIFdlc3QKLSAhbnRlcnByaXNlCgoqKkFwcGVuZGljZXMqKgoKLSBBcHBlbmRpeCBBOiBFc3RhYmxpc2hpbmcgU2VjdXJpdHkgb24gdGhlIEludGVybmV0Ci0gQXBwZW5kaXggQjogRWxlY3Ryb25pYyBDb21tZXJjZSBUZXJtcyBHbG9zc2FyeQoKIyMjIExpc3Qgb2YgRmlndXJlcwoKLSBGaWd1cmUgMTogVGhlIEV4dGVuZGVkIFN1cHBseSBDaGFpbgotIEZpZ3VyZSAyOiBBIFNpbXBsZSBNb2RlbCBvZiBhbiBFREkgVHJhbnNhY3Rpb24KLSBGaWd1cmUgMzogRGV0YWlsZWQgRURJIFByb2Nlc3MgRmxvdwotIEZpZ3VyZSA0OiBBIFR5cGljYWwgSHViLWFuZC1TcG9rZSBFREkgbmV0d29yayDigJQgQnV5ZXIgUGVyc3BlY3RpdmUKLSBGaWd1cmUgNTogSHViLWFuZC1TcG9rZSDigJQgdGhlIFN1cHBsaWVyIFBlcnNwZWN0aXZlCi0gRmlndXJlIDY6IFRoZSBXb3JsZHdpZGUgRURJIFZBTiBNYXJrZXQgKDE5OTYpCi0gRmlndXJlIDc6IEVsZWN0cm9uaWMgQ29tbWVyY2UgYnkgdGhlIE51bWJlcnMKLSBGaWd1cmUgODogV29ybGR3aWRlIEVESSBTb2Z0d2FyZSBhbmQgU2VydmljZSBSZXZlbnVlcyBNYXJrZXQgR3Jvd3RoIEVzdGltYXRlcwotIEZpZ3VyZSA5OiBUcmFkaW5nIFBhcnRuZXIgRnVsbCBTeXN0ZW1zIEludGVncmF0aW9uCi0gRmlndXJlIDEwOiBUaGUgTmV3IEVsZWN0cm9uaWMgQ29tbWVyY2UKLSBGaWd1cmUgMTE6IFRoZSBFbWVyZ2luZyBSb2xlcyBvZiBFREkgYW5kIFRoZSBOZXcgRUMKLSBGaWd1cmUgMTI6IEJ1c2luZXNzLXRvLUJ1c2luZXNzIEVsZWN0cm9uaWMgQ29tbWVyY2UgU3VwcGxpZXJzCi0gRmlndXJlIDEzOiBUaGUgQnVzaW5lc3MgUHJvY2VzcyBGdW5jdGlvbmFsaXR5IG9mIE5ldyBFQyBBcHBsaWNhdGlvbnMKLSBGaWd1cmUgMTQ6IEtleSBUZWNobmljYWwgU3RhbmRhcmRzCi0gRmlndXJlIDE1OiBFbmNyeXB0aW9uIGFuZCBBdXRoZW50aWNhdGlvbiB1c2luZyBQdWJsaWMvUHJpdmF0ZSBLZXkgVGVjaG5vbG9neQoKLS0tCgpBYmVyZGVlbiBHcm91cCwgT25lIEJvc3RvbiBQbGFjZSwgQm9zdG9uLCBNQSAwMjEwOApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMTk5OSBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCBkb2xsYXJzLWFuZC1zZW5zZS1iMmItZWMtZWI4YzlkIHwKfCB0aXRsZSB8IFRoZSBEb2xsYXJzIGFuZCBTZW5zZSBvZiB0aGUgTmV3IEVsZWN0cm9uaWMgQ29tbWVyY2U6IEJ1c2luZXNzLXRvLUJ1c2luZXNzIEVsZWN0cm9uaWMgQ29tbWVyY2UgaW4gVHJhbnNpdGlvbiB8CnwgYXV0aG9yIHwgQWJlcmRlZW4gR3JvdXAgKERhdmlkIEFsc2NodWxlcikgfAp8IGRhdGUgfCAxOTk4LTAxLTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IEIyQi1lbGVjdHJvbmljLWNvbW1lcmNlIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGZpZWxkLXJlc2VhcmNoIHwKfCBzb3VyY2VfZmlsZSB8IDE5OTggVGhlIERvbGxhcnMgYW5kIFNlbnNlIG9mIHRoZSBOZXcgRWxlY3Ryb25pYyBDb21tZXJjZS0gQnVzaW5lc3MtdG8tQnVzaW5lc3MgRWxlY3Ryb25pYyBDb21tZXJjZSBpbiBUcmFuc2l0aW9uLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKClRoaXMgMTE1LXBhZ2UgQWJlcmRlZW4gR3JvdXAgcmVwb3J0IGJ5IGFuYWx5c3QgRGF2aWQgQWxzY2h1bGVyIGV4YW1pbmVzIHRoZSB0cmFuc2l0aW9uIGluIEIyQiBlbGVjdHJvbmljIGNvbW1lcmNlIGZyb20gdHJhZGl0aW9uYWwgRURJL0VGVCBzeXN0ZW1zIHRvIGludGVybmV0LWJhc2VkIGNvbW1lcmNlIHBsYXRmb3Jtcy4gVGhlIHN0dWR5IHByb2ZpbGVzIDE3IHN1cHBsaWVyIG9yZ2FuaXphdGlvbnMgd2l0aGluIGFuIGFuYWx5dGljYWwgZnJhbWV3b3JrIG9mIEVDIGNhcGFiaWxpdGllcywgY292ZXJpbmcgdGhlIGZ1bGwgdGVjaG5vbG9neSBzcGVjdHJ1bSBmcm9tIEVESSBWQU5zIHRocm91Z2ggZW1lcmdpbmcgaW50ZXJuZXQgY29tbWVyY2UgcGxhdGZvcm1zLCBhbmQgYWRkcmVzc2VzIHRoZSBzdHJhdGVnaWMgaW1wbGljYXRpb25zIGZvciBjb3Jwb3JhdGUgbWFuYWdlbWVudCByZXNwb25zaWJsZSBmb3IgZS1jb21tZXJjZSwgc3VwcGx5IGNoYWluLCBhbmQgdGVjaG5vbG9neSBwbGFubmluZy4gSXQgaW50cm9kdWNlZCB0aGUgY29uY2VwdCBvZiBJbmZpbml0ZSBSZXNvdXJjZSBQbGFubmluZyBhcyB0aGUgcHJvbWlzZSBvZiB0aGUgbmV3IEVDLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFRoaXMgcmVwb3J0IGRvY3VtZW50ZWQgdGhlIHBpdm90YWwgMTk5OCBFREktdG8taW50ZXJuZXQgdHJhbnNpdGlvbiBpbiBCMkIgY29tbWVyY2UgYXQgdGhlIG1vbWVudCBpdCB3YXMgb2NjdXJyaW5nLCBwcm92aWRpbmcgdGhlIGZpcnN0IGNvbXByZWhlbnNpdmUgQWJlcmRlZW4gZnJhbWV3b3JrIGZvciBldmFsdWF0aW5nIHRoZSBuYXNjZW50IGludGVybmV0IEVDIG1hcmtldDsgaXQgd2FzIHB1Ymxpc2hlZCBhdCB0aGUgaW5mbGVjdGlvbiBwb2ludCBiZWZvcmUgdGhlIGRvdC1jb20gYm9vbS4gfAp8ICoqUmVsZXZhbmNlKiogfCBtZWRpdW0gfCBUaGUgYW5hbHl0aWNhbCBmcmFtZXdvcmsgZGlzdGluZ3Vpc2hpbmcgdHJhZGl0aW9uYWwgRURJIGZyb20gaW50ZXJuZXQtYmFzZWQgRUMgcmVtYWlucyBoaXN0b3JpY2FsbHkgaW5zdHJ1Y3RpdmU7IHRoZSB0cmFuc2l0aW9uIGRlc2NyaWJlZCAoRURJIHRvIFhNTC93ZWIgc2VydmljZXMgdG8gQVBJcykgY29udGludWVkIGFuZCBpcyBkaXJlY3RseSBhbmNlc3RyYWwgdG8gbW9kZXJuIEVESS9BUEkgaW50ZWdyYXRpb24gcGxhdGZvcm1zLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgVGhlIHJlcG9ydCBhY2N1cmF0ZWx5IHByZWRpY3RlZCB0aGF0IGludGVybmV0IGNvbW1lcmNlIHdvdWxkIGRpc3BsYWNlIEVESTsgdGhhdCB0aGUgbWFya2V0IHdvdWxkIHNlZSBub3RhYmxlIHN1Y2Nlc3NlcyBhbmQgZmFpbHVyZXMgKENvbW1lcmNlIE9uZSBiYW5rcnVwdCAyMDA0OyBBcmliYSBhY3F1aXJlZCBieSBTQVAgMjAxMik7IGFuZCB0aGF0IHRyYWRpbmcgcGFydG5lciBpbnRlZ3JhdGlvbiBjb21wbGV4aXR5IHdvdWxkIGJlIHRoZSBjZW50cmFsIGNoYWxsZW5nZSDigJQgYWxsIHByb3ZlbiBjb3JyZWN0LiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIEludGVybmV0IEVDIHZzIEVESSB0cmFqZWN0b3J5Ci0gKipDbGFpbWVkOioqIEludGVybmV0LWJhc2VkIEVDIHdpbGwgYmVjb21lIHRoZSBkb21pbmFudCBCMkIgY29tbWVyY2UgY2hhbm5lbCBkaXNwbGFjaW5nIHRyYWRpdGlvbmFsIEVESQotICoqWWVhcjoqKiAxOTk4Ci0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAxOioqIEludGVybmV0IEVDIHZzIEVESSBvdXRjb21lCi0gKipSZXN1bHQ6KiogSW50ZXJuZXQtYmFzZWQgQjJCIGNvbW1lcmNlIChYTUwvQVMyL3dlYiBzZXJ2aWNlcykgYmVjYW1lIGRvbWluYW50OyBFREkgcGVyc2lzdHMgb25seSBpbiBsZWdhY3kgaGVhbHRoY2FyZS9yZXRhaWwKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIENvcmUgQWJlcmRlZW4gcHJlZGljdGlvbiBmdWxseSBjb25maXJtZWQ7IEVESSByZWxlZ2F0ZWQgdG8gbGVnYWN5IHN0YXR1cyBieSAyMDA1CgoqKlByZWRpY3Rpb24gMjoqKiBDb21tZXJjZSBPbmUgdmlhYmlsaXR5Ci0gKipDbGFpbWVkOioqIENvbW1lcmNlIE9uZSBpZGVudGlmaWVkIGFzIG5ldyBpbnRlcm5ldCBFQyBtYXJrZXRwbGFjZSBlbnRyYW50IHdpdGggaGlnaCBncm93dGggcG90ZW50aWFsCi0gKipZZWFyOioqIDE5OTgKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMjoqKiBDb21tZXJjZSBPbmUgbWFya2V0IG91dGNvbWUKLSAqKlJlc3VsdDoqKiBDb21tZXJjZSBPbmUgZmlsZWQgZm9yIGJhbmtydXB0Y3kgT2N0b2JlciA2LCAyMDA0OyBwYXRlbnRzIGF1Y3Rpb25lZCBmb3IgJDE1LjVNCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBUaGUgYnVsbGlzaCBwcmVkaWN0aW9uIHdhcyB3cm9uZzsgQ29tbWVyY2UgT25lIGNvbGxhcHNlZCBpbiB0aGUgZG90LWNvbSBidXN0CgoqKlByZWRpY3Rpb24gMzoqKiBBcmliYSBUZWNobm9sb2dpZXMgdmlhYmlsaXR5Ci0gKipDbGFpbWVkOioqIEFyaWJhIGlkZW50aWZpZWQgYXMgbGVhZGluZyBlLXByb2N1cmVtZW50IHBsYXRmb3JtIHdpdGggc3Ryb25nIG1hcmtldCBwb3NpdGlvbgotICoqWWVhcjoqKiAxOTk4Ci0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAzOioqIEFyaWJhIGxvbmctdGVybSBvdXRjb21lCi0gKipSZXN1bHQ6KiogQXJpYmEgYWNxdWlyZWQgYnkgU0FQIEFHIGZvciAkNC4zIGJpbGxpb24gaW4gMjAxMiBhcyBjbG91ZCBwcm9jdXJlbWVudCBsZWFkZXIKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFByZWRpY3Rpb24gc3Ryb25nbHkgdmFsaWRhdGVkOyBBcmliYSBzdWNjZWVkZWQgYW5kIHdhcyBhYnNvcmJlZCBpbnRvIFNBUCdzIGVjb3N5c3RlbQoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDIxKQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhhcnRlLUhhbmtzIC0+IEFiZXJkZWVuIFN0cmF0ZWd5ICYgUmVzZWFyY2ggfAp8IERhdmlkIEFsc2NodWxlciB8IHBlcnNvbiB8IHVua25vd24gfCDigJQgfAp8IEFjdHJhIEJ1c2luZXNzIFN5c3RlbXMgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBHRSAtPiBOZXRvcGlhIHwKfCBBcmliYSBUZWNobm9sb2dpZXMgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBTQVAgQUcgKDIwMTIpIGZvciAkNC4zQiB8CnwgQXNwZWN0IERldmVsb3BtZW50IHwgY29tcGFueSB8IGFjcXVpcmVkIHwgaTIgVGVjaG5vbG9naWVzICgyMDAwKSB8CnwgQ29tbWVyY2UgT25lIHwgY29tcGFueSB8IGJhbmtydXB0IHwg4oCUIHwKfCBDb25uZWN0IEluYy4gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBIYXJiaW5nZXIgKDE5OTgpIHwKfCBFTEVLT00gfCBjb21wYW55IHwgdW5rbm93biB8IOKAlCB8CnwgRnVsY3J1bSBUZWNobm9sb2dpZXMgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBIdW1taW5nYmlyZCAoMTk5OCkgfAp8IEdlbmVyYWwgRWxlY3RyaWMgSW5mb3JtYXRpb24gU2VydmljZXMgKEdFSVMpIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgR1hTICgyMDAwKSAtPiBPcGVuVGV4dCAoMjAxNCkgfAp8IEhhcmJpbmdlciBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFBlcmVncmluZSBTeXN0ZW1zICgyMDAwKSAtPiBHWFMgLT4gT3BlblRleHQgfAp8IE1pY3Jvc29mdCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IE9wZW4gTWFya2V0IHwgY29tcGFueSB8IGFjcXVpcmVkIHwgRmF0V2lyZSBTb2Z0d2FyZSAtPiBPcmFjbGUgKDIwMTEpIHwKfCBQcmVtZW5vcyBUZWNobm9sb2d5IENvcnAuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSGFyYmluZ2VyICgxOTk3KSBmb3IgJDIzME0gfAp8IFNwYWNlV29ya3MgfCBjb21wYW55IHwgdW5rbm93biB8IOKAlCB8CnwgU3RlcmxpbmcgQ29tbWVyY2UgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBBVCZUIC0+IElCTSBTdGVybGluZyAoMjAxMCkgfAp8IFRoZSBFQyBDb21wYW55IHwgY29tcGFueSB8IHVua25vd24gfCDigJQgfAp8IFRSQURFJ2V4IHwgY29tcGFueSB8IHVua25vd24gfCDigJQgfAp8IFRTSSBJbnRlcm5hdGlvbmFsIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgTWVyY2F0b3IgU29mdHdhcmUgKDE5OTkpIHwKfCBVUyBXZXN0IHwgY29tcGFueSB8IGFjcXVpcmVkIHwgUXdlc3QgKDIwMDApIC0+IEx1bWVuIHwKfCAhbnRlcnByaXNlIHwgY29tcGFueSB8IHVua25vd24gfCDigJQgfAoKIyMjIFRlY2hub2xvZ2llcyBSZWZlcmVuY2VkICg4KQoKfCBUZWNobm9sb2d5IHwgQ2F0ZWdvcnkgfCBWZW5kb3IgfCBMaWZlY3ljbGUgKGF0IHN0dWR5KSB8IExpZmVjeWNsZSAoY3VycmVudCkgfAp8LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBFbGVjdHJvbmljIERhdGEgSW50ZXJjaGFuZ2UgKEVESSkgfCBwcm90b2NvbCB8IG11bHRpcGxlIHwgbWF0dXJlIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgRWxlY3Ryb25pYyBGdW5kcyBUcmFuc2ZlciAoRUZUKSB8IHByb3RvY29sIHwgbXVsdGlwbGUgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IEVESSBWYWx1ZS1BZGRlZCBOZXR3b3JrcyAoVkFOKSB8IHBsYXRmb3JtIHwgbXVsdGlwbGUgfCBtYXR1cmUgfCBsZWdhY3ktc3VwcG9ydGVkIHwKfCBJbnRlcm5ldC1CYXNlZCBFbGVjdHJvbmljIENvbW1lcmNlIHwgcGxhdGZvcm0gfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBYTUwvRURJIEludGVncmF0aW9uIHwgcHJvdG9jb2wgfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgUHVibGljIEtleSBFbmNyeXB0aW9uIHwgcHJvdG9jb2wgfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBCMkIgRWxlY3Ryb25pYyBNYXJrZXRwbGFjZSB8IHBsYXRmb3JtIHwgbXVsdGlwbGUgfCBlbWVyZ2luZyB8IGxlZ2FjeS1zdXBlcnNlZGVkIHwKfCBFUlAvRWxlY3Ryb25pYyBDb21tZXJjZSBJbnRlZ3JhdGlvbiB8IGFwcGxpY2F0aW9uIHwgbXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDI1Ci0gQnkgdHlwZTogbWFya2V0LWRhdGEgKDUpLCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDIpLCBleHBlcnQtb3BpbmlvbiAoMiksIGZyYW1ld29yay1mYWN0b3IgKDQpLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMiksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgzKSwgYWN0dWFsLW91dGNvbWUgKDcpCg==
+# The Dollars and Sense of the New Electronic Commerce: Business-to-Business Electronic Commerce in Transition
+
+> Archived from: https://web.archive.org/web/19991012044956/http://aberdeen.com:80/ab_reports/ecoma.htm
+> Original publication date: 1998-01-01
+> Author: Aberdeen Group (David Alschuler)
+
+---
+
+## Original Document Text
+
+**Order this 115-page report now for $1,495. This report includes 15 explanatory illustrations.**
+
+The Dollars and Sense of the New Electronic Commerce:
+Business-to-Business Electronic Commerce in Transition
+
+*by David Alschuler*
+
+### Overview
+
+Electronic Commerce (EC) is a market in transition. Many of the suppliers and products profiled in this research are new organizations who are breaking new ground. And many of the traditional suppliers of EC automation have launched significant initiatives reflecting different technical and business models and focused on this same new ground — as have most of the Enterprise Resource Planning (ERP) suppliers. New initiatives and new products have been announced every week since this research first began in March. The trade press has given significant attention to the notable successes as well the notable failures. It is a period of change — of opportunity and risk closely entwined.
+
+The report is intended for an audience of corporate management responsible for planning and managing initiatives for electronic commerce, strategic marketing, customer satisfaction, and technology planning. It is designed to help these managers understand the potential impact of electronic commerce on their businesses, provide an overview of the technologies capable of delivering the benefits promised by electronic commerce, and profile the key suppliers and products in this market. An analytical framework is offered through which the different capabilities of products can be understood and compared. Seventeen supplier organizations are briefly profiled in the context of this framework. We believe this will help organizations identify the technologies and attributes of EC products which are relevant to their own business requirements, so that they can more effectively plan their own EC strategy.
+
+This report reflects the initial findings of a continuing research program conducted by the Aberdeen Group focused on the business-to-business electronic commerce market. It represents the output of four months of effort during which interviews were conducted with the major suppliers of EC and software and end user organizations who are current or prospective users of EC automation.
+
+Aberdeen Group has recently published other reports which provide additional analysis on topics which are discussed in this report:
+
+- Business-to-Consumer Electronic Commerce: *Internet Commerce: Virtual Corporations, Real Profits* (Aberdeen Group, June 1997).
+- Customer Service/Help Desk Automation/Sales Force Automation: *Managing Customers with Next-Generation Software Applications: 1996 Edition* (Aberdeen Group, June 1996).
+- Supply Chain Automation: *Infinite Resource Planning — A Manifesto for 21st Century Enterprise Applications* (Aberdeen Group, June 1997).
+
+### Table of Contents
+
+**Part I: An Overview of the Electronic Commerce Market**
+
+- Chapter 1: Executive Summary
+- Chapter 2: What is the New Electronic Commerce?
+- Chapter 3: The Payoff: The Benefits of Business-to-Business Electronic Commerce
+- Chapter 4: Traditional Electronic Commerce: EDI and EFT
+- Chapter 5: The Internet, The New EC, and the Future of EDI
+- Chapter 6: The Promise of The New EC: Infinite Resource Planning
+- Chapter 7: Navigation on a Churning Ocean: Choosing EC Technology Partners
+
+**Part II: Overview of Suppliers of EC Automation**
+
+- Actra Business Systems
+- Ariba Technologies
+- Aspect Development
+- Commerce One
+- Connect
+- ELEKOM
+- Fulcrum Technologies
+- General Electric Information Services
+- Harbinger Corporation
+- Microsoft
+- Open Market
+- Premenos
+- SpaceWorks
+- Sterling Commerce
+- The EC Company
+- TRADE'ex
+- TSI International
+- US West
+- !nterprise
+
+**Appendices**
+
+- Appendix A: Establishing Security on the Internet
+- Appendix B: Electronic Commerce Terms Glossary
+
+### List of Figures
+
+- Figure 1: The Extended Supply Chain
+- Figure 2: A Simple Model of an EDI Transaction
+- Figure 3: Detailed EDI Process Flow
+- Figure 4: A Typical Hub-and-Spoke EDI network — Buyer Perspective
+- Figure 5: Hub-and-Spoke — the Supplier Perspective
+- Figure 6: The Worldwide EDI VAN Market (1996)
+- Figure 7: Electronic Commerce by the Numbers
+- Figure 8: Worldwide EDI Software and Service Revenues Market Growth Estimates
+- Figure 9: Trading Partner Full Systems Integration
+- Figure 10: The New Electronic Commerce
+- Figure 11: The Emerging Roles of EDI and The New EC
+- Figure 12: Business-to-Business Electronic Commerce Suppliers
+- Figure 13: The Business Process Functionality of New EC Applications
+- Figure 14: Key Technical Standards
+- Figure 15: Encryption and Authentication using Public/Private Key Technology
+
+---
+
+Aberdeen Group, One Boston Place, Boston, MA 02108
+All material copyright © 1996-1999 by Aberdeen Group, Inc. All rights reserved.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | dollars-and-sense-b2b-ec-eb8c9d |
+| title | The Dollars and Sense of the New Electronic Commerce: Business-to-Business Electronic Commerce in Transition |
+| author | Aberdeen Group (David Alschuler) |
+| date | 1998-01-01 |
+| type | market-study |
+| subject_domain | B2B-electronic-commerce |
+| methodology | industry-analysis, competitive-profiling, field-research |
+| source_file | 1998 The Dollars and Sense of the New Electronic Commerce- Business-to-Business Electronic Commerce in Transition.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This 115-page Aberdeen Group report by analyst David Alschuler examines the transition in B2B electronic commerce from traditional EDI/EFT systems to internet-based commerce platforms. The study profiles 17 supplier organizations within an analytical framework of EC capabilities, covering the full technology spectrum from EDI VANs through emerging internet commerce platforms, and addresses the strategic implications for corporate management responsible for e-commerce, supply chain, and technology planning. It introduced the concept of Infinite Resource Planning as the promise of the new EC.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | This report documented the pivotal 1998 EDI-to-internet transition in B2B commerce at the moment it was occurring, providing the first comprehensive Aberdeen framework for evaluating the nascent internet EC market; it was published at the inflection point before the dot-com boom. |
+| **Relevance** | medium | The analytical framework distinguishing traditional EDI from internet-based EC remains historically instructive; the transition described (EDI to XML/web services to APIs) continued and is directly ancestral to modern EDI/API integration platforms. |
+| **Prescience** | high | The report accurately predicted that internet commerce would displace EDI; that the market would see notable successes and failures (Commerce One bankrupt 2004; Ariba acquired by SAP 2012); and that trading partner integration complexity would be the central challenge — all proven correct. |
+
+### Prescience Detail
+
+**Prediction 1:** Internet EC vs EDI trajectory
+- **Claimed:** Internet-based EC will become the dominant B2B commerce channel displacing traditional EDI
+- **Year:** 1998
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Internet EC vs EDI outcome
+- **Result:** Internet-based B2B commerce (XML/AS2/web services) became dominant; EDI persists only in legacy healthcare/retail
+- **Confidence:** verified
+- **Notes:** Core Aberdeen prediction fully confirmed; EDI relegated to legacy status by 2005
+
+**Prediction 2:** Commerce One viability
+- **Claimed:** Commerce One identified as new internet EC marketplace entrant with high growth potential
+- **Year:** 1998
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Commerce One market outcome
+- **Result:** Commerce One filed for bankruptcy October 6, 2004; patents auctioned for $15.5M
+- **Confidence:** verified
+- **Notes:** The bullish prediction was wrong; Commerce One collapsed in the dot-com bust
+
+**Prediction 3:** Ariba Technologies viability
+- **Claimed:** Ariba identified as leading e-procurement platform with strong market position
+- **Year:** 1998
+- **Confidence at time:** high
+
+**Actual Outcome 3:** Ariba long-term outcome
+- **Result:** Ariba acquired by SAP AG for $4.3 billion in 2012 as cloud procurement leader
+- **Confidence:** verified
+- **Notes:** Prediction strongly validated; Ariba succeeded and was absorbed into SAP's ecosystem
+
+### Entities Referenced (21)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Harte-Hanks -> Aberdeen Strategy & Research |
+| David Alschuler | person | unknown | — |
+| Actra Business Systems | company | acquired | GE -> Netopia |
+| Ariba Technologies | company | acquired | SAP AG (2012) for $4.3B |
+| Aspect Development | company | acquired | i2 Technologies (2000) |
+| Commerce One | company | bankrupt | — |
+| Connect Inc. | company | acquired | Harbinger (1998) |
+| ELEKOM | company | unknown | — |
+| Fulcrum Technologies | company | acquired | Hummingbird (1998) |
+| General Electric Information Services (GEIS) | company | acquired | GXS (2000) -> OpenText (2014) |
+| Harbinger Corporation | company | acquired | Peregrine Systems (2000) -> GXS -> OpenText |
+| Microsoft Corporation | company | active | — |
+| Open Market | company | acquired | FatWire Software -> Oracle (2011) |
+| Premenos Technology Corp. | company | acquired | Harbinger (1997) for $230M |
+| SpaceWorks | company | unknown | — |
+| Sterling Commerce | company | acquired | AT&T -> IBM Sterling (2010) |
+| The EC Company | company | unknown | — |
+| TRADE'ex | company | unknown | — |
+| TSI International | company | acquired | Mercator Software (1999) |
+| US West | company | acquired | Qwest (2000) -> Lumen |
+| !nterprise | company | unknown | — |
+
+### Technologies Referenced (8)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Electronic Data Interchange (EDI) | protocol | multiple | mature | legacy-supported |
+| Electronic Funds Transfer (EFT) | protocol | multiple | mature | active |
+| EDI Value-Added Networks (VAN) | platform | multiple | mature | legacy-supported |
+| Internet-Based Electronic Commerce | platform | multiple | emerging | active |
+| XML/EDI Integration | protocol | multiple | emerging | legacy-supported |
+| Public Key Encryption | protocol | multiple | emerging | active |
+| B2B Electronic Marketplace | platform | multiple | emerging | legacy-superseded |
+| ERP/Electronic Commerce Integration | application | multiple | emerging | active |
+
+### Observation Summary
+
+- Total observations: 25
+- By type: market-data (5), technology-assessment (2), expert-opinion (2), framework-factor (4), strategy-classification (2), viability-prediction (3), actual-outcome (7)

@@ -1,0 +1,8 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
+"tandem-computers","Tandem Computers Incorporated","hardware-vendor","fault-tolerant computing / hardware","dissolved","Compaq (1997) -> HP (2002) -> HPE NonStop (2015-present)","1974-1997","2026-kastner-fault-tolerant-wars",""
+"stratus-computer","Stratus Computer, Inc.","company","fault-tolerant computing / hardware","acquired","Stratus Technologies (now Penguin Solutions)","1980-present","2026-kastner-fault-tolerant-wars",""
+"jimmy-treybig","James G. 'Jimmy' Treybig","person","fault-tolerant-computing","deceased","","1974-1996","2026-kastner-fault-tolerant-wars",""
+"roel-pieper","Roel Pieper","person","executive","unknown","","1989-present","2026-kastner-fault-tolerant-wars",""
+"tom-perkins","Tom Perkins","person","venture-capital","deceased","","1994","2026-kastner-fault-tolerant-wars",""
+"ibm","IBM (International Business Machines)","information-technology","Enterprise IT Hardware/Software/Services","active","","1911-present","2026-kastner-fault-tolerant-wars",""
+"digital-equipment-corporation","Digital Equipment Corporation (DEC)","hardware-vendor","computer-hardware-software-services","dissolved","Compaq (1998); HP (2002)","1957-1998","2026-kastner-fault-tolerant-wars",""

@@ -1,1 +1,116 @@
-IyBJbnRlcm5ldCBQcm9jdXJlbWVudAoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5OTEwMTIxNTI4MTkvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9jb21wYW55L2hvdHRvcGljcy9uZXRwcm9jdXJlL25ldHByb2N1cmUuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogTm92ZW1iZXIgMTk5OCAoc3VydmV5IHJlc2VhcmNoKTsgcHVibGljYXRpb25zIEZlYnJ1YXJ54oCTQXByaWwgMTk5OQo+IEF1dGhvcjogQWJlcmRlZW4gR3JvdXAKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKIyMjIEludGVybmV0IFByb2N1cmVtZW50CgoqKkludGVybmV0IFByb2N1cmVtZW50IEF1dG9tYXRpb24gTG9va3MgTGlrZSBhIFdpbm5lcioqIGFuZCAqKk1ha2luZyBTZW5zZSBvZiB0aGUgSW50ZXJuZXQgUHJvY3VyZW1lbnQgTWFya2V0KiogY2FuIGJlIHB1cmNoYXNlZCBmb3IgJDE1MCBlYWNoIG9yICQyNTAgd2hlbiBvcmRlcmVkIHRvZ2V0aGVyLgoKUHJpY2U6ICQxNTAgZWFjaCBvciAkMjUwIGZvciBib3RoClB1Ymxpc2hlZDogRmVicnVhcnkgYW5kIEFwcmlsIDE5OTkKUGFnZXM6IDEyIGFuZCAxNAoKRGVzcGl0ZSB0aGUgYXR0ZW50aW9uIG9uIFdlYi1iYXNlZCByZXRhaWwgc2FsZXMsIEFiZXJkZWVuIEdyb3VwIGJlbGlldmVzIHRoYXQgSW50ZXJuZXQgdGVjaG5vbG9naWVzIHdpbGwgcHJvdmUgbW9zdCB2YWx1YWJsZSBhcyBjYXRhbHlzdHMgdG8gaW1wcm92ZSBzdXBwbHkgY2hhaW4gbWFuYWdlbWVudCBhY3Rpdml0aWVzLCBwYXJ0aWN1bGFybHkgY29ycG9yYXRlIHByb2N1cmVtZW50IGFuZCBwdXJjaGFzaW5nIHByb2Nlc3Nlcy4gT3VyIHJlc2VhcmNoIGluZGljYXRlcyB0aGF0IHByb2N1cmVtZW50IHByb2Nlc3NlcywgcGFydGljdWxhcmx5IHRob3NlIGZvciB0aGUgYWNxdWlzaXRpb24gYW5kIG1hbmFnZW1lbnQgb2YgKipub24tcHJvZHVjdGlvbiBnb29kcyBhbmQgc2VydmljZXMqKiwgaGF2ZSBiZWVuIGFuIG92ZXJsb29rZWQgb3Bwb3J0dW5pdHkgZm9yIGNvc3QgbWFuYWdlbWVudCwgcHJvY2VzcyBpbXByb3ZlbWVudHMsIGFuZCBhdXRvbWF0aW9uIGF0IG1vc3Qgb3JnYW5pemF0aW9ucy4KCkFiZXJkZWVuIGhhcyBjb25kdWN0ZWQgZXh0ZW5zaXZlIHJlc2VhcmNoIG9mIHVzZXIgZXhwZXJpZW5jZXMgYW5kIHByb2R1Y3QgZnVuY3Rpb25hbGl0eSBpbiB0aGUgYXJlYSBvZiBJbnRlcm5ldC1iYXNlZCBwcm9jdXJlbWVudCBhdXRvbWF0aW9uIChJbnRlcm5ldCBQcm9jdXJlbWVudCkuIFdlIGhhdmUgY29uY2x1ZGVkIHRoYXQgSW50ZXJuZXQgUHJvY3VyZW1lbnQgaGFzIHRoZSBwb3RlbnRpYWwgdG8gZHJhbWF0aWNhbGx5IHJlZGVzaWduIGFuZCBpbXByb3ZlIHB1cmNoYXNpbmcgcHJvY2VkdXJlcyBhbmQgY2FuIGRlbGl2ZXIgcmFwaWQgYW5kIG1lYXN1cmFibGUgcHJvY2VzcywgY29zdCwgYW5kIHByb2ZpdCBpbXByb3ZlbWVudHMuCgpJbiBOb3ZlbWJlciAxOTk4LCBBYmVyZGVlbiB1bmRlcnRvb2sgc3VydmV5IHJlc2VhcmNoIGZvY3VzZWQgb24gdGhlIGV4cGVyaWVuY2VzIG9mIGVhcmx5IGFkb3B0ZXJzIG9mIEludGVybmV0IFByb2N1cmVtZW50IGF1dG9tYXRpb24uIE91ciBzdXJ2ZXkgY29sbGVjdGVkIGluZm9ybWF0aW9uIG9uIHByb2R1Y3Qgc2VsZWN0aW9uIGFzIHdlbGwgYXMgYWN0dWFsIGJlbmVmaXRzIHJlYWxpemVkIGJ5IHVzZXIgb3JnYW5pemF0aW9ucy4gT3VyIGFuYWx5c2lzIG9mIHRoZSBzdXJ2ZXkgcmVzdWx0cyBhcmUgZG9jdW1lbnRlZCBpbiB0aGUgKipBYmVyZGVlbiBHcm91cCBWaWV3cG9pbnQqKiwgKkludGVybmV0IFByb2N1cmVtZW50IEF1dG9tYXRpb24gTG9va3MgTGlrZSBhIFdpbm5lciouCgpJbiB0aGUgKipBYmVyZGVlbiBHcm91cCBXaGl0ZSBQYXBlcioqLCAqTWFraW5nIFNlbnNlIG9mIHRoZSBJbnRlcm5ldCBQcm9jdXJlbWVudCBNYXJrZXQqLCBBYmVyZGVlbiBwcm92aWRlcyBhIGZyYW1ld29yayBmb3IgdW5kZXJzdGFuZGluZyB0aGUgZW1lcmdpbmcgSW50ZXJuZXQgcHJvY3VyZW1lbnQgbWFya2V0cGxhY2UsIGluY2x1ZGluZzoKCi0gS2V5IHZlbmRvciBsYW5kc2NhcGUgKEFyaWJhLCBDb21tZXJjZSBPbmUsIFNBUCwgT3JhY2xlKQotIFRlY2hub2xvZ3kgY29tcG9uZW50cyByZXF1aXJlZCBmb3IgSW50ZXJuZXQgcHJvY3VyZW1lbnQKLSBJbXBsZW1lbnRhdGlvbiBjb25zaWRlcmF0aW9ucyBmb3IgZW50ZXJwcmlzZSBidXllcnMKLSBST0kgZnJhbWV3b3JrIGZvciBldmFsdWF0aW5nIHByb2N1cmVtZW50IGF1dG9tYXRpb24gaW52ZXN0bWVudHMKCi0tLQoKPiBbT0NSIG5vdGU6IFNvdXJjZSBkb2N1bWVudCBpcyBhIHdlYiBsYW5kaW5nIHBhZ2Ugc3VtbWFyeTsgZnVsbCAxMi1wYWdlIFZpZXdwb2ludCBhbmQgMTQtcGFnZSBXaGl0ZSBQYXBlciBjb250ZW50IG5vdCBwcmVzZXJ2ZWQgaW4gYXJjaGl2ZS4gVGV4dCBhYm92ZSByZXByZXNlbnRzIGNvbXBsZXRlIHByZXNlcnZlZCBjb250ZW50Ll0KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMTk5OC1pbnRlcm5ldC1wcm9jdXJlbWVudC1jZGM0YTYgfAp8IHRpdGxlIHwgSW50ZXJuZXQgUHJvY3VyZW1lbnQgfAp8IGF1dGhvciB8IEFiZXJkZWVuIEdyb3VwIHwKfCBkYXRlIHwgMTk5OC0xMS0wMSB8CnwgdHlwZSB8IHdoaXRlLXBhcGVyIHwKfCBzdWJqZWN0X2RvbWFpbiB8IGludGVybmV0LXByb2N1cmVtZW50LWF1dG9tYXRpb24gfAp8IG1ldGhvZG9sb2d5IHwgZmllbGQtcmVzZWFyY2gsIGluZHVzdHJ5LWFuYWx5c2lzLCBkb2N1bWVudC1yZXZpZXcgfAp8IHNvdXJjZV9maWxlIHwgMTk5OCBJbnRlcm5ldCBQcm9jdXJlbWVudC5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCdzIHN1bW1hcnkgb3ZlcnZpZXcgcHJlc2VudHMgZmluZGluZ3MgZnJvbSB0d28gY29tcGFuaW9uIHB1YmxpY2F0aW9ucyDigJQgYSBWaWV3cG9pbnQgYW5kIGEgV2hpdGUgUGFwZXIg4oCUIG9uIEludGVybmV0LWJhc2VkIHByb2N1cmVtZW50IGF1dG9tYXRpb24gZm9yIG5vbi1wcm9kdWN0aW9uIGdvb2RzIGFuZCBzZXJ2aWNlcy4gQmFzZWQgb24gYSBOb3ZlbWJlciAxOTk4IHN1cnZleSBvZiBlYXJseSBhZG9wdGVycywgQWJlcmRlZW4gY29uY2x1ZGVzIHRoYXQgSW50ZXJuZXQgcHJvY3VyZW1lbnQgaGFzIHRoZSBwb3RlbnRpYWwgdG8gZHJhbWF0aWNhbGx5IHJlZGVzaWduIGNvcnBvcmF0ZSBwdXJjaGFzaW5nIHByb2Nlc3NlcyBhbmQgZGVsaXZlciBtZWFzdXJhYmxlIGNvc3QgYW5kIHByb2Nlc3MgaW1wcm92ZW1lbnRzLiBUaGUgc3R1ZHkgaWRlbnRpZmllcyBsZWFkaW5nIHZlbmRvcnMgQXJpYmEsIENvbW1lcmNlIE9uZSwgYW5kIFNBUCBhcyBwcmltYXJ5IHBsYXllcnMgYW5kIGFyZ3VlcyBzdXBwbHkgY2hhaW4gbWFuYWdlbWVudCDigJQgbm90IHJldGFpbCBlLWNvbW1lcmNlIOKAlCB3aWxsIGJlIHRoZSBoaWdoZXN0LXZhbHVlIGFwcGxpY2F0aW9uIG9mIEludGVybmV0IHRlY2hub2xvZ3kgZm9yIGNvcnBvcmF0aW9ucy4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBBbW9uZyB0aGUgZWFybGllc3QgYW5hbHlzdC1iYWNrZWQgcmVzZWFyY2ggdG8gaWRlbnRpZnkgQjJCIHByb2N1cmVtZW50IOKAlCByYXRoZXIgdGhhbiBjb25zdW1lciBlLWNvbW1lcmNlIOKAlCBhcyB0aGUgcHJpbWFyeSB2YWx1ZSBkcml2ZXIgb2YgSW50ZXJuZXQgdGVjaG5vbG9neTsgdGhpcyB0aGVzaXMgcHJvdmVkIGZvdW5kYXRpb25hbCB0byB0aGUgJDQuM0IgQXJpYmEgYWNxdWlzaXRpb24gYnkgU0FQIGFuZCB0aGUgZW50aXJlIGUtcHJvY3VyZW1lbnQgc29mdHdhcmUgaW5kdXN0cnkuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgVGhlIEIyQiB2cy4gQjJDIGZyYW1pbmcgYW5kIHRoZSBpZGVudGlmaWNhdGlvbiBvZiBpbmRpcmVjdCBzcGVuZGluZyBhcyB0aGUgcHJpbWFyeSBwcm9jdXJlbWVudCBhdXRvbWF0aW9uIG9wcG9ydHVuaXR5IHJlbWFpbiBkaXJlY3RseSByZWxldmFudDsgdGhlIHNwZWNpZmljIHZlbmRvciBsYW5kc2NhcGUgaGFzIGJlZW4gY29uc29saWRhdGVkIGJ1dCB0aGUgY29yZSB0aGVzaXMgaXMgdmFsaWRhdGVkIGFuZCBzdGlsbCBpbnN0cnVjdGl2ZS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IEFiZXJkZWVuJ3MgcHJlZGljdGlvbiB0aGF0IEludGVybmV0IHByb2N1cmVtZW50IHdvdWxkIGRlbGl2ZXIgJ3JhcGlkIGFuZCBtZWFzdXJhYmxlIHByb2Nlc3MsIGNvc3QsIGFuZCBwcm9maXQgaW1wcm92ZW1lbnRzJyBwcm92ZWQgY29ycmVjdDsgQXJpYmEgYW5kIENvbW1lcmNlIE9uZSBhY2hpZXZlZCBtdWx0aS1iaWxsaW9uLWRvbGxhciB2YWx1YXRpb25zIG9uIGV4YWN0bHkgdGhpcyBwcmVtaXNlLCBhbmQgZS1wcm9jdXJlbWVudCBpcyBub3cgYSBzdGFuZGFyZCBlbnRlcnByaXNlIGNhcGFiaWxpdHkuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogSW50ZXJuZXQgcHJvY3VyZW1lbnQgdHJhbnNmb3JtYXRpb24gcG90ZW50aWFsCi0gKipDbGFpbWVkOioqIEludGVybmV0IFByb2N1cmVtZW50IGhhcyBwb3RlbnRpYWwgdG8gZHJhbWF0aWNhbGx5IHJlZGVzaWduIHB1cmNoYXNpbmcgcHJvY2VkdXJlcyB3aXRoIHJhcGlkIGFuZCBtZWFzdXJhYmxlIHByb2Nlc3MvY29zdC9wcm9maXQgaW1wcm92ZW1lbnRzCi0gKipZZWFyOioqIDE5OTgKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDEgKEFyaWJhKToqKiBBcmliYSB2aWFiaWxpdHkgb3V0Y29tZQotICoqUmVzdWx0OioqIEFyaWJhIGFjcXVpcmVkIGJ5IFNBUCBmb3IgJDQuM0IgaW4gMjAxMjsgdmFsaWRhdGVkIGFzIHRoZSBkb21pbmFudCBJbnRlcm5ldCBwcm9jdXJlbWVudCBwbGF0Zm9ybSB3aXRoIDIuNU0rIHZlbmRvciBuZXR3b3JrIHByb2Nlc3NpbmcgJDEuM1QgaW4gYW5udWFsIGNvbW1lcmNlCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBbU0FQIEFyaWJhIFdpa2lwZWRpYV0oaHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU0FQX0FyaWJhKSDigJQgU0FQIGFjcXVpcmVkIEFyaWJhIGZvciAkNC4zQiBvbiBPY3RvYmVyIDEsIDIwMTIKCioqQWN0dWFsIE91dGNvbWUgMiAoQ29tbWVyY2UgT25lKToqKiBDb21tZXJjZSBPbmUgdmlhYmlsaXR5IG91dGNvbWUKLSAqKlJlc3VsdDoqKiBDb21tZXJjZSBPbmUgZmlsZWQgZm9yIGJhbmtydXB0Y3kgT2N0b2JlciAyMDA0IGRlc3BpdGUgYmVpbmcgYW4gZWFybHkgbGVhZGVyOyBhY3F1aXJlZCBieSBQZXJmZWN0IENvbW1lcmNlIDIwMDYgZm9yIH4kNE0KLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFtDb21tZXJjZSBPbmUgV2lraXBlZGlhXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9Db21tZXJjZV9PbmUpIOKAlCBiYW5rcnVwdGN5IDIwMDQ7IHNob3dzIGRvdC1jb20gZXhjZXNzZXMgZXZlbiBpbiB2YWxpZGF0ZWQgQjJCIHNwYWNlCgoqKkFjdHVhbCBPdXRjb21lIDMgKG1hcmtldCk6KiogSW50ZXJuZXQgcHJvY3VyZW1lbnQgbWFya2V0IG91dGNvbWUKLSAqKlJlc3VsdDoqKiBJbnRlcm5ldCBwcm9jdXJlbWVudCBiZWNhbWUgc3RhbmRhcmQgZW50ZXJwcmlzZSBjYXBhYmlsaXR5OyBTQVAgQXJpYmEgYWxvbmUgcHJvY2Vzc2VzICQxLjNUIGFubnVhbCBjb21tZXJjZSB3aXRoIDIuNU0rIHZlbmRvcnMKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIEFiZXJkZWVuJ3MgbWFya2V0IHByZWRpY3Rpb24gcHJvdmVkIGhpZ2hseSBhY2N1cmF0ZTsgaW5kaXJlY3Qgc3BlbmRpbmcgYXV0b21hdGlvbiBpcyBub3cgYSBtdWx0aS1iaWxsaW9uLWRvbGxhciBzb2Z0d2FyZSBjYXRlZ29yeQoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDcpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgU3BpY2V3b3JrcyBaaWZmIERhdmlzICgyMDIwKSB8CnwgQXJpYmEgSW5jLiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFNBUCBBcmliYSAoU0FQIFNFIGFjcXVpcmVkIDIwMTIgZm9yICQ0LjNCKSB8CnwgQ29tbWVyY2UgT25lIHwgY29tcGFueSB8IGJhbmtydXB0IHwgUGVyZmVjdCBDb21tZXJjZSAoMjAwNikg4oaSIFByb2FjdGlzICgyMDE3KSB8CnwgU0FQIEFHIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgT3JhY2xlIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgUGVvcGxlU29mdCB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IE9yYWNsZSAoMjAwNSkgfAp8IFUuUy4gQ29ycG9yYXRlIFByb2N1cmVtZW50IEZ1bmN0aW9uIHwgaW5zdGl0dXRpb24gfCBhY3RpdmUgfCDigJQgfAoKIyMjIFRlY2hub2xvZ2llcyBSZWZlcmVuY2VkICg2KQoKfCBUZWNobm9sb2d5IHwgQ2F0ZWdvcnkgfCBWZW5kb3IgfCBMaWZlY3ljbGUgKGF0IHN0dWR5KSB8IExpZmVjeWNsZSAoY3VycmVudCkgfAp8LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBJbnRlcm5ldCBQcm9jdXJlbWVudCBTb2Z0d2FyZSB8IGFwcGxpY2F0aW9uIHwgQXJpYmEvQ29tbWVyY2UgT25lIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IEVsZWN0cm9uaWMgUHJvZHVjdCBDYXRhbG9nIHwgYXBwbGljYXRpb24gfCBNdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBFUlAgUHJvY3VyZW1lbnQgTW9kdWxlIHwgYXBwbGljYXRpb24gfCBTQVAvT3JhY2xlL1Blb3BsZVNvZnQgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IEludGVybmV0L1dlYiBUZWNobm9sb2d5IHwgcGxhdGZvcm0gfCBNdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBFREkgZm9yIFByb2N1cmVtZW50IHwgcHJvdG9jb2wgfCBNdWx0aXBsZSB8IG1hdHVyZSB8IGxlZ2FjeS1zdXBwb3J0ZWQgfAp8IFdvcmtmbG93IGFuZCBBcHByb3ZhbCBTb2Z0d2FyZSB8IGFwcGxpY2F0aW9uIHwgTXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDE1Ci0gQnkgdHlwZTogZXhwZXJ0LW9waW5pb24gKDIpLCB2aWFiaWxpdHktcHJlZGljdGlvbiAoMSksIGFjdHVhbC1vdXRjb21lICgzKSwgbWFya2V0LWRhdGEgKDMpLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMyksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoMiksIGZyYW1ld29yay1mYWN0b3IgKDApLCBiZW5jaG1hcmstcmVzdWx0ICgwKQo=
+# Internet Procurement
+
+> Archived from: https://web.archive.org/web/19991012152819/http://aberdeen.com:80/ab_company/hottopics/netprocure/netprocure.htm
+> Original publication date: November 1998 (survey research); publications February–April 1999
+> Author: Aberdeen Group
+
+---
+
+## Original Document Text
+
+### Internet Procurement
+
+**Internet Procurement Automation Looks Like a Winner** and **Making Sense of the Internet Procurement Market** can be purchased for $150 each or $250 when ordered together.
+
+Price: $150 each or $250 for both
+Published: February and April 1999
+Pages: 12 and 14
+
+Despite the attention on Web-based retail sales, Aberdeen Group believes that Internet technologies will prove most valuable as catalysts to improve supply chain management activities, particularly corporate procurement and purchasing processes. Our research indicates that procurement processes, particularly those for the acquisition and management of **non-production goods and services**, have been an overlooked opportunity for cost management, process improvements, and automation at most organizations.
+
+Aberdeen has conducted extensive research of user experiences and product functionality in the area of Internet-based procurement automation (Internet Procurement). We have concluded that Internet Procurement has the potential to dramatically redesign and improve purchasing procedures and can deliver rapid and measurable process, cost, and profit improvements.
+
+In November 1998, Aberdeen undertook survey research focused on the experiences of early adopters of Internet Procurement automation. Our survey collected information on product selection as well as actual benefits realized by user organizations. Our analysis of the survey results are documented in the **Aberdeen Group Viewpoint**, *Internet Procurement Automation Looks Like a Winner*.
+
+In the **Aberdeen Group White Paper**, *Making Sense of the Internet Procurement Market*, Aberdeen provides a framework for understanding the emerging Internet procurement marketplace, including:
+
+- Key vendor landscape (Ariba, Commerce One, SAP, Oracle)
+- Technology components required for Internet procurement
+- Implementation considerations for enterprise buyers
+- ROI framework for evaluating procurement automation investments
+
+---
+
+> [OCR note: Source document is a web landing page summary; full 12-page Viewpoint and 14-page White Paper content not preserved in archive. Text above represents complete preserved content.]
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 1998-internet-procurement-cdc4a6 |
+| title | Internet Procurement |
+| author | Aberdeen Group |
+| date | 1998-11-01 |
+| type | white-paper |
+| subject_domain | internet-procurement-automation |
+| methodology | field-research, industry-analysis, document-review |
+| source_file | 1998 Internet Procurement.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group's summary overview presents findings from two companion publications — a Viewpoint and a White Paper — on Internet-based procurement automation for non-production goods and services. Based on a November 1998 survey of early adopters, Aberdeen concludes that Internet procurement has the potential to dramatically redesign corporate purchasing processes and deliver measurable cost and process improvements. The study identifies leading vendors Ariba, Commerce One, and SAP as primary players and argues supply chain management — not retail e-commerce — will be the highest-value application of Internet technology for corporations.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Among the earliest analyst-backed research to identify B2B procurement — rather than consumer e-commerce — as the primary value driver of Internet technology; this thesis proved foundational to the $4.3B Ariba acquisition by SAP and the entire e-procurement software industry. |
+| **Relevance** | medium | The B2B vs. B2C framing and the identification of indirect spending as the primary procurement automation opportunity remain directly relevant; the specific vendor landscape has been consolidated but the core thesis is validated and still instructive. |
+| **Prescience** | high | Aberdeen's prediction that Internet procurement would deliver 'rapid and measurable process, cost, and profit improvements' proved correct; Ariba and Commerce One achieved multi-billion-dollar valuations on exactly this premise, and e-procurement is now a standard enterprise capability. |
+
+### Prescience Detail
+
+**Prediction 1:** Internet procurement transformation potential
+- **Claimed:** Internet Procurement has potential to dramatically redesign purchasing procedures with rapid and measurable process/cost/profit improvements
+- **Year:** 1998
+- **Confidence at time:** high
+
+**Actual Outcome 1 (Ariba):** Ariba viability outcome
+- **Result:** Ariba acquired by SAP for $4.3B in 2012; validated as the dominant Internet procurement platform with 2.5M+ vendor network processing $1.3T in annual commerce
+- **Confidence:** verified
+- **Notes:** [SAP Ariba Wikipedia](https://en.wikipedia.org/wiki/SAP_Ariba) — SAP acquired Ariba for $4.3B on October 1, 2012
+
+**Actual Outcome 2 (Commerce One):** Commerce One viability outcome
+- **Result:** Commerce One filed for bankruptcy October 2004 despite being an early leader; acquired by Perfect Commerce 2006 for ~$4M
+- **Confidence:** verified
+- **Notes:** [Commerce One Wikipedia](https://en.wikipedia.org/wiki/Commerce_One) — bankruptcy 2004; shows dot-com excesses even in validated B2B space
+
+**Actual Outcome 3 (market):** Internet procurement market outcome
+- **Result:** Internet procurement became standard enterprise capability; SAP Ariba alone processes $1.3T annual commerce with 2.5M+ vendors
+- **Confidence:** verified
+- **Notes:** Aberdeen's market prediction proved highly accurate; indirect spending automation is now a multi-billion-dollar software category
+
+### Entities Referenced (7)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Spiceworks Ziff Davis (2020) |
+| Ariba Inc. | company | acquired | SAP Ariba (SAP SE acquired 2012 for $4.3B) |
+| Commerce One | company | bankrupt | Perfect Commerce (2006) → Proactis (2017) |
+| SAP AG | company | active | — |
+| Oracle Corporation | company | active | — |
+| PeopleSoft | company | acquired | Oracle (2005) |
+| U.S. Corporate Procurement Function | institution | active | — |
+
+### Technologies Referenced (6)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Internet Procurement Software | application | Ariba/Commerce One | emerging | active |
+| Electronic Product Catalog | application | Multiple | emerging | active |
+| ERP Procurement Module | application | SAP/Oracle/PeopleSoft | mature | active |
+| Internet/Web Technology | platform | Multiple | emerging | active |
+| EDI for Procurement | protocol | Multiple | mature | legacy-supported |
+| Workflow and Approval Software | application | Multiple | emerging | active |
+
+### Observation Summary
+
+- Total observations: 15
+- By type: expert-opinion (2), viability-prediction (1), actual-outcome (3), market-data (3), strategy-classification (3), technology-assessment (2), framework-factor (0), benchmark-result (0)

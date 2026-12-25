@@ -1,1 +1,83 @@
-IyBQcm9ncmVzcyBWZXJzaW9uIDguMiBEZXZlbG9wbWVudCBFbnZpcm9ubWVudAoKKipBcmNoaXZhbCBEYXRhc2V0IOKAlCBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCBTdHVkeSAoMTk5NykqKgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKlN0dWR5IElEKiogfCBwcm9ncmVzcy12ZXJzaW9uLTgtMi1kZXZlbG9wbWVudC1lbnZpcm9ubWVudC0zY2FkYWMgfAp8ICoqQXV0aG9yKiogfCBBYmVyZGVlbiBHcm91cCAoS2FyZW4gRC4gTW9zZXIpIHwKfCAqKkRhdGUqKiB8IFNlcHRlbWJlciAxOTk3IHwKfCAqKlR5cGUqKiB8IE1hcmtldCBTdHVkeSAvIFByb2R1Y3QgUHJvZmlsZSB8CnwgKipEb21haW4qKiB8IEFwcGxpY2F0aW9uIERldmVsb3BtZW50IEVudmlyb25tZW50cyB8CnwgKipMaWNlbnNlKiogfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAp8ICoqU291cmNlKiogfCBbV2F5YmFjayBNYWNoaW5lXShodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5ODEyMDYxMzA3NTYvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvcmVzZWFyY2gvYWJzdHJhY3QvOTcwOTAxNTkuaHRtKSB8CnwgKipXb3JkIENvdW50KiogfCB+MjM1IChhYnN0cmFjdCBvbmx5KSB8CgotLS0KCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBldmFsdWF0ZXMgUHJvZ3Jlc3MgU29mdHdhcmUncyBWZXJzaW9uIDguMiBhcHBsaWNhdGlvbiBkZXZlbG9wbWVudCBlbnZpcm9ubWVudCAoQURFKSBhbmQgcmVsYXRpb25hbCBkYXRhYmFzZSBlbmdpbmUgYWdhaW5zdCBrZXkgSVMgYnV5ZXIgY3JpdGVyaWEgaW5jbHVkaW5nIHNjYWxhYmlsaXR5LCBmbGV4aWJpbGl0eSwgbGVnYWN5IGludGVncmF0aW9uLCBhbmQgbXVsdGktdGllciBhcmNoaXRlY3R1cmUuIFRoZSBzdHVkeSBjb25jbHVkZXMgdGhhdCBQcm9ncmVzcyA4LjIgZGVsaXZlcnMgbWVhbmluZ2Z1bCBwZXJmb3JtYW5jZSBhbmQgc2NhbGFiaWxpdHkgaW1wcm92ZW1lbnRzIGVuYWJsaW5nIGVudGVycHJpc2Utc2NhbGUgZGVwbG95bWVudCB3aGlsZSBzaW11bHRhbmVvdXNseSBzdXBwb3J0aW5nIGVtZXJnaW5nIEphdmEgYW5kIFdlYiBwbGF0Zm9ybXMuIEFiZXJkZWVuIHBvc2l0aW9ucyBQcm9ncmVzcyA4LjIgYXMgbWVldGluZyB0aGUgY29yZSByZXF1aXJlbWVudHMgb2Ygc2VyaW91cyBBREUgYnV5ZXJzIGluIDE5OTcuCgotLS0KCiMjIEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfAp8IEltcG9ydGFuY2UgfCBtZWRpdW0gfAp8IFJlbGV2YW5jZSB8IGxvdyB8CnwgUHJlc2NpZW5jZSB8IG1lZGl1bSB8CgotLS0KCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFN0dWRpZXMgfCBkYXRhL3N0dWRpZXMuY3N2IHwgMSB8CnwgRW50aXRpZXMgfCBkYXRhL2VudGl0aWVzLmNzdiB8IDIgfAp8IFRlY2hub2xvZ2llcyB8IGRhdGEvdGVjaG5vbG9naWVzLmNzdiB8IDQgfAp8IE9ic2VydmF0aW9ucyB8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDE1IHwKfCBDb2RlcyB8IGRhdGEvY29kZXMuY3N2IHwgMTggfAoKLS0tCgojIyBRdWljayBMb2FkIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL3N0dWRpZXMuY3N2JykKZW50aXRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9lbnRpdGllcy5jc3YnKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2NzdignZGF0YS90ZWNobm9sb2dpZXMuY3N2JykKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpCmNvZGVzID0gcGQucmVhZF9jc3YoJ2RhdGEvY29kZXMuY3N2JykKCnByaW50KHN0dWRpZXNbWyd0aXRsZScsICdhdXRob3InLCAnZGF0ZScsICdpbXBvcnRhbmNlJywgJ3JlbGV2YW5jZScsICdwcmVzY2llbmNlJ11dKQpwcmludChmIlxuT2JzZXJ2YXRpb25zIGJ5IHR5cGU6XG57b2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10udmFsdWVfY291bnRzKCl9IikKYGBgCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cCAoS2FyZW4gRC4gTW9zZXIpLiAqUHJvZ3Jlc3MgVmVyc2lvbiA4LjIgRGV2ZWxvcG1lbnQgRW52aXJvbm1lbnQqLiBBYmVyZGVlbiBHcm91cCwgU2VwdGVtYmVyIDE5OTcuIEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5ODEyMDYxMzA3NTYvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvcmVzZWFyY2gvYWJzdHJhY3QvOTcwOTAxNTkuaHRtLiBBcmNoaXZhbCBkYXRhc2V0IERPSTogW1BFTkRJTkcg4oCUIGFzc2lnbiB2aWEgWmVub2RvXS4KCi0tLQoKIyMgTWV0aG9kb2xvZ3kKClRoaXMgc3R1ZHkgdXNlcyAqKmluZHVzdHJ5IGFuYWx5c2lzKiogbWV0aG9kb2xvZ3kuIEFiZXJkZWVuIEdyb3VwIGV2YWx1YXRlZCB0aGUgUHJvZ3Jlc3MgVmVyc2lvbiA4LjIgQURFIGFnYWluc3QgYSBmcmFtZXdvcmsgb2YgSVMgYnV5ZXIgY3JpdGVyaWEgaW5jbHVkaW5nIHNjYWxhYmlsaXR5LCBmbGV4aWJpbGl0eSwgcGVyZm9ybWFuY2UsIGxlZ2FjeSBpbnRlZ3JhdGlvbiwgbXVsdGktdGllciBhcmNoaXRlY3R1cmUgc3VwcG9ydCwgYW5kIE9MVFAgY2FwYWJpbGl0eS4gVGhlIHN0dWR5IGlzIGEgcHJvZHVjdCBwcm9maWxlL3ZlbmRvciBhc3Nlc3NtZW50IHJhdGhlciB0aGFuIGFuIGluZGVwZW5kZW50IGJlbmNobWFyay4K
+# Progress Version 8.2 Development Environment
+
+**Archival Dataset — Aberdeen Group Research Study (1997)**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | progress-version-8-2-development-environment-3cadac |
+| **Author** | Aberdeen Group (Karen D. Moser) |
+| **Date** | September 1997 |
+| **Type** | Market Study / Product Profile |
+| **Domain** | Application Development Environments |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Source** | [Wayback Machine](https://web.archive.org/web/19981206130756/http://www.aberdeen.com:80/research/abstract/97090159.htm) |
+| **Word Count** | ~235 (abstract only) |
+
+---
+
+## Abstract
+
+Aberdeen Group evaluates Progress Software's Version 8.2 application development environment (ADE) and relational database engine against key IS buyer criteria including scalability, flexibility, legacy integration, and multi-tier architecture. The study concludes that Progress 8.2 delivers meaningful performance and scalability improvements enabling enterprise-scale deployment while simultaneously supporting emerging Java and Web platforms. Aberdeen positions Progress 8.2 as meeting the core requirements of serious ADE buyers in 1997.
+
+---
+
+## Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | medium |
+| Relevance | low |
+| Prescience | medium |
+
+---
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 2 |
+| Technologies | data/technologies.csv | 4 |
+| Observations | data/observations.csv | 15 |
+| Codes | data/codes.csv | 18 |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+entities = pd.read_csv('data/entities.csv')
+technologies = pd.read_csv('data/technologies.csv')
+observations = pd.read_csv('data/observations.csv')
+codes = pd.read_csv('data/codes.csv')
+
+print(studies[['title', 'author', 'date', 'importance', 'relevance', 'prescience']])
+print(f"\nObservations by type:\n{observations['observation_type'].value_counts()}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group (Karen D. Moser). *Progress Version 8.2 Development Environment*. Aberdeen Group, September 1997. Archived: https://web.archive.org/web/19981206130756/http://www.aberdeen.com:80/research/abstract/97090159.htm. Archival dataset DOI: [PENDING — assign via Zenodo].
+
+---
+
+## Methodology
+
+This study uses **industry analysis** methodology. Aberdeen Group evaluated the Progress Version 8.2 ADE against a framework of IS buyer criteria including scalability, flexibility, performance, legacy integration, multi-tier architecture support, and OLTP capability. The study is a product profile/vendor assessment rather than an independent benchmark.

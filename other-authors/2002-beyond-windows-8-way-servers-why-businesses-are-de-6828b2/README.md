@@ -1,1 +1,93 @@
-IyBCZXlvbmQgV2luZG93cyA4LVdheSBTZXJ2ZXJzOiBXaHkgQnVzaW5lc3NlcyBBcmUgRGVwbG95aW5nIHRoZSBVbmlzeXMgRVM3MDAwCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUgfCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlKioKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCBgMjAwMi1iZXlvbmQtd2luZG93cy04LXdheS1zZXJ2ZXJzLXdoeS1idXNpbmVzc2VzLWFyZS1kZS02ODI4YjJgIHwKfCBBdXRob3IgfCBQZXRlciBLYXN0bmVyIHwKfCBEYXRlIHwgMjAwMi0wNy0wMSB8CnwgVHlwZSB8IHdoaXRlLXBhcGVyIHwKfCBEb21haW4gfCBlbnRlcnByaXNlLXNlcnZlcnMgfAp8IE1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGJlbmNobWFya2luZywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBleHBlcnQtb3BpbmlvbiB8CnwgTGljZW5zZSB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgU291cmNlIHwgW1dheWJhY2sgTWFjaGluZV0oaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMDE2MDMyMzU3L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzA3LzA3MDIyNTYxLmh0bSkgfAoKLS0tCgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBFeGVjdXRpdmUgV2hpdGUgUGFwZXIgYnkgUGV0ZXIgS2FzdG5lciwgcHVibGlzaGVkIEp1bHkgMjAwMiwgZXhhbWluZXMgdGhlIGJ1c2luZXNzIGNhc2UgZm9yIHNlcnZlciByZS1jZW50cmFsaXphdGlvbiBvbnRvIGxhcmdlLCByZWxpYWJsZSBzeXN0ZW1zLCB3aXRoIHNwZWNpZmljIGZvY3VzIG9uIHRoZSBVbmlzeXMgRVM3MDAwIDMyLXdheSBDTVAgc2VydmVyIHJ1bm5pbmcgV2luZG93cyAyMDAwIERhdGFjZW50ZXIgU2VydmVyLiBUaGUgcGFwZXIgYXJndWVzIHRoYXQgcHJvbGlmZXJhdGluZyB1bmRlcnV0aWxpemVkIHNtYWxsIHNlcnZlcnMgY3JlYXRlIG1hbmFnZW1lbnQgY29tcGxleGl0eSB0aGF0IGRyaXZlcyBlbnRlcnByaXNlcyB0byBjb25zb2xpZGF0ZSBvbnRvIGZld2VyLCBsYXJnZXIgbWFjaGluZXMsIGFuZCBwb3NpdGlvbnMgdGhlIEVTNzAwMCBhcyB0aGUgbGVhZGluZyBwbGF0Zm9ybSBmb3IgV2luZG93cy1iYXNlZCBjb25zb2xpZGF0aW9uLgoKLS0tCgojIyBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8ICoqbWVkaXVtKiogfCBTcG9uc29yZWQgd2hpdGUgcGFwZXIgcHJvbW90aW5nIFVuaXN5cyBFUzcwMDA7IHZhbHVhYmxlIGFzIGEgcHJpbWFyeSBzb3VyY2UgZG9jdW1lbnRpbmcgdGhlIHNlcnZlciByZS1jZW50cmFsaXphdGlvbiB0aGVzaXMgYW5kIHRoZSBXaW5kb3dzLW9uLU5VTUEgYXJjaGl0ZWN0dXJlIGVyYSwgdGhvdWdoIHRoZSB2ZW5kb3Igc3BvbnNvcnNoaXAgbGltaXRzIGl0cyBpbmRlcGVuZGVuY2UuIHwKfCAqKlJlbGV2YW5jZSoqIHwgKiptZWRpdW0qKiB8IFRoZSBzZXJ2ZXIgY29uc29saWRhdGlvbiBhbmQgcmUtY2VudHJhbGl6YXRpb24gdGhlc2lzIGRpcmVjdGx5IGFudGljaXBhdGVzIGNsb3VkIGNvbXB1dGluZydzIGVjb25vbWljczsgdGhlIGFyY2hpdGVjdHVyYWwgYXJndW1lbnRzIHRyYW5zZmVyIHRvIG1vZGVybiBoeXBlcnNjYWxlIGFuZCBwcml2YXRlIGNsb3VkIGluZnJhc3RydWN0dXJlIGRlY2lzaW9ucy4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgKipoaWdoKiogfCBUaGUgcmUtY2VudHJhbGl6YXRpb24gdGhlc2lzIHByb3ZlZCBoaWdobHkgYWNjdXJhdGU6IHg4NiBzZXJ2ZXIgY29uc29saWRhdGlvbiBhY2NlbGVyYXRlZCB0aHJvdWdoIHRoZSAyMDAwcyBhbmQgY3VsbWluYXRlZCBpbiBjbG91ZCBjb21wdXRpbmc7IFVuaXN5cyBFUzcwMDAgcmVtYWluZWQgYSB2aWFibGUgcGxhdGZvcm0gdGhyb3VnaCB0aGUgZGVjYWRlIGFuZCBVbmlzeXMgY29udGludWVzIGFzIGFuIGFjdGl2ZSBlbnRlcnByaXNlIElUIGNvbXBhbnkuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgd2l0aCBhc3Nlc3NtZW50cyB8CnwgYGRhdGEvZW50aXRpZXMuY3N2YCB8IDUgfCBPcmdhbml6YXRpb25zIGFuZCBwZXJzb25zIHJlZmVyZW5jZWQgfAp8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgNCB8IFRlY2hub2xvZ2llcyBhc3Nlc3NlZCB8CnwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAxNCB8IEFuYWx5dGljYWwgb2JzZXJ2YXRpb25zIGFuZCBwcmVkaWN0aW9ucyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDI1IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpiYXNlID0gUGF0aCgiMjAwMi1iZXlvbmQtd2luZG93cy04LXdheS1zZXJ2ZXJzLXdoeS1idXNpbmVzc2VzLWFyZS1kZS02ODI4YjIiKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9zdHVkaWVzLmNzdiIpCmVudGl0aWVzID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL2VudGl0aWVzLmNzdiIpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS90ZWNobm9sb2dpZXMuY3N2IikKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoYmFzZSAvICJkYXRhL29ic2VydmF0aW9ucy5jc3YiKQpjb2RlcyA9IHBkLnJlYWRfY3N2KGJhc2UgLyAiZGF0YS9jb2Rlcy5jc3YiKQoKIyBTaG93IHByZWRpY3Rpb25zIHZzLiBvdXRjb21lcwpwcmVkcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnMub2JzZXJ2YXRpb25fdHlwZSA9PSAidmlhYmlsaXR5LXByZWRpY3Rpb24iXQpvdXRjb21lcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnMub2JzZXJ2YXRpb25fdHlwZSA9PSAiYWN0dWFsLW91dGNvbWUiXQpwcmludChmIlByZWRpY3Rpb25zOiB7bGVuKHByZWRzKX0sIE91dGNvbWVzOiB7bGVuKG91dGNvbWVzKX0iKQpgYGAKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgotLS0KCiMjIENpdGF0aW9uCgo+IFBldGVyIEthc3RuZXIuICpCZXlvbmQgV2luZG93cyA4LVdheSBTZXJ2ZXJzOiBXaHkgQnVzaW5lc3NlcyBBcmUgRGVwbG95aW5nIHRoZSBVbmlzeXMgRVM3MDAwKi4gQWJlcmRlZW4gR3JvdXAsIDIwMDItMDcuCj4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTAxNjAzMjM1Ny9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wNy8wNzAyMjU2MS5odG0KPiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCj4gTGljZW5zZTogQ0MtQlktNC4wCgotLS0KCiMjIE1ldGhvZG9sb2d5CgppbmR1c3RyeS1hbmFseXNpcywgYmVuY2htYXJraW5nLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGV4cGVydC1vcGluaW9uCgoqVGhpcyBkYXRhc2V0IHdhcyBwcm9kdWNlZCBieSB0aGUgQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSBwcm9qZWN0IHVzaW5nIHRoZSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzLioK
+# Beyond Windows 8-Way Servers: Why Businesses Are Deploying the Unisys ES7000
+
+**Aberdeen Group Archive | Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2` |
+| Author | Peter Kastner |
+| Date | 2002-07-01 |
+| Type | white-paper |
+| Domain | enterprise-servers |
+| Methodology | industry-analysis, benchmarking, competitive-profiling, expert-opinion |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source | [Wayback Machine](https://web.archive.org/web/20021016032357/http://www.aberdeen.com:80/ab_abstracts/2002/07/07022561.htm) |
+
+---
+
+## Abstract
+
+This Aberdeen Executive White Paper by Peter Kastner, published July 2002, examines the business case for server re-centralization onto large, reliable systems, with specific focus on the Unisys ES7000 32-way CMP server running Windows 2000 Datacenter Server. The paper argues that proliferating underutilized small servers create management complexity that drives enterprises to consolidate onto fewer, larger machines, and positions the ES7000 as the leading platform for Windows-based consolidation.
+
+---
+
+## Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | **medium** | Sponsored white paper promoting Unisys ES7000; valuable as a primary source documenting the server re-centralization thesis and the Windows-on-NUMA architecture era, though the vendor sponsorship limits its independence. |
+| **Relevance** | **medium** | The server consolidation and re-centralization thesis directly anticipates cloud computing's economics; the architectural arguments transfer to modern hyperscale and private cloud infrastructure decisions. |
+| **Prescience** | **high** | The re-centralization thesis proved highly accurate: x86 server consolidation accelerated through the 2000s and culminated in cloud computing; Unisys ES7000 remained a viable platform through the decade and Unisys continues as an active enterprise IT company. |
+
+---
+
+## Data Tables
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with assessments |
+| `data/entities.csv` | 5 | Organizations and persons referenced |
+| `data/technologies.csv` | 4 | Technologies assessed |
+| `data/observations.csv` | 14 | Analytical observations and predictions |
+| `data/codes.csv` | 25 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+from pathlib import Path
+
+base = Path("2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2")
+
+studies = pd.read_csv(base / "data/studies.csv")
+entities = pd.read_csv(base / "data/entities.csv")
+technologies = pd.read_csv(base / "data/technologies.csv")
+observations = pd.read_csv(base / "data/observations.csv")
+codes = pd.read_csv(base / "data/codes.csv")
+
+# Show predictions vs. outcomes
+preds = observations[observations.observation_type == "viability-prediction"]
+outcomes = observations[observations.observation_type == "actual-outcome"]
+print(f"Predictions: {len(preds)}, Outcomes: {len(outcomes)}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Peter Kastner. *Beyond Windows 8-Way Servers: Why Businesses Are Deploying the Unisys ES7000*. Aberdeen Group, 2002-07.
+> Archived: https://web.archive.org/web/20021016032357/http://www.aberdeen.com:80/ab_abstracts/2002/07/07022561.htm
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0
+
+---
+
+## Methodology
+
+industry-analysis, benchmarking, competitive-profiling, expert-opinion
+
+*This dataset was produced by the Aberdeen Group Archive project using the Archival Ingest Skill v13.*

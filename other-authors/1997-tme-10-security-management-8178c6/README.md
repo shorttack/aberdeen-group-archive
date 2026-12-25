@@ -1,1 +1,83 @@
-IyBUTUUgMTAgU2VjdXJpdHkgTWFuYWdlbWVudDogTWFpbmZyYW1lLWNsYXNzIFNlY3VyaXR5IGZvciBFbnRlcnByaXNlIE5ldHdvcmsgQ29tcHV0aW5nCgoqKkFiZXJkZWVuIEdyb3VwIFJlc2VhcmNoIEFyY2hpdmUg4oCUIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UqKgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBBdXRob3IgfCBBYmVyZGVlbiBHcm91cCB8CnwgRGF0ZSB8IEZlYnJ1YXJ5IDE5OTcgfAp8IFR5cGUgfCB3aGl0ZS1wYXBlciAodmVuZG9yIHByb2ZpbGUpIHwKfCBEb21haW4gfCBlbnRlcnByaXNlLXNlY3VyaXR5LW1hbmFnZW1lbnQgfAp8IExpY2Vuc2UgfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAp8IFNvdXJjZSB8IFtXYXliYWNrIE1hY2hpbmVdKGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMzIxNC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny90aXZvbGkvYm9keS5odG0pIHwKfCBXb3JkIENvdW50IHwgMiwyMjAgfAoKLS0tCgojIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgcHJvZmlsZXMgVGl2b2xpJ3MgVE1FIDEwIFNlY3VyaXR5IE1hbmFnZW1lbnQgcHJvZHVjdCwgcG9zaXRpb25pbmcgaXQgYXMgdGhlIGZpcnN0IHNvbHV0aW9uIHRvIGJyaW5nIG1haW5mcmFtZS1jbGFzcyBzZWN1cml0eSAoUkFDRi9BQ0YyLXN0eWxlKSB0byBkaXN0cmlidXRlZCBlbnRlcnByaXNlIG5ldHdvcmtzIHNwYW5uaW5nIFVuaXgsIFdpbmRvd3MgTlQsIE5vdmVsbCBOZXRXYXJlLCBhbmQgT1MvMzkwLiBUaGUgc3R1ZHkgZG9jdW1lbnRzIElTIGV4ZWN1dGl2ZSBmcnVzdHJhdGlvbnMgd2l0aCBmcmFnbWVudGVkLCBwbGF0Zm9ybS1zcGVjaWZpYyBzZWN1cml0eSB0b29scyBhbmQgY29uY2x1ZGVzIHRoYXQgVE1FIDEwIFNNIGZpbGxzIGEgY3JpdGljYWwgZ2FwIGluIFRpdm9saSdzIHByb2R1Y3QgcG9ydGZvbGlvLiBBYmVyZGVlbiByZWNvbW1lbmRzIElTIGV4ZWN1dGl2ZXMgZXZhbHVhdGUgdGhlIHByb2R1Y3QgaW1tZWRpYXRlbHkuCgotLS0KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfAp8IEltcG9ydGFuY2UgfCBoaWdoIHwKfCBSZWxldmFuY2UgfCBtZWRpdW0gfAp8IFByZXNjaWVuY2UgfCBoaWdoIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IHN0dWRpZXMgfCBkYXRhL3N0dWRpZXMuY3N2IHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggcmF0aW5ncyB8CnwgZW50aXRpZXMgfCBkYXRhL2VudGl0aWVzLmNzdiB8IDEyIHwgTmFtZWQgb3JnYW5pemF0aW9ucyB3aXRoIGN1cnJlbnQgc3RhdHVzIHwKfCB0ZWNobm9sb2dpZXMgfCBkYXRhL3RlY2hub2xvZ2llcy5jc3YgfCAxMCB8IFRlY2hub2xvZ2llcyB3aXRoIGxpZmVjeWNsZSBzdGF0dXMgfAp8IG9ic2VydmF0aW9ucyB8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDIwIHwgU3RydWN0dXJlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB8CnwgY29kZXMgfCBkYXRhL2NvZGVzLmNzdiB8IDE4IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKCnN0dWRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9zdHVkaWVzLmNzdicpCmVudGl0aWVzID0gcGQucmVhZF9jc3YoJ2RhdGEvZW50aXRpZXMuY3N2JykKdGVjaG5vbG9naWVzID0gcGQucmVhZF9jc3YoJ2RhdGEvdGVjaG5vbG9naWVzLmNzdicpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KCdkYXRhL29ic2VydmF0aW9ucy5jc3YnKQpjb2RlcyA9IHBkLnJlYWRfY3N2KCdkYXRhL2NvZGVzLmNzdicpCgpwcmludChmIlN0dWR5OiB7c3R1ZGllc1sndGl0bGUnXS5pbG9jWzBdfSIpCnByaW50KGYiT2JzZXJ2YXRpb25zOiB7bGVuKG9ic2VydmF0aW9ucyl9IikKcHJpbnQob2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10udmFsdWVfY291bnRzKCkpCmBgYAoKLS0tCgojIyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cC4gKDE5OTcsIEZlYnJ1YXJ5KS4gKlRNRSAxMCBTZWN1cml0eSBNYW5hZ2VtZW50OiBNYWluZnJhbWUtY2xhc3MgU2VjdXJpdHkgZm9yIEVudGVycHJpc2UgTmV0d29yayBDb21wdXRpbmcqLiBBYmVyZGVlbiBHcm91cCBWZW5kb3IgUHJvZmlsZS4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMzIxNC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny90aXZvbGkvYm9keS5odG0uIFBhY2thZ2VkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMsIDIwMjYuIERPSTogW3BlbmRpbmddCgotLS0KCiMjIE1ldGhvZG9sb2d5CgpUaGlzIHN0dWR5IHVzZXMgZmllbGQgcmVzZWFyY2ggKElTIGV4ZWN1dGl2ZSBpbnRlcnZpZXdzKSwgaW5kdXN0cnkgYW5hbHlzaXMsIGFuZCBjb21wZXRpdGl2ZSBwcm9maWxpbmcgdG8gZXZhbHVhdGUgVGl2b2xpJ3MgVE1FIDEwIFNlY3VyaXR5IE1hbmFnZW1lbnQgcHJvZHVjdC4gQWJlcmRlZW4gZG9jdW1lbnRzIGZvdXIga2V5IElTIHNlY3VyaXR5IHBhaW4gcG9pbnRzIGFuZCBldmFsdWF0ZXMgVE1FIDEwIFNNJ3Mgcm9sZS1iYXNlZCBhcmNoaXRlY3R1cmUgYWdhaW5zdCB0aGVtLiBUaGUgc3R1ZHkgcmVmbGVjdHMgQWJlcmRlZW4ncyB2ZW5kb3IgcHJvZmlsZSBmb3JtYXQgY29tbW9uIGluIHRoZSAxOTk3IHBlcmlvZC4K
+# TME 10 Security Management: Mainframe-class Security for Enterprise Network Computing
+
+**Aberdeen Group Research Archive — Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Author | Aberdeen Group |
+| Date | February 1997 |
+| Type | white-paper (vendor profile) |
+| Domain | enterprise-security-management |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Source | [Wayback Machine](https://web.archive.org/web/19970604113214/http://www.aberdeen.com:80/secure/profiles/1997/tivoli/body.htm) |
+| Word Count | 2,220 |
+
+---
+
+## Abstract
+
+Aberdeen Group profiles Tivoli's TME 10 Security Management product, positioning it as the first solution to bring mainframe-class security (RACF/ACF2-style) to distributed enterprise networks spanning Unix, Windows NT, Novell NetWare, and OS/390. The study documents IS executive frustrations with fragmented, platform-specific security tools and concludes that TME 10 SM fills a critical gap in Tivoli's product portfolio. Aberdeen recommends IS executives evaluate the product immediately.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | high |
+| Relevance | medium |
+| Prescience | high |
+
+---
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| studies | data/studies.csv | 1 | Study-level metadata with ratings |
+| entities | data/entities.csv | 12 | Named organizations with current status |
+| technologies | data/technologies.csv | 10 | Technologies with lifecycle status |
+| observations | data/observations.csv | 20 | Structured analytical observations |
+| codes | data/codes.csv | 18 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+entities = pd.read_csv('data/entities.csv')
+technologies = pd.read_csv('data/technologies.csv')
+observations = pd.read_csv('data/observations.csv')
+codes = pd.read_csv('data/codes.csv')
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Observations: {len(observations)}")
+print(observations['observation_type'].value_counts())
+```
+
+---
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. (1997, February). *TME 10 Security Management: Mainframe-class Security for Enterprise Network Computing*. Aberdeen Group Vendor Profile. Archived: https://web.archive.org/web/19970604113214/http://www.aberdeen.com:80/secure/profiles/1997/tivoli/body.htm. Packaged by Archival Ingest Skill v13, 2026. DOI: [pending]
+
+---
+
+## Methodology
+
+This study uses field research (IS executive interviews), industry analysis, and competitive profiling to evaluate Tivoli's TME 10 Security Management product. Aberdeen documents four key IS security pain points and evaluates TME 10 SM's role-based architecture against them. The study reflects Aberdeen's vendor profile format common in the 1997 period.

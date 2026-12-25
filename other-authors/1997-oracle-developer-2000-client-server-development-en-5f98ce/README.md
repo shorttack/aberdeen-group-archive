@@ -1,1 +1,71 @@
-IyBPcmFjbGUgRGV2ZWxvcGVyLzIwMDAgQ2xpZW50LVNlcnZlciBEZXZlbG9wbWVudCBFbnZpcm9ubWVudAoKKipBcmNoaXZhbCBEYXRhc2V0IOKAlCBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCwgMTk5NyoqCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDE5OTctb3JhY2xlLWRldmVsb3Blci0yMDAwLWNsaWVudC1zZXJ2ZXItZGV2ZWxvcG1lbnQtZW4tNWY5OGNlIHwKfCAqKlRpdGxlKiogfCBPcmFjbGUgRGV2ZWxvcGVyLzIwMDAgQ2xpZW50LVNlcnZlciBEZXZlbG9wbWVudCBFbnZpcm9ubWVudCB8CnwgKipBdXRob3IqKiB8IEFiZXJkZWVuIEdyb3VwIHwKfCAqKkRhdGUqKiB8IDE5OTctMDYtMDQgfAp8ICoqVHlwZSoqIHwgbWFya2V0LXN0dWR5IHwKfCAqKlN1YmplY3QgRG9tYWluKiogfCBhcHBsaWNhdGlvbi1kZXZlbG9wbWVudCB8CnwgKipNZXRob2RvbG9neSoqIHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZywgZXhwZXJ0LW9waW5pb24gfAp8ICoqU291cmNlIEZpbGUqKiB8IDE5OTcgT3JhY2xlIERldmVsb3Blcl8yMDAwIENsaWVudC1TZXJ2ZXIgRGV2ZWxvcG1lbnQgRW52aXJvbm1lbnQgcHIucGRmIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipXYXliYWNrIFVSTCoqIHwgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcwNjA0MTEzMDQ1L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS9wcm9maWxlcy8xOTk3L29yYWNsZTMvYm9keS5odG0gfAoKLS0tCgojIyBBYnN0cmFjdAoKVGhpcyAxOTk3IEFiZXJkZWVuIEdyb3VwIHByb2ZpbGUgZXZhbHVhdGVzIE9yYWNsZSBEZXZlbG9wZXIvMjAwMCwgT3JhY2xlJ3Mgc2Vjb25kLWdlbmVyYXRpb24gQ0FERS4gQWJlcmRlZW4gcG9zaXRpb25zIERldmVsb3Blci8yMDAwIGFzIGhhdmluZyB0aGUgd2lkZXN0IHJhbmdlIG9mIHNjYWxhYmxlIGFwcGxpY2F0aW9uIGRldmVsb3BtZW50IGNhcGFiaWxpdGllcyBhbW9uZyBDQURFcywgdGFyZ2V0aW5nIG1lZGl1bS10by1sYXJnZSBkYXRhLWludGVuc2l2ZSBtaXNzaW9uLWNyaXRpY2FsIGNsaWVudC9zZXJ2ZXIgYXBwbGljYXRpb25zIHdoaWxlIGFsc28gc3VwcG9ydGluZyB3b3JrZ3JvdXAtbGV2ZWwgYW5kIFdvcmxkIFdpZGUgV2ViIGRlcGxveW1lbnQgdmlhIEphdmEgaW50ZXJmYWNlcy4gVGhlIHN0dWR5IGRldGFpbHMgRGV2ZWxvcGVyLzIwMDAncyA0R0wgdG9vbHNldCAoRm9ybXMsIFJlcG9ydHMsIEdyYXBoaWNzKSBhbmQgaXRzIHN0cmF0ZWdpYyByb2xlIGluIE9yYWNsZSdzIE5ldHdvcmsgQ29tcHV0aW5nIEFyY2hpdGVjdHVyZS4KCi0tLQoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgQWJlcmRlZW4ncyBhbmFseXNpcyBjYXB0dXJlZCB0aGUgY3JpdGljYWwgdHJhbnNpdGlvbiB3aGVuIGVudGVycHJpc2UgNEdMIHRvb2xzIHdlcmUgYmVpbmcgcmUtZXZhbHVhdGVkIGFnYWluc3QgSmF2YS93ZWI7IGEga2V5IHJlZmVyZW5jZSBmb3IgSVMgc2hvcHMgZXZhbHVhdGluZyBPcmFjbGUgYXBwbGljYXRpb24gc3RyYXRlZ2llcyBpbiAxOTk3LiB8CnwgKipSZWxldmFuY2UqKiB8IGxvdyB8IE9yYWNsZSBEZXZlbG9wZXIvMjAwMCAoRm9ybXMvUmVwb3J0cykgcmVhY2hlZCBlbmQgb2YgZXh0ZW5kZWQgc3VwcG9ydCBpbiAyMDIzOyB0aGUgZW50aXJlIDRHTCBwYXJhZGlnbSBoYXMgYmVlbiBzdXBlcnNlZGVkIGJ5IHdlYiBhbmQgY2xvdWQtbmF0aXZlIGRldmVsb3BtZW50LiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBBYmVyZGVlbidzIEludGVybmV0IGRlcGxveW1lbnQgcHJlZGljdGlvbnMgd2VyZSBwYXJ0aWFsbHkgY29ycmVjdOKAlE9yYWNsZSBGb3JtcyBwZXJzaXN0ZWQgaW4gdGhlIE9yYWNsZSBpbnN0YWxsZWQgYmFzZSBmb3IgZGVjYWRlc+KAlGJ1dCBvcGVuIHdlYiBmcmFtZXdvcmtzIGRpc3BsYWNlZCB0aGUgcHJvcHJpZXRhcnkgdG9vbGNoYWluIGZvciBuZXcgZGV2ZWxvcG1lbnQuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgU3R1ZGllcyB8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwKfCBFbnRpdGllcyB8IGRhdGEvZW50aXRpZXMuY3N2IHwgNyB8CnwgVGVjaG5vbG9naWVzIHwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgOSB8CnwgT2JzZXJ2YXRpb25zIHwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMTggfAp8IENvZGVzIHwgZGF0YS9jb2Rlcy5jc3YgfCAyMCB8CgotLS0KCiMjIFF1aWNrIExvYWQgKFB5dGhvbikKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCnN0dWRpZXMgPSBwZC5yZWFkX2NzdignZGF0YS9zdHVkaWVzLmNzdicpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KCdkYXRhL29ic2VydmF0aW9ucy5jc3YnKQpwcmludChmIntzdHVkaWVzWyd0aXRsZSddLmlsb2NbMF19OiB7bGVuKG9ic2VydmF0aW9ucyl9IG9ic2VydmF0aW9ucyIpCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cC4gKDE5OTcpLiAqT3JhY2xlIERldmVsb3Blci8yMDAwIENsaWVudC1TZXJ2ZXIgRGV2ZWxvcG1lbnQgRW52aXJvbm1lbnQqLiBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaC4KPiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcwNjA0MTEzMDQ1L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS9wcm9maWxlcy8xOTk3L29yYWNsZTMvYm9keS5odG0KPiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCgotLS0KCipBcmNoaXZlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzIOKAlCAyMDI2LTAzLTE1Kgo=
+# Oracle Developer/2000 Client-Server Development Environment
+
+**Archival Dataset — Aberdeen Group Research, 1997**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 1997-oracle-developer-2000-client-server-development-en-5f98ce |
+| **Title** | Oracle Developer/2000 Client-Server Development Environment |
+| **Author** | Aberdeen Group |
+| **Date** | 1997-06-04 |
+| **Type** | market-study |
+| **Subject Domain** | application-development |
+| **Methodology** | industry-analysis, competitive-profiling, expert-opinion |
+| **Source File** | 1997 Oracle Developer_2000 Client-Server Development Environment pr.pdf |
+| **License** | CC-BY-4.0 |
+| **Wayback URL** | https://web.archive.org/web/19970604113045/http://www.aberdeen.com:80/secure/profiles/1997/oracle3/body.htm |
+
+---
+
+## Abstract
+
+This 1997 Aberdeen Group profile evaluates Oracle Developer/2000, Oracle's second-generation CADE. Aberdeen positions Developer/2000 as having the widest range of scalable application development capabilities among CADEs, targeting medium-to-large data-intensive mission-critical client/server applications while also supporting workgroup-level and World Wide Web deployment via Java interfaces. The study details Developer/2000's 4GL toolset (Forms, Reports, Graphics) and its strategic role in Oracle's Network Computing Architecture.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Aberdeen's analysis captured the critical transition when enterprise 4GL tools were being re-evaluated against Java/web; a key reference for IS shops evaluating Oracle application strategies in 1997. |
+| **Relevance** | low | Oracle Developer/2000 (Forms/Reports) reached end of extended support in 2023; the entire 4GL paradigm has been superseded by web and cloud-native development. |
+| **Prescience** | medium | Aberdeen's Internet deployment predictions were partially correct—Oracle Forms persisted in the Oracle installed base for decades—but open web frameworks displaced the proprietary toolchain for new development. |
+
+---
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 7 |
+| Technologies | data/technologies.csv | 9 |
+| Observations | data/observations.csv | 18 |
+| Codes | data/codes.csv | 20 |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+print(f"{studies['title'].iloc[0]}: {len(observations)} observations")
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. (1997). *Oracle Developer/2000 Client-Server Development Environment*. Aberdeen Group Research.
+> Archived: https://web.archive.org/web/19970604113045/http://www.aberdeen.com:80/secure/profiles/1997/oracle3/body.htm
+> Dataset DOI: [pending Zenodo deposit]
+
+---
+
+*Archived by Archival Ingest Skill v13 — 2026-03-15*

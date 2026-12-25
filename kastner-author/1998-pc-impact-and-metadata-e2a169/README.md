@@ -1,1 +1,85 @@
-IyBEb24ndCBGYWxsIGZvciB0aGUgU2lyZW4tU29uZyBQcmljZSBvZiBVbmRlci1wb3dlcmVkIERlc2t0b3AgUENzCgoqKlN0dWR5IElEOioqIGAxOTk4LXBjLWltcGFjdC1hbmQtbWV0YWRhdGEtZTJhMTY5YAoqKkF1dGhvcjoqKiBQZXRlciBTLiBLYXN0bmVyIChDSU8sIEFiZXJkZWVuIEdyb3VwKQoqKkRhdGU6KiogU2VwdGVtYmVyIDEwLCAxOTk4CioqVHlwZToqKiBJbXBhY3QgQnJpZWYKKipTb3VyY2U6KiogYDE5OTggUEMgSW1wYWN0IGFuZCBtZXRhZGF0YS5wZGZgCgojIyBPdmVydmlldwoKVGhpcyBkYXRhIHBhY2thZ2UgY29udGFpbnMgdGhlIHN0cnVjdHVyZWQgYXJjaGl2YWwgb3V0cHV0IGZvciBhIDE5OTggQWJlcmRlZW4gR3JvdXAgSW1wYWN0IEJyaWVmIGluIHdoaWNoIFBldGVyIFMuIEthc3RuZXIgYXJndWVzIGFnYWluc3QgY29ycG9yYXRlIGFkb3B0aW9uIG9mIHN1Yi0kMSwwMDAgUENzLiBUaGUgYnJpZWYgcmVjb21tZW5kcyB0aGF0IElTIGV4ZWN1dGl2ZXMgaW52ZXN0IGluIGhpZ2hlci1zcGVjaWZpY2F0aW9uIGRlc2t0b3BzIC0tIHNwZWNpZmljYWxseSBhIDQwMCBNSHogUGVudGl1bSBJSSB3aXRoIDEyOCBNQiBSQU0gYW5kIGEgMTctaW5jaCBtb25pdG9yIC0tIHRvIG1heGltaXplIHRoZSAzLTUgeWVhciB1c2VmdWwgZWNvbm9taWMgbGlmZSBvZiBjb3Jwb3JhdGUgUENzLgoKVGhlIGFyZ3VtZW50IGlzIGdyb3VuZGVkIGluIEFiZXJkZWVuJ3MgaW50ZXJuYWwgcmVzZWFyY2ggc2hvd2luZyB0aGF0IGRlc2t0b3Agd29ya2xvYWRzIHdlcmUgZ3Jvd2luZyByYXBpZGx5IGR1ZSB0byBzb2Z0d2FyZSB2ZXJzaW9uIHVwZ3JhZGVzLCBJbnRlcm5ldC9JbnRyYW5ldCBzZXJ2aWNlcywgZW1haWwgdm9sdW1lLCBhbmQgYmFja2dyb3VuZCBzeXN0ZW1zIG1hbmFnZW1lbnQgdGFza3MuIEEgMjMzIE1IeiBQZW50aXVtIElJIHdpdGggMzIgTUIgUkFNLCBjb25zaWRlcmVkICJzdXBlcmIiIGEgeWVhciBlYXJsaWVyLCB3YXMgYWxyZWFkeSBiZWNvbWluZyBpbmFkZXF1YXRlLgoKIyMgUGFja2FnZSBTdHJ1Y3R1cmUKCmBgYAoxOTk4LXBjLWltcGFjdC1hbmQtbWV0YWRhdGEtZTJhMTY5LwogIGRhdGFwYWNrYWdlLmpzb24gICAgICAgICAgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBkZXNjcmlwdG9yCiAgUkVBRE1FLm1kICAgICAgICAgICAgICAgICBUaGlzIGZpbGUKICBkYXRhLwogICAgc3R1ZGllcy5jc3YgICAgICAgICAgICAgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgKDEgcm93LCAxNiBmaWVsZHMpCiAgICBlbnRpdGllcy5jc3YgICAgICAgICAgICBPcmdhbml6YXRpb25zIGFuZCBwZXJzb25zIHJlZmVyZW5jZWQgKDUgcm93cykKICAgIHRlY2hub2xvZ2llcy5jc3YgICAgICAgIFRlY2hub2xvZ2llcyBkaXNjdXNzZWQgKDE3IHJvd3MpCiAgICBvYnNlcnZhdGlvbnMuY3N2ICAgICAgICBTdHJ1Y3R1cmVkIG9ic2VydmF0aW9ucyBhbmQgb3V0Y29tZXMgKDQxIHJvd3MpCiAgICBjb2Rlcy5jc3YgICAgICAgICAgICAgICBDb2RlIGRlZmluaXRpb25zIGZvciBhbGwgY29kZWQgZmllbGRzICgzNSByb3dzKQogIHNjaGVtYS8KICAgIHNjaGVtYV9vcmcuanNvbiAgICAgICAgIFNjaGVtYS5vcmcgSlNPTi1MRCBtZXRhZGF0YQogIHNvdXJjZS8KICAgIG9yaWdpbmFsX3RleHQubWQgICAgICAgIEZ1bGwgb3JpZ2luYWwgdGV4dCB3aXRoIGFwcGVuZGVkIG1ldGFkYXRhCiAgc2NyaXB0cy8KICAgIGRlbW9fYW5hbHlzaXMucHkgICAgICAgIFZhbGlkYXRpb24gYW5kIGRlbW8gYW5hbHlzaXMgc2NyaXB0CmBgYAoKIyMgRGF0YSBGaWxlcwoKIyMjIHN0dWRpZXMuY3N2Ck9uZSByb3cgY29udGFpbmluZyBhbGwgc3R1ZHktbGV2ZWwgbWV0YWRhdGEgaW5jbHVkaW5nIHRpdGxlLCBhdXRob3IsIGRhdGUsIG1ldGhvZG9sb2d5LCBhYnN0cmFjdCwgYW5kIGVkaXRvcmlhbCByYXRpbmdzIGZvciBpbXBvcnRhbmNlICgzLzUpLCByZWxldmFuY2UgKDIvNSksIGFuZCBwcmVzY2llbmNlICgzLzUpLgoKIyMjIGVudGl0aWVzLmNzdgpGaXZlIGVudGl0aWVzIGV4dHJhY3RlZCBmcm9tIHRoZSBzdHVkeToKLSAqKkFiZXJkZWVuIEdyb3VwKiogLS0gVGVjaG5vbG9neSByZXNlYXJjaCBmaXJtLCBwdWJsaXNoZXIgb2YgdGhpcyBicmllZiAoYWNxdWlyZWQgMjAwOCkKLSAqKkludGVsKiogLS0gUHJvY2Vzc29yIG1hbnVmYWN0dXJlciAoYWN0aXZlKQotICoqTWljcm9zb2Z0KiogLS0gU29mdHdhcmUgcHVibGlzaGVyIChhY3RpdmUpCi0gKipQZXRlciBTLiBLYXN0bmVyKiogLS0gQXV0aG9yIGFuZCBBYmVyZGVlbiBDSU8KLSAqKkdsb2JhbCAxMDAwKiogLS0gUmVmZXJlbmNlIGNvcnBvcmF0ZSBjb2hvcnQKCiMjIyB0ZWNobm9sb2dpZXMuY3N2ClNldmVudGVlbiB0ZWNobm9sb2dpZXMgcmVmZXJlbmNlZCBpbiB0aGUgc3R1ZHksIHNwYW5uaW5nIHByb2Nlc3NvcnMgKFBlbnRpdW0gSUksIENlbGVyb24sIDQ4NiksIG9wZXJhdGluZyBzeXN0ZW1zIChXaW5kb3dzIDk1Lzk4LCBOVCA1LjApLCBwcm9kdWN0aXZpdHkgc29mdHdhcmUgKE9mZmljZSA5Ny8yMDAwKSwgYnJvd3NlcnMgKElFIDQuMC81LjApLCBlbWFpbCAoT3V0bG9vayA5OCksIGFuZCBuZXR3b3JrIHByb3RvY29scyAoVENQL0lQLCBOZXRCRVVJLCBTTk1QLCAxMCBNYnBzIEV0aGVybmV0KS4gRWFjaCBpbmNsdWRlcyBsaWZlY3ljbGUgc3RhdHVzIGF0IHN0dWR5IHRpbWUgYW5kIGN1cnJlbnQgc3RhdHVzLgoKIyMjIG9ic2VydmF0aW9ucy5jc3YKRm9ydHktb25lIHN0cnVjdHVyZWQgb2JzZXJ2YXRpb25zIGluY2x1ZGluZzoKLSBNYXJrZXQgZGF0YSAoUEMgcHJpY2VzLCBDUFUgc3BlZWRzLCBtZW1vcnkgY29uZmlndXJhdGlvbnMpCi0gUGVyZm9ybWFuY2UgYXNzZXNzbWVudHMgKGRlc2t0b3AgYWRlcXVhY3kgcmF0aW5ncykKLSBXb3JrbG9hZCBtZWFzdXJlbWVudHMgKHZpcnR1YWwgbWVtb3J5IHVzYWdlLCBzb2Z0d2FyZSBzdGFja3MpCi0gVmlhYmlsaXR5IHByZWRpY3Rpb25zIChmdXR1cmUgc29mdHdhcmUgcmVsZWFzZXMsIGhhcmR3YXJlIHJlY29tbWVuZGF0aW9ucykKLSBBY3R1YWwgb3V0Y29tZXMgKHJldHJvc3BlY3RpdmUgdmFsaWRhdGlvbiBvZiBwcmVkaWN0aW9ucykKCiMjIyBjb2Rlcy5jc3YKVGhpcnR5LWZpdmUgY29kZSBkZWZpbml0aW9ucyBjb3ZlcmluZyBtZXRob2RvbG9neSBjb2RlcyAoQ0lURUQsIFFVQUwsIElOVEVSTkFMLCBJTkZFUlJFRCwgUkVUUk8pLCBvYnNlcnZhdGlvbiB0eXBlcywgZW50aXR5IHR5cGVzLCBlbnRpdHkgc3RhdHVzZXMsIGxpZmVjeWNsZSBzdGFnZXMsIGFuZCBjb25maWRlbmNlIGxldmVscy4KCiMjIEVkaXRvcmlhbCBSYXRpbmdzCgp8IERpbWVuc2lvbiB8IFNjb3JlIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS18LS0tLS0tLS0tLS18CnwgSW1wb3J0YW5jZSB8IDMvNSB8IFZlbmRvci1hZGphY2VudCBhbmFseXN0IGJyaWVmIHdpdGggbGltaXRlZCBvcmlnaW5hbCBkYXRhOyByZXByZXNlbnRzIGNvbW1vbiAxOTk4IGluZHVzdHJ5IHZpZXdwb2ludCB8CnwgUmVsZXZhbmNlIHwgMi81IHwgU3BlY2lmaWMgaGFyZHdhcmUgcmVjb21tZW5kYXRpb25zIGVudGlyZWx5IG9ic29sZXRlOyBUQ08gcHJpbmNpcGxlIG5vdyBzdGFuZGFyZCBwcmFjdGljZSB8CnwgUHJlc2NpZW5jZSB8IDMvNSB8IENvcnJlY3RseSBwcmVkaWN0ZWQgZ3Jvd2luZyBzb2Z0d2FyZSBkZW1hbmRzOyAid2VsZGVkIGNhc2UiIG1vZGVsIGFudGljaXBhdGVkIHNlYWxlZCBkZXZpY2VzOyBidXQgTW9vcmUncyBMYXcgZXZlbnR1YWxseSBtYWRlIGNoZWFwIFBDcyB2aWFibGUgfAoKIyMgVXNhZ2UKClJ1biB0aGUgdmFsaWRhdGlvbiBzY3JpcHQ6CgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2RlbW9fYW5hbHlzaXMucHkKYGBgCgpUaGlzIHdpbGwgdmFsaWRhdGUgQ1NWIHN0cnVjdHVyZSwgY2hlY2sgcmVmZXJlbnRpYWwgaW50ZWdyaXR5IGFjcm9zcyB0YWJsZXMsIGFuZCBwcmludCBzdW1tYXJ5IHN0YXRpc3RpY3MuCgojIyBQcm92ZW5hbmNlCgotICoqQXJjaGl2YWwgSW5nZXN0IFNraWxsIHZlcnNpb246KiogdjEzCi0gKipJbmdlc3QgZGF0ZToqKiAyMDI2LTAzLTE1Ci0gKipQYWNrYWdlIGZvcm1hdDoqKiBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlICh0YWJ1bGFyLWRhdGEtcGFja2FnZSBwcm9maWxlKQotICoqU2NoZW1hOioqIFNjaGVtYS5vcmcgSlNPTi1MRCAoU2Nob2xhcmx5QXJ0aWNsZSkK
+# Don't Fall for the Siren-Song Price of Under-powered Desktop PCs
+
+**Study ID:** `1998-pc-impact-and-metadata-e2a169`
+**Author:** Peter S. Kastner (CIO, Aberdeen Group)
+**Date:** September 10, 1998
+**Type:** Impact Brief
+**Source:** `1998 PC Impact and metadata.pdf`
+
+## Overview
+
+This data package contains the structured archival output for a 1998 Aberdeen Group Impact Brief in which Peter S. Kastner argues against corporate adoption of sub-$1,000 PCs. The brief recommends that IS executives invest in higher-specification desktops -- specifically a 400 MHz Pentium II with 128 MB RAM and a 17-inch monitor -- to maximize the 3-5 year useful economic life of corporate PCs.
+
+The argument is grounded in Aberdeen's internal research showing that desktop workloads were growing rapidly due to software version upgrades, Internet/Intranet services, email volume, and background systems management tasks. A 233 MHz Pentium II with 32 MB RAM, considered "superb" a year earlier, was already becoming inadequate.
+
+## Package Structure
+
+```
+1998-pc-impact-and-metadata-e2a169/
+  datapackage.json          Frictionless Data Package descriptor
+  README.md                 This file
+  data/
+    studies.csv             Study-level metadata (1 row, 16 fields)
+    entities.csv            Organizations and persons referenced (5 rows)
+    technologies.csv        Technologies discussed (17 rows)
+    observations.csv        Structured observations and outcomes (41 rows)
+    codes.csv               Code definitions for all coded fields (35 rows)
+  schema/
+    schema_org.json         Schema.org JSON-LD metadata
+  source/
+    original_text.md        Full original text with appended metadata
+  scripts/
+    demo_analysis.py        Validation and demo analysis script
+```
+
+## Data Files
+
+### studies.csv
+One row containing all study-level metadata including title, author, date, methodology, abstract, and editorial ratings for importance (3/5), relevance (2/5), and prescience (3/5).
+
+### entities.csv
+Five entities extracted from the study:
+- **Aberdeen Group** -- Technology research firm, publisher of this brief (acquired 2008)
+- **Intel** -- Processor manufacturer (active)
+- **Microsoft** -- Software publisher (active)
+- **Peter S. Kastner** -- Author and Aberdeen CIO
+- **Global 1000** -- Reference corporate cohort
+
+### technologies.csv
+Seventeen technologies referenced in the study, spanning processors (Pentium II, Celeron, 486), operating systems (Windows 95/98, NT 5.0), productivity software (Office 97/2000), browsers (IE 4.0/5.0), email (Outlook 98), and network protocols (TCP/IP, NetBEUI, SNMP, 10 Mbps Ethernet). Each includes lifecycle status at study time and current status.
+
+### observations.csv
+Forty-one structured observations including:
+- Market data (PC prices, CPU speeds, memory configurations)
+- Performance assessments (desktop adequacy ratings)
+- Workload measurements (virtual memory usage, software stacks)
+- Viability predictions (future software releases, hardware recommendations)
+- Actual outcomes (retrospective validation of predictions)
+
+### codes.csv
+Thirty-five code definitions covering methodology codes (CITED, QUAL, INTERNAL, INFERRED, RETRO), observation types, entity types, entity statuses, lifecycle stages, and confidence levels.
+
+## Editorial Ratings
+
+| Dimension | Score | Rationale |
+|-----------|-------|-----------|
+| Importance | 3/5 | Vendor-adjacent analyst brief with limited original data; represents common 1998 industry viewpoint |
+| Relevance | 2/5 | Specific hardware recommendations entirely obsolete; TCO principle now standard practice |
+| Prescience | 3/5 | Correctly predicted growing software demands; "welded case" model anticipated sealed devices; but Moore's Law eventually made cheap PCs viable |
+
+## Usage
+
+Run the validation script:
+
+```bash
+python scripts/demo_analysis.py
+```
+
+This will validate CSV structure, check referential integrity across tables, and print summary statistics.
+
+## Provenance
+
+- **Archival Ingest Skill version:** v13
+- **Ingest date:** 2026-03-15
+- **Package format:** Frictionless Data Package (tabular-data-package profile)
+- **Schema:** Schema.org JSON-LD (ScholarlyArticle)

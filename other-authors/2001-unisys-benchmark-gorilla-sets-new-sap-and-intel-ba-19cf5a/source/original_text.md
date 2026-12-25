@@ -1,1 +1,100 @@
-IyBVbmlzeXMgJ0JlbmNobWFyayBHb3JpbGxhJyBTZXRzIE5ldyBTQVAgU3RhbmRhcmQgb24gV2luZG93cy0gYW5kIEludGVsLWJhc2VkIEVTNzAwMCBEYXRhYmFzZSBTZXJ2ZXIKCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMjE3MDM0MzM3L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAxLzExLzExMDEyNzU4Lmh0bQo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IDIwMDEtMTEtMDEKPiBBdXRob3I6IFJvYmVydCBEb3JpbgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKkltcGFjdCoqCgoqKlVuaXN5cyBDb3Jwb3JhdGlvbioqCgoqKlVuaXN5cyAnQmVuY2htYXJrIEdvcmlsbGEnIFNldHMgTmV3IFNBUCBTdGFuZGFyZCBvbiBXaW5kb3dzLSBhbmQgSW50ZWwtYmFzZWQgRVM3MDAwIERhdGFiYXNlIFNlcnZlcioqCgoqTm92ZW1iZXIgMjAwMSoKCkluIDIwMDEsIFVuaXN5cyBhbm5vdW5jZWQgYSBzZXJpZXMgb2YgU0FQIGJlbmNobWFya3MgdGhhdCBhZGRyZXNzIHRoZSBpc3N1ZSBvZiBXaW5kb3dzIGFuZCBTUUwgU2VydmVyIHNjYWxhYmlsaXR5LiBJdHMgbGF0ZXN0IHJlc3VsdCwgMjQsMDAwIFNEIGNvbmN1cnJlbnQgdXNlcnMgb24gYSAzMi1wcm9jZXNzb3IgRVM3MDAwLCByZWluZm9yY2VzIFVuaXN5cycgcmVwdXRhdGlvbiBhcyB0aGUgaW5kdXN0cnkgImJlbmNobWFyayBnb3JpbGxhLiIgVW5pc3lzIGhhcyBhbHNvIGJlZW4gd29ya2luZyBjbG9zZWx5IHdpdGggTWljcm9zb2Z0IHRvIGltcGxlbWVudCBoaWdoLWF2YWlsYWJpbGl0eSBjb25maWd1cmF0aW9ucywgcnVubmluZyBvbiBEYXRhY2VudGVyIDIwMDAgYW5kIFNRTCBTZXJ2ZXIgMjAwMCwgdGhhdCBhcmUgc3VpdGFibGUgZm9yIG1pc3Npb24tY3JpdGljYWwgc3lzdGVtcy4KClVuaXN5cycgY29tbWl0bWVudCB0byB0aGUgaGlnaGVzdCBsZXZlbHMgb2YgcGVyZm9ybWFuY2UgYW5kIGVudGVycHJpc2UtY2xhc3MgcmVsaWFiaWxpdHkgb24gYSBXaW5kb3dzLSBhbmQgSW50ZWwtYmFzZWQgcGxhdGZvcm0gaXMgdGhlIGNoaWVmIGZvY3VzIG9mIHRoaXMgQWJlcmRlZW4gSW1wYWN0LiBUaGF0IGNvbW1pdG1lbnQgdG8gcGVyZm9ybWFuY2UgYW5kIHJlbGlhYmlsaXR5LCBjb21iaW5lZCB3aXRoIHNpZ25pZmljYW50IHByaWNlLXBlcmZvcm1hbmNlIGFkdmFudGFnZXMgb3ZlciBVbml4LWJhc2VkIHN5c3RlbXMsIG1ha2VzIFVuaXN5cycgc2VydmVycyBhbiBhdHRyYWN0aXZlIG9wdGlvbiBmb3IgaGlnaC1lbmQgYXBwbGljYXRpb25zLgoKUm9iZXJ0IERvcmluCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKKipLZXl3b3JkczoqKiBzY2FsYWJpbGl0eSwgYmVuY2htYXJrcywgVW5pc3lzLCBDTVAKCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAxIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMS11bmlzeXMtYmVuY2htYXJrLWdvcmlsbGEtc2V0cy1uZXctc2FwLWFuZC1pbnRlbC1iYS0xOWNmNWEgfAp8IHRpdGxlIHwgVW5pc3lzICdCZW5jaG1hcmsgR29yaWxsYScgU2V0cyBOZXcgU0FQIFN0YW5kYXJkIG9uIFdpbmRvd3MtIGFuZCBJbnRlbC1iYXNlZCBFUzcwMDAgRGF0YWJhc2UgU2VydmVyIHwKfCBhdXRob3IgfCBSb2JlcnQgRG9yaW4gfAp8IGRhdGUgfCAyMDAxLTExLTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IGVudGVycHJpc2Utc2VydmVycyB8CnwgbWV0aG9kb2xvZ3kgfCBiZW5jaG1hcmtpbmcgfAp8IHNvdXJjZV9maWxlIHwgMjAwMSBVbmlzeXMgYEJlbmNobWFyayBHb3JpbGxhXyBTZXRzIE5ldyBTQVAuLi5hbmQgSW50ZWwtYmFzZWQgRVM3MDAwIERhdGFiYXNlIFNlcnZlci5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpJbiBOb3ZlbWJlciAyMDAxLCBBYmVyZGVlbiBHcm91cCBwcm9maWxlZCBVbmlzeXMgQ29ycG9yYXRpb24ncyBhY2hpZXZlbWVudCBvZiAyNCwwMDAgU0QgY29uY3VycmVudCB1c2VycyBvbiBhIDMyLXByb2Nlc3NvciBFUzcwMDAgV2luZG93cy9JbnRlbCBzZXJ2ZXIgcnVubmluZyBTQVAuIFRoZSBzdHVkeSBwb3NpdGlvbnMgVW5pc3lzIGFzIHRoZSAnYmVuY2htYXJrIGdvcmlsbGEnIGZvciBXaW5kb3dzLWJhc2VkIGVudGVycHJpc2Ugc2NhbGFiaWxpdHkgYW5kIGFyZ3VlcyB0aGF0IHRoZSBFUzcwMDAgb2ZmZXJzIGNvbXBlbGxpbmcgcHJpY2UtcGVyZm9ybWFuY2UgYWR2YW50YWdlcyBvdmVyIFVuaXgtYmFzZWQgc3lzdGVtcyBmb3IgaGlnaC1lbmQgYXBwbGljYXRpb25zLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgbWVkaXVtIHwgQ2FwdHVyZWQgVW5pc3lzIGF0IGl0cyBwZWFrIG9mIFdpbmRvd3MvSW50ZWwgc2VydmVyIGJlbmNobWFyayBkb21pbmFuY2U7IHJlbGV2YW50IHRvIHRoZSBlbnRlcnByaXNlIGRlYmF0ZSBvdmVyIFdpbmRvd3MgdnMgVW5peCBmb3IgbWlzc2lvbi1jcml0aWNhbCBTQVAgZGVwbG95bWVudHMuIFRoZSAyNCwwMDAgU0QgdXNlcnMgcmVzdWx0IHdhcyBhIG5vdGFibGUgaW5kdXN0cnkgbWlsZXN0b25lLiB8CnwgKipSZWxldmFuY2UqKiB8IGxvdyB8IFRoZSBzcGVjaWZpYyBoYXJkd2FyZSBhcmNoaXRlY3R1cmUgaXMgZW50aXJlbHkgc3VwZXJzZWRlZDsgbW9kZXJuIFNBUCBIQU5BIHJ1bnMgb24gZnVuZGFtZW50YWxseSBkaWZmZXJlbnQgaW4tbWVtb3J5IGluZnJhc3RydWN0dXJlLiBUaGUgcGVyZm9ybWFuY2UgZGViYXRlIGhhcyBzaGlmdGVkIHRvIGNsb3VkIGFuZCBpbi1tZW1vcnkgZGF0YWJhc2VzLiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBVbmlzeXMgbWFpbnRhaW5lZCBoaWdoLWVuZCBXaW5kb3dzIHNlcnZlciByZWxldmFuY2UgdGhyb3VnaCBtaWQtMjAwMHMgYnV0IGV2ZW50dWFsbHkgZXhpdGVkIGhhcmR3YXJlLiBXaW5kb3dzL0ludGVsIGRpZG4ndCBmdWxseSBkaXNwbGFjZSBVbml4L1JJU0MgZm9yIHRoZSBoaWdoZXN0LWVuZCBTQVA7IEhBTkEgb24gTGludXggZG9taW5hdGVkIGluc3RlYWQuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogVW5pc3lzIFdpbmRvd3Mgc2VydmVyIGFwcGVhbCBmb3IgaGlnaC1lbmQgYXBwbGljYXRpb25zCi0gKipDbGFpbWVkOioqIEVTNzAwMCBwb3NpdGlvbmVkIGFzIGF0dHJhY3RpdmUgb3B0aW9uIGZvciBoaWdoLWVuZCBhcHBsaWNhdGlvbnMgZ2l2ZW4gcGVyZm9ybWFuY2UgYW5kIHJlbGlhYmlsaXR5IGNvbWJpbmVkIHdpdGggcHJpY2UtcGVyZm9ybWFuY2UgYWR2YW50YWdlcyBvdmVyIFVuaXgKLSAqKlllYXI6KiogMjAwMQotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAxOioqIFVuaXN5cyBoYXJkd2FyZSBidXNpbmVzcyBmYXRlCi0gKipSZXN1bHQ6KiogVW5pc3lzIGV4aXRlZCBoYXJkd2FyZSBtYW51ZmFjdHVyaW5nIGNpcmNhIDIwMTU7IHRyYW5zZm9ybWVkIGludG8gSVQgc2VydmljZXMgYW5kIHNvbHV0aW9ucyBjb21wYW55OyBFUzcwMDAgbGluZSBkaXNjb250aW51ZWQKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFdpbmRvd3MvSW50ZWwgc2VydmVycyBjb21tb2RpdGl6ZWQ7IFVuaXN5cyBwaXZvdGVkIHRvIG1hbmFnZWQgc2VydmljZXMKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICg1KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhmUyBSZXNlYXJjaCAvIE9tZGlhIHwKfCBVbmlzeXMgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBTQVAgQUcgfCBjb21wYW55IHwgYWN0aXZlIChyZW5hbWVkIFNBUCBTRSkgfCDigJQgfAp8IE1pY3Jvc29mdCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEludGVsIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDUpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFVuaXN5cyBFUzcwMDAgfCBwbGF0Zm9ybSB8IFVuaXN5cyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFdpbmRvd3MgMjAwMCBEYXRhY2VudGVyIFNlcnZlciB8IHBsYXRmb3JtIHwgTWljcm9zb2Z0IHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgU1FMIFNlcnZlciAyMDAwIHwgYXBwbGljYXRpb24gfCBNaWNyb3NvZnQgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgU0FQIFNEIEJlbmNobWFyayB8IGZyYW1ld29yayB8IFNBUCBBRyB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgSW50ZWwgWGVvbiAoMzItcHJvY2Vzc29yKSB8IHBsYXRmb3JtIHwgSW50ZWwgfCBtYXR1cmUgfCBsZWdhY3ktc3VwcG9ydGVkIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTEKLSBCeSB0eXBlOiBiZW5jaG1hcmstcmVzdWx0ICgxKSwgdGVjaG5vbG9neS1hc3Nlc3NtZW50ICgyKSwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDEpLCBleHBlcnQtb3BpbmlvbiAoMSksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgxKSwgbWFya2V0LWRhdGEgKDIpLCBhY3R1YWwtb3V0Y29tZSAoMiksIGZyYW1ld29yay1mYWN0b3IgKDApCg==
+# Unisys 'Benchmark Gorilla' Sets New SAP Standard on Windows- and Intel-based ES7000 Database Server
+
+> Archived from: https://web.archive.org/web/20021217034337/http://www.aberdeen.com:80/ab_abstracts/2001/11/11012758.htm
+> Original publication date: 2001-11-01
+> Author: Robert Dorin
+
+---
+
+## Original Document Text
+
+**Impact**
+
+**Unisys Corporation**
+
+**Unisys 'Benchmark Gorilla' Sets New SAP Standard on Windows- and Intel-based ES7000 Database Server**
+
+*November 2001*
+
+In 2001, Unisys announced a series of SAP benchmarks that address the issue of Windows and SQL Server scalability. Its latest result, 24,000 SD concurrent users on a 32-processor ES7000, reinforces Unisys' reputation as the industry "benchmark gorilla." Unisys has also been working closely with Microsoft to implement high-availability configurations, running on Datacenter 2000 and SQL Server 2000, that are suitable for mission-critical systems.
+
+Unisys' commitment to the highest levels of performance and enterprise-class reliability on a Windows- and Intel-based platform is the chief focus of this Aberdeen Impact. That commitment to performance and reliability, combined with significant price-performance advantages over Unix-based systems, makes Unisys' servers an attractive option for high-end applications.
+
+Robert Dorin
+
+*Click here to read this report*
+
+**Keywords:** scalability, benchmarks, Unisys, CMP
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a |
+| title | Unisys 'Benchmark Gorilla' Sets New SAP Standard on Windows- and Intel-based ES7000 Database Server |
+| author | Robert Dorin |
+| date | 2001-11-01 |
+| type | market-study |
+| subject_domain | enterprise-servers |
+| methodology | benchmarking |
+| source_file | 2001 Unisys `Benchmark Gorilla_ Sets New SAP...and Intel-based ES7000 Database Server.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+In November 2001, Aberdeen Group profiled Unisys Corporation's achievement of 24,000 SD concurrent users on a 32-processor ES7000 Windows/Intel server running SAP. The study positions Unisys as the 'benchmark gorilla' for Windows-based enterprise scalability and argues that the ES7000 offers compelling price-performance advantages over Unix-based systems for high-end applications.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Captured Unisys at its peak of Windows/Intel server benchmark dominance; relevant to the enterprise debate over Windows vs Unix for mission-critical SAP deployments. The 24,000 SD users result was a notable industry milestone. |
+| **Relevance** | low | The specific hardware architecture is entirely superseded; modern SAP HANA runs on fundamentally different in-memory infrastructure. The performance debate has shifted to cloud and in-memory databases. |
+| **Prescience** | medium | Unisys maintained high-end Windows server relevance through mid-2000s but eventually exited hardware. Windows/Intel didn't fully displace Unix/RISC for the highest-end SAP; HANA on Linux dominated instead. |
+
+### Prescience Detail
+
+**Prediction 1:** Unisys Windows server appeal for high-end applications
+- **Claimed:** ES7000 positioned as attractive option for high-end applications given performance and reliability combined with price-performance advantages over Unix
+- **Year:** 2001
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** Unisys hardware business fate
+- **Result:** Unisys exited hardware manufacturing circa 2015; transformed into IT services and solutions company; ES7000 line discontinued
+- **Confidence:** verified
+- **Notes:** Windows/Intel servers commoditized; Unisys pivoted to managed services
+
+### Entities Referenced (5)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | HfS Research / Omdia |
+| Unisys Corporation | company | active | — |
+| SAP AG | company | active (renamed SAP SE) | — |
+| Microsoft Corporation | company | active | — |
+| Intel Corporation | company | active | — |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Unisys ES7000 | platform | Unisys | emerging | obsolete |
+| Windows 2000 Datacenter Server | platform | Microsoft | emerging | obsolete |
+| SQL Server 2000 | application | Microsoft | mature | obsolete |
+| SAP SD Benchmark | framework | SAP AG | mature | active |
+| Intel Xeon (32-processor) | platform | Intel | mature | legacy-supported |
+
+### Observation Summary
+
+- Total observations: 11
+- By type: benchmark-result (1), technology-assessment (2), strategy-classification (1), expert-opinion (1), viability-prediction (1), market-data (2), actual-outcome (2), framework-factor (0)

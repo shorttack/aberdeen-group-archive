@@ -1,1 +1,107 @@
-IyBDQSdzIGVUcnVzdCBEaXJlY3Rvcnk6IEEgQ29ybmVyc3RvbmUgb2YgZS1CdXNpbmVzcyBJbmZyYXN0cnVjdHVyZQoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEwMTIxMzIzMzgvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDEvMDYvMDYwMTI1ODkuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMjAwMS0wNi0wMQo+IEF1dGhvcjogSmltIEh1cmxleQoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKlByb2ZpbGU6IENvbXB1dGVyIEFzc29jaWF0ZXMgSW50ZXJuYXRpb25hbCwgSW5jLioqCgpKdW5lIDIwMDEKCioqQ0EncyBlVHJ1c3QgRGlyZWN0b3J5OiBBIENvcm5lcnN0b25lIG9mIGUtQnVzaW5lc3MgSW5mcmFzdHJ1Y3R1cmUqKgoKQnkgZGVwbG95aW5nIENBJ3MgZVRydXN0IHNvbHV0aW9ucywgSVMgZXhlY3V0aXZlcyBjYW4gdHVybiBzZWN1cml0eSBpbnRvIGEgaGFuZG1haWRlbiB0aGF0IHNlcnZlcyB0aGUgYnVzaW5lc3MgcHJvY2VkdXJlcyBhbmQgcG9saWNpZXMgb2YgdGhlIGVudGVycHJpc2UsIGluc3RlYWQgb2YgYmVpbmcgaGVsZCBob3N0YWdlIHRvIHJ1ZGltZW50YXJ5LCB0ZWNobm9sb2d5LWZvY3VzZWQgYWNjZXNzIGNvbnRyb2xzLiBJUyBkZWNpc2lvbi1tYWtlcnMgY2hhcmdlZCB3aXRoIGRlZmluaW5nIGFuZCBtYWludGFpbmluZyBzZWN1cml0eSBmb3IgdGhlIGVudGVycHJpc2Ugd2lsbCBmaW5kIHRoYXQgQ0EncyBlVHJ1c3Qg4oCUIHdob3NlIHdob2xlIGlzIG11Y2ggZ3JlYXRlciB0aGFuIHRoZSBzdW0gb2YgaXRzIG1hbnkgcGFydHMg4oCUIGlzIHdlbGwgYWhlYWQgb2Ygd2hhdCBtb3N0IG90aGVyIHN1cHBsaWVycyBjYW4gb2ZmZXIuCgpJbiB0aGlzIFByb2ZpbGUsIEFiZXJkZWVuIHByb3ZpZGVzIGluc2lnaHQgaW50byBob3cgQ0EgaXMgc3Rha2luZyBpdHMgY2xhaW0gYXMgb25lIG9mIHRoZSBvbmx5IHN1cHBsaWVycyB0aGF0IGNhbiByZWFsaXN0aWNhbGx5IGJlIGNvbnNpZGVyZWQgYSB0cnVzdGVkIOKAlCBhbmQgb25lLXN0b3Ag4oCUIGVudGVycHJpc2UtY2xhc3Mgc3VwcGxpZXIgb2Ygc2VjdXJpdHkgc29sdXRpb25zLiBDQSdzIG9mZmVyaW5ncyBtYWtlIGl0IHBvc3NpYmxlIGZvciBJUyB0byBpbnRlZ3JhdGUgYW5kIHRyYW5zZm9ybSBzZWN1cml0eSBmcm9tIGFuIHVuY29ubmVjdGVkIHNldCBvZiBwaWVjZS1wYXJ0cyBpbnRvIGEgcHJvZHVjdGlvbi1ncmFkZSBzZWN1cml0eSBhbmQgcmlzayBtYW5hZ2VtZW50IHdob2xlIGZvciBhbiBpbmNyZWFzaW5nbHkgSW50ZXJuZXQtY2VudHJpYyBlbnZpcm9ubWVudC4KCkppbSBIdXJsZXkKCkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydAoKKipLZXl3b3JkczoqKiBzZWN1cml0eSwgcG9saWN5LCByaXNrLCBtYW5hZ2VtZW50LCBQS0ksIGFudGl2aXJ1cywgaW50cnVzaW9uLCBDQSwgY2VydGlmaWNhdGUsIHNpZ25hdHVyZSwgdnBuLCBmaWx0ZXJpbmcsIGF1dGhlbnRpY2F0aW9uLCBhdXRob3JpemF0aW9uLCBmaXJld2FsbCwgc2FuZGJveAoKQWJlcmRlZW4gR3JvdXAsIDI2MCBGcmFua2xpbiBTdHJlZXQsIFN1aXRlIDE3MDAsIEJvc3RvbiwgTUEgMDIxMTAKQWxsIG1hdGVyaWFsIGNvcHlyaWdodCDCqSAxOTk2LTIwMDEgYnkgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KVW5hdXRob3JpemVkIHVzZSBvciByZXByb2R1Y3Rpb24gaXMgZm9yYmlkZGVuLgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAyMDAxLWNhLXMtZXRydXN0LWRpcmVjdG9yeS1hLWNvcm5lcnN0b25lLW9mLWUtYnVzaW5lc3MtLTE5NDQxMyB8CnwgdGl0bGUgfCBDQSdzIGVUcnVzdCBEaXJlY3Rvcnk6IEEgQ29ybmVyc3RvbmUgb2YgZS1CdXNpbmVzcyBJbmZyYXN0cnVjdHVyZSB8CnwgYXV0aG9yIHwgSmltIEh1cmxleSB8CnwgZGF0ZSB8IDIwMDEtMDYtMDEgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgaW5mb3JtYXRpb24tc2VjdXJpdHkgfAp8IG1ldGhvZG9sb2d5IHwgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBleHBlcnQtb3BpbmlvbiB8Cnwgc291cmNlX2ZpbGUgfCAyMDAxIENBX3MgZVRydXN0IERpcmVjdG9yeV8gQSBDb3JuZXJzdG9uZSBvZiBlLUJ1c2luZXNzIEluZnJhc3RydWN0dXJlLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKClRoaXMgQWJlcmRlZW4gUHJvZmlsZSBleGFtaW5lcyBDb21wdXRlciBBc3NvY2lhdGVzJyBlVHJ1c3Qgc2VjdXJpdHkgc29sdXRpb24gc3VpdGUsIGFyZ3VpbmcgdGhhdCBDQSBpcyBvbmUgb2YgdGhlIG9ubHkgc3VwcGxpZXJzIHRoYXQgY2FuIHJlYWxpc3RpY2FsbHkgYmUgY29uc2lkZXJlZCBhIHRydXN0ZWQsIG9uZS1zdG9wIGVudGVycHJpc2UtY2xhc3Mgc3VwcGxpZXIgb2Ygc2VjdXJpdHkgc29sdXRpb25zLiBBdXRob3IgSmltIEh1cmxleSBhcmd1ZXMgdGhhdCBDQSdzIGVUcnVzdCBlbmFibGVzIElTIGV4ZWN1dGl2ZXMgdG8gdHJhbnNmb3JtIHNlY3VyaXR5IGZyb20gZGlzY29ubmVjdGVkIHBpZWNlLXBhcnRzIGludG8gYSBwcm9kdWN0aW9uLWdyYWRlIHNlY3VyaXR5IGFuZCByaXNrIG1hbmFnZW1lbnQgd2hvbGUgZm9yIEludGVybmV0LWNlbnRyaWMgZW50ZXJwcmlzZXMuIFRoZSBzdHVkeSBwb3NpdGlvbnMgZVRydXN0IGFzICJ3ZWxsIGFoZWFkIG9mIHdoYXQgbW9zdCBvdGhlciBzdXBwbGllcnMgY2FuIG9mZmVyIiBpbiBpbnRlZ3JhdGVkIGVudGVycHJpc2Ugc2VjdXJpdHkuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBQdWJsaXNoZWQgaW4gSnVuZSAyMDAxLCB0aGlzIHByb2ZpbGUgY2FwdHVyZXMgYSBwaXZvdGFsIG1vbWVudCB3aGVuIGVudGVycHJpc2Ugc2VjdXJpdHkgd2FzIHRyYW5zaXRpb25pbmcgZnJvbSBwb2ludCBzb2x1dGlvbnMgdG8gaW50ZWdyYXRlZCBzdWl0ZXM7IENBIHdhcyBhIG1ham9yIHNlY3VyaXR5IHZlbmRvciBhbmQgdGhlIGludGVncmF0ZWQtc3VpdGUgYXJndW1lbnQgYW50aWNpcGF0ZWQgdGhlIGZ1dHVyZSBtYXJrZXQgZGlyZWN0aW9uLiB8CnwgKipSZWxldmFuY2UqKiB8IGxvdyB8IENBIGVUcnVzdCB3YXMgc3VwZXJzZWRlZDsgQ0EgYWNxdWlyZWQgYnkgQnJvYWRjb20gaW4gMjAxOC4gSG93ZXZlciwgdGhlIGNvcmUgYXJndW1lbnQgYWJvdXQgaW50ZWdyYXRlZCBzZWN1cml0eSBwbGF0Zm9ybXMgdnMgcG9pbnQgc29sdXRpb25zIHJlbWFpbnMgcmVsZXZhbnQg4oCUIGl0IGFudGljaXBhdGVkIFBhbG8gQWx0byBOZXR3b3JrcywgQ3Jvd2RTdHJpa2UsIGFuZCBNaWNyb3NvZnQgRGVmZW5kZXIuIHwKfCAqKlByZXNjaWVuY2UqKiB8IG1lZGl1bSB8IFRoZSBwcmVkaWN0aW9uIHRoYXQgaW50ZWdyYXRlZCBlbnRlcnByaXNlIHNlY3VyaXR5IHN1aXRlcyB3b3VsZCBwcmV2YWlsIG92ZXIgcG9pbnQgc29sdXRpb25zIHByb3ZlZCBjb3JyZWN0LCBidXQgQ0EgZVRydXN0IHdhcyBub3QgdGhlIHBsYXRmb3JtIHRoYXQgd29uOyB0aGUgbWFya2V0IHdlbnQgdG8gbmV4dC1nZW5lcmF0aW9uIHByb3ZpZGVycyBsaWtlIENyb3dkU3RyaWtlLCBQYWxvIEFsdG8gTmV0d29ya3MsIGFuZCBNaWNyb3NvZnQgRGVmZW5kZXIuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogQ0EgYXMgZG9taW5hbnQgZW50ZXJwcmlzZSBzZWN1cml0eSB2ZW5kb3IKLSAqKkNsYWltZWQ6KiogQ0EgaXMgc3Rha2luZyBpdHMgY2xhaW0gYXMgdGhlIGRvbWluYW50IGVudGVycHJpc2UtY2xhc3MsIG9uZS1zdG9wIHNlY3VyaXR5IHN1cHBsaWVyCi0gKipZZWFyOioqIDIwMDEKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMToqKiBDQSBUZWNobm9sb2dpZXMgY29ycG9yYXRlIGZhdGUgYW5kIHNlY3VyaXR5IG1hcmtldCBvdXRjb21lCi0gKipSZXN1bHQ6KiogQ0EgVGVjaG5vbG9naWVzIGFjcXVpcmVkIGJ5IEJyb2FkY29tIGZvciAkMTguOUIgaW4gMjAxODsgQ3Jvd2RTdHJpa2UsIFBhbG8gQWx0byBOZXR3b3JrcywgTWljcm9zb2Z0IERlZmVuZGVyIGJlY2FtZSBlbnRlcnByaXNlIHNlY3VyaXR5IGxlYWRlcnMuIENBIGVUcnVzdCBkaWQgbm90IHdpbi4KLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFRoZSBmcmFtZXdvcmsgcHJlZGljdGlvbiAoaW50ZWdyYXRlZCBzdWl0ZXMgPiBwb2ludCBwcm9kdWN0cykgd2FzIGNvcnJlY3Q7IHRoZSB2ZW5kb3IgcHJlZGljdGlvbiAoQ0Egd2lucykgd2FzIHdyb25nLgoKKipQcmVkaWN0aW9uIDI6KiogSW50ZWdyYXRlZCBzZWN1cml0eSBzdWl0ZSB2cyBwb2ludCBwcm9kdWN0cwotICoqQ2xhaW1lZDoqKiBJbnRlZ3JhdGVkIHN1aXRlIHByb3ZpZGVzIGFkdmFudGFnZSBvdmVyIHVuY29ubmVjdGVkIHBvaW50IHNlY3VyaXR5IHByb2R1Y3RzCi0gKipZZWFyOioqIDIwMDEKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMjoqKiBJbnRlZ3JhdGVkIHNlY3VyaXR5IG1hcmtldCBvdXRjb21lCi0gKipSZXN1bHQ6KiogSW50ZWdyYXRlZCBzZWN1cml0eSBwbGF0Zm9ybXMgZGlkIHdpbiDigJQgQ3Jvd2RTdHJpa2UsIFBhbG8gQWx0bywgTWljcm9zb2Z0IERlZmVuZGVyIGFsbCB0YWtlIGludGVncmF0ZWQtcGxhdGZvcm0gYXBwcm9hY2gKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFRoZSBkaXJlY3Rpb25hbCBwcmVkaWN0aW9uIHdhcyBjb3JyZWN0IGV2ZW4gdGhvdWdoIENBIHdhcyBub3QgdGhlIGJlbmVmaWNpYXJ5CgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoMikKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQ29tcHV0ZXIgQXNzb2NpYXRlcyAoQ0EpIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgQ0EgVGVjaG5vbG9naWVzIC0+IEJyb2FkY29tICgyMDE4KSB8CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBBYmVyZGVlbiBTdHJhdGVneSAmIFJlc2VhcmNoIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNykKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgQ0EgZVRydXN0IFNlY3VyaXR5IFN1aXRlIHwgYXBwbGljYXRpb24gfCBDQSB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFBLSSB8IHByb3RvY29sIHwgTXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgQW50aXZpcnVzIFNvZnR3YXJlIHwgYXBwbGljYXRpb24gfCBNdWx0aXBsZSB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgVlBOIHwgcHJvdG9jb2wgfCBNdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBFbnRlcnByaXNlIEZpcmV3YWxsIHwgYXBwbGljYXRpb24gfCBNdWx0aXBsZSB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgRW50ZXJwcmlzZSBEaXJlY3RvcnkvTERBUCB8IGFwcGxpY2F0aW9uIHwgTXVsdGlwbGUgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IEludHJ1c2lvbiBEZXRlY3Rpb24gU3lzdGVtIHwgYXBwbGljYXRpb24gfCBNdWx0aXBsZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTIKLSBCeSB0eXBlOiBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMSksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoMyksIGV4cGVydC1vcGluaW9uICgyKSwgZnJhbWV3b3JrLWZhY3RvciAoMSksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgxKSwgYWN0dWFsLW91dGNvbWUgKDMpLCBtYXJrZXQtZGF0YSAoMSkK
+# CA's eTrust Directory: A Cornerstone of e-Business Infrastructure
+
+> Archived from: https://web.archive.org/web/20021012132338/http://www.aberdeen.com:80/ab_abstracts/2001/06/06012589.htm
+> Original publication date: 2001-06-01
+> Author: Jim Hurley
+
+---
+
+## Original Document Text
+
+**Profile: Computer Associates International, Inc.**
+
+June 2001
+
+**CA's eTrust Directory: A Cornerstone of e-Business Infrastructure**
+
+By deploying CA's eTrust solutions, IS executives can turn security into a handmaiden that serves the business procedures and policies of the enterprise, instead of being held hostage to rudimentary, technology-focused access controls. IS decision-makers charged with defining and maintaining security for the enterprise will find that CA's eTrust — whose whole is much greater than the sum of its many parts — is well ahead of what most other suppliers can offer.
+
+In this Profile, Aberdeen provides insight into how CA is staking its claim as one of the only suppliers that can realistically be considered a trusted — and one-stop — enterprise-class supplier of security solutions. CA's offerings make it possible for IS to integrate and transform security from an unconnected set of piece-parts into a production-grade security and risk management whole for an increasingly Internet-centric environment.
+
+Jim Hurley
+
+Click here to read this report
+
+**Keywords:** security, policy, risk, management, PKI, antivirus, intrusion, CA, certificate, signature, vpn, filtering, authentication, authorization, firewall, sandbox
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413 |
+| title | CA's eTrust Directory: A Cornerstone of e-Business Infrastructure |
+| author | Jim Hurley |
+| date | 2001-06-01 |
+| type | market-study |
+| subject_domain | information-security |
+| methodology | competitive-profiling, expert-opinion |
+| source_file | 2001 CA_s eTrust Directory_ A Cornerstone of e-Business Infrastructure.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen Profile examines Computer Associates' eTrust security solution suite, arguing that CA is one of the only suppliers that can realistically be considered a trusted, one-stop enterprise-class supplier of security solutions. Author Jim Hurley argues that CA's eTrust enables IS executives to transform security from disconnected piece-parts into a production-grade security and risk management whole for Internet-centric enterprises. The study positions eTrust as "well ahead of what most other suppliers can offer" in integrated enterprise security.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Published in June 2001, this profile captures a pivotal moment when enterprise security was transitioning from point solutions to integrated suites; CA was a major security vendor and the integrated-suite argument anticipated the future market direction. |
+| **Relevance** | low | CA eTrust was superseded; CA acquired by Broadcom in 2018. However, the core argument about integrated security platforms vs point solutions remains relevant — it anticipated Palo Alto Networks, CrowdStrike, and Microsoft Defender. |
+| **Prescience** | medium | The prediction that integrated enterprise security suites would prevail over point solutions proved correct, but CA eTrust was not the platform that won; the market went to next-generation providers like CrowdStrike, Palo Alto Networks, and Microsoft Defender. |
+
+### Prescience Detail
+
+**Prediction 1:** CA as dominant enterprise security vendor
+- **Claimed:** CA is staking its claim as the dominant enterprise-class, one-stop security supplier
+- **Year:** 2001
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** CA Technologies corporate fate and security market outcome
+- **Result:** CA Technologies acquired by Broadcom for $18.9B in 2018; CrowdStrike, Palo Alto Networks, Microsoft Defender became enterprise security leaders. CA eTrust did not win.
+- **Confidence:** verified
+- **Notes:** The framework prediction (integrated suites > point products) was correct; the vendor prediction (CA wins) was wrong.
+
+**Prediction 2:** Integrated security suite vs point products
+- **Claimed:** Integrated suite provides advantage over unconnected point security products
+- **Year:** 2001
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Integrated security market outcome
+- **Result:** Integrated security platforms did win — CrowdStrike, Palo Alto, Microsoft Defender all take integrated-platform approach
+- **Confidence:** verified
+- **Notes:** The directional prediction was correct even though CA was not the beneficiary
+
+### Entities Referenced (2)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Computer Associates (CA) | company | acquired | CA Technologies -> Broadcom (2018) |
+| Aberdeen Group | firm | acquired | Aberdeen Strategy & Research |
+
+### Technologies Referenced (7)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| CA eTrust Security Suite | application | CA | emerging | obsolete |
+| PKI | protocol | Multiple | emerging | active |
+| Antivirus Software | application | Multiple | mature | active |
+| VPN | protocol | Multiple | emerging | active |
+| Enterprise Firewall | application | Multiple | mature | active |
+| Enterprise Directory/LDAP | application | Multiple | mature | active |
+| Intrusion Detection System | application | Multiple | emerging | active |
+
+### Observation Summary
+
+- Total observations: 12
+- By type: strategy-classification (1), technology-assessment (3), expert-opinion (2), framework-factor (1), viability-prediction (1), actual-outcome (3), market-data (1)

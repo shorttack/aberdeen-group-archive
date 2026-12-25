@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Nobody Owned the Decisions: ERP Beyond SAP, 1994-2006",
+  "description": "A first-person longitudinal study of SAP's ERP challengers from the Aberdeen Group archive, with a 2027 coda. It argues that ERP was hard to implement because it demanded so many customer decisions, down to invoice detail. It covers Baan, PeopleSoft, J.D. Edwards, Lawson and Oracle, the implementation industry, Intelligent Electronics v. Andersen Consulting, suites versus best-of-breed, consolidation and service-oriented architecture. Oracle's sponsorship of two 2001 papers is disclosed.",
+  "creator": {
+    "@type": "Person",
+    "name": "Peter S. Kastner"
+  },
+  "datePublished": "2026-12-24",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ]
+}

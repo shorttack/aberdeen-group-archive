@@ -1,5 +1,5 @@
 tech_id,tech_name,category,vendor,era,lifecycle_at_study,lifecycle_current,study_id,notes
-java,Java,language,Sun Microsystems,1995-present,growth,mature,develo~1-d25652,Platform-independent language; enterprise viability still maturing in 1998; Java Beans and Enterprise Java Beans key focus
+java-platform,Java,language,Sun Microsystems,1995-present,growth,mature,develo~1-d25652,Platform-independent language; enterprise viability still maturing in 1998; Java Beans and Enterprise Java Beans key focus
 visual-basic,Visual Basic,language,Microsoft,1991-present,mature,legacy,develo~1-d25652,Most widely used rapid development tool for small departmental applications; C++ still preferred for production code
 cpp-language,C and C++,language,multiple,1972-present,mature,active,develo~1-d25652,Primary production languages; not to be replaced by Java within 2-3 years per Aberdeen prediction
 activex-com-dcom,ActiveX / COM / DCOM,framework,Microsoft,1996-present,growth,legacy,develo~1-d25652,Microsoft's component object model; predicted to become primary client-side component communications standard

@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"ndmp","NDMP (Network Data Management Protocol)","protocol","Network Appliance / consortium","1996-present","emerging","active","NetApp led standards effort; became industry standard for NAS backup management","snap-appliance-revises-its-linux-os-with-bb7930"

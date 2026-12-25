@@ -1,1 +1,41 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJVbml4IGFuZCBOVCBBcHBsaWNhdGlvbiBTZXJ2ZXJzIGFuZCBXb3Jrc3RhdGlvbnM6IDE5OTctMjAwMCBQcm9qZWN0aW9ucyIsCiAgImRlc2NyaXB0aW9uIjogIkFiZXJkZWVuIEdyb3VwIE1hcmtldCBWaWV3cG9pbnQgcHJvamVjdGluZyB3b3JsZHdpZGUgc2hpcG1lbnQgdHJlbmRzIGZvciBVbml4IGFuZCBOVCB3b3Jrc3RhdGlvbnMgYW5kIGFwcGxpY2F0aW9uIHNlcnZlcnMgZnJvbSAxOTk3IHRocm91Z2ggMjAwMCwgd2l0aCBhbmFseXNpcyBvZiBZMkssIHByaWNpbmcsIGFuZCB0ZWNobm9sb2d5IGRyaXZlcnMuIiwKICAiY3JlYXRvciI6IHsKICAgICJAdHlwZSI6ICJQZXJzb24iLAogICAgIm5hbWUiOiAiSm9obiBSLiBMb2dhbiIsCiAgICAiYWZmaWxpYXRpb24iOiB7CiAgICAgICJAdHlwZSI6ICJPcmdhbml6YXRpb24iLAogICAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIKICAgIH0KICB9LAogICJkYXRlUHVibGlzaGVkIjogIjE5OTctMDEtMDEiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAiZGlzdHJpYnV0aW9uIjogWwogICAgewogICAgICAiQHR5cGUiOiAiRGF0YURvd25sb2FkIiwKICAgICAgImVuY29kaW5nRm9ybWF0IjogInRleHQvY3N2IiwKICAgICAgImNvbnRlbnRVcmwiOiAiZGF0YS9vYnNlcnZhdGlvbnMuY3N2IgogICAgfQogIF0sCiAgImtleXdvcmRzIjogWwogICAgIlVuaXgiLAogICAgIldpbmRvd3MgTlQiLAogICAgImFwcGxpY2F0aW9uIHNlcnZlcnMiLAogICAgIndvcmtzdGF0aW9ucyIsCiAgICAibWFya2V0IHByb2plY3Rpb25zIiwKICAgICIxOTk3LTIwMDAiLAogICAgIlkySyIsCiAgICAic2VydmVyIG1hcmtldCIsCiAgICAiQWJlcmRlZW4gR3JvdXAiCiAgXSwKICAidGVtcG9yYWxDb3ZlcmFnZSI6ICIxOTk3LzIwMDAiLAogICJ2YXJpYWJsZU1lYXN1cmVkIjogWwogICAgIm1hcmtldC1kYXRhIiwKICAgICJ2aWFiaWxpdHktcHJlZGljdGlvbiIsCiAgICAiZnJhbWV3b3JrLWZhY3RvciIKICBdLAogICJ1cmwiOiAiaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTgwMTMxMDYxMzUyL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3Jlc2VhcmNoL2Fic3RyYWN0Lzk3MDgwMTU0Lmh0bSIKfQo=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Unix and NT Application Servers and Workstations: 1997-2000 Projections",
+  "description": "Aberdeen Group Market Viewpoint projecting worldwide shipment trends for Unix and NT workstations and application servers from 1997 through 2000, with analysis of Y2K, pricing, and technology drivers.",
+  "creator": {
+    "@type": "Person",
+    "name": "John R. Logan",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Aberdeen Group"
+    }
+  },
+  "datePublished": "1997-01-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": [
+    "Unix",
+    "Windows NT",
+    "application servers",
+    "workstations",
+    "market projections",
+    "1997-2000",
+    "Y2K",
+    "server market",
+    "Aberdeen Group"
+  ],
+  "temporalCoverage": "1997/2000",
+  "variableMeasured": [
+    "market-data",
+    "viability-prediction",
+    "framework-factor"
+  ],
+  "url": "https://web.archive.org/web/19980131061352/http://www.aberdeen.com:80/research/abstract/97080154.htm"
+}

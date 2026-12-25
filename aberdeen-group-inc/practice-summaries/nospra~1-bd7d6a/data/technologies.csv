@@ -11,5 +11,5 @@
 "banyan-vines","Banyan VINES","platform","Banyan Systems","1984-2000","declining","obsolete","nospra~1-bd7d6a","Legacy NOS with installed base being managed/migrated away."
 "pathworks","Digital PathWorks","platform","Digital Equipment","1987-1998","declining","obsolete","nospra~1-bd7d6a","Legacy NOS; Digital being acquired by Compaq."
 "tivoli-tme10","Tivoli TME 10","application","IBM/Tivoli","1993-2000s","current","legacy","nospra~1-bd7d6a","Enterprise management framework; considered time-consuming to implement."
-"ca-unicenter-tng","CA-Unicenter TNG","application","Computer Associates","1995-2005","current","legacy","nospra~1-bd7d6a","Enterprise management framework; resource-intensive; cross-platform challenging."
+"unicenter","CA-Unicenter TNG","application","Computer Associates","1995-2005","current","legacy","nospra~1-bd7d6a","Enterprise management framework; resource-intensive; cross-platform challenging."
 "intranetware","Novell IntranetWare","platform","Novell","1996-1998","current","obsolete","nospra~1-bd7d6a","NetWare 4.11 plus Internet/intranet features; web server, TCP/IP, DHCP, Java platform built-in."

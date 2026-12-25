@@ -1,1 +1,16 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJQb3dlcmZ1bCBOZXR3b3JrIE1hbmFnZW1lbnQgTWFkZSBFYXN5IiwKICAiZGVzY3JpcHRpb24iOiAiQWJlcmRlZW4gR3JvdXAgVmlld3BvaW50IGNvbXBhcmluZyBUaXZvbGkgVE1FIDEwIE5ldFZpZXcgNS4wIHZlcnN1cyBIUCBPcGVuVmlldyBOTk0gNS4wIGZvciBOVC1iYXNlZCBuZXR3b3JrIG1hbmFnZW1lbnQgaW4gYnJhbmNoLW9mZmljZSBlbnZpcm9ubWVudHMuIFB1Ymxpc2hlZCBPY3RvYmVyIDE5OTcgYXMgQWJlcmRlZW4gVmlld3BvaW50IFZvbC4xMCBOby4xNy4iLAogICJjcmVhdG9yIjogeyJAdHlwZSI6ICJPcmdhbml6YXRpb24iLCAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCJ9LAogICJkYXRlUHVibGlzaGVkIjogIjE5OTctMTAtMTAiLAogICJsaWNlbnNlIjogImh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIiwKICAidXJsIjogImh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MDEzMTA1MzkyNy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9jb21wL3ZpZXdwbnRzLzE5OTcvdjEwbjE3Lzk3MTAwMTk1Lmh0bSIsCiAgImRpc3RyaWJ1dGlvbiI6IFt7IkB0eXBlIjogIkRhdGFEb3dubG9hZCIsICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiJ9XSwKICAia2V5d29yZHMiOiBbIm5ldHdvcmsgbWFuYWdlbWVudCIsICJUaXZvbGkiLCAiVE1FIDEwIE5ldFZpZXciLCAiSFAgT3BlblZpZXciLCAiTk5NIiwgIldpbmRvd3MgTlQiLCAiREhDUCIsICJBYmVyZGVlbiBHcm91cCIsICIxOTk3Il0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMTk5NyIsCiAgInZhcmlhYmxlTWVhc3VyZWQiOiBbInN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uIiwgInZpYWJpbGl0eS1wcmVkaWN0aW9uIiwgInRlY2hub2xvZ3ktYXNzZXNzbWVudCIsICJiZW5jaG1hcmstcmVzdWx0IiwgImV4cGVydC1vcGluaW9uIl0sCiAgInB1Ymxpc2hlciI6IHsiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAiLCAiYWRkcmVzcyI6ICJPbmUgQm9zdG9uIFBsYWNlLCBCb3N0b24sIE1hc3NhY2h1c2V0dHMgMDIxMDgifSwKICAiaXNQYXJ0T2YiOiB7IkB0eXBlIjogIlBlcmlvZGljYWwiLCAibmFtZSI6ICJBYmVyZGVlbiBWaWV3cG9pbnQiLCAidm9sdW1lTnVtYmVyIjogIjEwIiwgImlzc3VlTnVtYmVyIjogIjE3In0KfQo=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Powerful Network Management Made Easy",
+  "description": "Aberdeen Group Viewpoint comparing Tivoli TME 10 NetView 5.0 versus HP OpenView NNM 5.0 for NT-based network management in branch-office environments. Published October 1997 as Aberdeen Viewpoint Vol.10 No.17.",
+  "creator": {"@type": "Organization", "name": "Aberdeen Group"},
+  "datePublished": "1997-10-10",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://web.archive.org/web/19980131053927/http://www.aberdeen.com:80/research/comp/viewpnts/1997/v10n17/97100195.htm",
+  "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "data/observations.csv"}],
+  "keywords": ["network management", "Tivoli", "TME 10 NetView", "HP OpenView", "NNM", "Windows NT", "DHCP", "Aberdeen Group", "1997"],
+  "temporalCoverage": "1997",
+  "variableMeasured": ["strategy-classification", "viability-prediction", "technology-assessment", "benchmark-result", "expert-opinion"],
+  "publisher": {"@type": "Organization", "name": "Aberdeen Group", "address": "One Boston Place, Boston, Massachusetts 02108"},
+  "isPartOf": {"@type": "Periodical", "name": "Aberdeen Viewpoint", "volumeNumber": "10", "issueNumber": "17"}
+}

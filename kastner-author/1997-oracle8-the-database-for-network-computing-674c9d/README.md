@@ -1,1 +1,73 @@
-IyBPcmFjbGU4OiBUaGUgRGF0YWJhc2UgRm9yIE5ldHdvcmsgQ29tcHV0aW5nCgoqKkFyY2hpdmFsIERhdGFzZXQg4oCUIEFiZXJkZWVuIEdyb3VwIFJlc2VhcmNoLCAxOTk3KioKKipBdXRob3I6IFBldGVyIFMuIEthc3RuZXIgKFBTSykqKgoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKlN0dWR5IElEKiogfCAxOTk3LW9yYWNsZTgtdGhlLWRhdGFiYXNlLWZvci1uZXR3b3JrLWNvbXB1dGluZy02NzRjOWQgfAp8ICoqVGl0bGUqKiB8IE9yYWNsZTg6IFRoZSBEYXRhYmFzZSBGb3IgTmV0d29yayBDb21wdXRpbmcgfAp8ICoqQXV0aG9yKiogfCBQZXRlciBTLiBLYXN0bmVyIChBYmVyZGVlbiBHcm91cCkgfAp8ICoqRGF0ZSoqIHwgMTk5Ny0xMi0xMCB8CnwgKipUeXBlKiogfCBtYXJrZXQtc3R1ZHkgfAp8ICoqU3ViamVjdCBEb21haW4qKiB8IGRhdGFiYXNlLXRlY2hub2xvZ3kgfAp8ICoqTWV0aG9kb2xvZ3kqKiB8IGluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGV4cGVydC1vcGluaW9uLCBiZW5jaG1hcmtpbmcgfAp8ICoqU291cmNlIEZpbGUqKiB8IDE5OTcgT3JhY2xlOF8gVGhlIERhdGFiYXNlIEZvciBOZXR3b3JrIENvbXB1dGluZyBQU0sgcHIucGRmIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipXYXliYWNrIFVSTCoqIHwgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcxMjEwMjExNjM1L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS9wcm9maWxlcy8xOTk3L29yYWNsZTgvYm9keS5odG0gfAoKLS0tCgojIyBBYnN0cmFjdAoKVGhpcyAxOTk3IEFiZXJkZWVuIEdyb3VwIHByb2ZpbGUgYXV0aG9yZWQgYnkgUGV0ZXIgUy4gS2FzdG5lciBldmFsdWF0ZXMgT3JhY2xlOCBhdCBpdHMgSnVuZSAxOTk3IEdBIHJlbGVhc2UuIEthc3RuZXIgYXJndWVzIHRoYXQgT3JhY2xlOCBkZWZpbmVzIGEgbmV3IHN0YW5kYXJkIGZvciBuZXR3b3JrIGNvbXB1dGluZyBkYXRhYmFzZXMgd2l0aCBhIHRocmVlLWRpbWVuc2lvbmFsIGRlc2lnbiBmcmFtZXdvcms6IHNjYWxhYmlsaXR5ICgxMCwwMDArIHVzZXJzIHBlciBub2RlLCBodW5kcmVkcyBvZiB0ZXJhYnl0ZXMsIG9yZGVyLW9mLW1hZ25pdHVkZSBxdWVyeSBwZXJmb3JtYW5jZSBnYWlucyksIGZsZXhpYmlsaXR5IChvYmplY3QtcmVsYXRpb25hbCB0ZWNobm9sb2d5LCBkYXRhIGNhcnRyaWRnZXMsIGV4dGVuc2libGUgdHlwZXMpLCBhbmQgbWFuYWdlYWJpbGl0eSAocGFydGl0aW9uLWJhc2VkIGJhY2t1cC9yZWNvdmVyeSwgYXV0b21hdGVkIGZhaWxvdmVyLCBpbmNyZW1lbnRhbCBiYWNrdXApLiBUaGUgc3R1ZHkgcG9zaXRpb25zIE9yYWNsZTggYXMgdGhlIGRhdGFiYXNlIHNlcnZlciBjb21wb25lbnQgb2YgT3JhY2xlJ3MgTmV0d29yayBDb21wdXRpbmcgQXJjaGl0ZWN0dXJlIGFuZCBwcmVkaWN0cyBjb250aW51ZWQgb2JqZWN0LXJlbGF0aW9uYWwgZXZvbHV0aW9uIG92ZXIgMS0yIHllYXJzLgoKLS0tCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBQU0sncyBPcmFjbGU4IGFzc2Vzc21lbnQgd2FzIG9uZSBvZiB0aGUgZmlyc3QgaW5kZXBlbmRlbnQgYW5hbHlzdCBldmFsdWF0aW9ucyBvZiB0aGUgb2JqZWN0LXJlbGF0aW9uYWwgZGF0YWJhc2UgbW9kZWwgYXQgY29tbWVyY2lhbCBzY2FsZTsgaW5mbHVlbnRpYWwgaW4gZW50ZXJwcmlzZSBkYXRhYmFzZSBwcm9jdXJlbWVudCBkZWNpc2lvbnMgb2YgMTk5Ny0xOTk5LiB8CnwgKipSZWxldmFuY2UqKiB8IGhpZ2ggfCBUaGUgc2NhbGFiaWxpdHkvZmxleGliaWxpdHkvbWFuYWdlYWJpbGl0eSBmcmFtZXdvcmsgYXJ0aWN1bGF0ZWQgaGVyZSByZW1haW5zIHRoZSBkb21pbmFudCBsZW5zIGZvciBldmFsdWF0aW5nIG1vZGVybiBjbG91ZCBkYXRhYmFzZXM7IE9yYWNsZTgncyBvYmplY3QtcmVsYXRpb25hbCBpbm5vdmF0aW9ucyBldm9sdmVkIGRpcmVjdGx5IGludG8gbW9kZXJuIE9yYWNsZSBEYXRhYmFzZSBhbmQgaW5mbHVlbmNlZCBQb3N0Z3JlU1FMLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgUFNLIHByZWRpY3RlZCBPcmFjbGUgd291bGQgYWRkIGZ1cnRoZXIgb2JqZWN0LXJlbGF0aW9uYWwgZmVhdHVyZXMgYW5kIGltcHJvdmUgb2JqZWN0IGFjY2VzcyBwZXJmb3JtYW5jZSBvdmVyIDEtMiB5ZWFyczsgT3JhY2xlOGkgKDE5OTgpIGRlbGl2ZXJlZCBKYXZhIFZNIGFuZCBYTUwsIE9yYWNsZTlpICgyMDAxKSBhZGRlZCBSQUPigJRjb25maXJtaW5nIHRoZSBwcmVkaWN0aW9uLiB8CgotLS0KCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFN0dWRpZXMgfCBkYXRhL3N0dWRpZXMuY3N2IHwgMSB8CnwgRW50aXRpZXMgfCBkYXRhL2VudGl0aWVzLmNzdiB8IDUgfAp8IFRlY2hub2xvZ2llcyB8IGRhdGEvdGVjaG5vbG9naWVzLmNzdiB8IDkgfAp8IE9ic2VydmF0aW9ucyB8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDIyIHwKfCBDb2RlcyB8IGRhdGEvY29kZXMuY3N2IHwgMjAgfAoKLS0tCgojIyBRdWljayBMb2FkIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZApzdHVkaWVzID0gcGQucmVhZF9jc3YoJ2RhdGEvc3R1ZGllcy5jc3YnKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdignZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykKYmVuY2htYXJrcyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAnYmVuY2htYXJrLXJlc3VsdCddCnByaW50KGYiQmVuY2htYXJrczoge2xlbihiZW5jaG1hcmtzKX0iKQpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCj4gS2FzdG5lciwgUGV0ZXIgUy4gKDE5OTcpLiAqT3JhY2xlODogVGhlIERhdGFiYXNlIEZvciBOZXR3b3JrIENvbXB1dGluZyouIEFiZXJkZWVuIEdyb3VwIFJlc2VhcmNoLgo+IEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzEyMTAyMTE2MzUvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvb3JhY2xlOC9ib2R5Lmh0bQo+IERhdGFzZXQgRE9JOiBbcGVuZGluZyBaZW5vZG8gZGVwb3NpdF0KCi0tLQoKKkFyY2hpdmVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMg4oCUIDIwMjYtMDMtMTUqCg==
+# Oracle8: The Database For Network Computing
+
+**Archival Dataset — Aberdeen Group Research, 1997**
+**Author: Peter S. Kastner (PSK)**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 1997-oracle8-the-database-for-network-computing-674c9d |
+| **Title** | Oracle8: The Database For Network Computing |
+| **Author** | Peter S. Kastner (Aberdeen Group) |
+| **Date** | 1997-12-10 |
+| **Type** | market-study |
+| **Subject Domain** | database-technology |
+| **Methodology** | industry-analysis, competitive-profiling, expert-opinion, benchmarking |
+| **Source File** | 1997 Oracle8_ The Database For Network Computing PSK pr.pdf |
+| **License** | CC-BY-4.0 |
+| **Wayback URL** | https://web.archive.org/web/19971210211635/http://www.aberdeen.com:80/secure/profiles/1997/oracle8/body.htm |
+
+---
+
+## Abstract
+
+This 1997 Aberdeen Group profile authored by Peter S. Kastner evaluates Oracle8 at its June 1997 GA release. Kastner argues that Oracle8 defines a new standard for network computing databases with a three-dimensional design framework: scalability (10,000+ users per node, hundreds of terabytes, order-of-magnitude query performance gains), flexibility (object-relational technology, data cartridges, extensible types), and manageability (partition-based backup/recovery, automated failover, incremental backup). The study positions Oracle8 as the database server component of Oracle's Network Computing Architecture and predicts continued object-relational evolution over 1-2 years.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | PSK's Oracle8 assessment was one of the first independent analyst evaluations of the object-relational database model at commercial scale; influential in enterprise database procurement decisions of 1997-1999. |
+| **Relevance** | high | The scalability/flexibility/manageability framework articulated here remains the dominant lens for evaluating modern cloud databases; Oracle8's object-relational innovations evolved directly into modern Oracle Database and influenced PostgreSQL. |
+| **Prescience** | high | PSK predicted Oracle would add further object-relational features and improve object access performance over 1-2 years; Oracle8i (1998) delivered Java VM and XML, Oracle9i (2001) added RAC—confirming the prediction. |
+
+---
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 5 |
+| Technologies | data/technologies.csv | 9 |
+| Observations | data/observations.csv | 22 |
+| Codes | data/codes.csv | 20 |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+benchmarks = observations[observations['observation_type'] == 'benchmark-result']
+print(f"Benchmarks: {len(benchmarks)}")
+```
+
+---
+
+## Citation
+
+> Kastner, Peter S. (1997). *Oracle8: The Database For Network Computing*. Aberdeen Group Research.
+> Archived: https://web.archive.org/web/19971210211635/http://www.aberdeen.com:80/secure/profiles/1997/oracle8/body.htm
+> Dataset DOI: [pending Zenodo deposit]
+
+---
+
+*Archived by Archival Ingest Skill v13 — 2026-03-15*

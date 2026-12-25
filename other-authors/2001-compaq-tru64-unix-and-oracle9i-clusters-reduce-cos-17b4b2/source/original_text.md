@@ -1,1 +1,103 @@
-IyBDb21wYXEgVHJ1NjQgVW5peCBhbmQgT3JhY2xlOWkgQ2x1c3RlcnMgQ29tYmluZSB0byBSZWR1Y2UgQ29zdHM6IENhbiBTQVAgUmVzaXN0IFRoaXMgRml0PwoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEyMTUxOTMzMjUvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDEvMTEvMTEwMTAwMjIuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogRGVjZW1iZXIgMjAwMQo+IEF1dGhvcjogUm9iZXJ0IERvcmluCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqSW5TaWdodDogQ29tcGFxIENvbXB1dGVyIENvcnBvcmF0aW9uKioKCioqQ29tcGFxIFRydTY0IFVuaXggYW5kIE9yYWNsZTlpIENsdXN0ZXJzIENvbWJpbmUgdG8gUmVkdWNlIENvc3RzOiBDYW4gU0FQIFJlc2lzdCBUaGlzIEZpdD8qKgoKKkRlY2VtYmVyIDIwMDEqCgpUaGUgY29tYmluYXRpb24gb2YgQ29tcGFxJ3MgVHJ1Q2x1c3RlciBTZXJ2ZXIgdGVjaG5vbG9neSBhbmQgT3JhY2xlOWkgUmVhbCBBcHBsaWNhdGlvbiBDbHVzdGVycyBwcm92aWRlcyBzY2FsYWJpbGl0eSwgYXZhaWxhYmlsaXR5LCBtYW5hZ2VhYmlsaXR5LCBhbmQgY29zdC1vZi1vd25lcnNoaXAgYWR2YW50YWdlcyBmb3IgdXNlcnMgb2YgY2x1c3RlcnMgYW5kIHBhcmFsbGVsIGRhdGFiYXNlcy4gT3JhY2xlIGFuZCBDb21wYXEgaGF2ZSBhbm5vdW5jZWQgYSBqb2ludCBtYXJrZXRpbmcgYWdyZWVtZW50LCBhbmQgVHJ1NjQgVW5peCBoYXMgYmVlbiBzZWxlY3RlZCBhcyB0aGUgZGV2ZWxvcG1lbnQgcGxhdGZvcm0gZm9yIE9yYWNsZTlpLiBTQVAgaGFzIGFubm91bmNlZCBpdHMgb3duIGRhdGFiYXNlIGNvbnNvbGlkYXRpb24gcHJvZ3JhbSwgdGhlICJPbmUgRGF0YWJhc2UiIG15U0FQLmNvbSBpbml0aWF0aXZlLiBJbiB0aGlzIEluU2lnaHQsIEFiZXJkZWVuIGRpc2N1c3NlcyB3aHkgU0FQIHNob3VsZCBlbnRodXNpYXN0aWNhbGx5IHN1cHBvcnQgT3JhY2xlOWkgYW5kIHRoZSBDb21wYXEvT3JhY2xlIHRlY2hub2xvZ3kgcGFydG5lcnNoaXAuCgoqUm9iZXJ0IERvcmluKgoKKktleXdvcmRzOiBjbHVzdGVycywgU0FQLCBwYXJhbGxlbCBkYXRhYmFzZSoKCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAxIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDEtY29tcGFxLXRydTY0LXVuaXgtYW5kLW9yYWNsZTlpLWNsdXN0ZXJzLXJlZHVjZS1jb3MtMTdiNGIyIHwKfCB0aXRsZSB8IENvbXBhcSBUcnU2NCBVbml4IGFuZCBPcmFjbGU5aSBDbHVzdGVycyBDb21iaW5lIHRvIFJlZHVjZSBDb3N0czogQ2FuIFNBUCBSZXNpc3QgVGhpcyBGaXQ/IHwKfCBhdXRob3IgfCBSb2JlcnQgRG9yaW4gfAp8IGRhdGUgfCAyMDAxLTEyLTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IGVudGVycHJpc2UtY29tcHV0aW5nIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGV4cGVydC1vcGluaW9uIHwKfCBzb3VyY2VfZmlsZSB8IDIwMDEgQ29tcGFxIFRydTY0IFVuaXggYW5kIE9yYWNsZTlpIENsdXN0ZXJzLi4uUmVkdWNlIENvc3RzXyBDYW4gU0FQIFJlc2lzdCBUaGlzIEZpdF8ucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBJblNpZ2h0IGV4YW1pbmVzIHRoZSB0ZWNobm9sb2d5IGNvbWJpbmF0aW9uIG9mIENvbXBhcSdzIFRydUNsdXN0ZXIgU2VydmVyIHRlY2hub2xvZ3kgd2l0aCBPcmFjbGU5aSBSZWFsIEFwcGxpY2F0aW9uIENsdXN0ZXJzLCBhcmd1aW5nIGl0IGRlbGl2ZXJzIHNjYWxhYmlsaXR5LCBhdmFpbGFiaWxpdHksIG1hbmFnZWFiaWxpdHksIGFuZCBjb3N0LW9mLW93bmVyc2hpcCBhZHZhbnRhZ2VzLiBPcmFjbGUgYW5kIENvbXBhcSBoYWQgYW5ub3VuY2VkIGEgam9pbnQgbWFya2V0aW5nIGFncmVlbWVudCBhbmQgVHJ1NjQgVW5peCB3YXMgc2VsZWN0ZWQgYXMgdGhlIGRldmVsb3BtZW50IHBsYXRmb3JtIGZvciBPcmFjbGU5aS4gVGhlIHN0dWR5IGFyZ3VlcyBTQVAgc2hvdWxkIGVudGh1c2lhc3RpY2FsbHkgc3VwcG9ydCBPcmFjbGU5aSBhbmQgdGhlIENvbXBhcS9PcmFjbGUgdGVjaG5vbG9neSBwYXJ0bmVyc2hpcCBhZ2FpbnN0IFNBUCdzIGNvbXBldGluZyAnT25lIERhdGFiYXNlJyBteVNBUC5jb20gaW5pdGlhdGl2ZS4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IG1lZGl1bSB8IFRoZSBzdHVkeSBpZGVudGlmaWVkIGEgc2lnbmlmaWNhbnQgdGVjaG5vbG9neSBwYXJ0bmVyc2hpcCBhdCBhIHBpdm90YWwgbW9tZW50IGluIGVudGVycHJpc2UgY29tcHV0aW5nIGNvbnNvbGlkYXRpb24uIEl0IGFkZHJlc3NlZCBhIHJlYWwgY29tcGV0aXRpdmUgdGVuc2lvbiBiZXR3ZWVuIE9yYWNsZS9Db21wYXEgYW5kIFNBUCdzIGRhdGFiYXNlIHN0cmF0ZWd5LCByZWxldmFudCB0byBlbnRlcnByaXNlIElUIGRlY2lzaW9uLW1ha2VycyBpbiAyMDAxLiB8CnwgKipSZWxldmFuY2UqKiB8IGxvdyB8IEJvdGggVHJ1NjQgVW5peCBhbmQgdGhlIHNwZWNpZmljIENvbXBhcS9PcmFjbGUgcGFydG5lcnNoaXAgaXQgYW5hbHl6ZWQgYXJlIG5vdyBvYnNvbGV0ZTsgSFAgZGlzY29udGludWVkIFRydTY0IGluIDIwMTIsIGFuZCBDb21wYXEgd2FzIGFic29yYmVkIGJ5IEhQIGluIDIwMDIuIFRoZSBzcGVjaWZpYyB0ZWNobm9sb2d5IHN0YWNrIGlzIG5vIGxvbmdlciBpbiB1c2UuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGxvdyB8IFRoZSBzdHVkeSdzIHByZWRpY3Rpb24gdGhhdCBTQVAgc2hvdWxkIGFkb3B0IE9yYWNsZTlpIGFuZCBDb21wYXEvT3JhY2xlIGNsdXN0ZXJpbmcgcHJvdmVkIGluY29ycmVjdDogdGhlIEhQLUNvbXBhcSBtZXJnZXIgZGlzcnVwdGVkIHRoZSBDb21wYXEvT3JhY2xlIHBhcnRuZXJzaGlwLCBUcnU2NCB3YXMgZXZlbnR1YWxseSBkaXNjb250aW51ZWQsIGFuZCBTQVAgcHVyc3VlZCBpdHMgb3duIEhBTkEgZGF0YWJhc2Ugc3RyYXRlZ3kgcmF0aGVyIHRoYW4gZGVlcGVuaW5nIE9yYWNsZSB0aWVzLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIFNBUCBhZG9wdGlvbiBvZiBPcmFjbGU5aSBSQUMKLSAqKkNsYWltZWQ6KiogU0FQIHNob3VsZCBlbnRodXNpYXN0aWNhbGx5IHN1cHBvcnQgT3JhY2xlOWkgYW5kIENvbXBhcS9PcmFjbGUgdGVjaG5vbG9neSBwYXJ0bmVyc2hpcAotICoqWWVhcjoqKiAyMDAxCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogU0FQIGFkb3B0aW9uIG9mIE9yYWNsZTlpIFJBQyAtIGFjdHVhbAotICoqUmVzdWx0OioqIFNBUCBkaWQgTk9UIGVtYnJhY2UgT3JhY2xlOWkgYXMgc3RyYXRlZ2ljIHBsYXRmb3JtOyBpbnN0ZWFkIGRldmVsb3BlZCBTQVAgSEFOQSBpbi1tZW1vcnkgZGF0YWJhc2UgYnkgMjAxMAotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogU0FQIHB1cnN1ZWQgaW5kZXBlbmRlbnQgZGF0YWJhc2Ugc3RyYXRlZ3kgKEhBTkEpIGFuZCBkaXN0YW5jZWQgZnJvbSBPcmFjbGUgZGVwZW5kZW5jeQoKKipQcmVkaWN0aW9uIDI6KiogVHJ1NjQvT3JhY2xlIHBhcnRuZXJzaGlwIGxvbmdldml0eQotICoqQ2xhaW1lZDoqKiBDb21wYXEvT3JhY2xlIHBhcnRuZXJzaGlwIHByZWRpY3RlZCBhcyBlbmR1cmluZyBjb21wZXRpdGl2ZSBhZHZhbnRhZ2UKLSAqKlllYXI6KiogMjAwMQotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKihObyBtYXRjaGluZyBhY3R1YWwtb3V0Y29tZSBvYnNlcnZhdGlvbiBvbiByZWNvcmQgZm9yIHRoaXMgcHJlZGljdGlvbikqCgoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDUpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS18CnwgQ29tcGFxIENvbXB1dGVyIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSGV3bGV0dC1QYWNrYXJkIENvbXBhbnkgfAp8IE9yYWNsZSBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCAgfAp8IFNBUCBBRyB8IGNvbXBhbnkgfCBhY3RpdmUgfCBTQVAgU0UgKDIwMTQgcmVicmFuZGluZykgfAp8IEhld2xldHQtUGFja2FyZCBDb21wYW55IHwgY29tcGFueSB8IGFjdGl2ZSB8IEhQIEluYy4gLyBIUEUgKDIwMTUgc3BsaXQpIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEFiZXJkZWVuIFN0cmF0ZWd5ICYgUmVzZWFyY2ggKGFjcXVpcmVkIGJ5IEhhcnRlLUhhbmtzKSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDUpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgQ29tcGFxIFRydTY0IFVuaXggfCBwbGF0Zm9ybSB8IENvbXBhcSAvIEhQIHwgbWF0dXJlIHwgb2Jzb2xldGUgfAp8IFRydUNsdXN0ZXIgU2VydmVyIHwgcGxhdGZvcm0gfCBDb21wYXEgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgT3JhY2xlOWkgUmVhbCBBcHBsaWNhdGlvbiBDbHVzdGVycyB8IGFwcGxpY2F0aW9uIHwgT3JhY2xlIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgbXlTQVAuY29tIHwgYXBwbGljYXRpb24gfCBTQVAgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBBbHBoYVNlcnZlciB8IHBsYXRmb3JtIHwgQ29tcGFxIHwgbWF0dXJlIHwgb2Jzb2xldGUgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxMgotIEJ5IHR5cGU6IGFjdHVhbC1vdXRjb21lOiAyOyBleHBlcnQtb3BpbmlvbjogMTsgbWFya2V0LWRhdGE6IDI7IHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uOiAxOyB0ZWNobm9sb2d5LWFzc2Vzc21lbnQ6IDQ7IHZpYWJpbGl0eS1wcmVkaWN0aW9uOiAyCg==
+# Compaq Tru64 Unix and Oracle9i Clusters Combine to Reduce Costs: Can SAP Resist This Fit?
+
+> Archived from: https://web.archive.org/web/20021215193325/http://www.aberdeen.com:80/ab_abstracts/2001/11/11010022.htm
+> Original publication date: December 2001
+> Author: Robert Dorin
+
+---
+
+## Original Document Text
+
+**InSight: Compaq Computer Corporation**
+
+**Compaq Tru64 Unix and Oracle9i Clusters Combine to Reduce Costs: Can SAP Resist This Fit?**
+
+*December 2001*
+
+The combination of Compaq's TruCluster Server technology and Oracle9i Real Application Clusters provides scalability, availability, manageability, and cost-of-ownership advantages for users of clusters and parallel databases. Oracle and Compaq have announced a joint marketing agreement, and Tru64 Unix has been selected as the development platform for Oracle9i. SAP has announced its own database consolidation program, the "One Database" mySAP.com initiative. In this InSight, Aberdeen discusses why SAP should enthusiastically support Oracle9i and the Compaq/Oracle technology partnership.
+
+*Robert Dorin*
+
+*Keywords: clusters, SAP, parallel database*
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2 |
+| title | Compaq Tru64 Unix and Oracle9i Clusters Combine to Reduce Costs: Can SAP Resist This Fit? |
+| author | Robert Dorin |
+| date | 2001-12-01 |
+| type | market-study |
+| subject_domain | enterprise-computing |
+| methodology | industry-analysis, competitive-profiling, expert-opinion |
+| source_file | 2001 Compaq Tru64 Unix and Oracle9i Clusters...Reduce Costs_ Can SAP Resist This Fit_.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen InSight examines the technology combination of Compaq's TruCluster Server technology with Oracle9i Real Application Clusters, arguing it delivers scalability, availability, manageability, and cost-of-ownership advantages. Oracle and Compaq had announced a joint marketing agreement and Tru64 Unix was selected as the development platform for Oracle9i. The study argues SAP should enthusiastically support Oracle9i and the Compaq/Oracle technology partnership against SAP's competing 'One Database' mySAP.com initiative.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | The study identified a significant technology partnership at a pivotal moment in enterprise computing consolidation. It addressed a real competitive tension between Oracle/Compaq and SAP's database strategy, relevant to enterprise IT decision-makers in 2001. |
+| **Relevance** | low | Both Tru64 Unix and the specific Compaq/Oracle partnership it analyzed are now obsolete; HP discontinued Tru64 in 2012, and Compaq was absorbed by HP in 2002. The specific technology stack is no longer in use. |
+| **Prescience** | low | The study's prediction that SAP should adopt Oracle9i and Compaq/Oracle clustering proved incorrect: the HP-Compaq merger disrupted the Compaq/Oracle partnership, Tru64 was eventually discontinued, and SAP pursued its own HANA database strategy rather than deepening Oracle ties. |
+
+### Prescience Detail
+
+**Prediction 1:** SAP adoption of Oracle9i RAC
+- **Claimed:** SAP should enthusiastically support Oracle9i and Compaq/Oracle technology partnership
+- **Year:** 2001
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** SAP adoption of Oracle9i RAC - actual
+- **Result:** SAP did NOT embrace Oracle9i as strategic platform; instead developed SAP HANA in-memory database by 2010
+- **Confidence:** verified
+- **Notes:** SAP pursued independent database strategy (HANA) and distanced from Oracle dependency
+
+**Prediction 2:** Tru64/Oracle partnership longevity
+- **Claimed:** Compaq/Oracle partnership predicted as enduring competitive advantage
+- **Year:** 2001
+- **Confidence at time:** medium
+
+*(No matching actual-outcome observation on record for this prediction)*
+
+
+### Entities Referenced (5)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|----------|
+| Compaq Computer Corporation | company | acquired | Hewlett-Packard Company |
+| Oracle Corporation | company | active |  |
+| SAP AG | company | active | SAP SE (2014 rebranding) |
+| Hewlett-Packard Company | company | active | HP Inc. / HPE (2015 split) |
+| Aberdeen Group | firm | acquired | Aberdeen Strategy & Research (acquired by Harte-Hanks) |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|--------------------|
+| Compaq Tru64 Unix | platform | Compaq / HP | mature | obsolete |
+| TruCluster Server | platform | Compaq | mature | obsolete |
+| Oracle9i Real Application Clusters | application | Oracle | emerging | obsolete |
+| mySAP.com | application | SAP | emerging | obsolete |
+| AlphaServer | platform | Compaq | mature | obsolete |
+
+### Observation Summary
+
+- Total observations: 12
+- By type: actual-outcome: 2; expert-opinion: 1; market-data: 2; strategy-classification: 1; technology-assessment: 4; viability-prediction: 2

@@ -1,1 +1,63 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKRGVtbyBBbmFseXNpcyBTY3JpcHQg4oCUIE9yYWNsZSBEZXZlbG9wZXIvMjAwMCAoMTk5NykKQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoiIiIKCmltcG9ydCBvcywgY3N2LCBzeXMKCkJBU0VfRElSID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKCmRlZiBsb2FkX2NzdihmaWxlbmFtZSk6CiAgICB3aXRoIG9wZW4ob3MucGF0aC5qb2luKEJBU0VfRElSLCAnZGF0YScsIGZpbGVuYW1lKSwgbmV3bGluZT0nJywgZW5jb2Rpbmc9J3V0Zi04JykgYXMgZjoKICAgICAgICByZXR1cm4gbGlzdChjc3YuRGljdFJlYWRlcihmKSkKCmRlZiBtYWluKCk6CiAgICBwcmludCgiPSIgKiA2MCkKICAgIHByaW50KCJBUkNISVZBTCBEQVRBU0VUIFZBTElEQVRJT04iKQogICAgcHJpbnQoIk9yYWNsZSBEZXZlbG9wZXIvMjAwMCAoMTk5NykiKQogICAgcHJpbnQoIj0iICogNjApCgogICAgc3R1ZGllcyA9IGxvYWRfY3N2KCdzdHVkaWVzLmNzdicpCiAgICBlbnRpdGllcyA9IGxvYWRfY3N2KCdlbnRpdGllcy5jc3YnKQogICAgdGVjaG5vbG9naWVzID0gbG9hZF9jc3YoJ3RlY2hub2xvZ2llcy5jc3YnKQogICAgb2JzZXJ2YXRpb25zID0gbG9hZF9jc3YoJ29ic2VydmF0aW9ucy5jc3YnKQogICAgY29kZXMgPSBsb2FkX2NzdignY29kZXMuY3N2JykKCiAgICBzID0gc3R1ZGllc1swXQogICAgcHJpbnQoZiJcblsxXSBTVFVEWToge3NbJ3RpdGxlJ119IikKICAgIHByaW50KGYiICBJbXBvcnRhbmNlIDoge3NbJ2ltcG9ydGFuY2UnXX0iKQogICAgcHJpbnQoZiIgIFJlbGV2YW5jZSAgOiB7c1sncmVsZXZhbmNlJ119IikKICAgIHByaW50KGYiICBQcmVzY2llbmNlIDoge3NbJ3ByZXNjaWVuY2UnXX0iKQoKICAgIHByaW50KGYiXG5bMl0gQ09VTlRTOiB7bGVuKGVudGl0aWVzKX0gZW50aXRpZXMsIHtsZW4odGVjaG5vbG9naWVzKX0gdGVjaG5vbG9naWVzLCB7bGVuKG9ic2VydmF0aW9ucyl9IG9ic2VydmF0aW9ucyIpCgogICAgcHJpbnQoZiJcblszXSBPQlNFUlZBVElPTlMgQlkgVFlQRSIpCiAgICBvYnNfdHlwZXMgPSB7fQogICAgZm9yIG8gaW4gb2JzZXJ2YXRpb25zOgogICAgICAgIG9ic190eXBlc1tvWydvYnNlcnZhdGlvbl90eXBlJ11dID0gb2JzX3R5cGVzLmdldChvWydvYnNlcnZhdGlvbl90eXBlJ10sIDApICsgMQogICAgZm9yIHQsIG4gaW4gc29ydGVkKG9ic190eXBlcy5pdGVtcygpKToKICAgICAgICBwcmludChmIiAge3Q6PDMwfToge259IikKCiAgICBwcmludChmIlxuWzRdIFJFRkVSRU5USUFMIElOVEVHUklUWSIpCiAgICBlcnJvcnMgPSAwCiAgICBlaWRzID0ge2VbJ2VudGl0eV9pZCddIGZvciBlIGluIGVudGl0aWVzfSB8IHsnJ30KICAgIHRpZHMgPSB7dFsndGVjaF9pZCddIGZvciB0IGluIHRlY2hub2xvZ2llc30gfCB7Jyd9CiAgICBjaWRzID0ge2NbJ2NvZGVfaWQnXSBmb3IgYyBpbiBjb2Rlc30KICAgIGZvciBvIGluIG9ic2VydmF0aW9uczoKICAgICAgICBpZiBvWydlbnRpdHlfaWQnXSBhbmQgb1snZW50aXR5X2lkJ10gbm90IGluIGVpZHM6CiAgICAgICAgICAgIHByaW50KGYiICBGQUlMOiBlbnRpdHkge29bJ2VudGl0eV9pZCddfSIpOyBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bJ3RlY2hfaWQnXSBhbmQgb1sndGVjaF9pZCddIG5vdCBpbiB0aWRzOgogICAgICAgICAgICBwcmludChmIiAgRkFJTDogdGVjaCB7b1sndGVjaF9pZCddfSIpOyBlcnJvcnMgKz0gMQogICAgICAgIGlmIG9bJ29ic2VydmF0aW9uX3R5cGUnXSBub3QgaW4gY2lkczoKICAgICAgICAgICAgcHJpbnQoZiIgIEZBSUw6IG9ic190eXBlIHtvWydvYnNlcnZhdGlvbl90eXBlJ119Iik7IGVycm9ycyArPSAxCiAgICAgICAgaWYgb1snbWV0aG9kb2xvZ3lfY29kZSddIG5vdCBpbiBjaWRzOgogICAgICAgICAgICBwcmludChmIiAgRkFJTDogbWV0aG9kIHtvWydtZXRob2RvbG9neV9jb2RlJ119Iik7IGVycm9ycyArPSAxCiAgICBpZiBlcnJvcnMgPT0gMDoKICAgICAgICBwcmludCgiICBBbGwgY2hlY2tzIFBBU1NFRC4iKQoKICAgIHByaW50KCJcbiIgKyAiPSIgKiA2MCkKICAgIHJldHVybiAwIGlmIGVycm9ycyA9PSAwIGVsc2UgMQoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""
+Demo Analysis Script — Oracle Developer/2000 (1997)
+Archival Ingest Skill v13
+"""
+
+import os, csv, sys
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def load_csv(filename):
+    with open(os.path.join(BASE_DIR, 'data', filename), newline='', encoding='utf-8') as f:
+        return list(csv.DictReader(f))
+
+def main():
+    print("=" * 60)
+    print("ARCHIVAL DATASET VALIDATION")
+    print("Oracle Developer/2000 (1997)")
+    print("=" * 60)
+
+    studies = load_csv('studies.csv')
+    entities = load_csv('entities.csv')
+    technologies = load_csv('technologies.csv')
+    observations = load_csv('observations.csv')
+    codes = load_csv('codes.csv')
+
+    s = studies[0]
+    print(f"\n[1] STUDY: {s['title']}")
+    print(f"  Importance : {s['importance']}")
+    print(f"  Relevance  : {s['relevance']}")
+    print(f"  Prescience : {s['prescience']}")
+
+    print(f"\n[2] COUNTS: {len(entities)} entities, {len(technologies)} technologies, {len(observations)} observations")
+
+    print(f"\n[3] OBSERVATIONS BY TYPE")
+    obs_types = {}
+    for o in observations:
+        obs_types[o['observation_type']] = obs_types.get(o['observation_type'], 0) + 1
+    for t, n in sorted(obs_types.items()):
+        print(f"  {t:<30}: {n}")
+
+    print(f"\n[4] REFERENTIAL INTEGRITY")
+    errors = 0
+    eids = {e['entity_id'] for e in entities} | {''}
+    tids = {t['tech_id'] for t in technologies} | {''}
+    cids = {c['code_id'] for c in codes}
+    for o in observations:
+        if o['entity_id'] and o['entity_id'] not in eids:
+            print(f"  FAIL: entity {o['entity_id']}"); errors += 1
+        if o['tech_id'] and o['tech_id'] not in tids:
+            print(f"  FAIL: tech {o['tech_id']}"); errors += 1
+        if o['observation_type'] not in cids:
+            print(f"  FAIL: obs_type {o['observation_type']}"); errors += 1
+        if o['methodology_code'] not in cids:
+            print(f"  FAIL: method {o['methodology_code']}"); errors += 1
+    if errors == 0:
+        print("  All checks PASSED.")
+
+    print("\n" + "=" * 60)
+    return 0 if errors == 0 else 1
+
+if __name__ == '__main__':
+    sys.exit(main())

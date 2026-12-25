@@ -1,0 +1,12 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"sales-force-automation","Sales Force Automation (SFA)","application","Multiple","1990-present","emerging","active","Core CIS module; evolved into modern CRM; Salesforce.com founded 1999
+---
+[merged from TECH-SB-005] Software automating sales processes; core market for Siebel; became part of broader CRM category
+---
+[merged from sfa] Early CRM applications focused on cost reduction; now integrated into full CRM suites
+---
+[merged from sfa-application] Referenced as module in integrated suite requiring consistent customer ID across CRM, order entry, billing, support, and service modules.
+---
+[merged from sfa-sales-force-automation] Subset of CIS covering lead management, opportunity tracking, account management, and sales forecasting; Aberdeen identifies SFA as the most mature CIS module at time of study; remains a core module of all modern CRM platforms.
+---
+[merged from tech-sfa] Software for automating sales processes; key CIS application category; evolved into modern CRM","using-cis-to-acquire-and-retain-long-ter-2df12b"

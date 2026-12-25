@@ -1,1 +1,35 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJUaGUgVG9wIDEwIFNlY3VyaXR5IFN1cHBsaWVycyIsCiAgImRlc2NyaXB0aW9uIjogIkFiZXJkZWVuIEdyb3VwIGFuYWx5c3QgSmltIEh1cmxleSBxdWFudGlmaWVzIHRoZSBJVCBzZWN1cml0eSBtYXJrZXQgbGFuZHNjYXBlIGluIDIwMDIsIGZpbmRpbmcgdGhlIHRvcCAxMCBzdXBwbGllcnMgZWFybmVkIDU0JSBvZiAkMTYuM0IgaW4gdG90YWwgc3BlbmRpbmcsIGFuZCBwcm9qZWN0cyBmdXR1cmUgc3VwcGxpZXIgZ3Jvd3RoIGZyb20gY29tYmluYXRpb25zIG9mIHNvbHV0aW9ucywgZ2VvZ3JhcGhpZXMsIGNoYW5uZWxzLCBpbmR1c3RyaWVzLCBhbmQgY2hhbm5lbHMtdG8tbWFya2V0LiIsCiAgImNyZWF0b3IiOiB7CiAgICAiQHR5cGUiOiAiUGVyc29uIiwKICAgICJuYW1lIjogIkppbSBIdXJsZXkiCiAgfSwKICAicHVibGlzaGVyIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJBYmVyZGVlbiBHcm91cCIsCiAgICAiYWRkcmVzcyI6ICIyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwIgogIH0sCiAgImRhdGVQdWJsaXNoZWQiOiAiMjAwMy0wNy0wMSIsCiAgImxpY2Vuc2UiOiAiaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8iLAogICJ1cmwiOiAiaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDQwNDA5MjAwOTAwL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAzLzA3LzA3MDMwMDIwLmh0bSIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsKICAgICJJVCBzZWN1cml0eSIsICJjeWJlcnNlY3VyaXR5IiwgIm1hcmtldCBzaGFyZSIsICJTeW1hbnRlYyIsICJDaXNjbyIsICJDaGVjayBQb2ludCIsICJNY0FmZWUiLCAibmV0d29yayBzZWN1cml0eSIsICJBYmVyZGVlbiBHcm91cCIsICJKaW0gSHVybGV5IgogIF0sCiAgInRlbXBvcmFsQ292ZXJhZ2UiOiAiMjAwMi8yMDE5IiwKICAidmFyaWFibGVNZWFzdXJlZCI6IFsKICAgICJtYXJrZXQtZGF0YSIsCiAgICAiZnJhbWV3b3JrLWZhY3RvciIsCiAgICAiYWN0dWFsLW91dGNvbWUiLAogICAgImV4cGVydC1vcGluaW9uIgogIF0KfQo=
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "The Top 10 Security Suppliers",
+  "description": "Aberdeen Group analyst Jim Hurley quantifies the IT security market landscape in 2002, finding the top 10 suppliers earned 54% of $16.3B in total spending, and projects future supplier growth from combinations of solutions, geographies, channels, industries, and channels-to-market.",
+  "creator": {
+    "@type": "Person",
+    "name": "Jim Hurley"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aberdeen Group",
+    "address": "260 Franklin Street, Suite 1700, Boston, MA 02110"
+  },
+  "datePublished": "2003-07-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://web.archive.org/web/20040409200900/http://www.aberdeen.com:80/ab_abstracts/2003/07/07030020.htm",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": [
+    "IT security", "cybersecurity", "market share", "Symantec", "Cisco", "Check Point", "McAfee", "network security", "Aberdeen Group", "Jim Hurley"
+  ],
+  "temporalCoverage": "2002/2019",
+  "variableMeasured": [
+    "market-data",
+    "framework-factor",
+    "actual-outcome",
+    "expert-opinion"
+  ]
+}

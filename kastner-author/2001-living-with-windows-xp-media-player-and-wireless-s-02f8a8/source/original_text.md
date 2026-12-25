@@ -1,1 +1,94 @@
-IyBMaXZpbmcgd2l0aCBXaW5kb3dzIFhQIE1lZGlhIFBsYXllciBhbmQgV2lyZWxlc3MgU3VwcG9ydAoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEyMTMxNTUyMTcvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDEvMTEvMTEwMTAwMTQuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogTm92ZW1iZXIgMjAwMQo+IEF1dGhvcjogUGV0ZXIgUy4gS2FzdG5lcgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKkluU2lnaHQ6IE1pY3Jvc29mdCBDb3Jwb3JhdGlvbioqCgoqKkxpdmluZyB3aXRoIFdpbmRvd3MgWFAgTWVkaWEgUGxheWVyIGFuZCBXaXJlbGVzcyBTdXBwb3J0KioKCipOb3ZlbWJlciAyMDAxKgoKTWljcm9zb2Z0J3MgbmV3IFdpbmRvd3MgWFAgb3BlcmF0aW5nIHN5c3RlbSBkZWxpdmVycyBhIG5ldyBhbmQgaGlnaCBsZXZlbCBvZiBzdXBwb3J0IHRvIGRpZ2l0YWwgYXVkaW8sIGRpZ2l0YWwgdmlkZW8gcGxheWluZywgZGlnaXRhbCBtb3ZpZW1ha2luZywgYW5kIGRpZ2l0YWwgcGhvdG9ncmFwaHkuIEZvciBhbGwgb2YgdGhlIGxhdW5jaCBtYXJrZXRpbmcgaHlwZSwgdGhpcyB0aW1lIE1pY3Jvc29mdCBkZWxpdmVycy4gT24gdGhlIHdpcmVsZXNzIGZyb250LCBYUCBtYWtlcyBjb25uZWN0aW5nIHRvIHdpcmVsZXNzIExBTnMgYSBzbmFwIC0ganVzdCBtYWtlIHN1cmUgeW91IGhhdmUgb24gaGFuZCB5b3VyIFdpcmVsZXNzIEVuY3J5cHRpb24gUHJvdG9jb2wgKFdFUCkgcGFzc3dvcmRzIGNvbnZlcnRlZCBpbnRvIGhleGFkZWNpbWFsLiBJbiB0aGlzIEluU2lnaHQsIEFiZXJkZWVuIGRldGFpbHMgd2h5IHdlIGJlbGlldmUgYWxtb3N0IGFsbCBwcmV2aW91cyBXaW5kb3dzIHVzZXJzIGFyZSBnb2luZyB0byBlbmpveSBsaXZpbmcgd2l0aCBXaW5kb3dzIFhQLgoKKlBldGVyIEthc3RuZXIqCgoqS2V5d29yZHM6IE1pY3Jvc29mdCwgV2luZG93cyBYUCwgd2lyZWxlc3MsIG1lZGlhIHBsYXllciwgdXNlciBleHBlcmllbmNlLCBob21lIG5ldHdvcmtpbmcsIGRpZ2l0YWwgY29udGVudCwgUGVyc29uYWwgSW5mb3JtYXRpb24gVGVjaG5vbG9neSwgSG9tZSBOZXR3b3JraW5nLCBXaXJlbGVzcyoKCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAxIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDEtbGl2aW5nLXdpdGgtd2luZG93cy14cC1tZWRpYS1wbGF5ZXItYW5kLXdpcmVsZXNzLXMtMDJmOGE4IHwKfCB0aXRsZSB8IExpdmluZyB3aXRoIFdpbmRvd3MgWFAgTWVkaWEgUGxheWVyIGFuZCBXaXJlbGVzcyBTdXBwb3J0IHwKfCBhdXRob3IgfCBQZXRlciBTLiBLYXN0bmVyIHwKfCBkYXRlIHwgMjAwMS0xMS0wMSB8CnwgdHlwZSB8IG1hcmtldC1zdHVkeSB8Cnwgc3ViamVjdF9kb21haW4gfCBjb25zdW1lci1jb21wdXRpbmcgfAp8IG1ldGhvZG9sb2d5IHwgZmllbGQtcmVzZWFyY2gsIGV4cGVydC1vcGluaW9uLCBkb2N1bWVudC1yZXZpZXcgfAp8IHNvdXJjZV9maWxlIHwgMjAwMSBMaXZpbmcgd2l0aCBXaW5kb3dzIFhQIE1lZGlhIFBsYXllciBhbmQgV2lyZWxlc3MgU3VwcG9ydCBQU0sucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBJblNpZ2h0IGJ5IFBldGVyIFMuIEthc3RuZXIgcHJvdmlkZXMgYSBoYW5kcy1vbiBldmFsdWF0aW9uIG9mIE1pY3Jvc29mdCdzIFdpbmRvd3MgWFAgb3BlcmF0aW5nIHN5c3RlbSwgZm9jdXNpbmcgb24gaXRzIGRpZ2l0YWwgbWVkaWEgY2FwYWJpbGl0aWVzIChhdWRpbywgdmlkZW8sIG1vdmllbWFraW5nLCBwaG90b2dyYXBoeSkgYW5kIHdpcmVsZXNzIExBTiBzdXBwb3J0LiBLYXN0bmVyIGNvbmNsdWRlcyB0aGF0ICdNaWNyb3NvZnQgZGVsaXZlcnMnIG9uIGl0cyBsYXVuY2ggbWFya2V0aW5nIHByb21pc2VzLCBzcGVjaWZpY2FsbHkgZm9yIG1lZGlhIGhhbmRsaW5nIGFuZCB3aXJlbGVzcyBuZXR3b3JraW5nLCBhbmQgcHJlZGljdHMgdGhhdCBhbG1vc3QgYWxsIHByZXZpb3VzIFdpbmRvd3MgdXNlcnMgd2lsbCBlbmpveSBsaXZpbmcgd2l0aCBXaW5kb3dzIFhQLiBUaGUgc3R1ZHkgaW5jbHVkZXMgYSBwcmFjdGljYWwgbm90ZSBhYm91dCBXRVAgcGFzc3dvcmQgaGV4IGNvbnZlcnNpb24uCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBQdWJsaXNoZWQgaW4gdGhlIG1vbnRoIG9mIFdpbmRvd3MgWFAncyBsYXVuY2ggKE9jdG9iZXIgMjAwMSksIHRoaXMgQWJlcmRlZW4gSW5TaWdodCBieSBhIHNlbmlvciBhbmFseXN0IChDUk8tbGV2ZWwpIHByb3ZpZGVkIGVhcmx5IGluZGVwZW5kZW50IHZhbGlkYXRpb24gdGhhdCBNaWNyb3NvZnQgZGVsaXZlcmVkIG9uIGl0cyBtYXJrZXRpbmcgcHJvbWlzZXMg4oCUIHNpZ25pZmljYW50IGdpdmVuIGVudGVycHJpc2UgSVQgYnV5ZXJzJyBza2VwdGljaXNtIG9mIFdpbmRvd3MgY29uc3VtZXIgZmVhdHVyZXMuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbG93IHwgV2luZG93cyBYUCBpcyBub3cgYSBkaXNjb250aW51ZWQgT1MgKHN1cHBvcnQgZW5kZWQgMjAxNCksIGFuZCB0aGUgc3BlY2lmaWMgbWVkaWEgcGxheWVyIGFuZCB3aXJlbGVzcyBmZWF0dXJlcyBkZXNjcmliZWQgYXJlIGxvbmcgc3VwZXJzZWRlZC4gVGhlIHN0dWR5IHJldGFpbnMgdmFsdWUgYXMgYSBwcmltYXJ5IHNvdXJjZSBvbiBlYXJseSBYUCB1c2VyIGV4cGVyaWVuY2UgYW5kIGVhcmx5IDgwMi4xMSBXRVAgd2lyZWxlc3MgYWRvcHRpb24uIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBUaGUgcHJlZGljdGlvbiB0aGF0IGFsbW9zdCBhbGwgcHJldmlvdXMgV2luZG93cyB1c2VycyB3b3VsZCBlbmpveSBXaW5kb3dzIFhQIHByb3ZlZCBoaWdobHkgYWNjdXJhdGU6IFhQIGFjaGlldmVkIDEyLTE0JSBhZG9wdGlvbiBpbiBpdHMgZmlyc3QgeWVhciwgYmVjYW1lIHRoZSBtb3N0LXVzZWQgV2luZG93cyB2ZXJzaW9uIGV2ZXIsIGFuZCBtYWludGFpbmVkIG92ZXIgMzUlIG1hcmtldCBzaGFyZSBldmVuIGEgZGVjYWRlIGFmdGVyIGxhdW5jaC4gS2FzdG5lcidzIHBvc2l0aXZlIGFzc2Vzc21lbnQgcHJlY2VkZWQgYSBtYXNzIGFkb3B0aW9uIHdhdmUuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogV2luZG93cyBYUCB1c2VyIGFkb3B0aW9uIHByZWRpY3Rpb24KLSAqKkNsYWltZWQ6KiogQWxtb3N0IGFsbCBwcmV2aW91cyBXaW5kb3dzIHVzZXJzIGFyZSBnb2luZyB0byBlbmpveSBsaXZpbmcgd2l0aCBXaW5kb3dzIFhQCi0gKipZZWFyOioqIDIwMDEKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogV2luZG93cyBYUCBsb25nLXRlcm0gYWRvcHRpb24gLSBhY3R1YWwKLSAqKlJlc3VsdDoqKiBYUCBiZWNhbWUgbW9zdC11c2VkIFdpbmRvd3MgdmVyc2lvbjsgbWFpbnRhaW5lZCAzNSUrIHNoYXJlIGEgZGVjYWRlIGFmdGVyIGxhdW5jaDsgc3RpbGwgMS40NCUrIG9mIGRldmljZXMgaW4gMjAyMgotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogTG9uZy10ZXJtOiBLYXN0bmVyJ3MgcG9zaXRpdmUgYXNzZXNzbWVudCB3YXMgZnVsbHkgdmFsaWRhdGVkIGJ5IFhQJ3MgZXh0cmFvcmRpbmFyeSBsb25nZXZpdHkKCgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoMykKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLXwKfCBNaWNyb3NvZnQgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwgIHwKfCBQZXRlciBTLiBLYXN0bmVyIHwgcGVyc29uIHwgYWN0aXZlIHwgIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEFiZXJkZWVuIFN0cmF0ZWd5ICYgUmVzZWFyY2ggKEhhcnRlLUhhbmtzKSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDUpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgTWljcm9zb2Z0IFdpbmRvd3MgWFAgfCBwbGF0Zm9ybSB8IE1pY3Jvc29mdCB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFdpbmRvd3MgTWVkaWEgUGxheWVyIChXTVApIHwgYXBwbGljYXRpb24gfCBNaWNyb3NvZnQgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgV2lyZWxlc3MgTEFOICg4MDIuMTEgLyBXaS1GaSkgfCBwcm90b2NvbCB8IElFRUUvbXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgV0VQIChXaXJlZCBFcXVpdmFsZW50IFByaXZhY3kpIHwgcHJvdG9jb2wgfCBJRUVFIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgV2luZG93cyBYUCBEaWdpdGFsIE1lZGlhIFBsYXRmb3JtIHwgYXBwbGljYXRpb24gfCBNaWNyb3NvZnQgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTEKLSBCeSB0eXBlOiBhY3R1YWwtb3V0Y29tZTogMzsgZXhwZXJ0LW9waW5pb246IDE7IG1hcmtldC1kYXRhOiAxOyBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbjogMTsgdGVjaG5vbG9neS1hc3Nlc3NtZW50OiA0OyB2aWFiaWxpdHktcHJlZGljdGlvbjogMQo=
+# Living with Windows XP Media Player and Wireless Support
+
+> Archived from: https://web.archive.org/web/20021213155217/http://www.aberdeen.com:80/ab_abstracts/2001/11/11010014.htm
+> Original publication date: November 2001
+> Author: Peter S. Kastner
+
+---
+
+## Original Document Text
+
+**InSight: Microsoft Corporation**
+
+**Living with Windows XP Media Player and Wireless Support**
+
+*November 2001*
+
+Microsoft's new Windows XP operating system delivers a new and high level of support to digital audio, digital video playing, digital moviemaking, and digital photography. For all of the launch marketing hype, this time Microsoft delivers. On the wireless front, XP makes connecting to wireless LANs a snap - just make sure you have on hand your Wireless Encryption Protocol (WEP) passwords converted into hexadecimal. In this InSight, Aberdeen details why we believe almost all previous Windows users are going to enjoy living with Windows XP.
+
+*Peter Kastner*
+
+*Keywords: Microsoft, Windows XP, wireless, media player, user experience, home networking, digital content, Personal Information Technology, Home Networking, Wireless*
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8 |
+| title | Living with Windows XP Media Player and Wireless Support |
+| author | Peter S. Kastner |
+| date | 2001-11-01 |
+| type | market-study |
+| subject_domain | consumer-computing |
+| methodology | field-research, expert-opinion, document-review |
+| source_file | 2001 Living with Windows XP Media Player and Wireless Support PSK.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen InSight by Peter S. Kastner provides a hands-on evaluation of Microsoft's Windows XP operating system, focusing on its digital media capabilities (audio, video, moviemaking, photography) and wireless LAN support. Kastner concludes that 'Microsoft delivers' on its launch marketing promises, specifically for media handling and wireless networking, and predicts that almost all previous Windows users will enjoy living with Windows XP. The study includes a practical note about WEP password hex conversion.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Published in the month of Windows XP's launch (October 2001), this Aberdeen InSight by a senior analyst (CRO-level) provided early independent validation that Microsoft delivered on its marketing promises — significant given enterprise IT buyers' skepticism of Windows consumer features. |
+| **Relevance** | low | Windows XP is now a discontinued OS (support ended 2014), and the specific media player and wireless features described are long superseded. The study retains value as a primary source on early XP user experience and early 802.11 WEP wireless adoption. |
+| **Prescience** | high | The prediction that almost all previous Windows users would enjoy Windows XP proved highly accurate: XP achieved 12-14% adoption in its first year, became the most-used Windows version ever, and maintained over 35% market share even a decade after launch. Kastner's positive assessment preceded a mass adoption wave. |
+
+### Prescience Detail
+
+**Prediction 1:** Windows XP user adoption prediction
+- **Claimed:** Almost all previous Windows users are going to enjoy living with Windows XP
+- **Year:** 2001
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Windows XP long-term adoption - actual
+- **Result:** XP became most-used Windows version; maintained 35%+ share a decade after launch; still 1.44%+ of devices in 2022
+- **Confidence:** verified
+- **Notes:** Long-term: Kastner's positive assessment was fully validated by XP's extraordinary longevity
+
+
+### Entities Referenced (3)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|----------|
+| Microsoft Corporation | company | active |  |
+| Peter S. Kastner | person | active |  |
+| Aberdeen Group | firm | acquired | Aberdeen Strategy & Research (Harte-Hanks) |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|--------------------|
+| Microsoft Windows XP | platform | Microsoft | emerging | obsolete |
+| Windows Media Player (WMP) | application | Microsoft | emerging | active |
+| Wireless LAN (802.11 / Wi-Fi) | protocol | IEEE/multiple | emerging | active |
+| WEP (Wired Equivalent Privacy) | protocol | IEEE | emerging | obsolete |
+| Windows XP Digital Media Platform | application | Microsoft | emerging | obsolete |
+
+### Observation Summary
+
+- Total observations: 11
+- By type: actual-outcome: 3; expert-opinion: 1; market-data: 1; strategy-classification: 1; technology-assessment: 4; viability-prediction: 1

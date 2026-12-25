@@ -1,1 +1,103 @@
-IyBVbml4IGFuZCBOVCBBcHBsaWNhdGlvbiBTZXJ2ZXJzIGFuZCBXb3Jrc3RhdGlvbnM6IDE5OTctMjAwMCBQcm9qZWN0aW9ucwoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5ODAxMzEwNjEzNTIvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvcmVzZWFyY2gvYWJzdHJhY3QvOTcwODAxNTQuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMTk5NyAoVm9sdW1lIDEwL051bWJlciAxNSkKPiBBdXRob3I6IEpvaG4gUi4gTG9nYW4gLyBBYmVyZGVlbiBHcm91cAoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0Cgo+ICoqTm90ZToqKiBPbmx5IHRoZSBhYnN0cmFjdCBwYWdlIHdhcyBjYXB0dXJlZCBpbiB0aGUgV2F5YmFjayBNYWNoaW5lIGFyY2hpdmUuIFRoZSBmdWxsIGJvZHkgb2YgdGhlIE1hcmtldCBWaWV3cG9pbnQsIGNvbnRhaW5pbmcgYWxsIHByb2plY3Rpb24gdGFibGVzIGFuZCBkZXRhaWxlZCBhbmFseXNpcywgd2FzIG5vdCBhcmNoaXZlZC4gVGhlIHRleHQgYmVsb3cgcmVwcmVzZW50cyB0aGUgY29tcGxldGUgYXZhaWxhYmxlIGNvbnRlbnQuCgoqKkFic3RyYWN0OiBNYXJrZXQgVmlld3BvaW50KioKVm9sdW1lIDEwL051bWJlciAxNQoKIyMgVW5peCBhbmQgTlQgQXBwbGljYXRpb24gU2VydmVycyBhbmQgV29ya3N0YXRpb25zOiAxOTk3LTIwMDAgUHJvamVjdGlvbnMKCkluIHRoaXMgTWFya2V0IFZpZXdwb2ludCwgQWJlcmRlZW4gYmVnaW5zIGJ5IHN1bW1hcml6aW5nIHRoZSBhY3R1YWwgd29ybGR3aWRlIHNoaXBtZW50cyBvZiBib3RoIFVuaXggYW5kIE5UIHdvcmtzdGF0aW9ucyAoaW4gdW5pdHMpIGFuZCBhcHBsaWNhdGlvbnMgc2VydmVycyAoaW4gZG9sbGFycykuIFdlIHRoZW4gZGlzY3VzcyB0aGUgbWFya2V0IGR5bmFtaWNzLCBzdWNoIGFzIFllYXIgMjAwMCBpbXBhY3QsIGxvd2VyIHByaWNlcywgbmV3IHRlY2hub2xvZ3kgaW50cm9kdWN0aW9ucywgYW5kIHRlY2huaWNhbCBzdXBwb3J0IGNhcGFiaWxpdGllcywgdGhhdCB3aWxsIGltcGFjdCBlYWNoIG9mIHRoZXNlIG1hcmtldHMgaW4gMTk5NywgMTk5OCwgMTk5OSwgYW5kIDIwMDAuIEZyb20gdGhlc2Ugc2NlbmFyaW9zLCB3ZSB0aGVuIHByb2plY3QgdGhlIG1hcmtldCBzaXplcyBhbmQgY2hhbmdlcyBmb3IgZWFjaCBvZiB0aGUgeWVhcnMuCgpKb2huIFIuIExvZ2FuIHwgQ29udGFjdCBBYmVyZGVlbgoKLS0tCgoqVGhlIFdheWJhY2sgTWFjaGluZSDigJQgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTgwMTMxMDYxMzUyL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3Jlc2VhcmNoL2Fic3RyYWN0Lzk3MDgwMTU0Lmh0bSoKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMTk5Ny11bml4LWFuZC1udC1hcHBsaWNhdGlvbi1zZXJ2ZXJzLWFuZC13b3Jrc3RhdGlvbnMtMS0yOTI1N2IgfAp8IHRpdGxlIHwgVW5peCBhbmQgTlQgQXBwbGljYXRpb24gU2VydmVycyBhbmQgV29ya3N0YXRpb25zOiAxOTk3LTIwMDAgUHJvamVjdGlvbnMgfAp8IGF1dGhvciB8IEpvaG4gUi4gTG9nYW4gLyBBYmVyZGVlbiBHcm91cCB8CnwgZGF0ZSB8IDE5OTctMDEtMDEgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgc2VydmVyLW9wZXJhdGluZy1zeXN0ZW1zIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBzdGF0aXN0aWNhbC1hbmFseXNpcyB8Cnwgc291cmNlX2ZpbGUgfCAxOTk3IFVuaXggYW5kIE5UIEFwcGxpY2F0aW9uIFNlcnZlcnMgYW5kIFdvcmtzdGF0aW9uc18gMTk5Ny0yMDAwIFByb2plY3Rpb25zIG12cC5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpUaGlzIE1hcmtldCBWaWV3cG9pbnQgYWJzdHJhY3QgcHJvamVjdHMgd29ybGR3aWRlIHNoaXBtZW50IHRyZW5kcyBmb3IgVW5peCBhbmQgTlQgd29ya3N0YXRpb25zICh1bml0cykgYW5kIGFwcGxpY2F0aW9uIHNlcnZlcnMgKGRvbGxhcnMpIGZyb20gMTk5NyB0aHJvdWdoIDIwMDAuIEFiZXJkZWVuIHN1bW1hcml6ZXMgYWN0dWFsIDE5OTbigJMxOTk3IGJhc2VsaW5lIHNoaXBtZW50cyBhbmQgaWRlbnRpZmllcyBtYXJrZXQgZHluYW1pY3Mg4oCUIFllYXIgMjAwMCAoWTJLKSBpbXBhY3QsIGxvd2VyIHByaWNlcywgbmV3IHRlY2hub2xvZ3kgaW50cm9kdWN0aW9ucywgYW5kIHRlY2huaWNhbCBzdXBwb3J0IGNhcGFiaWxpdGllcyDigJQgYXMga2V5IGRyaXZlcnMgc2hhcGluZyBlYWNoIG1hcmtldCBzZWdtZW50IHRocm91Z2ggMjAwMC4gVGhlIGZ1bGwgc3R1ZHkgcHJvdmlkZXMgc2l6ZSBhbmQgY2hhbmdlIHByb2plY3Rpb25zIGZvciBlYWNoIHllYXIuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBUaW1lbHkgMTk5NyBtYXJrZXQgc2l6aW5nIHN0dWR5IGZvciB0aGUgVW5peC9OVCBzZXJ2ZXIgYW5kIHdvcmtzdGF0aW9uIGJhdHRsZSDigJQgb25lIG9mIHRoZSBjZW50cmFsIHRlY2hub2xvZ3kgbWFya2V0IHF1ZXN0aW9ucyBvZiB0aGUgbGF0ZSAxOTkwczsgQWJlcmRlZW4ncyBtYXJrZXQgdmlld3BvaW50cyB3ZXJlIGluZmx1ZW50aWFsIHdpdGggZW50ZXJwcmlzZSBJVCBidXllcnMgYW5kIENJT3MgYXQgdGhlIHRpbWUuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbG93IHwgT25seSB0aGUgYWJzdHJhY3Qgc3Vydml2ZWQgYXJjaGl2ZSBjYXB0dXJlOyBmdWxsIHF1YW50aXRhdGl2ZSBwcm9qZWN0aW9ucyBhcmUgbm90IGF2YWlsYWJsZS4gVGhlIFVuaXgtdnMtTlQgY29tcGV0aXRpdmUgZHluYW1pYyBpcyBlbnRpcmVseSByZXNvbHZlZCBoaXN0b3JpY2FsbHkgYW5kIG9mIGludGVyZXN0IG9ubHkgYXMgYSBjYXNlIHN0dWR5IGluIHBsYXRmb3JtIGNvbXBldGl0aW9uLiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBUaGUgYWJzdHJhY3QgZXhwbGljaXRseSBuYW1lcyBZMksgaW1wYWN0IGFuZCBsb3dlciBwcmljZXMgYXMgMTk5Ny0yMDAwIGdyb3d0aCBkcml2ZXJzIOKAlCBib3RoIHByb3ZlZCBjb3JyZWN0IOKAlCBhbmQgaW1wbGljaXRseSBzdWdnZXN0cyBOVCdzIGNvbnRpbnVlZCBncm93dGggb3ZlciBVbml4LCBjb25zaXN0ZW50IHdpdGggdmVyaWZpZWQgaGlzdG9yaWNhbCBvdXRjb21lcyBzaG93aW5nIE5UIG91dHBhY2luZyBVbml4IGluIHVuaXQgc2hpcG1lbnRzIGJ5IDE5OTguIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogTlQgc2VydmVyIHVuaXQgc2hpcG1lbnQgZ3Jvd3RoIDE5OTctMjAwMAotICoqQ2xhaW1lZDoqKiBOVCBzZXJ2ZXIgdW5pdCBzaGlwbWVudHMgcHJvamVjdGVkIHRvIGdyb3cgc3Vic3RhbnRpYWxseSAxOTk3LTIwMDAgZHJpdmVuIGJ5IFkySyBhbmQgcHJpY2UgZmFjdG9ycwotICoqWWVhcjoqKiAxOTk3Ci0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogTlQgc2VydmVyIHVuaXQgc2hpcG1lbnQgZ3Jvd3RoIOKAlCBhY3R1YWwgb3V0Y29tZQotICoqUmVzdWx0OioqIFdpbmRvd3MgTlQgU2VydmVyIHVuaXQgc2hpcG1lbnRzIGdyZXcgODAlIGluIDE5OTcgKDEuM00gdW5pdHMgdnMuIDczMksgaW4gMTk5Nik7IE5UIGJlY2FtZSBsZWFkaW5nIHNlcnZlciBPUyBieSAxOTk4Ci0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBQZXIgSURDL0NORVQgZGF0YTogTlQgb3V0cGFjZWQgVW5peCBhbmQgTmV0V2FyZSBpbiB1bml0IGdyb3d0aCAxOTk34oCTMTk5OC4gU291cmNlOiBodHRwczovL3d3dy5jbmV0LmNvbS90ZWNoL3RlY2gtaW5kdXN0cnkvd2luZG93cy1udC1zZXJ2ZXItbWFya2V0LWdyb3dzLwoKKipQcmVkaWN0aW9uIDI6KiogVW5peCB3b3Jrc3RhdGlvbi9zZXJ2ZXIgbWFya2V0IHRyYWplY3RvcnkgMTk5Ny0yMDAwCi0gKipDbGFpbWVkOioqIFVuaXggbWFya2V0cyBwcm9qZWN0ZWQgdG8gY29udGludWUgaW4gc3BlY2lmaWVkIHNlZ21lbnRzIHdoaWxlIE5UIGVuY3JvYWNoZXM7IFkySyBhbmQgc3VwcG9ydCBmYWN0b3JzIGFuYWx5emVkCi0gKipZZWFyOioqIDE5OTcKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMjoqKiBVbml4IHdvcmtzdGF0aW9uIG1hcmtldCDigJQgYWN0dWFsIG91dGNvbWUKLSAqKlJlc3VsdDoqKiBVbml4IHdvcmtzdGF0aW9uIG1hcmtldCBkZWNsaW5lZCBzaGFycGx5IHZzLiBOVCBieSAyMDAwOyBVbml4IHNlcnZlciBtYXJrZXQgcmVtYWluZWQgc3Ryb25nZXIgaW4gaGlnaC1lbmQgc2VnbWVudHMKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFVuaXggd29ya3N0YXRpb25zIGxhcmdlbHkgcmVwbGFjZWQgYnkgTlQvV2luZG93cyAyMDAwIGJ5IDIwMDE7IFVuaXggaGVsZCBoaWdoLWVuZCBzZXJ2ZXIgbmljaGVzLgoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDYpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgSGFydGUtSGFua3MgKDIwMDEpIHwKfCBNaWNyb3NvZnQgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBTdW4gTWljcm9zeXN0ZW1zIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgT3JhY2xlIENvcnBvcmF0aW9uICgyMDEwKSB8CnwgSGV3bGV0dC1QYWNrYXJkIENvbXBhbnkgfCBjb21wYW55IHwgYWN0aXZlIHwgSFAgSW5jLiArIEhQRSAoc3BsaXQgMjAxNSkgfAp8IElCTSBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IERpZ2l0YWwgRXF1aXBtZW50IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgQ29tcGFxICgxOTk4KTsgSFAgKDIwMDIpIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoMikKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgV2luZG93cyBOVCBTZXJ2ZXIvV29ya3N0YXRpb24gfCBwbGF0Zm9ybSB8IE1pY3Jvc29mdCB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFVuaXggKHZhcmlvdXMpIHwgcGxhdGZvcm0gfCBNdWx0aXBsZSB8IG1hdHVyZSB8IGxlZ2FjeS1zdXBwb3J0ZWQgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxMgotIEJ5IHR5cGU6IG1hcmtldC1kYXRhICg0KSwgZnJhbWV3b3JrLWZhY3RvciAoNCksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgyKSwgYWN0dWFsLW91dGNvbWUgKDIpCgo+ICoqQXJjaGl2YWwgTm90ZToqKiBUaGlzIHN0dWR5IGlzIGV4dHJlbWVseSBzaG9ydCAoOTkgd29yZHMpIGJlY2F1c2Ugb25seSB0aGUgYWJzdHJhY3QgcGFnZSB3YXMgY2FwdHVyZWQuIFRoZSAxMiBvYnNlcnZhdGlvbnMgcmVwcmVzZW50IHRoZSBtYXhpbXVtIGV4dHJhY3RhYmxlIGNvbnRlbnQgZnJvbSB0aGUgYXZhaWxhYmxlIHRleHQuIFRoZSBmdWxsIE1hcmtldCBWaWV3cG9pbnQgYm9keSwgY29udGFpbmluZyBhbm51YWwgcHJvamVjdGlvbiB0YWJsZXMgZm9yIDE5OTfigJMyMDAwLCB3YXMgbm90IGFyY2hpdmVkLgo=
+# Unix and NT Application Servers and Workstations: 1997-2000 Projections
+
+> Archived from: https://web.archive.org/web/19980131061352/http://www.aberdeen.com:80/research/abstract/97080154.htm
+> Original publication date: 1997 (Volume 10/Number 15)
+> Author: John R. Logan / Aberdeen Group
+
+---
+
+## Original Document Text
+
+> **Note:** Only the abstract page was captured in the Wayback Machine archive. The full body of the Market Viewpoint, containing all projection tables and detailed analysis, was not archived. The text below represents the complete available content.
+
+**Abstract: Market Viewpoint**
+Volume 10/Number 15
+
+## Unix and NT Application Servers and Workstations: 1997-2000 Projections
+
+In this Market Viewpoint, Aberdeen begins by summarizing the actual worldwide shipments of both Unix and NT workstations (in units) and applications servers (in dollars). We then discuss the market dynamics, such as Year 2000 impact, lower prices, new technology introductions, and technical support capabilities, that will impact each of these markets in 1997, 1998, 1999, and 2000. From these scenarios, we then project the market sizes and changes for each of the years.
+
+John R. Logan | Contact Aberdeen
+
+---
+
+*The Wayback Machine — https://web.archive.org/web/19980131061352/http://www.aberdeen.com:80/research/abstract/97080154.htm*
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 1997-unix-and-nt-application-servers-and-workstations-1-29257b |
+| title | Unix and NT Application Servers and Workstations: 1997-2000 Projections |
+| author | John R. Logan / Aberdeen Group |
+| date | 1997-01-01 |
+| type | market-study |
+| subject_domain | server-operating-systems |
+| methodology | industry-analysis, statistical-analysis |
+| source_file | 1997 Unix and NT Application Servers and Workstations_ 1997-2000 Projections mvp.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Market Viewpoint abstract projects worldwide shipment trends for Unix and NT workstations (units) and application servers (dollars) from 1997 through 2000. Aberdeen summarizes actual 1996–1997 baseline shipments and identifies market dynamics — Year 2000 (Y2K) impact, lower prices, new technology introductions, and technical support capabilities — as key drivers shaping each market segment through 2000. The full study provides size and change projections for each year.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Timely 1997 market sizing study for the Unix/NT server and workstation battle — one of the central technology market questions of the late 1990s; Aberdeen's market viewpoints were influential with enterprise IT buyers and CIOs at the time. |
+| **Relevance** | low | Only the abstract survived archive capture; full quantitative projections are not available. The Unix-vs-NT competitive dynamic is entirely resolved historically and of interest only as a case study in platform competition. |
+| **Prescience** | medium | The abstract explicitly names Y2K impact and lower prices as 1997-2000 growth drivers — both proved correct — and implicitly suggests NT's continued growth over Unix, consistent with verified historical outcomes showing NT outpacing Unix in unit shipments by 1998. |
+
+### Prescience Detail
+
+**Prediction 1:** NT server unit shipment growth 1997-2000
+- **Claimed:** NT server unit shipments projected to grow substantially 1997-2000 driven by Y2K and price factors
+- **Year:** 1997
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** NT server unit shipment growth — actual outcome
+- **Result:** Windows NT Server unit shipments grew 80% in 1997 (1.3M units vs. 732K in 1996); NT became leading server OS by 1998
+- **Confidence:** verified
+- **Notes:** Per IDC/CNET data: NT outpaced Unix and NetWare in unit growth 1997–1998. Source: https://www.cnet.com/tech/tech-industry/windows-nt-server-market-grows/
+
+**Prediction 2:** Unix workstation/server market trajectory 1997-2000
+- **Claimed:** Unix markets projected to continue in specified segments while NT encroaches; Y2K and support factors analyzed
+- **Year:** 1997
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Unix workstation market — actual outcome
+- **Result:** Unix workstation market declined sharply vs. NT by 2000; Unix server market remained stronger in high-end segments
+- **Confidence:** verified
+- **Notes:** Unix workstations largely replaced by NT/Windows 2000 by 2001; Unix held high-end server niches.
+
+### Entities Referenced (6)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Harte-Hanks (2001) |
+| Microsoft Corporation | company | active | — |
+| Sun Microsystems | company | acquired | Oracle Corporation (2010) |
+| Hewlett-Packard Company | company | active | HP Inc. + HPE (split 2015) |
+| IBM Corporation | company | active | — |
+| Digital Equipment Corporation | company | acquired | Compaq (1998); HP (2002) |
+
+### Technologies Referenced (2)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Windows NT Server/Workstation | platform | Microsoft | emerging | obsolete |
+| Unix (various) | platform | Multiple | mature | legacy-supported |
+
+### Observation Summary
+
+- Total observations: 12
+- By type: market-data (4), framework-factor (4), viability-prediction (2), actual-outcome (2)
+
+> **Archival Note:** This study is extremely short (99 words) because only the abstract page was captured. The 12 observations represent the maximum extractable content from the available text. The full Market Viewpoint body, containing annual projection tables for 1997–2000, was not archived.

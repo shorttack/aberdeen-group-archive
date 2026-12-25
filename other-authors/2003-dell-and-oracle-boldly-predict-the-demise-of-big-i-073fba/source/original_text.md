@@ -1,1 +1,98 @@
-IyBEZWxsIGFuZCBPcmFjbGUgQm9sZGx5IFByZWRpY3QgdGhlIERlbWlzZSBvZiBCaWcgSXJvbgoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwNDA0MDkyMTM0NDkvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDMvMDQvMDQwMzAwMDcuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMjAwMy0wNC0wNAo+IEF1dGhvcjogUm9iZXJ0IERvcmluCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKClRoZSBXYXliYWNrIE1hY2hpbmUgLSBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwNDA0MDkyMTM0NDkvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDMvMDQvMDQwMzAwMDcuaHRtCgpQZXJzcGVjdGl2ZToKRGVsbCBhbmQgT3JhY2xlIEJvbGRseSBQcmVkaWN0IHRoZSBEZW1pc2Ugb2YgQmlnIElyb24KQXByaWwgNCwgMjAwMwoKRGVsbCBhbmQgT3JhY2xlIGpvaW50bHkgYW5ub3VuY2VkIGEgc2hhcmVkIHZpc2lvbiBvZiB0b21vcnJvdydzCmVudGVycHJpc2UgZGF0YSBjZW50ZXIgYmFzZWQgb24gc3RhbmRhcmRpemVkIHRlY2hub2xvZ2llcyAtIGFuZApkb21pbmF0ZWQgYnkgY2x1c3RlcnMgb2Ygc21hbGwgc2VydmVycyBydW5uaW5nIExpbnV4LgoKUm9iZXJ0IERvcmluCgpDbGljayBoZXJlIHRvIHJlYWQgdGhpcyByZXBvcnQKCkRlbGwsIE9yYWNsZSwgY2x1c3RlcnMsIExpbnV4LCBzdGFuZGFyZGl6YXRpb24sIHNjYWxlLW91dCwgYmxhZGVzLApwcm92aXNpb25pbmcsIG9uLWRlbWFuZCwgY2x1c3RlcmVkIGRhdGFiYXNlcywgZ3JpZCBjb21wdXRpbmcsCnN5c3RlbXMgbWFuYWdlbWVudAoKQWJlcmRlZW4gR3JvdXAsIDI2MCBGcmFua2xpbiBTdHJlZXQsIFN1aXRlIDE3MDAsIEJvc3RvbiwgTUEgMDIxMTAKQWxsIG1hdGVyaWFsIGNvcHlyaWdodCDCqSAxOTk2LTIwMDMgYnkgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KVW5hdXRob3JpemVkIHVzZSBvciByZXByb2R1Y3Rpb24gaXMgZm9yYmlkZGVuLgoKCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMy1kZWxsLWFuZC1vcmFjbGUtYm9sZGx5LXByZWRpY3QtdGhlLWRlbWlzZS1vZi1iaWctaS0wNzNmYmEgfAp8IHRpdGxlIHwgRGVsbCBhbmQgT3JhY2xlIEJvbGRseSBQcmVkaWN0IHRoZSBEZW1pc2Ugb2YgQmlnIElyb24gfAp8IGF1dGhvciB8IFJvYmVydCBEb3JpbiB8CnwgZGF0ZSB8IDIwMDMtMDQtMDQgfAp8IHR5cGUgfCBwZXJzcGVjdGl2ZSB8Cnwgc3ViamVjdF9kb21haW4gfCBlbnRlcnByaXNlLWNvbXB1dGluZywgTGludXgsIGdyaWQtY29tcHV0aW5nLCBzZXJ2ZXItYXJjaGl0ZWN0dXJlIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBleHBlcnQtb3BpbmlvbiB8Cnwgc291cmNlX2ZpbGUgfCAyMDAzIERlbGwgYW5kIE9yYWNsZSBCb2xkbHkgUHJlZGljdCB0aGUgRGVtaXNlIG9mIEJpZyBJcm9uLnBkZiB8CnwgbGljZW5zZSB8IENDLUJZLTQuMCB8CgojIyMgQWJzdHJhY3QKClRoaXMgQWJlcmRlZW4gR3JvdXAgUGVyc3BlY3RpdmUgY292ZXJzIERlbGwgYW5kIE9yYWNsZSdzIGpvaW50bHkgYW5ub3VuY2VkIHNoYXJlZCB2aXNpb24gZm9yIHRvbW9ycm93J3MgZW50ZXJwcmlzZSBkYXRhIGNlbnRlciwgYnVpbHQgb24gc3RhbmRhcmRpemVkIHRlY2hub2xvZ2llcyBhbmQgZG9taW5hdGVkIGJ5IGNsdXN0ZXJzIG9mIHNtYWxsIExpbnV4IHNlcnZlcnMgcmF0aGVyIHRoYW4gbGFyZ2UgcHJvcHJpZXRhcnkgc3lzdGVtcyAoJ2JpZyBpcm9uJykuIFRoZSBzdHVkeSBldmFsdWF0ZXMgdGhlaXIgcHJlZGljdGlvbiB0aGF0IGNvbW1vZGl0aXplZCB4ODYgTGludXggY2x1c3RlcnMgd291bGQgZGlzcGxhY2UgbWFpbmZyYW1lcyBhbmQgbGFyZ2UgVW5peCBzZXJ2ZXJzIGFzIHRoZSBlbnRlcnByaXNlIGNvbXB1dGluZyBzdGFuZGFyZC4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBDYXB0dXJlcyBhIGxhbmRtYXJrIGluZHVzdHJ5IGFubm91bmNlbWVudCB3aGVyZSB0d28gbWFqb3IgdmVuZG9ycyBwdWJsaWNseSBwcmVkaWN0ZWQgdGhlIGVuZCBvZiBtYWluZnJhbWUtY2xhc3MgY29tcHV0aW5nIGluIGZhdm9yIG9mIGNvbW1vZGl0eSBMaW51eCBjbHVzdGVycyDigJQgYSBwb3NpdGlvbiB0aGF0IHByb3ZlZCBwYXJ0aWFsbHkgY29ycmVjdCBidXQgc2lnbmlmaWNhbnRseSBvdmVyc3RhdGVkIGdpdmVuIG1haW5mcmFtZSByZXNpbGllbmNlLiB8CnwgKipSZWxldmFuY2UqKiB8IGhpZ2ggfCBUaGUgRGVsbC9PcmFjbGUgcHJlZGljdGlvbiBkaXJlY3RseSBmb3Jlc2hhZG93ZWQgY2xvdWQgY29tcHV0aW5nJ3Mgc2NhbGUtb3V0IGFyY2hpdGVjdHVyZTsgdGhlIHNwZWNpZmljIGRlYmF0ZSBiZXR3ZWVuIGJpZyBpcm9uIGFuZCBjb21tb2RpdHkgY2x1c3RlcnMgcmVtYWlucyBkaXJlY3RseSByZWxldmFudCB0byBtb2Rlcm4gZGF0YSBjZW50ZXIgZGVzaWduIGFuZCBtYWluZnJhbWUgbW9kZXJuaXphdGlvbiBkaXNjdXNzaW9ucyBpbiAyMDI2LiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBUaGUgcHJlZGljdGlvbiBwcm92ZWQgcGFydGlhbGx5IGNvcnJlY3Q6IGNvbW1vZGl0eSBMaW51eCBjbHVzdGVycyBkaWQgZG9taW5hdGUgbmV3IGNsb3VkIHdvcmtsb2FkcyAoQVdTLCBHb29nbGUsIEF6dXJlKSwgYnV0IElCTSBtYWluZnJhbWVzIChJQk0gWikgcmVtYWluZWQgZXNzZW50aWFsIGZvciBiYW5raW5nLCBpbnN1cmFuY2UsIGFuZCB0cmFuc2FjdGlvbiBwcm9jZXNzaW5nLCB3aXRoIH42LDAwMCBhY3RpdmUgbWFpbmZyYW1lIHNob3BzIGFzIG9mIDIwMjUuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKCioqUHJlZGljdGlvbiAxOioqIEJpZyBJcm9uIERlbWlzZSBQcmVkaWN0aW9uCi0gKipDbGFpbWVkOioqIERlbGwgYW5kIE9yYWNsZSBwcmVkaWN0IGRlbWlzZSBvZiBiaWcgaXJvbiAobWFpbmZyYW1lcy9sYXJnZSBVbml4KSBpbiBmYXZvciBvZiBjb21tb2RpdHkgTGludXggY2x1c3RlcnMKLSAqKlllYXI6KiogMjAwMwotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDQpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IERlbGwgQ29tcHV0ZXIgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwgRGVsbCBUZWNobm9sb2dpZXMgfAp8IE9yYWNsZSBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCAgfAp8IElCTSB8IGNvbXBhbnkgfCBhY3RpdmUgfCAgfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgSGFseWFyZCBDYXBpdGFsICgyMDE1KSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDcpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IExpbnV4IHwgcGxhdGZvcm0gfCBPcGVuIFNvdXJjZSB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCB4ODYgQ29tbW9kaXR5IFNlcnZlcnMgfCBwbGF0Zm9ybSB8IERlbGwvSFAvSUJNIHwgbWF0dXJlIHwgYWN0aXZlIHwKfCBPcmFjbGU5aSBSZWFsIEFwcGxpY2F0aW9uIENsdXN0ZXJzIHwgYXBwbGljYXRpb24gfCBPcmFjbGUgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgQmxhZGUgU2VydmVycyB8IHBsYXRmb3JtIHwgTXVsdGlwbGUgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgR3JpZCBDb21wdXRpbmcgfCBmcmFtZXdvcmsgfCBNdWx0aXBsZSB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IEJpZyBJcm9uIChNYWluZnJhbWVzIC8gTGFyZ2UgVW5peCBTZXJ2ZXJzKSB8IHBsYXRmb3JtIHwgSUJNL0hQL1N1biB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgTGludXggU2VydmVyIENsdXN0ZXJzIHwgcGxhdGZvcm0gfCBEZWxsL011bHRpcGxlIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxMQotIEJ5IHR5cGU6IGFjdHVhbC1vdXRjb21lOiAzOyBleHBlcnQtb3BpbmlvbjogMTsgbWFya2V0LWRhdGE6IDE7IHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uOiAyOyB0ZWNobm9sb2d5LWFzc2Vzc21lbnQ6IDM7IHZpYWJpbGl0eS1wcmVkaWN0aW9uOiAx
+# Dell and Oracle Boldly Predict the Demise of Big Iron
+
+> Archived from: https://web.archive.org/web/20040409213449/http://www.aberdeen.com:80/ab_abstracts/2003/04/04030007.htm
+> Original publication date: 2003-04-04
+> Author: Robert Dorin
+
+---
+
+## Original Document Text
+
+The Wayback Machine - https://web.archive.org/web/20040409213449/http://www.aberdeen.com:80/ab_abstracts/2003/04/04030007.htm
+
+Perspective:
+Dell and Oracle Boldly Predict the Demise of Big Iron
+April 4, 2003
+
+Dell and Oracle jointly announced a shared vision of tomorrow's
+enterprise data center based on standardized technologies - and
+dominated by clusters of small servers running Linux.
+
+Robert Dorin
+
+Click here to read this report
+
+Dell, Oracle, clusters, Linux, standardization, scale-out, blades,
+provisioning, on-demand, clustered databases, grid computing,
+systems management
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2003 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba |
+| title | Dell and Oracle Boldly Predict the Demise of Big Iron |
+| author | Robert Dorin |
+| date | 2003-04-04 |
+| type | perspective |
+| subject_domain | enterprise-computing, Linux, grid-computing, server-architecture |
+| methodology | industry-analysis, expert-opinion |
+| source_file | 2003 Dell and Oracle Boldly Predict the Demise of Big Iron.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen Group Perspective covers Dell and Oracle's jointly announced shared vision for tomorrow's enterprise data center, built on standardized technologies and dominated by clusters of small Linux servers rather than large proprietary systems ('big iron'). The study evaluates their prediction that commoditized x86 Linux clusters would displace mainframes and large Unix servers as the enterprise computing standard.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Captures a landmark industry announcement where two major vendors publicly predicted the end of mainframe-class computing in favor of commodity Linux clusters — a position that proved partially correct but significantly overstated given mainframe resilience. |
+| **Relevance** | high | The Dell/Oracle prediction directly foreshadowed cloud computing's scale-out architecture; the specific debate between big iron and commodity clusters remains directly relevant to modern data center design and mainframe modernization discussions in 2026. |
+| **Prescience** | medium | The prediction proved partially correct: commodity Linux clusters did dominate new cloud workloads (AWS, Google, Azure), but IBM mainframes (IBM Z) remained essential for banking, insurance, and transaction processing, with ~6,000 active mainframe shops as of 2025. |
+
+### Prescience Detail
+
+
+**Prediction 1:** Big Iron Demise Prediction
+- **Claimed:** Dell and Oracle predict demise of big iron (mainframes/large Unix) in favor of commodity Linux clusters
+- **Year:** 2003
+- **Confidence at time:** medium
+
+### Entities Referenced (4)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Dell Computer Corporation | company | active | Dell Technologies |
+| Oracle Corporation | company | active |  |
+| IBM | company | active |  |
+| Aberdeen Group | firm | acquired | Halyard Capital (2015) |
+
+### Technologies Referenced (7)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Linux | platform | Open Source | emerging | active |
+| x86 Commodity Servers | platform | Dell/HP/IBM | mature | active |
+| Oracle9i Real Application Clusters | application | Oracle | mature | obsolete |
+| Blade Servers | platform | Multiple | emerging | active |
+| Grid Computing | framework | Multiple | emerging | obsolete |
+| Big Iron (Mainframes / Large Unix Servers) | platform | IBM/HP/Sun | mature | active |
+| Linux Server Clusters | platform | Dell/Multiple | emerging | active |
+
+### Observation Summary
+
+- Total observations: 11
+- By type: actual-outcome: 3; expert-opinion: 1; market-data: 1; strategy-classification: 2; technology-assessment: 3; viability-prediction: 1

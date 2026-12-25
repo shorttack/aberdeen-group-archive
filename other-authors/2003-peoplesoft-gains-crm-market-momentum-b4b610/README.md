@@ -1,1 +1,65 @@
-IyBQZW9wbGVTb2Z0IEdhaW5zIENSTSBNYXJrZXQgTW9tZW50dW0KCioqQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSDigJQgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSB2MTMqKgoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCAyMDAzLXBlb3BsZXNvZnQtZ2FpbnMtY3JtLW1hcmtldC1tb21lbnR1bS1iNGI2MTAgfAp8IEF1dGhvciB8IEthcmVuIEUuIFNtaXRoIHwKfCBEYXRlIHwgMjAwMy0wOS0zMCB8CnwgVHlwZSB8IG1hcmtldC1zdHVkeSB8CnwgRG9tYWluIHwgQ1JNLXNvZnR3YXJlIHwKfCBNZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBjb21wZXRpdGl2ZS1wcm9maWxpbmcsIGV4cGVydC1vcGluaW9uIHwKfCBMaWNlbnNlIHwgQ0MtQlktNC4wIHwKfCBJbXBvcnRhbmNlIHwgKipoaWdoKiogfAp8IFJlbGV2YW5jZSB8ICoqbWVkaXVtKiogfAp8IFByZXNjaWVuY2UgfCAqKmxvdyoqIHwKCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCBwcm9maWxlcyBQZW9wbGVTb2Z0J3MgQ1JNIG1hcmtldCBhbWJpdGlvbnMgZm9sbG93aW5nIHRoZSBjb21wbGV0aW9uIG9mIGl0cyAkMS43NUIgYWNxdWlzaXRpb24gb2YgSi5ELiBFZHdhcmRzLCB3aGljaCBtYWRlIFBlb3BsZVNvZnQgdGhlIHNlY29uZC1sYXJnZXN0IGVudGVycHJpc2Ugc29mdHdhcmUgY29tcGFueSB3aXRoICQyLjlCIGluIGFubnVhbCByZXZlbnVlIGFuZCAxMSw5MDAgY3VzdG9tZXJzIGFjcm9zcyAyNSBpbmR1c3RyaWVzLiBUaGUgc3R1ZHkgZXhhbWluZXMgd2hldGhlciB0aGUgbmV3bHkgZW5sYXJnZWQgUGVvcGxlU29mdCBhcnJpdmVkIHRvbyBsYXRlIOKAlCBvciBqdXN0IGluIHRpbWUg4oCUIHRvIGNhcHR1cmUgYSBsZWFkZXJzaGlwIHBvc2l0aW9uIGluIGFuIGluY3JlYXNpbmdseSBjb21wZXRpdGl2ZSBDUk0gbWFya2V0IGRvbWluYXRlZCBieSBTaWViZWwsIFNBUCwgYW5kIE9yYWNsZS4KCiMjIERhdGEgVGFibGVzIFN1bW1hcnkKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgU3R1ZGllcyB8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwKfCBFbnRpdGllcyB8IGRhdGEvZW50aXRpZXMuY3N2IHwgNiB8CnwgVGVjaG5vbG9naWVzIHwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgNSB8CnwgT2JzZXJ2YXRpb25zIHwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMTUgfAp8IENvZGVzIHwgZGF0YS9jb2Rlcy5jc3YgfCAxOCB8CgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvc3R1ZGllcy5jc3YnKSkKZW50aXRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvZW50aXRpZXMuY3N2JykpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS90ZWNobm9sb2dpZXMuY3N2JykpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykpCmNvZGVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL2NvZGVzLmNzdicpKQoKcHJpbnQoZiJTdHVkeToge3N0dWRpZXNbJ3RpdGxlJ10uaWxvY1swXX0iKQpwcmludChmIk9ic2VydmF0aW9uczoge2xlbihvYnNlcnZhdGlvbnMpfSIpCnByaW50KG9ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddLnZhbHVlX2NvdW50cygpKQpgYGAKCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKIyMgQ2l0YXRpb24KCj4gU21pdGgsIEthcmVuIEUuICJQZW9wbGVTb2Z0IEdhaW5zIENSTSBNYXJrZXQgTW9tZW50dW0uIiBBYmVyZGVlbiBHcm91cCBJblNpZ2h0LCBTZXB0ZW1iZXIgMzAsIDIwMDMuIEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwNDA0MDkyMDMyMzEvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDMvMDkvMDkwMzAwMTkuaHRtLiBQYWNrYWdlZCB1bmRlciBDQy1CWS00LjAuIERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCgojIyBDb250ZXh0IE5vdGUKClRoaXMgc3R1ZHkgd2FzIHB1Ymxpc2hlZCBqdXN0IGJlZm9yZSBPcmFjbGUncyBob3N0aWxlIHRha2VvdmVyIGJhdHRsZSB3aXRoIFBlb3BsZVNvZnQgd291bGQgaW50ZW5zaWZ5LiBPcmFjbGUgdWx0aW1hdGVseSBhY3F1aXJlZCBQZW9wbGVTb2Z0IGluIERlY2VtYmVyIDIwMDQgZm9yICQxMC4zQiwgdGhlbiBhY3F1aXJlZCBDUk0gbGVhZGVyIFNpZWJlbCBpbiBTZXB0ZW1iZXIgMjAwNSBmb3IgJDUuODVCIOKAlCBjb25zb2xpZGF0aW5nIHRoZSBlbnRpcmUgZW50ZXJwcmlzZSBzb2Z0d2FyZSBsYW5kc2NhcGUgQWJlcmRlZW4gYW5hbHl6ZWQgaGVyZS4gUGVvcGxlU29mdCBuZXZlciBhY2hpZXZlZCB0aGUgQ1JNIGxlYWRlcnNoaXAgQWJlcmRlZW4gd2FzIGFzc2Vzc2luZy4K
+# PeopleSoft Gains CRM Market Momentum
+
+**Aberdeen Group Archive — Frictionless Data Package v13**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2003-peoplesoft-gains-crm-market-momentum-b4b610 |
+| Author | Karen E. Smith |
+| Date | 2003-09-30 |
+| Type | market-study |
+| Domain | CRM-software |
+| Methodology | industry-analysis, competitive-profiling, expert-opinion |
+| License | CC-BY-4.0 |
+| Importance | **high** |
+| Relevance | **medium** |
+| Prescience | **low** |
+
+## Abstract
+
+Aberdeen Group profiles PeopleSoft's CRM market ambitions following the completion of its $1.75B acquisition of J.D. Edwards, which made PeopleSoft the second-largest enterprise software company with $2.9B in annual revenue and 11,900 customers across 25 industries. The study examines whether the newly enlarged PeopleSoft arrived too late — or just in time — to capture a leadership position in an increasingly competitive CRM market dominated by Siebel, SAP, and Oracle.
+
+## Data Tables Summary
+
+| Table | File | Rows |
+|-------|------|------|
+| Studies | data/studies.csv | 1 |
+| Entities | data/entities.csv | 6 |
+| Technologies | data/technologies.csv | 5 |
+| Observations | data/observations.csv | 15 |
+| Codes | data/codes.csv | 18 |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Observations: {len(observations)}")
+print(observations['observation_type'].value_counts())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Smith, Karen E. "PeopleSoft Gains CRM Market Momentum." Aberdeen Group InSight, September 30, 2003. Archived: https://web.archive.org/web/20040409203231/http://www.aberdeen.com:80/ab_abstracts/2003/09/09030019.htm. Packaged under CC-BY-4.0. DOI: [pending Zenodo deposit]
+
+## Context Note
+
+This study was published just before Oracle's hostile takeover battle with PeopleSoft would intensify. Oracle ultimately acquired PeopleSoft in December 2004 for $10.3B, then acquired CRM leader Siebel in September 2005 for $5.85B — consolidating the entire enterprise software landscape Aberdeen analyzed here. PeopleSoft never achieved the CRM leadership Aberdeen was assessing.

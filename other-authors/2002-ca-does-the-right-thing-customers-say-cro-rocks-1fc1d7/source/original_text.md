@@ -1,1 +1,96 @@
-IyBDQSBEb2VzIHRoZSBSaWdodCBUaGluZzsgQ3VzdG9tZXJzIFNheSBDUk8gUm9ja3MKCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMjE3MDMyNjMxL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAxLzExLzExMDEwMDIwLmh0bQo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IE5vdmVtYmVyIDIwMDEKPiBBdXRob3I6IFZhbGVyaWUgTydDb25uZWxsCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqSW1wYWN0OioqCioqQ29tcHV0ZXIgQXNzb2NpYXRlcyoqCgoqKkNBIERvZXMgdGhlIFJpZ2h0IFRoaW5nOyBDdXN0b21lcnMgU2F5IENSTyBSb2NrcyoqCgoqTm92ZW1iZXIgMjAwMSoKCk1vcmUgdGhhbiB0d28geWVhcnMgYWdvLCBDb21wdXRlciBBc3NvY2lhdGVzIChDQSkgc2V0IG91dCB0byBmaW5kIGFuZCBmaXggYW55dGhpbmcgdGhhdCB3YXMgImJyb2tlbiIgaW4gaXRzIHByb2R1Y3RzLCBwcm9jZXNzZXMsIHBvbGljaWVzLCBhbmQgcGVyc29ubmVsLiBUaGUgZmlyc3Qgc3RlcCB3YXMgYW4gdW5mbGluY2hpbmcgaW50cm9zcGVjdGlvbiwgd2hpY2ggbGVmdCBubyB0b3BpYyBvZmYgbGltaXRzLCBubyBzYWNyZWQgY293IHByb3RlY3RlZC4gT3BlcmF0aW5nIHdlbGwgYmVsb3cgdGhlIHB1YmxpYydzIHJhZGFyLCBDQSB0aGVuIGV4ZWN1dGVkIGEgc2VyaWVzIG9mIGlubm92YXRpdmUgcHJvZ3JhbXMgYW5kIGNoYW5nZXMgdGhhdCB0eXBpZnkgd2hhdCBtYW55IG5vdyBjYWxsICJ0aGUgbmV3IENBLiIKCkVtYm9keWluZyB0aGUgdmFsdWVzIG9mIHRoaXMgbmV3IENBIGlzIGl0cyBDbGllbnQgUmVsYXRpb25zIE9yZ2FuaXphdGlvbiAoQ1JPKSwgYSBub24tcXVvdGEtY2FycnlpbmcgZ3JvdXAgb2Ygc2VydmljZSBwcm9mZXNzaW9uYWxzIGNoYXJnZWQgd2l0aCDigJQgYW5kIGhpZ2hseSBlZmZlY3RpdmUgaW4gYWNoaWV2aW5nIOKAlCBmaXJzdC1yYXRlIGN1c3RvbWVyIHNhdGlzZmFjdGlvbiBhbmQgdHJ1c3QuIFRoZSByZXN1bHRzIG9mIGludHJvZHVjaW5nIENSTyBhdCBDQSwgaW5jbHVkaW5nIHNldmVyYWwgY3VzdG9tZXIgdGVzdGltb25pYWxzLCBtYWtlIHVwIHRoZSBwcmltYXJ5IGZvY3VzIG9mIHRoaXMgQWJlcmRlZW4gSW1wYWN0LgoKKlZhbGVyaWUgTydDb25uZWxsKgoKKkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydCoKCkNvbXB1dGVyIEFzc29jaWF0ZXMsIENSTywgQ2xpZW50IFJlbGF0aW9ucyBPcmdhbml6YXRpb24sIENsaWVudCBSZWxhdGlvbnMgTWFuYWdlbWVudCwgY3VzdG9tZXIgc2F0aXNmYWN0aW9uLCBjbGllbnQgc2VydmljZQoKLS0tCgpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMSBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDItY2EtZG9lcy10aGUtcmlnaHQtdGhpbmctY3VzdG9tZXJzLXNheS1jcm8tcm9ja3MtMWZjMWQ3IHwKfCB0aXRsZSB8IENBIERvZXMgdGhlIFJpZ2h0IFRoaW5nOyBDdXN0b21lcnMgU2F5IENSTyBSb2NrcyB8CnwgYXV0aG9yIHwgVmFsZXJpZSBPJ0Nvbm5lbGwgfAp8IGRhdGUgfCAyMDAxLTExLTAxIHwKfCB0eXBlIHwgaW5zaWdodCB8Cnwgc3ViamVjdF9kb21haW4gfCBlbnRlcnByaXNlLXNvZnR3YXJlLUNSTSB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcyB8Cnwgc291cmNlX2ZpbGUgfCAyMDAyIENBIERvZXMgdGhlIFJpZ2h0IFRoaW5nOyBDdXN0b21lcnMgU2F5IENSTyBSb2Nrcy5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpDb21wdXRlciBBc3NvY2lhdGVzIChDQSkgdW5kZXJ0b29rIGEgbWFqb3IgaW50ZXJuYWwgcmVmb3JtIHByb2dyYW0gYmVnaW5uaW5nIGluIDE5OTkgdG8gYWRkcmVzcyBzeXN0ZW1pYyB3ZWFrbmVzc2VzIGluIGl0cyBwcm9kdWN0cywgcHJvY2Vzc2VzLCBhbmQgY3VzdG9tZXIgcmVsYXRpb25zLiBUaGUgY2VudGVycGllY2Ugb2YgdGhpcyB0cmFuc2Zvcm1hdGlvbiB3YXMgdGhlIENsaWVudCBSZWxhdGlvbnMgT3JnYW5pemF0aW9uIChDUk8pLCBhIG5vbi1xdW90YS1jYXJyeWluZyBzZXJ2aWNlIHVuaXQgZm9jdXNlZCBvbiBhY2hpZXZpbmcgY3VzdG9tZXIgc2F0aXNmYWN0aW9uIGFuZCB0cnVzdC4gVGhpcyBBYmVyZGVlbiBJblNpZ2h0IGRvY3VtZW50cyB0aGUgQ1JPIGluaXRpYXRpdmUgd2l0aCBjdXN0b21lciB0ZXN0aW1vbmlhbHMgYW5kIHBvc2l0aW9ucyBDQSBhcyBhIHN1YnN0YW50aWFsbHkgcmVmb3JtZWQgZW50ZXJwcmlzZSBzb2Z0d2FyZSB2ZW5kb3IuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBDQSB3YXMgd2lkZWx5IGtub3duIGZvciBhZHZlcnNhcmlhbCBjdXN0b21lciByZWxhdGlvbnMgcHJpb3IgdG8gdGhpcyByZWZvcm07IGRvY3VtZW50aW5nIHRoZSBDUk8gaW5pdGlhdGl2ZSBhZGRyZXNzZWQgYSBzaWduaWZpY2FudCBrbm93bGVkZ2UgZ2FwIGZvciBlbnRlcnByaXNlIElUIGJ1eWVycyBldmFsdWF0aW5nIENBJ3MgdHJ1c3R3b3J0aGluZXNzLiBBYmVyZGVlbiB3YXMgYW4gYXV0aG9yaXRhdGl2ZSB2b2ljZSBpbiBlbnRlcnByaXNlIHNvZnR3YXJlIGF0IHRoZSB0aW1lLiB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8IFRoZSBDUk8gbW9kZWwg4oCUIGEgZGVkaWNhdGVkIG5vbi1xdW90YSBjdXN0b21lciBzdWNjZXNzIGZ1bmN0aW9uIOKAlCBhbnRpY2lwYXRlcyBtb2Rlcm4gQ3VzdG9tZXIgU3VjY2VzcyBNYW5hZ2VtZW50IChDU00pIHByYWN0aWNlcyB3aWRlbHkgYWRvcHRlZCB0b2RheS4gVGhlIHNwZWNpZmljIENBIGNvbnRleHQgaXMgaGlzdG9yaWNhbCwgYnV0IHRoZSBvcmdhbml6YXRpb25hbCBkZXNpZ24gcGF0dGVybiByZW1haW5zIGRpcmVjdGx5IGFwcGxpY2FibGUuIHwKfCAqKlByZXNjaWVuY2UqKiB8IG1lZGl1bSB8IENBJ3MgY3VsdHVyYWwgdHJhbnNmb3JtYXRpb24gd2FzIHBhcnRpYWxseSB2YWxpZGF0ZWQ6IHRoZSBjb21wYW55IGRpZCBpbXByb3ZlIGl0cyByZXB1dGF0aW9uIGFuZCBzdXJ2aXZlIHRocm91Z2ggbXVsdGlwbGUgbGVhZGVyc2hpcCBjaGFuZ2VzLiBIb3dldmVyLCBpdCBsYXRlciBmYWNlZCBhbiBhY2NvdW50aW5nIHNjYW5kYWwgYW5kIGV2ZW50dWFsIGFjcXVpc2l0aW9uIGJ5IEJyb2FkY29tIGluIDIwMTgsIHN1Z2dlc3RpbmcgdGhlIHRyYW5zZm9ybWF0aW9uIHdhcyBpbmNvbXBsZXRlIGFuZCBub3QgZnVsbHkgZHVyYWJsZS4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiBDQSBicmFuZCByZWhhYmlsaXRhdGlvbiBvdXRjb21lCi0gKipDbGFpbWVkOioqIE5ldyBDQSBpZGVudGl0eSB3aWxsIGJlIHZhbGlkYXRlZCBieSBjdXN0b21lciBzYXRpc2ZhY3Rpb24gaW1wcm92ZW1lbnQKLSAqKlllYXI6KiogMjAwMQotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAxOioqIENBIGxvbmctdGVybSBjb3Jwb3JhdGUgdHJhamVjdG9yeQotICoqUmVzdWx0OioqIENBIHN1cnZpdmVkIGFuZCBpbXByb3ZlZCBjdXN0b21lciByZWxhdGlvbnMgYnV0IGZhY2VkIGEgbWFqb3IgYWNjb3VudGluZyBzY2FuZGFsIGluIDIwMDQgKGV4ZWN1dGl2ZXMgaW1wcmlzb25lZCksIHRoZW4gd2FzIGFjcXVpcmVkIGJ5IEJyb2FkY29tIGZvciAkMTguOSBiaWxsaW9uIGluIDIwMTguIFRoZSBJc2xhbmRpYSBjYW1wdXMgd2FzIGRlbW9saXNoZWQgaW4gMjAyNC4KLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFBhcnRpYWwgdmFsaWRhdGlvbiDigJQgQ1JPIHN1Y2NlZWRlZCBpbiBpbXByb3Zpbmcgc2F0aXNmYWN0aW9uIHNjb3JlcyBidXQgdGhlIHJlZm9ybSBkaWQgbm90IHByZXZlbnQgZGVlcGVyIGdvdmVybmFuY2UgZmFpbHVyZXM7IENBIHJlbWFpbmVkIGEgZ29pbmcgY29uY2VybiBmb3IgMTcgeWVhcnMgcG9zdC1zdHVkeQoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDMpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IENvbXB1dGVyIEFzc29jaWF0ZXMgSW50ZXJuYXRpb25hbCB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IENBIFRlY2hub2xvZ2llcyDihpIgQnJvYWRjb20gKDIwMTgpIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhhcnRlLUhhbmtzIOKGkiBBYmVyZGVlbiBHcm91cCAoU3BpcmUgUmVzZWFyY2gpIHwKfCBDQSBDbGllbnQgUmVsYXRpb25zIE9yZ2FuaXphdGlvbiAoQ1JPKSB8IGluc3RpdHV0aW9uIHwgZGlzc29sdmVkIHwg4oCUIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoMikKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tfAp8IEVudGVycHJpc2UgU29mdHdhcmUgU3VpdGUgfCBhcHBsaWNhdGlvbiB8IENvbXB1dGVyIEFzc29jaWF0ZXMgfCBtYXR1cmUgfCBsZWdhY3ktc3VwcG9ydGVkIHwKfCBDbGllbnQgUmVsYXRpb25zIE1hbmFnZW1lbnQgUGxhdGZvcm0gfCBmcmFtZXdvcmsgfCBDb21wdXRlciBBc3NvY2lhdGVzIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDEzCi0gQnkgdHlwZTogc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDQpLCBleHBlcnQtb3BpbmlvbiAoMyksIGZyYW1ld29yay1mYWN0b3IgKDIpLCBhY3R1YWwtb3V0Y29tZSAoMiksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgxKSwgbWFya2V0LWRhdGEgKDApLCBiZW5jaG1hcmstcmVzdWx0ICgwKQo=
+# CA Does the Right Thing; Customers Say CRO Rocks
+
+> Archived from: https://web.archive.org/web/20021217032631/http://www.aberdeen.com:80/ab_abstracts/2001/11/11010020.htm
+> Original publication date: November 2001
+> Author: Valerie O'Connell
+
+---
+
+## Original Document Text
+
+**Impact:**
+**Computer Associates**
+
+**CA Does the Right Thing; Customers Say CRO Rocks**
+
+*November 2001*
+
+More than two years ago, Computer Associates (CA) set out to find and fix anything that was "broken" in its products, processes, policies, and personnel. The first step was an unflinching introspection, which left no topic off limits, no sacred cow protected. Operating well below the public's radar, CA then executed a series of innovative programs and changes that typify what many now call "the new CA."
+
+Embodying the values of this new CA is its Client Relations Organization (CRO), a non-quota-carrying group of service professionals charged with — and highly effective in achieving — first-rate customer satisfaction and trust. The results of introducing CRO at CA, including several customer testimonials, make up the primary focus of this Aberdeen Impact.
+
+*Valerie O'Connell*
+
+*Click here to read this report*
+
+Computer Associates, CRO, Client Relations Organization, Client Relations Management, customer satisfaction, client service
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7 |
+| title | CA Does the Right Thing; Customers Say CRO Rocks |
+| author | Valerie O'Connell |
+| date | 2001-11-01 |
+| type | insight |
+| subject_domain | enterprise-software-CRM |
+| methodology | industry-analysis |
+| source_file | 2002 CA Does the Right Thing; Customers Say CRO Rocks.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Computer Associates (CA) undertook a major internal reform program beginning in 1999 to address systemic weaknesses in its products, processes, and customer relations. The centerpiece of this transformation was the Client Relations Organization (CRO), a non-quota-carrying service unit focused on achieving customer satisfaction and trust. This Aberdeen InSight documents the CRO initiative with customer testimonials and positions CA as a substantially reformed enterprise software vendor.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | CA was widely known for adversarial customer relations prior to this reform; documenting the CRO initiative addressed a significant knowledge gap for enterprise IT buyers evaluating CA's trustworthiness. Aberdeen was an authoritative voice in enterprise software at the time. |
+| **Relevance** | medium | The CRO model — a dedicated non-quota customer success function — anticipates modern Customer Success Management (CSM) practices widely adopted today. The specific CA context is historical, but the organizational design pattern remains directly applicable. |
+| **Prescience** | medium | CA's cultural transformation was partially validated: the company did improve its reputation and survive through multiple leadership changes. However, it later faced an accounting scandal and eventual acquisition by Broadcom in 2018, suggesting the transformation was incomplete and not fully durable. |
+
+### Prescience Detail
+
+**Prediction 1:** CA brand rehabilitation outcome
+- **Claimed:** New CA identity will be validated by customer satisfaction improvement
+- **Year:** 2001
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** CA long-term corporate trajectory
+- **Result:** CA survived and improved customer relations but faced a major accounting scandal in 2004 (executives imprisoned), then was acquired by Broadcom for $18.9 billion in 2018. The Islandia campus was demolished in 2024.
+- **Confidence:** verified
+- **Notes:** Partial validation — CRO succeeded in improving satisfaction scores but the reform did not prevent deeper governance failures; CA remained a going concern for 17 years post-study
+
+### Entities Referenced (3)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Computer Associates International | company | acquired | CA Technologies → Broadcom (2018) |
+| Aberdeen Group | firm | acquired | Harte-Hanks → Aberdeen Group (Spire Research) |
+| CA Client Relations Organization (CRO) | institution | dissolved | — |
+
+### Technologies Referenced (2)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|-------------------|
+| Enterprise Software Suite | application | Computer Associates | mature | legacy-supported |
+| Client Relations Management Platform | framework | Computer Associates | emerging | obsolete |
+
+### Observation Summary
+
+- Total observations: 13
+- By type: strategy-classification (4), expert-opinion (3), framework-factor (2), actual-outcome (2), viability-prediction (1), market-data (0), benchmark-result (0)

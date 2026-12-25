@@ -1,1 +1,85 @@
-IyBDb21tdW5pY2F0aW5nIEJ1c2luZXNzIEludGVsbGlnZW5jZSBUaHJvdWdoIENvbXB1dGVyLVRlbGVwaG9ueSBJbnRlZ3JhdGlvbgoKKipBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCBBcmNoaXZlIOKAlCBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlKioKCi0tLQoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgKipBdXRob3IqKiB8IEJpbGwgSGlsbHMgfAp8ICoqRGF0ZSoqIHwgMTk5OCB8CnwgKipUeXBlKiogfCBNYXJrZXQgU3R1ZHkgfAp8ICoqRG9tYWluKiogfCBDb21wdXRlci1UZWxlcGhvbnkgSW50ZWdyYXRpb24gKENUSSkgfAp8ICoqUGFnZXMqKiB8IDc5IHwKfCAqKlByaWNlIGF0IHB1YmxpY2F0aW9uKiogfCAkODk1IHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipBcmNoaXZlIFVSTCoqIHwgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDA3MTY1NTA0L2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfcmVwb3J0cy9jdGkuaHRtIHwKCi0tLQoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwJ3MgMTk5OCBzdHVkeSBvbiBDVEkgZG9jdW1lbnRlZCB0aGUgc2hpZnQgZnJvbSBjYWxsLWNlbnRlci1vbmx5IGRlcGxveW1lbnQgdG8gZW50ZXJwcmlzZS13aWRlIENUSSwgcHJlZGljdGluZyBwYWNrZXQtc3dpdGNoZWQgdGVsZXBob255IGFuZCBzZXJ2ZXItYmFzZWQgUEJYIHdvdWxkIGRpc3J1cHQgdGhlIHRyYWRpdGlvbmFsIFBCWCBtYXJrZXQuIFByb2ZpbGluZyAxNiBDVEkgc3VwcGxpZXJzLCB0aGUgcmVwb3J0IGlkZW50aWZpZWQgdGhyZWUgcHJpbWFyeSBDVEkgYmVuZWZpdHMgYW5kIHRocmVlIG1hcmtldCBjYXRhbHlzdHMuIFRoZSB0d28gdmVuZG9ycyBoaWdobGlnaHRlZCBpbiB0aGUgcmVwb3J0IOKAlCBHZW9UZWwgYW5kIERpYWxvZ2ljIOKAlCB3ZXJlIGJvdGggYWNxdWlyZWQgd2l0aGluIDEyIG1vbnRocyBvZiBwdWJsaWNhdGlvbiBmb3IgJDJCIGFuZCAkNzgwTSByZXNwZWN0aXZlbHkuCgotLS0KCiMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfAp8IEltcG9ydGFuY2UgfCAqKmhpZ2gqKiB8CnwgUmVsZXZhbmNlIHwgKiptZWRpdW0qKiB8CnwgUHJlc2NpZW5jZSB8ICoqaGlnaCoqIHwKCkFiZXJkZWVuJ3MgYXJjaGl0ZWN0dXJhbCBwcmVkaWN0aW9uIChDVEkgcmVkZWZpbmluZyB0ZWxlcGhvbnksIFBCWCBkaXNwbGFjZW1lbnQpIHByb3ZlZCBjb3JyZWN0IG92ZXIgdGhlIHN1YnNlcXVlbnQgZGVjYWRlIGFzIFZvSVAsIGhvc3RlZCBQQlgsIGFuZCBVQ2FhUyByZXBsYWNlZCB0cmFkaXRpb25hbCBoYXJkd2FyZSBQQlggaW5mcmFzdHJ1Y3R1cmUuCgotLS0KCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgRmlsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBTdHVkaWVzIHwgZGF0YS9zdHVkaWVzLmNzdiB8IDEgfCBTdHVkeSBtZXRhZGF0YSB3aXRoIHJhdGluZ3MgfAp8IEVudGl0aWVzIHwgZGF0YS9lbnRpdGllcy5jc3YgfCAxNSB8IENvbXBhbmllcyBhbmQgb3JnYW5pemF0aW9ucyB8CnwgVGVjaG5vbG9naWVzIHwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgNyB8IFRlY2hub2xvZ2llcyBhc3Nlc3NlZCB8CnwgT2JzZXJ2YXRpb25zIHwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMTggfCBDbGFpbXMsIHByZWRpY3Rpb25zLCBhbmQgb3V0Y29tZXMgfAp8IENvZGVzIHwgZGF0YS9jb2Rlcy5jc3YgfCAxOCB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSBkZWZpbml0aW9ucyB8CgotLS0KCiMjIFF1aWNrIExvYWQgKFB5dGhvbikKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCgpiYXNlID0gInBhdGgvdG8vMTk5OC1jb21tdW5pY2F0aW5nLWJ1c2luZXNzLWludGVsbGlnZW5jZS10aHJvdWdoLWNvbXB1dC0wMjkwYjEiCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KGYie2Jhc2V9L2RhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCmVudGl0aWVzID0gcGQucmVhZF9jc3YoZiJ7YmFzZX0vZGF0YS9lbnRpdGllcy5jc3YiKQoKIyBTaG93IGFjcXVpcmVkIGVudGl0aWVzCnByaW50KGVudGl0aWVzW2VudGl0aWVzLnN0YXR1cyA9PSAnYWNxdWlyZWQnXVtbJ2VudGl0eV9uYW1lJywgJ3N1Y2Nlc3NvciddXSkKYGBgCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBIaWxscywgQi4gKDE5OTgpLiAqQ29tbXVuaWNhdGluZyBCdXNpbmVzcyBJbnRlbGxpZ2VuY2UgVGhyb3VnaCBDb21wdXRlci1UZWxlcGhvbnkgSW50ZWdyYXRpb24qLiBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaC4gT25lIEJvc3RvbiBQbGFjZSwgQm9zdG9uLCBNQSAwMjEwOC4gQXJjaGl2ZWQgYXQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk5MTAwNzE2NTUwNC9odHRwOi8vYWJlcmRlZW4uY29tOjgwL2FiX3JlcG9ydHMvY3RpLmh0bQoKKipET0k6KiogW1BFTkRJTkcg4oCUIGFzc2lnbiB2aWEgWmVub2RvIG9uIGZpcnN0IGRlcG9zaXRdCgotLS0KCiMjIE1ldGhvZG9sb2d5CgpGaWVsZCByZXNlYXJjaCwgdmVuZG9yIGludGVydmlld3MsIGNvbXBldGl0aXZlIHByb2ZpbGluZyBvZiAxNiBDVEkgc3VwcGxpZXJzLiBNZXRob2RvbG9neSBjb2RlczogYGluZHVzdHJ5LWFuYWx5c2lzYCwgYGNvbXBldGl0aXZlLXByb2ZpbGluZ2AsIGBmaWVsZC1yZXNlYXJjaGAuCg==
+# Communicating Business Intelligence Through Computer-Telephony Integration
+
+**Aberdeen Group Research Archive — Frictionless Data Package**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Author** | Bill Hills |
+| **Date** | 1998 |
+| **Type** | Market Study |
+| **Domain** | Computer-Telephony Integration (CTI) |
+| **Pages** | 79 |
+| **Price at publication** | $895 |
+| **License** | CC-BY-4.0 |
+| **Archive URL** | https://web.archive.org/web/19991007165504/http://aberdeen.com:80/ab_reports/cti.htm |
+
+---
+
+## Abstract
+
+Aberdeen Group's 1998 study on CTI documented the shift from call-center-only deployment to enterprise-wide CTI, predicting packet-switched telephony and server-based PBX would disrupt the traditional PBX market. Profiling 16 CTI suppliers, the report identified three primary CTI benefits and three market catalysts. The two vendors highlighted in the report — GeoTel and Dialogic — were both acquired within 12 months of publication for $2B and $780M respectively.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating |
+|-----------|--------|
+| Importance | **high** |
+| Relevance | **medium** |
+| Prescience | **high** |
+
+Aberdeen's architectural prediction (CTI redefining telephony, PBX displacement) proved correct over the subsequent decade as VoIP, hosted PBX, and UCaaS replaced traditional hardware PBX infrastructure.
+
+---
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | data/studies.csv | 1 | Study metadata with ratings |
+| Entities | data/entities.csv | 15 | Companies and organizations |
+| Technologies | data/technologies.csv | 7 | Technologies assessed |
+| Observations | data/observations.csv | 18 | Claims, predictions, and outcomes |
+| Codes | data/codes.csv | 18 | Controlled vocabulary definitions |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+base = "path/to/1998-communicating-business-intelligence-through-comput-0290b1"
+observations = pd.read_csv(f"{base}/data/observations.csv")
+entities = pd.read_csv(f"{base}/data/entities.csv")
+
+# Show acquired entities
+print(entities[entities.status == 'acquired'][['entity_name', 'successor']])
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Hills, B. (1998). *Communicating Business Intelligence Through Computer-Telephony Integration*. Aberdeen Group Research. One Boston Place, Boston, MA 02108. Archived at: https://web.archive.org/web/19991007165504/http://aberdeen.com:80/ab_reports/cti.htm
+
+**DOI:** [PENDING — assign via Zenodo on first deposit]
+
+---
+
+## Methodology
+
+Field research, vendor interviews, competitive profiling of 16 CTI suppliers. Methodology codes: `industry-analysis`, `competitive-profiling`, `field-research`.

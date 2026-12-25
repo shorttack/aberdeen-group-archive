@@ -1,1 +1,68 @@
-IyBPcGVuIFNvdXJjZSBhbmQgTGludXg6IDIwMDIgUG9zdGVyIENoaWxkcmVuIGZvciBTZWN1cml0eSBQcm9ibGVtcwoKKipBYmVyZGVlbiBHcm91cCBQZXJzcGVjdGl2ZSB8IE5vdmVtYmVyIDEyLCAyMDAyKioKCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IFN0dWR5IElEIHwgMjAwMi1vcGVuLXNvdXJjZS1hbmQtbGludXgtMjAwMi1wb3N0ZXItY2hpbGRyZW4tZm9yLXNlYy01ODc2NzQgfAp8IEF1dGhvcihzKSB8IEppbSBIdXJsZXksIEVyaWMgSGVtbWVuZGluZ2VyIHwKfCBEYXRlIHwgMjAwMi0xMS0xMiB8CnwgVHlwZSB8IG1hcmtldC1zdHVkeSB8CnwgRG9tYWluIHwgY3liZXJzZWN1cml0eSB8CnwgTWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcyB8CnwgTGljZW5zZSB8IENDLUJZLTQuMCB8CnwgSW1wb3J0YW5jZSB8IGhpZ2ggfAp8IFJlbGV2YW5jZSB8IG1lZGl1bSB8CnwgUHJlc2NpZW5jZSB8IGxvdyB8CgojIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgYW5hbHl6ZWQgQ0VSVCBzZWN1cml0eSBhZHZpc29yaWVzIGZvciB0aGUgZmlyc3QgMTAgbW9udGhzIG9mIDIwMDIgYW5kIGZvdW5kIHRoYXQgb3BlbiBzb3VyY2UgYW5kIExpbnV4IHNvZnR3YXJlIGFjY291bnRlZCBmb3IgbW9yZSB0aGFuIGhhbGYgb2YgYWxsIGFkdmlzb3JpZXMsIHN1cnBhc3NpbmcgTWljcm9zb2Z0IGFzIHRoZSBsZWFkaW5nIHNvdXJjZSBvZiBlbGV2YXRlZCBzZWN1cml0eSB2dWxuZXJhYmlsaXRpZXMuIFRoZSBzdHVkeSBhcmd1ZXMgdGhhdCB0aGUgJ3Bvc3RlciBjaGlsZCcgZm9yIHNlY3VyaXR5IGdsaXRjaGVzIGhhZCBzaGlmdGVkIGZyb20gTWljcm9zb2Z0IHRvIG9wZW4gc291cmNlIGFuZCBMaW51eCBzdXBwbGllcnMsIHJldmVyc2luZyBhIGNvbW1vbiBwZXJjZXB0aW9uIG9mIHRoYXQgZXJhLgoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBkYXRhL3N0dWRpZXMuY3N2IHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggYXNzZXNzbWVudHMgfAp8IGRhdGEvZW50aXRpZXMuY3N2IHwgNCB8IE9yZ2FuaXphdGlvbnM6IEFiZXJkZWVuLCBDRVJUL0NDLCBNaWNyb3NvZnQsIExpbnV4IEtlcm5lbCBDb21tdW5pdHkgfAp8IGRhdGEvdGVjaG5vbG9naWVzLmNzdiB8IDQgfCBUZWNobm9sb2dpZXM6IExpbnV4LCBXaW5kb3dzLCBVbml4LCBPcGVuIFNvdXJjZSAoZ2VuZXJhbCkgfAp8IGRhdGEvb2JzZXJ2YXRpb25zLmNzdiB8IDExIHwgRXh0cmFjdGVkIGNsYWltcywgcHJlZGljdGlvbnMsIGFuZCB2ZXJpZmllZCBvdXRjb21lcyB8CnwgZGF0YS9jb2Rlcy5jc3YgfCAxOCB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSB8CgojIyBQeXRob24gTG9hZCBFeGFtcGxlCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgb3MKCmJhc2UgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvc3R1ZGllcy5jc3YnKSkKZW50aXRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvZW50aXRpZXMuY3N2JykpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS90ZWNobm9sb2dpZXMuY3N2JykpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykpCmNvZGVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL2NvZGVzLmNzdicpKQoKcHJpbnQoZiJTdHVkeToge3N0dWRpZXNbJ3RpdGxlJ10uaWxvY1swXX0iKQpwcmludChmIlByZXNjaWVuY2U6IHtzdHVkaWVzWydwcmVzY2llbmNlJ10uaWxvY1swXX0iKQpwcmludChvYnNlcnZhdGlvbnMuZ3JvdXBieSgnb2JzZXJ2YXRpb25fdHlwZScpLnNpemUoKSkKYGBgCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIE1ldGhvZG9sb2d5CgpUaGlzIFBlcnNwZWN0aXZlIGlzIGFuIGFic3RyYWN0L3N1bW1hcnkgb2YgYSBmdWxsIEFiZXJkZWVuIHJlcG9ydCBhbmFseXppbmcgQ0VSVC9DQyBzZWN1cml0eSBhZHZpc29yeSBkYXRhLiBUaGUgc3R1ZHkgdXNlcyByYXcgYWR2aXNvcnkgY291bnQgYXMgYSBwcm94eSBmb3Igc2VjdXJpdHkgdnVsbmVyYWJpbGl0eSBwcmV2YWxlbmNlIOKAlCBhIG1ldGhvZG9sb2d5IHN1YnNlcXVlbnRseSBjcml0aXF1ZWQgYXMgY29uZmxhdGluZyBkaXNjbG9zdXJlIHZvbHVtZSB3aXRoIGFjdHVhbCBzZWN1cml0eSByaXNrLgoKIyMgQ2l0YXRpb24KCj4gSHVybGV5LCBKLiwgJiBIZW1tZW5kaW5nZXIsIEUuICgyMDAyLCBOb3ZlbWJlciAxMikuICpPcGVuIFNvdXJjZSBhbmQgTGludXg6IDIwMDIgUG9zdGVyIENoaWxkcmVuIGZvciBTZWN1cml0eSBQcm9ibGVtcyouIEFiZXJkZWVuIEdyb3VwIFBlcnNwZWN0aXZlLiBBcmNoaXZlZDogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMjA1MTE1NDAzL2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMTEvMTEwMjAwMDUuaHRtCj4KPiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCj4gTGljZW5zZTogQ0MtQlktNC4wIOKAlCBodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLwo=
+# Open Source and Linux: 2002 Poster Children for Security Problems
+
+**Aberdeen Group Perspective | November 12, 2002**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | 2002-open-source-and-linux-2002-poster-children-for-sec-587674 |
+| Author(s) | Jim Hurley, Eric Hemmendinger |
+| Date | 2002-11-12 |
+| Type | market-study |
+| Domain | cybersecurity |
+| Methodology | industry-analysis |
+| License | CC-BY-4.0 |
+| Importance | high |
+| Relevance | medium |
+| Prescience | low |
+
+## Abstract
+
+Aberdeen Group analyzed CERT security advisories for the first 10 months of 2002 and found that open source and Linux software accounted for more than half of all advisories, surpassing Microsoft as the leading source of elevated security vulnerabilities. The study argues that the 'poster child' for security glitches had shifted from Microsoft to open source and Linux suppliers, reversing a common perception of that era.
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| data/studies.csv | 1 | Study-level metadata with assessments |
+| data/entities.csv | 4 | Organizations: Aberdeen, CERT/CC, Microsoft, Linux Kernel Community |
+| data/technologies.csv | 4 | Technologies: Linux, Windows, Unix, Open Source (general) |
+| data/observations.csv | 11 | Extracted claims, predictions, and verified outcomes |
+| data/codes.csv | 18 | Controlled vocabulary |
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Prescience: {studies['prescience'].iloc[0]}")
+print(observations.groupby('observation_type').size())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Methodology
+
+This Perspective is an abstract/summary of a full Aberdeen report analyzing CERT/CC security advisory data. The study uses raw advisory count as a proxy for security vulnerability prevalence — a methodology subsequently critiqued as conflating disclosure volume with actual security risk.
+
+## Citation
+
+> Hurley, J., & Hemmendinger, E. (2002, November 12). *Open Source and Linux: 2002 Poster Children for Security Problems*. Aberdeen Group Perspective. Archived: https://web.archive.org/web/20021205115403/http://aberdeen.com:80/ab_abstracts/2002/11/11020005.htm
+>
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/

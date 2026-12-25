@@ -2,7 +2,7 @@ tech_id,tech_name,category,vendor,era,lifecycle_at_study,lifecycle_current,study
 erp,Enterprise Resource Planning (ERP),application,multiple,1990-,mature,unknown,erppsp~1-31f088,Umbrella term for integrated packaged apps covering Finance/Accounting/Manufacturing/HR/Distribution
 sap-r3,SAP R/3,application,SAP AG,1992-,mature,unknown,erppsp~1-31f088,Client/server successor to R/2 mainframe product; dominant ERP platform with >35% market share
 sap-r2,SAP R/2,application,SAP AG,1979-1993,legacy,unknown,erppsp~1-31f088,Mainframe ERP predecessor to R/3; developed by four ex-IBM employees
-sap-asap,AcceleratedSAP (ASAP),framework,SAP AG,1996-,emerging,unknown,erppsp~1-31f088,Rapid implementation methodology added by SAP to address protracted implementation complaints
+acceleratedsap-asap,AcceleratedSAP (ASAP),framework,SAP AG,1996-,emerging,unknown,erppsp~1-31f088,Rapid implementation methodology added by SAP to address protracted implementation complaints
 oracle-erp,Oracle ERP Applications,application,Oracle Corporation,1994-,mature,unknown,erppsp~1-31f088,ERP modules for manufacturing/HR/sales-distribution; tightly integrated with Oracle database
 jde-oneworld,J.D. Edwards OneWorld,application,J.D. Edwards,1996-,emerging,unknown,erppsp~1-31f088,Introduced June 1996; platform-independent; built on CASE technology from 1980s; cross-platform toolset
 peoplesoft-hrms,PeopleSoft HRMS,application,PeopleSoft,1989-,mature,unknown,erppsp~1-31f088,"Market-leading HR management system since 1989; foundation product; expanded into manufacturing, distribution, finance"

@@ -1,1 +1,106 @@
-IyBBcmNoaXZhbCBJbmdlc3Q6IEFiZXJkZWVuIEdyb3VwIEZsYXNoIFJlcG9ydCBvbiBIUCBIaWdoIEF2YWlsYWJpbGl0eSAoMTk5OCkKCioqU3R1ZHkgSUQ6KiogYDE5OTgtaHAtaGlnaC1hdmFpbGFiaWxpdHktYW5kLW1ldGFkYXRhLTdkMTI3NmAKCioqSW5nZXN0IHZlcnNpb246KiogQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKKipHZW5lcmF0ZWQ6KiogMjAyNi0wMy0xNQoKIyMgT3ZlcnZpZXcKClRoaXMgcGFja2FnZSBjb250YWlucyBhIHN0cnVjdHVyZWQsIG1hY2hpbmUtcmVhZGFibGUgYXJjaGl2YWwgZGF0YXNldCBleHRyYWN0ZWQgZnJvbSBhbiBPY3RvYmVyIDE5OTggQWJlcmRlZW4gR3JvdXAgYWR2aXNvcnkgcmVwb3J0IHRvIEhld2xldHQtUGFja2FyZCBvbiBoaWdoIGF2YWlsYWJpbGl0eSAoSEEpIG1hcmtldGluZyBzdHJhdGVneS4gVGhlIHJlcG9ydCBkb2N1bWVudGVkIGZpZWxkIHJlc2VhcmNoIGZpbmRpbmdzLCBjb21wZXRpdGl2ZSBhc3Nlc3NtZW50cywgYW5kIHN0cmF0ZWdpYyByZWNvbW1lbmRhdGlvbnMgZm9yIEhQJ3MgZW50ZXJwcmlzZSBzZXJ2ZXIgSEEgcG9zaXRpb25pbmcgYWNyb3NzIFVuaXggYW5kIFdpbmRvd3MgTlQgcGxhdGZvcm1zLgoKIyMgU291cmNlIERvY3VtZW50CgotICoqVGl0bGU6KiogQWJlcmRlZW4gR3JvdXAgRmxhc2ggUmVwb3J0OiBIaWdoIEF2YWlsYWJpbGl0eSBNYXJrZXRpbmcgTWVzc2FnZXMKLSAqKkRhdGU6KiogT2N0b2JlciAyOCwgMTk5OAotICoqQXV0aG9yczoqKiBQZXRlciBLYXN0bmVyLCBUaG9tYXMgV2lsbG1vdHQsIEpvaG4gTG9nYW4gKEFiZXJkZWVuIEdyb3VwLCBJbmMuKQotICoqSFAgUGFydGljaXBhbnRzOioqIEppbSBNdXJwaHksIEdyYW50IERvZHNvbiwgSm9keSBTdGllbHksIEdhcnkgUHJpY2UsIEJvbm5pZSBSb2dlcnMsIFdlc2xleSBTYXd5ZXIsIEpvaG4gQXR3ZWxsLCBKZW5uaWZlciBDYXJyCi0gKipPcmlnaW5hbCBmaWxlOioqIGAxOTk4IEhQIGhpZ2ggYXZhaWxhYmlsaXR5IGFuZCBtZXRhZGF0YS5wZGZgCgojIyBQYWNrYWdlIENvbnRlbnRzCgpgYGAKLgrilJzilIDilIAgUkVBRE1FLm1kICAgICAgICAgICAgICAgICAgIyBUaGlzIGZpbGUK4pSc4pSA4pSAIGRhdGFwYWNrYWdlLmpzb24gICAgICAgICAgICMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBkZXNjcmlwdG9yCuKUnOKUgOKUgCBkYXRhLwrilIIgICDilJzilIDilIAgc3R1ZGllcy5jc3YgICAgICAgICAgICAjIFN0dWR5IG1ldGFkYXRhICgxIHJvdywgMTYgZmllbGRzKQrilIIgICDilJzilIDilIAgZW50aXRpZXMuY3N2ICAgICAgICAgICAjIE9yZ2FuaXphdGlvbnMgYW5kIHBlb3BsZSAoMTcgZW50aXRpZXMpCuKUgiAgIOKUnOKUgOKUgCB0ZWNobm9sb2dpZXMuY3N2ICAgICAgICMgVGVjaG5vbG9naWVzIGRpc2N1c3NlZCAoMTEgdGVjaG5vbG9naWVzKQrilIIgICDilJzilIDilIAgb2JzZXJ2YXRpb25zLmNzdiAgICAgICAjIEV4dHJhY3RlZCBvYnNlcnZhdGlvbnMgKDM1IG9ic2VydmF0aW9ucykK4pSCICAg4pSU4pSA4pSAIGNvZGVzLmNzdiAgICAgICAgICAgICAgIyBDb2RlIGRlZmluaXRpb25zIGZvciBvYnNlcnZhdGlvbiB0eXBlcywK4pSCICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIyAgIG1ldGhvZG9sb2d5IGNvZGVzLCBhbmQgbGlmZWN5Y2xlIHN0YWdlcwrilJzilIDilIAgc2NoZW1hLwrilIIgICDilJTilIDilIAgc2NoZW1hX29yZy5qc29uICAgICAgICAjIFNjaGVtYS5vcmcgSlNPTi1MRCBtZXRhZGF0YQrilJzilIDilIAgc291cmNlLwrilIIgICDilJTilIDilIAgb3JpZ2luYWxfdGV4dC5tZCAgICAgICAjIEZ1bGwgb3JpZ2luYWwgdGV4dCB3aXRoIGFwcGVuZGVkIG1ldGFkYXRhCuKUlOKUgOKUgCBzY3JpcHRzLwogICAg4pSU4pSA4pSAIGRlbW9fYW5hbHlzaXMucHkgICAgICAgIyBWYWxpZGF0aW9uIGFuZCBhbmFseXNpcyBzY3JpcHQKYGBgCgojIyBEYXRhIFN1bW1hcnkKCnwgVGFibGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBzdHVkaWVzIHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggaW1wb3J0YW5jZSwgcmVsZXZhbmNlLCBhbmQgcHJlc2NpZW5jZSBzY29yZXMgfAp8IGVudGl0aWVzIHwgMTcgfCBPcmdhbml6YXRpb25zIChIUCwgSUJNLCBTdW4sIENvbXBhcSwgZXRjLikgYW5kIGtleSBpbmRpdmlkdWFscyB8CnwgdGVjaG5vbG9naWVzIHwgMTEgfCBUZWNobm9sb2dpZXMgZGlzY3Vzc2VkIChNQy9TZXJ2aWNlR3VhcmQsIFdpbmRvd3MgTlQsIEhQLVVYLCBjbHVzdGVyaW5nLCBldGMuKSB8Cnwgb2JzZXJ2YXRpb25zIHwgMzUgfCBNYXJrZXQgcmVzZWFyY2ggZmluZGluZ3MsIGNvbXBldGl0aXZlIGFzc2Vzc21lbnRzLCBwcmVkaWN0aW9ucywgYW5kIGFjdHVhbCBvdXRjb21lcyB8CnwgY29kZXMgfCAyOCB8IERlZmluaXRpb25zIGZvciBtZXRob2RvbG9neSwgb2JzZXJ2YXRpb24gdHlwZSwgZW50aXR5IHN0YXR1cywgYW5kIGxpZmVjeWNsZSBjb2RlcyB8CgojIyBTY29yaW5nCgp8IERpbWVuc2lvbiB8IFNjb3JlIHwgU3VtbWFyeSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tfC0tLS0tLS0tLXwKfCBJbXBvcnRhbmNlIHwgMC43MiB8IENhcHR1cmVzIGEgcGl2b3RhbCBtb21lbnQgaW4gZW50ZXJwcmlzZSBIQSBzdHJhdGVneSBkdXJpbmcgdGhlIFVuaXgtdG8tTlQgdHJhbnNpdGlvbiB8CnwgUmVsZXZhbmNlIHwgMC41NSB8IEVuZC10by1lbmQgYXZhaWxhYmlsaXR5IHRoaW5raW5nIHByZWZpZ3VyZWQgY2xvdWQtbmF0aXZlIHJlc2lsaWVuY2U7IHNlcnZpY2VzLW92ZXItYm94ZXMgYW50aWNpcGF0ZWQgU1JFIHwKfCBQcmVzY2llbmNlIHwgMC42OCB8IENvcnJlY3RseSBwcmVkaWN0ZWQgTlQgSEEgaW1wcm92ZW1lbnRzLCBlbmQtdG8tZW5kIGRvbWluYW5jZSwgU3VuL0NvbXBhcSB0cmFqZWN0b3JpZXMsIGFuZCBtZXNzYWdpbmcgc2hpZnRzIHwKCiMjIEtleSBUaGVtZXMKCjEuICoqRW5kLXRvLWVuZCB2cy4gYm94LWxldmVsIEhBOioqIFRoZSByZXBvcnQgYXJndWVkIEhQIHNob3VsZCBkaWZmZXJlbnRpYXRlIGJ5IHByb21vdGluZyBob2xpc3RpYywgc3RhY2std2lkZSBhdmFpbGFiaWxpdHkgcmF0aGVyIHRoYW4gc2luZ2xlLXNlcnZlciB1cHRpbWUgLS0gYSBjb25jZXB0IHRoYXQgYmVjYW1lIGZvdW5kYXRpb25hbCBpbiBtb2Rlcm4gZGlzdHJpYnV0ZWQgc3lzdGVtcy4KCjIuICoqUGxhdGZvcm0gY29udmVyZ2VuY2U6KiogVGhlIHRlbnNpb24gYmV0d2VlbiBVbml4IChzdHJvbmcgSEEpIGFuZCBOVCAod2Vha2VyIEhBLCBsYXJnZXIgbWFya2V0KSBmb3Jlc2hhZG93ZWQgZGVjYWRlcyBvZiBwbGF0Zm9ybSBjb252ZXJnZW5jZSBjdWxtaW5hdGluZyBpbiBMaW51eCBkb21pbmFuY2UgYW5kIGNsb3VkIGFic3RyYWN0aW9uLgoKMy4gKipTZXJ2aWNlcyBhcyBjb21wZXRpdGl2ZSBtb2F0OioqIFRoZSBpbnNpZ2h0IHRoYXQgc2VydmljZXMgY29tcG9uZW50cyByYWlzZSB0aGUgYmFyIGZvciBoYXJkd2FyZS1vbmx5IGNvbXBldGl0b3JzIGFudGljaXBhdGVkIHRoZSBpbmR1c3RyeSBzaGlmdCB0b3dhcmQgbWFuYWdlZCBzZXJ2aWNlcywgU1JFLCBhbmQgY2xvdWQgb3BlcmF0aW9ucy4KCjQuICoqTWVzc2FnaW5nIGFuZCBhdWRpZW5jZToqKiBUaGUgcmVjb21tZW5kYXRpb24gdG8gbW92ZSBmcm9tICJmaXZlIG5pbmVzIiBqYXJnb24gdG8gYnVzaW5lc3MtdW5kZXJzdGFuZGFibGUgbGFuZ3VhZ2UgYW50aWNpcGF0ZWQgU0xBLWRyaXZlbiBhbmQgZXJyb3ItYnVkZ2V0LWJhc2VkIGNvbW11bmljYXRpb24gaW4gY2xvdWQgY29tcHV0aW5nLgoKIyMgVXNhZ2UKCiMjIyBRdWljayB2YWxpZGF0aW9uCgpgYGBiYXNoCmNkIC9wYXRoL3RvLzE5OTgtaHAtaGlnaC1hdmFpbGFiaWxpdHktYW5kLW1ldGFkYXRhLTdkMTI3NgpweXRob24zIHNjcmlwdHMvZGVtb19hbmFseXNpcy5weQpgYGAKCiMjIyBMb2FkIGRhdGEgaW4gUHl0aG9uCgpgYGBweXRob24KaW1wb3J0IGNzdgoKd2l0aCBvcGVuKCdkYXRhL29ic2VydmF0aW9ucy5jc3YnLCBuZXdsaW5lPScnLCBlbmNvZGluZz0ndXRmLTgnKSBhcyBmOgogICAgcmVhZGVyID0gY3N2LkRpY3RSZWFkZXIoZikKICAgIGZvciByb3cgaW4gcmVhZGVyOgogICAgICAgIHByaW50KHJvd1snb2JzX2lkJ10sIHJvd1snb2JzZXJ2YXRpb25fdHlwZSddLCByb3dbJ21ldHJpY19uYW1lJ10pCmBgYAoKIyMjIExvYWQgYXMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZQoKYGBgcHl0aG9uCmZyb20gZnJpY3Rpb25sZXNzIGltcG9ydCBQYWNrYWdlCgpwYWNrYWdlID0gUGFja2FnZSgnZGF0YXBhY2thZ2UuanNvbicpCmZvciByZXNvdXJjZSBpbiBwYWNrYWdlLnJlc291cmNlczoKICAgIHByaW50KHJlc291cmNlLm5hbWUsIHJlc291cmNlLnJlYWRfcm93cygpKQpgYGAKCiMjIExpY2Vuc2UKClRoaXMgZGF0YXNldCBpcyByZWxlYXNlZCB1bmRlciBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykuCgojIyBQcm92ZW5hbmNlCgpFeHRyYWN0ZWQgYW5kIHN0cnVjdHVyZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMy4gVGhlIG9yaWdpbmFsIGRvY3VtZW50IHdhcyBhbiBhZHZpc29yeSByZXBvcnQgZnJvbSBBYmVyZGVlbiBHcm91cCB0byBIZXdsZXR0LVBhY2thcmQuIEVudGl0eSBzdGF0dXMgaW5mb3JtYXRpb24gYW5kIGFjdHVhbCBvdXRjb21lIG9ic2VydmF0aW9ucyBhcmUgYmFzZWQgb24gcHVibGljbHkgYXZhaWxhYmxlIGhpc3RvcmljYWwgcmVjb3JkcyBhcyBvZiBNYXJjaCAyMDI2Lgo=
+# Archival Ingest: Aberdeen Group Flash Report on HP High Availability (1998)
+
+**Study ID:** `1998-hp-high-availability-and-metadata-7d1276`
+
+**Ingest version:** Archival Ingest Skill v13
+
+**Generated:** 2026-03-15
+
+## Overview
+
+This package contains a structured, machine-readable archival dataset extracted from an October 1998 Aberdeen Group advisory report to Hewlett-Packard on high availability (HA) marketing strategy. The report documented field research findings, competitive assessments, and strategic recommendations for HP's enterprise server HA positioning across Unix and Windows NT platforms.
+
+## Source Document
+
+- **Title:** Aberdeen Group Flash Report: High Availability Marketing Messages
+- **Date:** October 28, 1998
+- **Authors:** Peter Kastner, Thomas Willmott, John Logan (Aberdeen Group, Inc.)
+- **HP Participants:** Jim Murphy, Grant Dodson, Jody Stiely, Gary Price, Bonnie Rogers, Wesley Sawyer, John Atwell, Jennifer Carr
+- **Original file:** `1998 HP high availability and metadata.pdf`
+
+## Package Contents
+
+```
+.
+├── README.md                  # This file
+├── datapackage.json           # Frictionless Data Package descriptor
+├── data/
+│   ├── studies.csv            # Study metadata (1 row, 16 fields)
+│   ├── entities.csv           # Organizations and people (17 entities)
+│   ├── technologies.csv       # Technologies discussed (11 technologies)
+│   ├── observations.csv       # Extracted observations (35 observations)
+│   └── codes.csv              # Code definitions for observation types,
+│                              #   methodology codes, and lifecycle stages
+├── schema/
+│   └── schema_org.json        # Schema.org JSON-LD metadata
+├── source/
+│   └── original_text.md       # Full original text with appended metadata
+└── scripts/
+    └── demo_analysis.py       # Validation and analysis script
+```
+
+## Data Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies | 1 | Study-level metadata with importance, relevance, and prescience scores |
+| entities | 17 | Organizations (HP, IBM, Sun, Compaq, etc.) and key individuals |
+| technologies | 11 | Technologies discussed (MC/ServiceGuard, Windows NT, HP-UX, clustering, etc.) |
+| observations | 35 | Market research findings, competitive assessments, predictions, and actual outcomes |
+| codes | 28 | Definitions for methodology, observation type, entity status, and lifecycle codes |
+
+## Scoring
+
+| Dimension | Score | Summary |
+|-----------|-------|---------|
+| Importance | 0.72 | Captures a pivotal moment in enterprise HA strategy during the Unix-to-NT transition |
+| Relevance | 0.55 | End-to-end availability thinking prefigured cloud-native resilience; services-over-boxes anticipated SRE |
+| Prescience | 0.68 | Correctly predicted NT HA improvements, end-to-end dominance, Sun/Compaq trajectories, and messaging shifts |
+
+## Key Themes
+
+1. **End-to-end vs. box-level HA:** The report argued HP should differentiate by promoting holistic, stack-wide availability rather than single-server uptime -- a concept that became foundational in modern distributed systems.
+
+2. **Platform convergence:** The tension between Unix (strong HA) and NT (weaker HA, larger market) foreshadowed decades of platform convergence culminating in Linux dominance and cloud abstraction.
+
+3. **Services as competitive moat:** The insight that services components raise the bar for hardware-only competitors anticipated the industry shift toward managed services, SRE, and cloud operations.
+
+4. **Messaging and audience:** The recommendation to move from "five nines" jargon to business-understandable language anticipated SLA-driven and error-budget-based communication in cloud computing.
+
+## Usage
+
+### Quick validation
+
+```bash
+cd /path/to/1998-hp-high-availability-and-metadata-7d1276
+python3 scripts/demo_analysis.py
+```
+
+### Load data in Python
+
+```python
+import csv
+
+with open('data/observations.csv', newline='', encoding='utf-8') as f:
+    reader = csv.DictReader(f)
+    for row in reader:
+        print(row['obs_id'], row['observation_type'], row['metric_name'])
+```
+
+### Load as Frictionless Data Package
+
+```python
+from frictionless import Package
+
+package = Package('datapackage.json')
+for resource in package.resources:
+    print(resource.name, resource.read_rows())
+```
+
+## License
+
+This dataset is released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Provenance
+
+Extracted and structured by Archival Ingest Skill v13. The original document was an advisory report from Aberdeen Group to Hewlett-Packard. Entity status information and actual outcome observations are based on publicly available historical records as of March 2026.

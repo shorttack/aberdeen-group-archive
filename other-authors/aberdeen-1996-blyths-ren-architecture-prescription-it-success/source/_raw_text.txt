@@ -1,0 +1,195 @@
+The Wayback Machine - https://web.archive.org/web/19970604113439/http://www.aberdeen.com:80/secure/proﬁles/blyth/blyth.htm
+
+
+
+
+Blyth Software
+989 East Hillsdale Avenue
+Foster City, CA 94404
+(415) 571-0222
+
+
+                                   Blyth’s REN Architecture: A Prescription for IT Success
+Preface
+Blyth Software’s recently announced application-development architecture is designed to advance today’s client-server applications onto the Internet and Intranet (hereafter ‘Net). Dubbed
+REN, Blyth’s technology architecture and forthcoming products are aimed at mission-critical electronic commerce applications with “Real solutions, Endless possibilities, and No
+boundaries” – hence, the REN architecture. While the REN name might smack of overly cute marketing, the reality bears close examination. Aberdeen Group believes Blyth today has a
+more comprehensive vision of the future – dual application-development environments consisting of both traditional and ‘Net client-server applications – than the company’s competition.
+Successful execution of the REN technology rollout could easily propel Blyth from being a respected but small application development-tool vendor to becoming an IT household name.
+
+Executive Summary
+Blyth is best known today for the OMNIS 7 client-server application-development environment (CADE), and related database and application-management products. The company’s
+customers typically laud Blyth’s products as being industrial-strength and able to handle even very complex business applications. Transparent cross-platform support for Windows, OS/2 and
+Macintosh application clients (and developers) is a Blyth hallmark.
+
+The REN architecture has four major components: development tools, database tools, repository-based application life-cycle management tools, and reusable software components. Each of
+the four architecture components has products for traditional client-server and ‘Net client-server topologies. See Figure 1.
+
+The ‘Net track of the REN architecture bears close examination, as Blyth is innovating in uncharted waters. Most Information Technology (IT) development managers view ‘Net
+development today as largely consisting of HTML page layout and Java applets. Blyth does that and goes way beyond into technology areas that will eventually be recognized as of crucial
+importance for building robust, mission-critical ‘net applications. These ‘Net products extend critical functionality from the traditional client-server development world into the untamed ‘Net
+development frontier. As a result, Blyth’s REN-based products will enable IT developers to readily build and maintain complex ‘Net-enabled applications that have the industrial-strength
+needed for electronic commerce. The ﬁve, ‘Net-enabled products are:
+
+     Web Enabler ™ – Enables applications to easily access ‘Net services such as HTML page creation, electronic mail, news groups, and TCP/IP facilities. Importantly, Web Enabler can
+     connect an application to any ‘Net site and extract information from the site. For example, downloading Federal Express parcel tracking information or using the U.S. post ofﬁce’s zip+4
+     address encoding facilities. Moreover, ‘Net information can be extracted from HTML (e.g., ‘Net page-scraping) and made available to desktop applications and databases;
+
+     OMNIS Data Server ™ – Allows any OMNIS application to serve ‘Net browsers. Typically, the OMNIS application would access data from one or more relational databases and could
+     drive results to either Intranet or Internet applications. There are extensive administration tools;
+
+     Web Vault ™ – A portable database tool that provides secure, scaleable ‘Net queries to databases from any desktop Browser. Web Vault will dramatically reduce the involvement and
+     duplicated efforts of Database Administrators in managing ‘Net-enabled applications that access enterprise data, while still providing robust security and access control;
+
+     Web Manager ™ – A version control and change management system for ‘Net applications that manages all content, including HTML, graphics, CGI scripts, and Java applets. Web site
+     versions can use time-sensitive content publishing that, for example, supports special sale items and prices;
+
+     Weblets ™ – Portable, plug-in objects that promote the rapid assembly of ‘Net applications. Blyth envisions this as a content publishing business for components such as workﬂow, data
+     entry and query, data mining and extraction from ‘Net sites. Both Blyth and third-party publishers will supply the content for Weblets.
+
+     But there is more sizzle to the REN architecture than the ‘Net. Blyth’s traditional client-server software will be extended and enhanced:
+
+     Prometheus – The well-regarded OMNIS 7.3 CADE will be improved this in the next release with new ergonomics, application logic-partitioning across clients and servers, deeper
+     object-orientation, advanced use of templates and wizards, SQL-aware objects, and numerous other enhancements. The Prometheus release pushes the OMNIS toolset clearly into the
+     second-generation CADE space. The goal is greater modularity, extensibility, scaleability, and usability;
+
+     Athena – The Blyth personal relational database will be improved with features that encompass more complete compliance with ANSI RDBMS standards, improved performance, open
+     interfaces for direct database access, improved object-relational support, and ‘Net enablement;
+
+     Zeus – Blyth’s portable tools for managing the life-cycle of application objects gains improved object reuse and deployment optimization, scaleable granularity, an openness as a
+     repository to all object types, and new audit and administration features.
+
+
+Figure 1 – Blyth’s REN Architecture
+While Blyth has made its mark with extraordinary customer loyalty to the OMNIS 7 development tools and ancillary software, Aberdeen sees the future success of the company tied to the
+rapid growth in demand for industrial-strength ‘Net application tools and middleware software that enable electronic commerce in, between, and among organizations. The company is
+positioned to help customers avoid the many enterprise ‘Net train wrecks we envisage as too many developers start coding with woefully immature and inadequate ‘Net tools.
+
+Market Position
+Blyth Software is an international supplier of cross-platform application development solutions for building, deploying, and maintaining client-server applications – with an emphasis on
+electronic commerce. The company was one of the ﬁrst to deliver a cross-platform development tool in the late 1980s and one of the earliest to deliver on Microsoft’s Windows operating
+system. The company’s products are today aimed at complex (i.e., real world) commercial applications, that is, the middle to high end of the client-server development tool market. This
+market is typiﬁed by sophisticated, experienced programmers who value development tools that “feel right” and yet can deliver even difﬁcult application functionality without resorting to
+jury-rigged solutions.
+
+While Blyth is not a household name, the company has built – largely by word of mouth – a sizable list of discerning customers, including Barclay’s Bank, Federal Express, Harvard
+University, Lockheed Martin, and Northern Telecomm. Blyth’s customers and value-added reseller (VAR) partners are typically using Blyth products for mission-critical, bet-the-business
+applications. In the past, most customers have had a client mix of both PCs and Apple Macintosh machines. Blyth shines in such environments because applications are binary compatible
+across hardware platforms and operating systems, lowering deployment and maintenance costs. With the REN architecture, Blyth is extending its development expertise onto ‘Net platforms
+and for the burgeoning ‘Net application market. This strategy is aimed at becoming a recognized leader in the fast-evolving electronic commerce market.
+
+Key Technologies/Products
+Blyth’s ‘Net product initiative stems from the rationale that ‘Net application development, particularly for electronic commerce, requires all of the maturity and robustness found in most of
+today’s client-server products. Blyth is innovating in areas that others do not yet recognize as being a problem.
+
+Web Enabler
+Web Enabler is an extension to the OMNIS 7 environment that provides high-level application programming interfaces (APIs) to ‘Net services. Using the APIs, OMNIS programmers can
+access ‘Net services without knowing exactly how theses services – for example, ‘Net electronic mail – get the job done. While competitors are focusing on mere hypertext markup language
+(HTML) generation, Web Enabler does that and much more:
+
+     ‘Net Protocol Externals: applications can access TCP sockets and establish communications sessions across the ‘Net – for example, for electronic data interchange of invoices;
+
+     The File Transfer Protocol (FTP) lets applications send and receive data ﬁles across the ‘Net and examine remote ﬁle directories;
+
+     Electronic mail protocols include Simple Mail Transport Protocol (SMTP) and Post Ofﬁce Protocol 3 (POP 3) and Multipart Internet Mail Extensions (MIME) for compound
+     documents. The e-mail APIs support sending/receiving e-mail within applications, mail list management, e-mail workﬂow, and the ability to parse (i.e., read and construct) e-mail
+     headers. In short, applications can use e-mail as a way to send and receive information and to communicate from machine to human(s) around an organization;
+
+     Hypertext Transport Protocol (HTTP) is used between Web browsers and ‘Net servers. With Web Enabler, OMNIS applications can now dynamically create or receive Web requests by
+     acting as a Web browser or server – or both. The OMNIS Data Server product is required to serve database requests. HTTP support will allow applications to easily access a site on the
+     Web, retrieve pages, extract data from the pages, and utilize the extracted data in an application. Blyth’s demonstration of this exciting technology used Web Enabler to access the
+     Federal Express parcel-tracking application Web site to obtain and update a database that tracks Blyth’s orders and shipments. Numerous other applications come to mind, limited only
+     by the near inﬁnite content of the Web: stock quotes for portfolio analysis; CNN headlines and the weather forecast for an in-house newspaper; product pricing against an online catalog,
+     etc. This capability could revolutionize activities that are now labor-intensive and routine with OMNIS automated robots extracting free data from the Web;
+
+     HTML support means reports can be generated dynamically as Web pages, accessible by any Web browser. Moreover, OMNIS ‘lists’ (multi-column reports) can become HTML tables;
+
+     Using TCP/IP, APIs support remote procedure calls (RPCs) via sockets, e-mail or HTTP. Thus, the ‘Net becomes an option for the WAN backbone in a distributed system;
+
+     Client forms created with the OMNIS Form Builder can now generate a complete Java equivalent of the automatically generated OMNIS code. This will allow OMNIS applications
+     created with Web Enabler to run on any Java-supported Web browser as well as on selected server platforms.
+
+OMNIS Data Server
+Data Server extends the Web Enabler product for a pure server role. OMNIS Data Server applications can access the OMNIS database or popular relational databases and dynamically
+generate HTML results to Web browsers. This is done with data-driven Common Gateway Interfaces (CGIs), and administered graphically.
+
+Web Vault
+Web Vault is a cross-platform, database middleware product that provides secure, scaleable ‘Net queries to databases from any desktop Browser. Web Vault will dramatically reduce the
+involvement and duplicated efforts of Data Base Admin-istrators (DBAs)in managing ‘Net-enabled applications that access enterprise data, while still providing robust security and access
+control. Web Vault is one of the earliest products that is aimed at signiﬁcant ‘Net challenges: securing and managing a WWW server; writing code that parameterizes and executes queries
+against enterprise databases and formatting results – without opening the databases to outside intrusion; managing internal and external user access privileges; and, serving dynamic data
+from production databases, not just static data via the ‘Net.
+
+Web Vault runs on an NT or Unix server positioned between Web browsers and enterprise databases – including Oracle, SQL Server, and Sybase as well as ODBC access. The DBA
+establishes vistas – user and group privileges – that deﬁne not only the tables that users can see but also down to the column level. This scheme makes it very easy to develop self-tailoring
+Web applications that, for example, show a manager all of the sick time used for the manager’s employees, but restricts individual employees to seeing only their personal sick-time
+utilization.
+Web Vault generates HTML based on production database contents, the vista parameters, and the user’s privileges – and users can even be automatically prompted to supply parameters.
+DBAs will particularly appreciate the ability of Web Vault to populate the vista repository (itself contained in an RDBMS) based on already existing database user security information. This
+should dramatically reduce the trend in ‘Net applications of requiring a whole new security management system – without the DBA budget or inclination to replicate what is already in place
+for client-server applications.
+
+OMNIS Web Manager
+Web Manager is a version control and change management system for ‘Net applications. It manages all content, including HTML, graphics, CGI scripts, and Java applets. The Web Manager
+product will be particularly appreciated by Webmasters – employees who are responsible for building and administering ‘Net sites – because it can consolidate all of the site’s content into a
+single, restorable version. The lack of any Web site pieces will likely cause the whole to fail – just like in a client-server application. Moreover, Web site versions can use time-sensitive
+content publishing that, for example, supports special sale items and prices. This solves a vexing problem for Webmasters who have encountered the fact that ‘Net site content is visible and
+available as soon as it is loaded onto the Web server. This fact has created innumerable problems caused by the need to develop and test new content without ‘publishing’ it.
+
+Weblets
+If applets are application components, then Weblets are application components for ‘Net applications. While Blyth is vague about the details while it sets up distribution channels, the
+technology will be aimed at simplifying ‘Net application development through reusable software components that perform ‘Net application-related functions. Application developers will be
+able to scan Blyth’s on-line catalog of components and see if there is a function available. If there is, the developer can buy the component in a classic economic buy versus make decision.
+Blyth foresees not only the company but also customers and third parties submitting Weblets to the program in return for negotiated payments.
+
+Aberdeen believes there will be an active market in ‘Net components, especially as information-gathering and transaction-completing applications begin harvesting the wealth of information
+now available on the Web. While the Web Enabler product will establish core ‘Net services to applications, Weblets will be more application- and vertical-market speciﬁc.
+
+Where Blyth’s REN Products are Most Effective
+Blyth’s ‘Net products are early entrants in a soon-to-be-explosive market. Aberdeen believes IS professionals will soon be up to their proverbial necks in a swamp of immature ‘Net
+development products. This will cause frustration and prepare the market to favorably view high-end ‘Net development and middleware software such as the REN products.
+
+Blyth is not competing in the highly competitive Web server and HTML page-generation tool markets, wisely choosing to allow customers to use a best-of-breed package from that space.
+Where we see Blyth with the potential to shine is in the still evolving area of mission-critical ‘Net applications, an area that should grow dramatically in 1997 and beyond as ‘Net-enabled
+electronic commerce takes off. The increased emphasis on application-development service and consulting by Blyth meets customers’ needs for help in getting complex projects up and
+running quickly and efﬁciently.
+
+Competition
+Most client-server development tool suppliers have announced plans to generate HTML to a Web browser-client, so Blyth has no uniqueness there. However, we have seen only a couple of
+products with Web Enabler’s functionality for Web services. We believe that Blyth has a twelve month or more advantage on most competitors. Web Vault will compete largely with RDBMS
+suppliers’ proprietary Web server-to-RDBMS solutions, as there are few open products yet for Web data- access middleware. The Web Manager product stakes out a leadership position in the
+Internet version control space. Lastly, Weblets’ success will largely depend on Blyth’s merchandising and distribution execution.
+
+In short, Blyth is early to market with a fairly far-reaching vision of Web development infrastructure, and thus has the early leaders’ ability to inﬂuence and deﬁne the market. While
+competition is sure to come, the company has the opportunity to carve out a long-term, best-of-breed position.
+
+Aberdeen Conclusions
+Aberdeen has been impressed by the satisfaction levels of large enterprises who have successfully developed bet-the-business client-server applications using Blyth’s OMNIS application
+development environment. By focusing on the high-end commercial developer and on the application-development life-cycle, Blyth has established itself as a quality – but small – supplier
+of development software tools. The next generation of OMNIS tools will extend OMNIS with signiﬁcant ease of use and ease of development features, including such high-end capabilities
+as application partitioning.
+
+Blyth’s success in the past in the client-server market has been inhibited by less than stellar distribution and marketing. This time around, the rapid and unexpected growth of the ‘Net means
+the company has an essentially untapped market with a demonstrable need for the kind of products that are built around the REN architecture. Blyth needs to ensure that ‘Net developers will
+know enough to beat a path to the company’s doorstep.
+
+The REN architecture extends Blyth’s vision across the burgeoning Internet/Intranet market and opens up access into electronic commerce. We believe Blyth has foreseen a variety of major
+development roadblocks that will likely impede many corporate developers who rush off willy nilly to build ‘Net applications. By proselytizing that “’Net development demands the same
+application development rigors and classes of tools as client-server”, Blyth has an enormous opportunity for success with the REN products.
+
+
+
+
+   AberdeenGroup , Inc.           Contact: Susan Rinehart
+   One Boston Place               Voice: 617.854.5212
+   Boston, Massachusetts          Fax: 617.723.7897
+   02108 USA                      Email: rinehart@aberdeen.com
+
+
+The trademarks and registered trademarks of the corporations mentioned in this publication are the property of their respective holders. Unless otherwise noted, the entire contents of this publication are copyrighted by Aberdeen
+Group, Inc. and may not be reproduced, stored in a retrieval system, or transmitted in any form or by any means without prior written consent of the publisher.
+
+Copyright © 1996 Aberdeen Group, Inc., Boston, Massachussetts
+This Document is for Electronic Distribution Only
+            -- DO NOT COPY --
+

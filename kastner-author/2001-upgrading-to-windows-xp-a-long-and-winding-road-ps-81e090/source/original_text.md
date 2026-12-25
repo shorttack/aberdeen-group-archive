@@ -1,1 +1,103 @@
-IyBVcGdyYWRpbmcgdG8gV2luZG93cyBYUDogQSBMb25nIGFuZCBXaW5kaW5nIFJvYWQKCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIwOTE2MDM0MTU2L2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDEvMTEvMTEwMTAwMTMuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMjAwMS0xMS0wMQo+IEF1dGhvcjogUGV0ZXIgUy4gS2FzdG5lcgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKkluU2lnaHQ6IE1pY3Jvc29mdCBDb3Jwb3JhdGlvbioqCgoqKlVwZ3JhZGluZyB0byBXaW5kb3dzIFhQOiBBIExvbmcgYW5kIFdpbmRpbmcgUm9hZCoqCgoqTm92ZW1iZXIgMjAwMSoKCldpdGggdGhlIGxvbmctYW50aWNpcGF0ZWQgbGF1bmNoIG9mIE1pY3Jvc29mdCdzIFdpbmRvd3MgWFAgb3BlcmF0aW5nIHN5c3RlbSDigJQgYmFja2VkIGJ5IGEgJDIwMCBtaWxsaW9uIG1hcmtldGluZyBwcm9ncmFtIOKAlCB0ZWNobm9sb2dpc3RzIG1heSBiZSB0ZW1wdGVkIHRvIHVwZ3JhZGUgdGhlaXIgZXhpc3RpbmcgbWFjaGluZXMuIFdpdGggYW4gWFAgdXBncmFkZSwgdXNlcnMgd2lsbCBnZXQgdGhlIGVudGVycHJpc2Ugc3RhYmlsaXR5IGFuZCBzcGVlZCBvZiBXaW5kb3dzIDIwMDAgd2hpbGUgZW5qb3lpbmcgYSByYWZ0IG9mIG5ldyBmZWF0dXJlcyBzdXBwb3J0aW5nIGF1ZGlvIGFuZCB2aXN1YWwgZGlnaXRhbCBtZWRpYSBhbmQgbmV0d29ya2luZy4KCkhvd2V2ZXIsIG91ciBleHBlcmllbmNlcyB3aXRoIHVwZ3JhZGluZyBQQ3MgdG8gV2luZG93cyBYUCDigJQgZG9jdW1lbnRlZCBpbiB0aGlzIEluU2lnaHQg4oCUIG1ha2UgdXMgcmVjb21tZW5kIHN1Y2ggYW4gdXBncmFkZSBvbmx5IGlmIGl0IGlzIHBlcmZvcm1lZCBieSBhIGdvb2QgdGVjaG5pY2lhbi4gTW9zdCBjb25zdW1lcnMgYW5kIHNtYWxsIGJ1c2luZXNzZXMgdGhhdCB3YW50IG9yIG5lZWQgdGhlIGV4Y2VsbGVudCBjYXBhYmlsaXRpZXMgb2YgV2luZG93cyBYUCBzaG91bGQgb3B0IGZvciBhIGZhY3RvcnktaW5zdGFsbGVkIHZlcnNpb24gb24gYSBuZXcgUEMg4oCUIHdoaWNoLCBjb3N0aW5nIGFyb3VuZCAkMSwwMDAsIHNob3VsZCBiZSBhIGJhcmdhaW4uCgpQZXRlciBLYXN0bmVyCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKKipLZXl3b3JkczoqKiBNaWNyb3NvZnQsIFdpbmRvd3MsIG9wZXJhdGluZyBzeXN0ZW1zLCB3aXJlbGVzcywgTEFOLCBzbWFsbCBvZmZpY2UsIGhvbWUgb2ZmaWNlLCBTT0hPLCBtZWRpYSBwbGF5ZXIsIHVzZXIgZXhwZXJpZW5jZSwgV2luZG93cyBYUCwgQWdlcmUsIE9yaW5vY28sIFdFUCwgSW50ZWwsIENvbXBhcSwgRGVsbCwgSGV3bGV0dC1QYWNrYXJkLCBJQk0KCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAxIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMS11cGdyYWRpbmctdG8td2luZG93cy14cC1hLWxvbmctYW5kLXdpbmRpbmctcm9hZC1wcy04MWUwOTAgfAp8IHRpdGxlIHwgVXBncmFkaW5nIHRvIFdpbmRvd3MgWFA6IEEgTG9uZyBhbmQgV2luZGluZyBSb2FkIHwKfCBhdXRob3IgfCBQZXRlciBTLiBLYXN0bmVyIHwKfCBkYXRlIHwgMjAwMS0xMS0wMSB8CnwgdHlwZSB8IG1hcmtldC1zdHVkeSB8Cnwgc3ViamVjdF9kb21haW4gfCBkZXNrdG9wLWNvbXB1dGluZyB8CnwgbWV0aG9kb2xvZ3kgfCBmaWVsZC1yZXNlYXJjaCB8Cnwgc291cmNlX2ZpbGUgfCAyMDAxIFVwZ3JhZGluZyB0byBXaW5kb3dzIFhQXyBBIExvbmcgYW5kIFdpbmRpbmcgUm9hZCBQU0sucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKUHVibGlzaGVkIGF0IHRoZSBsYXVuY2ggb2YgV2luZG93cyBYUCBpbiBOb3ZlbWJlciAyMDAxLCB0aGlzIEFiZXJkZWVuIEluU2lnaHQgZG9jdW1lbnRzIFBldGVyIEthc3RuZXIncyBmaXJzdGhhbmQgZXhwZXJpZW5jZSB1cGdyYWRpbmcgUENzIHRvIFdpbmRvd3MgWFAuIFRoZSBzdHVkeSBjb25jbHVkZXMgdGhhdCB1cGdyYWRpbmcgZXhpc3RpbmcgbWFjaGluZXMgaXMgYWR2aXNhYmxlIG9ubHkgZm9yIHNraWxsZWQgdGVjaG5pY2lhbnMsIGFuZCByZWNvbW1lbmRzIHRoYXQgbW9zdCBjb25zdW1lcnMgYW5kIHNtYWxsIGJ1c2luZXNzZXMgb2J0YWluIFdpbmRvd3MgWFAgcHJlLWluc3RhbGxlZCBvbiBhIG5ldyBQQyBhdCBhcHByb3hpbWF0ZWx5ICQxLDAwMC4gVGhlIHN0dWR5IGlzIG5vdGFibGUgZm9yIGV2YWx1YXRpbmcgWFAncyB3aXJlbGVzcyBuZXR3b3JraW5nIHN1cHBvcnQgKEFnZXJlL09SaU5PQ08pLCBtZWRpYSBjYXBhYmlsaXRpZXMsIGFuZCBTT0hPIGFwcGxpY2FiaWxpdHkuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgUHVibGlzaGVkIGF0IFdpbmRvd3MgWFAncyBjb25zdW1lciBsYXVuY2ggYWxvbmdzaWRlIGEgJDIwME0gTWljcm9zb2Z0IG1hcmtldGluZyBjYW1wYWlnbjsgcHJvdmlkZWQgcmFyZSBjcml0aWNhbCBpbmRlcGVuZGVudCB1cGdyYWRlIGd1aWRhbmNlIGF0IGEgdGltZSB3aGVuIGVudGh1c2lhc20gd2FzIGhpZ2guIEFiZXJkZWVuJ3MgY2F1dGlvdXMgcmVjb21tZW5kYXRpb24gY2FycmllZCBzaWduaWZpY2FudCB3ZWlnaHQuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgV2luZG93cyBYUCByZWFjaGVkIGVuZC1vZi1zdXBwb3J0IGluIEFwcmlsIDIwMTQ7IHNwZWNpZmljIHVwZ3JhZGUgZ3VpZGFuY2UgaXMgb2Jzb2xldGUuIEhvd2V2ZXIgdGhlIGZpcnN0LXBlcnNvbiBmaWVsZC10ZXN0aW5nIG1ldGhvZG9sb2d5IHJlbWFpbnMgYSB1c2VmdWwgbW9kZWwgZm9yIE9TIG1pZ3JhdGlvbiBhZHZpc29yaWVzLiB8CnwgKipQcmVzY2llbmNlKiogfCBoaWdoIHwgVGhlIHByZWRpY3Rpb24gdGhhdCBtb3N0IHVzZXJzIHNob3VsZCBidXkgbmV3IFhQIGhhcmR3YXJlIHJhdGhlciB0aGFuIHVwZ3JhZGUgcHJvdmVkIGVudGlyZWx5IGNvcnJlY3Q7IFhQIHJhbiBzdWNjZXNzZnVsbHkgb24gbmV3IGhhcmR3YXJlIGZvciBvdmVyIGEgZGVjYWRlIGJlZm9yZSBFT0wgaW4gMjAxNC4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiBOZXcgUEMgYXMgcHJpbWFyeSBYUCBkZWxpdmVyeSB2ZWhpY2xlCi0gKipDbGFpbWVkOioqIEZhY3RvcnktaW5zdGFsbGVkIFhQIG9uIG5ldyBoYXJkd2FyZSB3aWxsIGJlIHRoZSBkb21pbmFudCBhZG9wdGlvbiBwYXRoIGZvciBtb3N0IHVzZXJzCi0gKipZZWFyOioqIDIwMDEKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogV2luZG93cyBYUCBlbmQgb2YgbGlmZQotICoqUmVzdWx0OioqIFdpbmRvd3MgWFAgcmVhY2hlZCBlbmQgb2YgZXh0ZW5kZWQgc3VwcG9ydCBBcHJpbCA4IDIwMTQ7IHJhbiBmb3IgMTMgeWVhcnMg4oCUIHN1YnN0YW50aWFsbHkgb24gbmV3IGhhcmR3YXJlIGFzIHByZWRpY3RlZDsgWFAgcGVha2VkIGF0IH43NiUgZGVza3RvcCBtYXJrZXQgc2hhcmUgY2lyY2EgMjAwNwotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogVXBncmFkZSBwYXRoIGxhcmdlbHkgYWJhbmRvbmVkIGJ5IGNvbnN1bWVyczsgT0VNIGZhY3RvcnktaW5zdGFsbCBkb21pbmF0ZWQKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICgxMCkKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIZlMgUmVzZWFyY2ggLyBPbWRpYSB8CnwgUGV0ZXIgS2FzdG5lciB8IHBlcnNvbiB8IGFjdGl2ZSB8IOKAlCB8CnwgTWljcm9zb2Z0IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgQWdlcmUgU3lzdGVtcyB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IExTSSBDb3Jwb3JhdGlvbiB8CnwgT1JpTk9DTyAoUHJveGltKSB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IFByb3hpbSBXaXJlbGVzcyB8CnwgSW50ZWwgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBDb21wYXEgQ29tcHV0ZXIgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBIUCB8CnwgRGVsbCBUZWNobm9sb2dpZXMgfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBIZXdsZXR0LVBhY2thcmQgQ29tcGFueSB8IGNvbXBhbnkgfCBhY3RpdmUgfCBIUCBJbmMuIC8gSFBFIHwKfCBJQk0gQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKCiMjIyBUZWNobm9sb2dpZXMgUmVmZXJlbmNlZCAoNSkKCnwgVGVjaG5vbG9neSB8IENhdGVnb3J5IHwgVmVuZG9yIHwgTGlmZWN5Y2xlIChhdCBzdHVkeSkgfCBMaWZlY3ljbGUgKGN1cnJlbnQpIHwKfC0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18CnwgV2luZG93cyBYUCB8IHBsYXRmb3JtIHwgTWljcm9zb2Z0IHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgV2luZG93cyAyMDAwIHwgcGxhdGZvcm0gfCBNaWNyb3NvZnQgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgV0VQIHwgcHJvdG9jb2wgfCBJRUVFIHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgT1JpTk9DTyBXaXJlbGVzcyBMQU4gfCBwbGF0Zm9ybSB8IEFnZXJlIFN5c3RlbXMgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgV2luZG93cyBNZWRpYSBQbGF5ZXIgfCBhcHBsaWNhdGlvbiB8IE1pY3Jvc29mdCB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTIKLSBCeSB0eXBlOiBtYXJrZXQtZGF0YSAoMiksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoNCksIGV4cGVydC1vcGluaW9uICgxKSwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDEpLCB2aWFiaWxpdHktcHJlZGljdGlvbiAoMSksIGFjdHVhbC1vdXRjb21lICgyKSwgZnJhbWV3b3JrLWZhY3RvciAoMCkK
+# Upgrading to Windows XP: A Long and Winding Road
+
+> Archived from: https://web.archive.org/web/20020916034156/http://aberdeen.com:80/ab_abstracts/2001/11/11010013.htm
+> Original publication date: 2001-11-01
+> Author: Peter S. Kastner
+
+---
+
+## Original Document Text
+
+**InSight: Microsoft Corporation**
+
+**Upgrading to Windows XP: A Long and Winding Road**
+
+*November 2001*
+
+With the long-anticipated launch of Microsoft's Windows XP operating system — backed by a $200 million marketing program — technologists may be tempted to upgrade their existing machines. With an XP upgrade, users will get the enterprise stability and speed of Windows 2000 while enjoying a raft of new features supporting audio and visual digital media and networking.
+
+However, our experiences with upgrading PCs to Windows XP — documented in this InSight — make us recommend such an upgrade only if it is performed by a good technician. Most consumers and small businesses that want or need the excellent capabilities of Windows XP should opt for a factory-installed version on a new PC — which, costing around $1,000, should be a bargain.
+
+Peter Kastner
+
+*Click here to read this report*
+
+**Keywords:** Microsoft, Windows, operating systems, wireless, LAN, small office, home office, SOHO, media player, user experience, Windows XP, Agere, Orinoco, WEP, Intel, Compaq, Dell, Hewlett-Packard, IBM
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090 |
+| title | Upgrading to Windows XP: A Long and Winding Road |
+| author | Peter S. Kastner |
+| date | 2001-11-01 |
+| type | market-study |
+| subject_domain | desktop-computing |
+| methodology | field-research |
+| source_file | 2001 Upgrading to Windows XP_ A Long and Winding Road PSK.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Published at the launch of Windows XP in November 2001, this Aberdeen InSight documents Peter Kastner's firsthand experience upgrading PCs to Windows XP. The study concludes that upgrading existing machines is advisable only for skilled technicians, and recommends that most consumers and small businesses obtain Windows XP pre-installed on a new PC at approximately $1,000. The study is notable for evaluating XP's wireless networking support (Agere/ORiNOCO), media capabilities, and SOHO applicability.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published at Windows XP's consumer launch alongside a $200M Microsoft marketing campaign; provided rare critical independent upgrade guidance at a time when enthusiasm was high. Aberdeen's cautious recommendation carried significant weight. |
+| **Relevance** | medium | Windows XP reached end-of-support in April 2014; specific upgrade guidance is obsolete. However the first-person field-testing methodology remains a useful model for OS migration advisories. |
+| **Prescience** | high | The prediction that most users should buy new XP hardware rather than upgrade proved entirely correct; XP ran successfully on new hardware for over a decade before EOL in 2014. |
+
+### Prescience Detail
+
+**Prediction 1:** New PC as primary XP delivery vehicle
+- **Claimed:** Factory-installed XP on new hardware will be the dominant adoption path for most users
+- **Year:** 2001
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Windows XP end of life
+- **Result:** Windows XP reached end of extended support April 8 2014; ran for 13 years — substantially on new hardware as predicted; XP peaked at ~76% desktop market share circa 2007
+- **Confidence:** verified
+- **Notes:** Upgrade path largely abandoned by consumers; OEM factory-install dominated
+
+### Entities Referenced (10)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | HfS Research / Omdia |
+| Peter Kastner | person | active | — |
+| Microsoft Corporation | company | active | — |
+| Agere Systems | company | acquired | LSI Corporation |
+| ORiNOCO (Proxim) | company | acquired | Proxim Wireless |
+| Intel Corporation | company | active | — |
+| Compaq Computer Corporation | company | acquired | HP |
+| Dell Technologies | company | active | — |
+| Hewlett-Packard Company | company | active | HP Inc. / HPE |
+| IBM Corporation | company | active | — |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Windows XP | platform | Microsoft | emerging | obsolete |
+| Windows 2000 | platform | Microsoft | mature | obsolete |
+| WEP | protocol | IEEE | emerging | obsolete |
+| ORiNOCO Wireless LAN | platform | Agere Systems | mature | obsolete |
+| Windows Media Player | application | Microsoft | emerging | active |
+
+### Observation Summary
+
+- Total observations: 12
+- By type: market-data (2), technology-assessment (4), expert-opinion (1), strategy-classification (1), viability-prediction (1), actual-outcome (2), framework-factor (0)

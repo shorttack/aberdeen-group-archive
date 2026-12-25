@@ -1,1 +1,92 @@
-IyBPcmFjbGUgRGF0YSBNYXJ0IFN1aXRlIGZvciBOVDogSGl0dGluZyBUaGUgTWFzcy1NYXJrZXQgU3dlZXQgU3BvdAoKKipBcmNoaXZhbCBEYXRhc2V0IOKAlCBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaCwgMTk5NyoqCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDE5OTctb3JhY2xlLWRhdGEtbWFydC1zdWl0ZS1mb3ItbnQtOTI2ODQ1IHwKfCAqKlRpdGxlKiogfCBPcmFjbGUgRGF0YSBNYXJ0IFN1aXRlIGZvciBOVDogSGl0dGluZyBUaGUgTWFzcy1NYXJrZXQgU3dlZXQgU3BvdCB8CnwgKipBdXRob3IqKiB8IEFiZXJkZWVuIEdyb3VwIHwKfCAqKkRhdGUqKiB8IDE5OTctMDYtMDQgfAp8ICoqVHlwZSoqIHwgbWFya2V0LXN0dWR5IHwKfCAqKlN1YmplY3QgRG9tYWluKiogfCBkYXRhLXdhcmVob3VzaW5nIHwKfCAqKk1ldGhvZG9sb2d5KiogfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBleHBlcnQtb3BpbmlvbiB8CnwgKipTb3VyY2UgRmlsZSoqIHwgMTk5NyBPcmFjbGUgRGF0YSBNYXJ0IFN1aXRlIGZvciBOVCBwci5wZGYgfAp8ICoqTGljZW5zZSoqIHwgQ0MtQlktNC4wIHwKfCAqKldheWJhY2sgVVJMKiogfCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTMwMTgvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzLzE5OTcvb3JhY2xlL2JvZHkuaHRtIHwKCi0tLQoKIyMgQWJzdHJhY3QKClRoaXMgMTk5NyBBYmVyZGVlbiBHcm91cCBwcm9maWxlIGV2YWx1YXRlcyBPcmFjbGUncyBEYXRhIE1hcnQgU3VpdGUgZm9yIE5ULCBhIHByZS1wYWNrYWdlZCBkYXRhIG1hcnQgc29sdXRpb24gZGVzaWduZWQgdG8gbG93ZXIgY29zdCBhbmQgY29tcGxleGl0eSBiYXJyaWVycyBmb3IgbGluZS1vZi1idXNpbmVzcyBtYW5hZ2Vycy4gVGhlIHN0dWR5IGFyZ3VlcyB0aGF0IE9yYWNsZSdzIGJ1bmRsZWQgYXBwcm9hY2jigJRjb21iaW5pbmcgZGF0YWJhc2UsIEVUTCwgT0xBUCwgcXVlcnkgdG9vbHMsIGFuZCBhZG1pbmlzdHJhdGlvbiBpbnRvIGEgc2luZ2xlIE5ULW5hdGl2ZSBwYWNrYWdl4oCUcG9zaXRpb25zIGl0IHRvIGNhcHR1cmUgdGhlIGVtZXJnaW5nIG1hc3MtbWFya2V0IGZvciBkZXBhcnRtZW50YWwgZGF0YSB3YXJlaG91c2luZy4gQWJlcmRlZW4gcmF0ZXMgdGhlIHByb2R1Y3QgaGlnaGx5IGZvciBjb3N0LW9mLW93bmVyc2hpcCBhZHZhbnRhZ2VzIG92ZXIgYWQgaG9jIHRvb2wtaW50ZWdyYXRpb24gYXBwcm9hY2hlcy4KCi0tLQoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgQWJlcmRlZW4ncyBlbmRvcnNlbWVudCBvZiBhIHByZS1wYWNrYWdlZCBkYXRhIG1hcnQgb24gTlQgY2FycmllZCBzaWduaWZpY2FudCB3ZWlnaHQgaW4gMTk5NyB3aGVuIGZyYWdtZW50ZWQsIGV4cGVuc2l2ZSBjdXN0b20gaW1wbGVtZW50YXRpb25zIGRvbWluYXRlZCB0aGUgbWFya2V0OyB0aGlzIHN0dWR5IGhlbHBlZCB2YWxpZGF0ZSB0aGUgZW1lcmdpbmcgY29uY2VwdCBvZiBkYXRhIG1hcnQgYXBwbGlhbmNlcy4gfAp8ICoqUmVsZXZhbmNlKiogfCBtZWRpdW0gfCBUaGUgYW5hbHl0aWNhbCBmcmFtZXdvcmsgZGlzdGluZ3Vpc2hpbmcgaW50ZWdyYXRlZCBkYXRhIG1hcnQgc3VpdGVzIGZyb20gYWQgaG9jIHRvb2wgYXNzZW1ibGllcyByZW1haW5zIHJlbGV2YW50IHRvIG1vZGVybiBjbG91ZCBkYXRhIHdhcmVob3VzZSBzZWxlY3Rpb24sIHRob3VnaCBzcGVjaWZpYyBPcmFjbGUgTlQgcHJvZHVjdCBkZXRhaWxzIGFyZSBkYXRlZC4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IFRoZSBzdHVkeSdzIHByZWRpY3Rpb24gdGhhdCBwcmUtcGFja2FnZWQgZGF0YSBtYXJ0cyB3b3VsZCBkb21pbmF0ZSBvdmVyIGN1c3RvbS1hc3NlbWJsZWQgc29sdXRpb25zIHByb3ZlZCBjb3JyZWN04oCUbW9kZXJuIGNsb3VkIGRhdGEgd2FyZWhvdXNlcyAoU25vd2ZsYWtlLCBSZWRzaGlmdCwgQmlnUXVlcnkpIGFsbCBmb2xsb3cgdGhlIGludGVncmF0ZWQtc3VpdGUgbW9kZWwgQWJlcmRlZW4gZW5kb3JzZWQuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IFN0dWRpZXMgfCBkYXRhL3N0dWRpZXMuY3N2IHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIHdpdGggcmF0aW5ncyB8CnwgRW50aXRpZXMgfCBkYXRhL2VudGl0aWVzLmNzdiB8IDkgfCBDb21wYW5pZXMgYW5kIG9yZ2FuaXphdGlvbnMgfAp8IFRlY2hub2xvZ2llcyB8IGRhdGEvdGVjaG5vbG9naWVzLmNzdiB8IDggfCBUZWNobm9sb2dpZXMgcmVmZXJlbmNlZCB8CnwgT2JzZXJ2YXRpb25zIHwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMjAgfCBBbmFseXRpY2FsIG9ic2VydmF0aW9ucyBhbmQgcHJlZGljdGlvbnMgfAp8IENvZGVzIHwgZGF0YS9jb2Rlcy5jc3YgfCAyMCB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSB8CgotLS0KCiMjIFF1aWNrIExvYWQgKFB5dGhvbikKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCgpzdHVkaWVzID0gcGQucmVhZF9jc3YoJ2RhdGEvc3R1ZGllcy5jc3YnKQplbnRpdGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL2VudGl0aWVzLmNzdicpCnRlY2hub2xvZ2llcyA9IHBkLnJlYWRfY3N2KCdkYXRhL3RlY2hub2xvZ2llcy5jc3YnKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2NzdignZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykKY29kZXMgPSBwZC5yZWFkX2NzdignZGF0YS9jb2Rlcy5jc3YnKQoKcHJpbnQoZiJTdHVkeToge3N0dWRpZXNbJ3RpdGxlJ10uaWxvY1swXX0iKQpwcmludChmIkVudGl0aWVzOiB7bGVuKGVudGl0aWVzKX0iKQpwcmludChmIk9ic2VydmF0aW9uczoge2xlbihvYnNlcnZhdGlvbnMpfSIpCmBgYAoKLS0tCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCj4gQWJlcmRlZW4gR3JvdXAuICgxOTk3KS4gKk9yYWNsZSBEYXRhIE1hcnQgU3VpdGUgZm9yIE5UOiBIaXR0aW5nIFRoZSBNYXNzLU1hcmtldCBTd2VldCBTcG90Ki4gQWJlcmRlZW4gR3JvdXAgUmVzZWFyY2guCj4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMzAxOC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny9vcmFjbGUvYm9keS5odG0KPiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCgotLS0KCiMjIE1ldGhvZG9sb2d5CgpUaGlzIHByb2ZpbGUgd2FzIHByb2R1Y2VkIHVzaW5nIEFiZXJkZWVuIEdyb3VwJ3Mgc3RhbmRhcmQgdmVuZG9yLWFzc2Vzc21lbnQgbWV0aG9kb2xvZ3k6IHN0cnVjdHVyZWQgcHJvZHVjdCBldmFsdWF0aW9uIGFnYWluc3QgZGVmaW5lZCBjcml0ZXJpYSwgY29tcGV0aXRpdmUgbGFuZHNjYXBlIGJlbmNobWFya2luZywgYW5kIHRvdGFsIGNvc3Qgb2Ygb3duZXJzaGlwIGFuYWx5c2lzLiBUaGUgc3R1ZHkgcmVmbGVjdHMgQWJlcmRlZW4ncyBhbmFseXN0IG9waW5pb24gYXMgb2YgbWlkLTE5OTcuCgotLS0KCipBcmNoaXZlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzIOKAlCAyMDI2LTAzLTE1Kgo=
+# Oracle Data Mart Suite for NT: Hitting The Mass-Market Sweet Spot
+
+**Archival Dataset — Aberdeen Group Research, 1997**
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 1997-oracle-data-mart-suite-for-nt-926845 |
+| **Title** | Oracle Data Mart Suite for NT: Hitting The Mass-Market Sweet Spot |
+| **Author** | Aberdeen Group |
+| **Date** | 1997-06-04 |
+| **Type** | market-study |
+| **Subject Domain** | data-warehousing |
+| **Methodology** | industry-analysis, competitive-profiling, expert-opinion |
+| **Source File** | 1997 Oracle Data Mart Suite for NT pr.pdf |
+| **License** | CC-BY-4.0 |
+| **Wayback URL** | https://web.archive.org/web/19970604113018/http://www.aberdeen.com:80/secure/profiles/1997/oracle/body.htm |
+
+---
+
+## Abstract
+
+This 1997 Aberdeen Group profile evaluates Oracle's Data Mart Suite for NT, a pre-packaged data mart solution designed to lower cost and complexity barriers for line-of-business managers. The study argues that Oracle's bundled approach—combining database, ETL, OLAP, query tools, and administration into a single NT-native package—positions it to capture the emerging mass-market for departmental data warehousing. Aberdeen rates the product highly for cost-of-ownership advantages over ad hoc tool-integration approaches.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Aberdeen's endorsement of a pre-packaged data mart on NT carried significant weight in 1997 when fragmented, expensive custom implementations dominated the market; this study helped validate the emerging concept of data mart appliances. |
+| **Relevance** | medium | The analytical framework distinguishing integrated data mart suites from ad hoc tool assemblies remains relevant to modern cloud data warehouse selection, though specific Oracle NT product details are dated. |
+| **Prescience** | high | The study's prediction that pre-packaged data marts would dominate over custom-assembled solutions proved correct—modern cloud data warehouses (Snowflake, Redshift, BigQuery) all follow the integrated-suite model Aberdeen endorsed. |
+
+---
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | data/studies.csv | 1 | Study-level metadata with ratings |
+| Entities | data/entities.csv | 9 | Companies and organizations |
+| Technologies | data/technologies.csv | 8 | Technologies referenced |
+| Observations | data/observations.csv | 20 | Analytical observations and predictions |
+| Codes | data/codes.csv | 20 | Controlled vocabulary |
+
+---
+
+## Quick Load (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+entities = pd.read_csv('data/entities.csv')
+technologies = pd.read_csv('data/technologies.csv')
+observations = pd.read_csv('data/observations.csv')
+codes = pd.read_csv('data/codes.csv')
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Entities: {len(entities)}")
+print(f"Observations: {len(observations)}")
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. (1997). *Oracle Data Mart Suite for NT: Hitting The Mass-Market Sweet Spot*. Aberdeen Group Research.
+> Archived: https://web.archive.org/web/19970604113018/http://www.aberdeen.com:80/secure/profiles/1997/oracle/body.htm
+> Dataset DOI: [pending Zenodo deposit]
+
+---
+
+## Methodology
+
+This profile was produced using Aberdeen Group's standard vendor-assessment methodology: structured product evaluation against defined criteria, competitive landscape benchmarking, and total cost of ownership analysis. The study reflects Aberdeen's analyst opinion as of mid-1997.
+
+---
+
+*Archived by Archival Ingest Skill v13 — 2026-03-15*

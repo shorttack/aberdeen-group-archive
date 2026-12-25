@@ -1,0 +1,319 @@
+The Wayback Machine - https://web.archive.org/web/19970604112905/http://www.aberdeen.com:80/secure/proﬁles/1997/hpand/body.htm
+
+
+
+
+                                                  HP's Andover Working Group Makes Signiﬁcant
+                                                  Headway
+                                                  in Establishing Interoperability in Healthcare
+                                                  Computing
+                                                  April 7, 1997 - Hewlett-Packard recently announced the 1996 accomplishments
+                                                  of The Andover Working Group, an initiative comprised of technology
+                                                  suppliers, medical equipment vendors, pharmaceutical companies and
+                                                  healthcare providers. Increasing competitive pressures in healthcare are putting
+                                                  a premium on information availability and the effective implementation of
+                                                  information systems standards. The Andover Working Group is bringing long-
+                                                  awaited standards-based interoperability to the healthcare industry. Since its
+                                                  inception in March 1996, the Group's mantra has been to enhance and improve
+                                                  existing information interchange standards. Aberdeen believes that the Group's
+                                                  efforts promise to vastly improve the ﬂow of data across the healthcare
+                                                  continuum - all contributing to a higher level of care quality and reduced costs.
+
+                                                  HP spearheaded the Andover Working Group's launch and the company's strong
+                                                  leadership has helped the Group grow in both size and inﬂuence. Several key
+                                                  objectives have been reached by the Andover Working Group in the past 12
+                                                  months. They include:
+
+                                                       • Delivering on the Promise - Alpha software for the HL7 standard was
+                                                       distributed to core members in August as promised, and the ﬁrst proof-of-
+                                                       concept demonstration took place as planned in October. HP's ability to
+                                                       create a truly collaborative environment among the Group's core members
+                                                       was a key success factor in its ability to meet all release dates.
+
+                                                       • Exponential Membership Growth - Today the Andover Working Group is
+                                                       comprised of 18 core members and nearly 200 supporting members - up
+                                                       from 12 and 18 respectively in March 1996. Just as important, its members
+                                                       represent a wide range of healthcare market segments and include
+                                                       numerous inﬂuential market leaders such as Eli Lilly, Andersen
+                                                       Consulting, MedicaLogic, and Beth Israel Deaconess Medical Center, with
+                                                       Microsoft on board as a supporting member.
+
+                                                       • Setting the Stage for Tomorrow - While establishing a solid technical
+                                                       foundation and garnering signiﬁcant industry support in 1996, the Group
+                                                       also set its sights on two additional standards initiatives for 1997 that
+                                                       include DICOM for imaging and IEEE MIB for medical devices.
+
+                                                  In addition to discussing the Andover Working Group's vision for IS
+                                                  compatibility in the healthcare industry, this Aberdeen Announcement Proﬁle
+                                                  addresses what Aberdeen believes is HP's strong value proposition in
+                                                  healthcare above and beyond its role as the catalyst in the Andover Working
+                                                  Group's success.
+
+                                                  State of the Industry
+
+                                                  The ultimate objective of healthcare information systems interoperability is
+                                                  clear and compelling - to enable healthcare providers to transmit appropriate
+                                                  and relevant information to other locations at the right time (and at lower costs
+                                                  than current integration methods), thereby improving care quality. The problem
+                                                  has always been that information interchange standards have not always
+                                                  translated into real-world communication between applications.
+
+                                                  Two monumental challenges face the healthcare community in its effort to
+                                                  establish information systems compatibility. The ﬁrst is that healthcare
+                                                  environments are extremely distributed. In every local community there are
+                                                  multiple sites - hospitals, clinics, labs, pharmacies, etc. - that conduct numerous
+                                                  clinical and administrative activities. Compounding the challenge is that these
+                                                  computing infrastructures are rarely the same. The continued consolidation
+                                                  among care-providing organizations only serves to increase the pressure on
+                                                  sharing data across multiple disparate information systems infrastructures and
+                                                  applications.
+
+                                                  A second challenge involves the implementation of standards. Incomplete
+                                                  standards have been the norm in the past because user-deﬁned variables within
+                                                  speciﬁc applications make plug-and-play data interchange impossible. Even if
+                                                  two applications are built according to an existing standard, user-deﬁned
+                                                  modiﬁcations to the applications often prohibit communication between the
+                                                  two. HP organized the Andover Working Group to make existing data
+interchange speciﬁcations relevant and useful by enabling standardization to
+take place at the implementation level.
+
+The Andover Working Group - Turning Vision into
+Deliverables
+
+HP and the Andover Working Group created a model, the Enterprise
+Communication Framework (ECF), by which these standards can be made
+effective and put to work in today's changing healthcare settings. In March
+1996 HP set out to develop an ECF that encapsulates existing healthcare data
+interchange standards. Within this framework are Information Models whose
+rules ensure consistency within the user-deﬁned ﬁelds that in the past have
+prevented effective communication between applications.
+
+The ECF eliminates several levels of development complexity - a major
+obstacle in previous standardization efforts. Existing standards do facilitate the
+exchange of data, however direct communication is not possible between
+applications that have different implementations of the standard. By
+encapsulating existing standard message proﬁle speciﬁcations into software
+objects called Enterprise Communicators, application developers do not need to
+completely understand the complex standards and rewrite them into their
+applications. This code is packaged within the Enterprise Communicator and
+embedded into third-party applications as a software component. This not only
+dramatically increases the likelihood of true interoperability between
+applications, but also signiﬁcantly reduces application development and
+systems integration timeframes.
+
+Last year Aberdeen predicted that the Andover Working Group's Enterprise
+Communicators would bring application interoperability closer to becoming a
+reality than ever before. In an aggressive rollout strategy, the Group initially
+targeted Health Level 7 (HL7), the existing standard for formatting,
+transmitting, and receiving textual data as the ﬁrst standard to be incorporated
+into the ECF Version 1.0. This goal was accomplished when alpha software
+was delivered to the core members in August 1996 and included the
+Information Model that ensures implementation, not just speciﬁcation,
+consistency.
+
+High Expectations for 1997 and Beyond
+
+The ECF for HL7 today sits in the hands of the Group's charter core members.
+The collaborative development efforts of these organizations (see Figure 1) will
+allow the ECF to be commercially available by the end of this year and fully
+embedded within the applications of those leading healthcare information
+systems suppliers in 1998. The core membership for 1997 has expanded and
+now boasts the clout of HBO & Company, KPMG Peat Marwick, Lockheed
+Martin Communications, and six others to date. Each core member
+organization commits a full-time senior architect to the Andover Working
+Group for one year and agrees to use the ECF in its products.
+
+Figure 1: Charter (1996) Core Members of The Andover
+Working Group
+
+               Company                          Product/Service
+   3M Health Information Systems            Clinical Data Repository
+ ADAC Healthcare Information Systems Healthcare Information Systems
+          Andersen Consulting         Management Technology Consulting
+ Beth Israel Deaconess Medical Center         Healthcare Provider
+ Component Software Int./Patient Care
+                                            Physicians Workstation
+                Dynamics
+         Century Analysis, Inc.              Integration Solutions
+   Duke University Medical Center             Healthcare Provider
+         Eli Lilly & Company                    Pharmaceuticals
+                                             Clinical Measurement
+            Hewlett-Packard
+                                       Information Systems and Services
+       IDX Systems Corporation          Healthcare Information Systems
+              Mayo Clinic                     Healthcare Provider
+       Medasys Digital Systems            Image Management Systems
+           MedicaLogic, Inc.           Outpatient Point-of-Care Systems
+  Partners Health Care Systems, Inc.          Healthcare Provider
+                                      Diagnostic Imaging Systems, RIS &
+        Philips Medical Systems
+                                                     PACS
+         Protocol Systems, Inc.                Patient Monitoring
+      SmithKline Beecham Labs           Clinical Lab & Pharmaceuticals
+  Software Technologies Corporation          Integration Solutions
+  Synthesis Technologies Corporation        Clinical Data Repository
+
+                              Source: Hewlett-Packard Company, April 1997
+
+At the HIMSS '97 Exhibition in February, the Andover Working Group
+revealed its plans to address two additional standards beginning in 1997. They
+are:
+
+       • DICOM - The Digital Imaging and Communications in Medicine
+       standard outlines the means of formatting and exchanging images such as
+       X-rays and ultrasound images. Aberdeen recommends that those ISVs
+       developing electronic patient records take a close look at the Andover
+       Working Group's activities, as the simultaneous implementation of HL7
+       and DICOM speciﬁcations adds a new - and highly desirable - dimension
+       to the electronic patient record.
+
+       • IEEE MIB - The IEEE Medical Information Bus speciﬁes the standards
+       for establishing the interconnectivity and interoperability of medical
+       devices and computerized hospital information systems. Aberdeen
+       research indicates that the ability to better manage and share data that
+       originates within medical devices is an important item of interest for care-
+       providing CIOs. Encapsulating this standard into the ECF has the potential
+       to signiﬁcantly enhance both the manageability and effectiveness of
+       medical device-generated data.
+
+HP has allocated additional resources to proceed with these two new standards
+initiatives and has made it clear that development efforts on the HL7 ECF
+implementation will continue at the same speed in 1997. The Group realizes
+that although signiﬁcant progress has been made in terms of functional
+software components and industry support, the ultimate measuring stick of its
+success will be the ECF's usability and effectiveness in real-world
+implementations.
+
+Microsoft's Healthcare Users Group Endorses the Andover
+Working Group
+
+Microsoft's Healthcare Users Group (MS-HUG) and the Andover Working
+Group have formed an active afﬁliation that calls for the Andover Working
+Group to share its HL7 ECF speciﬁcations with MS-HUG's ActiveX for
+Healthcare Committee. ActiveX plays a signiﬁcant role in the Andover
+Working Group's efforts to deliver plug-and-play interoperability through
+standardized Enterprise Communicators.
+
+Aberdeen believes that this relationship transcends what have been common
+interoperability interests in past standardization efforts. The two highly
+respected and considerably inﬂuential groups have taken a monumental step in
+consolidating both the vision and technical speciﬁcations for standardization in
+the healthcare industry, and the Andover Working Group has already
+established an active coordination with the HL7 committee. Rarely have
+industry support and actual, united standardization development efforts - often
+altogether different entities - aligned so succinctly or provided such promise in
+a traditionally fragmented healthcare market.
+
+This alliance has some signiﬁcant sales and support implications for HP's entire
+Medical Products Group as some of its products and services - as well as those
+of its healthcare application partners - utilize Microsoft's Windows NT
+operating environment or a combination of NT and HP-UX. In addition, the
+Andover Working Group ECF today runs on both NT and HP-UX.
+
+HP in Healthcare - A Total Solutions Provider
+
+HP's Medical Products Group has long been recognized as a market leader in
+providing medical equipment and has been successful as a focused entity for
+many years. However, because of the opportunity that the healthcare industry
+represents, HP has devoted a portion of its Computer Systems Organization to
+this explosive industry - enabling HP to further enhance its position as a total
+solutions provider. Aberdeen believes that this change strengthens Hewlett-
+Packard's already strong position in the healthcare market. Increased synergy
+between the company's various divisions allows HP to provide a unique
+combination of market leading hardware, an array of invaluable professional
+service offerings, as well as a range of healthcare-speciﬁc point products.
+
+HP's healthcare solutions can be organized into three groups. They are:
+
+       • Clinical Information Management Solutions - HP provides departmental
+       information solutions at the point of care for critical care, cardiology,
+       surgery, perinatal and laboratory applications. By combining clinical-data
+       measurements with computing technology, systems integration services
+       and support, and best-in-class application software from HP's business
+       partners, HP's clinical information management solutions help healthcare
+       providers improve patient outcomes and manage costs.
+
+       • Medical Diagnostic Equipment - HP has long been a leader in providing
+       point-of-care and back-end diagnostic equipment. The company's
+       strengths include ultrasound imaging and patient monitoring equipment, as
+       well as cardiology and obstetrical systems.
+
+       • Computing Technologies & Professional Services - HP turns the
+       applications of its healthcare business partners into complete solutions by
+       adding a combination of market leading computing technologies and
+       advanced professional service offerings. HP offers its healthcare customers
+       reliable, scalable, and secure computing platforms - in addition, HP's open
+     systems have emerged as a leading platform for Internet/intranet solutions
+     in healthcare. The company also has a powerful network management
+     solution in HP OpenView and, through its healthcare division and
+     Professional Services Organization, provides enterprise architecture
+     consulting and full systems implementation services for its healthcare
+     customers.
+
+Aberdeen ﬁrmly believes that the concerted effort by the Computer Systems
+Organization to target the healthcare industry, coupled with the company's
+professional service offerings, value-added point products, and the Andover
+Working Group, put HP in an enviable position in the healthcare market. Care-
+providing organizations are increasingly looking to partner with a supplier that
+can add value with its individual products and serve as a lead supplier in terms
+of implementation and ongoing support services. HP excels in meeting these
+critical user requirements.
+
+Aberdeen Conclusions
+
+In 12 months the Andover Working Group has made exceptional progress and,
+by creating a product which simpliﬁes complex standards and makes them
+easier to use and implement, has taken a signiﬁcant step in establishing a
+program to take healthcare standardization to the next level. Not only has it
+established a solid technical foundation, but it has built unparalleled industry
+support - while producing the deliverables it promised. HP continues to be a
+leader in the development and implementation of open systems and
+communication standards throughout the IT industry as a whole, a trend the
+company helped to jump start over a decade ago, and the Andover Working
+Group's success puts HP in position to lead the healthcare information systems
+interoperability charge as well.
+
+The stability and leadership that HP has demonstrated with the Andover
+Working Group is not surprising - HP has long provided tremendous value in
+healthcare outside the lines of the Andover Working Group. The company's
+leading computing technologies, professional services, best-in-class point-of-
+care devices, partnerships with healthcare application suppliers, and now the
+Andover Working Group as a breakthrough means of connecting healthcare
+enterprises, give HP a truly unique set of offerings to the healthcare industry.
+Look for Hewlett-Packard to continue to be a systems-supplier-of-choice in the
+healthcare market and for the Andover Working Group to continue to gain
+momentum in bringing standardization to healthcare.
+
+
+
+
+   AberdeenGroup,
+                              Contact Information:
+   Inc.
+                              Susan Rinehart, Client Services Manager(direct #:
+   One Boston Place
+                              617.854.5212)
+   Boston,
+                              David Borde, Marketing Manager (direct #:
+   Massachusetts
+                              617.854.5226)
+   02108 USA
+                              Email: rinehart@aberdeen.com or
+   Tel: 617.723.7890
+                              borde@aberdeen.com
+   Fax: 617.723.7897
+
+
+
+
+    This Document is for Electronic Distribution
+                       Only
+      -- REPRODUCTION PROHIBITED --
+Copyright 1997 Aberdeen Group, Inc., Boston, Massachusetts
+
+The trademarks and registered trademarks of the corporations mentioned in this
+publication are the property of their respective holders. Unless otherwise noted, the entire
+contents of this publication are copyrighted by Aberdeen Group, Inc. and may not be
+reproduced, stored in a retrieval system, or transmitted in any form or by any means
+without prior written consent of the publisher.
+

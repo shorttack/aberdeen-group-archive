@@ -2,7 +2,7 @@
 name: kastner-github
 description: Operating GitHub for Pete Kastner's Aberdeen archive ecosystem (shorttack org). Use whenever committing files to, reading files from, releasing, or organizing the repos `shorttack/aberdeen-group-archive` (public), `shorttack/kastner-aberdeen-wiki` (public), or `shorttack/kastner-restricted-sources` (private). Codifies the connector path, sandbox-vs-Mac split, the script-delivery protocol, and the specific `gh api` patterns that have actually worked vs. the ones that have repeatedly failed.
 metadata:
-  version: '2'
+  version: '3'
 ---
 
 # Kastner GitHub Operations
@@ -27,19 +27,15 @@ Established 2026-05-26. This is the operating rhythm for Pete's archive work —
 
 ### Session start
 
-1. If this is the first interaction of a new calendar day, route through the **`kastner-new-day`** skill — it fetches `in-process/WORKLIST.md` from `shorttack/aberdeen-group-archive` and writes the dated workspace file `/home/user/workspace/WORKLIST_<YYYY_MM_DD>.md`. Otherwise, today's dated file should already exist in workspace — keep using it.
-2. Optionally fetch the tail of `_decisions_log.md` for recent state
-3. Summarize: ship state, current "Next up" item, anything done in previous session not yet cleared
-4. Propose **one concrete next action** — don't list 5 options, pick the one that makes most sense
+1. Read the open worklist items with `scripts/wl_v1.py show` in `~/Archive/aberdeen-group-archive`. Load `kastner-new-day` only when the user names it.
+2. Say where things stand and propose one concrete next action.
 
 ### During session
 
-- Work on whatever — stub pages, CSV edits, scripts, USER_GUIDE.md updates, skill changes
-- **Save every artifact to `/home/user/workspace/` with versioned filenames** (`_v1`, `_v2`, etc.)
-- **Do NOT commit during the session.** No `gh api PUT`, no individual file commits, nothing pushed to either repo until end-of-day. Hold all changes in the sandbox workspace.
-- Append items to today's dated `/home/user/workspace/WORKLIST_<YYYY_MM_DD>.md` as they emerge (sandbox copy; not committed until EOD)
-- **After every WORKLIST edit, refresh the mirror**: `cp /home/user/workspace/WORKLIST_<YYYY_MM_DD>.md /home/user/workspace/WORKLIST.md` so the two files stay byte-identical. Never edit `WORKLIST.md` directly.
-- Track every touched file in a running list (which workspace file maps to which repo path)
+- The worklist is `_master_worklist.csv` plus `_master_sessions.csv`. Change it only with `scripts/wl_v1.py` (`add`, `edit`, `close --note`, `defer`, `drop`), then `scripts/render_worklist_v1.py --write`. `in-process/WORKLIST.md` is a rendered view: never edit it by hand.
+- Version every script (`_v1`, `_v2`) and never overwrite a shipped one.
+- Do not commit during the session. At most one commit per repo per day, made when the user says "end of day" or "ship it".
+- `gh repo edit` settings such as the description are visible to the public. Ask first.
 
 ### Mid-session checkpoint (on-request only)
 
@@ -47,42 +43,17 @@ If Pete says "checkpoint" — push the in-flight changes via the end-of-day batc
 
 ### End of day / end of session
 
-1. Summarize all touched files: count, repo, file path, one-line change summary
-2. **Notes-dir pre-commit check (mandatory)**: before staging anything, check for uncommitted notes drafted via KW Console. Tell Pete to run one of:
-   ```bash
-   kw pending                                  # preferred — uses bin/kw v3+
-   # OR equivalent:
-   cd ~/Repos/kastner-aberdeen-wiki && git status --porcelain wiki/notes/
-   ```
-   If the output is non-empty, the EOD commit MUST either (a) include those notes in the wiki-repo batch commit, or (b) be explicitly deferred with a one-line note in today's WORKLIST under "Done this session" explaining why (e.g. "draft note left uncommitted pending Pete review — wiki/notes/note-foo-2026-06-13.md"). Never silently leave notes uncommitted.
-3. Update today's dated `/home/user/workspace/WORKLIST_<YYYY_MM_DD>.md`: refresh "Last updated" stamp, move completed items to "Done this session", append any new backlog items that emerged
-4. **File-mapping rule for the WORKLIST (mirror rule A)**: workspace holds two byte-identical copies all day — `WORKLIST_<YYYY_MM_DD>.md` (the edit target) and `WORKLIST.md` (the mirror, re-copied after every edit). Repo path is **always** `in-process/WORKLIST.md` (unsuffixed, no date; moved from the archive root in v2.4.0). At EOD, refresh the mirror one final time, then commit `/home/user/workspace/WORKLIST.md` verbatim to repo path `in-process/WORKLIST.md` so tomorrow's `kastner-new-day` fetch finds it. The prior session's `WORKLIST_<prior-date>.md` stays in workspace for forensics — do **not** delete or commit it. Never edit `WORKLIST.md` directly.
-
-   Pre-commit sanity check (run before staging the blob):
-   ```bash
-   shasum -a 256 /home/user/workspace/WORKLIST_<YYYY_MM_DD>.md /home/user/workspace/WORKLIST.md
-   # both shas MUST match; if they don't, re-mirror before committing
-   ```
-5. **Two commits total**, one per affected repo, via Git Data API:
-   - `shorttack/aberdeen-group-archive` — one commit covering all archive-side changes
-   - `shorttack/kastner-aberdeen-wiki` — one commit covering all wiki-side changes (notes from step 2 land here)
-6. Each commit's message: short title + multi-line body listing every file changed and why
-7. Skip a repo entirely if no files in it were touched
-8. **MANDATORY EOD verification gate — the WORKLIST-stamp check (never skip, never claim EOD done without it).** After the archive-repo commit lands, re-fetch the *committed* WORKLIST from `origin/main` and assert its `Last updated` stamp equals today's date. This is the guardrail against "pseudo-EOD": declaring done while the WORKLIST was never actually committed (root cause of the 2026-07-11→07-20 gap, where deliverables shipped but the worklist stayed stamped 2026-07-08 across multiple "EOD complete" claims, because a quiet `git status` — no staged worklist change — was misread as "nothing to commit").
+1. Run the close-out with `kastner-eod` (`scripts/eod.sh`). It pulls first, commits and pushes each touched repo once, and checks the result against the remote. Commit `kastner-restricted-sources` first if it changed.
+2. Before staging, run `kw pending`. Include any uncommitted wiki notes, or name them as left out.
+3. Render the worklist and check it landed. Never report the day closed until this passes:
 
    ```bash
-   TODAY=$(date +%Y-%m-%d)   # or the session date in America/New_York
-   COMMITTED_STAMP=$(gh api /repos/shorttack/aberdeen-group-archive/contents/in-process/WORKLIST.md \
-     --jq '.content' | base64 -d | grep -m1 'Last updated' | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}')
-   echo "today=$TODAY  committed WORKLIST stamp=$COMMITTED_STAMP"
-   # HARD GATE: if $COMMITTED_STAMP != $TODAY, EOD is NOT done — the worklist commit
-   # did not land (or was never staged). Do NOT tell Pete EOD is complete. Fix and re-commit.
+   cd ~/Archive/aberdeen-group-archive
+   /usr/local/bin/python3 scripts/render_worklist_v1.py --write
+   git fetch -q && git diff --quiet origin/main -- _master_worklist.csv _master_sessions.csv in-process/WORKLIST.md && echo "worklist is on origin"
    ```
 
-   Rules for the gate:
-   - Never report "EOD complete", "both repos pushed clean", or "nothing left open" until this check has PASSED in the same session.
-   - A clean/quiet `git status` is NOT evidence the worklist was committed — it usually means the worklist change was never staged. The only proof is the committed stamp on origin matching today.
-   - If any archive-side work happened this session, the WORKLIST commit is REQUIRED, not optional. The only legitimate skip is a session where literally nothing on the archive side changed AND the worklist already carries today's stamp.
+   A quiet `git status` alone is not proof: it can mean the file was never staged.
 
 ### Multi-file batch commit pattern (Git Data API)
 

@@ -1,1 +1,69 @@
-IiIiCkRlbW8gQW5hbHlzaXMgU2NyaXB0CkFiZXJkZWVuIEdyb3VwOiBPYmplY3RpdmUgQ29tbXVuaWNhdGlvbnMgVmlkTW9kZW0gKDE5OTcpClN0dWR5IElEOiAxOTk3LW9iamVjdGl2ZS1jb21tdW5pY2F0aW9ucy0tdmlkbW9kZW0tLWYzMzUxZgoiIiIKCmltcG9ydCBjc3YKaW1wb3J0IG9zCmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IENvdW50ZXIKCkJBU0VfRElSID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKCmRlZiBsb2FkX2NzdihmaWxlbmFtZSk6CiAgICBwYXRoID0gb3MucGF0aC5qb2luKEJBU0VfRElSLCAiZGF0YSIsIGZpbGVuYW1lKQogICAgd2l0aCBvcGVuKHBhdGgsIG5ld2xpbmU9IiIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgcmV0dXJuIGxpc3QoY3N2LkRpY3RSZWFkZXIoZikpCgpkZWYgbWFpbigpOgogICAgcHJpbnQoIj0iICogNzApCiAgICBwcmludCgiQWJlcmRlZW4gR3JvdXAgKDE5OTcpOiBPYmplY3RpdmUgQ29tbXVuaWNhdGlvbnMgVmlkTW9kZW0iKQogICAgcHJpbnQoIlN0dWR5IElEOiAxOTk3LW9iamVjdGl2ZS1jb21tdW5pY2F0aW9ucy0tdmlkbW9kZW0tLWYzMzUxZiIpCiAgICBwcmludCgiPSIgKiA3MCkKCiAgICBzdHVkaWVzID0gbG9hZF9jc3YoInN0dWRpZXMuY3N2IikKICAgIHN0dWR5ID0gc3R1ZGllc1swXQogICAgcHJpbnQoZiJcblRpdGxlOiAgICAgIHtzdHVkeVsndGl0bGUnXVs6NzBdfSIpCiAgICBwcmludChmIkF1dGhvcjogICAgIHtzdHVkeVsnYXV0aG9yJ119IikKICAgIHByaW50KGYiRGF0ZTogICAgICAge3N0dWR5WydkYXRlJ119IikKICAgIHByaW50KGYiVHlwZTogICAgICAge3N0dWR5Wyd0eXBlJ119IikKICAgIHByaW50KGYiRG9tYWluOiAgICAge3N0dWR5WydzdWJqZWN0X2RvbWFpbiddfSIpCiAgICBwcmludChmIkltcG9ydGFuY2U6IHtzdHVkeVsnaW1wb3J0YW5jZSddfS81IikKICAgIHByaW50KGYiUmVsZXZhbmNlOiAge3N0dWR5WydyZWxldmFuY2UnXX0vNSIpCiAgICBwcmludChmIlByZXNjaWVuY2U6IHtzdHVkeVsncHJlc2NpZW5jZSddfS81IikKCiAgICBlbnRpdGllcyA9IGxvYWRfY3N2KCJlbnRpdGllcy5jc3YiKQogICAgcHJpbnQoZiJcbi0tLSBFbnRpdGllcyAoe2xlbihlbnRpdGllcyl9KSAtLS0iKQogICAgZm9yIGUgaW4gZW50aXRpZXM6CiAgICAgICAgcHJpbnQoZiIgIHtlWydlbnRpdHlfbmFtZSddWzo0NV06NDVzfSBTdGF0dXM6IHtlWydzdGF0dXMnXVs6MzBdfSIpCgogICAgdGVjaHMgPSBsb2FkX2NzdigidGVjaG5vbG9naWVzLmNzdiIpCiAgICBwcmludChmIlxuLS0tIFRlY2hub2xvZ2llcyAoe2xlbih0ZWNocyl9KSAtLS0iKQogICAgZm9yIHQgaW4gdGVjaHM6CiAgICAgICAgcHJpbnQoZiIgIHt0Wyd0ZWNoX25hbWUnXTo0NXN9IHwge3RbJ2xpZmVjeWNsZV9hdF9zdHVkeSddOjEyc30g4oaSIHt0WydsaWZlY3ljbGVfY3VycmVudCddfSIpCgogICAgb2JzID0gbG9hZF9jc3YoIm9ic2VydmF0aW9ucy5jc3YiKQogICAgcHJpbnQoZiJcbi0tLSBPYnNlcnZhdGlvbnMgKHtsZW4ob2JzKX0pIC0tLSIpCiAgICB0eXBlX2NvdW50cyA9IENvdW50ZXIob1sib2JzZXJ2YXRpb25fdHlwZSJdIGZvciBvIGluIG9icykKICAgIGZvciBvYnNfdHlwZSwgY291bnQgaW4gc29ydGVkKHR5cGVfY291bnRzLml0ZW1zKCksIGtleT1sYW1iZGEgeDogLXhbMV0pOgogICAgICAgIHByaW50KGYiICB7b2JzX3R5cGU6MzVzfToge2NvdW50fSIpCgogICAgcHJlZGljdGlvbnMgPSBbbyBmb3IgbyBpbiBvYnMgaWYgb1sib2JzZXJ2YXRpb25fdHlwZSJdID09ICJ2aWFiaWxpdHktcHJlZGljdGlvbiJdCiAgICBvdXRjb21lcyA9IFtvIGZvciBvIGluIG9icyBpZiBvWyJvYnNlcnZhdGlvbl90eXBlIl0gPT0gImFjdHVhbC1vdXRjb21lIl0KICAgIHByaW50KGYiXG4gIFByZWRpY3Rpb25zOiB7bGVuKHByZWRpY3Rpb25zKX0gfCBPdXRjb21lczoge2xlbihvdXRjb21lcyl9IikKCiAgICBwcmludCgiXG4tLS0gQmVuY2htYXJrIFJlc3VsdHMgLS0tIikKICAgIGZvciBvIGluIG9iczoKICAgICAgICBpZiBvWyJvYnNlcnZhdGlvbl90eXBlIl0gPT0gImJlbmNobWFyay1yZXN1bHQiOgogICAgICAgICAgICBwcmludChmIiAgW3tvWyd5ZWFyX29ic2VydmVkJ119XSB7b1snbWV0cmljX25hbWUnXX06IHtvWydtZXRyaWNfdmFsdWUnXVs6ODBdfSIpCgogICAgcHJpbnQoIlxuLS0tIE1hcmtldCBEYXRhIC0tLSIpCiAgICBmb3IgbyBpbiBvYnM6CiAgICAgICAgaWYgb1sib2JzZXJ2YXRpb25fdHlwZSJdID09ICJtYXJrZXQtZGF0YSI6CiAgICAgICAgICAgIHByaW50KGYiICBbe29bJ3llYXJfb2JzZXJ2ZWQnXX1dIHtvWydtZXRyaWNfbmFtZSddfToge29bJ21ldHJpY192YWx1ZSddWzo4MF19IikKCiAgICBwcmludCgiXG4iICsgIj0iICogNzApCiAgICBwcmludCgiQW5hbHlzaXMgY29tcGxldGUuIikKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+"""
+Demo Analysis Script
+Aberdeen Group: Objective Communications VidModem (1997)
+Study ID: 1997-objective-communications--vidmodem--f3351f
+"""
+
+import csv
+import os
+from collections import Counter
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def load_csv(filename):
+    path = os.path.join(BASE_DIR, "data", filename)
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+def main():
+    print("=" * 70)
+    print("Aberdeen Group (1997): Objective Communications VidModem")
+    print("Study ID: 1997-objective-communications--vidmodem--f3351f")
+    print("=" * 70)
+
+    studies = load_csv("studies.csv")
+    study = studies[0]
+    print(f"\nTitle:      {study['title'][:70]}")
+    print(f"Author:     {study['author']}")
+    print(f"Date:       {study['date']}")
+    print(f"Type:       {study['type']}")
+    print(f"Domain:     {study['subject_domain']}")
+    print(f"Importance: {study['importance']}/5")
+    print(f"Relevance:  {study['relevance']}/5")
+    print(f"Prescience: {study['prescience']}/5")
+
+    entities = load_csv("entities.csv")
+    print(f"\n--- Entities ({len(entities)}) ---")
+    for e in entities:
+        print(f"  {e['entity_name'][:45]:45s} Status: {e['status'][:30]}")
+
+    techs = load_csv("technologies.csv")
+    print(f"\n--- Technologies ({len(techs)}) ---")
+    for t in techs:
+        print(f"  {t['tech_name']:45s} | {t['lifecycle_at_study']:12s} → {t['lifecycle_current']}")
+
+    obs = load_csv("observations.csv")
+    print(f"\n--- Observations ({len(obs)}) ---")
+    type_counts = Counter(o["observation_type"] for o in obs)
+    for obs_type, count in sorted(type_counts.items(), key=lambda x: -x[1]):
+        print(f"  {obs_type:35s}: {count}")
+
+    predictions = [o for o in obs if o["observation_type"] == "viability-prediction"]
+    outcomes = [o for o in obs if o["observation_type"] == "actual-outcome"]
+    print(f"\n  Predictions: {len(predictions)} | Outcomes: {len(outcomes)}")
+
+    print("\n--- Benchmark Results ---")
+    for o in obs:
+        if o["observation_type"] == "benchmark-result":
+            print(f"  [{o['year_observed']}] {o['metric_name']}: {o['metric_value'][:80]}")
+
+    print("\n--- Market Data ---")
+    for o in obs:
+        if o["observation_type"] == "market-data":
+            print(f"  [{o['year_observed']}] {o['metric_name']}: {o['metric_value'][:80]}")
+
+    print("\n" + "=" * 70)
+    print("Analysis complete.")
+
+if __name__ == "__main__":
+    main()

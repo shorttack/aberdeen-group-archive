@@ -11,6 +11,6 @@
 "agp-8x","AGP 8x","protocol","","2002-2008","emerging","obsolete","nvidia-geforce-fx-notes-2003-02",""
 "ddr-sdram","DDR1 SDRAM","platform","","2000-2010","mainstream","legacy","nvidia-geforce-fx-notes-2003-02",""
 "ddr2-sdram","DDR2 SDRAM","platform","","2003-2014","forthcoming","legacy","nvidia-geforce-fx-notes-2003-02","On NV30"
-"mpeg2","MPEG-2","framework","","1995-present","mainstream","mature","nvidia-geforce-fx-notes-2003-02","Hardware decode on NV31"
+"mpeg2-compression","MPEG-2","framework","","1995-present","mainstream","mature","nvidia-geforce-fx-notes-2003-02","Hardware decode on NV31"
 "tsmc-013-micron","TSMC 0.13 micron process","platform","TSMC","2002-2005","emerging","legacy","nvidia-geforce-fx-notes-2003-02",""
 "tsmc-015-micron","TSMC 0.15 micron process","platform","TSMC","2001-2004","mainstream","legacy","nvidia-geforce-fx-notes-2003-02",""

@@ -1,0 +1,228 @@
+Networking Dynamics, Trends
+      and Challenges
+       AberdeenGroup
+           1998
+                  Agenda
+Networking Market Dynamics
+Aberdeen’s Networking Practice
+Network Size and Segmentation
+1998 Technology Trends
+Issues and Challenges
+Supplier Sampling
+
+
+
+
+                                 AberdeenGroup
+Networking Market Dynamics
+ What’s Happening in the
+        Network?
+Network has become a strategic asset
+Complexity has increased
+More to communicate
+Therefore congestion has increased
+
+
+                 LAN Traffic is
+               growing at almost
+                100% per year!
+
+
+                                       AberdeenGroup
+  Networking Market Dynamics
+         Traffic Demand and Patterns
+Bandwidth requirements are changing dramatically
+Applications and solutions now drive network buying
+  decisions
+Increasing demand for access to corporate resources
+Performance requirements have spawned high-speed
+  technologies
+
+
+
+
+                                        AberdeenGroup
+  Networking Market Dynamics
+                    Suppliers
+Start-ups play essential research and development
+  role
+Market consolidating at rapid rate
+Free-fall price drops moving certain market segments
+  to commodity status
+Channels are in transition
+
+
+
+
+                                         AberdeenGroup
+  Networking Market Dynamics
+                    End Users
+
+IT cannot keep pace with recent pace of innovation
+IT expertise in short supply
+Outsourcing becoming a more attractive option
+
+
+
+
+                                          AberdeenGroup
+Aberdeen’s Networking Practice
+Aberdeen’s Networking Practice
+
+
+
+    Networking Software              Telco Services
+    Networking Hardware    Remote    Telco Software
+    Network Architecture   Access    Telco Hardware
+
+
+
+          Networking                       Telecommunications
+
+        Data                                    Voice
+                           Convergence
+
+
+
+
+                                                        AberdeenGroup
+Market Size and Segmentation
+     Networking Market Size and
+           Segmentation
+$26 billion and growing
+Competition has intensified due to consolidation,
+  aggressive pricing and entry of new players
+Segmentation now based on customer characteristics,
+  rather than product groups
+
+
+
+
+                                         AberdeenGroup
+Networking Market Segments
+
+
+                                             Data
+       Small-to-medium-                     Center              Large         WAN
+        sized Enterprise                                      Enterprise        ATM
+                                            Regional
+                                                                           Frame Relay
+       medium-sized               Central
+                                                                               ISDN
+        workgroups                 Office            Campus                   ADSL
+
+          small
+       workgroups       Small          Remote                 Remote
+Home                                    Office                 Office
+                      Business/
+User                    Office
+
+
+
+
+                                                                           AberdeenGroup
+1998 Technology Trends
+           Technology Trends
+
+Product life cycles are growing shorter
+Standards for new technologies still maturing
+More intelligence distributed throughout the network
+Converged networks will not be a reality for several
+  years
+
+
+
+
+                                          AberdeenGroup
+     Technology Transitions
+
+From shared Ethernet to switched
+From routers to routing switches
+From slower to faster media: Fast Ethernet, High-
+  Speed Token Ring, Gigabit Ethernet
+ATM: from ATM everywhere to campus and WAN
+  backbone technology
+
+
+
+
+                                        AberdeenGroup
+     Switched vs. Shared Media
+
+Workgroup switches replacing hubs and bridges
+Deliver higher performance at comparable cost to
+  hubs
+   Switches available for Ethernet and Token-Ring
+   Dedicated bandwidth to each desk
+Switched Ethernet still has life
+   Switched 10 Mbps Ethernet outperforms
+     shared 100 Mbps in many situations
+Enable flatter network design
+
+
+                                                AberdeenGroup
+   Routing Switches vs. Routers
+
+Traditional software based routers have become
+  bottlenecks
+Routing switch is a key innovation
+   Big jump in price performance
+   ASICs and Standardization on IP made it possible
+   Replacement for traditional router
+Routing switch market is growing strong
+Traditional routers will not disappear — used for
+  legacy protocol wide area connectivity support
+
+
+                                                AberdeenGroup
+     Gigabit Ethernet or ATM?
+               Gigabit Ethernet
+Major development in past year for adding high-
+  speed bandwidth to ease backbone congestion
+Advantages: Fits into the familiar Ethernet family
+Disadvantages: No QoS, best efforts delivery
+Typical deployment: a campus backbone, server farm
+Target Market: congested Ethernet backbones with
+  no current or future requirement for QoS
+
+
+
+                                        AberdeenGroup
+     Gigabit Ethernet or ATM?
+                      ATM
+
+Mature technology
+Advantages: scalability, QoS
+Disadvantages: costly, complicated, unfamiliar to
+  network managers
+Typical Deployment: Campus backbone
+Target Market: very large enterprises,
+  voice/multimedia requirements
+
+
+
+                                          AberdeenGroup
+Issues and Challenges
+         Issues and Challenges
+
+Users are looking towards simplified management
+  and administration of the network
+Delivering voice-quality reliability and differentiated
+  service levels to data networks
+Year 2000 may cause problems with legacy networks
+  and application conversions will draw resources
+  (money and talent) from networks
+Supplier Sampling
+             Supplier Sampling
+Major internetworking suppliers:
+   3Com, Bay Networks, Cabletron, Cisco,
+Diversified suppliers
+   Compaq, Hewlett-Packard, IBM, Intel, Lucent, Nortel
+Specialized networking suppliers
+   Fore Systems, Olicom, Xylan
+High-speed networking newcomers
+   Alteon, Brocade, Extreme, Foundry,
+     Packet Engines, Torrent
+Wireless
+   Aironet, Cabletron, Lucent, Proxim, RadioLAN
+

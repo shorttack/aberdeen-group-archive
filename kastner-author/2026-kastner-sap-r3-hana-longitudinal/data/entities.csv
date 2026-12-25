@@ -1,0 +1,7 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
+"sap-ag","SAP AG (later SAP SE)","corporation","enterprise-resource-planning","active (renamed SAP SE)","SAP SE (2014 rebranding)","1972-present","2026-kastner-sap-r3-hana-longitudinal",""
+"oracle-corporation","Oracle Corporation","software-vendor","database & enterprise software","active","","1977-present","2026-kastner-sap-r3-hana-longitudinal",""
+"sequent-computer","Sequent Computer Systems, Inc.","company","enterprise-computing","dissolved","IBM (acquired 1999 for $810M)","1983-1999","2026-kastner-sap-r3-hana-longitudinal",""
+"hasso-plattner","Hasso Plattner","person","technology-executive","","","1972-present","2026-kastner-sap-r3-hana-longitudinal",""
+"denis-george","Denis George","person","technology-executive","","","","2026-kastner-sap-r3-hana-longitudinal",""
+"john-logan","John R. Logan","person","technology research / analyst","Deferred Review","Deferred Review","1987 (Yankee Group)","2026-kastner-sap-r3-hana-longitudinal",""

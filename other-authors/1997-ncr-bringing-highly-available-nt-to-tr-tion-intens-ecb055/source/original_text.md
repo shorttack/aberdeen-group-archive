@@ -1,1 +1,100 @@
-IyBOQ1I6IEJyaW5naW5nIEhpZ2hseS1BdmFpbGFibGUgTlQgdG8gVHJhbnNhY3Rpb24tSW50ZW5zaXZlIFByb2R1Y3Rpb24gRW52aXJvbm1lbnRzCgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk4MTIwNTEwNTUxNC9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9yZXNlYXJjaC9hYnN0cmFjdC85NzEwMDE4OS5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAxOTk3LTEwLTAxCj4gQXV0aG9yOiBBYmVyZGVlbiBHcm91cCAoSmFtZXMgR3J1ZW5lcikKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKKipBYnN0cmFjdDogUHJvZmlsZSoqCgojIyMgTkNSOiBCcmluZ2luZyBIaWdobHktQXZhaWxhYmxlIE5UIHRvIFRyYW5zYWN0aW9uLUludGVuc2l2ZSBQcm9kdWN0aW9uIEVudmlyb25tZW50cwoKSW4gYSB3b3JsZCB3aGVyZSBtYW55IE5UIHNlcnZlcnMgb3N0ZW5zaWJseSBsb29rIGFsaWtlICh0aGUgc2FtZSBmdW5kYW1lbnRhbCBoYXJkd2FyZSBjb21wb25lbnRzIHJ1bm5pbmcgTWljcm9zb2Z0J3MgV2luZG93cyBOVCBTZXJ2ZXIgb3BlcmF0aW5nIGVudmlyb25tZW50KSwgSW5mb3JtYXRpb24gU3lzdGVtcyAoSVMpIGRlY2lzaW9uIG1ha2VycyBhcmUgZmluZGluZyB0cmVtZW5kb3VzIGRpZmZlcmVuY2VzIGluIHRoZSByb2J1c3RuZXNzIG9mIHZhcmlvdXMgTlQgc2VydmVyIHBsYXRmb3JtcyDigJQgYW5kIGluIHRoZSBxdWFsaXR5IGFuZCBhdmFpbGFiaWxpdHkgb2YgcmVsYXRlZCBOVCBzZXJ2aWNlIGFuZCBzdXBwb3J0IHByb2dyYW1zLiBBbmQgZ2F0aGVyaW5nIHRoZSBkZXRhaWxlZCBjb21wYXJhdGl2ZSBpbmZvcm1hdGlvbiBuZWVkZWQgdG8gZGV0ZXJtaW5lIHRoZSBiZXN0IHN1cHBsaWVyIHRvIG1lZXQgYW4gb3JnYW5pemF0aW9uJ3MgbmVlZHMgY2FuIGJlIHRpbWUgY29uc3VtaW5nIOKAlCBwb3RlbnRpYWxseSBhZGRpbmcgd2Vla3Mgb3IgbW9udGhzIHRvIHRoZSBOVCBzdXBwbGllciBzZWxlY3Rpb24gcHJvY2Vzcy4KClRvIGFzc2lzdCBJUyBkZWNpc2lvbiBtYWtlcnMgaW4gZGlzY2VybmluZyB0aGUgZGlmZmVyZW5jZXMgYmV0d2VlbiB2YXJpb3VzIE5UIHBsYXRmb3JtIGFuZCBzZXJ2aWNlIG9mZmVyaW5ncywgQWJlcmRlZW4gY29uZHVjdGVkIGEgc2VyaWVzIG9mIGluLWRlcHRoIGludGVydmlld3Mgd2l0aCBJUyBtYW5hZ2VycyB3aG8gaGF2ZSBhbHJlYWR5IGRlcGxveWVkIE5UIHNlcnZlcnMuIFdlIHNwb2tlIHRvIE5DUiBOVCBjdXN0b21lcnMg4oCUIGFuZCB0byB1c2VycyBvZiBOVCBwbGF0Zm9ybXMgc3VwcG9ydGVkIGJ5IGFsdGVybmF0aXZlIHN1cHBsaWVycy4gQW5kLCBiYXNlZCB1cG9uIHRoZXNlIGludGVydmlld3MsIEFiZXJkZWVuIGhhcyBmb3VuZCB0aGF0IE5DUidzIE5UIHByb2R1Y3RzIGNhbiByZWFkaWx5IGJlIGRpc3Rpbmd1aXNoZWQgaW4gdGVybXMgb2YgcHJvY2Vzc2luZyBwb3dlciwgYXBwbGljYXRpb25zIGZvY3VzLCBhbmQgc2VydmljZS9zdXBwb3J0IGF2YWlsYWJpbGl0eSBmcm9tIHRob3NlIG9mIG90aGVyIGxlYWRpbmcgTlQgcGxhdGZvcm0gcHJvdmlkZXJzLgoKSW4gdGhpcyBQcm9maWxlLCBBYmVyZGVlbiBleGFtaW5lcyBOQ1IncyBOVCBwbGF0Zm9ybSwgYXBwbGljYXRpb25zLCBhbmQgc2VydmljZXMgb2ZmZXJpbmdzIOKAlCBhbmQgY29udHJhc3RzIHRoZXNlIG9mZmVyaW5ncyB3aXRoIHRob3NlIG9mIENvbXBhcSwgSGV3bGV0dC1QYWNrYXJkLCBhbmQgSUJNLiBBbmQsIEFiZXJkZWVuIGNvbmNsdWRlcyB0aGF0IElTIGRlY2lzaW9uIG1ha2VycyBsb29raW5nIGZvciBsZWFkaW5nLWVkZ2UgSGlnaCBBdmFpbGFiaWxpdHkgVHJhbnNhY3Rpb24gUHJvY2Vzc2luZyAoSEFUUCkgc2VydmVycyDigJQgYW5kIHRoZSBzdXBwb3J0IHNlcnZpY2VzIG5lZWRlZCB0byBkZXBsb3kgdHJhbnNhY3Rpb24taW50ZW5zaXZlIE5UIGFwcGxpY2F0aW9ucyDigJQgd291bGQgYmUgd2VsbC1zZXJ2ZWQgdG8gZXZhbHVhdGUgTkNSJ3MgTlQgc2VydmljZXMgZm9yIE5UIHRyYW5zYWN0aW9uIHByb2Nlc3NpbmcgbmVlZHMuCgoqSmFtZXMgR3J1ZW5lcioKQ29udGFjdCBBYmVyZGVlbgoKLS0tCgoqVGhlIFdheWJhY2sgTWFjaGluZSDigJQgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTgxMjA1MTA1NTE0L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3Jlc2VhcmNoL2Fic3RyYWN0Lzk3MTAwMTg5Lmh0bSoKCi0tLQoKKipBYmVyZGVlbiBHcm91cCwgSW5jLioqCk9uZSBCb3N0b24gUGxhY2UKQm9zdG9uLCBNYXNzYWNodXNldHRzIDAyMTA4IFVTQQpUZWw6IDYxNy43MjMuNzg5MCB8IEZheDogNjE3LjcyMy43ODk3CmluZm9AYWJlcmRlZW4uY29tCgoqTm90ZTogVGhpcyBhcmNoaXZlZCBkb2N1bWVudCBpcyB0aGUgcHVibGljbHkgYXZhaWxhYmxlIGFic3RyYWN0IG9ubHkuIFRoZSBmdWxsIFByb2ZpbGUgcmVwb3J0IHdhcyBkaXN0cmlidXRlZCBhcyBhIHBhaWQgcmVzZWFyY2ggcHVibGljYXRpb24uIFdvcmQgY291bnQ6IDI1MiB3b3Jkcy4qCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IG5jci1icmluZ2luZy1oaWdobHktYXZhaWxhYmxlLW50LWVjYjA1NSB8CnwgdGl0bGUgfCBOQ1I6IEJyaW5naW5nIEhpZ2hseS1BdmFpbGFibGUgTlQgdG8gVHJhbnNhY3Rpb24tSW50ZW5zaXZlIFByb2R1Y3Rpb24gRW52aXJvbm1lbnRzIHwKfCBhdXRob3IgfCBBYmVyZGVlbiBHcm91cCAoSmFtZXMgR3J1ZW5lcikgfAp8IGRhdGUgfCAxOTk3LTEwLTAxIHwKfCB0eXBlIHwgdmVuZG9yLXByb2ZpbGUgfAp8IHN1YmplY3RfZG9tYWluIHwgZW50ZXJwcmlzZS1zZXJ2ZXItcGxhdGZvcm1zIHwKfCBtZXRob2RvbG9neSB8IGNvbXBldGl0aXZlLXByb2ZpbGluZywgZmllbGQtcmVzZWFyY2ggfAp8IHNvdXJjZV9maWxlIHwgMTk5N05DUl8gQnJpbmdpbmcgSGlnaGx5LUF2YWlsYWJsZSBOVCB0byBUci4uLnRpb24tSW50ZW5zaXZlIFByb2R1Y3Rpb24gRW52aXJvbm1lbnRzIHByYS5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpUaGlzIDE5OTcgQWJlcmRlZW4gR3JvdXAgdmVuZG9yIHByb2ZpbGUgYWJzdHJhY3QgZG9jdW1lbnRzIGZpbmRpbmdzIGZyb20gaW4tZGVwdGggaW50ZXJ2aWV3cyB3aXRoIElTIG1hbmFnZXJzIHdobyBkZXBsb3llZCBOVCBzZXJ2ZXJzLCBjb21wYXJpbmcgTkNSJ3MgTlQgb2ZmZXJpbmdzIGFnYWluc3QgQ29tcGFxLCBIZXdsZXR0LVBhY2thcmQsIGFuZCBJQk0uIEFiZXJkZWVuIGNvbmNsdWRlcyBOQ1IncyBOVCBwcm9kdWN0cyBhcmUgZGlzdGluZ3Vpc2hhYmxlIGluIHByb2Nlc3NpbmcgcG93ZXIsIGFwcGxpY2F0aW9ucyBmb2N1cywgYW5kIHNlcnZpY2Uvc3VwcG9ydCBhdmFpbGFiaWxpdHksIHJlY29tbWVuZGluZyBldmFsdWF0aW9uIGZvciBIaWdoIEF2YWlsYWJpbGl0eSBUcmFuc2FjdGlvbiBQcm9jZXNzaW5nIChIQVRQKSBuZWVkcy4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGxvdyB8IFJvdXRpbmUgdmVuZG9yLXNwb25zb3JlZCBwcm9maWxlIGFic3RyYWN0OyBhdCAyNTIgd29yZHMgaXQgY2FwdHVyZXMgb25seSBhIHN1bW1hcnkgZW5kb3JzZW1lbnQgcmF0aGVyIHRoYW4gb3JpZ2luYWwgcmVzZWFyY2gsIGZyYW1ld29yaywgb3IgYmVuY2htYXJrIGRhdGEuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbG93IHwgVGhlIE5UIHNlcnZlciBjb21wZXRpdGl2ZSBsYW5kc2NhcGUgKE5DUiB2cy4gQ29tcGFxIHZzLiBIUCB2cy4gSUJNKSBpcyBlbnRpcmVseSBvYnNvbGV0ZS4gTkNSIGV4aXRlZCB0aGUgY29tbW9kaXR5IHNlcnZlciBtYXJrZXQgY2lyY2EgMjAwMC0yMDAyIGFuZCBsYXRlciBzcGxpdCBpbnRvIE5DUiBWb3lpeCBhbmQgTkNSIEF0bGVvcyAoMjAyMykuIEhpc3RvcmljYWwgYXJjaGl2YWwgaW50ZXJlc3Qgb25seS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbm90LWFwcGxpY2FibGUgfCBUaGlzIGFic3RyYWN0IGNvbnRhaW5zIGEgdmVuZG9yIHJlY29tbWVuZGF0aW9uIGJ1dCBubyBleHBsaWNpdCBmb3J3YXJkLWxvb2tpbmcgcHJlZGljdGlvbnMgd2l0aCBtZWFzdXJhYmxlIHRpbWVmcmFtZXMuIFRoZSBmdWxsIHN0dWR5IChub3QgYXZhaWxhYmxlIGluIHRoaXMgYXJjaGl2ZSkgbWF5IGhhdmUgY29udGFpbmVkIGZvcndhcmQtbG9va2luZyBjbGFpbXMuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKVGhpcyBzdHVkeSBkaWQgbm90IG1ha2UgZm9yd2FyZC1sb29raW5nIGNsYWltcy4gVGhlIGFic3RyYWN0IGNvbnRhaW5zIGEgdmVuZG9yIGVuZG9yc2VtZW50IHJlY29tbWVuZGF0aW9uIChBYmVyZGVlbiBjb25jbHVkZXMgTkNSIG1lcml0cyBldmFsdWF0aW9uIGZvciBIQVRQKSBidXQgbm8gZXhwbGljaXQgcHJlZGljdGlvbnMgYWJvdXQgbWFya2V0IGR5bmFtaWNzLCB0ZWNobm9sb2d5IHRyYWplY3Rvcmllcywgb3IgZW50aXR5IHN1cnZpdmFsIHdpdGggc3BlY2lmaWMgdGltZWZyYW1lcy4gQWJlcmRlZW4ncyBIQVRQIHJlY29tbWVuZGF0aW9uIHdhcyBlZmZlY3RpdmVseSB2b2lkZWQgd2hlbiBOQ1IgZXhpdGVkIHRoZSBjb21tb2RpdHkgTlQgc2VydmVyIG1hcmtldCBjaXJjYSAyMDAwLTIwMDIuCgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoNykKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIYXJ0ZS1IYW5rcyAtPiBBYmVyZGVlbiAoc3RhbmRhbG9uZSAyMDE0KSB8CnwgTkNSIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSAoc3BsaXQpIHwgTkNSIFZveWl4ICsgTkNSIEF0bGVvcyAoMjAyMykgfAp8IENvbXBhcSBDb21wdXRlciBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IEhld2xldHQtUGFja2FyZCAoMjAwMikgfAp8IEhld2xldHQtUGFja2FyZCB8IGNvbXBhbnkgfCBhY3RpdmUgKHNwbGl0KSB8IEhQIEluYy4gKyBIUEUgKDIwMTUpIHwKfCBJQk0gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBKYW1lcyBHcnVlbmVyIHwgcGVyc29uIHwgdW5rbm93biB8IOKAlCB8CnwgTWljcm9zb2Z0IENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDUpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFdpbmRvd3MgTlQgU2VydmVyIHwgcGxhdGZvcm0gfCBNaWNyb3NvZnQgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBOQ1IgTlQgSEFUUCBTZXJ2ZXIgfCBwbGF0Zm9ybSB8IE5DUiB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IENvbXBhcSBOVCBTZXJ2ZXIgfCBwbGF0Zm9ybSB8IENvbXBhcSB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IEhQIE5UIFNlcnZlciB8IHBsYXRmb3JtIHwgSGV3bGV0dC1QYWNrYXJkIHwgbWF0dXJlIHwgb2Jzb2xldGUgfAp8IElCTSBOVCBTZXJ2ZXIgKE5ldGZpbml0eSkgfCBwbGF0Zm9ybSB8IElCTSB8IG1hdHVyZSB8IG9ic29sZXRlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTAKLSBCeSB0eXBlOiBhY3R1YWwtb3V0Y29tZSAoMyksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoMyksIG1hcmtldC1kYXRhICgyKSwgZXhwZXJ0LW9waW5pb24gKDEpLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMSkKLSBOb3RlOiBTaG9ydCBhYnN0cmFjdCBmb3JtYXQgbGltaXRzIG9ic2VydmF0aW9uIGRlbnNpdHk7IDEwIG9ic2VydmF0aW9ucyByZWZsZWN0cyBmdWxsIGV4dHJhY3RhYmxlIGNvbnRlbnQgZnJvbSAyNTItd29yZCBkb2N1bWVudAo=
+# NCR: Bringing Highly-Available NT to Transaction-Intensive Production Environments
+
+> Archived from: https://web.archive.org/web/19981205105514/http://www.aberdeen.com:80/research/abstract/97100189.htm
+> Original publication date: 1997-10-01
+> Author: Aberdeen Group (James Gruener)
+
+---
+
+## Original Document Text
+
+**Abstract: Profile**
+
+### NCR: Bringing Highly-Available NT to Transaction-Intensive Production Environments
+
+In a world where many NT servers ostensibly look alike (the same fundamental hardware components running Microsoft's Windows NT Server operating environment), Information Systems (IS) decision makers are finding tremendous differences in the robustness of various NT server platforms — and in the quality and availability of related NT service and support programs. And gathering the detailed comparative information needed to determine the best supplier to meet an organization's needs can be time consuming — potentially adding weeks or months to the NT supplier selection process.
+
+To assist IS decision makers in discerning the differences between various NT platform and service offerings, Aberdeen conducted a series of in-depth interviews with IS managers who have already deployed NT servers. We spoke to NCR NT customers — and to users of NT platforms supported by alternative suppliers. And, based upon these interviews, Aberdeen has found that NCR's NT products can readily be distinguished in terms of processing power, applications focus, and service/support availability from those of other leading NT platform providers.
+
+In this Profile, Aberdeen examines NCR's NT platform, applications, and services offerings — and contrasts these offerings with those of Compaq, Hewlett-Packard, and IBM. And, Aberdeen concludes that IS decision makers looking for leading-edge High Availability Transaction Processing (HATP) servers — and the support services needed to deploy transaction-intensive NT applications — would be well-served to evaluate NCR's NT services for NT transaction processing needs.
+
+*James Gruener*
+Contact Aberdeen
+
+---
+
+*The Wayback Machine — https://web.archive.org/web/19981205105514/http://www.aberdeen.com:80/research/abstract/97100189.htm*
+
+---
+
+**Aberdeen Group, Inc.**
+One Boston Place
+Boston, Massachusetts 02108 USA
+Tel: 617.723.7890 | Fax: 617.723.7897
+info@aberdeen.com
+
+*Note: This archived document is the publicly available abstract only. The full Profile report was distributed as a paid research publication. Word count: 252 words.*
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | ncr-bringing-highly-available-nt-ecb055 |
+| title | NCR: Bringing Highly-Available NT to Transaction-Intensive Production Environments |
+| author | Aberdeen Group (James Gruener) |
+| date | 1997-10-01 |
+| type | vendor-profile |
+| subject_domain | enterprise-server-platforms |
+| methodology | competitive-profiling, field-research |
+| source_file | 1997NCR_ Bringing Highly-Available NT to Tr...tion-Intensive Production Environments pra.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This 1997 Aberdeen Group vendor profile abstract documents findings from in-depth interviews with IS managers who deployed NT servers, comparing NCR's NT offerings against Compaq, Hewlett-Packard, and IBM. Aberdeen concludes NCR's NT products are distinguishable in processing power, applications focus, and service/support availability, recommending evaluation for High Availability Transaction Processing (HATP) needs.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | low | Routine vendor-sponsored profile abstract; at 252 words it captures only a summary endorsement rather than original research, framework, or benchmark data. |
+| **Relevance** | low | The NT server competitive landscape (NCR vs. Compaq vs. HP vs. IBM) is entirely obsolete. NCR exited the commodity server market circa 2000-2002 and later split into NCR Voyix and NCR Atleos (2023). Historical archival interest only. |
+| **Prescience** | not-applicable | This abstract contains a vendor recommendation but no explicit forward-looking predictions with measurable timeframes. The full study (not available in this archive) may have contained forward-looking claims. |
+
+### Prescience Detail
+
+This study did not make forward-looking claims. The abstract contains a vendor endorsement recommendation (Aberdeen concludes NCR merits evaluation for HATP) but no explicit predictions about market dynamics, technology trajectories, or entity survival with specific timeframes. Aberdeen's HATP recommendation was effectively voided when NCR exited the commodity NT server market circa 2000-2002.
+
+### Entities Referenced (7)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Harte-Hanks -> Aberdeen (standalone 2014) |
+| NCR Corporation | company | active (split) | NCR Voyix + NCR Atleos (2023) |
+| Compaq Computer Corporation | company | acquired | Hewlett-Packard (2002) |
+| Hewlett-Packard | company | active (split) | HP Inc. + HPE (2015) |
+| IBM | company | active | — |
+| James Gruener | person | unknown | — |
+| Microsoft Corporation | company | active | — |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Windows NT Server | platform | Microsoft | emerging | obsolete |
+| NCR NT HATP Server | platform | NCR | emerging | obsolete |
+| Compaq NT Server | platform | Compaq | emerging | obsolete |
+| HP NT Server | platform | Hewlett-Packard | mature | obsolete |
+| IBM NT Server (Netfinity) | platform | IBM | mature | obsolete |
+
+### Observation Summary
+
+- Total observations: 10
+- By type: actual-outcome (3), technology-assessment (3), market-data (2), expert-opinion (1), strategy-classification (1)
+- Note: Short abstract format limits observation density; 10 observations reflects full extractable content from 252-word document

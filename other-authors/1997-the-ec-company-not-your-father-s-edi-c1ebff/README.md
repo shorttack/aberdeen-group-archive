@@ -1,1 +1,60 @@
-IyBUaGUgRUMgQ29tcGFueTogTm90IFlvdXIgRmF0aGVyJ3MgRURJCgoqKkFyY2hpdmFsIERhdGEgUGFja2FnZSoqIHwgQWJlcmRlZW4gR3JvdXAsIE1heSAxOTk3IHwgQXJjaGl2ZWQgYnkgQXJjaGl2ZS0xOSBCYXRjaCAyCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IGAxOTk3LXRoZS1lYy1jb21wYW55LW5vdC15b3VyLWZhdGhlci1zLWVkaS1jMWViZmZgIHwKfCAqKkF1dGhvcioqIHwgQWJlcmRlZW4gR3JvdXAgfAp8ICoqRGF0ZSoqIHwgTWF5IDE5OTcgfAp8ICoqVHlwZSoqIHwgTWFya2V0IFN0dWR5IC8gVmVuZG9yIFByb2ZpbGUgfAp8ICoqRG9tYWluKiogfCBFREkgLyBFbGVjdHJvbmljIENvbW1lcmNlIC8gU3VwcGx5IENoYWluIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipTb3VyY2UgRmlsZSoqIHwgMTk5NyBUaGUgRUMgQ29tcGFueV8gTm90IFlvdXIgRmF0aGVyJ3MgRURJIHByLnBkZiB8CnwgKipXb3JkIENvdW50KiogfCAzLDI1NiB8CnwgKipXYXliYWNrIFVSTCoqIHwgaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTcxMDA3MTYwMzM3L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL3NlY3VyZS9wcm9maWxlcy8xOTk3L2VjY28vYm9keS5odG0gfAoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwIHByb2ZpbGVzIFRoZSBFQyBDb21wYW55LCBhIDE5OTQtZm91bmRlZCBQYWxvIEFsdG8gc3RhcnQtdXAgb2ZmZXJpbmcgZHJhbWF0aWNhbGx5IGxvd2VyLWNvc3QgRURJIGVuYWJsZW1lbnQgZm9yIG1pZC1tYXJrZXQgc3VwcGx5IGNoYWluIG9yZ2FuaXphdGlvbnMuIFRoZSBzdHVkeSBkZXRhaWxzIHRoZSBjb21wYW55J3MgdW5pcXVlIGh1Yi1jZW50cmljIG5ldHdvcmsgYXJjaGl0ZWN0dXJlLCBhZ2dyZXNzaXZlIGxvdy1wcmljZSBzdHJhdGVneSwgYW5kIGluZGlyZWN0IGNoYW5uZWwgZGlzdHJpYnV0aW9uIHRocm91Z2ggQXJ0aHVyIEFuZGVyc2VuLCBIdW50aW5ndG9uIEJhbmssIGFuZCBUaG9tcHNvbiBGaW5hbmNpYWwuIEFiZXJkZWVuIGNvbmNsdWRlcyB0aGUgY29tcGFueSBtYXkgYnJlYWsgdGhlIG1vbGQgb2YgdHJhZGl0aW9uYWwgVkFOLWJhc2VkIEVESSBpZiBpdCBjYW4gc3VzdGFpbiB0cmFuc2FjdGlvbiB2b2x1bWUgZ3Jvd3RoIHRvIGFjaGlldmUgcHJvZml0YWJpbGl0eSB3aXRoaW4gMTjigJMyNCBtb250aHMuCgojIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBUaGUgc3R1ZHkgaWRlbnRpZmllZCBhIGdlbnVpbmUgbWFya2V0IGdhcCDigJQgbWlkLW1hcmtldCBFREkgYWRvcHRpb24gYXQgb25seSAyJSB2cy4gOTUlIEZvcnR1bmUgMTAwMCBwZW5ldHJhdGlvbiDigJQgYW5kIHByb2ZpbGVkIGFuIGlubm92YXRpdmUgc29sdXRpb24gYXJjaGl0ZWN0dXJlIHRoYXQgcHJlc2FnZWQgdGhlIGludGVybmV0LWRyaXZlbiBkaXNydXB0aW9uIG9mIFZBTi1iYXNlZCBFREkuIHwKfCAqKlJlbGV2YW5jZSoqIHwgaGlnaCB8IFRoZSBkeW5hbWljcyBvZiBkaXNydXB0aW5nIGV4cGVuc2l2ZSBpbmN1bWJlbnQgbmV0d29ya3Mgd2l0aCBpbnRlcm5ldC1uYXRpdmUsIGxvdy1jb3N0IGFsdGVybmF0aXZlcyByZW1haW4gaGlnaGx5IHJlbGV2YW50IHRvIEIyQiBpbnRlZ3JhdGlvbiwgQVBJcywgYW5kIHN1cHBseSBjaGFpbiBkaWdpdGl6YXRpb24gZGViYXRlczsgdGhlIHNwZWNpZmljIHByaWNpbmcgYW5kIGFyY2hpdGVjdHVyZSBkZXRhaWwgcHJvdmlkZXMgcmljaCBoaXN0b3JpY2FsIGNvbnRleHQuIHwKfCAqKlByZXNjaWVuY2UqKiB8IG1lZGl1bSB8IEFiZXJkZWVuIGNvcnJlY3RseSBpZGVudGlmaWVkIGludGVybmV0LWJhc2VkIEVESSBhcyB0aGUgZnV0dXJlIGFuZCB0aGUgaHViIG1vZGVsIGFzIGFyY2hpdGVjdHVyYWxseSBzb3VuZDsgaG93ZXZlciwgVGhlIEVDIENvbXBhbnkgaXRzZWxmIGRpZCBub3Qgc3Vydml2ZSDigJQgRURJIGRpc3J1cHRpb24gY2FtZSB0aHJvdWdoIEFTMi9BUEkgc3RhbmRhcmRzIGFuZCBTdGVybGluZyBDb21tZXJjZS9HWFMsIG5vdCB0aGlzIHN0YXJ0dXAuIHwKCiMjIERhdGEgVGFibGVzCgp8IFRhYmxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18Cnwgc3R1ZGllcy5jc3YgfCAxIHwgU3R1ZHkgbWV0YWRhdGEgd2l0aCByYXRpbmdzIHwKfCBlbnRpdGllcy5jc3YgfCAxMiB8IEVDIENvbXBhbnksIEFydGh1ciBBbmRlcnNlbiwgY29tcGV0aXRvcnMsIGludmVzdG9ycyB8CnwgdGVjaG5vbG9naWVzLmNzdiB8IDkgfCBFQyBFeGNoYW5nZSwgRURJIFZBTiwgRUMgTmV0d29yaywgQVMyIChwb3N0LXB1YikgfAp8IG9ic2VydmF0aW9ucy5jc3YgfCAyMiB8IE1hcmtldCBkYXRhLCBiZW5jaG1hcmtzLCBwcmVkaWN0aW9ucywgb3V0Y29tZXMgfAp8IGNvZGVzLmNzdiB8IDIzIHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IHwKCiMjIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKb2JzID0gcGQucmVhZF9jc3YoImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCm1hcmtldF9kYXRhID0gb2JzW29ic1sib2JzZXJ2YXRpb25fdHlwZSJdID09ICJtYXJrZXQtZGF0YSJdCnByaW50KG1hcmtldF9kYXRhW1sibWV0cmljX25hbWUiLCJtZXRyaWNfdmFsdWUiXV0pCmBgYAoKIyMgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIENpdGF0aW9uCgo+IEFiZXJkZWVuIEdyb3VwLiAoMTk5NywgTWF5KS4gKlRoZSBFQyBDb21wYW55OiBOb3QgWW91ciBGYXRoZXIncyBFREkqLiBBYmVyZGVlbiBHcm91cCBSZXNlYXJjaC4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MTAwNzE2MDMzNy9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny9lY2NvL2JvZHkuaHRtLiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCg==
+# The EC Company: Not Your Father's EDI
+
+**Archival Data Package** | Aberdeen Group, May 1997 | Archived by Archive-19 Batch 2
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | `1997-the-ec-company-not-your-father-s-edi-c1ebff` |
+| **Author** | Aberdeen Group |
+| **Date** | May 1997 |
+| **Type** | Market Study / Vendor Profile |
+| **Domain** | EDI / Electronic Commerce / Supply Chain |
+| **License** | CC-BY-4.0 |
+| **Source File** | 1997 The EC Company_ Not Your Father's EDI pr.pdf |
+| **Word Count** | 3,256 |
+| **Wayback URL** | https://web.archive.org/web/19971007160337/http://www.aberdeen.com:80/secure/profiles/1997/ecco/body.htm |
+
+## Abstract
+
+Aberdeen Group profiles The EC Company, a 1994-founded Palo Alto start-up offering dramatically lower-cost EDI enablement for mid-market supply chain organizations. The study details the company's unique hub-centric network architecture, aggressive low-price strategy, and indirect channel distribution through Arthur Andersen, Huntington Bank, and Thompson Financial. Aberdeen concludes the company may break the mold of traditional VAN-based EDI if it can sustain transaction volume growth to achieve profitability within 18–24 months.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | The study identified a genuine market gap — mid-market EDI adoption at only 2% vs. 95% Fortune 1000 penetration — and profiled an innovative solution architecture that presaged the internet-driven disruption of VAN-based EDI. |
+| **Relevance** | high | The dynamics of disrupting expensive incumbent networks with internet-native, low-cost alternatives remain highly relevant to B2B integration, APIs, and supply chain digitization debates; the specific pricing and architecture detail provides rich historical context. |
+| **Prescience** | medium | Aberdeen correctly identified internet-based EDI as the future and the hub model as architecturally sound; however, The EC Company itself did not survive — EDI disruption came through AS2/API standards and Sterling Commerce/GXS, not this startup. |
+
+## Data Tables
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study metadata with ratings |
+| entities.csv | 12 | EC Company, Arthur Andersen, competitors, investors |
+| technologies.csv | 9 | EC Exchange, EDI VAN, EC Network, AS2 (post-pub) |
+| observations.csv | 22 | Market data, benchmarks, predictions, outcomes |
+| codes.csv | 23 | Controlled vocabulary |
+
+## Load Example
+
+```python
+import pandas as pd
+obs = pd.read_csv("data/observations.csv")
+market_data = obs[obs["observation_type"] == "market-data"]
+print(market_data[["metric_name","metric_value"]])
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Aberdeen Group. (1997, May). *The EC Company: Not Your Father's EDI*. Aberdeen Group Research. Archived: https://web.archive.org/web/19971007160337/http://www.aberdeen.com:80/secure/profiles/1997/ecco/body.htm. Dataset DOI: [pending Zenodo deposit]

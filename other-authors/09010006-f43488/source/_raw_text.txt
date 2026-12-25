@@ -1,0 +1,110 @@
+ AberdeenGroup
+
+
+
+
+                              InSight
+                                                                           September 17, 2001
+
+                        HP/Compaq: A Prescription
+                           for Storage Success
+      Critics have been quick to judge the proposed Hewlett-Packard/Compaq merger harshly.
+       That criticism may not be justified for the storage sector. Combined, HP and Compaq
+         storage could become a net plus to Information Technology (IT) buyers. For that to
+       happen, however, the right storage moves must be made sooner  not later. In this
+             InSight, Aberdeen highlights what storage buyers should watch for and what
+                                    HP/Compaq could implement.
+
+Take the Best, Leave the Rest                       Decisions, Decisions
+HP’s acquisition of Compaq Computer has             In Aberdeen’s view, HP/Compaq needs to
+significant ramifications for IT buyers.            reach consensus on three topics:
+After the dust settles, the storage product
+                                                    1. Vision  enterprises want to protect
+landscape could be reshaped favorably for              their storage infrastructure investment
+IT buyers  especially for existing HP and             and buy from vendors that show they
+Compaq customers. And the same could                   have a vision on how to deliver future
+go for IBM mainframe and Sun Solaris                   products and services;
+users, too.
+                                                    2. Storage product lines  enterprises
+This InSight does not focus on what will be            want to know how a vendor’s whole
+done, but rather what could and should be              storage product line will meet their
+done for maximum benefit to storage IT                 needs; and
+buyers. HP/Compaq will have to make
+                                                    3. Storage management software  how the
+some tough internal business decisions to              vendor will reduce the complexity of
+turn that potential into reality. The good             managing storage, which in turn will im-
+news is that decision-makers at both                   prove the total cost of ownership (TCO).
+companies will have time to think those
+decisions through before the acquisition is         The Vision Thing
+consummated. The bad news is that many              Both HP and Compaq have articulated
+of those decisions must be made quickly,            strong storage visions, HP with Federated
+so that R&D and other resources can be              Storage Area Management (FSAM) and
+aligned optimally, avoiding loss of time to         Compaq with Enterprise Network Storage
+market.                                             Architecture 2 (ENSA 2).
+
+
+
+
+© 2001 Aberdeen Group, Inc.                                                 Telephone: 617 723 7890
+One Boston Place                                                                  Fax: 617 723 7897
+Boston, Massachusetts 02108                                                      www.aberdeen.com
+                                                                                 HP/Compaq: A Prescription for Storage Success
+InSight                                                                                                                         Page 2
+
+
+
+A good vision is not marketing hype.                                     Storage Management and Futures
+Instead, it is an implicit roadmap contract                              Both HP (OpenView and Omniback
+with IT buyers and a high-level design                                   among them) and Compaq (SANworks
+document to which R&D commits.                                           software) have good storage management
+The challenge for HP/Compaq is to extract                                software. Each can bring that software to
+the best from both architectures and come                                the merger table for the overall benefit of
+to agreement on one. Careers and budget                                  the enterprise. However, virtualization is a
+allocations depend on the decision. And                                  major point of conflict. HP just spent $350
+success won’t come easily.                                               million on StorageApps, and Compaq has
+                                                                         a large emotional and dollar commitment
+Storage Product Lines                                                    to the undelivered VersaStor.
+Major storage vendors typically have two                                 StorageApps should be the survivor.
+distinct  often incompatible  disk                                     VersaStor is very late, and won’t address
+system product lines: High-end “enter-                                   the key Unix market until much later.
+prise” storage includes IBM mainframes                                   StorageApps is here today for multiple
+and Sun servers, and midrange storage.                                   operating systems, has better security
+HP “OEMs” its enterprise product from                                    against data corruption, doesn’t require
+Hitachi Ltd.; Compaq brands its offering                                 special host bus adapters, and is more
+from IBM. HP/Compaq should continue                                      ready for IP-based storage networking.
+to source its enterprise disk storage
+systems from Hitachi Ltd. Enterprise                                     Aberdeen Conclusions
+products represent a larger portion of HP                                A synthesized architectural vision could
+storage sales than for Compaq, so HP                                     lead to a stronger roadmap than either HP
+should not change horses. Besides, HP                                    or Compaq currently has available.
+high-end enterprise storage is also Sun                                  Compaq customers could get a strong
+enterprise storage — potential “escape                                   enterprise disk storage product line, and
+hatch” compatibility for users.                                          HP customers could get a strong midrange
+HP has good midrange products, but                                       product line. Customers could realize
+Compaq’s StorageWorks line is stronger.                                  virtualization and IP-based storage
+Breadth, depth, and market acceptance                                    networking benefits far sooner.
+are reasons that IT buyers can be sure that
+                                                                         Granted none of the painful (and costly)
+the StorageWorks line will serve them.
+                                                                         moves suggested herein will be easy to
+Tape is not a major area of conflict. HP                                 manage. Moreover, downsizing might take
+has a strong tape presence and can                                       a toll on the remaining employees. But,
+complement the Compaq side of the                                        overall, this merger could bring a better
+house. IT buyers can only gain.                                          storage world for the IT buyer.
+                                                                                David Hill, Zachary Shess and Dan Tanner
+Analyst Names: David Hill; Zachary Shess; Dan Tanner                 AberdeenGroup is a leading market analysis and positioning
+Practice Area: Storage and Storage Management                        services firm that helps Information Technology vendors establish
+                                                                     leadership in emerging markets. Steeped in technology and
+Aberdeen Group                                                       armed with end-user field research, Aberdeen analysts answer
+One Boston Place                                                     clients’ critical business and technology questions in the context
+Boston, MA 02108                                                     of the Internet economy and across the product lifecycle.
+www.aberdeen.com
+                                                                     Phone: (617) 723-7890
+                                                                     email the author: hill@aberdeen.com; shess@aberdeen.com;
+                                                                     tanner@aberdeen.com
+
+The information contained in this publication has been obtained from sources Aberdeen believes to be reliable, but is not warranted by
+Aberdeen. InSight opinions reflect the analyst’s judgment at the time and are subject to change without notice. Unless otherwise
+noted, the entire contents of this publication are copyrighted by Aberdeen Group, Inc., and may not be reproduced, stored in a retrieval
+system, or transmitted in any form or by any means without prior written consent by Aberdeen Group, Inc.
+

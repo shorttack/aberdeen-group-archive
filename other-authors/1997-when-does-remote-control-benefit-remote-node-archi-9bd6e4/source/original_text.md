@@ -1,1 +1,153 @@
-IyBXaGVuIERvZXMgUmVtb3RlIENvbnRyb2wgQmVuZWZpdCBSZW1vdGUgTm9kZSBBcmNoaXRlY3R1cmU/Cgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExNDI0Mi9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvaW1wYWN0cy8xOTk3L2xhcGxpbmsyL2JvZHkuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMTk5Ny0wNi0wMQo+IEF1dGhvcjogQWJlcmRlZW4gR3JvdXAgKFZpcmdpbmlhIEJyb29rcykKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKKipKdW5lIDEsIDE5OTcqKgoKUmVtb3RlIG5vZGUgc29sdXRpb25zIGRvbWluYXRlIGNvcnBvcmF0ZSByZW1vdGUgYWNjZXNzIGVudmlyb25tZW50cywgYnV0IHRoZXkgaGF2ZSBsaW1pdGF0aW9ucy4gU2F2dnkgSVMgZGVwYXJ0bWVudHMgaGF2ZSBkaXNjb3ZlcmVkIHRoYXQgaHlicmlkIGFyY2hpdGVjdHVyZXMgY29tYmluaW5nIHJlbW90ZSBub2RlIHdpdGggcmVtb3RlIGNvbnRyb2wgc29sdXRpb25zIHN1Y2ggYXMgVHJhdmVsaW5nIFNvZnR3YXJlJ3MgTGFwTGluayBvZmZlciB0aGUgZnVsbCBiZW5lZml0cyBvZiBib3RoIHRlY2hub2xvZ2llcy4KCiMjIyBSZW1vdGUgQWNjZXNzIEFyY2hpdGVjdHVyZSBFdm9sdXRpb24KClJlbW90ZSBhY2Nlc3Mgd2FzIG9yaWdpbmFsbHkgYmFzZWQgb24gYSByZW1vdGUgY29udHJvbCBtb2RlbCBpbiB3aGljaCB0aGUgcmVtb3RlIHVzZXIncyBjb21wdXRpbmcgZGV2aWNlIGFjdGVkIGxpa2UgYSBkdW1iIHRlcm1pbmFsLCB3aXRoIGNvbXB1dGluZyB0YXNrcyBwZXJmb3JtZWQgb24gdGhlIGNvcnBvcmF0ZSBMQU4uCgpSZW1vdGUgYWNjZXNzIGhhcyBldm9sdmVkIHRvIGEgbW9yZSBpbnR1aXRpdmUgYXJjaGl0ZWN0dXJlLCB0aGF0IG9mIGNsaWVudC10by1MQU4gcmVtb3RlIG5vZGUgZGlhbC11cC4gQ29ubmVjdGlvbnMgdG8gdGhlIG5ldHdvcmsgYXJlIG1hZGUgdGhyb3VnaCBhIHJlbW90ZSBhY2Nlc3Mgc2VydmVyIG9yIGFjY2VzcyBjb25jZW50cmF0b3IuIFRoaXMgYXJjaGl0ZWN0dXJlIGlzIGZyZXF1ZW50bHkgcmVmZXJyZWQgdG8gYXMgUkFTLgoKV2l0aCByZW1vdGUgbm9kZSwgdXNlcnMgZ2FpbiBtb3JlIGZ1bmN0aW9uYWxpdHkgZm9yIHRoZWlyIHJlbW90ZSBkZXZpY2VzIGJlY2F1c2UgdGhleSBhcmUgdHJlYXRlZCBsaWtlIGFjdHVhbCBub2RlcyBvbiB0aGUgY29ycG9yYXRlIExBTi4gRmlsZXMgYW5kIGFwcGxpY2F0aW9ucyBhcmUgZG93bmxvYWRlZCBmcm9tIHRoZSBMQU4gdG8gdGhlIHJlbW90ZSB1c2VyLCBhbmQgY29tcHV0aW5nIGZ1bmN0aW9ucyBhcmUgcGVyZm9ybWVkIGVudGlyZWx5IGF0IHRoZSByZW1vdGUgc2l0ZSwgcmF0aGVyIHRoYW4gYXQgdGhlIGNvcnBvcmF0ZSBkZXNrdG9wLgoKIyMjIFJlbW90ZSBOb2RlIFNob3J0Y29taW5ncwoKQWJlcmRlZW4gZW5kLXVzZXIgcmVzZWFyY2ggcmV2ZWFscyB0aGF0IHRoaXMgcmVtb3RlIGFyY2hpdGVjdHVyZSBtaWdyYXRpb24gaGFzIHBvc2VkIGl0cyBvd24gc2V0IG9mIGNoYWxsZW5nZXMuIElUIG1hbmFnZXJzIGFuZCB1c2VycyBhcmUgZmluZGluZyB0aGF0IHRoZSBtb3ZlIHRvIHJlbW90ZSBub2RlIHNhY3JpZmljZXMgaW1wb3J0YW50IGJlbmVmaXRzIHByb3ZpZGVkIGJ5IHJlbW90ZSBjb250cm9sLiBUaGVzZSBsb3N0IGNhcGFiaWxpdGllcyBjYW4gYmUgcmVnYWluZWQgYnkgcnVubmluZyByZW1vdGUgY29udHJvbCBzb2x1dGlvbnMgc3VjaCBhcyBUcmF2ZWxpbmcgU29mdHdhcmUncyBMYXBMaW5rIG92ZXIgcmVtb3RlIG5vZGUgYXJjaGl0ZWN0dXJlcywgYnJpbmdpbmcgSVQgYW5kIHVzZXJzIHRoZSBiZXN0IG9mIGJvdGggcmVtb3RlIGFjY2VzcyB3b3JsZHMuCgojIyMgT3B0aW1pemluZyBXaWRlLUFyZWEgQmFuZHdpZHRoCgpSZW1vdGUgbm9kZSBwZXJmb3JtYW5jZSBpcyBsaW1pdGVkIGJ5IHRoZSByZWxhdGl2ZWx5IHNtYWxsIGFtb3VudCBvZiBiYW5kd2lkdGggY3VycmVudGx5IGF2YWlsYWJsZSBvdmVyIHRoZSB3aWRlLWFyZWEgKG1vc3QgcmVtb3RlIGNvbm5lY3Rpb25zIHJ1biBhdCAyOC44IGticHMpLiBSZW1vdGUgbm9kZSBwdXRzIHN0cmVzcyBvbiB0aGUgbGluayBhbmQgZGVjcmVhc2VzIHRoZSBlZmZpY2llbmN5IG9mIHRoZSBuZXR3b3JrIGFzIHZvbHVtZXMgb2YgZGF0YSBjb250aW51b3VzbHkgc3RyZWFtIGFjcm9zcyB0aGUgc2xvdyBiYW5kd2lkdGggbGluay4gQXBwbGljYXRpb25zIHRoYXQgZ2VuZXJhdGUgYSBncmVhdCBkZWFsIG9mIG5ldHdvcmsgdHJhZmZpYyBjYW4gY2xvZyB0aGUgcmVtb3RlICJwaXBlcyIsIGNyZWF0aW5nIHByb2JsZW1zIGZvciB1c2VycyBhbmQgSVQgbWFuYWdlcnMgYWxpa2UuCgpMYXJnZSBhbW91bnRzIG9mIGluZm9ybWF0aW9uIHRoYXQgbmVlZCB0byBiZSB0cmFuc2ZlcnJlZCBhcmUgbXVjaCBiZXR0ZXIgc3VpdGVkIHRvIGEgcmVtb3RlIGNvbnRyb2wgYXJjaGl0ZWN0dXJlLCB3aGljaCBjcmVhdGVzIGEgdHJhZmZpYyBwYXR0ZXJuIHRoYXQgZGlmZmVycyBmcm9tIHRoYXQgb2YgcmVtb3RlIG5vZGUuIFdoZW4gYSB1c2VyIHdvcmtzIHdpdGggcmVtb3RlIGNvbnRyb2wgc29mdHdhcmUsIHRoZXJlIGlzIGFuIGFsbW9zdCBjb250aW51b3VzIGJ1dCBzbWFsbCB0cmFmZmljIGZsb3csIHJhdGhlciB0aGFuIGJpZywgYnVyc3R5IGRvd25sb2Fkcy4gUmVtb3RlIGNvbnRyb2wgcmVxdWlyZXMgYSBtaW5pbWFsIGV4Y2hhbmdlIG9mIGRhdGEgYmVjYXVzZSBvbmx5IEdVSXMsIG1vdXNlIG1vdmVtZW50cyBhbmQga2V5c3Ryb2tlcyB0cmF2ZXJzZSB0aGUgcmVtb3RlIGNvbm5lY3Rpb24g4oCUIHJlc3VsdGluZyBpbiBhIG11Y2ggbW9yZSBhcHByb3ByaWF0ZSB1dGlsaXphdGlvbiBvZiB3aWRlLWFyZWEgYmFuZHdpZHRoLiBDb25zZXF1ZW50bHksIHRoZXJlIGlzIHNpZ25pZmljYW50bHkgbGVzcyB0cmFmZmljLCBldmVuIHRob3VnaCBpdCBpcyBmYWlybHkgY29uc3RhbnQuCgojIyMgTGltaXRhdGlvbnMgYXQgdGhlIFJlbW90ZSBTaXRlCgpDb21wdXRpbmcgZGV2aWNlcyBhdCB0aGUgY29ycG9yYXRlIHNpdGUgYXJlIG9mdGVuIHRoZSBiaWdnZXN0IGFuZCBiZXN0LCBhbmQgSVQgaGFzIHRyYWRpdGlvbmFsbHkgaW52ZXN0ZWQgbWFueSBwZXJzb24taG91cnMgYW5kIGRvbGxhcnMgdG8gY29uZmlndXJlIGFuZCB0dW5lIGNvcnBvcmF0ZSBkZXNrdG9wcy4gVGhpcyBpcyBjZXJ0YWlubHkgbm90IHRoZSBjYXNlIHdpdGggdGhlIGhvbWUgb3IgcmVtb3RlIG9mZmljZSwgd2hlcmUgZXF1aXBtZW50IGlzIG9mdGVuIG9sZGVyLCBsZXNzIHBvd2VyZnVsLCBhbmQgaGFzIG5vdCByZWNlaXZlZCB0aGUgc29ydCBvZiBjb25maWd1cmF0aW9uIGZpbmUtdHVuaW5nIGdpdmVuIHRvIGl0cyBjb3Jwb3JhdGUgYnJldGhyZW4uIFJlbW90ZSBjb250cm9sIGJyaW5ncyB1c2VycyB0aGUgYWJpbGl0eSB0byB0YWtlIGZ1bGwgYWR2YW50YWdlIG9mIHRoZSBob3JzZXBvd2VyIG9mIHRoZWlyIGNvcnBvcmF0ZSBkZXNrdG9wcyBmcm9tIGEgcmVtb3RlIGxvY2F0aW9uLCBzaW5jZSBpdCBpcyB0aGUgY29ycG9yYXRlIGRlc2t0b3AgdGhhdCBhY3R1YWxseSBwZXJmb3JtcyBjb21wdXRpbmcgdGFza3MuCgojIyMgU3VwcG9ydDogQSBDcml0aWNhbCBGYWN0b3IKCkEgbWFqb3IgY29uY2VybiBmb3IgSVQgaXMgdGhlIGNvc3Qgb2Ygc3VwcG9ydGluZyByZW1vdGUgdXNlcnMsIHdoaWNoIGNhbiBydW4gaGlnaGVyIHRoYW4gdGhlIGNvc3Qgb2YgaW1wbGVtZW50aW5nIHJlbW90ZSBhY2Nlc3MuIFJlbW90ZSBjb250cm9sIHNvbHV0aW9ucyBzdWNoIGFzIExhcExpbmsgb2ZmZXIgYW4gZWFzeSBzdXBwb3J0IG1lY2hhbmlzbSBmb3IgcmVtb3RlIHVzZXJzLiBTdXBwb3J0IHBlcnNvbm5lbCBjYW4gYWNjdXJhdGVseSBjb25maWd1cmUsIGZpbmUtdHVuZSBhbmQgdXBkYXRlIHJlbW90ZSBkZXZpY2VzIHZpYSByZW1vdGUgY29udHJvbCwgYXMgd2VsbCBhcyB0YWtlIGNvbnRyb2wgb2YgdGhlIHJlbW90ZSBQQywgbm90ZWJvb2sgb3IgbGFwdG9wIGluIG9yZGVyIHRvIGRpYWdub3NlIGFuZCB0cm91Ymxlc2hvb3QgcHJvYmxlbXMuCgojIyMgU2VjdXJpdHkgRW5oYW5jZW1lbnRzCgpTZWN1cml0eSBpcyBhIG1ham9yIGNvbmNlcm4gaW4gcmVtb3RlIGFjY2VzcyBkZXBsb3ltZW50LiBSZW1vdGUgbm9kZSBpcyBjb25zaWRlcmVkIHNlY3VyZSBiZWNhdXNlIHVzZXJzIGFyZSBzdWJqZWN0IHRvIHRoZSBzYW1lIHNlY3VyaXR5IGFzIG5vbi1yZW1vdGUgdXNlcnMgaW4gdGhlIExBTi4gSG93ZXZlciwgc2hvdWxkIHJlbW90ZSBub2RlIGRhdGEgc3RyZWFtcyBiZSBjYXB0dXJlZCwgdGhlIGRhbWFnZSBjYW4gYmUgZmFyIG1vcmUgaGFybWZ1bCB0aGFuIHRoZSBjYXB0dXJlIG9mIHRoZSBzY3JlZW4vbW91c2UgY2xpY2tzIHRoYXQgdHlwaWZ5IHJlbW90ZSBjb250cm9sIGRhdGEgdHJhbnNmZXJzLgoKV2hlbiB1c2VkIG1vZGVtIHRvIG1vZGVtLCByZW1vdGUgY29udHJvbCBjYW4gYWxzbyBwb3NlIGEgc2VjdXJpdHkgcmlzay4gVGhlIGNvbWJpbmF0aW9uIG9mIHJlbW90ZSBjb250cm9sIG92ZXIgcmVtb3RlIG5vZGUgcHJvdmlkZXMgZW5jcnlwdGlvbiwgYWNjZXNzIGNvbnRyb2wgYW5kIHBhcmFtZXRlci1zZXR0aW5nIGNhcGFiaWxpdGllcyBmb3IgaGVpZ2h0ZW5lZCBzZWN1cml0eS4KCiMjIyBXaGVuIEJ1c2luZXNzIEJlbmVmaXRzCgpBYmVyZGVlbiByZXNlYXJjaCBpbmRpY2F0ZXMgYnVzaW5lc3NlcyBjYW4gYmVuZWZpdCBmcm9tIHRoZSBhZG9wdGlvbiBvZiByZW1vdGUgY29udHJvbCBvdmVyIHJlbW90ZSBub2RlIHdoZW46CgotIEEgMTAlIG9yIGhpZ2hlciBjb25jZW50cmF0aW9uIG9mIG1vYmlsZSB1c2VycyBuZWVkIGFjY2VzcyB0byBMQU4gYXBwbGljYXRpb25zIHdoZW4gb3V0IG9mIHRoZSBvZmZpY2U7Ci0gQWNjZXNzIHRvIGxhcmdlIGRhdGFiYXNlcyBhbmQgbGVnYWN5IGFwcGxpY2F0aW9ucyBmcm9tIHJlbW90ZSBsb2NhdGlvbnMgaXMgcmVxdWlyZWQ7Ci0gU29mdHdhcmUvc3lzdGVtcyBhcmUgdXBncmFkZWQgZXZlcnkgOTDigJMxMjAgZGF5czsKLSBJVCBuZWVkcyB0byBwcm92aWRlIGNvbnRpbnVvdXMgc3VwcG9ydCB0byByZW1vdGUgdXNlcnM7IG9yCi0gRGF0YSBpbnRlcmNlcHRpb24gYnkgb3V0c2lkZXJzIGlzIGEgY29uY2Vybi4KCiMjIyBBYmVyZGVlbiBDb25jbHVzaW9ucwoKUmVtb3RlIGNvbnRyb2wgaW1wbGVtZW50YXRpb24gaXMgb24gdGhlIHJpc2UgYXMgYnVzaW5lc3MgdXNlcnMgYmVjb21lIGluY3JlYXNpbmdseSBmcnVzdHJhdGVkIHdhaXRpbmcgZm9yIGRhdGEgdG8gc3RyZWFtIGFjcm9zcyAyOC44IGNvbm5lY3Rpb25zIGFuZCBJVCB3cmVzdGxlcyB3aXRoIHJlbW90ZSBzdXBwb3J0IGlzc3Vlcy4gUmVtb3RlIGNvbnRyb2wgc29sdXRpb25zIHN1Y2ggYXMgTGFwTGluayByZWR1Y2UgY29zdHMsIHNhdmUgdGltZSBhbmQgZW5oYW5jZSB0aGUgcmVtb3RlIGNvbXB1dGluZyBleHBlcmllbmNlLiBJVCBkZWNpc2lvbi1tYWtlcnMgd291bGQgYmUgd2VsbC1zZXJ2ZWQgdG8gY29uc2lkZXIgdGhlIGJlbmVmaXRzIG9mIHJlbW90ZSBjb250cm9sIG92ZXIgcmVtb3RlIG5vZGUgd2hlbiBldmFsdWF0aW5nIHJlbW90ZSBhY2Nlc3Mgc29sdXRpb25zLgoK4oCUICpWaXJnaW5pYSBCcm9va3MqCgpUcmF2ZWxpbmcgU29mdHdhcmUgV2Vic2l0ZTogd3d3LnRyYXZzb2Z0LmNvbQoKLS0tCgoqKkFiZXJkZWVuIEdyb3VwLCBJbmMuKioKT25lIEJvc3RvbiBQbGFjZQpCb3N0b24sIE1hc3NhY2h1c2V0dHMgMDIxMDggVVNBClRlbDogNjE3LjcyMy43ODkwIHwgRmF4OiA2MTcuNzIzLjc4OTcKaW5mb0BhYmVyZGVlbi5jb20KCipDb3B5cmlnaHQgwqkgMTk5NyBBYmVyZGVlbiBHcm91cCwgSW5jLiwgQm9zdG9uLCBNYXNzYWNodXNldHRzLiBUaGlzIERvY3VtZW50IGlzIGZvciBFbGVjdHJvbmljIERpc3RyaWJ1dGlvbiBPbmx5IOKAlCBSRVBST0RVQ1RJT04gUFJPSElCSVRFRC4qCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IHdoZW4tZG9lcy1yZW1vdGUtY29udHJvbC1iZW5lZml0LTliZDZlNCB8CnwgdGl0bGUgfCBXaGVuIERvZXMgUmVtb3RlIENvbnRyb2wgQmVuZWZpdCBSZW1vdGUgTm9kZSBBcmNoaXRlY3R1cmU/IHwKfCBhdXRob3IgfCBBYmVyZGVlbiBHcm91cCAoVmlyZ2luaWEgQnJvb2tzKSB8CnwgZGF0ZSB8IDE5OTctMDYtMDEgfAp8IHR5cGUgfCBpbXBhY3Qtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgcmVtb3RlLWFjY2Vzcy10ZWNobm9sb2d5IHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzLCBleHBlcnQtb3BpbmlvbiwgZmllbGQtcmVzZWFyY2ggfAp8IHNvdXJjZV9maWxlIHwgMTk5NyBXaGVuIERvZXMgUmVtb3RlIENvbnRyb2wgQmVuZWZpdCBSZW1vdGUgTm9kZSBBcmNoaXRlY3R1cmUgaW0ucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKVGhpcyAxOTk3IEFiZXJkZWVuIEdyb3VwIGltcGFjdCBzdHVkeSBleGFtaW5lcyB0aGUgdHJhZGUtb2ZmcyBiZXR3ZWVuIHJlbW90ZSBub2RlIGFuZCByZW1vdGUgY29udHJvbCBhcmNoaXRlY3R1cmVzIGZvciBjb3Jwb3JhdGUgcmVtb3RlIGFjY2VzcywgZmluZGluZyB0aGF0IGh5YnJpZCBkZXBsb3ltZW50cyBjb21iaW5pbmcgcmVtb3RlIG5vZGUgd2l0aCByZW1vdGUgY29udHJvbCBzb2Z0d2FyZSAoc3BlY2lmaWNhbGx5IFRyYXZlbGluZyBTb2Z0d2FyZSdzIExhcExpbmspIGRlbGl2ZXIgc3VwZXJpb3IgcGVyZm9ybWFuY2UuIEFiZXJkZWVuJ3MgZW5kLXVzZXIgcmVzZWFyY2ggaWRlbnRpZmllcyBmaXZlIHNwZWNpZmljIGRlcGxveW1lbnQgY29uZGl0aW9ucyB3aGVyZSByZW1vdGUgY29udHJvbCBvdmVyIHJlbW90ZSBub2RlIGlzIGFkdmFudGFnZW91cywgaW5jbHVkaW5nIG1vYmlsZSB1c2VyIGNvbmNlbnRyYXRpb25zIGFib3ZlIDEwJSwgbGFyZ2UgZGF0YWJhc2UgYWNjZXNzLCBhbmQgZnJlcXVlbnQgc29mdHdhcmUgdXBncmFkZSBjeWNsZXMuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBBIHZlbmRvci1zcG9uc29yZWQgaW1wYWN0IHN0dWR5IGZvciBUcmF2ZWxpbmcgU29mdHdhcmUncyBMYXBMaW5rOyBkb2N1bWVudHMgdGhlIHJlbW90ZSBub2RlIHZzLiByZW1vdGUgY29udHJvbCBhcmNoaXRlY3R1cmFsIGRlYmF0ZSBhdCB0aGUgMjguOGticHMgbW9kZW0gZXJhIHBlYWsuIFVzZWZ1bCBwcmltYXJ5IHNvdXJjZSBmb3IgdGhlIGVyYSBidXQgc2NvcGUgbGltaXRlZCBieSBzcG9uc29yc2hpcC4gfAp8ICoqUmVsZXZhbmNlKiogfCBsb3cgfCBUaGUgc3BlY2lmaWMgYXJjaGl0ZWN0dXJhbCBkZWJhdGUgKHJlbW90ZSBub2RlIHZzLiByZW1vdGUgY29udHJvbCBvdmVyIGRpYWwtdXApIGlzIGVudGlyZWx5IG9ic29sZXRlOyBzdWNjZWVkZWQgYnkgYnJvYWRiYW5kIFZQTiBhbmQgY2xvdWQgZGVza3RvcHMuIE5vIG1vZGVybiBhcHBsaWNhYmlsaXR5IGJleW9uZCBoaXN0b3JpY2FsIGludGVyZXN0LiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBBYmVyZGVlbiBwcmVkaWN0ZWQgcmlzaW5nIHJlbW90ZSBjb250cm9sIGFkb3B0aW9uIGFzIHVzZXJzIGZydXN0cmF0ZWQgd2l0aCAyOC44a2JwczsgZGlyZWN0aW9uYWxseSBjb3JyZWN04oCUUkRQL0NpdHJpeCBiZWNhbWUgZG9taW5hbnQuIEJ1dCB0aGUgbWVjaGFuaXNtIHdhcyBicm9hZGJhbmQrVlBOIG5vdCBkaWFsLXVwIHJlbW90ZSBjb250cm9sLCBhbmQgVHJhdmVsaW5nIFNvZnR3YXJlL0xhcExpbmsgcGl2b3RlZCB0byBQQyBtaWdyYXRpb24gcmF0aGVyIHRoYW4gZW50ZXJwcmlzZSByZW1vdGUgYWNjZXNzLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIFJlbW90ZSBjb250cm9sIGFkb3B0aW9uIHRyYWplY3RvcnkKLSAqKkNsYWltZWQ6KiogUmVtb3RlIGNvbnRyb2wgaW1wbGVtZW50YXRpb24gb24gdGhlIHJpc2UgYXMgYnVzaW5lc3MgdXNlcnMgZnJ1c3RyYXRlZCB3aXRoIDI4LjhrYnBzIGRhdGEgc3RyZWFtaW5nCi0gKipZZWFyOioqIDE5OTcKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogUmVtb3RlIGNvbnRyb2wgcHJvdG9jb2wgZXZvbHV0aW9uIG91dGNvbWUKLSAqKlJlc3VsdDoqKiBSZW1vdGUgRGVza3RvcCBQcm90b2NvbCAoUkRQKSBhbmQgQ2l0cml4IElDQSBiZWNhbWUgZG9taW5hbnQgZW50ZXJwcmlzZSByZW1vdGUgYWNjZXNzIHNvbHV0aW9uczsgcmVtb3RlIG5vZGUvZGlhbC11cCBkaXNwbGFjZWQgYnkgVlBOIG92ZXIgYnJvYWRiYW5kIGJ5IDIwMDMtMjAwNQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogQWJlcmRlZW4ncyBkaXJlY3Rpb25hbCBwcmVkaWN0aW9uIHByb3ZlZCBjb3JyZWN0IChyZW1vdGUgY29udHJvbCB3b24pLCBidXQgdGhlIGVuYWJsaW5nIG1lY2hhbmlzbSB3YXMgYnJvYWRiYW5kICsgVlBOLCBub3QgdGhlIGRpYWwtdXAgaHlicmlkIEFiZXJkZWVuIGRlc2NyaWJlZC4KCi0tLQoKKipQcmVkaWN0aW9uIDI6KiogTGFwTGluayBsb25nLXRlcm0gdmlhYmlsaXR5IHByZWRpY3Rpb24KLSAqKkNsYWltZWQ6KiogTGFwTGluayBwb3NpdGlvbnMgYXMgc29sdmluZyBjb3JlIHJlbW90ZSBhY2Nlc3MgY29zdC90aW1lL2V4cGVyaWVuY2UgcHJvYmxlbXMgZm9yIElUCi0gKipZZWFyOioqIDE5OTcKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMjoqKiBMYXBMaW5rL1RyYXZlbGluZyBTb2Z0d2FyZSBzdXJ2aXZhbCBvdXRjb21lCi0gKipSZXN1bHQ6KiogVHJhdmVsaW5nIFNvZnR3YXJlIHJlbmFtZWQgTGFwbGluayBTb2Z0d2FyZSBjaXJjYSAyMDAzOyBzdGlsbCBhY3RpdmUgaW4gMjAyNjsgcGl2b3RlZCBmcm9tIHJlbW90ZSBhY2Nlc3MgdG8gUEMgbWlncmF0aW9uIChQQ21vdmVyKTsgcGFydG5lcmVkIHdpdGggTWljcm9zb2Z0ICgyMDE0KSBhbmQgSW50ZWwgKDIwMjIgTGFwbGluayBFdmVyeXdoZXJlKQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogQ29tcGFueSBzdXJ2aXZlZCBidXQgdGhlIHNwZWNpZmljIHJlbW90ZS1hY2Nlc3MgdXNlIGNhc2Ugd2FzIGRpc3BsYWNlZC4gVGhlIGJyYW5kIHBpdm90IHRvIFBDIG1pZ3JhdGlvbiB3YXMgc3VjY2Vzc2Z1bC4KCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICgzKQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhhcnRlLUhhbmtzIC0+IEFiZXJkZWVuIChzdGFuZGFsb25lIDIwMTQpIHwKfCBUcmF2ZWxpbmcgU29mdHdhcmUgSW5jLiB8IGNvbXBhbnkgfCBhY3RpdmUgKHJlYnJhbmRlZCkgfCBMYXBsaW5rIFNvZnR3YXJlIEluYy4gKH4yMDAzKSB8CnwgVmlyZ2luaWEgQnJvb2tzIHwgcGVyc29uIHwgdW5rbm93biB8IOKAlCB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDYpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IExhcExpbmsgfCBhcHBsaWNhdGlvbiB8IFRyYXZlbGluZyBTb2Z0d2FyZSB8IG1hdHVyZSB8IGFjdGl2ZSB8CnwgUmVtb3RlIE5vZGUgLyBSQVMgfCBwcm90b2NvbCB8IG11bHRpcGxlLXZlbmRvcnMgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgUmVtb3RlIENvbnRyb2wgQXJjaGl0ZWN0dXJlIHwgcHJvdG9jb2wgfCBtdWx0aXBsZS12ZW5kb3JzIHwgbWF0dXJlIHwgb2Jzb2xldGUgfAp8IDI4Ljgga2JwcyBEaWFsLVVwIE1vZGVtIHwgcGxhdGZvcm0gfCBtdWx0aXBsZS12ZW5kb3JzIHwgbWF0dXJlIHwgb2Jzb2xldGUgfAp8IFZQTiAoY29udGV4dCwgbm90IG1lbnRpb25lZCBpbiBzdHVkeSkgfCBwcm90b2NvbCB8IG11bHRpcGxlLXZlbmRvcnMgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgQ29ycG9yYXRlIExBTiB8IHBsYXRmb3JtIHwgbXVsdGlwbGUtdmVuZG9ycyB8IG1hdHVyZSB8IGFjdGl2ZSB8CgojIyMgT2JzZXJ2YXRpb24gU3VtbWFyeQoKLSBUb3RhbCBvYnNlcnZhdGlvbnM6IDIwCi0gQnkgdHlwZTogZnJhbWV3b3JrLWZhY3RvciAoNSksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoNiksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgyKSwgYWN0dWFsLW91dGNvbWUgKDMpLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoMSksIGJlbmNobWFyay1yZXN1bHQgKDEpLCBleHBlcnQtb3BpbmlvbiAoMSksIG1hcmtldC1kYXRhICgxKQo=
+# When Does Remote Control Benefit Remote Node Architecture?
+
+> Archived from: https://web.archive.org/web/19970604114242/http://www.aberdeen.com:80/secure/impacts/1997/laplink2/body.htm
+> Original publication date: 1997-06-01
+> Author: Aberdeen Group (Virginia Brooks)
+
+---
+
+## Original Document Text
+
+**June 1, 1997**
+
+Remote node solutions dominate corporate remote access environments, but they have limitations. Savvy IS departments have discovered that hybrid architectures combining remote node with remote control solutions such as Traveling Software's LapLink offer the full benefits of both technologies.
+
+### Remote Access Architecture Evolution
+
+Remote access was originally based on a remote control model in which the remote user's computing device acted like a dumb terminal, with computing tasks performed on the corporate LAN.
+
+Remote access has evolved to a more intuitive architecture, that of client-to-LAN remote node dial-up. Connections to the network are made through a remote access server or access concentrator. This architecture is frequently referred to as RAS.
+
+With remote node, users gain more functionality for their remote devices because they are treated like actual nodes on the corporate LAN. Files and applications are downloaded from the LAN to the remote user, and computing functions are performed entirely at the remote site, rather than at the corporate desktop.
+
+### Remote Node Shortcomings
+
+Aberdeen end-user research reveals that this remote architecture migration has posed its own set of challenges. IT managers and users are finding that the move to remote node sacrifices important benefits provided by remote control. These lost capabilities can be regained by running remote control solutions such as Traveling Software's LapLink over remote node architectures, bringing IT and users the best of both remote access worlds.
+
+### Optimizing Wide-Area Bandwidth
+
+Remote node performance is limited by the relatively small amount of bandwidth currently available over the wide-area (most remote connections run at 28.8 kbps). Remote node puts stress on the link and decreases the efficiency of the network as volumes of data continuously stream across the slow bandwidth link. Applications that generate a great deal of network traffic can clog the remote "pipes", creating problems for users and IT managers alike.
+
+Large amounts of information that need to be transferred are much better suited to a remote control architecture, which creates a traffic pattern that differs from that of remote node. When a user works with remote control software, there is an almost continuous but small traffic flow, rather than big, bursty downloads. Remote control requires a minimal exchange of data because only GUIs, mouse movements and keystrokes traverse the remote connection — resulting in a much more appropriate utilization of wide-area bandwidth. Consequently, there is significantly less traffic, even though it is fairly constant.
+
+### Limitations at the Remote Site
+
+Computing devices at the corporate site are often the biggest and best, and IT has traditionally invested many person-hours and dollars to configure and tune corporate desktops. This is certainly not the case with the home or remote office, where equipment is often older, less powerful, and has not received the sort of configuration fine-tuning given to its corporate brethren. Remote control brings users the ability to take full advantage of the horsepower of their corporate desktops from a remote location, since it is the corporate desktop that actually performs computing tasks.
+
+### Support: A Critical Factor
+
+A major concern for IT is the cost of supporting remote users, which can run higher than the cost of implementing remote access. Remote control solutions such as LapLink offer an easy support mechanism for remote users. Support personnel can accurately configure, fine-tune and update remote devices via remote control, as well as take control of the remote PC, notebook or laptop in order to diagnose and troubleshoot problems.
+
+### Security Enhancements
+
+Security is a major concern in remote access deployment. Remote node is considered secure because users are subject to the same security as non-remote users in the LAN. However, should remote node data streams be captured, the damage can be far more harmful than the capture of the screen/mouse clicks that typify remote control data transfers.
+
+When used modem to modem, remote control can also pose a security risk. The combination of remote control over remote node provides encryption, access control and parameter-setting capabilities for heightened security.
+
+### When Business Benefits
+
+Aberdeen research indicates businesses can benefit from the adoption of remote control over remote node when:
+
+- A 10% or higher concentration of mobile users need access to LAN applications when out of the office;
+- Access to large databases and legacy applications from remote locations is required;
+- Software/systems are upgraded every 90–120 days;
+- IT needs to provide continuous support to remote users; or
+- Data interception by outsiders is a concern.
+
+### Aberdeen Conclusions
+
+Remote control implementation is on the rise as business users become increasingly frustrated waiting for data to stream across 28.8 connections and IT wrestles with remote support issues. Remote control solutions such as LapLink reduce costs, save time and enhance the remote computing experience. IT decision-makers would be well-served to consider the benefits of remote control over remote node when evaluating remote access solutions.
+
+— *Virginia Brooks*
+
+Traveling Software Website: www.travsoft.com
+
+---
+
+**Aberdeen Group, Inc.**
+One Boston Place
+Boston, Massachusetts 02108 USA
+Tel: 617.723.7890 | Fax: 617.723.7897
+info@aberdeen.com
+
+*Copyright © 1997 Aberdeen Group, Inc., Boston, Massachusetts. This Document is for Electronic Distribution Only — REPRODUCTION PROHIBITED.*
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | when-does-remote-control-benefit-9bd6e4 |
+| title | When Does Remote Control Benefit Remote Node Architecture? |
+| author | Aberdeen Group (Virginia Brooks) |
+| date | 1997-06-01 |
+| type | impact-study |
+| subject_domain | remote-access-technology |
+| methodology | industry-analysis, expert-opinion, field-research |
+| source_file | 1997 When Does Remote Control Benefit Remote Node Architecture im.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This 1997 Aberdeen Group impact study examines the trade-offs between remote node and remote control architectures for corporate remote access, finding that hybrid deployments combining remote node with remote control software (specifically Traveling Software's LapLink) deliver superior performance. Aberdeen's end-user research identifies five specific deployment conditions where remote control over remote node is advantageous, including mobile user concentrations above 10%, large database access, and frequent software upgrade cycles.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | A vendor-sponsored impact study for Traveling Software's LapLink; documents the remote node vs. remote control architectural debate at the 28.8kbps modem era peak. Useful primary source for the era but scope limited by sponsorship. |
+| **Relevance** | low | The specific architectural debate (remote node vs. remote control over dial-up) is entirely obsolete; succeeded by broadband VPN and cloud desktops. No modern applicability beyond historical interest. |
+| **Prescience** | medium | Aberdeen predicted rising remote control adoption as users frustrated with 28.8kbps; directionally correct—RDP/Citrix became dominant. But the mechanism was broadband+VPN not dial-up remote control, and Traveling Software/LapLink pivoted to PC migration rather than enterprise remote access. |
+
+### Prescience Detail
+
+**Prediction 1:** Remote control adoption trajectory
+- **Claimed:** Remote control implementation on the rise as business users frustrated with 28.8kbps data streaming
+- **Year:** 1997
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Remote control protocol evolution outcome
+- **Result:** Remote Desktop Protocol (RDP) and Citrix ICA became dominant enterprise remote access solutions; remote node/dial-up displaced by VPN over broadband by 2003-2005
+- **Confidence:** verified
+- **Notes:** Aberdeen's directional prediction proved correct (remote control won), but the enabling mechanism was broadband + VPN, not the dial-up hybrid Aberdeen described.
+
+---
+
+**Prediction 2:** LapLink long-term viability prediction
+- **Claimed:** LapLink positions as solving core remote access cost/time/experience problems for IT
+- **Year:** 1997
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** LapLink/Traveling Software survival outcome
+- **Result:** Traveling Software renamed Laplink Software circa 2003; still active in 2026; pivoted from remote access to PC migration (PCmover); partnered with Microsoft (2014) and Intel (2022 Laplink Everywhere)
+- **Confidence:** verified
+- **Notes:** Company survived but the specific remote-access use case was displaced. The brand pivot to PC migration was successful.
+
+### Entities Referenced (3)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | Harte-Hanks -> Aberdeen (standalone 2014) |
+| Traveling Software Inc. | company | active (rebranded) | Laplink Software Inc. (~2003) |
+| Virginia Brooks | person | unknown | — |
+
+### Technologies Referenced (6)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| LapLink | application | Traveling Software | mature | active |
+| Remote Node / RAS | protocol | multiple-vendors | mature | obsolete |
+| Remote Control Architecture | protocol | multiple-vendors | mature | obsolete |
+| 28.8 kbps Dial-Up Modem | platform | multiple-vendors | mature | obsolete |
+| VPN (context, not mentioned in study) | protocol | multiple-vendors | emerging | active |
+| Corporate LAN | platform | multiple-vendors | mature | active |
+
+### Observation Summary
+
+- Total observations: 20
+- By type: framework-factor (5), technology-assessment (6), viability-prediction (2), actual-outcome (3), strategy-classification (1), benchmark-result (1), expert-opinion (1), market-data (1)

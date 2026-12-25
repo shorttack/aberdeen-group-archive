@@ -1,1 +1,116 @@
-IyBTQVA6IFRoZSBPbmNlIGFuZCBGdXR1cmUgS2luZwoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEwMDMxMDQ5MDgvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDEvMDcvMDcwMTAwMDEuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMjAwMS0wNy0wMQo+IEF1dGhvcjogRGF2aWQgQWxzY2h1bGVyOyBCaWxsIEJyYW5kZWw7IENocmlzIEZsZXRjaGVyOyBUaW0gTWluYWhhbgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKkluU2lnaHQ6IFNBUCBBRyoqCgoqKlNBUDogVGhlIE9uY2UgYW5kIEZ1dHVyZSBLaW5nKioKCipKdWx5IDIwMDEqCgpBdCBsYXN0IHllYXIncyBTQVBQSElSRSBjb25mZXJlbmNlcyBoZWxkIGluIEJlcmxpbiBhbmQgTGFzIFZlZ2FzLCBTQVAgd2FzIGluIHRyYW5zaXRpb24uIFRoZSBjb21wYW55J3MgbGVhZGVycyB3ZXJlIGRlZmVuc2l2ZSwgdGhlIHZpc2lvbiB3YXMgYmx1cnJlZCwgYW5kIHRoZSB0aGVuLWJyYW5kLW5ldyBteVNBUC5jb20gcHJvZHVjdCBzdWl0ZSB3YXMgaW1tYXR1cmUuIFdvcnNlLCB0aGVyZSB3ZXJlIGZldyBjdXN0b21lcnMgb2YgdGhlIG5ldyBzb2Z0d2FyZSB0byBzaG93Y2FzZS4gSW4gY29udHJhc3QsIHRoaXMgeWVhcidzIFNBUFBISVJFLCBoZWxkIGluIE9ybGFuZG8gaW4gbWlkLUp1bmUsIHNob3djYXNlZCBhIG1vcmUgbWF0dXJlIHByb2R1Y3QgZmFtaWx5IGFuZCBhIHNpZ25pZmljYW50IGN1c3RvbWVyIGJhc2UgdXNpbmcgdGhlc2UgcHJvZHVjdHMuIFNBUCBjbGVhcmx5IGFydGljdWxhdGVkIHdoZXJlIHRoaXMgcHJvZHVjdCBmYW1pbHkgaXMgaGVhZGVkLiBNb3Jlb3ZlciwgdGhlIGNvbXBhbnkgZGVtb25zdHJhdGVkIGl0cyBhYmlsaXR5IHRvIGZvY3VzIHNpZ25pZmljYW50IGRldmVsb3BtZW50IHJlc291cmNlcyBvbiBleGVjdXRpbmcga2V5IHByaW9yaXRpZXMuCgpUaGUgcmVzdWx0cyBvZiB0aHJlZSB5ZWFycyBvZiBlZmZvcnQgYXJlIGZpbmFsbHkgZW1lcmdpbmcgZm9yIFNBUC4gSXRzIHByb2R1Y3QgZmFtaWx5LCB0aGUgZm9jdXMgb2YgdGhpcyBBYmVyZGVlbiBJblNpZ2h0LCBpcyBtb3JlIHRoYW4ganVzdCBjb21wZXRpdGl2ZSBhcyBhbiBpbnRlZ3JhdGVkIHN1aXRlOyBpdCBpcyBub3cgdGhlIGxlYWRlci4gQW5kIHRoZSBuZXcgImNvbXBvbmVudCBhcHBsaWNhdGlvbnMiIOKAlCBpLmUuLCBQb3J0YWxzLCBDUk0sIGFuZCBFeGNoYW5nZXMg4oCUIHdpbGwgY29tcGV0ZSBlZmZlY3RpdmVseSBhZ2FpbnN0IHRoZSBtb3JlIG5hcnJvd2x5IGRlZmluZWQgbGVhZGVycyBpbiB0aG9zZSBzZWdtZW50cy4gVGhlIFNBUCBzdG9yeSB3YXMgY29tcGVsbGluZyBhdCB0aGlzIHllYXIncyBTQVBQSElSRSwgbGVhZGluZyB1cyB0byBiZWxpZXZlIHRoYXQgdGhpcyBsaW9uIGlzbid0IHF1aXRlIHJlYWR5IHRvIGNlZGUgaXRzIGhlZ2Vtb255LgoKRGF2aWQgQWxzY2h1bGVyCkJpbGwgQnJhbmRlbApDaHJpcyBGbGV0Y2hlcgpUaW0gTWluYWhhbgoKKkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydCoKCioqS2V5d29yZHM6KiogU0FQLCBDdXN0b21lciBSZWxhdGlvbnNoaXAgTWFuYWdlbWVudCwgUHJvZHVjdCBMaWZlY3ljbGUgTWFuYWdlbWVudCwgU3VwcGx5IENoYWluIE1hbmFnZW1lbnQsIEVSUCwgU0NNLCBDUk0sIFBMTSwgUG9ydGFscwoKQWJlcmRlZW4gR3JvdXAsIDI2MCBGcmFua2xpbiBTdHJlZXQsIFN1aXRlIDE3MDAsIEJvc3RvbiwgTUEgMDIxMTAKQWxsIG1hdGVyaWFsIGNvcHlyaWdodCDCqSAxOTk2LTIwMDEgYnkgQWJlcmRlZW4gR3JvdXAsIEluYy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4KVW5hdXRob3JpemVkIHVzZSBvciByZXByb2R1Y3Rpb24gaXMgZm9yYmlkZGVuLgoKLS0tCgojIyBGcmljdGlvbmxlc3MgRGF0YSBQYWNrYWdlIE1ldGFkYXRhCgo+IEF1dG8tZ2VuZXJhdGVkIGJ5IEFyY2hpdmFsIEluZ2VzdCBTa2lsbCB2MTMKCiMjIyBTdHVkeSBSZWNvcmQKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18Cnwgc3R1ZHlfaWQgfCAyMDAxLXNhcC10aGUtb25jZS1hbmQtZnV0dXJlLWtpbmctZmUyODI3IHwKfCB0aXRsZSB8IFNBUDogVGhlIE9uY2UgYW5kIEZ1dHVyZSBLaW5nIHwKfCBhdXRob3IgfCBEYXZpZCBBbHNjaHVsZXI7IEJpbGwgQnJhbmRlbDsgQ2hyaXMgRmxldGNoZXI7IFRpbSBNaW5haGFuIHwKfCBkYXRlIHwgMjAwMS0wNy0wMSB8CnwgdHlwZSB8IG1hcmtldC1zdHVkeSB8Cnwgc3ViamVjdF9kb21haW4gfCBlbnRlcnByaXNlLXNvZnR3YXJlIHwKfCBtZXRob2RvbG9neSB8IGluZHVzdHJ5LWFuYWx5c2lzIHwKfCBzb3VyY2VfZmlsZSB8IDIwMDEgU0FQXyBUaGUgT25jZSBhbmQgRnV0dXJlIEtpbmcucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKQmFzZWQgb24gb2JzZXJ2YXRpb25zIGF0IFNBUCdzIDIwMDEgU0FQUEhJUkUgY29uZmVyZW5jZSBpbiBPcmxhbmRvLCB0aGlzIEFiZXJkZWVuIEluU2lnaHQgYXJndWVzIHRoYXQgU0FQJ3MgdGhyZWUteWVhciB0cmFuc2Zvcm1hdGlvbiBlZmZvcnQgaGFzIHlpZWxkZWQgYSBtYXR1cmUgYW5kIGdlbnVpbmVseSBpbnRlZ3JhdGVkIHByb2R1Y3QgZmFtaWx5LiBUaGUgc3R1ZHkgY29udGVuZHMgdGhhdCBTQVAncyBteVNBUC5jb20gc3VpdGUg4oCUIGluY2x1ZGluZyBQb3J0YWxzLCBDUk0sIGFuZCBFeGNoYW5nZXMg4oCUIGhhcyBtb3ZlZCBmcm9tIGltbWF0dXJpdHkgdG8gbWFya2V0IGxlYWRlcnNoaXAsIGFuZCBwcmVkaWN0cyB0aGF0IFNBUCB3aWxsIHJldGFpbiBFUlAgaGVnZW1vbnkgYWdhaW5zdCBuYXJyb3dlciBjb21wZXRpdG9ycy4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBDYXB0dXJlZCBTQVAgYXQgYSBjcml0aWNhbCBpbmZsZWN0aW9uIHBvaW50IOKAlCB0aGUgdHJhbnNpdGlvbiBmcm9tIGRlZmVuc2l2ZSB1bmNlcnRhaW50eSAoU0FQUEhJUkUgMjAwMCkgdG8gY29uZmlkZW50IEVSUCBsZWFkZXJzaGlwIChTQVBQSElSRSAyMDAxKS4gSGVscGVkIGVudGVycHJpc2UgYnV5ZXJzIHVuZGVyc3RhbmQgdGhhdCBTQVAncyBjb21wb25lbnQgc3VpdGUgd2FzIG5vdyBjcmVkaWJseSBjb21wZXRpdGl2ZS4gfAp8ICoqUmVsZXZhbmNlKiogfCBoaWdoIHwgU0FQIHJlbWFpbnMgdGhlIGRvbWluYW50IGdsb2JhbCBFUlAgdmVuZG9yIGluIDIwMjY7IGl0cyBldm9sdXRpb24gZnJvbSBteVNBUC5jb20gdG8gUy80SEFOQSBmb2xsb3dzIHRoZSB0cmFqZWN0b3J5IHRoaXMgc3R1ZHkgaWRlbnRpZmllZC4gVGhlIGFuYWx5c2lzIG9mIGludGVncmF0ZWQgc3VpdGUgYWR2YW50YWdlcyB2ZXJzdXMgcG9pbnQtc29sdXRpb24gY29tcGV0aXRpb24gcmVtYWlucyBoaWdobHkgcmVsZXZhbnQuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBTQVAgZGlkIHJldGFpbiBFUlAgaGVnZW1vbnkgYW5kIGl0cyBjb21wb25lbnQgYXBwbGljYXRpb25zIChDUk0sIFBvcnRhbHMsIFNDTSkgZGlkIGNvbXBldGUgZWZmZWN0aXZlbHkgYWdhaW5zdCBuYXJyb3dlciBzcGVjaWFsaXN0cy4gU0FQIFMvNEhBTkEgaXMgdGhlIGRvbWluYW50IGNsb3VkIEVSUCBwbGF0Zm9ybSBhcyBvZiAyMDI2LCB2YWxpZGF0aW5nIHRoZSAnbGlvbicgbWV0YXBob3IuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogU0FQIEVSUCBtYXJrZXQgaGVnZW1vbnkKLSAqKkNsYWltZWQ6KiogU0FQIHdpbGwgbm90IGNlZGUgRVJQIG1hcmtldCBsZWFkZXJzaGlwOyB0aGUgbGlvbiBpc24ndCBxdWl0ZSByZWFkeSB0byBjZWRlIGl0cyBoZWdlbW9ueQotICoqWWVhcjoqKiAyMDAxCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAxOioqIFNBUCBFUlAgbWFya2V0IGRvbWluYW5jZSBtYWludGFpbmVkCi0gKipSZXN1bHQ6KiogU0FQIFMvNEhBTkEgZG9taW5hbnQgY2xvdWQgRVJQOyBTQVAgcmVtYWlucyAjMSBFUlAgdmVuZG9yIGdsb2JhbGx5IHBlciBHYXJ0bmVyIGFuZCBJREMgMjAyNAotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogU0FQIG5hbWVkIEdhcnRuZXIgTWFnaWMgUXVhZHJhbnQgTGVhZGVyIGZvciBDbG91ZCBFUlAgMjAyNDsgb3ZlciA5MCUgb2YgbmV3IGN1c3RvbWVycyBjaG9vc2luZyBjbG91ZAoKKipQcmVkaWN0aW9uIDI6KiogU0FQIENSTSBjb21wZXRpdGl2ZSBwb3NpdGlvbmluZwotICoqQ2xhaW1lZDoqKiBXaWxsIGNvbXBldGUgZWZmZWN0aXZlbHkgYWdhaW5zdCBtb3JlIG5hcnJvd2x5IGRlZmluZWQgQ1JNIGxlYWRlcnMgKGUuZy4sIFNpZWJlbCkKLSAqKlllYXI6KiogMjAwMQotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAyOioqIFNBUCBDUk0gdnMgU2llYmVsIG91dGNvbWUKLSAqKlJlc3VsdDoqKiBTaWViZWwgYWNxdWlyZWQgYnkgT3JhY2xlIDIwMDY7IFNBUCBDUk0gYmVjYW1lIGNvbXBldGl0aXZlOyBTQVAgQ3VzdG9tZXIgRXhwZXJpZW5jZSBzdWl0ZSBhY3RpdmUgMjAyNgotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogU0FQIENSTSBkaWQgY29tcGV0ZSBlZmZlY3RpdmVseSBhcyBwcmVkaWN0ZWQ7IFNpZWJlbCBkaXNzb2x2ZWQgYXMgaW5kZXBlbmRlbnQgdmVuZG9yCgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoOCkKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIZlMgUmVzZWFyY2ggLyBPbWRpYSB8CnwgU0FQIEFHIHwgY29tcGFueSB8IGFjdGl2ZSAocmVuYW1lZCBTQVAgU0UpIHwg4oCUIHwKfCBTaWViZWwgU3lzdGVtcyB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IE9yYWNsZSB8CnwgaTIgVGVjaG5vbG9naWVzIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSkRBIFNvZnR3YXJlIHwKfCBBcmliYSBJbmMuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgU0FQIHwKfCBDb21tZXJjZSBPbmUgfCBjb21wYW55IHwgZGlzc29sdmVkIHwg4oCUIHwKfCBPcmFjbGUgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBQZW9wbGVTb2Z0IEluYy4gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBPcmFjbGUgfAoKIyMjIFRlY2hub2xvZ2llcyBSZWZlcmVuY2VkICg3KQoKfCBUZWNobm9sb2d5IHwgQ2F0ZWdvcnkgfCBWZW5kb3IgfCBMaWZlY3ljbGUgKGF0IHN0dWR5KSB8IExpZmVjeWNsZSAoY3VycmVudCkgfAp8LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBteVNBUC5jb20gfCBwbGF0Zm9ybSB8IFNBUCBBRyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFNBUCBSLzMgfCBhcHBsaWNhdGlvbiB8IFNBUCBBRyB8IG1hdHVyZSB8IGxlZ2FjeS1zdXBwb3J0ZWQgfAp8IFNBUCBDUk0gfCBhcHBsaWNhdGlvbiB8IFNBUCBBRyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBTQVAgU0NNIHwgYXBwbGljYXRpb24gfCBTQVAgQUcgfCBlbWVyZ2luZyB8IGFjdGl2ZSB8CnwgU0FQIFBMTSB8IGFwcGxpY2F0aW9uIHwgU0FQIEFHIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IFNBUCBFbnRlcnByaXNlIFBvcnRhbCB8IGFwcGxpY2F0aW9uIHwgU0FQIEFHIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAp8IFNBUCBCMkIgRXhjaGFuZ2UgfCBwbGF0Zm9ybSB8IFNBUCBBRyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxNQotIEJ5IHR5cGU6IHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoNSksIGV4cGVydC1vcGluaW9uICgyKSwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDEpLCBtYXJrZXQtZGF0YSAoMSksIHZpYWJpbGl0eS1wcmVkaWN0aW9uICgxKSwgYWN0dWFsLW91dGNvbWUgKDQpLCBmcmFtZXdvcmstZmFjdG9yICgwKQo=
+# SAP: The Once and Future King
+
+> Archived from: https://web.archive.org/web/20021003104908/http://www.aberdeen.com:80/ab_abstracts/2001/07/07010001.htm
+> Original publication date: 2001-07-01
+> Author: David Alschuler; Bill Brandel; Chris Fletcher; Tim Minahan
+
+---
+
+## Original Document Text
+
+**InSight: SAP AG**
+
+**SAP: The Once and Future King**
+
+*July 2001*
+
+At last year's SAPPHIRE conferences held in Berlin and Las Vegas, SAP was in transition. The company's leaders were defensive, the vision was blurred, and the then-brand-new mySAP.com product suite was immature. Worse, there were few customers of the new software to showcase. In contrast, this year's SAPPHIRE, held in Orlando in mid-June, showcased a more mature product family and a significant customer base using these products. SAP clearly articulated where this product family is headed. Moreover, the company demonstrated its ability to focus significant development resources on executing key priorities.
+
+The results of three years of effort are finally emerging for SAP. Its product family, the focus of this Aberdeen InSight, is more than just competitive as an integrated suite; it is now the leader. And the new "component applications" — i.e., Portals, CRM, and Exchanges — will compete effectively against the more narrowly defined leaders in those segments. The SAP story was compelling at this year's SAPPHIRE, leading us to believe that this lion isn't quite ready to cede its hegemony.
+
+David Alschuler
+Bill Brandel
+Chris Fletcher
+Tim Minahan
+
+*Click here to read this report*
+
+**Keywords:** SAP, Customer Relationship Management, Product Lifecycle Management, Supply Chain Management, ERP, SCM, CRM, PLM, Portals
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2001-sap-the-once-and-future-king-fe2827 |
+| title | SAP: The Once and Future King |
+| author | David Alschuler; Bill Brandel; Chris Fletcher; Tim Minahan |
+| date | 2001-07-01 |
+| type | market-study |
+| subject_domain | enterprise-software |
+| methodology | industry-analysis |
+| source_file | 2001 SAP_ The Once and Future King.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Based on observations at SAP's 2001 SAPPHIRE conference in Orlando, this Aberdeen InSight argues that SAP's three-year transformation effort has yielded a mature and genuinely integrated product family. The study contends that SAP's mySAP.com suite — including Portals, CRM, and Exchanges — has moved from immaturity to market leadership, and predicts that SAP will retain ERP hegemony against narrower competitors.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Captured SAP at a critical inflection point — the transition from defensive uncertainty (SAPPHIRE 2000) to confident ERP leadership (SAPPHIRE 2001). Helped enterprise buyers understand that SAP's component suite was now credibly competitive. |
+| **Relevance** | high | SAP remains the dominant global ERP vendor in 2026; its evolution from mySAP.com to S/4HANA follows the trajectory this study identified. The analysis of integrated suite advantages versus point-solution competition remains highly relevant. |
+| **Prescience** | high | SAP did retain ERP hegemony and its component applications (CRM, Portals, SCM) did compete effectively against narrower specialists. SAP S/4HANA is the dominant cloud ERP platform as of 2026, validating the 'lion' metaphor. |
+
+### Prescience Detail
+
+**Prediction 1:** SAP ERP market hegemony
+- **Claimed:** SAP will not cede ERP market leadership; the lion isn't quite ready to cede its hegemony
+- **Year:** 2001
+- **Confidence at time:** high
+
+**Actual Outcome 1:** SAP ERP market dominance maintained
+- **Result:** SAP S/4HANA dominant cloud ERP; SAP remains #1 ERP vendor globally per Gartner and IDC 2024
+- **Confidence:** verified
+- **Notes:** SAP named Gartner Magic Quadrant Leader for Cloud ERP 2024; over 90% of new customers choosing cloud
+
+**Prediction 2:** SAP CRM competitive positioning
+- **Claimed:** Will compete effectively against more narrowly defined CRM leaders (e.g., Siebel)
+- **Year:** 2001
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** SAP CRM vs Siebel outcome
+- **Result:** Siebel acquired by Oracle 2006; SAP CRM became competitive; SAP Customer Experience suite active 2026
+- **Confidence:** verified
+- **Notes:** SAP CRM did compete effectively as predicted; Siebel dissolved as independent vendor
+
+### Entities Referenced (8)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | HfS Research / Omdia |
+| SAP AG | company | active (renamed SAP SE) | — |
+| Siebel Systems | company | acquired | Oracle |
+| i2 Technologies | company | acquired | JDA Software |
+| Ariba Inc. | company | acquired | SAP |
+| Commerce One | company | dissolved | — |
+| Oracle Corporation | company | active | — |
+| PeopleSoft Inc. | company | acquired | Oracle |
+
+### Technologies Referenced (7)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| mySAP.com | platform | SAP AG | emerging | obsolete |
+| SAP R/3 | application | SAP AG | mature | legacy-supported |
+| SAP CRM | application | SAP AG | emerging | active |
+| SAP SCM | application | SAP AG | emerging | active |
+| SAP PLM | application | SAP AG | emerging | active |
+| SAP Enterprise Portal | application | SAP AG | emerging | active |
+| SAP B2B Exchange | platform | SAP AG | emerging | obsolete |
+
+### Observation Summary
+
+- Total observations: 15
+- By type: technology-assessment (5), expert-opinion (2), strategy-classification (1), market-data (1), viability-prediction (1), actual-outcome (4), framework-factor (0)

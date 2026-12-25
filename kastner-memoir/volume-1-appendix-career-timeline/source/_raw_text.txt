@@ -14,7 +14,7 @@
 | 1981–1987 | Marketing executive | Stratus Computer, Marlborough MA | Pair-and-Spare architecture; IBM OEM System 88; fault-tolerant wars vs. Tandem; XA 2000 launch; John Morgridge |
 | 1987–1988 | Senior Marketing Executive | Digital Equipment Corporation (DEC), Maynard MA | DECtp launch; secret IBM 3090 benchmark; TPC co-founding (1988); DECtp "most important launch after VAX" |
 | 1919–2006 | Co-founder & Chief Research Officer | Aberdeen Group, Boston MA | Partnership founding; cooperative revenue model; benchmark research; TCO & SNR frameworks; VC infusion (1998); bubble/crash; Harte-Hanks acquisition (Oct 2006) |
-| 1992–2015 | Expert witness (parallel) | Independent practice | ~40 engagements; Safeway data warehouse; software project forensics; storage antitrust; computer forensics |
+| 1992–2015 | Expert witness (parallel) | Independent practice | A half-dozen cases; Safeway data warehouse; software project forensics; computer forensics |
 | 2006–present | Independent consultant / author | — | Post-Aberdeen Intel advisory; private equity & startup coaching; these memoirs; AI adoption startup |
 
 ---

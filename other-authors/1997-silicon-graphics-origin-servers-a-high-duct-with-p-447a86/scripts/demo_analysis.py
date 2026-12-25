@@ -1,1 +1,78 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKRGVtbyBhbmFseXNpcyBzY3JpcHQgZm9yOgogIFNpbGljb24gR3JhcGhpY3MgT3JpZ2luIFNlcnZlcnM6IEEgSGlnaGx5IFNjYWxhYmxlIFByb2R1Y3QgV2l0aCBQb3RlbnRpYWwgRm9yIFRoZSBFbnRlcnByaXNlCiAgQWJlcmRlZW4gR3JvdXAgKFdheW5lIEtlcm5vY2hhbiksIDE5OTcKICBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCiIiIgppbXBvcnQgb3MsIGNzdiwgc3lzCgpCQVNFID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKCmRlZiBsb2FkX2NzdihuYW1lKToKICAgIHBhdGggPSBvcy5wYXRoLmpvaW4oQkFTRSwgJ2RhdGEnLCBmJ3tuYW1lfS5jc3YnKQogICAgd2l0aCBvcGVuKHBhdGgsIG5ld2xpbmU9JycsIGVuY29kaW5nPSd1dGYtOCcpIGFzIGY6CiAgICAgICAgcmV0dXJuIGxpc3QoY3N2LkRpY3RSZWFkZXIoZikpCgpkZWYgbWFpbigpOgogICAgcHJpbnQoIj0iICogNjApCiAgICBwcmludCgiU2lsaWNvbiBHcmFwaGljcyBPcmlnaW4gU2VydmVycyDigJQgQW5hbHlzaXMiKQogICAgcHJpbnQoIj0iICogNjApCiAgICBzdHVkaWVzID0gbG9hZF9jc3YoJ3N0dWRpZXMnKQogICAgZW50aXRpZXMgPSBsb2FkX2NzdignZW50aXRpZXMnKQogICAgdGVjaG5vbG9naWVzID0gbG9hZF9jc3YoJ3RlY2hub2xvZ2llcycpCiAgICBvYnNlcnZhdGlvbnMgPSBsb2FkX2Nzdignb2JzZXJ2YXRpb25zJykKICAgIGNvZGVzID0gbG9hZF9jc3YoJ2NvZGVzJykKCiAgICBzID0gc3R1ZGllc1swXQogICAgcHJpbnQoZiJcblN0dWR5OiB7c1sndGl0bGUnXVs6NjBdfS4uLiIpCiAgICBwcmludChmIkF1dGhvcjoge3NbJ2F1dGhvciddfSwgRGF0ZToge3NbJ2RhdGUnXX0iKQogICAgcHJpbnQoZiJJbXBvcnRhbmNlOiB7c1snaW1wb3J0YW5jZSddfSB8IFJlbGV2YW5jZToge3NbJ3JlbGV2YW5jZSddfSB8IFByZXNjaWVuY2U6IHtzWydwcmVzY2llbmNlJ119IikKICAgIHByaW50KGYiXG5Ob3RlOiBTaG9ydCBhYnN0cmFjdCAoMjY3IHdvcmRzKSDigJQgZmV3ZXIgb2JzZXJ2YXRpb25zIHRoYW4gZnVsbC10ZXh0IHN0dWRpZXMiKQoKICAgIHByaW50KGYiXG5FbnRpdGllczoge2xlbihlbnRpdGllcyl9IikKICAgIGZvciBlIGluIGVudGl0aWVzOgogICAgICAgIHN0YXR1cyA9IGYiW3tlWydzdGF0dXMnXX1dIgogICAgICAgIHN1Y2MgPSBmIiAtPiB7ZVsnc3VjY2Vzc29yJ119IiBpZiBlWydzdWNjZXNzb3InXSBlbHNlICIiCiAgICAgICAgcHJpbnQoZiIgIHtlWydlbnRpdHlfbmFtZSddfSB7c3RhdHVzfXtzdWNjfSIpCgogICAgb2JzX3R5cGVzID0ge30KICAgIGZvciBvIGluIG9ic2VydmF0aW9uczoKICAgICAgICBvYnNfdHlwZXNbb1snb2JzZXJ2YXRpb25fdHlwZSddXSA9IG9ic190eXBlcy5nZXQob1snb2JzZXJ2YXRpb25fdHlwZSddLCAwKSArIDEKICAgIHByaW50KGYiXG5PYnNlcnZhdGlvbnMgKHtsZW4ob2JzZXJ2YXRpb25zKX0pIGJ5IHR5cGU6IikKICAgIGZvciBvdCwgY250IGluIHNvcnRlZChvYnNfdHlwZXMuaXRlbXMoKSk6CiAgICAgICAgcHJpbnQoZiIgIHtvdH06IHtjbnR9IikKCiAgICAjIEludGVncml0eQogICAgZW50aXR5X2lkcyA9IHtlWydlbnRpdHlfaWQnXSBmb3IgZSBpbiBlbnRpdGllc30KICAgIHRlY2hfaWRzID0ge3RbJ3RlY2hfaWQnXSBmb3IgdCBpbiB0ZWNobm9sb2dpZXN9CiAgICBjb2RlX2lkcyA9IHtjWydjb2RlX2lkJ10gZm9yIGMgaW4gY29kZXN9CiAgICBlcnJvcnMgPSBbXQogICAgZm9yIG8gaW4gb2JzZXJ2YXRpb25zOgogICAgICAgIGlmIG9bJ2VudGl0eV9pZCddIGFuZCBvWydlbnRpdHlfaWQnXSBub3QgaW4gZW50aXR5X2lkczoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIk1pc3NpbmcgZW50aXR5OiB7b1snZW50aXR5X2lkJ119IikKICAgICAgICBpZiBvWyd0ZWNoX2lkJ10gYW5kIG9bJ3RlY2hfaWQnXSBub3QgaW4gdGVjaF9pZHM6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJNaXNzaW5nIHRlY2g6IHtvWyd0ZWNoX2lkJ119IikKICAgICAgICBpZiBvWydvYnNlcnZhdGlvbl90eXBlJ10gbm90IGluIGNvZGVfaWRzOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYiTWlzc2luZyBvYnMgdHlwZToge29bJ29ic2VydmF0aW9uX3R5cGUnXX0iKQogICAgICAgIGlmIG9bJ21ldGhvZG9sb2d5X2NvZGUnXSBhbmQgb1snbWV0aG9kb2xvZ3lfY29kZSddIG5vdCBpbiBjb2RlX2lkczoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIk1pc3NpbmcgbWV0aG9kOiB7b1snbWV0aG9kb2xvZ3lfY29kZSddfSIpCiAgICBwcmludCgiXG4tLS0gUmVmZXJlbnRpYWwgSW50ZWdyaXR5IC0tLSIpCiAgICBpZiBlcnJvcnM6CiAgICAgICAgZm9yIGUgaW4gZXJyb3JzOiBwcmludChmIiAgW0VSUk9SXSB7ZX0iKQogICAgICAgIHN5cy5leGl0KDEpCiAgICBlbHNlOgogICAgICAgIHByaW50KCIgIFBBU1MiKQoKICAgIHByZWRpY3Rpb25zID0gW28gZm9yIG8gaW4gb2JzZXJ2YXRpb25zIGlmIG9bJ29ic2VydmF0aW9uX3R5cGUnXSA9PSAndmlhYmlsaXR5LXByZWRpY3Rpb24nXQogICAgYWN0dWFscyA9IFtvIGZvciBvIGluIG9ic2VydmF0aW9ucyBpZiBvWydvYnNlcnZhdGlvbl90eXBlJ10gPT0gJ2FjdHVhbC1vdXRjb21lJ10KICAgIHZlcmlmaWVkID0gW2EgZm9yIGEgaW4gYWN0dWFscyBpZiBhWydjb25maWRlbmNlJ10gPT0gJ3ZlcmlmaWVkJ10KICAgIHByaW50KGYiXG4tLS0gUHJlZGljdGlvbiBBY2N1cmFjeSAtLS0iKQogICAgcHJpbnQoZiIgIFByZWRpY3Rpb25zOiB7bGVuKHByZWRpY3Rpb25zKX0gfCBBY3R1YWxzOiB7bGVuKGFjdHVhbHMpfSB8IFZlcmlmaWVkOiB7bGVuKHZlcmlmaWVkKX0iKQogICAgaWYgcHJlZGljdGlvbnM6CiAgICAgICAgcHJpbnQoZiIgIFJhdGU6IHtsZW4odmVyaWZpZWQpL2xlbihwcmVkaWN0aW9ucykqMTAwOi4wZn0lIikKICAgICAgICBwcmludCgiICBOT1RFOiBTR0kgZmFpbGVkIHRvIG92ZXJjb21lIHdvcmtzdGF0aW9uLWN1bHR1cmUgYmFycmllcnM7IEFiZXJkZWVuJ3MgY2F1dGlvbiB2YWxpZGF0ZWQiKQogICAgcHJpbnQoIlxuRG9uZS4iKQoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""
+Demo analysis script for:
+  Silicon Graphics Origin Servers: A Highly Scalable Product With Potential For The Enterprise
+  Aberdeen Group (Wayne Kernochan), 1997
+  Archival Ingest Skill v13
+"""
+import os, csv, sys
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def load_csv(name):
+    path = os.path.join(BASE, 'data', f'{name}.csv')
+    with open(path, newline='', encoding='utf-8') as f:
+        return list(csv.DictReader(f))
+
+def main():
+    print("=" * 60)
+    print("Silicon Graphics Origin Servers — Analysis")
+    print("=" * 60)
+    studies = load_csv('studies')
+    entities = load_csv('entities')
+    technologies = load_csv('technologies')
+    observations = load_csv('observations')
+    codes = load_csv('codes')
+
+    s = studies[0]
+    print(f"\nStudy: {s['title'][:60]}...")
+    print(f"Author: {s['author']}, Date: {s['date']}")
+    print(f"Importance: {s['importance']} | Relevance: {s['relevance']} | Prescience: {s['prescience']}")
+    print(f"\nNote: Short abstract (267 words) — fewer observations than full-text studies")
+
+    print(f"\nEntities: {len(entities)}")
+    for e in entities:
+        status = f"[{e['status']}]"
+        succ = f" -> {e['successor']}" if e['successor'] else ""
+        print(f"  {e['entity_name']} {status}{succ}")
+
+    obs_types = {}
+    for o in observations:
+        obs_types[o['observation_type']] = obs_types.get(o['observation_type'], 0) + 1
+    print(f"\nObservations ({len(observations)}) by type:")
+    for ot, cnt in sorted(obs_types.items()):
+        print(f"  {ot}: {cnt}")
+
+    # Integrity
+    entity_ids = {e['entity_id'] for e in entities}
+    tech_ids = {t['tech_id'] for t in technologies}
+    code_ids = {c['code_id'] for c in codes}
+    errors = []
+    for o in observations:
+        if o['entity_id'] and o['entity_id'] not in entity_ids:
+            errors.append(f"Missing entity: {o['entity_id']}")
+        if o['tech_id'] and o['tech_id'] not in tech_ids:
+            errors.append(f"Missing tech: {o['tech_id']}")
+        if o['observation_type'] not in code_ids:
+            errors.append(f"Missing obs type: {o['observation_type']}")
+        if o['methodology_code'] and o['methodology_code'] not in code_ids:
+            errors.append(f"Missing method: {o['methodology_code']}")
+    print("\n--- Referential Integrity ---")
+    if errors:
+        for e in errors: print(f"  [ERROR] {e}")
+        sys.exit(1)
+    else:
+        print("  PASS")
+
+    predictions = [o for o in observations if o['observation_type'] == 'viability-prediction']
+    actuals = [o for o in observations if o['observation_type'] == 'actual-outcome']
+    verified = [a for a in actuals if a['confidence'] == 'verified']
+    print(f"\n--- Prediction Accuracy ---")
+    print(f"  Predictions: {len(predictions)} | Actuals: {len(actuals)} | Verified: {len(verified)}")
+    if predictions:
+        print(f"  Rate: {len(verified)/len(predictions)*100:.0f}%")
+        print("  NOTE: SGI failed to overcome workstation-culture barriers; Aberdeen's caution validated")
+    print("\nDone.")
+
+if __name__ == '__main__':
+    main()

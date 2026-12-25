@@ -1,1 +1,102 @@
-IyBQTEFUSU5VTSBSaXNrQWR2aXNvcjogSW5zdXJhbmNlIERhdGEgV2FyZWhvdXNpbmcgRm9yIEludGVsbGlnZW50IFJpc2sgTWFuYWdlbWVudAoKKipBcmNoaXZhbCBEYXRhIFBhY2thZ2UqKiB8IEFiZXJkZWVuIEdyb3VwIFJlc2VhcmNoIFN0dWR5IHwgdjEzIEluZ2VzdAoKLS0tCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCAqKlN0dWR5IElEKiogfCBwbGF0aW51bS1yaXNrYWR2aXNvci1lYzMwZGUgfAp8ICoqVGl0bGUqKiB8IFBMQVRJTlVNIFJpc2tBZHZpc29yOiBJbnN1cmFuY2UgRGF0YSBXYXJlaG91c2luZyBGb3IgSW50ZWxsaWdlbnQgUmlzayBNYW5hZ2VtZW50IHwKfCAqKkF1dGhvcioqIHwgQWJlcmRlZW4gR3JvdXAgfAp8ICoqRGF0ZSoqIHwgMTk5Ny0wMS0wMSB8CnwgKipUeXBlKiogfCBtYXJrZXQtc3R1ZHkgfAp8ICoqU3ViamVjdCBEb21haW4qKiB8IGluc3VyYW5jZS1kYXRhLXdhcmVob3VzaW5nIHwKfCAqKk1ldGhvZG9sb2d5KiogfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBleHBlcnQtb3BpbmlvbiwgZmllbGQtcmVzZWFyY2ggfAp8ICoqU291cmNlIEZpbGUqKiB8IDE5OTcgUExBVElOVU0gUmlza0Fkdmlzb3JfIEluc3VyYW5jZSBEYXRhIFdhcmVob3VzaW5nIEZvciBJbnRlbGxpZ2VudCBSaXNrIE1hbmFnZW1lbnQgcHIucGRmIHwKfCAqKkxpY2Vuc2UqKiB8IENDLUJZLTQuMCB8CnwgKipXYXliYWNrIE1hY2hpbmUgVVJMKiogfCBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTMzNDkvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzL3BsYXRpbnVtL2JvZHkuaHRtIHwKCi0tLQoKIyMgQWJzdHJhY3QKCkFiZXJkZWVuIEdyb3VwIHByb2ZpbGVzIFBMQVRJTlVNIHRlY2hub2xvZ3kgaW5jLidzIFJpc2tBZHZpc29yIOKAlCBhIHBhY2thZ2VkIGRhdGEgd2FyZWhvdXNlIGFwcGxpY2F0aW9uIGZvciB0aGUgaW5zdXJhbmNlIGluZHVzdHJ5IGJ1aWx0IG9uIGFuIFJEQk1TIHN0YXIgc2NoZW1hIChSRE0pIHdpdGggMjArIGNsaWVudC1zaWRlIG1vZHVsZXMgY292ZXJpbmcgcHJlbWl1bSBhbmQgbG9zcyBmdW5jdGlvbnMuIFRoZSBzdHVkeSBhcmd1ZXMgdGhhdCBjdXN0b20tYnVpbHQgaW5zdXJhbmNlIGRhdGEgd2FyZWhvdXNlcyB0YWtlIHRvbyBsb25nIGFuZCBjb3N0IHRvbyBtdWNoLCBhbmQgdGhhdCBSaXNrQWR2aXNvcidzIHByZS1idWlsdCBpbmR1c3RyeS1zcGVjaWZpYyBkYXRhIG1vZGVsIGRyYW1hdGljYWxseSBhY2NlbGVyYXRlcyBkZXBsb3ltZW50LiBFYXJseSB1c2VyIHRlc3RpbW9ueSBjb25maXJtcyA5MC0xMjAgZGF5IGltcGxlbWVudGF0aW9uIHRpbWVsaW5lcyBhdCBsYXJnZSBpbnN1cmVycy4KCi0tLQoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgSW4gMTk5NyBwYWNrYWdlZCB2ZXJ0aWNhbCBkYXRhIHdhcmVob3VzZSBzb2x1dGlvbnMgd2VyZSBhdCB0aGUgZnJvbnRpZXIgb2YgQkkgbWFya2V0IGRldmVsb3BtZW50OyB0aGlzIHByb2ZpbGUgZG9jdW1lbnRzIG9uZSBvZiB0aGUgZmlyc3QgaW5kdXN0cnktc3BlY2lmaWMgZGF0YSB3YXJlaG91c2UgcHJvZHVjdHMgZm9yIGluc3VyYW5jZSBhdCBhIHRpbWUgd2hlbiBjdXN0b20tYnVpbHQgd2FyZWhvdXNlcyBkb21pbmF0ZWQuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgVGhlIGNvcmUgYXJndW1lbnQg4oCUIHBhY2thZ2VkIGluZHVzdHJ5LXNwZWNpZmljIGRhdGEgbW9kZWxzIHJlZHVjZSB3YXJlaG91c2UgYnVpbGQgdGltZSB2cy4gY3VzdG9tIOKAlCByZW1haW5zIGhpZ2hseSByZWxldmFudCB0byBtb2Rlcm4gY2xvdWQgZGF0YSB3YXJlaG91c2UgaW1wbGVtZW50YXRpb25zIChTbm93Zmxha2UgaW5kdXN0cnkgZWRpdGlvbnMsIERhdGFicmlja3MgdmVydGljYWwgYWNjZWxlcmF0b3JzKS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbWVkaXVtIHwgQWJlcmRlZW4gcHJlZGljdGVkIFJpc2tBZHZpc29yIHdvdWxkIGJlY29tZSB0aGUgcHJldmFpbGluZyB0cmVuZDsgUExBVElOVU0gYWNxdWlyZWQgYnkgQ0EgZm9yICQzLjVCIGluIDE5OTkgYW5kIHByb2R1Y3RzIGV2ZW50dWFsbHkgcGhhc2VkIG91dCwgYnV0IHRoZSBwYWNrYWdlZCB2ZXJ0aWNhbCBkYXRhIHdhcmVob3VzZSBjb25jZXB0IHByb3ZlZCBicm9hZGx5IGNvcnJlY3QuIHwKCi0tLQoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBUYWJsZSB8IFJvd3MgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IHN0dWRpZXMuY3N2IHwgMSB8IFN0dWR5LWxldmVsIG1ldGFkYXRhIGFuZCBhc3Nlc3NtZW50cyB8CnwgZW50aXRpZXMuY3N2IHwgNSB8IFBMQVRJTlVNIHRlY2hub2xvZ3ksIENvbXB1dGVyIEFzc29jaWF0ZXMsIEFiZXJkZWVuIEdyb3VwLCBJbnN1cmFuY2UgMjAwLCBBbm9ueW1vdXMgZWFybHkgYWRvcHRlciB8CnwgdGVjaG5vbG9naWVzLmNzdiB8IDE1IHwgUmlza0Fkdmlzb3IsIFJETSwgRm9yZXN0ICYgVHJlZXMsIEluZm9QdW1wLCBJbmZvUmVmaW5lciwgUE9FTVMsIHN0YXIgc2NoZW1hLCA2IFJEQk1TIHBsYXRmb3JtcywgV2luZG93cyAzLjEsIFZTQU0gfAp8IG9ic2VydmF0aW9ucy5jc3YgfCAyNSB8IEV4dHJhY3RlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB8CnwgY29kZXMuY3N2IHwgMjEgfCBDb250cm9sbGVkIHZvY2FidWxhcnkgZGVmaW5pdGlvbnMgfAoKLS0tCgojIyBLZXkgTWFya2V0IERhdGEgUG9pbnRzCgp8IE1ldHJpYyB8IFZhbHVlIHwKfC0tLS0tLS0tfC0tLS0tLS18CnwgUmlza0Fkdmlzb3IgbW9kdWxlcyB8IDIwKyBjbGllbnQtc2lkZSB8CnwgRGVza3RvcCB2aWV3cyBvZiBpbmZvcm1hdGlvbiB8IH4zMDAgZGlmZmVyZW50IHZpZXdzIHwKfCBUYXJnZXQgaW5zdXJlciByYW5nZSB8ICQxMDBN4oCTJDMwQiBhbm51YWwgbmV0IHByZW1pdW1zIHwKfCBDb21tZXJjaWFsIGN1c3RvbWVyIHJpc2sgZXhwb3N1cmUgfCAkNTBN4oCTJDEwME0gcGVyIGN1c3RvbWVyIHwKfCBJbXBsZW1lbnRhdGlvbiB0aW1lbGluZSB8IDkw4oCTMTIwIGRheXMgdG8gZmlyc3QgcmVzdWx0cyB8CnwgUExBVElOVU0gY29uc3VsdGFudHMgfCA1MDAgfAp8IFBMQVRJTlVNIEZZMTk5OCByZXZlbnVlIHwgJDk2OE0gfAp8IENBIGFjcXVpc2l0aW9uIHByaWNlICgxOTk5KSB8ICQzLjVCIHwKCi0tLQoKIyMgUHl0aG9uIExvYWQgRXhhbXBsZQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCm9ic2VydmF0aW9ucyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9vYnNlcnZhdGlvbnMuY3N2JykpCgojIFNob3cgYmVuY2htYXJrIHJlc3VsdHMgYW5kIG1hcmtldCBkYXRhCmtleV9vYnMgPSBvYnNlcnZhdGlvbnNbb2JzZXJ2YXRpb25zWydvYnNlcnZhdGlvbl90eXBlJ10uaXNpbihbJ2JlbmNobWFyay1yZXN1bHQnLCAnbWFya2V0LWRhdGEnXSldCnByaW50KGtleV9vYnNbWydtZXRyaWNfbmFtZScsICdtZXRyaWNfdmFsdWUnLCAnY29uZmlkZW5jZSddXSkKYGBgCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCnBpcCBpbnN0YWxsIGZyaWN0aW9ubGVzcwpmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCi0tLQoKIyMgQ2l0YXRpb24KCj4gQWJlcmRlZW4gR3JvdXAuICgxOTk3KS4gKlBMQVRJTlVNIFJpc2tBZHZpc29yOiBJbnN1cmFuY2UgRGF0YSBXYXJlaG91c2luZyBGb3IgSW50ZWxsaWdlbnQgUmlzayBNYW5hZ2VtZW50Ki4gQWJlcmRlZW4gR3JvdXAgUHJvZHVjdCBQcm9maWxlLgo+IEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5NzA2MDQxMTMzNDkvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvc2VjdXJlL3Byb2ZpbGVzL3BsYXRpbnVtL2JvZHkuaHRtCj4gQXJjaGl2YWwgcGFja2FnZSBET0k6IFtQRU5ESU5HIOKAlCBhc3NpZ24gdmlhIFplbm9kb10KCi0tLQoKIyMgTWV0aG9kb2xvZ3kgU3VtbWFyeQoKQWJlcmRlZW4gR3JvdXAgdmVuZG9yIHByb2ZpbGUgdXNpbmcgaW5kdXN0cnkgYW5hbHlzaXMsIGNvbXBldGl0aXZlIHByb2ZpbGluZywgZXhwZXJ0IG9waW5pb24sIGFuZCBmaWVsZCByZXNlYXJjaCAoZGlyZWN0IGludGVydmlldyB3aXRoIGVhcmx5IGFkb3B0ZXIpLiBUaGUgc3R1ZHkgaW5jbHVkZXMgZGV0YWlsZWQgdGVjaG5pY2FsIGFyY2hpdGVjdHVyZSBkZXNjcmlwdGlvbiwgdGFyZ2V0IG1hcmtldCBzaXppbmcsIGJlbmNobWFyayBpbXBsZW1lbnRhdGlvbiB0aW1lbGluZXMsIGFuZCBhbm9ueW1vdXMgY3VzdG9tZXIgdGVzdGltb255LiBBYmVyZGVlbiBhc3Nlc3NlZCBSaXNrQWR2aXNvciBhZ2FpbnN0IGEgY3VzdG9tIGJ1aWxkLXlvdXItb3duIGFwcHJvYWNoIHJhdGhlciB0aGFuIG5hbWVkIGNvbXBldGl0b3JzLCBwcm92aWRpbmcgYSBtYWtlLXZzLWJ1eSBmcmFtaW5nLgo=
+# PLATINUM RiskAdvisor: Insurance Data Warehousing For Intelligent Risk Management
+
+**Archival Data Package** | Aberdeen Group Research Study | v13 Ingest
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | platinum-riskadvisor-ec30de |
+| **Title** | PLATINUM RiskAdvisor: Insurance Data Warehousing For Intelligent Risk Management |
+| **Author** | Aberdeen Group |
+| **Date** | 1997-01-01 |
+| **Type** | market-study |
+| **Subject Domain** | insurance-data-warehousing |
+| **Methodology** | industry-analysis, competitive-profiling, expert-opinion, field-research |
+| **Source File** | 1997 PLATINUM RiskAdvisor_ Insurance Data Warehousing For Intelligent Risk Management pr.pdf |
+| **License** | CC-BY-4.0 |
+| **Wayback Machine URL** | https://web.archive.org/web/19970604113349/http://www.aberdeen.com:80/secure/profiles/platinum/body.htm |
+
+---
+
+## Abstract
+
+Aberdeen Group profiles PLATINUM technology inc.'s RiskAdvisor — a packaged data warehouse application for the insurance industry built on an RDBMS star schema (RDM) with 20+ client-side modules covering premium and loss functions. The study argues that custom-built insurance data warehouses take too long and cost too much, and that RiskAdvisor's pre-built industry-specific data model dramatically accelerates deployment. Early user testimony confirms 90-120 day implementation timelines at large insurers.
+
+---
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | In 1997 packaged vertical data warehouse solutions were at the frontier of BI market development; this profile documents one of the first industry-specific data warehouse products for insurance at a time when custom-built warehouses dominated. |
+| **Relevance** | medium | The core argument — packaged industry-specific data models reduce warehouse build time vs. custom — remains highly relevant to modern cloud data warehouse implementations (Snowflake industry editions, Databricks vertical accelerators). |
+| **Prescience** | medium | Aberdeen predicted RiskAdvisor would become the prevailing trend; PLATINUM acquired by CA for $3.5B in 1999 and products eventually phased out, but the packaged vertical data warehouse concept proved broadly correct. |
+
+---
+
+## Data Tables Summary
+
+| Table | Rows | Description |
+|-------|------|-------------|
+| studies.csv | 1 | Study-level metadata and assessments |
+| entities.csv | 5 | PLATINUM technology, Computer Associates, Aberdeen Group, Insurance 200, Anonymous early adopter |
+| technologies.csv | 15 | RiskAdvisor, RDM, Forest & Trees, InfoPump, InfoRefiner, POEMS, star schema, 6 RDBMS platforms, Windows 3.1, VSAM |
+| observations.csv | 25 | Extracted analytical observations |
+| codes.csv | 21 | Controlled vocabulary definitions |
+
+---
+
+## Key Market Data Points
+
+| Metric | Value |
+|--------|-------|
+| RiskAdvisor modules | 20+ client-side |
+| Desktop views of information | ~300 different views |
+| Target insurer range | $100M–$30B annual net premiums |
+| Commercial customer risk exposure | $50M–$100M per customer |
+| Implementation timeline | 90–120 days to first results |
+| PLATINUM consultants | 500 |
+| PLATINUM FY1998 revenue | $968M |
+| CA acquisition price (1999) | $3.5B |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+# Show benchmark results and market data
+key_obs = observations[observations['observation_type'].isin(['benchmark-result', 'market-data'])]
+print(key_obs[['metric_name', 'metric_value', 'confidence']])
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Aberdeen Group. (1997). *PLATINUM RiskAdvisor: Insurance Data Warehousing For Intelligent Risk Management*. Aberdeen Group Product Profile.
+> Archived: https://web.archive.org/web/19970604113349/http://www.aberdeen.com:80/secure/profiles/platinum/body.htm
+> Archival package DOI: [PENDING — assign via Zenodo]
+
+---
+
+## Methodology Summary
+
+Aberdeen Group vendor profile using industry analysis, competitive profiling, expert opinion, and field research (direct interview with early adopter). The study includes detailed technical architecture description, target market sizing, benchmark implementation timelines, and anonymous customer testimony. Aberdeen assessed RiskAdvisor against a custom build-your-own approach rather than named competitors, providing a make-vs-buy framing.

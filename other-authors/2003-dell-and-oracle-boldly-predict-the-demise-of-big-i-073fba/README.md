@@ -1,1 +1,70 @@
-IyBEZWxsIGFuZCBPcmFjbGUgQm9sZGx5IFByZWRpY3QgdGhlIERlbWlzZSBvZiBCaWcgSXJvbgoKQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSDigJQgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSB2MTMKCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgYDIwMDMtZGVsbC1hbmQtb3JhY2xlLWJvbGRseS1wcmVkaWN0LXRoZS1kZW1pc2Utb2YtYmlnLWktMDczZmJhYCB8CnwgYXV0aG9yIHwgUm9iZXJ0IERvcmluIHwKfCBkYXRlIHwgMjAwMy0wNC0wNCB8CnwgdHlwZSB8IHBlcnNwZWN0aXZlIHwKfCBzdWJqZWN0X2RvbWFpbiB8IGVudGVycHJpc2UtY29tcHV0aW5nLCBMaW51eCwgZ3JpZC1jb21wdXRpbmcsIHNlcnZlci1hcmNoaXRlY3R1cmUgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGV4cGVydC1vcGluaW9uIHwKfCBsaWNlbnNlIHwgW0NDLUJZLTQuMF0oaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC8pIHwKfCBpbXBvcnRhbmNlIHwgaGlnaCB8CnwgcmVsZXZhbmNlIHwgaGlnaCB8CnwgcHJlc2NpZW5jZSB8IG1lZGl1bSB8CgojIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBHcm91cCBQZXJzcGVjdGl2ZSBjb3ZlcnMgRGVsbCBhbmQgT3JhY2xlJ3Mgam9pbnRseSBhbm5vdW5jZWQgc2hhcmVkIHZpc2lvbiBmb3IgdG9tb3Jyb3cncyBlbnRlcnByaXNlIGRhdGEgY2VudGVyLCBidWlsdCBvbiBzdGFuZGFyZGl6ZWQgdGVjaG5vbG9naWVzIGFuZCBkb21pbmF0ZWQgYnkgY2x1c3RlcnMgb2Ygc21hbGwgTGludXggc2VydmVycyByYXRoZXIgdGhhbiBsYXJnZSBwcm9wcmlldGFyeSBzeXN0ZW1zICgnYmlnIGlyb24nKS4gVGhlIHN0dWR5IGV2YWx1YXRlcyB0aGVpciBwcmVkaWN0aW9uIHRoYXQgY29tbW9kaXRpemVkIHg4NiBMaW51eCBjbHVzdGVycyB3b3VsZCBkaXNwbGFjZSBtYWluZnJhbWVzIGFuZCBsYXJnZSBVbml4IHNlcnZlcnMgYXMgdGhlIGVudGVycHJpc2UgY29tcHV0aW5nIHN0YW5kYXJkLgoKIyMgRGF0YSBUYWJsZXMKCnwgVGFibGUgfCBGaWxlIHwgUm93cyB8CnwtLS0tLS0tfC0tLS0tLXwtLS0tLS18Cnwgc3R1ZGllcyB8IGRhdGEvc3R1ZGllcy5jc3YgfCAxIHwKfCBlbnRpdGllcyB8IGRhdGEvZW50aXRpZXMuY3N2IHwgNCB8CnwgdGVjaG5vbG9naWVzIHwgZGF0YS90ZWNobm9sb2dpZXMuY3N2IHwgNyB8Cnwgb2JzZXJ2YXRpb25zIHwgZGF0YS9vYnNlcnZhdGlvbnMuY3N2IHwgMTEgfAp8IGNvZGVzIHwgZGF0YS9jb2Rlcy5jc3YgfCAyMyB8CgoqKk9ic2VydmF0aW9uIHR5cGVzOioqIGFjdHVhbC1vdXRjb21lOiAzLCBleHBlcnQtb3BpbmlvbjogMSwgbWFya2V0LWRhdGE6IDEsIHN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uOiAyLCB0ZWNobm9sb2d5LWFzc2Vzc21lbnQ6IDMsIHZpYWJpbGl0eS1wcmVkaWN0aW9uOiAxCgojIyBMb2FkIHdpdGggUHl0aG9uCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZCwgcGF0aGxpYgoKcGtnID0gcGF0aGxpYi5QYXRoKF9fZmlsZV9fKS5wYXJlbnQKc3R1ZGllcyAgICAgID0gcGQucmVhZF9jc3YocGtnIC8gImRhdGEvc3R1ZGllcy5jc3YiKQplbnRpdGllcyAgICAgPSBwZC5yZWFkX2Nzdihwa2cgLyAiZGF0YS9lbnRpdGllcy5jc3YiKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2Nzdihwa2cgLyAiZGF0YS90ZWNobm9sb2dpZXMuY3N2IikKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YocGtnIC8gImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIpCmNvZGVzICAgICAgICA9IHBkLnJlYWRfY3N2KHBrZyAvICJkYXRhL2NvZGVzLmNzdiIpCgpwcmludChmIk9ic2VydmF0aW9uczoge2xlbihvYnNlcnZhdGlvbnMpfSIpCnByaW50KG9ic2VydmF0aW9ucy5ncm91cGJ5KCdvYnNlcnZhdGlvbl90eXBlJykuc2l6ZSgpKQpgYGAKCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCnBpcCBpbnN0YWxsIGZyaWN0aW9ubGVzcwpmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIENpdGF0aW9uCgo+IFJvYmVydCBEb3JpbiAoMjAwMykuICpEZWxsIGFuZCBPcmFjbGUgQm9sZGx5IFByZWRpY3QgdGhlIERlbWlzZSBvZiBCaWcgSXJvbiouIEFiZXJkZWVuIEdyb3VwLgo+IEFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwNDA0MDkyMTM0NDkvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDMvMDQvMDQwMzAwMDcuaHRtCj4gUmVwYWNrYWdlZDogQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSwgQ0MtQlktNC4wLiBodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLwo+IERPSTogW1BFTkRJTkcg4oCUIGFzc2lnbiB2aWEgWmVub2RvXQoKIyMgQXNzZXNzbWVudCBSYXRpb25hbGUKCi0gKipJbXBvcnRhbmNlIChoaWdoKToqKiBDYXB0dXJlcyBhIGxhbmRtYXJrIGluZHVzdHJ5IGFubm91bmNlbWVudCB3aGVyZSB0d28gbWFqb3IgdmVuZG9ycyBwdWJsaWNseSBwcmVkaWN0ZWQgdGhlIGVuZCBvZiBtYWluZnJhbWUtY2xhc3MgY29tcHV0aW5nIGluIGZhdm9yIG9mIGNvbW1vZGl0eSBMaW51eCBjbHVzdGVycyDigJQgYSBwb3NpdGlvbiB0aGF0IHByb3ZlZCBwYXJ0aWFsbHkgY29ycmVjdCBidXQgc2lnbmlmaWNhbnRseSBvdmVyc3RhdGVkIGdpdmVuIG1haW5mcmFtZSByZXNpbGllbmNlLgotICoqUmVsZXZhbmNlIChoaWdoKToqKiBUaGUgRGVsbC9PcmFjbGUgcHJlZGljdGlvbiBkaXJlY3RseSBmb3Jlc2hhZG93ZWQgY2xvdWQgY29tcHV0aW5nJ3Mgc2NhbGUtb3V0IGFyY2hpdGVjdHVyZTsgdGhlIHNwZWNpZmljIGRlYmF0ZSBiZXR3ZWVuIGJpZyBpcm9uIGFuZCBjb21tb2RpdHkgY2x1c3RlcnMgcmVtYWlucyBkaXJlY3RseSByZWxldmFudCB0byBtb2Rlcm4gZGF0YSBjZW50ZXIgZGVzaWduIGFuZCBtYWluZnJhbWUgbW9kZXJuaXphdGlvbiBkaXNjdXNzaW9ucyBpbiAyMDI2LgotICoqUHJlc2NpZW5jZSAobWVkaXVtKToqKiBUaGUgcHJlZGljdGlvbiBwcm92ZWQgcGFydGlhbGx5IGNvcnJlY3Q6IGNvbW1vZGl0eSBMaW51eCBjbHVzdGVycyBkaWQgZG9taW5hdGUgbmV3IGNsb3VkIHdvcmtsb2FkcyAoQVdTLCBHb29nbGUsIEF6dXJlKSwgYnV0IElCTSBtYWluZnJhbWVzIChJQk0gWikgcmVtYWluZWQgZXNzZW50aWFsIGZvciBiYW5raW5nLCBpbnN1cmFuY2UsIGFuZCB0cmFuc2FjdGlvbiBwcm9jZXNzaW5nLCB3aXRoIH42LDAwMCBhY3RpdmUgbWFpbmZyYW1lIHNob3BzIGFzIG9mIDIwMjUuCg==
+# Dell and Oracle Boldly Predict the Demise of Big Iron
+
+Aberdeen Group Archive — Frictionless Data Package v13
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| study_id | `2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba` |
+| author | Robert Dorin |
+| date | 2003-04-04 |
+| type | perspective |
+| subject_domain | enterprise-computing, Linux, grid-computing, server-architecture |
+| methodology | industry-analysis, expert-opinion |
+| license | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| importance | high |
+| relevance | high |
+| prescience | medium |
+
+## Abstract
+
+This Aberdeen Group Perspective covers Dell and Oracle's jointly announced shared vision for tomorrow's enterprise data center, built on standardized technologies and dominated by clusters of small Linux servers rather than large proprietary systems ('big iron'). The study evaluates their prediction that commoditized x86 Linux clusters would displace mainframes and large Unix servers as the enterprise computing standard.
+
+## Data Tables
+
+| Table | File | Rows |
+|-------|------|------|
+| studies | data/studies.csv | 1 |
+| entities | data/entities.csv | 4 |
+| technologies | data/technologies.csv | 7 |
+| observations | data/observations.csv | 11 |
+| codes | data/codes.csv | 23 |
+
+**Observation types:** actual-outcome: 3, expert-opinion: 1, market-data: 1, strategy-classification: 2, technology-assessment: 3, viability-prediction: 1
+
+## Load with Python
+
+```python
+import pandas as pd, pathlib
+
+pkg = pathlib.Path(__file__).parent
+studies      = pd.read_csv(pkg / "data/studies.csv")
+entities     = pd.read_csv(pkg / "data/entities.csv")
+technologies = pd.read_csv(pkg / "data/technologies.csv")
+observations = pd.read_csv(pkg / "data/observations.csv")
+codes        = pd.read_csv(pkg / "data/codes.csv")
+
+print(f"Observations: {len(observations)}")
+print(observations.groupby('observation_type').size())
+```
+
+## Frictionless Validation
+
+```bash
+pip install frictionless
+frictionless validate datapackage.json
+```
+
+## Citation
+
+> Robert Dorin (2003). *Dell and Oracle Boldly Predict the Demise of Big Iron*. Aberdeen Group.
+> Archived: https://web.archive.org/web/20040409213449/http://www.aberdeen.com:80/ab_abstracts/2003/04/04030007.htm
+> Repackaged: Aberdeen Group Archive, CC-BY-4.0. https://creativecommons.org/licenses/by/4.0/
+> DOI: [PENDING — assign via Zenodo]
+
+## Assessment Rationale
+
+- **Importance (high):** Captures a landmark industry announcement where two major vendors publicly predicted the end of mainframe-class computing in favor of commodity Linux clusters — a position that proved partially correct but significantly overstated given mainframe resilience.
+- **Relevance (high):** The Dell/Oracle prediction directly foreshadowed cloud computing's scale-out architecture; the specific debate between big iron and commodity clusters remains directly relevant to modern data center design and mainframe modernization discussions in 2026.
+- **Prescience (medium):** The prediction proved partially correct: commodity Linux clusters did dominate new cloud workloads (AWS, Google, Azure), but IBM mainframes (IBM Z) remained essential for banking, insurance, and transaction processing, with ~6,000 active mainframe shops as of 2025.

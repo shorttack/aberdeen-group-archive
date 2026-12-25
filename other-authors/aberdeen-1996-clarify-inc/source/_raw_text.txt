@@ -1,0 +1,303 @@
+The Wayback Machine - https://web.archive.org/web/19970604113446/http://www.aberdeen.com:80/secure/proﬁles/clarify/clarify.htm
+click here for printable version
+
+
+
+
+Clarify Inc.
+2702 Orchard Parkway
+San Jose, CA 95134
+408-428-2000
+
+
+
+Market Position
+Customer interaction software (CIS) is a class of front-line business applications used by leading organizations in all industries to acquire and retain long-term, proﬁtable customers. CIS
+covers a wide range of applications, including customer service, sales force automation, telemarketing/telesales, helpdesk and quality assurance. What makes CIS so attractive is its ability to
+help companies increase revenues -- organizations using CIS are pulling ahead of their rivals in terms of customer satisfaction and retention, new business development, and proﬁtability.
+
+Clarify Inc. provides enterprise-scale customer interaction software (CIS) applications that give user organizations a competitive edge in the areas of customer service and ﬁeld support; sales
+and marketing; and product development and improvement. In the highly competitive CIS market, Clarify has emerged as a leader with revenues increasing over 100% on an annualized
+basis. Clarify has secured this enviable position -- and is continuing its growth -- for the following reasons:
+
+      • Integrated, best-of-breed CIS suite -- While Clarify has a wide range of CIS applications, including customer support, internal helpdesk, quality control, logistics and sales force
+      automation (SFA), it has not sacriﬁced functionality for product breadth. Clarify’s decision to acquire Metropolis Software for its highly-respected SFA products and technologies --
+      rather develop mediocre SFA software internally -- demonstrates this strategy.
+
+      • A safe, reliable solution -- Simply stated, Clarify delivers a robust CIS solution that works -- Aberdeen research indicates that the company has achieved 99% uptime with its customer
+      base.
+
+      • Linchpin accounts -- In the information technology and telecommunications markets, Clarify clients include Microsoft, Cisco and HP, as well as MCI and Sprint Spectrum. The
+      inﬂuence of these ﬁrms gives Clarify the opportunity to be viewed as the de facto CIS standard for the business partners and resellers of these Goliaths.
+
+      • Out-of-the-box functionality -- Clarify has customizable applications for immediate use. Companies need not go through the months of development often associated with tools-
+      oriented products before deriving any beneﬁts.
+
+      • Scalability and performance -- The company’s products are architected for enterprise-wide deployment. This is critical to user organizations that want to provide a consistent interface
+      to their customers.
+
+      • Heavy R&D investments -- Twenty percent of Clarify’s revenues are poured back into R&D, resulting in an advanced product architecture that has the ﬂexibility and extendibility
+      demanded by users.
+
+This Proﬁle will highlight the important success factors for CIS applications, describe how Clarify’s products meet these requirements, and explain the company’s strategy for maintaining its
+growth and leadership position.
+
+
+
+CIS Industry Trends and Evolving User Requirements
+Customer interaction software helps organizations be more effective in acquiring new customers and growing new buyers into long-term, proﬁtable clients. CIS allows companies to
+anticipate both their internal and external client’s needs and respond proactively, whether the response be in the form of superior customer support, sales and marketing campaigns, or new
+product development. Because the ﬁnancial beneﬁts of implementing CIS are so compelling, the industry is experiencing growth nearing 50% per year, with the leaders exceeding this
+number. Additionally, the market is quickly consolidating from hundreds of software suppliers to a few leaders that have the resources and technology needed to meet the demands of Fortune
+1000-size companies. Clarify is one of these leaders.
+
+Individual CIS applications from independent software vendors (ISVs) such as Clarify were ﬁrst installed by early adopters in ﬁrst half of this decade. User sophistication has increased
+tremendously over the last few years, with ISVs under continuous pressure to add the features and functionality required by the market. As part of its CIS practice, Aberdeen conducts
+ongoing interviews with prominent user organizations. The following ﬁve areas are consistently mentioned by users as their key requirements and evaluation criteria.
+
+Speed and Scalability
+Response time to the customer is paramount. As a result, user organizations are not only concerned with the raw performance of an application, but also in how rapidly it can be deployed and
+how quickly users can get up to speed on the new system. Ease-of-use is extremely important. Additionally, systems need to scale across distributed computing environments to meet the
+needs of global organizations with thousands of users.
+
+Customizability
+Each industry, and indeed each company, faces a unique set of demands from customers. Additionally, every organization competes based on its own set of business processes. A CIS solution
+must adapt to the existing policies and procedures of the user organization. The value of a CIS application is further enhanced if it can be modiﬁed directly by the end-user, as opposed to
+requiring the services of an IS professional every time business conditions change. However, it is important that the architecture of the CIS application allows user organizations to make
+changes in a fashion that will not be lost when moving to future releases of the application.
+
+Expertise and product richness
+CIS decision makers are looking for supplier-partners that understand the best practices associated with sales and support. Nor are these executives willing to compromise on application
+features and functionality. Even if it is part of an integrated CIS solution, each application must be able to stand on its own right if it is to be accepted by the market.
+
+Integration
+Users tell Aberdeen that they see integration taking place at three levels. The ﬁrst, and most straightforward, is to share information across multiple CIS applications. For example, a sales
+professional may want to access a customer’s service history before making a sales call. Next, user organizations want to integrate their CIS applications with other business systems used
+across the enterprise. SAP and Oracle Financials are mentioned frequently. Finally, CIS applications need to be integrated across organizational boundaries. One scenario of this is an internal
+helpdesk application in which an end-user’s case may need to be transferred to the actual hardware, software or network equipment supplier for ﬁnal resolution.
+
+Communications
+Finally, there is the need to extend the functionality of CIS applications to mobile users and also make the system directly available to customers. A CIS supplier’s capabilities for remote
+connectivity, Internet access, security, and data replication and synchronization are becoming more important in the evaluation process.
+
+Clarify gets high marks in all ﬁve areas mentioned above. The next section describes the company’s integrated best-of-breed product approach and the speciﬁc applications Clarify is able to
+deliver today.
+
+
+
+Clarify’s Complete CIS Solution
+Clarify’s enterprise sales and support solutions address ﬁve key areas of the customer interaction lifecycle: customer support; ﬁeld service management; quality assurance; sales and
+marketing; and internal helpdesk. (See Figure 1) Clarify has found that because each application is strategic, executives in charge of a particular CIS initiative will not compromise on
+application functionality. In other words, a Vice President of Support will not accept a second-rate customer service system simply because it is integrated with a complementary SFA
+application. Aberdeen’s research conﬁrms this belief and we also note that customer service, SFA and ﬁeld service applications are rarely implemented simultaneously.
+
+Accordingly, Clarify has adopted an integrated best-of-breed strategy, whereby each application is designed and architected to provide the full range of capabilities demanded by users. While
+sales and support professionals may need to share information on a continual basis, it is only very seldom that a support professional needs the functionality of an SFA application. As a
+result, Clarify has chosen to concentrate its integration efforts at the data level, rather than the application level.
+
+Customer Service and Support
+ClearSupport is the company’s solution for external customer service and support environments. The application includes functionality for call and problem tracking, service contract
+veriﬁcation, access to customer call histories, workﬂow management and report generation. Clarify’s Diagnosis Engine provides advanced problem resolution capabilities and allows
+customer support professionals to dynamically search and retrieve fast answers from the solutions database. Clarify has also taken signiﬁcant steps to allow customers to help themselves via
+the Web and electronic mail, allowing support professionals to solve more demanding customer issues. The company has also established partnerships to provide computer-telephony
+integration functionality to its clients.
+
+Field Service Management
+When supporting complex products, customer service does not always end with a telephone-based support professional. ClearLogistics provides functionality for dispatching ﬁeld
+technicians and managing spare parts and inventory. The application is tightly integrated with ClearSupport to ensure that the minimal number of support steps are repeated during problem
+hand-off so the customer’s problem is solved as fast as possible. Service technicians are able to exchange parts, update customer conﬁgurations, log time and expenses, and close problems.
+The mobile computing expertise brought to Clarify through the Metropolis acquisition (discussed in more detail below) has greatly enhanced Clarify’s ability to provide data synchronization
+capabilities for ﬁeld service personnel.
+
+In addition to meeting the needs of ﬁeld service personnel, ClearLogistics is a valuable tool for managing repair center operations -- the application eliminates overhead costs and improves
+service quality by dramatically reducing parts misallocation and miscalculated inventory levels. ClearLogistics also integrates with a customers existing MRP and ﬁnancials applications.
+
+Quality Control
+ClearQuality links customer feedback -- problems, suggestions, demands -- with a company’s development and quality assurance organizations. Much of what Clarify has learned in the
+development and growth of its products manifests itself in ClearQuality. Regardless of vertical industry, it is critical that development personnel receive input from customers that use the
+product in a day-to-day production environment and make adjustments accordingly. ClearQuality provides functionality for efﬁciently managing change requests and has escalation and
+advanced query capabilities to prioritize feedback that is sent from an organization’s customer support center.
+
+Sales and Marketing
+Clarify’s acquisition of Metropolis has signiﬁcantly enhanced the company’s ability to deliver a comprehensive sales force automation solution. The resulting product, ClearSales includes an
+opportunity management systems (OMS) that improves a sales professionals ability to track opportunities, accounts, contacts, activities, as well as generate proposals, quotes, and forecasts.
+Aberdeen believes that Clarify’s ClearEnterprise Traveler -- which enables remote sales professionals to easily upload and download data on an as-needed basis -- is an important
+differentiator of its sales and marketing solution. ClearSales is a highly conﬁgurable applications that can be easily customized to meet the unique sales methodologies of each user
+organization.
+
+The expected release of ClearTelesales in mid-1997 enables Clarify to provide a closed-loop sales and marketing solution -- from marketing campaign management to lead generation and
+distribution; to quotation and closure; to individual and team forecasts.
+
+Figure 1: Clarify’s Integrated, Best-of-Breed CIS Solution
+
+
+
+
+Source: AberdeenGroup, October 1996
+
+Internal Helpdesk
+Clarify began shipping its internal helpdesk solution in early 1995 and since its introduction, ClearHelpdesk has been very well-received as an internal, corporate support solution. While
+approximately 80% of ClearHelpdesk’s functionality is the same as ClearSupport’s (such as call and problem tracking, use of the Diagnosis Engine, escalation), the back-end links to network
+and systems management platforms (Microsoft’s SMS, Tivoli) clearly differentiate ClearHelpdesk in the market. In addition, the company has built prepackaged interfaces to legacy
+helpdesks including Infoman and Netman, helping customers preserve existing investments.
+
+Clarify has several ﬂagship ClearHelpdesk customers, including Microsoft, Hewlett-Packard, Amoco and Corning Clinical Labs. Aberdeen believes that the company’s relationship with
+Microsoft is a tremendous resource for helpdesk excellence -- a large percentage of most organizations’ internal helpdesk inquiries are related to Microsoft applications. To this end, Clarify
+has had several customer engagements in which it has linked ClearSupport and ClearHelpdesk with CIS solutions installed in the support organization of other ﬁrms. Aberdeen believes that
+Clarify’s vision of connecting helpdesks across company boundaries is on-track with the market’s realities and is encouraged by the company’s active participation in both the Customer
+Support Consortium (CSC) and Desktop Management Task Force (DMTF). Both are organizations driving the adoption and implementation of standards to facilitate multi-vendor customer
+support environments.
+
+Vertical Industry Focus
+In July 1996, Clarify announced ClearSupport CommCenter, an integrated customer request and trouble management solution for the telecommunications industry. CommCenter provides
+simultaneous access to both customer accounts and the communications network infrastructure. As a result, service agents can directly link customer problems and issues to the relevant
+communications equipment, resulting in faster resolution. CommCenter can also provide proactive notiﬁcation to select groups of customers likely to be affected by a change in a particular
+network component. CommCenter is one of the ﬁrst of industry-speciﬁc CIS applications that Aberdeen believes will become increasingly popular over the next few years. Current
+CommCenter customers include MCI, Sprint, and TeleNordia.
+
+
+
+The Metropolis Acquisition -- A Perfect Fit
+Clarify’s calling card has been in providing robust, best-of-breed support solutions in a local environment. It was upon these core competencies that Clarify capitalized and quickly emerged
+as a dominant CIS supplier. Clarify’s long-term vision, however -- much of which is based upon customer feedback -- is to provide its clients with a comprehensive set of integrated CIS
+applications without compromising the robust features and functionality. Unlike some of its competitors, Clarify elected not to build its own sales solution. The company realized that
+developing a fully-featured SFA system requires a detailed understanding of sales processes and methodologies as well as high-level mobile computing expertise. Intense time to market
+pressure can rush development timeframes -- leading to mediocre functionality. As a result, Clarify decided to acquire Metropolis Software in early 1996.
+
+Metropolis has several core competencies that Aberdeen believes are an ideal complement to Clarify’s established areas of excellence. Speciﬁcally, Metropolis’ success came at the hands of
+rich SFA application functionality and robust data synchronization and mobile computing capabilities for a large, geographically dispersed sales force. Additionally, the personnel of
+Metropolis have a deep understanding of the sales process. That expertise is now part of Clarify.
+
+Clarify is rapidly moving to integrate its product lines with those of Metropolis. A common data model for ClearSupport and ClearSales is expected by the end of 1996. The company is also
+working to consolidate the development tools used by clients to modify the applications.
+
+In addition, the synergy between Clarify and Metropolis is quickly bearing fruit in product development. Clarify has expertise in support processes and the local/LAN environment.
+Metropolis is knowledgeable in sales processes and mobile computing. Cross-pollenization between the two is leading to the development of ClearTelesales (sales expertise in a local
+environment) and enhanced versions of ClearLogistics (support expertise in a mobile environment).
+
+
+
+Key Technologies
+Clarify continues to make signiﬁcant investments in technology. As stated earlier, a full 20% of the company’s 1995 revenues went into R&D. The company has used these resources to
+architect products that adhere to four important tenets:
+
+     • Performance and scalability for enterprise-wide implementations;
+
+     • Continual user modiﬁcations and future product upgrades;
+
+     • Access by remote/mobile users and customers and the ability to integrate with third-party applications;
+
+     • Ease-of-use.
+
+Clarify’s applications subscribe to a three-tier architecture, with the presentation, application logic, and database layers partitioned into separate modules that can be dynamically deployed on
+different hardware platforms for maximum performance and scalability. Additionally, Clarify’s solutions can access databases located on platforms not directly supported by the application
+logic itself -- giving users the option of taking advantage of technologies such as Digital’s 64-bit in-memory implementation of Oracle. Information can be cached on the local client to
+further increase performance, and the Clarify system can take advantage of stored database procedures and intelligent data buffering. Clarify’s solutions also scale in functionality --
+providing features such as multiple time zone and multiple language support, as well as solution management and reuse -- for large multinational ﬁrms.
+
+Central to modifying Clarify’s applications is metadata, which sits on top of the application logic and contains all user customizations. Metadata is modiﬁed using Clarify’s ClearCustomize
+toolset. The advantage of this approach is that metadata and application logic are independent, allowing new versions of an application to be deployed without corrupting the customizations
+made by users. This is in sharp contrast to software suppliers that give source code to clients -- once extensive source code modiﬁcations have been made, users are often locked into outdated
+versions of the application. The metadata on each client is updated automatically, ensuring that each end-user is working with the latest version of the application. ClearSales also uses a
+metadata approach, providing a powerful synergy between the two solutions. Additionally, using the Action Editor and Business Rules toolsets, external processes can be launched on either a
+client or a server platform when certain GUI or application events occur.
+
+The Metropolis acquisition has provided Clarify with excellent data replication and data synchronization capabilities, which are critical for detached mobile users and will be incorporated
+throughout the Clarify product line. Additionally, the company’s ClearExpress WebSupport products provide Internet support, making Clarify’s applications available to anyone with a PC
+and a browser.
+
+Finally, Clarify has worked to ensure that its solution is easy to use. While seemingly a trivial matter on the surface, Aberdeen’s ﬁeld research shows that this can be a major stumbling block
+in CIS adoption. Clarify’s work in this area ranges from intelligent, end-user-directed interface designs to providing point-and-click modiﬁcation tools that allow business professionals -- as
+opposed to IS staff -- to make application modiﬁcations with no SQL programming required.
+
+
+
+Important Partnerships
+Recognizing the importance of partnerships, Clarify recently created a new senior position to focus solely on managing its strategic alliances. Clarify has three main categories of partners:
+
+     • Systems Integrators -- Assisting in the implementation and deployment of Clarify’s solutions are KPMG Peat Marwick, Cambridge Technology Partners, The Bentley Company, ETCI,
+     Ernst & Young, ENTEX, BSG/Medaphis, Indigo and Quicksilver. Many of these ﬁrms have select areas of expertise that address important vertical industries for Clarify.
+     • Value-added Application Providers -- Clarify’s partners address a wide range of application areas including databases (Oracle, Sybase), network management (HP OpenView, Tivoli,
+     SunNet Manager, Microsoft’s SMS), pre-packaged knowledge bases (KnowledgeBroker and ServiceWare), problem resolution (Inference), computer-telephony integration (Aspect,
+     AT&T, Nortel, Prospect), sales conﬁguration (Trilogy) and back-ofﬁce/operational applications (SAP, Oracle).
+
+     • Platform Providers -- To optimize system resources for solid performance and deliver rapid implementations, Clarify has established strong partnerships with the systems suppliers.
+     They include Microsoft for Windows NT, Hewlett-Packard, Sun, IBM, Silicon Graphics, and Apple.
+
+
+
+Professional Services and Support
+Clarify’s ability to deliver solutions that work provides an understated market advantage. Clarify simply will not allow a deal to proceed unless it believes an implementation will succeed --
+the company’s 99% uptime rate solidly supports this strategy. While it may rely on its partners for much of the application deployment, Clarify places the ultimate responsibility of the
+solution’s success in the hands of a Clarify consultant. As a result, a Technical Account Manager (TAM) is assigned to every customer as a part of a standard support contract. Aberdeen
+believes that Clarify’s strategy of utilizing the professional service capabilities of its partners while keeping a Clarify expert directly involved in each implementation is a key to the
+company’s consistent execution of successful deals and making its clients satisﬁed.
+
+
+
+Sales and Marketing Strategies
+Clarify sells primarily through its direct sales force and targets the senior support, sales and/or IS executives involved in a CIS initiative. Approximately 10% of the company’s revenues are
+from overseas. In addition to a direct overseas presence, the company has distributors in Israel and Japan.
+
+Aberdeen believes that a key to Clarify’s continued success is the fact that it has several linchpin accounts in select vertical industries, including Microsoft and Hewlett-Packard in
+information technology, Cisco and Bay Networks in networking, and MCI and Sprint in telecommunications. All of these companies have adopted Clarify’s applications as part of their
+customer support strategies. Because these ﬁrms provide the building-block components of so many solutions, there is a constant access of their support centers by distributors, resellers and
+OEMs. Aberdeen believes that to streamline their own support processes, these channel partners will want to integrate their customer service applications with those of Bay, Cisco, HP and
+Microsoft. As a result, there will be a natural tendency to select the same solution already in place at the larger ﬁrms. Thus, Clarify has the opportunity to become a support standard in these
+industries. In addition to the aforementioned customer support users, two ﬂagship ClearSales customers include high-technology ﬁrms Hitachi Data Systems and Micron Electronics.
+
+
+
+Organizational Structure
+Headquartered in San Jose, CA, Clarify has ofﬁces in throughout the US, as well as in Europe and Asia. For 1H 1996, the company’s revenues exceeded 20.1 million.
+
+Aberdeen expects this number to more than double in the second half of 1996. The company is traded on NASDAQ under the symbol CLFY. Key executives include:
+
+     • James Patterson, Chairman of the Board;
+
+     • David Stamm, Founder, President, and Chief Executive Ofﬁcer;
+
+     • Ray Fritz, Chief Financial Ofﬁcer;
+
+     • Bob Spinner, Vice President, Sales;
+
+     • Donna Novitsky, Vice President, Marketing;
+
+     • Craig Jorasch, Vice President, Business Development;
+
+     • Randy Raynor, Vice President, Engineering;
+
+     • Chris Liotta, Vice President, Customer Service;
+
+     • Senya Rahmil, Vice President, Quality.
+
+
+
+Aberdeen Conclusions
+With over 200 customers and 43,000 individuals using its solutions, Clarify is a leader in the CIS market. By following a best-of-breed strategy and investing heavily in R&D, the company
+has the functional excellence and scalability demanded by senior support and sales executives. And because data can be shared across all Clarify applications, sales and support information
+can be dynamically accessed across the enterprise. Rapid deployment through out-of-the-box functionality means that Clarify users do not have to wait to see a return on their investment.
+
+Aberdeen is highly encouraged by the progress of the Metropolis acquisition. Not only does Metropolis round out Clarify’s CIS product suite, it also provides the technology and expertise to
+deliver new and enhanced products in the areas of telesales and ﬁeld service management. Aberdeen expects Clarify will maintain its rapid growth, particularly in the information technology
+and telecommunications markets where it is particularly well-positioned. Quite simply, Clarify is a CIS winner and will continue to be so in the future.
+
+
+
+
+                                                  AberdeenGroup, Inc.       Contact Information:
+                                                  One Boston Place          Susan Rinehart, Client Services Manager(direct #: 617.854.5212)
+                                                           Boston, Massachusetts          David Borde, Marketing Manager (direct #: 617.854.5226)
+                                                           02108 USA                      Email: rinehart@aberdeen.com or borde@aberdeen.com
+                                                           Tel: 617.723.7890
+                                                           Fax: 617.723.7897
+
+
+The trademarks and registered trademarks of the corporationsmentioned in this publication are the property of their respective holders. Unless otherwise noted, the entire contents of this publication are copyrightedby Aberdeen
+Group, Inc. and may not be reproduced, stored in a retrieval system,or transmitted in any form or by any means without prior written consent of thepublisher.
+
+Copyright © 1996 Aberdeen Group, Inc., Boston, Massachussetts
+
+                                                                  This Document is for Electronic Distribution Only
+                                                                               -- DO NOTCOPY --
+

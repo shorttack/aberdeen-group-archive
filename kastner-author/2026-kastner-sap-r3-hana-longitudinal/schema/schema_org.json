@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "SAP R/3 to S/4HANA and the Platforms Beneath It: An Aberdeen Longitudinal, 1991-2026",
+  "description": "A first-person synthesis of the SAP R/3 platform war as the Aberdeen archive recorded it — HP/Oracle/Unix high end, Wintel/SQL Server mid-range, Dell/Oracle/Linux endgame — threaded through the Oracle-SAP coopetition and closing with HANA, the move Kastner advised against in 2001.",
+  "creator": {
+    "@type": "Person",
+    "name": "Peter S. Kastner"
+  },
+  "datePublished": "2026-07-14",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ]
+}

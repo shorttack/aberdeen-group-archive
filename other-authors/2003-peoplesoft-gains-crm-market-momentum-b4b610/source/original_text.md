@@ -1,1 +1,99 @@
-IyBQZW9wbGVTb2Z0IEdhaW5zIENSTSBNYXJrZXQgTW9tZW50dW0KCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDQwNDA5MjAzMjMxL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAzLzA5LzA5MDMwMDE5Lmh0bQo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IDIwMDMtMDktMzAKPiBBdXRob3I6IEthcmVuIEUuIFNtaXRoCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqUGVyc3BlY3RpdmU6KioKCioqUGVvcGxlU29mdCBHYWlucyBDUk0gTWFya2V0IE1vbWVudHVtKioKClNlcHRlbWJlciAzMCwgMjAwMwoKUGVvcGxlU29mdCBhbmQgSi5ELiBFZHdhcmRzIGNhbWUgdG9nZXRoZXIgZm9yIHRoZWlyIGZpcnN0IGNvbWJpbmVkIGN1c3RvbWVyIGNvbmZlcmVuY2Ugc2luY2UgdGhlICQxLjggYmlsbGlvbiBzdG9jayBhbmQgY2FzaCBkZWFsLCB3aGljaCBtYWtlcyBQZW9wbGVTb2Z0IHRoZSBzZWNvbmQgbGFyZ2VzdCBlbnRlcnByaXNlIHNvZnR3YXJlIGNvbXBhbnkgaW4gdGhlIHdvcmxkIHdpdGggJDIuOSBiaWxsaW9uIGluIGFubnVhbCByZXZlbnVlLCAxMSw5MDAgY3VzdG9tZXJzIGluIG1vcmUgdGhhbiAyNSBpbmR1c3RyaWVzIGFuZCAxNTAgY291bnRyaWVzLCBhbmQgMTMsMDAwIGVtcGxveWVlcy4KCkNlcnRhaW5seSwgUGVvcGxlU29mdCBpcyBnYWluaW5nIG1vbWVudHVtIGluIGEgY2FyZWZ1bGx5IG9yY2hlc3RyYXRlZCBzdHJhdGVneSB0byBzZWN1cmUgYSBsZWFkZXJzaGlwIHBvc2l0aW9uIGFtb25nIGdsb2JhbCBlbnRlcnByaXNlIHNvZnR3YXJlIHZlbmRvcnMuIFdoYXQgYWJvdXQgaW5zaWRlIHRoZSBDUk0gd29ybGQ/IElzIFBlb3BsZVNvZnQgdG9vIGxhdGUg4oCUIG9yIGlzIGl0IGp1c3QgaW4gdGltZSDigJQgdG8gdGFrZSBhIHRvcCBwb3NpdGlvbiBpbiBhbiBpbmNyZWFzaW5nbHkgY29tcGV0aXRpdmUgQ1JNIG1hcmtldD8KCkthcmVuIEUuIFNtaXRoCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKLS0tCgpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMyBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDMtcGVvcGxlc29mdC1nYWlucy1jcm0tbWFya2V0LW1vbWVudHVtLWI0YjYxMCB8CnwgdGl0bGUgfCBQZW9wbGVTb2Z0IEdhaW5zIENSTSBNYXJrZXQgTW9tZW50dW0gfAp8IGF1dGhvciB8IEthcmVuIEUuIFNtaXRoIHwKfCBkYXRlIHwgMjAwMy0wOS0zMCB8CnwgdHlwZSB8IG1hcmtldC1zdHVkeSB8Cnwgc3ViamVjdF9kb21haW4gfCBDUk0tc29mdHdhcmUgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXNcfGNvbXBldGl0aXZlLXByb2ZpbGluZ1x8ZXhwZXJ0LW9waW5pb24gfAp8IHNvdXJjZV9maWxlIHwgMjAwMyBQZW9wbGVTb2Z0IEdhaW5zIENSTSBNYXJrZXQgTW9tZW50dW0ucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKQWJlcmRlZW4gR3JvdXAgcHJvZmlsZXMgUGVvcGxlU29mdCdzIENSTSBtYXJrZXQgYW1iaXRpb25zIGZvbGxvd2luZyB0aGUgY29tcGxldGlvbiBvZiBpdHMgJDEuNzVCIGFjcXVpc2l0aW9uIG9mIEouRC4gRWR3YXJkcywgd2hpY2ggbWFkZSBQZW9wbGVTb2Z0IHRoZSBzZWNvbmQtbGFyZ2VzdCBlbnRlcnByaXNlIHNvZnR3YXJlIGNvbXBhbnkgd2l0aCAkMi45QiBpbiBhbm51YWwgcmV2ZW51ZSBhbmQgMTEsOTAwIGN1c3RvbWVycyBhY3Jvc3MgMjUgaW5kdXN0cmllcy4gVGhlIHN0dWR5IGV4YW1pbmVzIHdoZXRoZXIgdGhlIG5ld2x5IGVubGFyZ2VkIFBlb3BsZVNvZnQgYXJyaXZlZCB0b28gbGF0ZSDigJQgb3IganVzdCBpbiB0aW1lIOKAlCB0byBjYXB0dXJlIGEgbGVhZGVyc2hpcCBwb3NpdGlvbiBpbiBhbiBpbmNyZWFzaW5nbHkgY29tcGV0aXRpdmUgQ1JNIG1hcmtldCBkb21pbmF0ZWQgYnkgU2llYmVsLCBTQVAsIGFuZCBPcmFjbGUuIEFiZXJkZWVuIGFzc2Vzc2VzIFBlb3BsZVNvZnQncyBjYXJlZnVsbHkgb3JjaGVzdHJhdGVkIHN0cmF0ZWd5IHRvIHNlY3VyZSBnbG9iYWwgZW50ZXJwcmlzZSBzb2Z0d2FyZSBsZWFkZXJzaGlwLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFB1Ymxpc2hlZCBvbmUgd2VlayBiZWZvcmUgdGhlIG5ldyBmaXNjYWwgeWVhciBvcGVuZWQsIHRoaXMgc3R1ZHkgY2FwdHVyZXMgUGVvcGxlU29mdCBhdCBpdHMgcGVhayBtYXJrZXQgcG9zaXRpb24g4oCUIGJlZm9yZSBPcmFjbGUncyBob3N0aWxlIHRha2VvdmVyIGNvbmNsdWRlZCDigJQgd2hpbGUgc2ltdWx0YW5lb3VzbHkgYXNzZXNzaW5nIHdoZXRoZXIgaXQgY291bGQgY2hhbGxlbmdlIFNpZWJlbCBhbmQgU0FQIGluIENSTS4gVGhlIGFuYWx5c2lzIGlzIGhpc3RvcmljYWxseSBzaWduaWZpY2FudCBhcyBhIHByZS1hY3F1aXNpdGlvbiBiYXNlbGluZSBvZiBhIGNvbXBhbnkgYWJvdXQgdG8gYmUgYWJzb3JiZWQuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgQ1JNIG1hcmtldCBjb25zb2xpZGF0aW9uIGR5bmFtaWNzLCBsYXRlLW1vdmVyIHN0cmF0ZWd5IGluIG1hdHVyaW5nIHNvZnR3YXJlIGNhdGVnb3JpZXMsIGFuZCBtaWQtbWFya2V0IEVSUCBleHBhbnNpb24gcGF0dGVybnMgZG9jdW1lbnRlZCBoZXJlIHJlbWFpbiBhbmFseXRpY2FsbHkgcmVsZXZhbnQuIFRoZSBQZW9wbGVTb2Z0LUpERSBpbnRlZ3JhdGlvbiBwbGF5Ym9vayBpbmZvcm1zIG1vZGVybiBjbG91ZCBFUlAgTSZBIHN0cmF0ZWdpZXMuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGxvdyB8IEFiZXJkZWVuJ3Mgb3B0aW1pc3RpYyBmcmFtaW5nIG9mIFBlb3BsZVNvZnQncyBDUk0gbW9tZW50dW0gZGlkIG5vdCBhbnRpY2lwYXRlIHRoZSBPcmFjbGUgYWNxdWlzaXRpb24gY29tcGxldGluZyAxNSBtb250aHMgbGF0ZXIuIFBlb3BsZVNvZnQgbmV2ZXIgYWNoaWV2ZWQgQ1JNIG1hcmtldCBsZWFkZXJzaGlwOyBPcmFjbGUgZXZlbnR1YWxseSBhY3F1aXJlZCBTaWViZWwgYXMgd2VsbCAoMjAwNSBmb3IgJDUuODVCKSwgY29sbGFwc2luZyB0aGUgY29tcGV0aXRpdmUgZHluYW1pYyB0aGUgc3R1ZHkgYW5hbHl6ZWQuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogUGVvcGxlU29mdCBDUk0gbGVhZGVyc2hpcCBwb3RlbnRpYWwKLSAqKkNsYWltZWQ6KiogVW5jZXJ0YWluIOKAlCBtYXkgYmUgdG9vIGxhdGUgT1IganVzdCBpbiB0aW1lIGZvciB0b3AgQ1JNIHBvc2l0aW9uCi0gKipZZWFyOioqIDIwMDMKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMToqKiBQZW9wbGVTb2Z0IGluZGVwZW5kZW5jZSBvdXRjb21lCi0gKipSZXN1bHQ6KiogQWNxdWlyZWQgYnkgT3JhY2xlIERlY2VtYmVyIDIwMDQgZm9yICQxMC4zQjsgQ1JNIGxlYWRlcnNoaXAgYmlkIGVuZGVkIGFzIGluZGVwZW5kZW50IHZlbmRvcgotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogT3JhY2xlJ3MgaG9zdGlsZSB0YWtlb3ZlciBjb21wbGV0ZWQgYmVmb3JlIFBlb3BsZVNvZnQgY291bGQgZGVtb25zdHJhdGUgQ1JNIGxlYWRlcnNoaXAuIE9yYWNsZSB0aGVuIGFjcXVpcmVkIFNpZWJlbCBpbiBTZXB0ZW1iZXIgMjAwNSBmb3IgJDUuODVCLCBjb25zb2xpZGF0aW5nIHRoZSBDUk0gbWFya2V0IGVudGlyZWx5LiBTb3VyY2VzOiBbQ05FVCBEZWMgMjAwNF0oaHR0cHM6Ly93d3cuY25ldC5jb20vdGVjaC90ZWNoLWluZHVzdHJ5L29yYWNsZS1idXlzLXBlb3BsZXNvZnQtZm9yLTEwLWJpbGxpb24vKTsgW05CQyBOZXdzIFNlcCAyMDA1XShodHRwczovL3d3dy5uYmNuZXdzLmNvbS9pZC93Ym5hOTMxMDkzOCkKCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICg2KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBQZW9wbGVTb2Z0IEluYy4gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBPcmFjbGUgfAp8IEouRC4gRWR3YXJkcyAmIENvbXBhbnkgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBQZW9wbGVTb2Z0IOKGkiBPcmFjbGUgfAp8IE9yYWNsZSBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IFNpZWJlbCBTeXN0ZW1zIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgT3JhY2xlIHwKfCBTQVAgQUcgfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEhhcnRlLUhhbmtzIOKGkiBBYmVyZGVlbiAoSW5mb3JtYSkgfAoKIyMjIFRlY2hub2xvZ2llcyBSZWZlcmVuY2VkICg1KQoKfCBUZWNobm9sb2d5IHwgQ2F0ZWdvcnkgfCBWZW5kb3IgfCBMaWZlY3ljbGUgKGF0IHN0dWR5KSB8IExpZmVjeWNsZSAoY3VycmVudCkgfAp8LS0tLS0tLS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfC0tLS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBQZW9wbGVTb2Z0IENSTSB8IGFwcGxpY2F0aW9uIHwgUGVvcGxlU29mdCDihpIgT3JhY2xlIHwgZW1lcmdpbmcgfCBsZWdhY3ktc3VwcG9ydGVkIHwKfCBKRCBFZHdhcmRzIEVudGVycHJpc2VPbmUgfCBhcHBsaWNhdGlvbiB8IEouRC4gRWR3YXJkcyDihpIgT3JhY2xlIHwgbWF0dXJlIHwgYWN0aXZlIHwKfCBTaWViZWwgQ1JNIHwgYXBwbGljYXRpb24gfCBTaWViZWwg4oaSIE9yYWNsZSB8IG1hdHVyZSB8IGxlZ2FjeS1zdXBwb3J0ZWQgfAp8IFNBUCBDUk0gfCBhcHBsaWNhdGlvbiB8IFNBUCB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKfCBFbnRlcnByaXNlIFJlc291cmNlIFBsYW5uaW5nIChFUlApIHwgZnJhbWV3b3JrIHwgbXVsdGlwbGUgfCBtYXR1cmUgfCBhY3RpdmUgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxNQotIEJ5IHR5cGU6IG1hcmtldC1kYXRhICg2KSwgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb24gKDMpLCB2aWFiaWxpdHktcHJlZGljdGlvbiAoMSksIGFjdHVhbC1vdXRjb21lICgyKSwgZXhwZXJ0LW9waW5pb24gKDEpCg==
+# PeopleSoft Gains CRM Market Momentum
+
+> Archived from: https://web.archive.org/web/20040409203231/http://www.aberdeen.com:80/ab_abstracts/2003/09/09030019.htm
+> Original publication date: 2003-09-30
+> Author: Karen E. Smith
+
+---
+
+## Original Document Text
+
+**Perspective:**
+
+**PeopleSoft Gains CRM Market Momentum**
+
+September 30, 2003
+
+PeopleSoft and J.D. Edwards came together for their first combined customer conference since the $1.8 billion stock and cash deal, which makes PeopleSoft the second largest enterprise software company in the world with $2.9 billion in annual revenue, 11,900 customers in more than 25 industries and 150 countries, and 13,000 employees.
+
+Certainly, PeopleSoft is gaining momentum in a carefully orchestrated strategy to secure a leadership position among global enterprise software vendors. What about inside the CRM world? Is PeopleSoft too late — or is it just in time — to take a top position in an increasingly competitive CRM market?
+
+Karen E. Smith
+
+*Click here to read this report*
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2003 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2003-peoplesoft-gains-crm-market-momentum-b4b610 |
+| title | PeopleSoft Gains CRM Market Momentum |
+| author | Karen E. Smith |
+| date | 2003-09-30 |
+| type | market-study |
+| subject_domain | CRM-software |
+| methodology | industry-analysis\|competitive-profiling\|expert-opinion |
+| source_file | 2003 PeopleSoft Gains CRM Market Momentum.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Aberdeen Group profiles PeopleSoft's CRM market ambitions following the completion of its $1.75B acquisition of J.D. Edwards, which made PeopleSoft the second-largest enterprise software company with $2.9B in annual revenue and 11,900 customers across 25 industries. The study examines whether the newly enlarged PeopleSoft arrived too late — or just in time — to capture a leadership position in an increasingly competitive CRM market dominated by Siebel, SAP, and Oracle. Aberdeen assesses PeopleSoft's carefully orchestrated strategy to secure global enterprise software leadership.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published one week before the new fiscal year opened, this study captures PeopleSoft at its peak market position — before Oracle's hostile takeover concluded — while simultaneously assessing whether it could challenge Siebel and SAP in CRM. The analysis is historically significant as a pre-acquisition baseline of a company about to be absorbed. |
+| **Relevance** | medium | CRM market consolidation dynamics, late-mover strategy in maturing software categories, and mid-market ERP expansion patterns documented here remain analytically relevant. The PeopleSoft-JDE integration playbook informs modern cloud ERP M&A strategies. |
+| **Prescience** | low | Aberdeen's optimistic framing of PeopleSoft's CRM momentum did not anticipate the Oracle acquisition completing 15 months later. PeopleSoft never achieved CRM market leadership; Oracle eventually acquired Siebel as well (2005 for $5.85B), collapsing the competitive dynamic the study analyzed. |
+
+### Prescience Detail
+
+**Prediction 1:** PeopleSoft CRM leadership potential
+- **Claimed:** Uncertain — may be too late OR just in time for top CRM position
+- **Year:** 2003
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** PeopleSoft independence outcome
+- **Result:** Acquired by Oracle December 2004 for $10.3B; CRM leadership bid ended as independent vendor
+- **Confidence:** verified
+- **Notes:** Oracle's hostile takeover completed before PeopleSoft could demonstrate CRM leadership. Oracle then acquired Siebel in September 2005 for $5.85B, consolidating the CRM market entirely. Sources: [CNET Dec 2004](https://www.cnet.com/tech/tech-industry/oracle-buys-peoplesoft-for-10-billion/); [NBC News Sep 2005](https://www.nbcnews.com/id/wbna9310938)
+
+### Entities Referenced (6)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| PeopleSoft Inc. | company | acquired | Oracle |
+| J.D. Edwards & Company | company | acquired | PeopleSoft → Oracle |
+| Oracle Corporation | company | active | — |
+| Siebel Systems | company | acquired | Oracle |
+| SAP AG | company | active | — |
+| Aberdeen Group | firm | acquired | Harte-Hanks → Aberdeen (Informa) |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| PeopleSoft CRM | application | PeopleSoft → Oracle | emerging | legacy-supported |
+| JD Edwards EnterpriseOne | application | J.D. Edwards → Oracle | mature | active |
+| Siebel CRM | application | Siebel → Oracle | mature | legacy-supported |
+| SAP CRM | application | SAP | emerging | active |
+| Enterprise Resource Planning (ERP) | framework | multiple | mature | active |
+
+### Observation Summary
+
+- Total observations: 15
+- By type: market-data (6), strategy-classification (3), viability-prediction (1), actual-outcome (2), expert-opinion (1)

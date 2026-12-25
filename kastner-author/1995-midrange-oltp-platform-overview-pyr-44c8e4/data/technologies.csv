@@ -11,7 +11,7 @@
 "ultrasparc","Sun UltraSPARC","platform","sun-microsystems","1990s","emerging","[DEFERRED]","1995-midrange-oltp-platform-overview-pyr-44c8e4","Named as the key 64-bit product rollout for 1996."
 "worldmark","NCR WorldMark","platform","ncr-corporation","1990s","mature","[DEFERRED]","1995-midrange-oltp-platform-overview-pyr-44c8e4","Departmental-to-parallel server family in the NCR open-systems strategy."
 "topend","NCR TopEnd (Open OLTP)","application","ncr-corporation","1990s","growth","[DEFERRED]","1995-midrange-oltp-platform-overview-pyr-44c8e4","NCR middleware positioned for open OLTP workloads."
-"teradata-dbms","Teradata (data warehouse)","application","teradata","1990s","mature","[DEFERRED]","1995-midrange-oltp-platform-overview-pyr-44c8e4","High-end decision-support/data warehousing line in the NCR portfolio."
+"teradata-dw","Teradata (data warehouse)","application","teradata","1990s","mature","[DEFERRED]","1995-midrange-oltp-platform-overview-pyr-44c8e4","High-end decision-support/data warehousing line in the NCR portfolio."
 "windows-nt","Microsoft Windows NT","platform","microsoft-corporation","1990s","growth","[DEFERRED]","1995-midrange-oltp-platform-overview-pyr-44c8e4","Referenced in Digital Alpha and NCR low-end server positioning."
 "unix","UNIX (System V.4)","platform","(multi)","1970s-present","mature","[DEFERRED]","1995-midrange-oltp-platform-overview-pyr-44c8e4","The common operating-system foundation across most platforms in the deck."
 "rdbms","Relational Database Management System","application","(multi)","1980s-present","mature","[DEFERRED]","1995-midrange-oltp-platform-overview-pyr-44c8e4","Core database layer emphasized in the adoption and platform sections."

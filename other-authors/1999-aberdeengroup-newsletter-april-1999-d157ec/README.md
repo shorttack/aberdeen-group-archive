@@ -1,1 +1,65 @@
-IyBBYmVyZGVlbkdyb3VwIE5ld3NsZXR0ZXIgVm9sdW1lIDEgTnVtYmVyIDIg4oCUIEFwcmlsIDE5OTkKCioqQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSDigJQgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSoqCgojIyBTdHVkeSBNZXRhZGF0YQoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBTdHVkeSBJRCB8IGAxOTk5LWFiZXJkZWVuZ3JvdXAtbmV3c2xldHRlci1hcHJpbC0xOTk5LWQxNTdlY2AgfAp8IEF1dGhvciB8IEFiZXJkZWVuIEdyb3VwIHwKfCBEYXRlIHwgMTk5OS0wNC0wMSB8CnwgVHlwZSB8IG5ld3NsZXR0ZXIgfAp8IERvbWFpbiB8IGVudGVycHJpc2UtbmV0d29ya2luZy1hbmQtSVQtc2VydmljZXMgfAp8IExpY2Vuc2UgfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAp8IEltcG9ydGFuY2UgfCAqKm1lZGl1bSoqIHwKfCBSZWxldmFuY2UgfCAqKm1lZGl1bSoqIHwKfCBQcmVzY2llbmNlIHwgKipoaWdoKiogfAoKIyMgQWJzdHJhY3QKClRoZSBBcHJpbCAxOTk5IEFiZXJkZWVuIEdyb3VwIG5ld3NsZXR0ZXIgKFZvbHVtZSAxLCBOdW1iZXIgMikgc3VydmV5cyB0aGUgZmlybSdzIHJlc2VhcmNoIGFnZW5kYSBhY3Jvc3Mgc2l4IG5ldHdvcmstdGVjaG5vbG9neSBwcmFjdGljZSBhcmVhczogTmV0d29yayBPcGVyYXRpbmcgU3lzdGVtcywgTGludXggZW50ZXJwcmlzZSBhZG9wdGlvbiwgTWlkZGxld2FyZSBhbmQgTWVzc2FnaW5nLCBFbnRlcnByaXNlIE1hbmFnZW1lbnQsIERpcmVjdG9yeSBTZXJ2aWNlcywgYW5kIEludGVybmV0IEluZnJhc3RydWN0dXJlLiBUaGUgaXNzdWUgYWxzbyBpbnRyb2R1Y2VzIEFiZXJkZWVuJ3MgUmFwaWQgQWNjdXJhdGUgTWFya2V0IFBvc2l0aW9uaW5nIChSQU1QKSBtZXRob2RvbG9neSBmb3IgdW5jb3ZlcmluZyBpbXBsaWNpdCBidXllciByZXF1aXJlbWVudHMsIGFubm91bmNlcyB0aGUgb3BlbmluZyBvZiB0aGUgZmlybSdzIFdlc3QgQ29hc3Qgb2ZmaWNlIGluIFBhbG8gQWx0bywgYW5kIHByZXZpZXdzIHR3byBmb3J0aGNvbWluZyByZXNlYXJjaCByZXBvcnRzLgoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgYW5kIGFzc2Vzc21lbnRzIHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgMTAgfCBPcmdhbml6YXRpb25zIHJlZmVyZW5jZWQgaW4gdGhlIHN0dWR5IHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDE1IHwgVGVjaG5vbG9naWVzIGFzc2Vzc2VkIG9yIGRpc2N1c3NlZCB8CnwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAzMCB8IFN0cnVjdHVyZWQgYW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMgfAp8IGBkYXRhL2NvZGVzLmNzdmAgfCAxOSB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSBkZWZpbml0aW9ucyB8CgojIyBMb2FkIEV4YW1wbGUgKFB5dGhvbikKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmltcG9ydCBvcwoKYmFzZSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpzdHVkaWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL3N0dWRpZXMuY3N2JykpCmVudGl0aWVzID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL2VudGl0aWVzLmNzdicpKQp0ZWNobm9sb2dpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvdGVjaG5vbG9naWVzLmNzdicpKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpKQpjb2RlcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9jb2Rlcy5jc3YnKSkKCnByaW50KGYiU3R1ZHk6IHtzdHVkaWVzLmlsb2NbMF1bJ3RpdGxlJ119IikKcHJpbnQoZiJPYnNlcnZhdGlvbnM6IHtsZW4ob2JzZXJ2YXRpb25zKX0iKQpwcmludChvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXS52YWx1ZV9jb3VudHMoKSkKYGBgCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIE1ldGhvZG9sb2d5CgpUaGlzIG5ld3NsZXR0ZXIgc3ludGhlc2l6ZXMgQWJlcmRlZW4ncyBvbmdvaW5nIG1hcmtldCByZXNlYXJjaCBwcm9ncmFtcyBhY3Jvc3Mgc2l4IHByYWN0aWNlIGFyZWFzLiBBYmVyZGVlbidzIG1ldGhvZG9sb2d5IGluY2x1ZGVzIElTIG1hbmFnZXIgaW50ZXJ2aWV3cywgc3VwcGxpZXIgYnJpZWZpbmdzLCBhbmQgb25nb2luZyBjb21wZXRpdGl2ZSBhbmFseXNpcy4gVGhlIFJBTVAgbWV0aG9kb2xvZ3kgZGVzY3JpYmVkIChSYXBpZCBBY2N1cmF0ZSBNYXJrZXQgUG9zaXRpb25pbmcpIGlzIGEgZmFjZS10by1mYWNlIGludGVydmlldy1iYXNlZCBhcHByb2FjaCB3aXRoIDYwLWRheSB0dXJuYXJvdW5kLgoKIyMgQ2l0YXRpb24KCj4gQWJlcmRlZW4gR3JvdXAgKDE5OTkpLiAqQWJlcmRlZW5Hcm91cCBOZXdzbGV0dGVyLCBWb2x1bWUgMSwgTnVtYmVyIDIsIEFwcmlsIDE5OTkqLiBBYmVyZGVlbiBHcm91cC4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAwMDExODEyMDgzOS9odHRwOi8vYWJlcmRlZW4uY29tOjgwL2FiX2NvbXBhbnkvbmV3c2xldHRlcnMvMDQtOTlfbmV3cy5odG0uIFN0cnVjdHVyZWQgZGF0YXNldDogQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSwgc3R1ZHkgSUQgYDE5OTktYWJlcmRlZW5ncm91cC1uZXdzbGV0dGVyLWFwcmlsLTE5OTktZDE1N2VjYC4gTGljZW5zZTogQ0MtQlktNC4wLgoKKipET0k6KiogW1BFTkRJTkcg4oCUIGFzc2lnbiB2aWEgWmVub2RvXQo=
+# AberdeenGroup Newsletter Volume 1 Number 2 — April 1999
+
+**Aberdeen Group Archive — Frictionless Data Package**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `1999-aberdeengroup-newsletter-april-1999-d157ec` |
+| Author | Aberdeen Group |
+| Date | 1999-04-01 |
+| Type | newsletter |
+| Domain | enterprise-networking-and-IT-services |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Importance | **medium** |
+| Relevance | **medium** |
+| Prescience | **high** |
+
+## Abstract
+
+The April 1999 Aberdeen Group newsletter (Volume 1, Number 2) surveys the firm's research agenda across six network-technology practice areas: Network Operating Systems, Linux enterprise adoption, Middleware and Messaging, Enterprise Management, Directory Services, and Internet Infrastructure. The issue also introduces Aberdeen's Rapid Accurate Market Positioning (RAMP) methodology for uncovering implicit buyer requirements, announces the opening of the firm's West Coast office in Palo Alto, and previews two forthcoming research reports.
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata and assessments |
+| `data/entities.csv` | 10 | Organizations referenced in the study |
+| `data/technologies.csv` | 15 | Technologies assessed or discussed |
+| `data/observations.csv` | 30 | Structured analytical observations |
+| `data/codes.csv` | 19 | Controlled vocabulary definitions |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+entities = pd.read_csv(os.path.join(base, 'data/entities.csv'))
+technologies = pd.read_csv(os.path.join(base, 'data/technologies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+codes = pd.read_csv(os.path.join(base, 'data/codes.csv'))
+
+print(f"Study: {studies.iloc[0]['title']}")
+print(f"Observations: {len(observations)}")
+print(observations['observation_type'].value_counts())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Methodology
+
+This newsletter synthesizes Aberdeen's ongoing market research programs across six practice areas. Aberdeen's methodology includes IS manager interviews, supplier briefings, and ongoing competitive analysis. The RAMP methodology described (Rapid Accurate Market Positioning) is a face-to-face interview-based approach with 60-day turnaround.
+
+## Citation
+
+> Aberdeen Group (1999). *AberdeenGroup Newsletter, Volume 1, Number 2, April 1999*. Aberdeen Group. Archived: https://web.archive.org/web/20000118120839/http://aberdeen.com:80/ab_company/newsletters/04-99_news.htm. Structured dataset: Aberdeen Group Archive, study ID `1999-aberdeengroup-newsletter-april-1999-d157ec`. License: CC-BY-4.0.
+
+**DOI:** [PENDING — assign via Zenodo]

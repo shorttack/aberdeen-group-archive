@@ -6,7 +6,7 @@
 "os2","IBM OS/2","operating-system","IBM","1987-present","growth","obsolete","nti-12-client-server-goals-1993-15a519","32-bit client OS option alongside Unix and Windows NT"
 "unix","Unix","operating-system","Various","1969-present","growth","mature","nti-12-client-server-goals-1993-15a519","32-bit multitasking; HP/UX, Solaris, UnixWare variants; supports multi-threaded kernel for SMP"
 "apple-macintosh","Apple Macintosh OS","operating-system","Apple Computer","1984-present","mature","mature","nti-12-client-server-goals-1993-15a519","Major marketshare in 1993; single-user OS needing enhancements; PowerPC moving to AIX/RISC"
-"netware","Novell NetWare","operating-system","Novell","1983-present","mature","legacy","nti-12-client-server-goals-1993-15a519","Dominant LAN OS; NetWare 4.0 with enterprise-wide directory services; SPX/IPX protocol"
+"novell-netware","Novell NetWare","operating-system","Novell","1983-present","mature","legacy","nti-12-client-server-goals-1993-15a519","Dominant LAN OS; NetWare 4.0 with enterprise-wide directory services; SPX/IPX protocol"
 "banyan-vines","Banyan Vines","operating-system","Banyan Systems","1984-present","growth","obsolete","nti-12-client-server-goals-1993-15a519","High-end enterprise LAN OS; sophisticated directory services; market leader at high end"
 "lan-manager","Microsoft LAN Manager","operating-system","Microsoft","1987-1995","declining","obsolete","nti-12-client-server-goals-1993-15a519","Did not achieve dominance; good product quality; being integrated into NT"
 "nextstep","NeXTSTEP","operating-system","NeXT Computer","1989-1999","niche","obsolete","nti-12-client-server-goals-1993-15a519","OO systems software enabling custom OS extensions; looming on horizon with Cairo, Taligent"

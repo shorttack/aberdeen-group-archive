@@ -1,1 +1,40 @@
-ewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJEYXRhc2V0IiwKICAibmFtZSI6ICJNYW5hZ2luZyBDdXN0b21lcnMgd2l0aCBOZXh0LUdlbmVyYXRpb24gU29mdHdhcmUgQXBwbGljYXRpb25zOiAxOTk5IEVkaXRpb24iLAogICJkZXNjcmlwdGlvbiI6ICJUaGlzIGZpZnRoLWFubnVhbCBBYmVyZGVlbiBHcm91cCBzdHVkeSBzdXJ2ZXlzIHRoZSBDUk0gc29mdHdhcmUgbWFya2V0IGluIDE5OTksIHByb3ZpZGluZyBtYXJrZXQgc2l6ZSBhbmQgZ3Jvd3RoIGZvcmVjYXN0cyB0aHJvdWdoIDIwMDIsIGRldGFpbGVkIHNlZ21lbnQgYW5hbHlzaXMgKHNhbGVzIGZvcmNlIGF1dG9tYXRpb24sIG1hcmtldGluZyBhdXRvbWF0aW9uLCBjdXN0b21lciBzZXJ2aWNlLCBmaWVsZCBzZXJ2aWNlLCBoZWxwIGRlc2spLCBhbmQgcHJvZmlsZXMgb2Ygb3ZlciA2MCB2ZW5kb3JzLiBUaGUgcmVwb3J0IGlkZW50aWZpZXMgdGhlIGNvbnZlcmdlbmNlIG9mIENSTSB3aXRoIGUtYnVzaW5lc3MgYXMgdGhlIGRvbWluYW50IGluZHVzdHJ5IGZvcmNlLCBmb3JlY2FzdHMgY29udGludWVkIGNvbnNvbGlkYXRpb24gYXQgdGhlIGVudGVycHJpc2UgdGllciwgYW5kIGhpZ2hsaWdodHMgdGhlIEFTUCBkZWxpdmVyeSBtb2RlbCBhbmQgbWlkLW1hcmtldCBncm93dGggYXMga2V5IG9wcG9ydHVuaXRpZXMuIiwKICAiY3JlYXRvciI6IHsKICAgICJAdHlwZSI6ICJPcmdhbml6YXRpb24iLAogICAgIm5hbWUiOiAiQWJlcmRlZW4gR3JvdXAiCiAgfSwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIxOTk5LTA5LTAxIiwKICAibGljZW5zZSI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIsCiAgImRpc3RyaWJ1dGlvbiI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkRhdGFEb3dubG9hZCIsCiAgICAgICJlbmNvZGluZ0Zvcm1hdCI6ICJ0ZXh0L2NzdiIsCiAgICAgICJjb250ZW50VXJsIjogImRhdGEvb2JzZXJ2YXRpb25zLmNzdiIKICAgIH0KICBdLAogICJrZXl3b3JkcyI6IFsKICAgICJDUk0iLAogICAgImN1c3RvbWVyIHJlbGF0aW9uc2hpcCBtYW5hZ2VtZW50IiwKICAgICJzYWxlcyBmb3JjZSBhdXRvbWF0aW9uIiwKICAgICJtYXJrZXRpbmcgYXV0b21hdGlvbiIsCiAgICAiZS1idXNpbmVzcyIsCiAgICAiU2llYmVsIFN5c3RlbXMiLAogICAgIkFiZXJkZWVuIEdyb3VwIiwKICAgICJlbnRlcnByaXNlIHNvZnR3YXJlIiwKICAgICIxOTk5IiwKICAgICJtYXJrZXQgZm9yZWNhc3QiCiAgXSwKICAidGVtcG9yYWxDb3ZlcmFnZSI6ICIxOTk4LzIwMDIiLAogICJ2YXJpYWJsZU1lYXN1cmVkIjogWwogICAgInN0cmF0ZWd5LWNsYXNzaWZpY2F0aW9uIiwKICAgICJ2aWFiaWxpdHktcHJlZGljdGlvbiIsCiAgICAidGVjaG5vbG9neS1hc3Nlc3NtZW50IiwKICAgICJtYXJrZXQtZGF0YSIsCiAgICAiZnJhbWV3b3JrLWZhY3RvciIsCiAgICAiYWN0dWFsLW91dGNvbWUiCiAgXQp9Cg==
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Managing Customers with Next-Generation Software Applications: 1999 Edition",
+  "description": "This fifth-annual Aberdeen Group study surveys the CRM software market in 1999, providing market size and growth forecasts through 2002, detailed segment analysis (sales force automation, marketing automation, customer service, field service, help desk), and profiles of over 60 vendors. The report identifies the convergence of CRM with e-business as the dominant industry force, forecasts continued consolidation at the enterprise tier, and highlights the ASP delivery model and mid-market growth as key opportunities.",
+  "creator": {
+    "@type": "Organization",
+    "name": "Aberdeen Group"
+  },
+  "datePublished": "1999-09-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ],
+  "keywords": [
+    "CRM",
+    "customer relationship management",
+    "sales force automation",
+    "marketing automation",
+    "e-business",
+    "Siebel Systems",
+    "Aberdeen Group",
+    "enterprise software",
+    "1999",
+    "market forecast"
+  ],
+  "temporalCoverage": "1998/2002",
+  "variableMeasured": [
+    "strategy-classification",
+    "viability-prediction",
+    "technology-assessment",
+    "market-data",
+    "framework-factor",
+    "actual-outcome"
+  ]
+}

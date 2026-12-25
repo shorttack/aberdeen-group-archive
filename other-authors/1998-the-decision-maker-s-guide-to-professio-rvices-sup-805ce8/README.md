@@ -1,1 +1,72 @@
-IyBUaGUgRGVjaXNpb24tTWFrZXIncyBHdWlkZSB0byBQcm9mZXNzaW9uYWwgU2VydmljZXMgU3VwcG9ydCBmb3IgRVJQIEltcGxlbWVudGF0aW9ucwoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgKipTdHVkeSBJRCoqIHwgZGVjaXNpb24tbWFrZXItZXJwLXNlcnZpY2VzLTgwNWNlOCB8CnwgKipBdXRob3IqKiB8IEFiZXJkZWVuIEdyb3VwIHwKfCAqKkRhdGUqKiB8IDE5OTggfAp8ICoqVHlwZSoqIHwgTWFya2V0IFN0dWR5IHwKfCAqKkRvbWFpbioqIHwgRVJQIC8gUHJvZmVzc2lvbmFsIFNlcnZpY2VzIHwKfCAqKkxpY2Vuc2UqKiB8IFtDQy1CWS00LjBdKGh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvKSB8CnwgKipTb3VyY2UgQXJjaGl2ZSoqIHwgW1dheWJhY2sgTWFjaGluZV0oaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDEyMTEyNjU4L2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfY29tcGFueS9ob3R0b3BpY3MvZXJwL2VycC5odG0pIHwKCiMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEdyb3VwIHJlcG9ydCBhZGRyZXNzZXMgdGhlIGNyaXRpY2FsIGRlY2lzaW9uIG9mIHNlbGVjdGluZyBwcm9mZXNzaW9uYWwgc2VydmljZXMgcHJvdmlkZXJzIGZvciBFUlAgaW1wbGVtZW50YXRpb25zIGZyb20gU0FQLCBPcmFjbGUsIEouRC4gRWR3YXJkcywgUGVvcGxlU29mdCwgYW5kIEJhYW4uIFRoZSBwdWJsaWNhdGlvbiBwcm9maWxlcyAyMCBFUlAgc2VydmljZXMgZmlybXMgYW5kIGFuc3dlcnMga2V5IHF1ZXN0aW9ucyBhYm91dCBzZXJ2aWNlIHR5cGVzLCBjb3N0cywgZGlmZmVyZW50aWF0b3JzLCBhbmQgbWV0aG9kb2xvZ2llcywgd2hpbGUgYWxzbyBleGFtaW5pbmcgRVJQJ3MgZXZvbHV0aW9uIGludG8gc3VwcGx5IGNoYWluIG1hbmFnZW1lbnQsIGl0cyBpbnRlcnNlY3Rpb24gd2l0aCBlbGVjdHJvbmljIGNvbW1lcmNlLCBhbmQgdGhlIGltcGFjdCBvZiBNaWNyb3NvZnQgV2luZG93cyBOVC4gVGhlIGd1aWRlIHNlcnZlcyBhcyBhIGJ1eWVyJ3MgcmVmZXJlbmNlIGZvciBJVCBkZWNpc2lvbi1tYWtlcnMgcGxhbm5pbmcgbWlkLXRvLWxhcmdlIGVudGVycHJpc2UgRVJQIGRlcGxveW1lbnRzLgoKIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgT25lIG9mIHRoZSBmaXJzdCBjb21wcmVoZW5zaXZlIGJ1eWVyJ3MgZ3VpZGVzIHRvIEVSUCBwcm9mZXNzaW9uYWwgc2VydmljZXMsIHByb2ZpbGluZyAyMCBzZXJ2aWNlcyBmaXJtcyBhdCB0aGUgcGVhayBvZiB0aGUgU0FQL09yYWNsZS9CYWFuIGV4cGFuc2lvbiB3YXZlLiB8CnwgKipSZWxldmFuY2UqKiB8IGxvdyB8IEVSUCBwcm9mZXNzaW9uYWwgc2VydmljZXMgc291cmNpbmcgaGFzIGJlZW4gdHJhbnNmb3JtZWQgYnkgY2xvdWQsIFNBUCBTLzRIQU5BIHByb2dyYW1zLCBhbmQgaHlwZXJzY2FsZXJzOyBzcGVjaWZpYyBwcm9maWxlcyBhcmUgb2Jzb2xldGUuIHwKfCAqKlByZXNjaWVuY2UqKiB8IG1lZGl1bSB8IEVSUC9TQ00gY29udmVyZ2VuY2UgcHJlZGljdGlvbiBwcm92ZWQgY29ycmVjdDsgV2luZG93cyBOVCBFUlAgcGxhdGZvcm0gaW1wYWN0IHdhcyBwYXJ0aWFsbHkgcmlnaHQgKG1pZC1tYXJrZXQpIGJ1dCBNaWNyb3NvZnQgbmV2ZXIgZG9taW5hdGVkIGVudGVycHJpc2UgRVJQLiB8CgojIyBEYXRhIFRhYmxlcwoKfCBUYWJsZSB8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tLXwtLS0tLS18LS0tLS0tfC0tLS0tLS0tLS0tLS18CnwgU3R1ZGllcyB8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IDEgfCBTdHVkeSBtZXRhZGF0YSB3aXRoIGFzc2Vzc21lbnRzIHwKfCBFbnRpdGllcyB8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCA4IHwgT3JnYW5pemF0aW9ucyBtZW50aW9uZWQgfAp8IFRlY2hub2xvZ2llcyB8IGBkYXRhL3RlY2hub2xvZ2llcy5jc3ZgIHwgNSB8IFRlY2hub2xvZ2llcyBhbmFseXplZCB8CnwgT2JzZXJ2YXRpb25zIHwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAyMCB8IEV4dHJhY3RlZCBhbmFseXRpY2FsIGNsYWltcyB8CnwgQ29kZXMgfCBgZGF0YS9jb2Rlcy5jc3ZgIHwgMTggfCBDb250cm9sbGVkIHZvY2FidWxhcnkgfAoKIyMgTG9hZCBFeGFtcGxlIChQeXRob24pCgpgYGBweXRob24KaW1wb3J0IHBhbmRhcyBhcyBwZAoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KCdkYXRhL3N0dWRpZXMuY3N2JykKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3YoJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpCgpwcmludChmIlN0dWR5OiB7c3R1ZGllcy5pbG9jWzBdWyd0aXRsZSddfSIpCnByaW50KG9ic2VydmF0aW9uc1snb2JzZXJ2YXRpb25fdHlwZSddLnZhbHVlX2NvdW50cygpKQpgYGAKCiMjIFZhbGlkYXRpb24KCmBgYGJhc2gKZnJpY3Rpb25sZXNzIHZhbGlkYXRlIGRhdGFwYWNrYWdlLmpzb24KYGBgCgojIyBSdW4gRGVtbyBBbmFseXNpcwoKYGBgYmFzaApweXRob24gc2NyaXB0cy9kZW1vX2FuYWx5c2lzLnB5CmBgYAoKIyMgQ2l0YXRpb24KCmBgYApBYmVyZGVlbiBHcm91cC4gKDE5OTgpLiBUaGUgRGVjaXNpb24tTWFrZXIncyBHdWlkZSB0byBQcm9mZXNzaW9uYWwgU2VydmljZXMgU3VwcG9ydCBmb3IgRVJQIEltcGxlbWVudGF0aW9ucy4KQWJlcmRlZW4gR3JvdXAsIE9uZSBCb3N0b24gUGxhY2UsIEJvc3RvbiwgTUEgMDIxMDguCkFyY2hpdmVkOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMTk5OTEwMTIxMTI2NTgvaHR0cDovL2FiZXJkZWVuLmNvbTo4MC9hYl9jb21wYW55L2hvdHRvcGljcy9lcnAvZXJwLmh0bQpEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCmBgYAoKIyMgTWV0aG9kb2xvZ3kKClByaW1hcnkgZmllbGQgcmVzZWFyY2ggdmlhIGludGVydmlld3Mgd2l0aCBFUlAgc2VydmljZXMgZmlybXMgYW5kIElUIGJ1eWVyczsgY29tcGV0aXRpdmUgcHJvZmlsaW5nIG9mIDIwIEVSUCBwcm9mZXNzaW9uYWwgc2VydmljZXMgcHJvdmlkZXJzOyBpbmR1c3RyeSBhbmFseXNpcyBvZiBFUlAgYWRvcHRpb24gdHJlbmRzIGluIG1pZC1tYXJrZXQgdG8gZW50ZXJwcmlzZSBzZWdtZW50cy4K
+# The Decision-Maker's Guide to Professional Services Support for ERP Implementations
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | decision-maker-erp-services-805ce8 |
+| **Author** | Aberdeen Group |
+| **Date** | 1998 |
+| **Type** | Market Study |
+| **Domain** | ERP / Professional Services |
+| **License** | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Source Archive** | [Wayback Machine](https://web.archive.org/web/19991012112658/http://aberdeen.com:80/ab_company/hottopics/erp/erp.htm) |
+
+## Abstract
+
+This Aberdeen Group report addresses the critical decision of selecting professional services providers for ERP implementations from SAP, Oracle, J.D. Edwards, PeopleSoft, and Baan. The publication profiles 20 ERP services firms and answers key questions about service types, costs, differentiators, and methodologies, while also examining ERP's evolution into supply chain management, its intersection with electronic commerce, and the impact of Microsoft Windows NT. The guide serves as a buyer's reference for IT decision-makers planning mid-to-large enterprise ERP deployments.
+
+## Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | One of the first comprehensive buyer's guides to ERP professional services, profiling 20 services firms at the peak of the SAP/Oracle/Baan expansion wave. |
+| **Relevance** | low | ERP professional services sourcing has been transformed by cloud, SAP S/4HANA programs, and hyperscalers; specific profiles are obsolete. |
+| **Prescience** | medium | ERP/SCM convergence prediction proved correct; Windows NT ERP platform impact was partially right (mid-market) but Microsoft never dominated enterprise ERP. |
+
+## Data Tables
+
+| Table | File | Rows | Description |
+|-------|------|------|-------------|
+| Studies | `data/studies.csv` | 1 | Study metadata with assessments |
+| Entities | `data/entities.csv` | 8 | Organizations mentioned |
+| Technologies | `data/technologies.csv` | 5 | Technologies analyzed |
+| Observations | `data/observations.csv` | 20 | Extracted analytical claims |
+| Codes | `data/codes.csv` | 18 | Controlled vocabulary |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+
+studies = pd.read_csv('data/studies.csv')
+observations = pd.read_csv('data/observations.csv')
+
+print(f"Study: {studies.iloc[0]['title']}")
+print(observations['observation_type'].value_counts())
+```
+
+## Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Run Demo Analysis
+
+```bash
+python scripts/demo_analysis.py
+```
+
+## Citation
+
+```
+Aberdeen Group. (1998). The Decision-Maker's Guide to Professional Services Support for ERP Implementations.
+Aberdeen Group, One Boston Place, Boston, MA 02108.
+Archived: https://web.archive.org/web/19991012112658/http://aberdeen.com:80/ab_company/hottopics/erp/erp.htm
+Dataset DOI: [pending Zenodo deposit]
+```
+
+## Methodology
+
+Primary field research via interviews with ERP services firms and IT buyers; competitive profiling of 20 ERP professional services providers; industry analysis of ERP adoption trends in mid-market to enterprise segments.

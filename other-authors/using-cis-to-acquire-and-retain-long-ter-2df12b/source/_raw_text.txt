@@ -1,0 +1,417 @@
+Using CIS to Acquire and Retain
+Long-term, Profitable Customers
+               Chris Martins
+               Senior Analyst
+
+         Aberdeen Group, Inc.
+             One Boston Place
+            Boston, MA 02108
+              617-723-7890
+            www.aberdeen.com
+
+         Copyright Aberdeen Group - 1998
+             Agenda
+
+The Opportunity of Integrated Customer
+  Interaction Software (CIS)
+Core Elements of CIS
+Supplier Categories
+Success Factors for Achieving a Return
+  on Your CIS Investment
+Futures — Ongoing CIS Transitions
+Summary
+                              AberdeenGroup   2
+            The Opportunity of
+              Integrated CIS
+    Better understanding of customer needs and
+      requirements
+    Vastly improved execution of sales and marketing
+    Superior service
+    Discovery of new business opportunities
+    Ability to rapidly enter new markets
+    Coordination across all parts of the enterprise
+
+CIS Return — Increase an enterprise’s value to
+         its customers and prospects
+                                         AberdeenGroup   3
+    Wouldn’t it be nice if ...
+
+Sales professionals have a complete view of the customer
+  relationship and their company’s ability to meet
+  customer demands
+Your company presents “single face” to customers and
+  prospects
+You can coordinate your sales and marketing activities
+  with your indirect channels
+Engineers can develop new products based on real
+  customer needs
+Support and anticipation of customer needs makes you a
+  strategic partner and eliminates all competition
+
+                                          AberdeenGroup    4
+  The Answer is Integrated
+Customer Interaction Software
+Customer Interaction Software (CIS) is a group of
+  interrelated applications used to acquire and retain
+  customers
+Assists employees when they are directly working with
+  customers
+Covers the entire prospect/customer lifecycle
+High degree of integration between various modules
+Two macro categories
+   Sales and Marketing
+   Customer Management
+
+
+                                         AberdeenGroup   5
+               CIS Market Size
+
+$ Billions
+ 15
+
+             CAGR = 40%                           ISV
+ 10                                               Revenues
+
+
+  5                                               Total CIS
+                                                  Market
+
+  0
+  1997        1998        1999   2000   2001   AberdeenGroup   6
+          Core CIS Applications
+
+    Sales and Marketing
+       Sales Force Automation (SFA)/Opportunity Management
+       Marketing Automation
+       Call Centers — Telemarketing/Telesales
+       Sales Configuration
+    Customer Management
+       Call Centers — External Customer Support/Service
+       Field Service Management
+
+
+Integration between CIS applications — as well
+ as other application across your enterprise —
+                    is critical.
+                                                    AberdeenGroup   7
+            Integration of CIS Modules
+
+         Telemarketing     Qualified        Customer/Prospect         Sales Force
+           Telesales                         Information and          Automation
+          Application       Leads                                     Application
+                                                 History
+
+            Refined, Targeted                                    Sales Status,
+               Campaigns                                         Orders, New
+                                                                 Competitive
+                                                                 Intelligence
+
+
+  Shared Database     Leads from       Campaign Feedback, Market
+                     Customer Base            Intelligence
+Used by Multiple CIS
+    Applications                Marketing
+                                       Automation
+                                       Application
+                                                                AberdeenGroup       8
+   Closing the Customer Loop
+
+                        Most Organizations
+        Leads                           Implementation
+
+                            Sales                          Support
+
+
+
+
+                The CIS-Enabled Organization
+    Leads                           Sales                  Implementation
+
+Leads
+
+                Customer
+                 Profiles                        Support
+                                                         AberdeenGroup      9
+ One More Level of Integration
+        to Consider
+Enterprise Business Applications (EBA)
+
+        CIS                 Data Knowledge                E-Commerce
+
+SFA                                               Data                     EDI
+                      OLAP
+      Service                        Data        Mining         Internet
+                CTI                Warehouse              EFT
+
+
+                                     ERP
+                      APO                              MRO
+                                               MFG &
+                            HRMS
+                                       FIN     DIST
+
+
+
+                                                             AberdeenGroup       10
+Success Factors — Phased
+     Migration Path
+      Internal Help Desk
+L
+E          Customer Service/Support
+G         Field Service Management
+A
+               Sales Force Automation
+C
+Y                   Sales Configuration
+
+                   Marketing Automation
+
+
+               Integration with other EBA Systems
+
+
+
+                Time                      AberdeenGroup   11
+Suppliers — Enterprise-Class
+       Integrated CIS
+Aurum/Baan
+Clarify
+Siebel (Scopus)
+Tivoli (Software Artistry)
+Vantive
+
+
+
+
+                             AberdeenGroup   12
+  Suppliers — Mid-Market
+      Integrated CIS
+Applix
+Platinum Software - Clientele Division
+ONYX Software
+Pivotal
+royalblue
+SalesLogix
+
+
+
+
+                                         AberdeenGroup   13
+ Suppliers — Point Product
+
+Configuration -- Calico, Trilogy
+Sales Automation — Goldmine
+Marketing Automation -- Epiphany
+Field Service -- Metrix, RTS Software
+Internal Help Desk — Peregrine, Remedy
+Knowledgebase — Serviceware, Inference
+Proposal Development --- Pragmatech
+
+
+
+                                   AberdeenGroup   14
+ Suppliers — Web Start-ups
+
+Firstwave
+Product Knowledge
+Silknet
+Upshot
+
+
+
+
+                       AberdeenGroup   15
+Strategies for Integrated CIS
+
+Linked heterogeneous applications from
+  multiple suppliers
+   Responsibility is placed on the user organization
+   Conflicting goals of various business units
+Purchase from one supplier
+   Rapid implementation and assured integration
+   Integration savings can be applied to customization
+   Supplier partnerships and productized interfaces solve many
+      problems
+
+
+
+
+                                                       AberdeenGroup   16
+Important Success Factors
+
+Establish a business objective
+  Increased revenues outweighs lower costs
+  Have realistic expectations
+      Impact on customers
+      Costs and deployment timeframes
+      Adoption rates
+
+Get buy-in from all constituents
+  Senior Management
+  IT Staff
+  End-users — Most Important!
+
+
+
+                                             AberdeenGroup   17
+Important Success Factors
+
+Pick the right application
+  Software must match your business
+  Ease of Use
+  Speed
+  Customization and Upgrades
+  Openness
+Pick the right supplier
+  Vision of integrated CIS
+  Knowledge of your industry
+  Access to professional services
+  Willingness to partner to deliver a complete solution
+  Proven track record
+
+                                                   AberdeenGroup   18
+ Important Success Factors
+
+Use existing systems as a starting point
+Deploy in phases
+  Work towards quick initial results
+  Deploy functionality that is valuable to end-users
+  Listen to customers and end-users for feedback and continual
+    modification
+Document your ROI
+  Be sure to gather metrics from the outset
+  Use results as a guide — not a pass-fail grade
+
+
+
+
+                                                   AberdeenGroup   19
+      Future CIS Mandates
+
+Changing Emphasis on Functionality
+   Tailored to Markets, Not Laundry Lists of Features
+   Modular Implementations to Ensure Success
+Increased Enterprise Business Application Integration
+   Sharing Data
+   Process Integration
+Embrace the Internet
+   Enterprise and Inter-Enterprise Deployment
+   Thin Clients and Server Applications for Support and
+     Administration
+
+
+
+
+                                                        AberdeenGroup   20
+     Changing Functional
+       Requirements
+Sales Force Automation
+   Old = Lead tracking and opportunity management
+   New = Mobile capabilities, competitive comparisons, needs
+     analysis, pricing, team selling, links to production
+     applications
+Telemarketing /Telesales
+   Old = Autodialing, Lead qualification
+   New = Cross-selling capabilities, Campaign assessment and
+     tuning
+Configuration and Marketing Automation
+   Relatively new application areas that are rapidly growing in
+     importance
+
+                                               AberdeenGroup      21
+Integration with other Enterprise
+      Business Applications
+Becoming an important competitive issue
+Links the customer directly to the supply chain
+   Reduced Prices
+   Shortened Delivery
+   Highest Quality
+ERP applications are first, followed by Electronic
+  Commerce and Data Knowledge/Decision Support
+Configuration engines provide the mechanism to map
+  customer needs to internal processes
+Productized integration superior to customized links
+  and gateways
+                                       AberdeenGroup   22
+Integration with other Enterprise
+      Business Applications
+  Phase 3                                                  Phase 1
+
+Post Delivery                                            Pre Delivery
+                   Customer         SFA,
+                Support/ Service,   Telemarketing/
+                 Field Service,     Telesales,
+                 Quality Control    Configuration
+
+
+                              Billing,
+                       Inventory, Distribution
+                        Enterprise Resource
+                          Planning (ERP)
+
+
+
+                       Phase 2 — Delivery
+                                                     AberdeenGroup      23
+Key Advantages of the Internet
+
+Universal access
+Much easier to deploy and maintain
+Richer interaction — not just a voice on the phone,
+  but also video, images, schematics
+New means for sales and marketing — gateway to
+  electronic commerce
+Extends the enterprise
+Ability to link the entire supply chain together, from
+  resellers to up-stream suppliers
+
+
+                                         AberdeenGroup   24
+        Impact of the Web-Architected
+              Solutions on CIS
+      A watershed event similar to the transition to
+        client-server
+      Future market winners are investing now
+                 New Web-based CIS
+                     Suppliers
+
+Existing Client-Server CIS                            New CIS Market
+        Suppliers                                        Leaders
+                        Industry Transition to Web-
+                                based CIS
+
+
+
+                                        Exit of Some CIS Suppliers
+                                           Unable to Transition
+                                                           AberdeenGroup   25
+             A Rapid Ramp-up
+
+$ Billions
+ 5
+
+ 4                                         Web CIS
+
+ 3
+
+ 2
+                                           Client-
+                                           Server CIS
+ 1
+
+ 0
+ 1997        1998   1999   2000   2001   AberdeenGroup   26
+               Summary
+
+Customers touch all parts of the organization —
+  Business applications must map to this reality
+Integrated CIS = more new and repeat business
+Links to other Enterprise Business Applications growing
+  in importance
+The Web is a critical issue facing all suppliers and user
+  organizations
+The return on CIS is greater revenues
+The time to start is now!
+
+                                        AberdeenGroup   27
+

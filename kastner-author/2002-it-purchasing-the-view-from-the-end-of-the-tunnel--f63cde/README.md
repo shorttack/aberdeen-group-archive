@@ -1,1 +1,79 @@
-IyBJVCBQdXJjaGFzaW5nOiBUaGUgVmlldyBGcm9tIHRoZSBFbmQgb2YgdGhlIFR1bm5lbAoKQWJlcmRlZW4gR3JvdXAgSW5TaWdodCB8IEF1Z3VzdCAyMDAyIHwgQXV0aG9yOiBQZXRlciBTLiBLYXN0bmVyCgotLS0KCiMjIFN0dWR5IE1ldGFkYXRhCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8ICoqU3R1ZHkgSUQqKiB8IDIwMDItaXQtcHVyY2hhc2luZy10aGUtdmlldy1mcm9tLXRoZS1lbmQtb2YtdGhlLXR1bm5lbC0tZjYzY2RlIHwKfCAqKkF1dGhvcioqIHwgUGV0ZXIgUy4gS2FzdG5lciB8CnwgKipEYXRlKiogfCBBdWd1c3QgMjAwMiB8CnwgKipUeXBlKiogfCBJblNpZ2h0IHwKfCAqKkRvbWFpbioqIHwgSVQgU3BlbmRpbmcgLyBJVCBNYW5hZ2VtZW50IHwKfCAqKk1ldGhvZG9sb2d5KiogfCBJbmR1c3RyeSBBbmFseXNpcywgU3RhdGlzdGljYWwgQW5hbHlzaXMgfAp8ICoqTGljZW5zZSoqIHwgQ0MtQlktNC4wIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfAoKLS0tCgojIyBBYnN0cmFjdAoKQW4gYW5hbHlzaXMgb2YgVG9wIDIwIElUIGNvbXBhbnkgcmV2ZW51ZXMgaW4gQXVndXN0IDIwMDIgc3VnZ2VzdHMgdGhlIElUIHNwZW5kaW5nIHJlY2Vzc2lvbiBtYXkgYmUgYXQgb3IgbmVhciBpdHMgdHJvdWdoLiBBYmVyZGVlbiBpZGVudGlmaWVzIHNpZ25pZmljYW50IGRpcmVjdGlvbmFsIGNoYW5nZXMgaW4gSVQgbWFuYWdlbWVudCBwcmlvcml0aWVzIOKAlCBzcGVjaWZpY2FsbHkgRUFJLCBTZWN1cml0eSwgYW5kIENSTSDigJQgdGhhdCB3aWxsIGJlY29tZSBldmlkZW50IHdoZW4gc3BlbmRpbmcgcmVjb3ZlcnMuIElUIG9yZ2FuaXphdGlvbnMgYW5kIHN1cHBsaWVycyB0aGF0IGlnbm9yZSB0aGVzZSBzdHJ1Y3R1cmFsIGNoYW5nZXMgd2lsbCBtaXNzIG9wcG9ydHVuaXRpZXMgYW5kIGxvc2UgbWFya2V0IHNoYXJlLgoKLS0tCgojIyBEYXRhIFRhYmxlcyBTdW1tYXJ5Cgp8IEZpbGUgfCBSb3dzIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGBkYXRhL3N0dWRpZXMuY3N2YCB8IDEgfCBTdHVkeS1sZXZlbCBtZXRhZGF0YSB3aXRoIGhpZ2ggcHJlc2NpZW5jZSByYXRpbmcgfAp8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCA0IHwgQWJlcmRlZW4gR3JvdXAsIFRvcCAyMCBJVCBjb21wYW5pZXMsIElUIG9yZ2FuaXphdGlvbnMsIElUIHN1cHBsaWVycyB8CnwgYGRhdGEvdGVjaG5vbG9naWVzLmNzdmAgfCA0IHwgRUFJLCBJVCBTZWN1cml0eSwgQ1JNLCBJVCBJbmZyYXN0cnVjdHVyZSB8CnwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCAxMyB8IFN0cnVjdHVyZWQgYW5hbHl0aWNhbCBvYnNlcnZhdGlvbnMgfAp8IGBkYXRhL2NvZGVzLmNzdmAgfCAxOCB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSBkZWZpbml0aW9ucyB8CgotLS0KCiMjIFB5dGhvbiBMb2FkIEV4YW1wbGUKCmBgYHB5dGhvbgppbXBvcnQgcGFuZGFzIGFzIHBkCmltcG9ydCBvcwoKYmFzZSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQoKc3R1ZGllcyA9IHBkLnJlYWRfY3N2KG9zLnBhdGguam9pbihiYXNlLCAnZGF0YS9zdHVkaWVzLmNzdicpKQpvYnNlcnZhdGlvbnMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvb2JzZXJ2YXRpb25zLmNzdicpKQoKcHJpbnQoZiJTdHVkeToge3N0dWRpZXNbJ3RpdGxlJ10uaWxvY1swXX0iKQpwcmludChmIlByZXNjaWVuY2U6IHtzdHVkaWVzWydwcmVzY2llbmNlJ10uaWxvY1swXX0iKQp0ZWNoX29icyA9IG9ic2VydmF0aW9uc1tvYnNlcnZhdGlvbnNbJ3RlY2hfaWQnXS5ub3RuYSgpICYgKG9ic2VydmF0aW9uc1sndGVjaF9pZCddICE9ICcnKV0KcHJpbnQoIlRlY2hub2xvZ3kgb2JzZXJ2YXRpb25zOiIpCnByaW50KHRlY2hfb2JzW1sndGVjaF9pZCcsICdvYnNlcnZhdGlvbl90eXBlJywgJ21ldHJpY192YWx1ZSddXS50b19zdHJpbmcoKSkKYGBgCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBWYWxpZGF0aW9uCgpgYGBiYXNoCmZyaWN0aW9ubGVzcyB2YWxpZGF0ZSBkYXRhcGFja2FnZS5qc29uCmBgYAoKLS0tCgojIyBDaXRhdGlvbgoKPiBLYXN0bmVyLCBQLlMuICgyMDAyKS4gKklUIFB1cmNoYXNpbmc6IFRoZSBWaWV3IEZyb20gdGhlIEVuZCBvZiB0aGUgVHVubmVsKi4gQWJlcmRlZW4gR3JvdXAgSW5TaWdodCwgQXVndXN0IDIwMDIuCj4gQXJjaGl2ZWQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTAxNjAzMzgxMS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wOC8wODAyMDAxMy5odG0KPiBEYXRhc2V0IERPSTogW3BlbmRpbmcgWmVub2RvIGRlcG9zaXRdCj4gTGljZW5zZTogQ0MtQlktNC4wIOKAlCBodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLwoKLS0tCgojIyBNZXRob2RvbG9neSBTdW1tYXJ5CgpUaGlzIEluU2lnaHQgdXNlZCBUb3AgMjAgSVQgY29tcGFueSBRMiAyMDAyIHJldmVudWUgZGF0YSBhcyBhIGxlYWRpbmcgaW5kaWNhdG9yIHRvIGFzc2VzcyB3aGV0aGVyIHRoZSBJVCByZWNlc3Npb24gaGFkIGJvdHRvbWVkIG91dC4gQWJlcmRlZW4gY29tYmluZWQgdGhpcyBzdGF0aXN0aWNhbCBhbmFseXNpcyB3aXRoIGluZHVzdHJ5IGFuYWx5c2lzIHRvIGlkZW50aWZ5IHN0cnVjdHVyYWwgc2hpZnRzIGluIElUIG1hbmFnZW1lbnQgcHJpb3JpdGllcyAoRUFJLCBTZWN1cml0eSwgQ1JNKSB0aGF0IHdvdWxkIHNoYXBlIHRoZSByZWNvdmVyeS4gVGhlIHN0dWR5J3MgdHJvdWdoLXRpbWluZyBjYWxsIGFuZCB0ZWNobm9sb2d5IHByaW9yaXR5IGlkZW50aWZpY2F0aW9uIGJvdGggcHJvdmVkIGhpZ2hseSBhY2N1cmF0ZTogSVQgc3BlbmRpbmcgZ3JldyA5JSBpbiAyMDAzLCBhbmQgYWxsIHRocmVlIG5hbWVkIHRlY2hub2xvZ2llcyBzYXcgaW5jcmVhc2VkIGludmVzdG1lbnQgYXMgdGhlIHJlY292ZXJ5IG1hdGVyaWFsaXplZC4K
+# IT Purchasing: The View From the End of the Tunnel
+
+Aberdeen Group InSight | August 2002 | Author: Peter S. Kastner
+
+---
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| **Study ID** | 2002-it-purchasing-the-view-from-the-end-of-the-tunnel--f63cde |
+| **Author** | Peter S. Kastner |
+| **Date** | August 2002 |
+| **Type** | InSight |
+| **Domain** | IT Spending / IT Management |
+| **Methodology** | Industry Analysis, Statistical Analysis |
+| **License** | CC-BY-4.0 |
+| **Prescience** | high |
+
+---
+
+## Abstract
+
+An analysis of Top 20 IT company revenues in August 2002 suggests the IT spending recession may be at or near its trough. Aberdeen identifies significant directional changes in IT management priorities — specifically EAI, Security, and CRM — that will become evident when spending recovers. IT organizations and suppliers that ignore these structural changes will miss opportunities and lose market share.
+
+---
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata with high prescience rating |
+| `data/entities.csv` | 4 | Aberdeen Group, Top 20 IT companies, IT organizations, IT suppliers |
+| `data/technologies.csv` | 4 | EAI, IT Security, CRM, IT Infrastructure |
+| `data/observations.csv` | 13 | Structured analytical observations |
+| `data/codes.csv` | 18 | Controlled vocabulary definitions |
+
+---
+
+## Python Load Example
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+print(f"Study: {studies['title'].iloc[0]}")
+print(f"Prescience: {studies['prescience'].iloc[0]}")
+tech_obs = observations[observations['tech_id'].notna() & (observations['tech_id'] != '')]
+print("Technology observations:")
+print(tech_obs[['tech_id', 'observation_type', 'metric_value']].to_string())
+```
+
+---
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+---
+
+## Citation
+
+> Kastner, P.S. (2002). *IT Purchasing: The View From the End of the Tunnel*. Aberdeen Group InSight, August 2002.
+> Archived: https://web.archive.org/web/20021016033811/http://www.aberdeen.com:80/ab_abstracts/2002/08/08020013.htm
+> Dataset DOI: [pending Zenodo deposit]
+> License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+
+---
+
+## Methodology Summary
+
+This InSight used Top 20 IT company Q2 2002 revenue data as a leading indicator to assess whether the IT recession had bottomed out. Aberdeen combined this statistical analysis with industry analysis to identify structural shifts in IT management priorities (EAI, Security, CRM) that would shape the recovery. The study's trough-timing call and technology priority identification both proved highly accurate: IT spending grew 9% in 2003, and all three named technologies saw increased investment as the recovery materialized.

@@ -1,6 +1,6 @@
 "tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
 "unify-vision","Unify VISION","platform","Unify Corporation","1993-2012","emerging","obsolete","1997-unify-vision-8fcfc3","4GL cross-platform RAD tool for Windows/Linux/Unix; originally VISION; evolved to ACCELL; product line renamed under Gupta Technologies"
-"java","Java (Sun)","language","Sun Microsystems","1996-present","emerging","active","1997-unify-vision-8fcfc3","Java 1.0 released 1996; central to Aberdeen's evaluation criteria; Java remains dominant enterprise language in 2026"
+"java-platform","Java (Sun)","language","Sun Microsystems","1996-present","emerging","active","1997-unify-vision-8fcfc3","Java 1.0 released 1996; central to Aberdeen's evaluation criteria; Java remains dominant enterprise language in 2026"
 "powerbuilder","PowerBuilder","platform","Powersoft/Sybase","1991-present","mature","legacy-supported","1997-unify-vision-8fcfc3","Leading Windows RAD tool at time of study; still available under SAP ownership but significantly marginalized"
 "sqlwindows","SQLWindows","platform","Gupta Technologies","1990-2000s","mature","obsolete","1997-unify-vision-8fcfc3","Gupta Technologies RAD environment; competitor to Unify VISION; largely abandoned by 2000s"
 "progress-4gl","Progress 4GL","language","Progress Software","1984-present","mature","legacy-supported","1997-unify-vision-8fcfc3","Persistent 4GL for business applications; still in use as OpenEdge ABL"

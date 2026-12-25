@@ -1,1 +1,101 @@
-IyBXaW5uaW5nIHRoZSBFbnRlcnByaXNlOiBQb2NrZXQgUEMgV2lsbCBCZSB0aGUgUGVydmFzaXZlIEhhbmRoZWxkIFBsYXRmb3JtIGJ5IDIwMDUKCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMDE3MTkyNTUyL2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAxLzA5LzA5MDEwMDExLmh0bQo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IDIwMDEtMDktMDEKPiBBdXRob3I6IElzYWFjIFJvOyBEYXZpZCBXcmlnaHQ7IENocmlzdG9waGVyIEZsZXRjaGVyCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqSW5TaWdodCoqCgoqKldpbm5pbmcgdGhlIEVudGVycHJpc2U6IFBvY2tldCBQQyBXaWxsIEJlIHRoZSBQZXJ2YXNpdmUgSGFuZGhlbGQgUGxhdGZvcm0gYnkgMjAwNSoqCgoqU2VwdGVtYmVyIDIwMDEqCgpBcyBlbnRlcnByaXNlcyBiZWdpbiB0byBwdXJjaGFzZSBhbmQgZGVwbG95IHBlcnNvbmFsIGRpZ2l0YWwgYXNzaXN0YW50cyAoUERBcyksIHN1cHBsaWVycyB3aWxsIGJlIHNlbGVjdGVkIGluIHBhcnQgYnkgdGhlIG9wZXJhdGluZyBzeXN0ZW0gZW1wbG95ZWQgaW4gdGhlaXIgcHJvZHVjdCBsaW5lcy4gVGhlIHR3byBsZWFkaW5nIHBsYXRmb3JtcywgUGFsbSBPUyBhbmQgUG9ja2V0IFBDLCBoYXZlIGFscmVhZHkgYmVndW4gdG8gZXhwZXJpZW5jZSB2YXJ5aW5nIGxldmVscyBvZiBzdWNjZXNzIGluIGVudGVycHJpc2UgYWRvcHRpb24g4oCUIGFuZCB0aGF0IHJ1biBjb250cmFyeSB0byB0aGVpciByZXNwZWN0aXZlIG1hcmtldCBzaGFyZXMuIEluIHRoaXMgSW5TaWdodCwgQWJlcmRlZW4gYW5hbHl6ZXMgbWFya2V0IHRyZW5kcyBhbmQgcHJlZGljdHMgdGhhdCBhIGZhciBoaWdoZXIgcmF0ZSBvZiBhZG9wdGlvbiBhY3Jvc3MgdGhlIGVudGVycHJpc2Ugd2lsbCBhbGxvdyBQb2NrZXQgUEMgdG8gZWNsaXBzZSB0aGUgUGFsbSBPUyBhcyB0aGUgbGVhZGluZyBoYW5kaGVsZCBwbGF0Zm9ybSBieSAyMDA1LgoKSXNhYWMgUm8sIERhdmlkIFdyaWdodCwgYW5kIENocmlzdG9waGVyIEZsZXRjaGVyCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKKipLZXl3b3JkczoqKiBQYWxtLCBNaWNyb3NvZnQsIFBvY2tldCBQQywgV2luZG93cyBDRSwgQ29tcGFxLCBtb2JpbGUsIHdpcmVsZXNzLCBoYW5kaGVsZCwgZGV2aWNlLCBwZXJzb25hbCBkaWdpdGFsIGFzc2lzdGFudCwgUERBCgpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMSBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDEtd2lubmluZy10aGUtZW50ZXJwcmlzZS1wb2NrZXQtcGMtd2lsbC1oZS1wZXJ2YXNpdmUtNzY4NmIyIHwKfCB0aXRsZSB8IFdpbm5pbmcgdGhlIEVudGVycHJpc2U6IFBvY2tldCBQQyBXaWxsIEJlIHRoZSBQZXJ2YXNpdmUgSGFuZGhlbGQgUGxhdGZvcm0gYnkgMjAwNSB8CnwgYXV0aG9yIHwgSXNhYWMgUm87IERhdmlkIFdyaWdodDsgQ2hyaXN0b3BoZXIgRmxldGNoZXIgfAp8IGRhdGUgfCAyMDAxLTA5LTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IG1vYmlsZS1jb21wdXRpbmcgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMgfAp8IHNvdXJjZV9maWxlIHwgMjAwMSBXaW5uaW5nIHRoZSBFbnRlcnByaXNlXyBQb2NrZXQgUEMgV2lsbCAuLi5oZSBQZXJ2YXNpdmUgSGFuZGhlbGQgUGxhdGZvcm0gYnkgMjAwNS5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpJbiBTZXB0ZW1iZXIgMjAwMSwgQWJlcmRlZW4gR3JvdXAgYW5hbHl6ZWQgZW50ZXJwcmlzZSBQREEgYWRvcHRpb24gdHJlbmRzIGFuZCBtYWRlIHRoZSBkZWZpbml0aXZlIHByZWRpY3Rpb24gdGhhdCBQb2NrZXQgUEMgd291bGQgZWNsaXBzZSBQYWxtIE9TIGFzIHRoZSBsZWFkaW5nIGhhbmRoZWxkIHBsYXRmb3JtIGJ5IDIwMDUuIFRoZSBzdHVkeSBhcmd1ZXMgdGhhdCBlbnRlcnByaXNlIGFkb3B0aW9uIHJhdGVzIOKAlCBub3QgY29uc3VtZXIgbWFya2V0IHNoYXJlIOKAlCB3b3VsZCBkcml2ZSB0aGUgb3V0Y29tZSwgYW5kIHRoYXQgUG9ja2V0IFBDJ3MgTWljcm9zb2Z0IGhlcml0YWdlIGdhdmUgaXQgYSBzdHJ1Y3R1cmFsIGVudGVycHJpc2UgYWR2YW50YWdlLiBUaGlzIHByZWRpY3Rpb24gcHJvdmVkIGluY29ycmVjdDogdGhlIGlQaG9uZSBsYXVuY2hlZCBpbiAyMDA3IG1hZGUgYm90aCBwbGF0Zm9ybXMgaXJyZWxldmFudC4KCiMjIyBEb2N1bWVudCBBc3Nlc3NtZW50Cgp8IERpbWVuc2lvbiB8IFJhdGluZyB8IFJhdGlvbmFsZSB8CnwtLS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCAqKkltcG9ydGFuY2UqKiB8IGhpZ2ggfCBPbmUgb2YgdGhlIG1vc3QgY2l0ZWQgYW5kIHVsdGltYXRlbHkgbW9zdCBpbmNvcnJlY3QgdGVjaG5vbG9neSBwcmVkaWN0aW9ucyBvZiB0aGUgZWFybHkgMjAwMHM7IEFiZXJkZWVuJ3MgY29uZmlkZW50IHRoZXNpcyBpbmZsdWVuY2VkIElUIHB1cmNoYXNpbmcgZGVjaXNpb25zIGZvciAyMDAxLTIwMDQsIG1ha2luZyBpdHMgZmFpbHVyZSBoaXN0b3JpY2FsbHkgc2lnbmlmaWNhbnQuIHwKfCAqKlJlbGV2YW5jZSoqIHwgbWVkaXVtIHwgVGhlIGFuYWx5dGljYWwgZnJhbWV3b3JrIOKAlCBlbnRlcnByaXNlIHZzIGNvbnN1bWVyIGFkb3B0aW9uIHJhdGVzIGFzIGEgcHJlZGljdG9yIG9mIHBsYXRmb3JtIGRvbWluYW5jZSDigJQgcmVtYWlucyBtZXRob2RvbG9naWNhbGx5IGluc3RydWN0aXZlIGFzIGEgY2F1dGlvbmFyeSBjYXNlIHN0dWR5IGluIGhvdyBpbmN1bWJlbnQgcGxhdGZvcm0gdGhpbmtpbmcgbWlzc2VzIGRpc3J1cHRpdmUgc2hpZnRzLiB8CnwgKipQcmVzY2llbmNlKiogfCBsb3cgfCBUaGUgcHJlZGljdGlvbiB0aGF0IFBvY2tldCBQQyB3b3VsZCBiZSB0aGUgcGVydmFzaXZlIGVudGVycHJpc2UgaGFuZGhlbGQgYnkgMjAwNSB3YXMgd3Jvbmc7IHRoZSBpUGhvbmUgKDIwMDcpIGFuZCBBbmRyb2lkICgyMDA4KSBkaXNydXB0ZWQgdGhlIGVudGlyZSBoYW5kaGVsZCBjYXRlZ29yeSBiZWZvcmUgZWl0aGVyIHBsYXRmb3JtIGNvdWxkIGFjaGlldmUgcHJlZGljdGVkIGRvbWluYW5jZS4gfAoKIyMjIFByZXNjaWVuY2UgRGV0YWlsCgoqKlByZWRpY3Rpb24gMToqKiBQb2NrZXQgUEMgZW50ZXJwcmlzZSBkb21pbmFuY2UgYnkgMjAwNQotICoqQ2xhaW1lZDoqKiBQb2NrZXQgUEMgd2lsbCBlY2xpcHNlIFBhbG0gT1MgYXMgdGhlIGxlYWRpbmcgaGFuZGhlbGQgcGxhdGZvcm0gYnkgMjAwNQotICoqWWVhcjoqKiAyMDAxCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAxOioqIFBvY2tldCBQQyBmYXRlIGJ5IDIwMDcKLSAqKlJlc3VsdDoqKiBQb2NrZXQgUEMgbmFtZSBkcm9wcGVkIDIwMDc7IHN1cGVyc2VkZWQgYnkgV2luZG93cyBNb2JpbGUgdGhlbiBXaW5kb3dzIFBob25lIDIwMTA7IG5ldmVyIGJlY2FtZSB0aGUgZG9taW5hbnQgZW50ZXJwcmlzZSBoYW5kaGVsZAotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogaVBob25lIEp1bmUgMjAwNyByZW5kZXJlZCB0aGUgZW50ZXJwcmlzZSBQREEgY29tcGV0aXRpb24gbW9vdCBiZWZvcmUgZWl0aGVyIHBsYXRmb3JtIGNvdWxkIHdpbgoKKipBY3R1YWwgT3V0Y29tZSAyOioqIGlQaG9uZSBkaXNydXB0aW9uIG9mIGhhbmRoZWxkIG1hcmtldAotICoqUmVzdWx0OioqIEFwcGxlIGxhdW5jaGVkIGlQaG9uZSBKdW5lIDI5IDIwMDcgY3JlYXRpbmcgZW50aXJlbHkgbmV3IHNtYXJ0cGhvbmUvaGFuZGhlbGQgcGFyYWRpZ207IGJvdGggUG9ja2V0IFBDIGFuZCBQYWxtIE9TIG1hZGUgaXJyZWxldmFudAotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogaVBob25lIHNvbGQgMS4zOU0gdW5pdHMgaW4gUTMgMjAwNzsgYnkgMjAxMCBib3RoIFBvY2tldCBQQyBhbmQgUGFsbSBPUyBlZmZlY3RpdmVseSBkZWFkCgojIyMgRW50aXRpZXMgUmVmZXJlbmNlZCAoNSkKCnwgRW50aXR5IHwgVHlwZSB8IFN0YXR1cyB8IFN1Y2Nlc3NvciB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIZlMgUmVzZWFyY2ggLyBPbWRpYSB8CnwgUGFsbSBJbmMuIHwgY29tcGFueSB8IGFjcXVpcmVkIHwgSFAgfAp8IE1pY3Jvc29mdCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IENvbXBhcSBDb21wdXRlciBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3F1aXJlZCB8IEhQIHwKfCBBcHBsZSBJbmMuIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDUpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFBvY2tldCBQQyAoV2luZG93cyBDRSAvIFdpbmRvd3MgTW9iaWxlKSB8IHBsYXRmb3JtIHwgTWljcm9zb2Z0IHwgZW1lcmdpbmcgfCBvYnNvbGV0ZSB8CnwgUGFsbSBPUyB8IHBsYXRmb3JtIHwgUGFsbSBJbmMuIHwgbWF0dXJlIHwgb2Jzb2xldGUgfAp8IFdpbmRvd3MgQ0UgfCBwbGF0Zm9ybSB8IE1pY3Jvc29mdCB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IEFwcGxlIGlPUyB8IHBsYXRmb3JtIHwgQXBwbGUgfCBub3QgeWV0IGV4aXN0aW5nIHwgYWN0aXZlIHwKfCBBbmRyb2lkIHwgcGxhdGZvcm0gfCBHb29nbGUgfCBub3QgeWV0IGV4aXN0aW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTIKLSBCeSB0eXBlOiB2aWFiaWxpdHktcHJlZGljdGlvbiAoMSksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoMyksIGV4cGVydC1vcGluaW9uICgyKSwgbWFya2V0LWRhdGEgKDIpLCBhY3R1YWwtb3V0Y29tZSAoNCkK
+# Winning the Enterprise: Pocket PC Will Be the Pervasive Handheld Platform by 2005
+
+> Archived from: https://web.archive.org/web/20021017192552/http://www.aberdeen.com:80/ab_abstracts/2001/09/09010011.htm
+> Original publication date: 2001-09-01
+> Author: Isaac Ro; David Wright; Christopher Fletcher
+
+---
+
+## Original Document Text
+
+**InSight**
+
+**Winning the Enterprise: Pocket PC Will Be the Pervasive Handheld Platform by 2005**
+
+*September 2001*
+
+As enterprises begin to purchase and deploy personal digital assistants (PDAs), suppliers will be selected in part by the operating system employed in their product lines. The two leading platforms, Palm OS and Pocket PC, have already begun to experience varying levels of success in enterprise adoption — and that run contrary to their respective market shares. In this InSight, Aberdeen analyzes market trends and predicts that a far higher rate of adoption across the enterprise will allow Pocket PC to eclipse the Palm OS as the leading handheld platform by 2005.
+
+Isaac Ro, David Wright, and Christopher Fletcher
+
+*Click here to read this report*
+
+**Keywords:** Palm, Microsoft, Pocket PC, Windows CE, Compaq, mobile, wireless, handheld, device, personal digital assistant, PDA
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2001 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2001-winning-the-enterprise-pocket-pc-will-he-pervasive-7686b2 |
+| title | Winning the Enterprise: Pocket PC Will Be the Pervasive Handheld Platform by 2005 |
+| author | Isaac Ro; David Wright; Christopher Fletcher |
+| date | 2001-09-01 |
+| type | market-study |
+| subject_domain | mobile-computing |
+| methodology | industry-analysis |
+| source_file | 2001 Winning the Enterprise_ Pocket PC Will ...he Pervasive Handheld Platform by 2005.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+In September 2001, Aberdeen Group analyzed enterprise PDA adoption trends and made the definitive prediction that Pocket PC would eclipse Palm OS as the leading handheld platform by 2005. The study argues that enterprise adoption rates — not consumer market share — would drive the outcome, and that Pocket PC's Microsoft heritage gave it a structural enterprise advantage. This prediction proved incorrect: the iPhone launched in 2007 made both platforms irrelevant.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | One of the most cited and ultimately most incorrect technology predictions of the early 2000s; Aberdeen's confident thesis influenced IT purchasing decisions for 2001-2004, making its failure historically significant. |
+| **Relevance** | medium | The analytical framework — enterprise vs consumer adoption rates as a predictor of platform dominance — remains methodologically instructive as a cautionary case study in how incumbent platform thinking misses disruptive shifts. |
+| **Prescience** | low | The prediction that Pocket PC would be the pervasive enterprise handheld by 2005 was wrong; the iPhone (2007) and Android (2008) disrupted the entire handheld category before either platform could achieve predicted dominance. |
+
+### Prescience Detail
+
+**Prediction 1:** Pocket PC enterprise dominance by 2005
+- **Claimed:** Pocket PC will eclipse Palm OS as the leading handheld platform by 2005
+- **Year:** 2001
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Pocket PC fate by 2007
+- **Result:** Pocket PC name dropped 2007; superseded by Windows Mobile then Windows Phone 2010; never became the dominant enterprise handheld
+- **Confidence:** verified
+- **Notes:** iPhone June 2007 rendered the enterprise PDA competition moot before either platform could win
+
+**Actual Outcome 2:** iPhone disruption of handheld market
+- **Result:** Apple launched iPhone June 29 2007 creating entirely new smartphone/handheld paradigm; both Pocket PC and Palm OS made irrelevant
+- **Confidence:** verified
+- **Notes:** iPhone sold 1.39M units in Q3 2007; by 2010 both Pocket PC and Palm OS effectively dead
+
+### Entities Referenced (5)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Aberdeen Group | firm | acquired | HfS Research / Omdia |
+| Palm Inc. | company | acquired | HP |
+| Microsoft Corporation | company | active | — |
+| Compaq Computer Corporation | company | acquired | HP |
+| Apple Inc. | company | active | — |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Pocket PC (Windows CE / Windows Mobile) | platform | Microsoft | emerging | obsolete |
+| Palm OS | platform | Palm Inc. | mature | obsolete |
+| Windows CE | platform | Microsoft | emerging | obsolete |
+| Apple iOS | platform | Apple | not yet existing | active |
+| Android | platform | Google | not yet existing | active |
+
+### Observation Summary
+
+- Total observations: 12
+- By type: viability-prediction (1), technology-assessment (3), expert-opinion (2), market-data (2), actual-outcome (4)

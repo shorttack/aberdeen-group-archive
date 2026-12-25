@@ -1,1 +1,104 @@
-IyA4MDIuMTFhLGIgV2lyZWxlc3MgQ29tZXMgb2YgQWdlCgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAyMTIwMTA5NTUyNS9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8xMC8xMDAyMDAwOC5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiAyMDAyLTEwLTA0Cj4gQXV0aG9yOiBSdXNzIENyYWlnCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKClRoZSBXYXliYWNrIE1hY2hpbmUgLSBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMjEyMDEwOTU1MjUvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMTAvMTAwMjAwMDguaHRtCgpJblNpZ2h0Ogo4MDIuMTFhLGIgV2lyZWxlc3MgQ29tZXMgb2YgQWdlCk9jdG9iZXIgNCwgMjAwMgoKQXRoZXJvcyByZWNlbnRseSBsYXVuY2hlZCBhbiA4MDIuMTFhLGIgY2hpcCBzZXQgYW5kIGJlY2FtZSB0aGUgdmVuZG9yIHRvIGJlYXQgaW4gdGhlIHdpcmVsZXNzIG1hcmtldC4gTXlyaWFkIGNvbXBldGl0b3JzIGFyZSBub3cgbGluaW5nIHVwIHRvIGtlZXAgcGFjZSB3aXRoIHRoZSBtYXJrZXQncyBuZXcgZnJvbnQtcnVubmVyLCBwcm9kdWNpbmcgYSBib3VudHkgb2YgaGlnaC1wZXJmb3JtYW5jZSB3aXJlbGVzcyB0ZWNobm9sb2d5IGF0IGF0dHJhY3RpdmUgcHJpY2VzIGZvciB1c2Vycy4gV2lyZWxlc3MgdGVjaG5vbG9neSBoYXMgY29tZSBvZiBhZ2UsIGJ1dCBtYW55IHZlbmRvcnMgd2lsbCBub3QgcmVtYWluIGluIHRoaXMgbWFya2V0IGEgeWVhciBmcm9tIG5vdy4KClJ1c3MgQ3JhaWcKCkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydAoKV2lyZWxlc3MsIDgwMi4xMWEsIDgwMi4xMWEsYiwgODAyLjExYiwgQXRoZXJvcywgSW50ZWwsIEludGVyc2lsCgpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMiBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDItODAyLTExYS1iLXdpcmVsZXNzLWNvbWVzLW9mLWFnZS02YTA3MWQgfAp8IHRpdGxlIHwgODAyLjExYSxiIFdpcmVsZXNzIENvbWVzIG9mIEFnZSB8CnwgYXV0aG9yIHwgUnVzcyBDcmFpZyB8CnwgZGF0ZSB8IDIwMDItMTAtMDQgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgd2lyZWxlc3MtbmV0d29ya2luZyB8CnwgbWV0aG9kb2xvZ3kgfCBpbmR1c3RyeS1hbmFseXNpcywgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBleHBlcnQtb3BpbmlvbiB8Cnwgc291cmNlX2ZpbGUgfCAyMDAyIDgwMi4xMWEsYiBXaXJlbGVzcyBDb21lcyBvZiBBZ2UucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKVGhpcyBBYmVyZGVlbiBJblNpZ2h0LCBwdWJsaXNoZWQgT2N0b2JlciAyMDAyLCBhc3Nlc3NlcyB0aGUgODAyLjExYSxiIHdpcmVsZXNzIGNoaXBzZXQgbWFya2V0IGZvbGxvd2luZyBBdGhlcm9zIENvbW11bmljYXRpb25zJyBsYXVuY2ggb2YgaXRzIGR1YWwtYmFuZCBBUjUwMDFYIGNoaXAgc2V0LCB3aGljaCBwb3NpdGlvbmVkIHRoZSBjb21wYW55IGFzIHRoZSBsZWFkaW5nIHZlbmRvci4gVGhlIHBpZWNlIHByZWRpY3RzIGNvbXBldGl0aXZlIHNoYWtlb3V0LCB3YXJuaW5nIHRoYXQgbWFueSB2ZW5kb3JzIHdvdWxkIG5vdCBzdXJ2aXZlIGluIHRoZSBtYXJrZXQgYSB5ZWFyIGZyb20gdGhlIHB1YmxpY2F0aW9uIGRhdGUuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBoaWdoIHwgUHVibGlzaGVkIGF0IHRoZSBpbmZsZWN0aW9uIHBvaW50IHdoZW4gODAyLjExIFdpLUZpIHdhcyB0cmFuc2l0aW9uaW5nIGZyb20gbmljaGUgdG8gbWFpbnN0cmVhbTsgQXRoZXJvcydzIGR1YWwtYmFuZCBjaGlwc2V0IGRpcmVjdGx5IGNhdGFseXplZCB0aGUgY29uc3VtZXIgV2ktRmkgYm9vbSBhbmQgQWJlcmRlZW4ncyBjYWxsIHdhcyB0aW1lbHkgYW5kIG1hcmtldC1zaGFwaW5nLiB8CnwgKipSZWxldmFuY2UqKiB8IG1lZGl1bSB8IFRoZSBjb21wZXRpdGl2ZS1zaGFrZW91dCBmcmFtZXdvcmsgcmVtYWlucyBpbnN0cnVjdGl2ZSBmb3IgYW5hbHlzdHMgc3R1ZHlpbmcgc2VtaWNvbmR1Y3RvciBtYXJrZXQgY29uc29saWRhdGlvbiwgdGhvdWdoIHNwZWNpZmljIGNoaXBzIGFuZCB2ZW5kb3JzIGFyZSBub3cgaGlzdG9yaWNhbDsgV2ktRmkgaXRzZWxmIGlzIHViaXF1aXRvdXMuIHwKfCAqKlByZXNjaWVuY2UqKiB8IGhpZ2ggfCBUaGUgcHJlZGljdGlvbiB0aGF0IG1hbnkgdmVuZG9ycyB3b3VsZCBleGl0IHRoZSBtYXJrZXQgcHJvdmVkIGFjY3VyYXRlOiBJbnRlcnNpbCBzb2xkIGl0cyBXTEFOIHVuaXQgdG8gR2xvYmVzcGFuVmlyYXRhIGluIDIwMDMsIGFuZCB0aGUgbWFya2V0IGNvbnNvbGlkYXRlZCBhcm91bmQgYSBoYW5kZnVsIG9mIHN1cnZpdm9ycyBsZWQgYnkgQXRoZXJvcyAoYWNxdWlyZWQgYnkgUXVhbGNvbW0gMjAxMSkuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKCioqUHJlZGljdGlvbiAxOioqIFZlbmRvciBzdXJ2aXZhbCBmb3JlY2FzdCBpbiB3aXJlbGVzcyBjaGlwc2V0IG1hcmtldAotICoqQ2xhaW1lZDoqKiBNYW55IHZlbmRvcnMgd2lsbCBub3QgcmVtYWluIGluIG1hcmtldCB3aXRoaW4gMSB5ZWFyCi0gKipZZWFyOioqIDIwMDIKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogSW50ZXJzaWwgZXhpdCBmcm9tIFdMQU4gY2hpcHNldCBtYXJrZXQKLSAqKlJlc3VsdDoqKiBTb2xkIFdMQU4gdW5pdCB0byBHbG9iZXNwYW5WaXJhdGEgZm9yICQzNjVNCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBJbnRlcnNpbCBzb2xkIHdpcmVsZXNzIG5ldHdvcmtpbmcgcHJvZHVjdCBncm91cCB0byBHbG9iZXNwYW5WaXJhdGEgSnVseSAyMDAzIOKAlCB3aXRoaW4gOSBtb250aHMgb2YgcHJlZGljdGlvbgoKKipQcmVkaWN0aW9uIDI6KiogQXRoZXJvcyBsb25nLXRlcm0gbWFya2V0IHZpYWJpbGl0eQotICoqQ2xhaW1lZDoqKiBGcm9udC1ydW5uZXI7IGltcGxpZWQgc3Vydml2b3Igb2Ygc2hha2VvdXQKLSAqKlllYXI6KiogMjAwMgotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIG1lZGl1bQoKKipBY3R1YWwgT3V0Y29tZSAyOioqIEF0aGVyb3MgZXZlbnR1YWwgb3V0Y29tZQotICoqUmVzdWx0OioqIEFjcXVpcmVkIGJ5IFF1YWxjb21tIGZvciAkMy4xQgotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogUXVhbGNvbW0gYWNxdWlyZWQgQXRoZXJvcyBNYXkgMjAxMTsgb3BlcmF0ZWQgYXMgUXVhbGNvbW0gQXRoZXJvcwoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDQpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IEF0aGVyb3MgQ29tbXVuaWNhdGlvbnMgfCBjb21wYW55IHwgYWNxdWlyZWQgfCBRdWFsY29tbSBBdGhlcm9zIChRdWFsY29tbSkgfAp8IEludGVsIENvcnBvcmF0aW9uIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgSW50ZXJzaWwgQ29ycG9yYXRpb24gfCBjb21wYW55IHwgYWNxdWlyZWQgfCBSZW5lc2FzIEVsZWN0cm9uaWNzIHwKfCBBYmVyZGVlbiBHcm91cCB8IGZpcm0gfCBhY3F1aXJlZCB8IEFiZXJkZWVuIChIYXJ0ZS1IYW5rcyBzcGlub2ZmIC8gYWNxdWlyZWQgYnkgU3BpY2V3b3JrcyBaaWZmIERhdmlzKSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDMpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IElFRUUgODAyLjExYSB8IHByb3RvY29sIHwgSUVFRSB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IElFRUUgODAyLjExYiB8IHByb3RvY29sIHwgSUVFRSB8IG1hdHVyZSB8IG9ic29sZXRlIHwKfCBBdGhlcm9zIEFSNTAwMVggY2hpcHNldCB8IHBsYXRmb3JtIHwgQXRoZXJvcyBDb21tdW5pY2F0aW9ucyB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxMgotIEJ5IHR5cGU6IGFjdHVhbC1vdXRjb21lOiAzOyBtYXJrZXQtZGF0YTogMjsgc3RyYXRlZ3ktY2xhc3NpZmljYXRpb246IDI7IHRlY2hub2xvZ3ktYXNzZXNzbWVudDogMzsgdmlhYmlsaXR5LXByZWRpY3Rpb246IDIK
+# 802.11a,b Wireless Comes of Age
+
+> Archived from: https://web.archive.org/web/20021201095525/http://www.aberdeen.com:80/ab_abstracts/2002/10/10020008.htm
+> Original publication date: 2002-10-04
+> Author: Russ Craig
+
+---
+
+## Original Document Text
+
+The Wayback Machine - https://web.archive.org/web/20021201095525/http://www.aberdeen.com:80/ab_abstracts/2002/10/10020008.htm
+
+InSight:
+802.11a,b Wireless Comes of Age
+October 4, 2002
+
+Atheros recently launched an 802.11a,b chip set and became the vendor to beat in the wireless market. Myriad competitors are now lining up to keep pace with the market's new front-runner, producing a bounty of high-performance wireless technology at attractive prices for users. Wireless technology has come of age, but many vendors will not remain in this market a year from now.
+
+Russ Craig
+
+Click here to read this report
+
+Wireless, 802.11a, 802.11a,b, 802.11b, Atheros, Intel, Intersil
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-802-11a-b-wireless-comes-of-age-6a071d |
+| title | 802.11a,b Wireless Comes of Age |
+| author | Russ Craig |
+| date | 2002-10-04 |
+| type | market-study |
+| subject_domain | wireless-networking |
+| methodology | industry-analysis, competitive-profiling, expert-opinion |
+| source_file | 2002 802.11a,b Wireless Comes of Age.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This Aberdeen InSight, published October 2002, assesses the 802.11a,b wireless chipset market following Atheros Communications' launch of its dual-band AR5001X chip set, which positioned the company as the leading vendor. The piece predicts competitive shakeout, warning that many vendors would not survive in the market a year from the publication date.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Published at the inflection point when 802.11 Wi-Fi was transitioning from niche to mainstream; Atheros's dual-band chipset directly catalyzed the consumer Wi-Fi boom and Aberdeen's call was timely and market-shaping. |
+| **Relevance** | medium | The competitive-shakeout framework remains instructive for analysts studying semiconductor market consolidation, though specific chips and vendors are now historical; Wi-Fi itself is ubiquitous. |
+| **Prescience** | high | The prediction that many vendors would exit the market proved accurate: Intersil sold its WLAN unit to GlobespanVirata in 2003, and the market consolidated around a handful of survivors led by Atheros (acquired by Qualcomm 2011). |
+
+### Prescience Detail
+
+
+**Prediction 1:** Vendor survival forecast in wireless chipset market
+- **Claimed:** Many vendors will not remain in market within 1 year
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Intersil exit from WLAN chipset market
+- **Result:** Sold WLAN unit to GlobespanVirata for $365M
+- **Confidence:** verified
+- **Notes:** Intersil sold wireless networking product group to GlobespanVirata July 2003 — within 9 months of prediction
+
+**Prediction 2:** Atheros long-term market viability
+- **Claimed:** Front-runner; implied survivor of shakeout
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Atheros eventual outcome
+- **Result:** Acquired by Qualcomm for $3.1B
+- **Confidence:** verified
+- **Notes:** Qualcomm acquired Atheros May 2011; operated as Qualcomm Atheros
+
+### Entities Referenced (4)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Atheros Communications | company | acquired | Qualcomm Atheros (Qualcomm) |
+| Intel Corporation | company | active | — |
+| Intersil Corporation | company | acquired | Renesas Electronics |
+| Aberdeen Group | firm | acquired | Aberdeen (Harte-Hanks spinoff / acquired by Spiceworks Ziff Davis) |
+
+### Technologies Referenced (3)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| IEEE 802.11a | protocol | IEEE | emerging | obsolete |
+| IEEE 802.11b | protocol | IEEE | mature | obsolete |
+| Atheros AR5001X chipset | platform | Atheros Communications | emerging | obsolete |
+
+### Observation Summary
+
+- Total observations: 12
+- By type: actual-outcome: 3; market-data: 2; strategy-classification: 2; technology-assessment: 3; viability-prediction: 2

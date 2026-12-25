@@ -1,1 +1,102 @@
-ewogICJuYW1lIjogIjE5OTgtY29tbXVuaWNhdGluZy1idXNpbmVzcy1pbnRlbGxpZ2VuY2UtdGhyb3VnaC1jb21wdXQtMDI5MGIxIiwKICAidGl0bGUiOiAiQ29tbXVuaWNhdGluZyBCdXNpbmVzcyBJbnRlbGxpZ2VuY2UgVGhyb3VnaCBDb21wdXRlci1UZWxlcGhvbnkgSW50ZWdyYXRpb24iLAogICJkZXNjcmlwdGlvbiI6ICJBYmVyZGVlbiBHcm91cCdzIDE5OTggc3R1ZHkgb24gQ29tcHV0ZXItVGVsZXBob255IEludGVncmF0aW9uIChDVEkpIGRvY3VtZW50ZWQgdGhlIHNoaWZ0IG9mIENUSSBmcm9tIGRlZGljYXRlZCBjYWxsIGNlbnRlcnMgdG8gZW50ZXJwcmlzZS13aWRlIGRlcGxveW1lbnQsIHByZWRpY3RpbmcgQ1RJIHdvdWxkIHJlZGVmaW5lIG9uLXByZW1pc2UgdGVsZXBob255IG5ldHdvcmsgYXJjaGl0ZWN0dXJlIGFuZCBzaWduaWZpY2FudGx5IGltcGFjdCB0aGUgUEJYIG1hcmtldC4gVGhlIDc5LXBhZ2UgcmVwb3J0IHByb2ZpbGVkIDE2IENUSSBzdXBwbGllcnMgYWNyb3NzIHRyYWRpdGlvbmFsIFBCWC1iYXNlZCBhbmQgZW1lcmdpbmcgc2VydmVyLWJhc2VkIGFyY2hpdGVjdHVyZXMuIiwKICAidmVyc2lvbiI6ICIxLjAuMCIsCiAgImNyZWF0ZWQiOiAiMjAyNi0wMy0xNSIsCiAgImxpY2Vuc2VzIjogW3sibmFtZSI6ICJDQy1CWS00LjAiLCAicGF0aCI6ICJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyJ9XSwKICAiY29udHJpYnV0b3JzIjogW3sidGl0bGUiOiAiQmlsbCBIaWxscyIsICJyb2xlIjogImF1dGhvciJ9XSwKICAic291cmNlcyI6IFt7InRpdGxlIjogIldheWJhY2sgTWFjaGluZSBhcmNoaXZlIiwgInBhdGgiOiAiaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzE5OTkxMDA3MTY1NTA0L2h0dHA6Ly9hYmVyZGVlbi5jb206ODAvYWJfcmVwb3J0cy9jdGkuaHRtIn1dLAogICJyZXNvdXJjZXMiOiBbCiAgICB7CiAgICAgICJuYW1lIjogInN0dWRpZXMiLAogICAgICAicGF0aCI6ICJkYXRhL3N0dWRpZXMuY3N2IiwKICAgICAgInNjaGVtYSI6IHsKICAgICAgICAiZmllbGRzIjogWwogICAgICAgICAgeyJuYW1lIjogInN0dWR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAidGl0bGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJhdXRob3IiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJkYXRlIiwgInR5cGUiOiAiZGF0ZSJ9LAogICAgICAgICAgeyJuYW1lIjogInR5cGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJzdWJqZWN0X2RvbWFpbiIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogIm1ldGhvZG9sb2d5IiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic291cmNlX2ZpbGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJhYnN0cmFjdCIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImxpY2Vuc2UiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJpbXBvcnRhbmNlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiaW1wb3J0YW5jZV9yYXRpb25hbGUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJyZWxldmFuY2UiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJyZWxldmFuY2VfcmF0aW9uYWxlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAicHJlc2NpZW5jZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInByZXNjaWVuY2VfcmF0aW9uYWxlIiwgInR5cGUiOiAic3RyaW5nIn0KICAgICAgICBdCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogImVudGl0aWVzIiwKICAgICAgInBhdGgiOiAiZGF0YS9lbnRpdGllcy5jc3YiLAogICAgICAic2NoZW1hIjogewogICAgICAgICJmaWVsZHMiOiBbCiAgICAgICAgICB7Im5hbWUiOiAiZW50aXR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiZW50aXR5X25hbWUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJlbnRpdHlfdHlwZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInNlY3RvciIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN0YXR1cyIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN1Y2Nlc3NvciIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInllYXJzX2FjdGl2ZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInN0dWR5X2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibm90ZXMiLCAidHlwZSI6ICJzdHJpbmcifQogICAgICAgIF0KICAgICAgfQogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAidGVjaG5vbG9naWVzIiwKICAgICAgInBhdGgiOiAiZGF0YS90ZWNobm9sb2dpZXMuY3N2IiwKICAgICAgInNjaGVtYSI6IHsKICAgICAgICAiZmllbGRzIjogWwogICAgICAgICAgeyJuYW1lIjogInRlY2hfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ0ZWNoX25hbWUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJjYXRlZ29yeSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInZlbmRvciIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImVyYSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImxpZmVjeWNsZV9hdF9zdHVkeSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogImxpZmVjeWNsZV9jdXJyZW50IiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic3R1ZHlfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJub3RlcyIsICJ0eXBlIjogInN0cmluZyJ9CiAgICAgICAgXQogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJvYnNlcnZhdGlvbnMiLAogICAgICAicGF0aCI6ICJkYXRhL29ic2VydmF0aW9ucy5jc3YiLAogICAgICAic2NoZW1hIjogewogICAgICAgICJmaWVsZHMiOiBbCiAgICAgICAgICB7Im5hbWUiOiAib2JzX2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAic3R1ZHlfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJlbnRpdHlfaWQiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJ0ZWNoX2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAib2JzZXJ2YXRpb25fdHlwZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInllYXJfb2JzZXJ2ZWQiLCAidHlwZSI6ICJ5ZWFyIn0sCiAgICAgICAgICB7Im5hbWUiOiAibWV0cmljX25hbWUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJtZXRyaWNfdmFsdWUiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJjb25maWRlbmNlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibWV0aG9kb2xvZ3lfY29kZSIsICJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgeyJuYW1lIjogInNvdXJjZV9wYWdlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibm90ZXMiLCAidHlwZSI6ICJzdHJpbmcifQogICAgICAgIF0KICAgICAgfQogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAiY29kZXMiLAogICAgICAicGF0aCI6ICJkYXRhL2NvZGVzLmNzdiIsCiAgICAgICJzY2hlbWEiOiB7CiAgICAgICAgImZpZWxkcyI6IFsKICAgICAgICAgIHsibmFtZSI6ICJjb2RlX2lkIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAiY29kZV90eXBlIiwgInR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICB7Im5hbWUiOiAibGFiZWwiLCAidHlwZSI6ICJzdHJpbmcifSwKICAgICAgICAgIHsibmFtZSI6ICJkZWZpbml0aW9uIiwgInR5cGUiOiAic3RyaW5nIn0KICAgICAgICBdCiAgICAgIH0KICAgIH0KICBdCn0K
+{
+  "name": "1998-communicating-business-intelligence-through-comput-0290b1",
+  "title": "Communicating Business Intelligence Through Computer-Telephony Integration",
+  "description": "Aberdeen Group's 1998 study on Computer-Telephony Integration (CTI) documented the shift of CTI from dedicated call centers to enterprise-wide deployment, predicting CTI would redefine on-premise telephony network architecture and significantly impact the PBX market. The 79-page report profiled 16 CTI suppliers across traditional PBX-based and emerging server-based architectures.",
+  "version": "1.0.0",
+  "created": "2026-03-15",
+  "licenses": [{"name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/"}],
+  "contributors": [{"title": "Bill Hills", "role": "author"}],
+  "sources": [{"title": "Wayback Machine archive", "path": "https://web.archive.org/web/19991007165504/http://aberdeen.com:80/ab_reports/cti.htm"}],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv",
+      "schema": {
+        "fields": [
+          {"name": "study_id", "type": "string"},
+          {"name": "title", "type": "string"},
+          {"name": "author", "type": "string"},
+          {"name": "date", "type": "date"},
+          {"name": "type", "type": "string"},
+          {"name": "subject_domain", "type": "string"},
+          {"name": "methodology", "type": "string"},
+          {"name": "source_file", "type": "string"},
+          {"name": "abstract", "type": "string"},
+          {"name": "license", "type": "string"},
+          {"name": "importance", "type": "string"},
+          {"name": "importance_rationale", "type": "string"},
+          {"name": "relevance", "type": "string"},
+          {"name": "relevance_rationale", "type": "string"},
+          {"name": "prescience", "type": "string"},
+          {"name": "prescience_rationale", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv",
+      "schema": {
+        "fields": [
+          {"name": "entity_id", "type": "string"},
+          {"name": "entity_name", "type": "string"},
+          {"name": "entity_type", "type": "string"},
+          {"name": "sector", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "successor", "type": "string"},
+          {"name": "years_active", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv",
+      "schema": {
+        "fields": [
+          {"name": "tech_id", "type": "string"},
+          {"name": "tech_name", "type": "string"},
+          {"name": "category", "type": "string"},
+          {"name": "vendor", "type": "string"},
+          {"name": "era", "type": "string"},
+          {"name": "lifecycle_at_study", "type": "string"},
+          {"name": "lifecycle_current", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv",
+      "schema": {
+        "fields": [
+          {"name": "obs_id", "type": "string"},
+          {"name": "study_id", "type": "string"},
+          {"name": "entity_id", "type": "string"},
+          {"name": "tech_id", "type": "string"},
+          {"name": "observation_type", "type": "string"},
+          {"name": "year_observed", "type": "year"},
+          {"name": "metric_name", "type": "string"},
+          {"name": "metric_value", "type": "string"},
+          {"name": "confidence", "type": "string"},
+          {"name": "methodology_code", "type": "string"},
+          {"name": "source_page", "type": "string"},
+          {"name": "notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "codes",
+      "path": "data/codes.csv",
+      "schema": {
+        "fields": [
+          {"name": "code_id", "type": "string"},
+          {"name": "code_type", "type": "string"},
+          {"name": "label", "type": "string"},
+          {"name": "definition", "type": "string"}
+        ]
+      }
+    }
+  ]
+}

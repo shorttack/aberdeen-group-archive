@@ -1,0 +1,529 @@
+    M     A      R     K      E     T          V    I    E     W      P     O     I    N     T
+
+
+
+
+AberdeenGroup
+                                                                          Volume 12 / Number 9
+                                                                          October 7, 1999
+
+
+
+
+Collaborative Product                               Executive Summary
+Commerce: Delivering
+                                                    Discrete manufacturers are under pressure from
+Product Innovations                                 customers (and the market) to move away from
+at Internet Speed                                   the traditional make-to-stock production model
+                                                    to a build-to-demand model. Many customers
+                                                    are no longer satisfied with mass-produced goods
+A new revolution is starting, involving the way     — they are demanding customization and rapid
+leading-edge discrete manufacturers develop,        delivery of innovative products. Aberdeen pre-
+build, and manage the products that are their       dicts that manufacturing executives will demand
+lifeblood. Having first improved internal effi-     CPC tools to enable their organizations to
+ciencies through innovative software like Enter-    respond to these commercial market pressures.
+prise Resource Planning (ERP) and data min-         Collaborative Product Commerce (CPC) is a
+ing, the industry leaders then gained synergistic   new category of software and services that uses
+advantages of size through acquisitions and         Internet technologies to tie together product
+mergers. Where consolidation did not make           design, engineering, sourcing (including manu-
+sense, Supply Chain Management (SCM)                facturing and purchasing), sales, marketing (and
+improved the effectiveness of entire supply nets.   other staff functions), field services, and cus-
+And to establish and maintain external customer     tomers into a global knowledge net. The major
+delight, Customer Relationship Management           benefits of CPC for discrete manufacturers are:
+(CRM) software has become a requirement for         • Innovating with products customers want and
+just keeping up with the competition. So what           sourcing can deliver: The collaboration
+is next?                                                aspect of CPC software and services allows
+                                                        multiple enterprise constituents and cus-
+Aberdeen research shows that a new category of          tomers to participate on a real-time basis
+software, Collaborative Product Commerce                during product design — thus, islands of
+(CPC), is now emerging, allowing discrete               knowledge can be effectively brought
+manufacturers to once again distinguish them-           together on a global basis. For example, a
+selves on their products and innovations. In            new product that is to be sold worldwide can
+other words, CPC permits discrete manufactur-           be reviewed by regional enterprise execu-
+ers to significantly improve the core processes         tives for legal compliance and localized
+around the management functions associated              marketing issues before the design is final-
+with the complete product life cycle that are the       ized. Note that in the past this type of
+basis of their existence. Discrete manufacturers        review would slow down the product devel-
+that can successfully implement CPC and gain            opment process, but in the world of Inter-
+the benefits will be in a position to dominate          net-based collaboration, it has the potential
+their industries in ways that their laggard com-        to speed it up when managed properly.
+petitors cannot.                                    • Customers can directly interact with the sys-
+                                                        tem: They can define their case-by-case
+                                                        product specifications that are unique or
+                                                        have high engineer-to-order content. The
+                                                        customer directives are then translated into
+                                                        all the required documentation, drawings,
+Page 2
+    sourcing information, etc., to support the          •   Server and storage high-end scalability at
+    manufacturing of the specialized product                price-performance levels that are equivalent
+    that a particular customer needs.                       to less costly low-end hardware; and
+• Tying together the multitude of heterogeneous         •   Business functions delivered as services on
+    and geographically dispersed computing sys-             demand (“apps on tap”) — the ability to pay
+    tems used today to create, build, and service           for usage based upon value without actually
+    a product without requiring the enterprise              licensing the software (or even the underly-
+    to scrap those systems and start anew.                  ing hardware platform) has become a
+    Using the Internet technologies upon which              reality.
+    CPC are based will extend their useful life
+    — and therefore provide the major benefit
+    of leveraging the knowledge developed over          The technologies that are making CPC
+    many years by the enterprise’s (and its sup-
+    pliers’ and their suppliers’) key product           possible have been developed over just
+    experts. Working in tandem, the collabora-          the last two years.
+    tive whole will be more powerful than the
+    individual contributors who must now work
+    on a serial basis.                                  As a result, users do not have to move product
+• Faster time to market: As studies have                information to those who should be actively par-
+    shown, the sooner a new or enhanced prod-           ticipating in the product process life cycle. All
+    uct can be brought to market, its product           parties who should be part of the effort have
+    life cycle profitability potential is greater; it   effective access to the source data over the
+    delights customers to a higher degree; and it       Internet from wherever in the world they sit 
+    gives competitors major headaches as they           hence data is always current and relevant.
+    are faced with the choices of losing market              Just as ERP software brought the various
+    share, innovating on overtime, or cutting           operating groups within an enterprise together
+    price.                                              through the sharing of common information (to
+    The technologies that are making CPC pos-           compete more effectively), so will CPC dramati-
+sible have been developed during the last two           cally change the way products are developed
+years, as the Internet has become a major force         and brought to commercial markets. Discrete
+of change in the way business is conducted.             manufacturers and their information technology
+These technologies include:                             (IT) suppliers (software, services, and hardware)
+• High-speed, reliable, secure communica-               need to actively participate in this major indus-
+    tions to every relevant product expert’s            try transition now — or risk becoming irrelevant
+    desktop;                                            within a few Internet years.
+• Browser-based, standardized User Interface
+    (UI) access to product development data
+    and applications;
+• Java and other object-oriented technologies
+                                                        Collaborative Product Commerce
+    for write-once, deploy-to-many device-              Defined
+    independent applications;
+• URL-style location transparency that allows
+                                                        Collaborative Product Commerce defines a
+    enterprise application integration at a
+                                                        class of software and services that uses Internet
+    loosely coupled application and data storage
+                                                        technologies to permit individuals — no matter
+    level;
+                                                        what role they have in the commercialization of
+• Secure portals for conducting business,
+                                                        a product, no matter what computer-based tools
+    searching for new classes of component and
+                                                        they use, no matter where they are located geo-
+    service suppliers on a global basis — and
+                                                        graphically or within the supply net — to col-
+    inter-enterprise group collaboration;
+
+© 1999 Aberdeen Group, Inc.                                                     Telephone: 617 723 7890
+One Boston Place                                                                      Fax: 617 723 7897
+Boston, Massachusetts 02108                                                          www.aberdeen.com
+                                                                                                           Page 3
+laboratively develop, build, and manage prod-        structure builds upon current platforms used for
+ucts throughout their entire life cycle. Using a     product data management, sourcing, visualiza-
+standard browser, an authorized CPC user can         tion, CAD/CAM, CAE, product modeling,
+review information from an extended-enterprise       document management, structured and unstruc-
+information system “view” that operates across       tured data repositories, and any other tools and
+a dispersed set of heterogeneous product-            services that add value to the product life cycle
+development resources. These resources typi-         process. Professional services firms that under-
+cally will reside in multiple information reposi-    stand the needs of discrete manufacturers, the
+tories and be derived from independently             new wave of CPC products, and the technolo-
+implemented and maintained systems.                  gies of both the Web and integration with
+                                                     existing applications, will build initial CPC infra-
+                                                     structures.
+A key attribute of CPC is a loosely cou-                 Figure 1 illustrates how CPC fits within
+                                                     the context of today’s enterprise application
+pled integration of data and application             infrastructure.
+functionality — a unifying data model
+that does not rely on data commonality               CPC Solves Real Problems
+for individuals to collaborate.
+                                                     Aberdeen believes the overarching benefit of
+                                                     CPC for the discrete manufacturing industry to
+     CPC binds together all of the business func-    be that it allows experienced, knowledgeable,
+tionality and resources that work within the         commercial-savvy enterprise executives to focus
+product and process life cycle — from cradle to      on the product process life cycle. It will help
+grave. This breadth is made possible through         enterprise executives to once again take a hands-
+the use of collaborative data management struc-      on approach to competing on timely product in-
+tures within a CPC-based information architec-       novation and product-related customer satisfac-
+ture. The reality is that the industry is not        tion. A fundamental problem CPC solves is that
+moving to a common data model. But open,             senior executives are demanding tools to allow
+object-oriented interfaces from one applica-         them to become more involved with the product
+tion’s data management system can be used to         development and life cycle management side of
+reference the relevant data to another applica-      their business. CPC is the first product process
+tion. For example, the weight of the metal used      approach to use advances in Internet and data
+in a product can be transferred from one design
+application to others that might need it for tasks   Figure 1: Connecting CPC to Enterprise Resources
+such as costing, component assembly, sourcing,
+etc. And collaborative databases can provide
+                                                                             ERP
+information about any aspect of the product
+throughout its entire life cycle. But all informa-
+tion repositories must have Internet “visibility”
+and be able to be universally accessed regardless                            CPC
+of the source location to support the numerous
+and varied commercial aspects of the product.                     SCM                       CRM
+     CPC products can be used to build an
+extended enterprise infrastructure — required
+for the next generation of electronic-based
+commerce — for the collaboration of product
+                                                                                Source: Aberdeen Group, October 1999
+development and management. The CPC infra-
+
+© 1999 Aberdeen Group, Inc.                                                   Telephone: 617 723 7890
+One Boston Place                                                                       Fax: 617 723 7897
+Boston, Massachusetts 02108                                                          www.aberdeen.com
+Page 4
+management technologies to allow managers to          tial of yielding a more significant cost saving
+directly review and visualize their enterprise’s      advantage over any of the downstream manu-
+products no matter what state the product is in       facturing-and-distribution cost savings efforts.
+— or in what form the data is maintained.                  In addition, CPC will assist discrete manu-
+                                                      facturers in lowering their in-the-field product
+                                                      life cycle costs. By designing products better
+Nearly 80% of a product’s costs are                   and by quickly responding to customer feedback
+                                                      and warranty claims on product problems, dis-
+embedded by the time that product is                  crete manufacturers will be better able to
+tossed over-the-wall to manufacturing.                reduce the cost of problems discovered once
+                                                      volume shipments begin. And these costs can
+                                                      be substantial (including the tarnishing of a
+     Aberdeen views CPC as providing Internet-        good reputation), as any manufacturer that has
+based tools that discrete manufacturers need to       had to initiate a product recall can attest.
+collapse the time it takes to turn the intellectual
+property of new product ideas into deliverable,
+commercially viable product realities. CPC also       It’s all about getting innovative product
+addresses the equally important issue that a          to market faster — exploiting the
+product’s design locks in costs that persist and
+cannot be removed throughout its full life cycle.     Internet to collapse time and distance.
+     Companies that adopt CPC will be able to
+get their innovative products to market faster
+than the competition. Superior first-strike                In summary, Aberdeen considers CPC to
+capability generally translates into market share     advantageously address the following challenges
+and profitability gains vis-à-vis the competition     for the discrete manufacturing environment:
+— being first to market with a new product re-
+mains a key advantage. However, unless a con-         •   Executive participation: Every executive
+tinual volley of customer-driven, market-savvy            within the enterprise who is responsible for
+innovations can be released in a timely and effi-         the management of a product has visibility
+cient fashion — a process that can be facilitated         to all information about the product,
+by CPC tools — market dominance will eventu-              including graphical and visual, throughout
+ally flow to aggressive competitors. And note             its entire life cycle — from concept to
+that in the near future a discrete manufacturer           retirement;
+that falls behind its competitors will desperately    •   CPC aids in eliminating unnecessary em-
+need CPC tools to catch up and attempt to leap-           bedded costs of impractical-to-manufacture
+frog the market leader. In short, the realities of        or -use designs;
+the competitive commercial marketplace will           •   Time-to-market — more rapidly design new
+drive enterprises to CPC relatively quickly.              products and release to sourcing with fewer
+     Aberdeen research indicates that nearly              unanticipated show-stopper delays;
+80% of a product’s costs are built-in by the time     •   Managing multiple layers of suppliers. Dis-
+that product is tossed over-the-wall to manufac-          crete manufacturers either contract with
+turing. This means that no matter how efficient           others who contract with others (you get the
+a discrete manufacturing enterprise is with ERP           idea) to supply parts or they are somewhere
+and SCM initiatives, such transaction-based               within the recombinant supply chain them-
+applications only assist in lowering the remain-          selves. CPC will allow all of these enterprise
+ing 20% of a product’s cost. By Aberdeen’s cal-           participants to collaborate during the entire
+culations, bringing efficiencies into the engi-           product life cycle without mandating
+neering and design efforts today has the poten-           homogenous systems;
+
+
+© 1999 Aberdeen Group, Inc.                                                   Telephone: 617 723 7890
+One Boston Place                                                                    Fax: 617 723 7897
+Boston, Massachusetts 02108                                                        www.aberdeen.com
+                                                                                                              Page 5
+•   Proactively enlisting the input and recom-        ect-only hardware and software licensing acqui-
+    mendations of experts who are typically           sition costs.
+    locked outside the ongoing product devel-              A partial list of current types of software
+    opment process because of a lack of ability       that will be reengineered to be part of the CPC
+    to participate except during formal, time-        category includes:
+    sequenced phase reviews;                          • Product Data Management (PDM);
+•   Facilitating product information exchange:        • Computer Aided Design/Manufacturing
+    Product developers have always wanted                  (CAD/CAM);
+    best-in-class tools to assist them in per-        • Computer Aided Engineering (CAE);
+    forming their specific tasks. As a result,        • Manufacturing Process Planning;
+    heterogeneous systems and data models             • Sourcing — Component Supplier Manage-
+    containing a product history in electronic             ment (CSM);
+    form cannot be easily exchanged. The in-          • Manufacturing Planning;
+    dustry is not going to a one-size-fits-all data   • Visualization;
+    model. CPC will allow individual contribu-        • Process Modeling;
+    tors to work with their chosen tools while        • Field Service;
+    exchanging ideas and information with oth-        • Warranty Repair and Upgrade; and
+    ers who do not know the intricacies of their      • Maintenance Repair & Operation (MRO).
+    tool.                                                  Full-service professional services firms that
+                                                      combine their expertise in both product man-
+                                                      agement planning and the relatively new areas
+CPC Technology Supplier Categories                    of designing and implementing extranets and
+                                                      enterprise portals will be in an excellent position
+                                                      to transfer these skills to the CPC market. Note
+     Both existing suppliers and new startups         that due to both the numerous collaboration
+that “get it” will provide CPC products and           links that discrete manufacturers will desire and
+services. Current application software suppliers      the cultural shift required for the commercial
+will either modify their current products to al-      supply net, there will be more than enough work
+low for Internet-based collaboration or develop       to keep the professional services suppliers busy
+an entirely new overarching architecture popu-        assisting their clients.
+lated with compatible component products.                  Aberdeen expects to see suppliers of techni-
+CPC software startups will first create an archi-     cal workstations, servers, and the supporting
+tectural vision; build a framework; and then at-      infrastructure middleware and services aggres-
+tempt to recruit allies to build the content to       sively promoting the CPC vision — and the
+make the framework a reality. Figure 2 depicts        ability of their companies to provide solutions
+a logical view of the product-centric entry points
+ from either inside or outside the corporation       Figure 2: CPC Product Collaboration Entry Points
+ to the CPC collaboration infrastructure.
+                                                                                   PDM
+     A key question for all of the CPC software
+providers will be “Which products do I license                         Sourcing               Visualization
+
+and which do I sell as a service?” In a collabora-
+tive environment, acquiring applications from a                   Product                          Process
+software supplier as a service may be more ef-                    Planning
+                                                                                  CPC              Modeling
+
+fective than licensing the products directly. This
+approach, commonly referred to as “apps-on-                             CAD/                    Lifecycle
+
+tap” — a key characteristic of next-generation                          CAM
+                                                                                    Mfg
+                                                                                                Support
+
+commerce — would allow multiple organiza-                                         Planning
+
+tions in the supply web to access the same appli-
+                                                                                       Source: Aberdeen Group, October 1999
+cations while avoiding up-front or specific proj-
+
+© 1999 Aberdeen Group, Inc.                                                       Telephone: 617 723 7890
+One Boston Place                                                                             Fax: 617 723 7897
+Boston, Massachusetts 02108                                                              www.aberdeen.com
+Page 6
+for rapid implementation and global support.                                         creations into the channel faster. Aberdeen
+     Finally, Aberdeen has already tracked the                                       anticipates that CPC will provide the opportu-
+entrance of a new kind of supplier to this mar-                                      nity for those responsible for product integra-
+ket, which we refer to as “Internet product por-                                     tion to explore various component detail
+tal and content management providers.” This                                          options resulting in assemblies that are easier
+new class of player can provide secure, neutral                                      and less expensive to produce and maintain.
+portal sites for all parties participating in the                                        CPC also addresses the need for designers
+product development effort, as well as maintain                                      to work within fabrication requirements and
+document files and provide content (and links to                                     limitations. CPC will permit continual designer-
+other content providers) specifically tailored to                                    requirements and supplier feedback dialogs to
+the needs of the discrete manufacturing indus-                                       take place at Internet speeds.
+try. Aberdeen believes that this new type of
+commercial entrant will be a significant catalyst
+in the desire on the part of design, engineering,                                    With so much product-related activity
+and sourcing departments within an enterprise
+to implement CPC class software as quickly as                                        happening outside the product creator’s
+possible.                                                                            domain, the question is how to provide
+                                                                                     visibility to gain additional expert per-
+                                                                                     spective.
+Why the CEO Will
+Mandate CPC
+                                                                                          With the many relevant issues that must be
+                                                                                     reviewed outside any one product creator’s spe-
+Aberdeen research shows that savvy product de-
+                                                                                     cific domain for profitably conducting business
+sign relies heavily on the use of components and
+                                                                                     — the question is how to provide visibility and
+that those components are frequently sourced
+                                                                                     coordination of the efforts of so many players
+from external suppliers. New product designs
+                                                                                     both inside and outside the enterprise. It is no
+often necessitate changes to the supplied com-
+                                                                                     longer viable to continue to architect products in
+ponents. CPC presents the opportunity for
+                                                                                     a vacuum. Each of the designated participating
+manufacturers to work even more closely with
+                                                                                     players has valuable experience and domain
+their suppliers and in new commercial relation-
+                                                                                     expertise. All available knowledge must be
+ships to develop mutually agreeable (and pro-
+                                                                                     brought to bear during the product development
+ducible) products — thereby moving innovative
+                                                                                     and commercialization stages — even if it
+                                                                                     requires just a minimal amount of time from an
+Figure 3: Partner, Supplier, and Customer Collaboration
+                                                                                     expert in a specific area. For example, fabrica-
+                                 Customer
+                                                 Design                              tors can often provide valuable insight and sug-
+                                                Services
+                Product
+                Modeling                                                             gestions as to how design variations might be
+                                                                                     easier or perhaps cheaper to produce and utilize
+                Service                                             Component
+                                                                     Supplier
+
+                                                                                     in final assembly if they are consulted at various
+                                       Internet
+                                                                                     stages of product development review. Follow-
+              ERP
+                                        Internet
+                                       Extranet
+                                       Extranet
+                                       Intranet
+                                        Intranet                         Assembler   ing are some examples of expertise areas that
+              CPC
+                                                                                     need to be involved in the product life cycle to
+                                                                                     ensure best form, fit, function, and serviceability:
+  SCM                      CRM                             Fabrication
+                                                             Service
+
+                                                                                     • Executives can comprehensively track prof-
+ Originating Product Manufacturer
+                                            Source: Aberdeen Group, October 1999
+                                                                                          itability during the product life cycle,
+                                                                                          extending beyond the costs of producing
+
+
+© 1999 Aberdeen Group, Inc.                                                                                   Telephone: 617 723 7890
+One Boston Place                                                                                                    Fax: 617 723 7897
+Boston, Massachusetts 02108                                                                                        www.aberdeen.com
+                                                                                                 Page 7
+    product and into the lifetime costs of sup-     possibilities the universal connectivity the Inter-
+    porting and retaining customers;                net provides. Executives must become comfort-
+•   Engineering and design groups can concur-       able that information can be secured and that
+    rently work on product-related issues using     the Web is a new channel for doing business. It
+    different tools and from different              will also be difficult to adjust to sharing detailed
+    geographies;                                    product information with partners, suppliers,
+•   Manufacturing planning must be able to          and even competitors. The Internet is the cata-
+    determine the manufacturability of new          lyst driving fundamental changes in the way
+    products;                                       companies do business  embrace it and
+•   Strategic customers should have a say in        prosper.
+    what they desire in new product                      Aberdeen research continuously finds that
+    enhancements;                                   the single most important factor for implemen-
+•   Field service and product support can con-      tation success of any significant enterprise tech-
+    tribute to the process by signaling early       nology-transition initiative is senior manage-
+    warnings of product flaws or harder-to-         ment support. Only the executive staff has the
+    service designs with real-life product          authority to quickly overcome all of the
+    practicalities;                                 organizational disagreements and business pol-
+•   Sales can provide insight into the require-     icy trade-offs required to achieve a successful
+    ments of prospects and competitors’             outcome in a timely manner. Any large enter-
+    customers;                                      prise project is fraught with potential project-
+•   Procurement organizations can assist with       delaying decisions — key executives must
+    strategic sourcing requirements and vendor      streamline that process. Only their direct
+    selection of intended component suppliers       involvement and rapid decision-making will
+    earlier — shortening the time from final        keep the project focused and on-track to meet
+    design release to prototype production;         the goals of the board. And implementing a
+•   Marketing can more easily and effectively       CPC-based information infrastructure will
+    communicate anticipated product modifica-       require this senior management attention if it is
+    tions and additional understanding of the       to be successful. Senior management must
+    competition’s offerings;                        actively support CPC implementations with
+•   Finance can provide cost tracking informa-      their actions — not just communiqués.
+    tion as well as monitor project budgets and
+    product line profitability results; and
+•   HR can maintain valuable skills inventory       No single entity can go it alone —
+    and personnel availability for project
+    participation.                                  partnering is key.
+
+    In the end, CPC involves getting all of the
+appropriate resources available to exert influ-          Additionally, Aberdeen research points out
+ence and provide expertise during each stage of     that no single entity can go it alone. Partnering
+the product life cycle.                             is the key. Here again it requires executive
+                                                    involvement — both from suppliers and users —
+                                                    to build mutually beneficial relationships based
+Key Implementation and                              upon trust with partners in their commercial
+                                                    environments.
+Operational Challenges                                   On the operational side, commercial trading
+                                                    partnerships are critical to achieving ongoing
+The first but perhaps least obvious challenge for   market leadership and above-average profit-
+the manufacturer is to strategically commit to      ability. CPC is about bringing together all of the
+the Internet — a commitment to explore the          knowledge necessary to strengthen these rela-
+
+© 1999 Aberdeen Group, Inc.                                                  Telephone: 617 723 7890
+One Boston Place                                                                    Fax: 617 723 7897
+Boston, Massachusetts 02108                                                        www.aberdeen.com
+Page 8
+tionships from a product design, development,        in making better decisions — and giving greater
+and sourcing perspective. Everybody will make        credit to those who make brilliant innovations.
+missteps in this early adoptive phase — but ini-     Such cultural changes will be difficult in many
+tial mistakes must (and can) be quickly rectified.   enterprises’ engineering environments — but a
+And Aberdeen notes that CPC technology ad-           new and better way of developing innovative
+dresses some of the flexibility needs for poten-     new products requires a new culture of collabo-
+tially changing partners over time to maximize       ration.
+the commercial benefits.
+     CPC represents a collaborative environ-
+ment. The challenge will be for someone to be        Aberdeen Summary Observations
+in charge. That means establishing processes
+and responsibility entities that allow for the
+breakdown of organizational barriers while con-      CPC employs the Internet to collapse time and
+tinuously focusing on the product.                   distance from the product process lifecycle equa-
+                                                     tion. Now all parties involved with a product’s
+                                                     design, manufacture, distribution, and service and
+                                                     support can work in a collaborative fashion.
+Successful discrete manufacturers must
+                                                     Designers can interactively share creative ideas;
+make strategic and tactical commit-                  engineers can concurrently work on individual
+                                                     modules that are part of a common assembly;
+ments to the Internet business model.                procurement can search out appropriate sourcing
+                                                     partners; manufacturing can be readying neces-
+                                                     sary tooling and production capacity; and, most
+     Security will be a key issue. Because prod-     importantly, the customer can be in on the entire
+ucts are the lifeblood of every discrete manufac-    process from the onset. With CPC, discrete
+turer, there will be an emotional as well as in-     manufacturers will be regaining control of their
+tellectual concern about trusting so much busi-      most valuable corporate asset — their product
+ness-critical information on the World Wide          and its complete process life cycle.
+Web, where hackers, corporate spies, and dis-            Aberdeen research shows that many of the
+gruntled employees may try to misappropriate         tools for enabling CPC are tested and ready for
+data. However, Aberdeen believes that security       general implementation. This availability repre-
+technology is at a high enough level to protect      sents a point in the growth of this class of soft-
+those participating in product collaboration.        ware that denotes the transition from early
+More importantly, Aberdeen research show that        adopters’ experimentation to general implemen-
+the advantages in speed of development (and          tation by profit-motivated industry leaders —
+time to market) and higher quality product           crossing the chasm. For software, services, and
+design will be traded-off by corporate manage-       infrastructure suppliers, this technological
+ment for an increase in the risk of a security       viability represents a time of rapid growth and
+breach. Finally, the management processes that       intense competition as rivals strive to become
+can be put in place by experienced professional      dominant suppliers.
+services firms are more effective in maintaining         Aberdeen believes that this readiness signals
+a secure collaborative environment than any          a call to action and opportunity. CPC will help
+technology can ever be.                              discrete manufacturers ascend to the next level
+     Enterprises must be able to institute a cul-    of competitiveness by dramatically reducing the
+tural change across their extended organizations     time and associated costs of delay and design
+on a global basis, as more of the product devel-     rework when introducing a new product.
+opment and management process becomes visi-          Aberdeen encourages manufacturers to con-
+ble. The enterprise culture must change from         tinue to exploit the cost-saving initiatives of the
+placing blame on individuals to supporting them      transactional systems (ERP, SCM, CRM) and
+
+© 1999 Aberdeen Group, Inc.                                                  Telephone: 617 723 7890
+One Boston Place                                                                   Fax: 617 723 7897
+Boston, Massachusetts 02108                                                       www.aberdeen.com
+                                                                                           Page 9
+begin leveraging those assets that get new and         One of the objectives of this Market View-
+innovative products to market more quickly.       point is to help convince industry decision-
+                                                  makers and influencers that we should rally
+                                                  around the term Collaborative Product Com-
+CPC will bring executives back to the             merce to describe the new class of products and
+                                                  services that are now being implemented by
+thrill of product development and                 leading-edge supply nets. But Aberdeen recog-
+innovation.                                       nizes that this nomenclature will be extended as
+                                                  additional software is encapsulated in future
+                                                  product development and management models.
+    Users and suppliers all agree that the future          Now with CPC senior executives —
+of collaborative product development and          from  the  chairman on down — can be actively
+product life cycle management, which CPC          involved  in managing product innovation and
+enables, is where we are going. But we still need product life cycle once more. Aberdeen
+to agree on the common terms to communicate research shows that as executives move up the
+our vision and the details of how we plan to im- ranks of discrete manufacturing companies they
+plement it. Aberdeen, in agreement with other miss the ability to be as intimately involved as
+leading market research firms and industry sup- they once were. And it is usually the case that
+pliers, believes that Collaborative Product       this hands-on involvement is what most often
+Commerce (CPC) best describes the overall         made them successful in the first place. CPC
+functionality that is being provided by a new,    will bring the thrill of product development and
+emerging category of software products today.     innovation back  finally a corporate asset that
+                                                  can be managed by the CEO.
+
+
+
+
+© 1999 Aberdeen Group, Inc.                                              Telephone: 617 723 7890
+One Boston Place                                                               Fax: 617 723 7897
+Boston, Massachusetts 02108                                                   www.aberdeen.com
+Page 10
+
+
+
+
+Aberdeen Group, Inc.          Aberdeen Group is a computer and communications
+One Boston Place              research and consulting organization closely monitoring
+Boston, Massachusetts         enterprise-user needs, technological changes and market
+02108                         developments.
+USA                           Based on a comprehensive analytical framework,
+                              Aberdeen provides fresh insights into the future of
+Telephone: 617 723 7890       computing and networking and the implications for users
+Fax: 617 723 7897             and the industry.
+www.aberdeen.com
+                              Aberdeen Group performs specific projects for a select
+© 1999 Aberdeen Group, Inc.   group of domestic and international clients requiring
+All rights reserved           strategic and tactical advice and hard answers on how to
+October 1999                  manage computer and communications technology.
+

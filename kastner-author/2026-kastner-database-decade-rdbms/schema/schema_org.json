@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "The Database Decade: How Relational Databases, and the Stopwatch I Held to Them, Became the Best Work of My Aberdeen Years",
+  "description": "A first-person synthesis of the RDBMS era through the lens of audited performance benchmarking — from the 1985 DebitCredit paper and the TPC through the client-server vendor wars (Oracle, Informix, Sybase, Ingres) to the x86/Linux endgame. Argues the database was the most consequential enterprise technology of Kastner's career.",
+  "creator": {
+    "@type": "Person",
+    "name": "Peter S. Kastner"
+  },
+  "datePublished": "2026-07-14",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ]
+}

@@ -1,1 +1,124 @@
-IyBDYWJsZSBhbmQgVGVsY28gQ29tcGFuaWVzIEJhdHRsZSBmb3IgSG9tZSBJbnRlcm5ldCBHYXRld2F5IGFuZCBOZXR3b3JrCgo+IEFyY2hpdmVkIGZyb206IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8yMDAzMDIxMjE4MDg0Ny9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9hYl9hYnN0cmFjdHMvMjAwMi8wNi8wNjAyMDAxMy5odG0KPiBPcmlnaW5hbCBwdWJsaWNhdGlvbiBkYXRlOiBKdW5lIDEzLCAyMDAyCj4gQXV0aG9yczogUnVzcyBDcmFpZyBhbmQgUGV0ZXIgS2FzdG5lcgoKLS0tCgojIyBPcmlnaW5hbCBEb2N1bWVudCBUZXh0CgoqKkluU2lnaHQ6KioKKipDYWJsZSBhbmQgVGVsY28gQ29tcGFuaWVzIEJhdHRsZSBmb3IgSG9tZSBJbnRlcm5ldCBHYXRld2F5IGFuZCBOZXR3b3JrKioKCipKdW5lIDEzLCAyMDAyKgoKQ2FibGUgY29tcGFuaWVzLCBmYWNpbmcgdGhlIGRhdW50aW5nIHRhc2sgb2YgcmVjb3ZlcmluZyBodWdlIGNhcGl0YWwgaW52ZXN0bWVudHMgZnJvbSBzdWJzY3JpYmVycyDigJQgb25lIG1vbnRoIGF0IGEgdGltZSDigJQgYXJlIHJhcGlkbHkgcm9sbGluZyBvdXQgaGlnaC1tYXJnaW4gcHJvZHVjdHMgc3VjaCBhcyBob21lIG5ldHdvcmtpbmcgc2VydmljZXMgdG8gY29tcGxlbWVudCB0aGVpciBicm9hZGJhbmQgb2ZmZXJpbmdzIGFuZCBib29zdCByZXZlbnVlcy4KCkF0IHRoZSBzYW1lIHRpbWUsIHRoZXkgZmFjZSBjaGFsbGVuZ2VzIGZyb20gdGVsY28gcHJvdmlkZXJzIG9mZmVyaW5nIHNpbWlsYXIgInNoYXJlZCBnYXRld2F5IiBzZXJ2aWNlcyB0aGF0IGVuYWJsZSBtdWx0aXBsZSBwb2ludHMgaW4gYSBob21lIG9yIHNtYWxsIGJ1c2luZXNzIGVudmlyb25tZW50IHRvIHNoYXJlIGEgc2luZ2xlIGJyb2FkYmFuZCBjb25uZWN0aW9uLgoKVGhpcyBhY3Rpdml0eSBmb3Jlc2hhZG93cyBhIGxvbmctdGVybSBtYXJrZXQgYmF0dGxlIGJldHdlZW4gY2FibGUgYW5kIHRlbGNvIHByb3ZpZGVycyBvdmVyIG5vdCBqdXN0IHRoZSBkZWxpdmVyeSBvZiBicm9hZGJhbmQgYW5kIGhvbWUgbmV0d29ya2luZyBzZXJ2aWNlcywgYnV0IG92ZXIgdGhlIGV2ZW50dWFsIGNvbnZlcmdlbmNlIG9mIHBlcnNvbmFsIGNvbXB1dGluZywgY29uc3VtZXIgZWxlY3Ryb25pY3MsIGFuZCB2aWRlbyBzZXJ2aWNlcy4KCkluIHRoaXMgSW5TaWdodCwgQWJlcmRlZW4gZXhhbWluZXMgd2hhdCBjYWJsZSBhbmQgdGVsY28gcHJvdmlkZXJzIGFyZSBkb2luZyB0byBkaWZmZXJlbnRpYXRlIHRoZW1zZWx2ZXMgaW4gYSBtYXJrZXQgdGhhdCB3aWxsIGJlY29tZSBtb3JlIGNvbXBldGl0aXZlLCBob3cgbGVhZGluZyBoYXJkd2FyZSB2ZW5kb3JzIGFyZSBlbmFibGluZyB0aGVzZSBuZXcgc2VydmljZXMgdG8gdGFrZSBzaGFwZSwgYW5kIHdoYXQgdGhlIGltcGxpY2F0aW9ucyBhcmUgZm9yIHlvdW5nIHN1cHBsaWVycyBsb29raW5nIHRvIHN1Y2NlZWQgaW4gdGhpcyBlbnZpcm9ubWVudC4KCipSdXNzIENyYWlnIGFuZCBQZXRlciBLYXN0bmVyKgoKKkNsaWNrIGhlcmUgdG8gcmVhZCB0aGlzIHJlcG9ydCoKCmhvbWUgbmV0d29ya2luZywgY2FibGUgY29tcGFuaWVzLCB0ZWxjb3MsIHZpZGVvLCBJbnRlcm5ldCB0ZWxlcGhvbnksIFBlcnNvbmFsIEluZm9ybWF0aW9uIFRlY2hub2xvZ3kgYW5kIFNlbWljb25kdWN0b3JzCgotLS0KCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAyIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuClVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMi1jYWJsZS1hbmQtdGVsY28tY29tcGFuaWVzLWJhdHRsZS1mb3ItaG9tZS1pbnRlcm5ldC0yYmFhMGIgfAp8IHRpdGxlIHwgQ2FibGUgYW5kIFRlbGNvIENvbXBhbmllcyBCYXR0bGUgZm9yIEhvbWUgSW50ZXJuZXQgR2F0ZXdheSBhbmQgTmV0d29yayB8CnwgYXV0aG9yIHwgUnVzcyBDcmFpZywgUGV0ZXIgS2FzdG5lciB8CnwgZGF0ZSB8IDIwMDItMDYtMTMgfAp8IHR5cGUgfCBpbnNpZ2h0IHwKfCBzdWJqZWN0X2RvbWFpbiB8IGJyb2FkYmFuZC1ob21lLW5ldHdvcmtpbmcgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIGNvbXBldGl0aXZlLXByb2ZpbGluZyB8Cnwgc291cmNlX2ZpbGUgfCAyMDAyIENhYmxlIGFuZCBUZWxjbyBDb21wYW5pZXMgQmF0dGxlIGZvciBIb21lIEludGVybmV0IEdhdGV3YXkgYW5kIE5ldHdvcmsucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKQ2FibGUgYW5kIHRlbGNvIHByb3ZpZGVycyBhcmUgY29tcGV0aW5nIHRvIGNhcHR1cmUgaGlnaC1tYXJnaW4gaG9tZSBuZXR3b3JraW5nIGFuZCBnYXRld2F5IHNlcnZpY2VzIGF0b3AgdGhlaXIgYnJvYWRiYW5kIGluZnJhc3RydWN0dXJlIGludmVzdG1lbnRzIGluIDIwMDIuIEFiZXJkZWVuIGFuYWx5emVzIGhvdyBsZWFkaW5nIGhhcmR3YXJlIHZlbmRvcnMgYXJlIGVuYWJsaW5nIHNoYXJlZCBnYXRld2F5IHNlcnZpY2VzIGFuZCBwcmVkaWN0cyBhIGxvbmctdGVybSBjb252ZXJnZW5jZSBiYXR0bGUgYmV0d2VlbiBjYWJsZSBhbmQgdGVsY28gb3ZlciBicm9hZGJhbmQgZGVsaXZlcnksIGhvbWUgbmV0d29ya2luZywgcGVyc29uYWwgY29tcHV0aW5nLCBjb25zdW1lciBlbGVjdHJvbmljcywgYW5kIHZpZGVvIHNlcnZpY2VzLiBUaGUgc3R1ZHkgZXhhbWluZXMgZGlmZmVyZW50aWF0aW9uIHN0cmF0ZWdpZXMgYW5kIGltcGxpY2F0aW9ucyBmb3IgZW1lcmdpbmcgc3VwcGxpZXJzLgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgaGlnaCB8IFdyaXR0ZW4gYXQgdGhlIGluZmxlY3Rpb24gcG9pbnQgb2YgbWFzcy1tYXJrZXQgYnJvYWRiYW5kIGFkb3B0aW9uLCB0aGlzIHN0dWR5IGFjY3VyYXRlbHkgbWFwcGVkIHRoZSBjb21wZXRpdGl2ZSBkeW5hbWljcyB0aGF0IHdvdWxkIGRlZmluZSB0aGUgbmV4dCBkZWNhZGUgb2YgY29uc3VtZXIgaW50ZXJuZXQgaW5mcmFzdHJ1Y3R1cmUuIEFiZXJkZWVuJ3MgaWRlbnRpZmljYXRpb24gb2YgdGhlIGNvbnZlcmdlbmNlIGJhdHRsZSB3YXMgYWhlYWQgb2YgbWFpbnN0cmVhbSBhbmFseXNpcy4gfAp8ICoqUmVsZXZhbmNlKiogfCBoaWdoIHwgVGhlIGNhYmxlIHZzLiB0ZWxjbyBicm9hZGJhbmQgYmF0dGxlLCBjb252ZXJnZW5jZSBvZiBQQy9DRS92aWRlbywgYW5kIGhvbWUgZ2F0ZXdheSBzdHJhdGVnaWVzIGFyZSBhbGwgZGlyZWN0bHkgcmVsZXZhbnQgdG8gY3VycmVudCBkZWJhdGVzIGFib3V0IElTUCBjb21wZXRpdGlvbiwgc3RyZWFtaW5nLCBjb3JkLWN1dHRpbmcsIGFuZCBzbWFydCBob21lIGVjb3N5c3RlbXMuIFRoZSBzdHJ1Y3R1cmFsIGFuYWx5c2lzIHJlbWFpbnMgYXBwbGljYWJsZS4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgaGlnaCB8IEFiZXJkZWVuJ3MgcHJlZGljdGlvbiBvZiBhIGxvbmctdGVybSBjYWJsZS12cy10ZWxjbyBjb252ZXJnZW5jZSBiYXR0bGUgb3ZlciBicm9hZGJhbmQvaG9tZSBuZXR3b3JraW5nL3ZpZGVvIHByb3ZlZCBoaWdobHkgYWNjdXJhdGU6IGNhYmxlIHVsdGltYXRlbHkgZG9taW5hdGVkIHJlc2lkZW50aWFsIGJyb2FkYmFuZCB3aGlsZSB0ZWxjb3Mgc2hpZnRlZCB0byBmaWJlciBhbmQgNUcgaG9tZSBpbnRlcm5ldCwgYW5kIHRoZSBjb252ZXJnZW5jZSBvZiBQQy9DRS92aWRlbyBtYXRlcmlhbGl6ZWQgYXMgc3RyZWFtaW5nIGFuZCBzbWFydCBob21lIGVjb3N5c3RlbXMuIHwKCiMjIyBQcmVzY2llbmNlIERldGFpbAoKKipQcmVkaWN0aW9uIDE6KiogTG9uZy10ZXJtIGNvbnZlcmdlbmNlIGJhdHRsZSBzY29wZQotICoqQ2xhaW1lZDoqKiBCYXR0bGUgb3ZlciBicm9hZGJhbmQgKyBob21lIG5ldHdvcmtpbmcgKyBwZXJzb25hbCBjb21wdXRpbmcgKyBjb25zdW1lciBlbGVjdHJvbmljcyArIHZpZGVvCi0gKipZZWFyOioqIDIwMDIKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBoaWdoCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogVmlkZW8gY29udmVyZ2VuY2UgbWF0ZXJpYWxpemF0aW9uCi0gKipSZXN1bHQ6KiogU3RyZWFtaW5nIHNlcnZpY2VzIChOZXRmbGl4LCBIdWx1LCBBbWF6b24gUHJpbWUpIGNvbnZlcmdlZCB2aWRlbyBvbnRvIGJyb2FkYmFuZCBpbmZyYXN0cnVjdHVyZTsgY29yZC1jdXR0aW5nIGFjY2VsZXJhdGVkIGZyb20gMjAxMwotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogQWxsIGZpdmUgZG9tYWlucyBuYW1lZCBieSBBYmVyZGVlbiBtZXJnZWQgaW50byBhIHNpbmdsZSBwbGF0Zm9ybSBiYXR0bGU7IGNhYmxlIGRvbWluYXRlZCBicm9hZGJhbmQgZGVsaXZlcnk7IHRlbGNvcyBwaXZvdGVkIHRvIGZpYmVyIGFuZCA1RyBob21lIGludGVybmV0CgoqKlByZWRpY3Rpb24gMjoqKiBDYWJsZSBicm9hZGJhbmQgbWFya2V0IHBvc2l0aW9uCi0gKipDbGFpbWVkOioqIENhYmxlIHdpbGwgZG9taW5hdGUgcmVzaWRlbnRpYWwgYnJvYWRiYW5kIGRlbGl2ZXJ5Ci0gKipZZWFyOioqIDIwMDIKLSAqKkNvbmZpZGVuY2UgYXQgdGltZToqKiBtZWRpdW0KCioqQWN0dWFsIE91dGNvbWUgMjoqKiBDYWJsZSBicm9hZGJhbmQgbWFya2V0IGRvbWluYW5jZSBvdXRjb21lCi0gKipSZXN1bHQ6KiogQ2FibGUgZW1lcmdlZCBhcyBkb21pbmFudCByZXNpZGVudGlhbCBicm9hZGJhbmQgcHJvdmlkZXIgYnkgMjAxMjsgRFNMIGRlY2xpbmVkOyB0ZWxjb3Mgc2hpZnRlZCB0byBmaWJlciAoRmlPUywgVS12ZXJzZS9GaWJlcikKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFUuUy4gY2FibGUgYnJvYWRiYW5kIHN1YnNjcmliZXIgc2hhcmUgZXhjZWVkZWQgdGVsY28gRFNMIGJ5IDIwMDcgYW5kIGhhcyBncm93biBzaW5jZQoKKipQcmVkaWN0aW9uIDM6KiogRW1lcmdpbmcgc3VwcGxpZXIgbWFya2V0IG91dGxvb2sKLSAqKkNsYWltZWQ6KiogQ2hhbGxlbmdpbmcgZW52aXJvbm1lbnQgZm9yIHlvdW5nIHN1cHBsaWVycyB0cnlpbmcgdG8gc3VjY2VlZCBpbiB0aGlzIG1hcmtldAotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDM6KiogRW1lcmdpbmcgc3VwcGxpZXIgb3V0Y29tZQotICoqUmVzdWx0OioqIE1vc3Qgc21hbGwgaG9tZSBnYXRld2F5L25ldHdvcmtpbmcgc3RhcnR1cHMgd2VyZSBhY3F1aXJlZCBvciBmYWlsZWQ7IG1hcmtldCBjb25zb2xpZGF0ZWQgYXJvdW5kIENpc2NvIChMaW5rc3lzKSwgTmV0Z2VhciwgRC1MaW5rLCBhbmQgY2Fycmllci1vd25lZCBDUEUKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIEFiZXJkZWVuJ3MgY2F1dGlvbiBwcm92ZWQgd2VsbC1mb3VuZGVkOyBzbWFsbCBlbnRyYW50cyBjb3VsZCBub3Qgc3Vydml2ZSBhZ2FpbnN0IE1TTy1jb250cm9sbGVkIENQRSBlY29zeXN0ZW0KCiMjIyBFbnRpdGllcyBSZWZlcmVuY2VkICg1KQoKfCBFbnRpdHkgfCBUeXBlIHwgU3RhdHVzIHwgU3VjY2Vzc29yIHwKfC0tLS0tLS0tfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLXwKfCBDYWJsZSBDb21wYW5pZXMgKE1TT3MpIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgVGVsY28gUHJvdmlkZXJzIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIYXJ0ZS1IYW5rcyDihpIgU3BpcmUgUmVzZWFyY2ggfAp8IEhvbWUgTmV0d29ya2luZyBIYXJkd2FyZSBWZW5kb3JzIHwgY29tcGFueSB8IGFjdGl2ZSB8IOKAlCB8CnwgRW1lcmdpbmcgR2F0ZXdheS9OZXR3b3JraW5nIFN1cHBsaWVycyB8IGNvbXBhbnkgfCBtaXhlZCB8IOKAlCB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDYpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLXwKfCBDYWJsZSBNb2RlbSB8IHBsYXRmb3JtIHwgbXVsdGlwbGUgfCBlbWVyZ2luZyB8IG1hdHVyZSB8CnwgRGlnaXRhbCBTdWJzY3JpYmVyIExpbmUgKERTTCkgfCBwbGF0Zm9ybSB8IHRlbGNvcyB8IGVtZXJnaW5nIHwgZGVjbGluaW5nIHwKfCBTaGFyZWQgSG9tZSBHYXRld2F5IHwgcGxhdGZvcm0gfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgbWF0dXJlIHwKfCBIb21lIE5ldHdvcmtpbmcgKFdpRmkvRXRoZXJuZXQpIHwgcHJvdG9jb2wgfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgbWF0dXJlIHwKfCBJbnRlcm5ldCBUZWxlcGhvbnkgKFZvSVApIHwgYXBwbGljYXRpb24gfCBtdWx0aXBsZSB8IGVtZXJnaW5nIHwgbWF0dXJlIHwKfCBWaWRlbyBTdHJlYW1pbmcgU2VydmljZXMgfCBhcHBsaWNhdGlvbiB8IG11bHRpcGxlIHwgZW1lcmdpbmcgfCBhY3RpdmUgfAoKIyMjIE9ic2VydmF0aW9uIFN1bW1hcnkKCi0gVG90YWwgb2JzZXJ2YXRpb25zOiAxNAotIEJ5IHR5cGU6IHZpYWJpbGl0eS1wcmVkaWN0aW9uICgzKSwgYWN0dWFsLW91dGNvbWUgKDQpLCBzdHJhdGVneS1jbGFzc2lmaWNhdGlvbiAoNCksIG1hcmtldC1kYXRhICgxKSwgdGVjaG5vbG9neS1hc3Nlc3NtZW50ICgxKSwgZXhwZXJ0LW9waW5pb24gKDApLCBmcmFtZXdvcmstZmFjdG9yICgwKSwgYmVuY2htYXJrLXJlc3VsdCAoMCkK
+# Cable and Telco Companies Battle for Home Internet Gateway and Network
+
+> Archived from: https://web.archive.org/web/20030212180847/http://www.aberdeen.com:80/ab_abstracts/2002/06/06020013.htm
+> Original publication date: June 13, 2002
+> Authors: Russ Craig and Peter Kastner
+
+---
+
+## Original Document Text
+
+**InSight:**
+**Cable and Telco Companies Battle for Home Internet Gateway and Network**
+
+*June 13, 2002*
+
+Cable companies, facing the daunting task of recovering huge capital investments from subscribers — one month at a time — are rapidly rolling out high-margin products such as home networking services to complement their broadband offerings and boost revenues.
+
+At the same time, they face challenges from telco providers offering similar "shared gateway" services that enable multiple points in a home or small business environment to share a single broadband connection.
+
+This activity foreshadows a long-term market battle between cable and telco providers over not just the delivery of broadband and home networking services, but over the eventual convergence of personal computing, consumer electronics, and video services.
+
+In this InSight, Aberdeen examines what cable and telco providers are doing to differentiate themselves in a market that will become more competitive, how leading hardware vendors are enabling these new services to take shape, and what the implications are for young suppliers looking to succeed in this environment.
+
+*Russ Craig and Peter Kastner*
+
+*Click here to read this report*
+
+home networking, cable companies, telcos, video, Internet telephony, Personal Information Technology and Semiconductors
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-cable-and-telco-companies-battle-for-home-internet-2baa0b |
+| title | Cable and Telco Companies Battle for Home Internet Gateway and Network |
+| author | Russ Craig, Peter Kastner |
+| date | 2002-06-13 |
+| type | insight |
+| subject_domain | broadband-home-networking |
+| methodology | industry-analysis, competitive-profiling |
+| source_file | 2002 Cable and Telco Companies Battle for Home Internet Gateway and Network.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Cable and telco providers are competing to capture high-margin home networking and gateway services atop their broadband infrastructure investments in 2002. Aberdeen analyzes how leading hardware vendors are enabling shared gateway services and predicts a long-term convergence battle between cable and telco over broadband delivery, home networking, personal computing, consumer electronics, and video services. The study examines differentiation strategies and implications for emerging suppliers.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | high | Written at the inflection point of mass-market broadband adoption, this study accurately mapped the competitive dynamics that would define the next decade of consumer internet infrastructure. Aberdeen's identification of the convergence battle was ahead of mainstream analysis. |
+| **Relevance** | high | The cable vs. telco broadband battle, convergence of PC/CE/video, and home gateway strategies are all directly relevant to current debates about ISP competition, streaming, cord-cutting, and smart home ecosystems. The structural analysis remains applicable. |
+| **Prescience** | high | Aberdeen's prediction of a long-term cable-vs-telco convergence battle over broadband/home networking/video proved highly accurate: cable ultimately dominated residential broadband while telcos shifted to fiber and 5G home internet, and the convergence of PC/CE/video materialized as streaming and smart home ecosystems. |
+
+### Prescience Detail
+
+**Prediction 1:** Long-term convergence battle scope
+- **Claimed:** Battle over broadband + home networking + personal computing + consumer electronics + video
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** Video convergence materialization
+- **Result:** Streaming services (Netflix, Hulu, Amazon Prime) converged video onto broadband infrastructure; cord-cutting accelerated from 2013
+- **Confidence:** verified
+- **Notes:** All five domains named by Aberdeen merged into a single platform battle; cable dominated broadband delivery; telcos pivoted to fiber and 5G home internet
+
+**Prediction 2:** Cable broadband market position
+- **Claimed:** Cable will dominate residential broadband delivery
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 2:** Cable broadband market dominance outcome
+- **Result:** Cable emerged as dominant residential broadband provider by 2012; DSL declined; telcos shifted to fiber (FiOS, U-verse/Fiber)
+- **Confidence:** verified
+- **Notes:** U.S. cable broadband subscriber share exceeded telco DSL by 2007 and has grown since
+
+**Prediction 3:** Emerging supplier market outlook
+- **Claimed:** Challenging environment for young suppliers trying to succeed in this market
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 3:** Emerging supplier outcome
+- **Result:** Most small home gateway/networking startups were acquired or failed; market consolidated around Cisco (Linksys), Netgear, D-Link, and carrier-owned CPE
+- **Confidence:** verified
+- **Notes:** Aberdeen's caution proved well-founded; small entrants could not survive against MSO-controlled CPE ecosystem
+
+### Entities Referenced (5)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Cable Companies (MSOs) | company | active | — |
+| Telco Providers | company | active | — |
+| Aberdeen Group | firm | acquired | Harte-Hanks → Spire Research |
+| Home Networking Hardware Vendors | company | active | — |
+| Emerging Gateway/Networking Suppliers | company | mixed | — |
+
+### Technologies Referenced (6)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|-------------------|
+| Cable Modem | platform | multiple | emerging | mature |
+| Digital Subscriber Line (DSL) | platform | telcos | emerging | declining |
+| Shared Home Gateway | platform | multiple | emerging | mature |
+| Home Networking (WiFi/Ethernet) | protocol | multiple | emerging | mature |
+| Internet Telephony (VoIP) | application | multiple | emerging | mature |
+| Video Streaming Services | application | multiple | emerging | active |
+
+### Observation Summary
+
+- Total observations: 14
+- By type: viability-prediction (3), actual-outcome (4), strategy-classification (4), market-data (1), technology-assessment (1), expert-opinion (0), framework-factor (0), benchmark-result (0)

@@ -2,7 +2,7 @@
 "dceit-framework","Digital Consumer Electronic and Information Technology (DCEIT) Framework","framework","Aberdeen Group","2002-2004","emerging","historical","dct-dceit-practice-v6-2002","Aberdeen's six-category taxonomy for analyzing PC-CE convergence"
 "home-gateway","Home Residential Gateway","platform","Thomson/Netopia/2Wire","2001-2010","emerging","legacy-supported","dct-dceit-practice-v6-2002","Combined broadband modem+router+firewall+wireless device"
 "home-pna-2","HomePNA 2.0","protocol","HomePNA Alliance","2001-2007","mature","legacy-supported","dct-dceit-practice-v6-2002","Phone-line networking; used by Thomson/2Wire/Time Warner trial"
-"802-11b","IEEE 802.11b (Wi-Fi)","protocol","Wi-Fi Alliance","1999-2010","mature","legacy-supported","dct-dceit-practice-v6-2002","2.4GHz wireless LAN; 11 Mbps"
+"wifi-802-11b","IEEE 802.11b (Wi-Fi)","protocol","Wi-Fi Alliance","1999-2010","mature","legacy-supported","dct-dceit-practice-v6-2002","2.4GHz wireless LAN; 11 Mbps"
 "802-11a","IEEE 802.11a","protocol","Wi-Fi Alliance","2001-2010","emerging","legacy-supported","dct-dceit-practice-v6-2002","5GHz wireless LAN; QoS issues for streaming video noted"
 "802-11g","IEEE 802.11g","protocol","Wi-Fi Alliance","2003-2015","emerging","legacy-supported","dct-dceit-practice-v6-2002","2.4GHz 54 Mbps successor to 802.11b"
 "bluetooth","Bluetooth","protocol","Bluetooth SIG","2000-present","emerging","active","dct-dceit-practice-v6-2002","Short-range personal-area wireless"

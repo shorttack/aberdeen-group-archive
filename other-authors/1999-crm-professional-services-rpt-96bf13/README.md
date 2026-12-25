@@ -1,1 +1,62 @@
-IyBBIEd1aWRlIHRvIEN1c3RvbWVyIFJlbGF0aW9uc2hpcCBNYW5hZ2VtZW50IFByb2Zlc3Npb25hbCBTZXJ2aWNlczogMTk5OSBFZGl0aW9uCgoqKkFiZXJkZWVuIEdyb3VwIEFyY2hpdmUg4oCUIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UqKgoKIyMgU3R1ZHkgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwtLS0tLS0tfC0tLS0tLS18CnwgU3R1ZHkgSUQgfCBgMTk5OS1jcm0tcHJvZmVzc2lvbmFsLXNlcnZpY2VzLXJwdC05NmJmMTNgIHwKfCBBdXRob3IgfCBBYmVyZGVlbiBHcm91cCB8CnwgRGF0ZSB8IDE5OTktMDEtMDEgfAp8IFR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IERvbWFpbiB8IENSTS1wcm9mZXNzaW9uYWwtc2VydmljZXMgfAp8IExpY2Vuc2UgfCBbQ0MtQlktNC4wXShodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLykgfAp8IEltcG9ydGFuY2UgfCAqKmhpZ2gqKiB8CnwgUmVsZXZhbmNlIHwgKipoaWdoKiogfAp8IFByZXNjaWVuY2UgfCAqKm1lZGl1bSoqIHwKCiMjIEFic3RyYWN0CgpUaGlzIEFiZXJkZWVuIEdyb3VwIG1hcmtldCBzdHVkeSBleGFtaW5lcyB0aGUgcmFwaWRseSBleHBhbmRpbmcgQ1JNIHByb2Zlc3Npb25hbCBzZXJ2aWNlcyBtYXJrZXQgb2YgMTk5OSwgYW5hbHl6aW5nIGhvdyBtYWpvciBjb25zdWx0aW5nIGZpcm1zLCBzeXN0ZW1zIGludGVncmF0b3JzLCBhbmQgcHVyZS1wbGF5IENSTSB2ZW5kb3JzIGFyZSByZXNwb25kaW5nIHRvIGVudGVycHJpc2UgZGVtYW5kIGZvciBpbnRlZ3JhdGVkIGN1c3RvbWVyIGludGVyYWN0aW9uIHN0cmF0ZWdpZXMuIFRoZSByZXBvcnQgcHJvZmlsZXMgMTQgc2VydmljZXMgc3VwcGxpZXJzIOKAlCBpbmNsdWRpbmcgQW5kZXJzZW4gQ29uc3VsdGluZywgQ2FtYnJpZGdlIFRlY2hub2xvZ3kgUGFydG5lcnMsIENhcCBHZW1pbmksIGFuZCBFRFMg4oCUIGFnYWluc3QgYSBtdWx0aS1kaW1lbnNpb25hbCBmcmFtZXdvcmsuIEFiZXJkZWVuIHByb2plY3RzIHRoZSBDUk0gc2VydmljZXMgbWFya2V0IGdyb3dpbmcgYXQgYXBwcm94aW1hdGVseSA0MCUgYW5udWFsbHksIGRyaXZlbiBieSBmcm9udC1vZmZpY2UvYmFjay1vZmZpY2UgaW50ZWdyYXRpb24gYW5kIENSTS9lLWNvbW1lcmNlIGNvbnZlcmdlbmNlLgoKIyMgRGF0YSBUYWJsZXMgU3VtbWFyeQoKfCBGaWxlIHwgUm93cyB8IERlc2NyaXB0aW9uIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgZGF0YS9zdHVkaWVzLmNzdmAgfCAxIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgYW5kIGFzc2Vzc21lbnRzIHwKfCBgZGF0YS9lbnRpdGllcy5jc3ZgIHwgMTUgfCBPcmdhbml6YXRpb25zIHJlZmVyZW5jZWQgaW4gdGhlIHN0dWR5IHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IDkgfCBUZWNobm9sb2dpZXMgYXNzZXNzZWQgb3IgZGlzY3Vzc2VkIHwKfCBgZGF0YS9vYnNlcnZhdGlvbnMuY3N2YCB8IDMwIHwgU3RydWN0dXJlZCBhbmFseXRpY2FsIG9ic2VydmF0aW9ucyB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IDE5IHwgQ29udHJvbGxlZCB2b2NhYnVsYXJ5IGRlZmluaXRpb25zIHwKCiMjIExvYWQgRXhhbXBsZSAoUHl0aG9uKQoKYGBgcHl0aG9uCmltcG9ydCBwYW5kYXMgYXMgcGQKaW1wb3J0IG9zCgpiYXNlID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCnN0dWRpZXMgPSBwZC5yZWFkX2Nzdihvcy5wYXRoLmpvaW4oYmFzZSwgJ2RhdGEvc3R1ZGllcy5jc3YnKSkKb2JzZXJ2YXRpb25zID0gcGQucmVhZF9jc3Yob3MucGF0aC5qb2luKGJhc2UsICdkYXRhL29ic2VydmF0aW9ucy5jc3YnKSkKCnByaW50KGYiU3R1ZHk6IHtzdHVkaWVzLmlsb2NbMF1bJ3RpdGxlJ119IikKcHJpbnQoZiJPYnNlcnZhdGlvbnM6IHtsZW4ob2JzZXJ2YXRpb25zKX0iKQpwcmludChvYnNlcnZhdGlvbnNbJ29ic2VydmF0aW9uX3R5cGUnXS52YWx1ZV9jb3VudHMoKSkKYGBgCgojIyBGcmljdGlvbmxlc3MgVmFsaWRhdGlvbgoKYGBgYmFzaApmcmljdGlvbmxlc3MgdmFsaWRhdGUgZGF0YXBhY2thZ2UuanNvbgpgYGAKCiMjIE1ldGhvZG9sb2d5CgpCYXNlZCBvbiBBYmVyZGVlbidzIGZpZWxkIHJlc2VhcmNoIGluY2x1ZGluZyBJUyBtYW5hZ2VyIGludGVydmlld3MsIGNvbXBldGl0aXZlIHByb2ZpbGluZyBvZiAxNCBDUk0gc2VydmljZXMgc3VwcGxpZXJzLCBhbmQgYW5hbHlzaXMgb2YgbWFya2V0IGR5bmFtaWNzLiBTdXBwbGllciBwcm9maWxlcyB3ZXJlIGRldmVsb3BlZCB0aHJvdWdoIGRpcmVjdCBlbmdhZ2VtZW50IGFuZCBwdWJsaWMgaW5mb3JtYXRpb24gYW5hbHlzaXMuCgojIyBDaXRhdGlvbgoKPiBBYmVyZGVlbiBHcm91cCAoMTk5OSkuICpBIEd1aWRlIHRvIEN1c3RvbWVyIFJlbGF0aW9uc2hpcCBNYW5hZ2VtZW50IFByb2Zlc3Npb25hbCBTZXJ2aWNlczogMTk5OSBFZGl0aW9uKi4gQWJlcmRlZW4gR3JvdXAuIFN0cnVjdHVyZWQgZGF0YXNldDogQWJlcmRlZW4gR3JvdXAgQXJjaGl2ZSwgc3R1ZHkgSUQgYDE5OTktY3JtLXByb2Zlc3Npb25hbC1zZXJ2aWNlcy1ycHQtOTZiZjEzYC4gTGljZW5zZTogQ0MtQlktNC4wLgoKKipET0k6KiogW1BFTkRJTkcg4oCUIGFzc2lnbiB2aWEgWmVub2RvXQo=
+# A Guide to Customer Relationship Management Professional Services: 1999 Edition
+
+**Aberdeen Group Archive — Frictionless Data Package**
+
+## Study Metadata
+
+| Field | Value |
+|-------|-------|
+| Study ID | `1999-crm-professional-services-rpt-96bf13` |
+| Author | Aberdeen Group |
+| Date | 1999-01-01 |
+| Type | market-study |
+| Domain | CRM-professional-services |
+| License | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Importance | **high** |
+| Relevance | **high** |
+| Prescience | **medium** |
+
+## Abstract
+
+This Aberdeen Group market study examines the rapidly expanding CRM professional services market of 1999, analyzing how major consulting firms, systems integrators, and pure-play CRM vendors are responding to enterprise demand for integrated customer interaction strategies. The report profiles 14 services suppliers — including Andersen Consulting, Cambridge Technology Partners, Cap Gemini, and EDS — against a multi-dimensional framework. Aberdeen projects the CRM services market growing at approximately 40% annually, driven by front-office/back-office integration and CRM/e-commerce convergence.
+
+## Data Tables Summary
+
+| File | Rows | Description |
+|------|------|-------------|
+| `data/studies.csv` | 1 | Study-level metadata and assessments |
+| `data/entities.csv` | 15 | Organizations referenced in the study |
+| `data/technologies.csv` | 9 | Technologies assessed or discussed |
+| `data/observations.csv` | 30 | Structured analytical observations |
+| `data/codes.csv` | 19 | Controlled vocabulary definitions |
+
+## Load Example (Python)
+
+```python
+import pandas as pd
+import os
+
+base = os.path.dirname(os.path.abspath(__file__))
+studies = pd.read_csv(os.path.join(base, 'data/studies.csv'))
+observations = pd.read_csv(os.path.join(base, 'data/observations.csv'))
+
+print(f"Study: {studies.iloc[0]['title']}")
+print(f"Observations: {len(observations)}")
+print(observations['observation_type'].value_counts())
+```
+
+## Frictionless Validation
+
+```bash
+frictionless validate datapackage.json
+```
+
+## Methodology
+
+Based on Aberdeen's field research including IS manager interviews, competitive profiling of 14 CRM services suppliers, and analysis of market dynamics. Supplier profiles were developed through direct engagement and public information analysis.
+
+## Citation
+
+> Aberdeen Group (1999). *A Guide to Customer Relationship Management Professional Services: 1999 Edition*. Aberdeen Group. Structured dataset: Aberdeen Group Archive, study ID `1999-crm-professional-services-rpt-96bf13`. License: CC-BY-4.0.
+
+**DOI:** [PENDING — assign via Zenodo]

@@ -1,1 +1,42 @@
-IyBOb3J0ZWw6IFRyYW5zZm9ybWluZyBCdXNpbmVzcyBCeSBQb3dlcmluZyBUaGUgRW50ZXJwcmlzZQoKKipTdHVkeSBJRDoqKiAxOTk3LW5vcnRlbC0tdHJhbnNmb3JtaW5nLWJ1c2luZXNzLWJ5LXBvLTNlZGFlNiAgCioqUHVibGlzaGVyOioqIEFiZXJkZWVuIEdyb3VwLCBJbmMuICAKKipEYXRlOioqIE1heSAxOTk3ICAKKipUeXBlOioqIFZlbmRvciBQcm9maWxlICAKKipTdWJqZWN0IERvbWFpbjoqKiBFbnRlcnByaXNlIE5ldHdvcmtpbmcgLyBUZWxlY29tbXVuaWNhdGlvbnMgIAoqKkxpY2Vuc2U6KiogQ0MtQlktNC4wICAKCiMjIEFic3RyYWN0CgpBYmVyZGVlbiBHcm91cCB2ZW5kb3IgcHJvZmlsZSBvZiBOb3J0ZWwgKE5vcnRoZXJuIFRlbGVjb20pIEVudGVycHJpc2UgTmV0d29ya3MsIHBvc2l0aW9uaW5nIE5vcnRlbCBhcyBhIG1hcmtldCBsZWFkZXIgaW4gZW5kLXRvLWVuZCBtdWx0aW1lZGlhIG5ldHdvcmtpbmcgc29sdXRpb25zIGZvciBlbnRlcnByaXNlIGFuZCBjYXJyaWVyIGN1c3RvbWVycy4gVGhlIHN0dWR5IGNvdmVycyBOb3J0ZWwncyBtdWx0aW1lZGlhIGNhbGxpbmcgdmlzaW9uIChjb252ZXJnZW5jZSBvZiB2b2ljZSwgZGF0YSwgYW5kIHZpZGVvKSwgaXRzIHByb2R1Y3QgcG9ydGZvbGlvIChNYWdlbGxhbiBBVE0gc3dpdGNoZXMsIE1lcmlkaWFuIFBCWCwgTm9yc3RhciwgR2xvYmFsIEVudGVycHJpc2UgU2VydmljZXMpLCBpdHMgY29tcGV0aXRpdmUgcG9zaXRpb24gdmVyc3VzIENpc2NvLCBJQk0sIGFuZCBMdWNlbnQsIGFuZCBjdXN0b21lciB0ZXN0aW1vbmlhbHMuIEFiZXJkZWVuIGNvbmNsdWRlcyB0aGF0IE5vcnRlbCBpcyBhICJiZXN0LW9mLWJyZWVkIG5ldHdvcmsgc29sdXRpb25zIHByb3ZpZGVyIiBhbmQgdGhlIGJlbmNobWFyayBhZ2FpbnN0IHdoaWNoIG90aGVyIG5ldHdvcmtpbmcgcHJvdmlkZXJzIHNob3VsZCBiZSBtZWFzdXJlZC4gVGhlIHN0dWR5IHdhcyBzcG9uc29yZWQgYnkgTm9ydGVsIEVudGVycHJpc2UgTmV0d29ya3MuCgojIyBDb250ZW50cwoKfCBGaWxlIHwgRGVzY3JpcHRpb24gfAp8LS0tLS0tfC0tLS0tLS0tLS0tLS18CnwgYGRhdGEvc3R1ZGllcy5jc3ZgIHwgU3R1ZHktbGV2ZWwgbWV0YWRhdGEgYW5kIGFzc2Vzc21lbnQgfAp8IGBkYXRhL2VudGl0aWVzLmNzdmAgfCBPcmdhbml6YXRpb25zIGFuZCBwcm9kdWN0cyByZWZlcmVuY2VkIHwKfCBgZGF0YS90ZWNobm9sb2dpZXMuY3N2YCB8IFRlY2hub2xvZ2llcyBhc3Nlc3NlZCB8CnwgYGRhdGEvb2JzZXJ2YXRpb25zLmNzdmAgfCBTdHJ1Y3R1cmVkIG9ic2VydmF0aW9ucyBmcm9tIHRoZSBzdHVkeSB8CnwgYGRhdGEvY29kZXMuY3N2YCB8IENvbnRyb2xsZWQgdm9jYWJ1bGFyeSBjb2RlcyB8CnwgYHNjaGVtYS9zY2hlbWFfb3JnLmpzb25gIHwgU2NoZW1hLm9yZyBzdHJ1Y3R1cmVkIGRhdGEgfAp8IGBzb3VyY2Uvb3JpZ2luYWxfdGV4dC5tZGAgfCBGdWxsIG9yaWdpbmFsIGRvY3VtZW50IHRleHQgd2l0aCBtZXRhZGF0YSBhcHBlbmRpeCB8CnwgYHNjcmlwdHMvZGVtb19hbmFseXNpcy5weWAgfCBQeXRob24gYW5hbHlzaXMgZGVtb25zdHJhdGlvbiB8CgojIyBLZXkgRmluZGluZ3MgKDE5OTcpCgotIE5vcnRlbCBwb3NpdGlvbmVkIGFzIHdvcmxkIGxlYWRlciBpbiBlbmQtdG8tZW5kIG11bHRpbWVkaWEgbmV0d29yayBzb2x1dGlvbnMgKEFUTSwgdm9pY2UvZGF0YSBjb252ZXJnZW5jZSkKLSBNYWdlbGxhbiBBVE0vRnJhbWUgUmVsYXkgc3dpdGNoZXMgY2xhaW1lZCBhcyAjMSBpbiBtdWx0aW1lZGlhIG5ldHdvcmtpbmcKLSBEYXRhIHRyYWZmaWMgc3VycGFzc2VkIHZvaWNlIHRyYWZmaWMgb24gd29ybGQncyBuZXR3b3JrcyBmb3IgdGhlIGZpcnN0IHRpbWUgaW4gMTk5NgotIEN1c3RvbWVyIHNhdmluZ3MgZG9jdW1lbnRlZDogMSw2MDAtdXNlciAxMC1jb3VudHkgZnJhbWUgcmVsYXkgbmV0d29yayBzYXZpbmcgJDQzNSwwMDAveWVhciBpbiBsaW5lIGNvc3RzCi0gR2xvYmFsIEVudGVycHJpc2UgU2VydmljZXM6IDIsMDAwIHByb2Zlc3Npb25hbHMgKDgwJSBlbmdpbmVlcnMpIGluIDEwMCBjb3VudHJpZXMKLSBTdW4gTWljcm9zeXN0ZW1zIHBhcnRuZXJzaGlwIGZvciBuZXh0LWdlbmVyYXRpb24gbXVsdGltZWRpYSBjbGllbnQtc2VydmVyIHRlbGVwaG9uZXMKCiMjIEFjdHVhbCBPdXRjb21lcyAoUG9zdC1QdWJsaWNhdGlvbikKCioqTm9ydGVsIGZpbGVkIGZvciBiYW5rcnVwdGN5IG9uIEphbnVhcnkgMTQsIDIwMDkqKiDigJQgb25lIG9mIHRoZSBsYXJnZXN0IHRlbGVjb20gYmFua3J1cHRjaWVzIGluIGhpc3RvcnkuIEF0IGl0cyBwZWFrICh+MjAwMCksIE5vcnRlbCBoYWQgOTUsMDAwIGVtcGxveWVlcyBhbmQgYSAkMjk3IGJpbGxpb24gbWFya2V0IGNhcCAodXAgdG8gJDQwMEIgYnkgc29tZSBtZWFzdXJlcyksIGNvbXByaXNpbmcgMzUlIG9mIHRoZSBUb3JvbnRvIFN0b2NrIEV4Y2hhbmdlLiBUaGUgY29tcGFueSBjb2xsYXBzZWQgZHVlIHRvIHRoZSBkb3QtY29tIGJ1c3QsIGFjY291bnRpbmcgZnJhdWQgKGV4ZWN1dGl2ZXMgZmlyZWQgYW5kIGNoYXJnZWQpLCBhbmQgb3ZlcmV4cGFuc2lvbi4gSXRzIGFzc2V0cyB3ZXJlIHNvbGQgcGllY2VtZWFsOiB3aXJlbGVzcyB0byBFcmljc3NvbiAoJDEuMTNCKSwgZW50ZXJwcmlzZSB0byBBdmF5YSAoJDkxNU0pLCBvcHRpY2FsL0V0aGVybmV0IHRvIENpZW5hICgkNzc0TSkuIFBhdGVudHMgc29sZCB0byBBcHBsZS1sZWQgY29uc29ydGl1bSBmb3IgJDQuNUIgaW4gMjAxMS4gRmluYWwgYmFua3J1cHRjeSBwcm9jZWVkaW5ncyBjb25jbHVkZWQgMjAxNy4KCiMjIFNvdXJjZQoKT3JpZ2luYWwgZG9jdW1lbnQgYXJjaGl2ZWQgYXQ6IGh0dHBzOi8vd2ViLmFyY2hpdmUub3JnL3dlYi8xOTk3MDYwNDExMjgwNi9odHRwOi8vd3d3LmFiZXJkZWVuLmNvbTo4MC9zZWN1cmUvcHJvZmlsZXMvMTk5Ny9ub3J0ZWwvYm9keS5odG0K
+# Nortel: Transforming Business By Powering The Enterprise
+
+**Study ID:** 1997-nortel--transforming-business-by-po-3edae6  
+**Publisher:** Aberdeen Group, Inc.  
+**Date:** May 1997  
+**Type:** Vendor Profile  
+**Subject Domain:** Enterprise Networking / Telecommunications  
+**License:** CC-BY-4.0  
+
+## Abstract
+
+Aberdeen Group vendor profile of Nortel (Northern Telecom) Enterprise Networks, positioning Nortel as a market leader in end-to-end multimedia networking solutions for enterprise and carrier customers. The study covers Nortel's multimedia calling vision (convergence of voice, data, and video), its product portfolio (Magellan ATM switches, Meridian PBX, Norstar, Global Enterprise Services), its competitive position versus Cisco, IBM, and Lucent, and customer testimonials. Aberdeen concludes that Nortel is a "best-of-breed network solutions provider" and the benchmark against which other networking providers should be measured. The study was sponsored by Nortel Enterprise Networks.
+
+## Contents
+
+| File | Description |
+|------|-------------|
+| `data/studies.csv` | Study-level metadata and assessment |
+| `data/entities.csv` | Organizations and products referenced |
+| `data/technologies.csv` | Technologies assessed |
+| `data/observations.csv` | Structured observations from the study |
+| `data/codes.csv` | Controlled vocabulary codes |
+| `schema/schema_org.json` | Schema.org structured data |
+| `source/original_text.md` | Full original document text with metadata appendix |
+| `scripts/demo_analysis.py` | Python analysis demonstration |
+
+## Key Findings (1997)
+
+- Nortel positioned as world leader in end-to-end multimedia network solutions (ATM, voice/data convergence)
+- Magellan ATM/Frame Relay switches claimed as #1 in multimedia networking
+- Data traffic surpassed voice traffic on world's networks for the first time in 1996
+- Customer savings documented: 1,600-user 10-county frame relay network saving $435,000/year in line costs
+- Global Enterprise Services: 2,000 professionals (80% engineers) in 100 countries
+- Sun Microsystems partnership for next-generation multimedia client-server telephones
+
+## Actual Outcomes (Post-Publication)
+
+**Nortel filed for bankruptcy on January 14, 2009** — one of the largest telecom bankruptcies in history. At its peak (~2000), Nortel had 95,000 employees and a $297 billion market cap (up to $400B by some measures), comprising 35% of the Toronto Stock Exchange. The company collapsed due to the dot-com bust, accounting fraud (executives fired and charged), and overexpansion. Its assets were sold piecemeal: wireless to Ericsson ($1.13B), enterprise to Avaya ($915M), optical/Ethernet to Ciena ($774M). Patents sold to Apple-led consortium for $4.5B in 2011. Final bankruptcy proceedings concluded 2017.
+
+## Source
+
+Original document archived at: https://web.archive.org/web/19970604112806/http://www.aberdeen.com:80/secure/profiles/1997/nortel/body.htm

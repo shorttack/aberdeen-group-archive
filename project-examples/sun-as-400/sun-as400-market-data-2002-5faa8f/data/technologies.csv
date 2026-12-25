@@ -3,7 +3,7 @@
 "ibm-zseries","IBM zSeries","platform","IBM","2000-present","mature","mature","sun-as400-market-data-2002-5faa8f","Mainframe"
 "ibm-pseries","IBM pSeries","platform","IBM","2000-2008","mature","rebranded","sun-as400-market-data-2002-5faa8f","AIX Unix"
 "ibm-xseries","IBM xSeries","platform","IBM","2000-2014","mature","divested","sun-as400-market-data-2002-5faa8f","Sold to Lenovo 2014"
-"sparc","SPARC","platform","Sun Microsystems","1987-2010","mature","acquired","sun-as400-market-data-2002-5faa8f",""
+"sparc-architecture","SPARC","platform","Sun Microsystems","1987-2010","mature","acquired","sun-as400-market-data-2002-5faa8f",""
 "sun-ultra-10","Sun Ultra 10","platform","Sun Microsystems","1998-2002","mature","retired","sun-as400-market-data-2002-5faa8f","Mapped to iSeries 250"
 "sun-220r","Sun Enterprise 220R","platform","Sun Microsystems","1999-2003","mature","retired","sun-as400-market-data-2002-5faa8f","Mapped to iSeries 270"
 "sun-v880","Sun Fire V880","platform","Sun Microsystems","2001-2005","mature","retired","sun-as400-market-data-2002-5faa8f","Mapped to iSeries 820"

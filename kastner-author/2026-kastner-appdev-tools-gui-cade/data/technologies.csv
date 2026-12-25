@@ -1,0 +1,7 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
+"powerbuilder","Powersoft/Sybase PowerBuilder","development tools","Appeon (formerly Sybase/Powersoft)","1990-present","active-mature","legacy-supported","2026-kastner-appdev-tools-gui-cade",""
+"visual-basic","Microsoft Visual Basic","language","Microsoft","1991-present","evolved","legacy-supported","2026-kastner-appdev-tools-gui-cade",""
+"omnis","Blyth Omnis","application","Blyth Software","1982-1997","niche","legacy","2026-kastner-appdev-tools-gui-cade",""
+"java-platform","Java Platform","programming-language","Sun Microsystems","1995-present","mainstream","mainstream","2026-kastner-appdev-tools-gui-cade",""
+"eclipse","Eclipse IDE","framework","Eclipse Foundation (originally IBM)","2001-present","emerging","dominant","2026-kastner-appdev-tools-gui-cade",""
+"dotnet",".NET Framework","framework","Microsoft","2002-present","emerging","active","2026-kastner-appdev-tools-gui-cade",""

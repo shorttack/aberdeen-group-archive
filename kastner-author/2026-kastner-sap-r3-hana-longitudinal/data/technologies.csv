@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
+"sap-r3","SAP R/3 (mixed applications)","enterprise-suite","SAP AG","1992-present","mainstream","evolved-to-SAP-S4HANA","2026-kastner-sap-r3-hana-longitudinal",""
+"sap-hana","SAP HANA","platform","SAP","2010-present","emerging","dominant","2026-kastner-sap-r3-hana-longitudinal",""
+"oracle9i","Oracle9i","platform","Oracle","1999-2004","mature","superseded","2026-kastner-sap-r3-hana-longitudinal",""
+"tru64-unix","Compaq Tru64 Unix","platform","Compaq / HP","1994-2012","mature","obsolete","2026-kastner-sap-r3-hana-longitudinal",""

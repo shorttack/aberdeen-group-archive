@@ -1,1 +1,107 @@
-IyBQZXJmb3JtYW5jZSBCcmVha3Rocm91Z2hzOiBUaGUgQmVuY2htYXJraW5nIEZhbmF0aWNzIEFyZSBTdGlsbCBhdCBJdAoKPiBBcmNoaXZlZCBmcm9tOiBodHRwczovL3dlYi5hcmNoaXZlLm9yZy93ZWIvMjAwMzAyMTQxMzIxMzMvaHR0cDovL3d3dy5hYmVyZGVlbi5jb206ODAvYWJfYWJzdHJhY3RzLzIwMDIvMTAvMTAwMjAwMDcuaHRtCj4gT3JpZ2luYWwgcHVibGljYXRpb24gZGF0ZTogMjAwMi0xMC0wMQo+IEF1dGhvcjogUm9iZXJ0IERvcmluCgotLS0KCiMjIE9yaWdpbmFsIERvY3VtZW50IFRleHQKCioqUGVyc3BlY3RpdmU6IFBlcmZvcm1hbmNlIEJyZWFrdGhyb3VnaHM6IFRoZSBCZW5jaG1hcmtpbmcgRmFuYXRpY3MgQXJlIFN0aWxsIGF0IEl0KioKCipPY3RvYmVyLCAyMDAyKgoKU2V2ZXJhbCBrZXkgU0FQIGFuZCBUUEMgYmVuY2htYXJrcyByZWxlYXNlZCBhdCB0aGUgZW5kIG9mIHRoaXMgc3VtbWVyIHJlcHJlc2VudCBoaWdoLWVuZCBzZXJ2ZXIgcGVyZm9ybWFuY2UgYnJlYWt0aHJvdWdocyBmb3IgSFAsIElCTSwgYW5kIEludGVsICh2aWEgTkVDKS4gRGVzcGl0ZSBhIGN1cnJlbnQgc2FsZXMgc2x1bXAgaW4gdGhlIGhhcmR3YXJlIG1hcmtldCwgbWFqb3Igc2VydmVyIHN1cHBsaWVycyBhcmUgZ2lyZGluZyBmb3IgYSBtYXJrZXQgc2hhcmUgYmF0dGxlIHRoYXQgd2lsbCBiZWdpbiBhcyBzb29uIGFzIElUIGJ1eWVycyBzaG93IHNpZ25zIG9mIGxpZmUgYWdhaW4uCgoqKlJvYmVydCBEb3JpbioqCgoqQ2xpY2sgaGVyZSB0byByZWFkIHRoaXMgcmVwb3J0KgoKKipLZXl3b3JkczoqKiBiZW5jaG1hcmtzOyBEQjI7IGVudGVycHJpc2UgYXBwbGljYXRpb25zOyBIZXdsZXR0LVBhY2thcmQgKEhQKTsgaGlnaC1lbmQgc2VydmVyczsgSUJNOyBJbnRlbDsgaW5kZXBlbmRlbnQgc29mdHdhcmUgdmVuZG9ycyAoSVNWcyk7IEl0YW5pdW0gMjsgTkVDOyBTQVA7IFN1cGVyZG9tZTsgVFBDLUM7IFRQQy1ICgotLS0KCkFiZXJkZWVuIEdyb3VwLCAyNjAgRnJhbmtsaW4gU3RyZWV0LCBTdWl0ZSAxNzAwLCBCb3N0b24sIE1BIDAyMTEwCkFsbCBtYXRlcmlhbCBjb3B5cmlnaHQgwqkgMTk5Ni0yMDAyIGJ5IEFiZXJkZWVuIEdyb3VwLCBJbmMuIEFsbCByaWdodHMgcmVzZXJ2ZWQuIFVuYXV0aG9yaXplZCB1c2Ugb3IgcmVwcm9kdWN0aW9uIGlzIGZvcmJpZGRlbi4KCi0tLQoKIyMgRnJpY3Rpb25sZXNzIERhdGEgUGFja2FnZSBNZXRhZGF0YQoKPiBBdXRvLWdlbmVyYXRlZCBieSBBcmNoaXZhbCBJbmdlc3QgU2tpbGwgdjEzCgojIyMgU3R1ZHkgUmVjb3JkCgp8IEZpZWxkIHwgVmFsdWUgfAp8LS0tLS0tLXwtLS0tLS0tfAp8IHN0dWR5X2lkIHwgMjAwMi1wZXJmb3JtYW5jZS1icmVha3Rocm91Z2hzLXRoZS1iZW5jaG1hcmtpbmctZmFuYXRpYy02ZDQxZmEgfAp8IHRpdGxlIHwgUGVyZm9ybWFuY2UgQnJlYWt0aHJvdWdoczogVGhlIEJlbmNobWFya2luZyBGYW5hdGljcyBBcmUgU3RpbGwgYXQgSXQgfAp8IGF1dGhvciB8IFJvYmVydCBEb3JpbiB8CnwgZGF0ZSB8IDIwMDItMTAtMDEgfAp8IHR5cGUgfCBtYXJrZXQtc3R1ZHkgfAp8IHN1YmplY3RfZG9tYWluIHwgc2VydmVyLWJlbmNobWFya2luZyB8CnwgbWV0aG9kb2xvZ3kgfCBiZW5jaG1hcmtpbmcgfAp8IHNvdXJjZV9maWxlIHwgMjAwMiBQZXJmb3JtYW5jZSBCcmVha3Rocm91Z2hzXyBUaGUgQmVuY2htYXJraW5nIEZhbmF0aWNzIEFyZSBTdGlsbCBhdCBJdC5wZGYgfAp8IGxpY2Vuc2UgfCBDQy1CWS00LjAgfAoKIyMjIEFic3RyYWN0CgpTZXZlcmFsIGtleSBTQVAgYW5kIFRQQyBiZW5jaG1hcmtzIHJlbGVhc2VkIGluIHN1bW1lciAyMDAyIHJlcHJlc2VudCBoaWdoLWVuZCBzZXJ2ZXIgcGVyZm9ybWFuY2UgYnJlYWt0aHJvdWdocyBmb3IgSFAsIElCTSwgYW5kIEludGVsICh2aWEgTkVDKS4gRGVzcGl0ZSBhIGN1cnJlbnQgaGFyZHdhcmUgc2FsZXMgc2x1bXAsIG1ham9yIHNlcnZlciBzdXBwbGllcnMgYXJlIHByZXBhcmluZyBmb3IgYSBtYXJrZXQgc2hhcmUgYmF0dGxlIGV4cGVjdGVkIHRvIHJlc3VtZSB3aGVuIElUIGJ1eWVycyByZS1lbmdhZ2UuIFRoZSBzdHVkeSBjb3ZlcnMgSXRhbml1bSAyLCBIUCBTdXBlcmRvbWUsIElCTSwgTkVDLCBEQjIsIFNBUCwgVFBDLUMgYW5kIFRQQy1IIHJlc3VsdHMuCgojIyMgRG9jdW1lbnQgQXNzZXNzbWVudAoKfCBEaW1lbnNpb24gfCBSYXRpbmcgfCBSYXRpb25hbGUgfAp8LS0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS0tLS18CnwgKipJbXBvcnRhbmNlKiogfCBtZWRpdW0gfCBUaW1lbHkgc25hcHNob3Qgb2YgaGlnaC1lbmQgc2VydmVyIGJlbmNobWFyayBjb21wZXRpdGlvbiBhdCBhIHBpdm90YWwgbW9tZW50IHdoZW4gSXRhbml1bSAyIHdhcyBuZXdseSByZWxlYXNlZCBhbmQgdmVuZG9ycyB3ZXJlIGVzdGFibGlzaGluZyBwZXJmb3JtYW5jZSBjcmVkaWJpbGl0eSBmb3IgYW4gYW50aWNpcGF0ZWQgcmVjb3ZlcnkgaW4gZW50ZXJwcmlzZSBoYXJkd2FyZSBzcGVuZGluZy4gfAp8ICoqUmVsZXZhbmNlKiogfCBsb3cgfCBJdGFuaXVtIDIgaXMgbm93IGRlYWQgKEludGVsIGVuZGVkIHNoaXBtZW50cyAyMDIxKTsgSFAgU3VwZXJkb21lIHRyYW5zaXRpb25lZCB0byB4ODY7IFRQQyBiZW5jaG1hcmtzIHN0aWxsIGV4aXN0IGJ1dCB0aGUgc3BlY2lmaWMgcGVyZm9ybWFuY2UgZmlndXJlcyBhcmUgZW50aXJlbHkgb2Jzb2xldGUuIFZhbHVlIGlzIHByaW1hcmlseSBoaXN0b3JpY2FsLiB8CnwgKipQcmVzY2llbmNlKiogfCBtZWRpdW0gfCBUaGUgcHJlZGljdGlvbiBvZiBhIG1hcmtldCBzaGFyZSBiYXR0bGUgYW1vbmcgc2VydmVyIHZlbmRvcnMgd2hlbiBJVCBzcGVuZGluZyByZWNvdmVyZWQgcHJvdmVkIGNvcnJlY3Qg4oCUIGJ1dCB0aGUgYWN0dWFsIGJhdHRsZWdyb3VuZCBzaGlmdGVkIHRvIHg4Ni02NCAoWGVvbi9PcHRlcm9uKSByYXRoZXIgdGhhbiBJdGFuaXVtLCB3aGljaCB1bHRpbWF0ZWx5IGZhaWxlZCBpbiB0aGUgbWFya2V0LiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIEFudGljaXBhdGVkIHNlcnZlciBtYXJrZXQgcmVjb3ZlcnkKLSAqKkNsYWltZWQ6KiogTWFya2V0IHNoYXJlIGJhdHRsZSB3aWxsIGJlZ2luIHdoZW4gSVQgYnV5ZXJzIHNob3cgc2lnbnMgb2YgbGlmZQotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogbWVkaXVtCgoqKkFjdHVhbCBPdXRjb21lIDE6KiogSUJNIHg4NiBzZXJ2ZXIgYnVzaW5lc3MgZmF0ZQotICoqUmVzdWx0OioqIElCTSBzb2xkIHg4NiBzZXJ2ZXIgYnVzaW5lc3MgdG8gTGVub3ZvIGluIDIwMTQgZm9yICQyLjNCCi0gKipDb25maWRlbmNlOioqIHZlcmlmaWVkCi0gKipOb3RlczoqKiBJQk0gZXhpdGVkIHg4NiBzZXJ2ZXIgaGFyZHdhcmUgbWFya2V0OyByZXRhaW5lZCBQT1dFUiBhbmQgbWFpbmZyYW1lIGxpbmVzCgoqKkFjdHVhbCBPdXRjb21lIDI6KiogSXRhbml1bSAyIHVsdGltYXRlIGZhdGUKLSAqKlJlc3VsdDoqKiBJbnRlbCBlbmRlZCBJdGFuaXVtIHNoaXBtZW50cyBKdWx5IDIwMjE7IGFyY2hpdGVjdHVyZSBkaXNjb250aW51ZWQKLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIEl0YW5pdW0gZmFpbGVkIHRvIGNhcHR1cmUgbWFpbnN0cmVhbSBzZXJ2ZXIgbWFya2V0OyB4ODYtNjQgKFhlb24vT3B0ZXJvbikgZG9taW5hdGVkIGluc3RlYWQuIFRoZSBtYXJrZXQgc2hhcmUgYmF0dGxlIGhhcHBlbmVkIGJ1dCBvbiBkaWZmZXJlbnQgdGVjaG5vbG9neS4KCioqQWN0dWFsIE91dGNvbWUgMzoqKiBIUCBTdXBlcmRvbWUgcGxhdGZvcm0gdHJhbnNpdGlvbgotICoqUmVzdWx0OioqIEhQIFN1cGVyZG9tZSB0cmFuc2l0aW9uZWQgZnJvbSBJdGFuaXVtIHRvIHg4NiBYZW9uOyBzdGlsbCBzb2xkIGJ5IEhQRQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogU3VwZXJkb21lIFggKEludGVsIFhlb24gRTcpIHJlbGVhc2VkIDIwMTQ7IGN1cnJlbnQgU3VwZXJkb21lIEZsZXggaXMgeDg2LWJhc2VkLgoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDYpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IEhld2xldHQtUGFja2FyZCAoSFApIHwgY29tcGFueSB8IG1lcmdlZCB8IEhQIEluYy4gKyBIUEUgKDIwMTUpIHwKfCBJQk0gfCBjb21wYW55IHwgYWN0aXZlIHwg4oCUIHwKfCBJbnRlbCBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IE5FQyBDb3Jwb3JhdGlvbiB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IFNBUCBTRSB8IGNvbXBhbnkgfCBhY3RpdmUgfCDigJQgfAp8IEFiZXJkZWVuIEdyb3VwIHwgZmlybSB8IGFjcXVpcmVkIHwgU3BpY2V3b3JrcyBaaWZmIERhdmlzICgyMDIwKSB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDYpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IEludGVsIEl0YW5pdW0gMiB8IHBsYXRmb3JtIHwgSW50ZWwgfCBlbWVyZ2luZyB8IG9ic29sZXRlIHwKfCBIUCBTdXBlcmRvbWUgfCBwbGF0Zm9ybSB8IEhQIHwgbWF0dXJlIHwgYWN0aXZlIHwKfCBJQk0gREIyIHwgYXBwbGljYXRpb24gfCBJQk0gfCBtYXR1cmUgfCBhY3RpdmUgfAp8IFNBUCBSLzMgfCBhcHBsaWNhdGlvbiB8IFNBUCB8IG1hdHVyZSB8IG9ic29sZXRlIHwKfCBUUEMtQyBCZW5jaG1hcmsgfCBmcmFtZXdvcmsgfCBUUEMgfCBtYXR1cmUgfCBhY3RpdmUgfAp8IFRQQy1IIEJlbmNobWFyayB8IGZyYW1ld29yayB8IFRQQyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTMKLSBCeSB0eXBlOiBiZW5jaG1hcmstcmVzdWx0ICg1KSwgdmlhYmlsaXR5LXByZWRpY3Rpb24gKDIpLCBhY3R1YWwtb3V0Y29tZSAoMyksIHRlY2hub2xvZ3ktYXNzZXNzbWVudCAoMSksIG1hcmtldC1kYXRhICgxKSwgZXhwZXJ0LW9waW5pb24gKDEpCg==
+# Performance Breakthroughs: The Benchmarking Fanatics Are Still at It
+
+> Archived from: https://web.archive.org/web/20030214132133/http://www.aberdeen.com:80/ab_abstracts/2002/10/10020007.htm
+> Original publication date: 2002-10-01
+> Author: Robert Dorin
+
+---
+
+## Original Document Text
+
+**Perspective: Performance Breakthroughs: The Benchmarking Fanatics Are Still at It**
+
+*October, 2002*
+
+Several key SAP and TPC benchmarks released at the end of this summer represent high-end server performance breakthroughs for HP, IBM, and Intel (via NEC). Despite a current sales slump in the hardware market, major server suppliers are girding for a market share battle that will begin as soon as IT buyers show signs of life again.
+
+**Robert Dorin**
+
+*Click here to read this report*
+
+**Keywords:** benchmarks; DB2; enterprise applications; Hewlett-Packard (HP); high-end servers; IBM; Intel; independent software vendors (ISVs); Itanium 2; NEC; SAP; Superdome; TPC-C; TPC-H
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved. Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa |
+| title | Performance Breakthroughs: The Benchmarking Fanatics Are Still at It |
+| author | Robert Dorin |
+| date | 2002-10-01 |
+| type | market-study |
+| subject_domain | server-benchmarking |
+| methodology | benchmarking |
+| source_file | 2002 Performance Breakthroughs_ The Benchmarking Fanatics Are Still at It.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+Several key SAP and TPC benchmarks released in summer 2002 represent high-end server performance breakthroughs for HP, IBM, and Intel (via NEC). Despite a current hardware sales slump, major server suppliers are preparing for a market share battle expected to resume when IT buyers re-engage. The study covers Itanium 2, HP Superdome, IBM, NEC, DB2, SAP, TPC-C and TPC-H results.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | Timely snapshot of high-end server benchmark competition at a pivotal moment when Itanium 2 was newly released and vendors were establishing performance credibility for an anticipated recovery in enterprise hardware spending. |
+| **Relevance** | low | Itanium 2 is now dead (Intel ended shipments 2021); HP Superdome transitioned to x86; TPC benchmarks still exist but the specific performance figures are entirely obsolete. Value is primarily historical. |
+| **Prescience** | medium | The prediction of a market share battle among server vendors when IT spending recovered proved correct — but the actual battleground shifted to x86-64 (Xeon/Opteron) rather than Itanium, which ultimately failed in the market. |
+
+### Prescience Detail
+
+**Prediction 1:** Anticipated server market recovery
+- **Claimed:** Market share battle will begin when IT buyers show signs of life
+- **Year:** 2002
+- **Confidence at time:** medium
+
+**Actual Outcome 1:** IBM x86 server business fate
+- **Result:** IBM sold x86 server business to Lenovo in 2014 for $2.3B
+- **Confidence:** verified
+- **Notes:** IBM exited x86 server hardware market; retained POWER and mainframe lines
+
+**Actual Outcome 2:** Itanium 2 ultimate fate
+- **Result:** Intel ended Itanium shipments July 2021; architecture discontinued
+- **Confidence:** verified
+- **Notes:** Itanium failed to capture mainstream server market; x86-64 (Xeon/Opteron) dominated instead. The market share battle happened but on different technology.
+
+**Actual Outcome 3:** HP Superdome platform transition
+- **Result:** HP Superdome transitioned from Itanium to x86 Xeon; still sold by HPE
+- **Confidence:** verified
+- **Notes:** Superdome X (Intel Xeon E7) released 2014; current Superdome Flex is x86-based.
+
+### Entities Referenced (6)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| Hewlett-Packard (HP) | company | merged | HP Inc. + HPE (2015) |
+| IBM | company | active | — |
+| Intel Corporation | company | active | — |
+| NEC Corporation | company | active | — |
+| SAP SE | company | active | — |
+| Aberdeen Group | firm | acquired | Spiceworks Ziff Davis (2020) |
+
+### Technologies Referenced (6)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Intel Itanium 2 | platform | Intel | emerging | obsolete |
+| HP Superdome | platform | HP | mature | active |
+| IBM DB2 | application | IBM | mature | active |
+| SAP R/3 | application | SAP | mature | obsolete |
+| TPC-C Benchmark | framework | TPC | mature | active |
+| TPC-H Benchmark | framework | TPC | emerging | active |
+
+### Observation Summary
+
+- Total observations: 13
+- By type: benchmark-result (5), viability-prediction (2), actual-outcome (3), technology-assessment (1), market-data (1), expert-opinion (1)

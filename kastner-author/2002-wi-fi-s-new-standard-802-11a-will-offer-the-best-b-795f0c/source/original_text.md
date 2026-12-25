@@ -1,1 +1,108 @@
-IyBXaS1GaSdzIE5ldyBTdGFuZGFyZDogODAyLjExYSBXaWxsIE9mZmVyIHRoZSBCZXN0IEJhbmR3aWR0aCBmb3IgdGhlIEJ1Y2sKCj4gQXJjaGl2ZWQgZnJvbTogaHR0cHM6Ly93ZWIuYXJjaGl2ZS5vcmcvd2ViLzIwMDIxMjE1MTk0MDU4L2h0dHA6Ly93d3cuYWJlcmRlZW4uY29tOjgwL2FiX2Fic3RyYWN0cy8yMDAyLzAxLzAxMDIwMDA0Lmh0bQo+IE9yaWdpbmFsIHB1YmxpY2F0aW9uIGRhdGU6IEphbnVhcnkgMjAwMgo+IEF1dGhvcjogSXNhYWMgUm8gYW5kIFBldGVyIEthc3RuZXIKCi0tLQoKIyMgT3JpZ2luYWwgRG9jdW1lbnQgVGV4dAoKKipJblNpZ2h0KioKCioqV2ktRmkncyBOZXcgU3RhbmRhcmQ6IDgwMi4xMWEgV2lsbCBPZmZlciB0aGUgQmVzdCBCYW5kd2lkdGggZm9yIHRoZSBCdWNrKioKCkphbnVhcnkgMjAwMgoKV2lyZWxlc3MgaG9tZSBuZXR3b3JraW5nIHZpYSA4MDIuMTFiLCBhbHNvIGtub3duIGFzICJXaS1GaSwiIGlzIHF1aWNrbHkgYmVjb21pbmcgYSByZWFsaXR5LiBQcmljZS1wb2ludHMgaGF2ZSBjb21lIGRvd247IHRoZSB0ZWNobm9sb2d5IG5vdyBkZWxpdmVycyByZWxpYWJsZSwgaGlnaC1iYW5kd2lkdGggd2lyZWxlc3MgYWNjZXNzOyBhbmQgdmVuZG9ycyBhcmUgc3RlYWRpbHkgaW1wcm92aW5nIHRoZSBpbnN0YWxsYXRpb24gZXhwZXJpZW5jZS4gSG93ZXZlciwgYSBuZXcgZmxhdm9yIG9mIFdpLUZpLCBjYWxsZWQgODAyLjExYSDigJQgaW5jb21wYXRpYmxlIHdpdGggODAyLjExYiDigJQgcHJlc2VudHMgYSBjb21wZWxsaW5nIGFsdGVybmF0aXZlIGZvciBjb25zdW1lcnMgc2Vla2luZyB0byBpbnN0YWxsIGEgd2lyZWxlc3MgaG9tZSBuZXR3b3JrIGluIHRoZSBjb21pbmcgbW9udGhzLgoKVGhpcyBBYmVyZGVlbiBJblNpZ2h0IGhlbHBzIGNvbnN1bWVycyBwbGFuIGZvciA4MDIuMTFhLCBvdXRsaW5lcyB0ZWNobm9sb2d5IGJlbmVmaXRzIGFuZCBjb3N0cywgYW5kIGhpZ2hsaWdodHMgYW4gb3Bwb3J0dW5pdHkgZm9yIHNtYXJ0IGhhcmR3YXJlIHZlbmRvcnMgdG8gZGVsaXZlciB0b21vcnJvdydzIHN0YW5kYXJkIHRvZGF5LgoKSXNhYWMgUm8gYW5kIFBldGVyIEthc3RuZXIKCipDbGljayBoZXJlIHRvIHJlYWQgdGhpcyByZXBvcnQqCgoqKktleXdvcmRzOioqIFdpLUZpLCA4MDIuMTFhLCA4MDIuMTFiLCBob21lIG5ldHdvcmssIHdpcmVsZXNzLCBQZXJzb25hbCBJVAoKLS0tCgpBYmVyZGVlbiBHcm91cCwgMjYwIEZyYW5rbGluIFN0cmVldCwgU3VpdGUgMTcwMCwgQm9zdG9uLCBNQSAwMjExMApBbGwgbWF0ZXJpYWwgY29weXJpZ2h0IMKpIDE5OTYtMjAwMiBieSBBYmVyZGVlbiBHcm91cCwgSW5jLiBBbGwgcmlnaHRzIHJlc2VydmVkLgpVbmF1dGhvcml6ZWQgdXNlIG9yIHJlcHJvZHVjdGlvbiBpcyBmb3JiaWRkZW4uCgotLS0KCiMjIEZyaWN0aW9ubGVzcyBEYXRhIFBhY2thZ2UgTWV0YWRhdGEKCj4gQXV0by1nZW5lcmF0ZWQgYnkgQXJjaGl2YWwgSW5nZXN0IFNraWxsIHYxMwoKIyMjIFN0dWR5IFJlY29yZAoKfCBGaWVsZCB8IFZhbHVlIHwKfC0tLS0tLS18LS0tLS0tLXwKfCBzdHVkeV9pZCB8IDIwMDItd2ktZmktcy1uZXctc3RhbmRhcmQtODAyLTExYS13aWxsLW9mZmVyLXRoZS1iZXN0LWItNzk1ZjBjIHwKfCB0aXRsZSB8IFdpLUZpJ3MgTmV3IFN0YW5kYXJkOiA4MDIuMTFhIFdpbGwgT2ZmZXIgdGhlIEJlc3QgQmFuZHdpZHRoIGZvciB0aGUgQnVjayB8CnwgYXV0aG9yIHwgSXNhYWMgUm8sIFBldGVyIEthc3RuZXIgfAp8IGRhdGUgfCAyMDAyLTAxLTAxIHwKfCB0eXBlIHwgbWFya2V0LXN0dWR5IHwKfCBzdWJqZWN0X2RvbWFpbiB8IHdpcmVsZXNzLW5ldHdvcmtpbmcgfAp8IG1ldGhvZG9sb2d5IHwgaW5kdXN0cnktYW5hbHlzaXMsIHRlY2hub2xvZ3ktYXNzZXNzbWVudCwgY29tcGV0aXRpdmUtcHJvZmlsaW5nLCBleHBlcnQtb3BpbmlvbiB8Cnwgc291cmNlX2ZpbGUgfCAyMDAyIFdpLUZpX3MgTmV3IFN0YW5kYXJkXyA4MDIuMTFhIFdpbGwgT2ZmZXIgdGhlIEJlc3QgQmFuZHdpZHRoIGZvciB0aGUgQnVjayBQU0sucGRmIHwKfCBsaWNlbnNlIHwgQ0MtQlktNC4wIHwKCiMjIyBBYnN0cmFjdAoKVGhpcyBJblNpZ2h0IGFkdmlzZXMgY29uc3VtZXJzIG9uIHRoZSBlbWVyZ2luZyA4MDIuMTFhIFdpLUZpIHN0YW5kYXJkIGFzIGEgY29tcGVsbGluZyBhbHRlcm5hdGl2ZSB0byA4MDIuMTFiIGZvciB3aXJlbGVzcyBob21lIG5ldHdvcmtpbmcsIG91dGxpbmluZyA4MDIuMTFhJ3MgaGlnaGVyIGJhbmR3aWR0aCBhbmQgY29zdC1wZXJmb3JtYW5jZSBhZHZhbnRhZ2VzLiBUaGUgc3R1ZHkgaGVscHMgY29uc3VtZXJzIHBsYW4gZm9yIDgwMi4xMWEgYWRvcHRpb24gYW5kIGlkZW50aWZpZXMgYW4gb3Bwb3J0dW5pdHkgZm9yIGhhcmR3YXJlIHZlbmRvcnMgdG8gZGVsaXZlciB0b21vcnJvdydzIHN0YW5kYXJkIHRvZGF5LgoKIyMjIERvY3VtZW50IEFzc2Vzc21lbnQKCnwgRGltZW5zaW9uIHwgUmF0aW5nIHwgUmF0aW9uYWxlIHwKfC0tLS0tLS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8ICoqSW1wb3J0YW5jZSoqIHwgbWVkaXVtIHwgVGhpcyBKYW51YXJ5IDIwMDIgSW5TaWdodCBhZGRyZXNzZWQgYSBjb25zZXF1ZW50aWFsIHN0YW5kYXJkcyBmb3JrIGluIHRoZSBuYXNjZW50IFdpLUZpIG1hcmtldDsgQWJlcmRlZW4ncyBlYXJseSBjb3ZlcmFnZSBzaGFwZWQgY29uc3VtZXIgYW5kIGVudGVycHJpc2UgdW5kZXJzdGFuZGluZyBvZiA4MDIuMTFhJ3MgdGVjaG5pY2FsIGFkdmFudGFnZXMgb3ZlciBpbmN1bWJlbnQgODAyLjExYi4gfAp8ICoqUmVsZXZhbmNlKiogfCBsb3cgfCBUaGUgc3BlY2lmaWMgODAyLjExYSBzdGFuZGFyZCByZWNvbW1lbmRhdGlvbiB3YXMgb3ZlcnRha2VuIGJ5IDgwMi4xMWcgKGJhY2t3YXJkLWNvbXBhdGlibGUgd2l0aCA4MDIuMTFiKSBhbmQgdGhlbiA4MDIuMTFuL2FjL2F4OyB0aGUgdW5kZXJseWluZyBiYW5kd2lkdGgtdnMtY29tcGF0aWJpbGl0eSB0cmFkZW9mZiBhbmFseXNpcyByZW1haW5zIHN0cnVjdHVyYWxseSByZWxldmFudCB0byBtb2Rlcm4gV2ktRmkgZ2VuZXJhdGlvbiB0cmFuc2l0aW9ucy4gfAp8ICoqUHJlc2NpZW5jZSoqIHwgbG93IHwgVGhlIGNlbnRyYWwgcmVjb21tZW5kYXRpb24gdGhhdCA4MDIuMTFhIHdvdWxkIGJlY29tZSB0aGUgZG9taW5hbnQgc3RhbmRhcmQgcHJvdmVkIGluY29ycmVjdCDigJQgODAyLjExZyAocmF0aWZpZWQgMjAwMykgd29uIHRoZSBjb25zdW1lciBtYXJrZXQgZHVlIHRvIGJhY2t3YXJkIGNvbXBhdGliaWxpdHkgd2l0aCA4MDIuMTFiLiA4MDIuMTFhIGZvdW5kIG9ubHkgbmljaGUgZW50ZXJwcmlzZSB1c2UuIFRoZSBtYXJrZXQgZGlkIG5vdCBmb2xsb3cgdGhlIGJhbmR3aWR0aC1tYXhpbWl6aW5nIHBhdGggdGhlIGF1dGhvcnMgcHJlZGljdGVkLiB8CgojIyMgUHJlc2NpZW5jZSBEZXRhaWwKCioqUHJlZGljdGlvbiAxOioqIDgwMi4xMWEgYXMgc3VwZXJpb3IgY29uc3VtZXIgc3RhbmRhcmQKLSAqKkNsYWltZWQ6KiogODAyLjExYSBwcmVzZW50cyBjb21wZWxsaW5nIGFsdGVybmF0aXZlIGZvciBjb25zdW1lcnM7IGJlc3QgYmFuZHdpZHRoIGZvciB0aGUgYnVjawotICoqWWVhcjoqKiAyMDAyCi0gKipDb25maWRlbmNlIGF0IHRpbWU6KiogaGlnaAoKKipBY3R1YWwgT3V0Y29tZSAxOioqIDgwMi4xMWcgbWFya2V0IGFkb3B0aW9uCi0gKipSZXN1bHQ6KiogODAyLjExZyByYXRpZmllZCBKdW5lIDIwMDMgYW5kIHJhcGlkbHkgYWRvcHRlZCBzdGFydGluZyBKYW51YXJ5IDIwMDMgKGJlZm9yZSByYXRpZmljYXRpb24pOyBjb25zdW1lcnMgY2hvc2UgYmFja3dhcmQtY29tcGF0aWJsZSA1NCBNYnBzIDgwMi4xMWcgb3ZlciBpbmNvbXBhdGlibGUgODAyLjExYQotICoqQ29uZmlkZW5jZToqKiB2ZXJpZmllZAotICoqTm90ZXM6KiogUHJlZGljdGlvbiBpbmNvcnJlY3QuIE1hcmtldCBjaG9zZSBiYWNrd2FyZCBjb21wYXRpYmlsaXR5IG92ZXIgcmF3IGJhbmR3aWR0aC4gODAyLjExYSByZWxlZ2F0ZWQgdG8gbmljaGUgZW50ZXJwcmlzZSB1c2UuCgoqKlByZWRpY3Rpb24gMjoqKiBPcHBvcnR1bml0eSBmb3Igc21hcnQgaGFyZHdhcmUgdmVuZG9ycyB0byBkZWxpdmVyIDgwMi4xMWEgdG9kYXkKLSAqKkNsYWltZWQ6KiogU21hcnQgaGFyZHdhcmUgdmVuZG9ycyBzaG91bGQgZGVsaXZlciA4MDIuMTFhIGFzIHRvbW9ycm93J3Mgc3RhbmRhcmQgdG9kYXkKLSAqKlllYXI6KiogMjAwMgotICoqQ29uZmlkZW5jZSBhdCB0aW1lOioqIGhpZ2gKCioqQWN0dWFsIE91dGNvbWUgMjoqKiA4MDIuMTFhIG1hcmtldCBvdXRjb21lCi0gKipSZXN1bHQ6KiogVmVuZG9ycyB3aG8gYmV0IG9uIDgwMi4xMWEtb25seSBwcm9kdWN0cyB3ZXJlIHN0cmFuZGVkOyA4MDIuMTFnIGJlY2FtZSB0aGUgY29uc3VtZXIgc3RhbmRhcmQuIER1YWwtYmFuZCA4MDIuMTFhL2IvZyByb3V0ZXJzIGJlY2FtZSBhIHRyYW5zaXRpb25hbCBzb2x1dGlvbi4KLSAqKkNvbmZpZGVuY2U6KiogdmVyaWZpZWQKLSAqKk5vdGVzOioqIFByZWRpY3Rpb24gaW5jb3JyZWN0IGF0IHRoZSBjb25zdW1lciBsZXZlbC4gVGhlICJvcHBvcnR1bml0eSIgZGVzY3JpYmVkIGRpZCBub3QgbWF0ZXJpYWxpemUgYXMgZnJhbWVkLgoKIyMjIEVudGl0aWVzIFJlZmVyZW5jZWQgKDMpCgp8IEVudGl0eSB8IFR5cGUgfCBTdGF0dXMgfCBTdWNjZXNzb3IgfAp8LS0tLS0tLS18LS0tLS0tfC0tLS0tLS0tfC0tLS0tLS0tLS0tfAp8IElFRUUgfCBpbnN0aXR1dGlvbiB8IGFjdGl2ZSB8IOKAlCB8CnwgV2ktRmkgQWxsaWFuY2UgfCBpbnN0aXR1dGlvbiB8IGFjdGl2ZSB8IOKAlCB8CnwgQWJlcmRlZW4gR3JvdXAgfCBmaXJtIHwgYWNxdWlyZWQgfCBIYXJ0ZS1IYW5rcyB8CgojIyMgVGVjaG5vbG9naWVzIFJlZmVyZW5jZWQgKDUpCgp8IFRlY2hub2xvZ3kgfCBDYXRlZ29yeSB8IFZlbmRvciB8IExpZmVjeWNsZSAoYXQgc3R1ZHkpIHwgTGlmZWN5Y2xlIChjdXJyZW50KSB8CnwtLS0tLS0tLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IFdpLUZpIDgwMi4xMWIgfCBwcm90b2NvbCB8IElFRUUgfCBtYXR1cmUgfCBvYnNvbGV0ZSB8CnwgV2ktRmkgODAyLjExYSB8IHByb3RvY29sIHwgSUVFRSB8IGVtZXJnaW5nIHwgb2Jzb2xldGUgfAp8IFdpLUZpIDgwMi4xMWcgfCBwcm90b2NvbCB8IElFRUUgfCBub3QteWV0LXJlbGVhc2VkIHwgb2Jzb2xldGUgfAp8IFdpLUZpIDgwMi4xMW4gfCBwcm90b2NvbCB8IElFRUUgfCBub3QteWV0LXJlbGVhc2VkIHwgbGVnYWN5LXN1cHBvcnRlZCB8CnwgV2lyZWxlc3MgSG9tZSBOZXR3b3JrIHwgZnJhbWV3b3JrIHwgdmFyaW91cyB8IGVtZXJnaW5nIHwgYWN0aXZlIHwKCiMjIyBPYnNlcnZhdGlvbiBTdW1tYXJ5CgotIFRvdGFsIG9ic2VydmF0aW9uczogMTMKLSBCeSB0eXBlOiB0ZWNobm9sb2d5LWFzc2Vzc21lbnQgKDQpLCB2aWFiaWxpdHktcHJlZGljdGlvbiAoMiksIGFjdHVhbC1vdXRjb21lICgzKSwgbWFya2V0LWRhdGEgKDIpLCBleHBlcnQtb3BpbmlvbiAoMSksIGluZHVzdHJ5LWFuYWx5c2lzICgxKQo=
+# Wi-Fi's New Standard: 802.11a Will Offer the Best Bandwidth for the Buck
+
+> Archived from: https://web.archive.org/web/20021215194058/http://www.aberdeen.com:80/ab_abstracts/2002/01/01020004.htm
+> Original publication date: January 2002
+> Author: Isaac Ro and Peter Kastner
+
+---
+
+## Original Document Text
+
+**InSight**
+
+**Wi-Fi's New Standard: 802.11a Will Offer the Best Bandwidth for the Buck**
+
+January 2002
+
+Wireless home networking via 802.11b, also known as "Wi-Fi," is quickly becoming a reality. Price-points have come down; the technology now delivers reliable, high-bandwidth wireless access; and vendors are steadily improving the installation experience. However, a new flavor of Wi-Fi, called 802.11a — incompatible with 802.11b — presents a compelling alternative for consumers seeking to install a wireless home network in the coming months.
+
+This Aberdeen InSight helps consumers plan for 802.11a, outlines technology benefits and costs, and highlights an opportunity for smart hardware vendors to deliver tomorrow's standard today.
+
+Isaac Ro and Peter Kastner
+
+*Click here to read this report*
+
+**Keywords:** Wi-Fi, 802.11a, 802.11b, home network, wireless, Personal IT
+
+---
+
+Aberdeen Group, 260 Franklin Street, Suite 1700, Boston, MA 02110
+All material copyright © 1996-2002 by Aberdeen Group, Inc. All rights reserved.
+Unauthorized use or reproduction is forbidden.
+
+---
+
+## Frictionless Data Package Metadata
+
+> Auto-generated by Archival Ingest Skill v13
+
+### Study Record
+
+| Field | Value |
+|-------|-------|
+| study_id | 2002-wi-fi-s-new-standard-802-11a-will-offer-the-best-b-795f0c |
+| title | Wi-Fi's New Standard: 802.11a Will Offer the Best Bandwidth for the Buck |
+| author | Isaac Ro, Peter Kastner |
+| date | 2002-01-01 |
+| type | market-study |
+| subject_domain | wireless-networking |
+| methodology | industry-analysis, technology-assessment, competitive-profiling, expert-opinion |
+| source_file | 2002 Wi-Fi_s New Standard_ 802.11a Will Offer the Best Bandwidth for the Buck PSK.pdf |
+| license | CC-BY-4.0 |
+
+### Abstract
+
+This InSight advises consumers on the emerging 802.11a Wi-Fi standard as a compelling alternative to 802.11b for wireless home networking, outlining 802.11a's higher bandwidth and cost-performance advantages. The study helps consumers plan for 802.11a adoption and identifies an opportunity for hardware vendors to deliver tomorrow's standard today.
+
+### Document Assessment
+
+| Dimension | Rating | Rationale |
+|-----------|--------|-----------|
+| **Importance** | medium | This January 2002 InSight addressed a consequential standards fork in the nascent Wi-Fi market; Aberdeen's early coverage shaped consumer and enterprise understanding of 802.11a's technical advantages over incumbent 802.11b. |
+| **Relevance** | low | The specific 802.11a standard recommendation was overtaken by 802.11g (backward-compatible with 802.11b) and then 802.11n/ac/ax; the underlying bandwidth-vs-compatibility tradeoff analysis remains structurally relevant to modern Wi-Fi generation transitions. |
+| **Prescience** | low | The central recommendation that 802.11a would become the dominant standard proved incorrect — 802.11g (ratified 2003) won the consumer market due to backward compatibility with 802.11b. 802.11a found only niche enterprise use. The market did not follow the bandwidth-maximizing path the authors predicted. |
+
+### Prescience Detail
+
+**Prediction 1:** 802.11a as superior consumer standard
+- **Claimed:** 802.11a presents compelling alternative for consumers; best bandwidth for the buck
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 1:** 802.11g market adoption
+- **Result:** 802.11g ratified June 2003 and rapidly adopted starting January 2003 (before ratification); consumers chose backward-compatible 54 Mbps 802.11g over incompatible 802.11a
+- **Confidence:** verified
+- **Notes:** Prediction incorrect. Market chose backward compatibility over raw bandwidth. 802.11a relegated to niche enterprise use.
+
+**Prediction 2:** Opportunity for smart hardware vendors to deliver 802.11a today
+- **Claimed:** Smart hardware vendors should deliver 802.11a as tomorrow's standard today
+- **Year:** 2002
+- **Confidence at time:** high
+
+**Actual Outcome 2:** 802.11a market outcome
+- **Result:** Vendors who bet on 802.11a-only products were stranded; 802.11g became the consumer standard. Dual-band 802.11a/b/g routers became a transitional solution.
+- **Confidence:** verified
+- **Notes:** Prediction incorrect at the consumer level. The "opportunity" described did not materialize as framed.
+
+### Entities Referenced (3)
+
+| Entity | Type | Status | Successor |
+|--------|------|--------|-----------|
+| IEEE | institution | active | — |
+| Wi-Fi Alliance | institution | active | — |
+| Aberdeen Group | firm | acquired | Harte-Hanks |
+
+### Technologies Referenced (5)
+
+| Technology | Category | Vendor | Lifecycle (at study) | Lifecycle (current) |
+|------------|----------|--------|---------------------|---------------------|
+| Wi-Fi 802.11b | protocol | IEEE | mature | obsolete |
+| Wi-Fi 802.11a | protocol | IEEE | emerging | obsolete |
+| Wi-Fi 802.11g | protocol | IEEE | not-yet-released | obsolete |
+| Wi-Fi 802.11n | protocol | IEEE | not-yet-released | legacy-supported |
+| Wireless Home Network | framework | various | emerging | active |
+
+### Observation Summary
+
+- Total observations: 13
+- By type: technology-assessment (4), viability-prediction (2), actual-outcome (3), market-data (2), expert-opinion (1), industry-analysis (1)

@@ -1,0 +1,294 @@
+Comparing Network Operating
+          Systems
+
+
+      Aberdeen Group, Inc.
+       One Boston Place
+       Boston, MA 02108
+         617.723.7890
+       www.aberdeen.com
+      Why Users Care: Multi-Tier Hardware & Operating System Architecture
+                    For the Commercial & Government Sector
+                                                                                                                   Mostly Unix
+                                                                                                                   Some Proprietary Systems
+                                                                 High Speed Pipe     Data
+                                                  Data
+
+                                                                                                  Data Warehouse
+                                                                                                       DSS
+                                                                                                                          WAN
+               Legacy System
+               Proprietary OS
+
+
+      Mid-Tier Servers
+      Most Unix-based
+      Some NOS                                                                                                                    NOS Servers
+      Some Proprietary                                                                                                            Fax Server
+                                                                                                  Switch/Router                   File & Print Server
+                                            Application Server                                                                    Comm Server
+                              Application                                   Application Server
+                                                                                                                                  Application Server
+                                Server
+                                                           Application Server                                                     Database Server
+                                                                                                                                  Internet Server
+
+
+                                                                                                                       LAN
+
+
+                                                                                    NT Server       OS/2 Warp Server    NetWare Server
+                       Networked Desktop
+                       80-90% Windows
+
+                                                                            Windows 3.x Desktop
+Network Computer
+                                                                                              NT Workstation Desktop
+                                                          Windows '95 Desktop
+                                    Mac Desktop
+
+           Unix Workstation                                                                                   Twisted pair line
+
+                                                                                            LAN
+          User NOS Criteria
+
+Functions
+  Print & File Services
+  Application & Database Services
+  Directory Service
+  Remote Services
+  Systems Management
+Quality
+  RAS - Reliability, Availability, Serviceability
+  Performance
+    Microsoft’s NT Server 4.0
+
+
+STRENGTHS
+Platform Support
+   Intel OEMs & Digital Alpha
+Tremendous ISV Support
+Powerful R&D Support
+WEAKNESSES
+Lacks enterprise services
+Still difficult to manage
+      Microsoft’s NT Server
+
+File & Print Services   3
+Application & Database Services 4
+Directory Services         2
+RAS                   3
+Performance             3
+Remote Services         3
+Systems Management         3
+     Microsoft’s NT Server
+
+WHEN TO DEPLOY — Aberdeen’s
+ Recommendation
+Workgroups, Departments and Small
+ Businesses — NOT Enterprise-wide
+  SQL Server
+  SAP Application Server
+  Web Server
+  Exchange Server
+      Novell’s NetWare 4.11
+
+STRENGTHS
+Excellent File and Print Server
+Enterprise-wide Directory Services
+Strong Utilities from Hundreds of
+  Companies
+WEAKNESSES
+Lags as an Application Server - Too Little
+  ISV support
+       Novell’s NetWare
+
+
+File & Print Services   5
+Application & Database Services 3
+Directory Services         5
+RAS                   4
+Performance             4
+Remote Services         4
+Systems Management         4
+        Novell’s NetWare
+
+
+WHEN TO DEPLOY — Aberdeen’s
+ Recommendation
+
+Where file & print services are important
+Where enterprise-wide services are
+ needed
+Where already installed
+    IBM’s OS/2 Warp Server
+
+STRENGTHS
+Excellent File and Print Server
+Excellent Application Server
+DCE Standards-based Directory and
+  Security Services
+Strong Management Utilities
+WEAKNESSES
+Only on Intel
+Lags on ISV support
+   IBM’s OS/2 Warp Server
+
+File & Print Services   5
+Application & Database Services 4
+Directory Services         4
+RAS                   4
+Performance             5
+Remote Services         5
+Systems Management         5
+    IBM’s OS/2 Warp Server
+
+WHEN TO DEPLOY — Aberdeen’s
+ Recommendation
+
+Where Enterprise-wide links are needed
+  Especially where managing remote sites is
+    important
+7 x 24 Systems up-time critical
+Large IBM installations
+     Banyan’s Vines and ENS
+
+STRENGTHS
+StreetTalk Directory
+   Enterprise-wide directory services
+Multiple Platforms Support via ENS
+   NetWare, Unix and NT Server versions allowing those
+     LANs to be included in the directory
+WEAKNESSES
+Limited hardware device support
+Poor technical support
+Not enough money for ongoing R&D and Marketing
+      Banyan’s Vines & ENS
+
+ABERDEEN GRADES (1 Poor - 5 Excellent)
+File & Print Services   4
+Application & Database Services 3
+Directory Services         4
+RAS                   3
+Performance             3
+Remote Services         3
+Systems Management         3
+     Banyan’s Vines & ENS
+
+   WHEN TO DEPLOY - Aberdeen’s
+ Recommendation
+Upgrade -- While Migrating
+  Devise strategy to move over next two years
+Can use Stand-alone StreetTalk for
+ Directory Services if made NOS
+ independent
+        Digital’s PathWorks
+
+STRENGTHS
+Excellent Multiple Platform Support
+   OpenVMS, Digital Unix, NetWare, NT Server, LAN
+    Manager -- VAX, Intel and Alpha Hardware
+Excellent Systems Management Support
+   ManageWORKS, CapaCity & others
+Good Inter/Intra network support
+WEAKNESSES
+Currently lacks enterprise directory
+  services
+Too many pieces to keep track of
+       Digital’s PathWorks
+
+ABERDEEN GRADES (1 Poor - 5 Excellent)
+File & Print Services   4
+Application & Database Services 3
+Directory Services         3
+RAS                   4
+Performance             3
+Remote Services         3
+Systems Management         4
+       Digital’s PathWorks
+
+WHEN TO DEPLOY — Aberdeen’s
+ Recommendation
+
+Large Digital Installations — Upgrade Only
+Devise strategy to move over next several
+  years
+    Market Realities And Trends
+
+If Enterprise IT requirements dictated the best NOS
+   for the organization
+    IBM OS/2 Warp Server and NetWare would have
+      technical edge
+    But decision is more often is driven by marketing
+      issues
+NT Server is a good operating system, but a weaker
+   NOS for the Enterprise. Requires BackOffice and
+   Enterprise Management Server to function well
+NetWare still dominates NOS market, serves many
+   well, but losing mindshare to NT
+                 Interoperability Assessment
+
+Application          Increases in importance as the move from two-tier architecture
+development and      to multi-tier to network computing continues.
+deployment
+File and Print       Aims at fast and efficient movement of files and print jobs
+                     across the network without loss of attributes.
+Directory Services   Seeks to combine single-purpose directories with a meta-
+                     directory to form an enterprise directory that includes the
+                     majority of platforms and applications on the network.
+Data Transactions    Dependency on OLTP requires 7 x 24 x 365 availability of the
+                     systems on the network.
+Messaging            Includes communications between objects and applications
+                     on disparate platforms.
+Network and          Includes both point products and frameworks, applications
+systems              management, and system and network performance monitoring.
+management
+Security             Moves well beyond firewalls, and includes new staff,
+                     procedures and cross-platform solutions.
+           Server-to-Desktop
+            Sun HP NT Novell 4.x/5.0
+
+File and Print Services      4 4 5 5/5
+Messaging            4 4 3 4/4
+Security (networked) 4 4 3 4/4
+Management        4 5 3 4/4
+Application Develop/
+Deploy         4 4 4 3/4
+Directory Services      5 5 4 5/5
+Data Transactions       4 4 3 4/4
+Overall         4 4 3 4/4
+            Server-to-Server
+
+            Sun HP NT Novell 4.x/5.0
+
+File and Print Services     4 4 3 4/5
+Messaging            4 4 2 4/4
+Security (networked) 4 4 2 4/4
+Management        4 5 2 3/4
+Application Develop/
+Deploy         5 5 4 2/4
+Directory Services      4 4 2 4/5
+Data Transactions  4 4 2 4/4
+Overall        4 4 2 4/4
+     Aberdeen Conclusions
+
+NetWare still dominates Network Operating
+ System, has good interoperability
+ scores, and Novell is spending to
+ improve over the next 12 months
+Unix suppliers have excellent
+ interoperability scores, and both are
+ spending to improve both product and
+ interoperability image
+     Aberdeen Conclusions
+
+Outside of workgroup, NT Server has a
+ long way to go to improve
+ interoperability scores. Microsoft
+ usually wants others to spend resources
+ to make their products interoperate with
+ NT Server
+While Windows dominates the desktop, NT
+ Server is not needed to “host” them.
+ Others do equally well as Windows host.
+

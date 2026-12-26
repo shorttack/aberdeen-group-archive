@@ -36,7 +36,7 @@ Turn that into arithmetic. If the decisions had been easy, nobody would have hir
 
 In 1999 I wrote the expert report for the defense in *Intelligent Electronics v. Andersen Consulting*⁶. IE was a PC distributor. In 1994 it looked at SAP R/3 as one option for replacing its systems, and the record shows the option was judged too risky and too expensive: the implementation would have run past IE's survival window⁶. I commissioned Katherine Jones, Aberdeen's ERP analyst, to check the state of the packaged market. She found that no commercially available client/server warehouse management system existed in the United States in mid-1994; the first shipped in 1995⁷.
 
-The software was immature, and the customer could not hold still. IE repeatedly changed the project's scope and requirements while its management turned over⁶. The failed implementation was one cause of IE's 1996 bankruptcy among several; the PC distribution business was consolidating to two or three players regardless⁶. Bottom line on IE: you cannot install a decision you have not made.
+The software was immature, and the customer could not hold still. IE repeatedly changed the project's scope and requirements while its management turned over⁶. The failed implementation was one cause among several of IE's exit from PC distribution in 1997⁵⁰; the PC distribution business was consolidating to two or three players regardless⁶. Bottom line on IE: you cannot install a decision you have not made.
 
 ### The customers said it themselves
 
@@ -137,7 +137,7 @@ My judgment, then and now, is that IE's failure had many causes:
 - its IT spending ran below industry averages for a company its size;
 - the PC distribution business was consolidating to two or three major players regardless⁶.
 
-IE filed for bankruptcy in 1996 and was liquidated by 1997. MicroAge followed in 2000 and Inacom in 2001⁶. The software was one cause among several. The decisions were the constant.
+IE sold its distribution businesses in July 1997⁵⁰, and Xerox bought what was left in May 1998⁵¹. MicroAge filed for bankruptcy in April 2000⁵² and Inacom in June 2000⁵³. The software was one cause among several. The decisions were the constant.
 
 ### Services automate themselves
 
@@ -321,3 +321,7 @@ Bottom line: the software has changed many times since I sat at the Ocean Spray 
 47. The Sign-Off Table, "ECC End of Maintenance: 2027, 2030, 2033" — https://www.thesignofftable.com/blog/ecc-end-of-maintenance-2027-2030-2033
 48. Oracle, "Lifetime Support Policy" — https://www.oracle.com/support/lifetime-support/
 49. Torck, "SAP ECC Replacement Options" — https://www.torck.io/en/sap-ecc-replacement-options/
+50. Intelligent Electronics, Form 10-Q for the quarter ended November 1, 1997 — https://www.sec.gov/Archives/edgar/data/814430/000081443097000031/0000814430-97-000031.txt
+51. Xerox, Form 8-K, May 20, 1998 — https://www.sec.gov/Archives/edgar/data/108772/0000108772-98-000013.txt
+52. MicroAge, Form 8-K, April 13, 2000 — https://www.sec.gov/Archives/edgar/data/814249/0001104659-00-000165.txt
+53. InaCom, Form 8-K, June 16, 2000 — https://www.sec.gov/Archives/edgar/data/818815/000089914000000278/0000899140-00-000278-0001.txt

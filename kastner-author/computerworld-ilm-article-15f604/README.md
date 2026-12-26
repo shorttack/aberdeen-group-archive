@@ -1,16 +1,16 @@
-# Waiting for ILM?
+# A six-step recipe for adopting ILM over time (file copy headed Waiting for ILM?)
 
 | Field | Value |
 |-------|-------|
 | Author | Peter S. Kastner |
-| Date | 2004-07-29 |
+| Date | 2004-08-18 |
 | Type | expert-report |
 | Domain | Enterprise Storage / Information Lifecycle Management |
 | License | CC-BY-4.0 |
 
 ## Abstract
 
-Published in Computerworld on 29 July 2004, this advisory article argues that integrated cross-application ILM software is 4-5 years away from maturity but that enterprises should begin evolving toward ILM now using a six-step recipe: (1) centralize storage into SANs/NAS, (2) classify data across three axes (type/access/pool), (3) create lifecycle policies, (4) populate new applications on appropriate pools, (5) drive economies of scale via virtualization, (6) implement intelligent ILM circa 2008-2010. The article introduces the four-pool storage model (online FC/SCSI, midline, nearline, offline tape) and projects 45% annual storage growth driving a swing toward midline disk for reference data.
+Published by Computerworld on August 18, 2004 as A six-step recipe for adopting ILM over time (record a-six-step-recipe-for-adopting-ilm-over-8cb71a). This is the author's file copy, headed Waiting for ILM? and dated July 29, 2004. The column argues that integrated cross-application ILM software is 4-5 years away from maturity but that enterprises should begin evolving toward ILM now using a six-step recipe: (1) centralize storage into SANs/NAS, (2) classify data across three axes (type/access/pool), (3) create lifecycle policies, (4) populate new applications on appropriate pools, (5) drive economies of scale via virtualization, (6) implement intelligent ILM circa 2008-2010. The article introduces the four-pool storage model (online FC/SCSI, midline, nearline, offline tape) and projects 45% annual storage growth driving a swing toward midline disk for reference data.
 
 ## Data Tables
 
@@ -38,7 +38,7 @@ frictionless validate datapackage.json
 
 ## Citation
 
-Peter S. Kastner (2004). Waiting for ILM?.
+Peter S. Kastner (2004). A six-step recipe for adopting ILM over time (file copy headed Waiting for ILM?).
 Archived in Kastner Research Archive. DOI: [pending]
 
 ## Methodology

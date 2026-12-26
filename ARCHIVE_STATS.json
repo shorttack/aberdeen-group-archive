@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-25T16:17:50Z",
-  "studies": 1558,
-  "observations": 25568,
+  "generated_utc": "2026-12-26T13:36:08Z",
+  "studies": 1559,
+  "observations": 25588,
   "entities": 2797,
   "technologies": 4041,
   "decades": 6,
@@ -9,13 +9,13 @@
   "year_max": 2026,
   "lh_scores": 20822,
   "lh_obs_scored": 20569,
-  "enum_high": 141,
-  "enum_medium": 533,
-  "enum_low": 149,
-  "enum_na": 735,
+  "enum_high": 65,
+  "enum_medium": 581,
+  "enum_low": 49,
+  "enum_na": 864,
   "view_high_max4": 864,
   "tight_mean42": 64,
   "sh_scores": 16566,
   "sh_verdicts": 770,
-  "embed_pages": 10935
+  "embed_pages": 11140
 }

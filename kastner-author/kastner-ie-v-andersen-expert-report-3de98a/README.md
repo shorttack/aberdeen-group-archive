@@ -10,7 +10,7 @@
 
 This is a 124-page expert witness report prepared by Peter S. Kastner, Executive Vice President and Chief Research Officer of Aberdeen Group, for the case of Intelligent Electronics, Inc. v. Andersen Consulting LLP (Court of Common Pleas, Chester County, Pennsylvania, No. 96-04673).
 
-The report analyzes the failed IE/2000 IT transformation project at Intelligent Electronics, a $3 billion PC distributor that went bankrupt in 1996-97. Kastner's central finding is that IE's failure was primarily strategic (pursuing a reseller model in a consolidating distributor market) rather than a result of Andersen Consulting's performance, which he deemed competent.
+The report analyzes the failed IE/2000 IT transformation project at Intelligent Electronics, a $3 billion PC distributor that sold its distribution businesses in 1997 and was bought by Xerox in 1998. Kastner's central finding is that IE's failure was primarily strategic (pursuing a reseller model in a consolidating distributor market) rather than a result of Andersen Consulting's performance, which he deemed competent.
 
 ## Key Findings
 

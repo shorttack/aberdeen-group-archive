@@ -7,7 +7,7 @@
 
 **Current ship state:** EOD batch commit, archive + wiki
 
-**Counts:** 37 open · 1 in progress · 75 done · 0 deferred · 7 dropped
+**Counts:** 36 open · 1 in progress · 76 done · 0 deferred · 7 dropped
 
 ## Next up
 
@@ -22,13 +22,12 @@
 - [ ] **DECISION: Maxtor source files, Git history follow-up** `decide-maxtor-names-and-git-history` — privacy,masters,decision · owner pete
 - [ ] **Delete retired wiki pages at the next full rebuild** `wiki-pages-to-delete-at-full-rebuild` — wiki · owner agent
 
-### P3 — This release (10)
+### P3 — This release (9)
 
 - [ ] **Annals manuscript Two Transactions per Screen: image checks and submission decision** `annals-manuscript-two-transactions-per-screen-image-checks-a` — florida · owner pete
 - [ ] **DECISION: move the court reel PDFs to Google Drive for archive** `decide-move-ocr-reels-to-google-drive` — florida,storage,decision · owner pete
 - [ ] **DECISION: replace the archive's OCR text for the FLORIDA court reels with the new OCR** `decide-replace-florida-reel-ocr` — florida,decision · owner pete
 - [ ] **FLORIDA row 191: add the 2013 4–3 Accenture recommendation to DCF-ITN findings, One Model and README** `florida-row-191-add-the-2013-4-3-accenture-recommendation-to` — florida
-- [ ] **Local model bakeoff** `local-model-bakeoff` — models,ollama · owner pete
 - [ ] **Rescore the corrected Safeway observations** `rescore-corrected-safeway-observations` — masters,prescience · owner agent
 - [ ] **v1.8.0 BACKLOG — A-class admit-orphan recovery (raised 2026-06-19 AM-3 from Q1 triage). 2 P1-admitted rows whose article body is absent …** `v1.8.0-backlog-a-class-admit-orphan-recovery-raised-2026-06`
 - [ ] **v1.8.0 BACKLOG — Re-author 244 horizon-backfilled cells with real values (raised 2026-06-19 AM-3). Backfill v2 plugged `3` (SH-3y default) …** `v1.8.0-backlog-re-author-244-horizon-backfilled-cells-with-r`
@@ -214,4 +213,4 @@ Decisions log: `src WORKLIST.md L599-L666`
 - [x] Migrate the DECtp Plaza Hotel rebuttal (`kastner-author/notes/dectp_prescience_rationale_2026_06_13.md`) into the wiki via `kw note` `migrate-the-dectp-plaza-hotel-rebuttal-kastner-author-notes` — done 2026-12-24
 - [x] Confirm the migrated note is embedded by nomic-embed and queryable in `kastner.duckdb` `confirm-the-migrated-note-is-embedded-by-nomic-embed-and-que` — done 2026-12-24
 
-_Rendered 2026-12-24T16:38Z by render_worklist_v1.py_
+_Rendered 2026-12-26T13:36Z by render_worklist_v1.py_

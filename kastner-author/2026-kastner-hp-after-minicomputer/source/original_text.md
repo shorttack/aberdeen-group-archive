@@ -257,7 +257,7 @@ HP took its last orders for the PA-RISC HP 9000 at the end of 2008⁴⁶. Intel 
 
 HP fired Carly Fiorina in February 2005 and hired Mark Hurd from NCR³⁹. I knew Hurd. In the early 1990s, when he was a younger executive at NCR, he championed the open transaction processing speaking tour that I took across Asia and Europe.
 
-Knowing him did us no good. In 2005 Hurd and Ann Livermore, who ran HP's enterprise business, declined to work with Aberdeen. They surrounded themselves with Big Consulting instead. The trusted-advisor chair had new occupants.
+Knowing him did us no good. Under Fiorina, HP had surrounded itself with Big Consulting, and the trusted-advisor chair had new occupants. In 2005 Hurd and Ann Livermore, who ran HP's enterprise business, declined to work with Aberdeen. Hurd cut the big firms too: HP's spending on the likes of McKinsey and Bain went from about $100 million a year to almost nothing⁵⁴.
 
 That July Hurd hired Randy Mott away from Dell as chief information officer. I wrote on my blog that HP "certainly has many efficiency improvements to be made," and predicted it would "(quietly) become a major Teradata customer," since both men came out of that world⁴⁷. The scorer gives that a 1. I reasoned from the résumés, which is not the same as reasoning from the evidence.
 
@@ -361,3 +361,4 @@ Bottom line: HP got out of the minicomputer age because it had the fastest proce
 51. HPE, fiscal 2026 fourth-quarter results — https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html
 52. HPE, "Hewlett Packard Enterprise closes acquisition of Juniper Networks" (2025) — https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html
 53. The Register, "The last supported version of HP-UX is no more" (2026) — https://www.theregister.com/software/2026/01/05/the-last-supported-version-of-hp-ux-is-no-more/2347266
+54. Bloomberg Businessweek, "Can Meg Whitman Reverse Hewlett-Packard's Free Fall?" (January 10, 2013), reprinted at https://billgeorge.org/blog/can-meg-whitman-reverse-hewlett-packards-free-fall/

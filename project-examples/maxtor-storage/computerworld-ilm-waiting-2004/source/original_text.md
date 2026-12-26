@@ -1,7 +1,7 @@
-# Waiting for ILM?
+# A six-step recipe for adopting ILM over time (file copy headed Waiting for ILM?)
 
 > Archived from: computerworld-ilm-article-15f604/_raw_text.txt
-> Original publication date: 2004-07-29
+> Original publication date: 2004-08-18
 > Author: Peter S. Kastner
 
 ---
@@ -125,9 +125,9 @@ Aberdeen Group Inc., an industry market research firm.
 | Field | Value |
 |-------|-------|
 | study_id | computerworld-ilm-waiting-2004 |
-| title | Waiting for ILM? |
+| title | A six-step recipe for adopting ILM over time (file copy headed Waiting for ILM?) |
 | author | Peter S. Kastner |
-| date | 2004-07-29 |
+| date | 2004-08-18 |
 | type | expert-report |
 | subject_domain | enterprise-storage |
 | methodology | industry-analysis, expert-opinion, storage-architecture |
@@ -136,7 +136,7 @@ Aberdeen Group Inc., an industry market research firm.
 
 ### Abstract
 
-Published in Computerworld in July 2004, this advisory column by Aberdeen's Peter Kastner defines Information Life Cycle Management (ILM) as policy-driven data migration across a storage hierarchy and argues that cross-application ILM software is 4-5 years from maturity. Kastner provides a practical six-step recipe for enterprises to begin ILM adoption immediately using a four-pool storage model (Online/Midline/Nearline/Offline). The article predicts that mature ILM software arriving circa 2008-2010 will reduce storage-related production hours by 80%.
+Published by Computerworld on August 18, 2004 as A six-step recipe for adopting ILM over time (record a-six-step-recipe-for-adopting-ilm-over-8cb71a). This is the author's file copy, headed Waiting for ILM? and dated July 29, 2004. The column by Aberdeen's Peter Kastner defines Information Life Cycle Management (ILM) as policy-driven data migration across a storage hierarchy and argues that cross-application ILM software is 4-5 years from maturity. Kastner provides a practical six-step recipe for enterprises to begin ILM adoption immediately using a four-pool storage model (Online/Midline/Nearline/Offline). The article predicts that mature ILM software arriving circa 2008-2010 will reduce storage-related production hours by 80%.
 
 ### Document Assessment
 

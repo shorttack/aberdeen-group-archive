@@ -11,4 +11,5 @@ The 2026 longitudinal studies by Peter S. Kastner that make up Volume 3. Chapter
 | Nobody Owned the Decisions: ERP Beyond SAP, 1994-2006 | `2026-kastner-erp-beyond-sap` | [yes](../kastner-author/2026-kastner-erp-beyond-sap/source/original_text.md) |
 | The Fault-Tolerant Wars, and The Last Call: NonStop, Stratus, System/88, DECtp, and Tandem's Engineered Exit | `2026-kastner-fault-tolerant-wars` | [yes](../kastner-author/2026-kastner-fault-tolerant-wars/source/original_text.md) |
 | Server Survival: HP After the Minicomputer, 1989-2006 | `2026-kastner-hp-after-minicomputer` | [yes](../kastner-author/2026-kastner-hp-after-minicomputer/source/original_text.md) |
+| There Are No Categories of One: Maxtor, Aberdeen and Midline Storage, 1994-2026 | `2026-kastner-maxtor-midline-storage` | [yes](../kastner-author/2026-kastner-maxtor-midline-storage/source/original_text.md) |
 | SAP R/3 to S/4HANA and the Platforms Beneath It: An Aberdeen Longitudinal, 1991-2026 | `2026-kastner-sap-r3-hana-longitudinal` | [yes](../kastner-author/2026-kastner-sap-r3-hana-longitudinal/source/original_text.md) |

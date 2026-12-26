@@ -85,7 +85,7 @@ The observation-level scores live in `_master_prescience_short_horizon.csv` and 
 
 ### Aberdeen Group Category Creator roster
 
-Eight Aberdeen analysts are credited with creating practice areas at the firm. Their entity rows in this archive carry an `Aberdeen Group Category Creator: …` prefix in `notes`, credited by Peter S. Kastner. Stephen Defranco and Kastner created "midline storage" and Hill and Kastner created "Pools of Storage" categories.
+Eight Aberdeen analysts are credited with creating practice areas at the firm. Their entity rows in this archive carry an `Aberdeen Group Category Creator: …` prefix in `notes`, credited by Peter S. Kastner. "Midline storage" came out of Aberdeen's 2003 work for Maxtor, where Kastner recalls Stephen DiFranco as a major contributor. The earliest known use is Aberdeen's survey report of May 20, 2003; the files do not show who coined it. Hill and Kastner created the "Pools of Storage" category.
 
 | Analyst | Practice |
 |---|---|

@@ -46,7 +46,7 @@ any committed file, commit message or log.
 
 ```bash
 cd ~/Desktop/Archive/aberdeen-group-archive
-/usr/local/bin/python3 scripts/audit_master_integrity_v4.py --archive . \
+/usr/local/bin/python3 scripts/audit_master_integrity_v5.py --archive . \
   --baseline scripts/ci/master_integrity_baseline_v1.json \
   --out ../Perplexity_Only/audits/master_integrity_$(date -u +%Y%m%dT%H%M%SZ)
 /usr/local/bin/python3 scripts/check_commit_refs_v1.py --repo aberdeen-group-archive=. \

@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "There Are No Categories of One: Maxtor, Aberdeen and Midline Storage, 1994-2026",
+  "description": "A first-person longitudinal study of how Aberdeen Group helped Maxtor create a market for high-capacity, lower-cost enterprise disk, which they called midline storage. It argues that the idea was right, the survey evidence was mixed, and Maxtor was gone before the market arrived. It covers David Hill's 2002 storage pyramid, Safeway's data warehouse, the 2003 surveys, the naming of midline, the drift from survey to white paper, the 2004 category workshop, the Computerworld article and the later growth of capacity drives. Maxtor's sponsorship is disclosed.",
+  "creator": {
+    "@type": "Person",
+    "name": "Peter S. Kastner"
+  },
+  "datePublished": "2026-12-25",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "data/observations.csv"
+    }
+  ]
+}

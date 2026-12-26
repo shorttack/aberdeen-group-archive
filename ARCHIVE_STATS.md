@@ -4,13 +4,13 @@
      DO NOT hand-edit. Do NOT copy these numbers into prose elsewhere —
      link to this file instead. Regenerate after every masters change. -->
 
-_Generated 2026-12-25T16:17:50Z from the master CSVs. The embedding page count is from the wiki's last build._
+_Generated 2026-12-26T13:36:08Z from the master CSVs. The embedding page count is from the wiki's last build._
 
 ## Corpus shape
 | Metric | Count |
 |---|---:|
-| Studies | 1,558 |
-| Observations | 25,568 |
+| Studies | 1,559 |
+| Observations | 25,588 |
 | Entity rows | 2,797 |
 | Technology rows | 4,041 |
 | Decades covered | 6 (1972–2026) |
@@ -20,10 +20,10 @@ _Generated 2026-12-25T16:17:50Z from the master CSVs. The embedding page count i
 |---|---:|
 | Observation-level scores (`_master_prescience_scores.csv`) | 20,822 |
 | Observations carrying a long-horizon score | 20,569 |
-| Verdict enum = high | 141 |
-| Verdict enum = medium | 533 |
-| Verdict enum = low | 149 |
-| Verdict enum = not-applicable | 735 |
+| Verdict enum = high | 65 |
+| Verdict enum = medium | 581 |
+| Verdict enum = low | 49 |
+| Verdict enum = not-applicable | 864 |
 | `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 864 |
 | `prescience_mean ≥ 4.2` (tight; 0 and -1 left out, at least 5 used) | 64 |
 
@@ -40,4 +40,4 @@ the strictest mean threshold. They measure different things — pick per your qu
 ## Wiki
 | Metric | Count |
 |---|---:|
-| Embedding index pages (bge-m3, 1024-dim) | 10,935 |
+| Embedding index pages (bge-m3, 1024-dim) | 11,140 |

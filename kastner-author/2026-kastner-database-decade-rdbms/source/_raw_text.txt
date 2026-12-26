@@ -244,4 +244,4 @@ The citations below that inform this entire chapter were derived from SQL querie
 65. `study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015`
 66. `study-computer-corporation-of-america`
 
-*Drafted by Peter S. Kastner from the Databases Longitudinal Study Evidence Dossier v2 and the underlying Kastner Aberdeen Archive (kastner.duckdb, 2026-07-09). Superscript numbers in the text point to the numbered Citations list above, each mapping to an archive study identifier for traceability. Synthetic 2026 longitudinal and memoir studies are used for scaffolding and outcome-tagging, not as period-primary sources; period claims are anchored to contemporaneous studies where cited. Interpretive `kw ask` synthesis of the market-prodding thesis and TPC quality arc remains a deferred enrichment step.*
+*Superscript numbers in the text point to the numbered Citations list above, each mapping to an archive study identifier for traceability. Synthetic 2026 longitudinal and memoir studies are used for scaffolding and outcome-tagging, not as period-primary sources; period claims are anchored to contemporaneous studies where cited.*

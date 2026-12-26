@@ -89,7 +89,7 @@ Three 1997 studies mark the year SAP tried to turn a once-in-twenty-year ordeal 
 
 The single richest R/3-adoption document in the archive is not a product profile — it's my expert report in *Intelligent Electronics Inc. v. Andersen Consulting LLP* (45 observations). IE was a $3B PC distributor, third behind Ingram and Tech Data.<sup>[32](#ref32)</sup> Andersen laid out three IT options; **Option 3 was a full SAP R/3 package solution**.<sup>[33](#ref33)</sup> My verdict: R/3 was **too risky and too expensive for IE's survival window** — R/3 implementations ran 18–36 months in 1994, and IE didn't have that kind of time.<sup>[34](#ref34)</sup>
 
-The prescience of that judgment is documented in the outcomes: IE went bankrupt in 1996;<sup>[35](#ref35)</sup> the PC-distribution consolidation to 2–3 players played out exactly as forecast (MicroAge 2000, Inacom 2001; Ingram and Tech Data/TD SYNNEX the survivors).<sup>[36](#ref36)</sup> And SAP? It **became the dominant global ERP, R/3 → ECC → S/4HANA**<sup>[37](#ref37)</sup> — a great product IE simply couldn't afford to wait for. R/3 was right for the industry and wrong for that company at that moment. Both things are true.
+The outcomes bear that judgment out: IE sold its distribution businesses in 1997 and Xerox bought what was left in 1998;<sup>[35](#ref35)</sup> the PC-distribution consolidation to 2–3 players played out exactly as forecast (MicroAge and Inacom both bankrupt in 2000; Ingram and Tech Data/TD SYNNEX the survivors).<sup>[36](#ref36)</sup> And SAP? It **became the dominant global ERP, R/3 → ECC → S/4HANA**<sup>[37](#ref37)</sup> — a great product IE simply couldn't afford to wait for. R/3 was right for the industry and wrong for that company at that moment. Both things are true.
 
 > **Included by request — the Katherine Jones report.** Bundled into the IE record is Dr. Katherine Jones's memo, *Availability of Client/Server WMS in 1994* (15 observations). Her core finding: **no commercially available client/server warehouse-management system existed in the US in mid-1994**;<sup>[38](#ref38)</sup> the two dominant modes were RF handhelds and **DEC VT100/200 terminals in emulation** — neither client/server by Aberdeen's formal definition.<sup>[39](#ref39)</sup> Manhattan Associates shipped the first true client/server WMS in 1995 and rode that first-mover lead to a **$6B+ market cap**.<sup>[40](#ref40)</sup> Jones's memo matters to the SAP story because it nails the exact technology moment R/3 was selling into: the enterprise was still host-and-terminal, and R/3's client/server architecture was the leading edge, not the norm.
 
@@ -188,13 +188,9 @@ That conversation is the coopetition story in a single anecdote: I was pitching 
 | 2001 | Compaq Tru64 + Oracle9i              | Advised SAP to embrace Oracle9i — SAP built HANA instead       | low        | [49](#ref49)–[52](#ref52)  |
 | 2004 | Dell/Oracle/Linux                    | x86+Linux+Oracle RAC; "nail in the coffin" for Unix            | high       | [53](#ref53)–[61](#ref61)  |
 
-**Open questions and next work**
+**Limits of the evidence**
 
-- **HANA has no first-party study in the archive.** The in-memory pivot is only visible as *outcome* observations inside older studies.<sup>[51](#ref51), [62](#ref62)</sup> A dedicated HANA / S/4HANA ingest would let this arc close on primary rather than retrospective evidence.
-
--   **The two author anecdotes (Denis George; Plattner/Logan) are not ingested.** If desired, they can be authored as archive observations with proper `study_id`s and prescience treatment (Path B), so future `kw ask` retrieval surfaces them.
--   **Sequent NUMA-Q** merits its own pull — the archive's NUMA rows are sparse and partly mislabeled, and the tier-3 story would be stronger with the NUMA-Q generation documented.
--   **A dedicated RDBMS-under-R/3 sub-study** (Oracle vs Informix vs Sybase vs DB2 vs SQL Server SD benchmarks) is latent in the observation set and could be extracted as a companion.
+HANA has no first-party study in the archive. The in-memory pivot is visible only as outcome observations inside older studies.<sup>[51](#ref51), [62](#ref62)</sup>
 
 **References**
 
@@ -268,9 +264,9 @@ That conversation is the coopetition story in a single anecdote: I was pitching 
 
 <a id="ref34"></a>34. `kastner-ie-v-andersen-expert-report-3de98a` OBS-030 (1999, high) — R/3 too risky/expensive for IE's survival window; 18–36 month implementations in 1994.
 
-<a id="ref35"></a>35. `kastner-ie-v-andersen-expert-report-3de98a` OBS-011 (1999, high; outcome) — IE bankruptcy 1996.
+<a id="ref35"></a>35. `kastner-ie-v-andersen-expert-report-3de98a` OBS-011 (outcome) — IE's 1997 sales and 1998 purchase by Xerox. Intelligent Electronics, Form 10-Q for the quarter ended November 1, 1997 — https://www.sec.gov/Archives/edgar/data/814430/000081443097000031/0000814430-97-000031.txt; Xerox, Form 8-K, May 20, 1998 — https://www.sec.gov/Archives/edgar/data/108772/0000108772-98-000013.txt
 
-<a id="ref36"></a>36. `kastner-ie-v-andersen-expert-report-3de98a` OBS-012, OBS-013, OBS-033, OBS-034 (1999, high; outcome) — PC-distribution consolidation to 2–3 players (MicroAge 2000, Inacom 2001; Ingram + Tech Data/TD SYNNEX survivors).
+<a id="ref36"></a>36. `kastner-ie-v-andersen-expert-report-3de98a` OBS-012, OBS-013, OBS-033, OBS-034 (outcome) — PC-distribution consolidation to 2–3 players (MicroAge and Inacom bankruptcies, 2000; Ingram + Tech Data/TD SYNNEX survivors). MicroAge, Form 8-K, April 13, 2000 — https://www.sec.gov/Archives/edgar/data/814249/0001104659-00-000165.txt; InaCom, Form 8-K, June 16, 2000 — https://www.sec.gov/Archives/edgar/data/818815/000089914000000278/0000899140-00-000278-0001.txt
 
 <a id="ref37"></a>37. `kastner-ie-v-andersen-expert-report-3de98a` OBS-031 (1999, high; outcome) — SAP became dominant global ERP, R/3 → ECC → S/4HANA.
 
@@ -324,4 +320,4 @@ That conversation is the coopetition story in a single anecdote: I was pitching 
 
 <a id="ref62"></a>62. `1997-teamsap-a3591b` OBS-018 (1997; outcome) — S/4HANA GA 2015, built exclusively on HANA, successor to R/3 and ECC.
 
-*Prepared read-only from the Kastner Aberdeen Archive. Author testimony sections are Peter S. Kastner's personal recollection and are not archive observations. No master CSVs, DuckDB tables, or wiki pages were modified in producing this draft.*
+*Author testimony sections are Peter S. Kastner's personal recollection and are not archive observations.*

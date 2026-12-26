@@ -213,4 +213,4 @@ Decisions log: `src WORKLIST.md L599-L666`
 - [x] Migrate the DECtp Plaza Hotel rebuttal (`kastner-author/notes/dectp_prescience_rationale_2026_06_13.md`) into the wiki via `kw note` `migrate-the-dectp-plaza-hotel-rebuttal-kastner-author-notes` — done 2026-12-24
 - [x] Confirm the migrated note is embedded by nomic-embed and queryable in `kastner.duckdb` `confirm-the-migrated-note-is-embedded-by-nomic-embed-and-que` — done 2026-12-24
 
-_Rendered 2026-12-26T13:36Z by render_worklist_v1.py_
+_Rendered 2026-12-26T14:00Z by render_worklist_v1.py_

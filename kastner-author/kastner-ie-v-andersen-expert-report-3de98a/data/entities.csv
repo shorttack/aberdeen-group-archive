@@ -1,5 +1,5 @@
 "entity_id","entity_name","entity_type","sector","status","successor","years_active","study_id","notes"
-"intelligent-electronics","Intelligent Electronics Inc.","end-user","","dissolved","","1982-1998","kastner-ie-v-andersen-expert-report-3de98a","PC distributor; $3B revenue 1993; sold its distribution businesses 1997; acquired by Xerox 1998"
+"intelligent-electronics","Intelligent Electronics Inc.","end-user","","dissolved","Ingram Micro and GE Capital (distribution businesses, 1997); Xerox (remaining company, 1998)","1982-1998","kastner-ie-v-andersen-expert-report-3de98a","PC distributor; $3B revenue 1993; sold its distribution businesses 1997; acquired by Xerox 1998"
 "andersen-consulting","Andersen Consulting LLP","vendor","","active","Accenture","1989-2001","kastner-ie-v-andersen-expert-report-3de98a","Rebranded to Accenture January 2001; global systems integrator"
 "aberdeen-group","Aberdeen Group","analyst","","acquired","Spiceworks Ziff Davis","1988-2008","kastner-ie-v-andersen-expert-report-3de98a","Acquired by Harte-Hanks 2007; later Spiceworks Ziff Davis"
 "peter-s-kastner","Peter S. Kastner","analyst","","active","","1988-present","kastner-ie-v-andersen-expert-report-3de98a","EVP/CRO Aberdeen Group; 30+ years IT industry experience"

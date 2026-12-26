@@ -4,7 +4,7 @@
      DO NOT hand-edit. Do NOT copy these numbers into prose elsewhere —
      link to this file instead. Regenerate after every masters change. -->
 
-_Generated 2026-12-26T13:36:08Z from the master CSVs. The embedding page count is from the wiki's last build._
+_Generated 2026-12-26T14:01:32Z from the master CSVs. The embedding page count is from the wiki's last build._
 
 ## Corpus shape
 | Metric | Count |
@@ -40,4 +40,4 @@ the strictest mean threshold. They measure different things — pick per your qu
 ## Wiki
 | Metric | Count |
 |---|---:|
-| Embedding index pages (bge-m3, 1024-dim) | 11,140 |
+| Embedding index pages (bge-m3, 1024-dim) | 11,141 |

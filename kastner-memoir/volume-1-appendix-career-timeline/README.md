@@ -10,7 +10,7 @@
 
 ## Abstract
 
-A structured career timeline spanning Kastner's six-decade arc in computing, from 1960 bookkeeping frustrations through mainframe operation, consulting, vendor marketing, and co-founding Aberdeen Group. The appendix also documents key technology platform transitions witnessed first-hand, Aberdeen Group's complete financial history (1990–2006), and a detailed founding chronology of the Transaction Processing Performance Council (TPC).
+A structured career timeline spanning Kastner's six-decade arc in computing, from 1960 bookkeeping frustrations through mainframe operation, consulting, vendor marketing, and co-founding Aberdeen Group. The appendix also documents key technology platform transitions witnessed first-hand, Aberdeen Group's complete financial history (1988–2006), and a detailed founding chronology of the Transaction Processing Performance Council (TPC).
 
 ## Data Tables
 

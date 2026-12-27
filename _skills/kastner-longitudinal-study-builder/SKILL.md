@@ -2,7 +2,7 @@
 name: kastner-longitudinal-study-builder
 description: "Build longitudinal studies from Pete Kastner's Aberdeen archive in a fresh thread. Use when asked to create, scope, draft, or package a longitudinal study about an entity, technology, vendor, market category, or theme using the Kastner archive, DuckDB, kw ask, wiki pages, and master CSV evidence. v1.2 (2026-07-10) adds the persistent Entity Alias Map protocol — reuse per-cluster entity_alias_map_v1_<cluster>_only.csv (sap/oracle/sybase/informix/ingres/CA/ncr/software-ag/db2/cca) before rebuilding alias clusters; honor KEEP_SEPARATE judgment-call flags; extend via references/gen_alias_maps.py; record-only unless merge is separately approved. v1.1 (2026-07-10) adds the three-phase human-facing flow (Mode A): Phase 1 lock-in dossier, Phase 2 ingest Pete's enriched v2, Phase 3 narrative in Kastner's strong first-person voice with Unicode-superscript citations to an end Citations section (references/convert_citations.py); six-gate archive/wiki integration is Mode B. Enforces Pete's hard master-CSV safety rules."
 metadata:
-  version: "1.3"
+  version: "1.4"
   owner: "Pete Kastner"
 ---
 
@@ -124,7 +124,8 @@ Draw-from-as-warranted (the 8 signature moves — use where they fit, not by rot
 Citation mechanics (**the locked format**):
 
 - Draft with inline `[study-<id>]` tags immediately after each sentence carrying that evidence (easy to author and to machine-convert).
-- Then convert to **Unicode superscript numbers** in first-appearance order, with an end-of-document `## Citations` section mapping each number to its `study-<id>`. Use a small deterministic script (see `references/convert_citations.py`) — never renumber by hand.
+- Then convert to **Unicode superscript numbers** in first-appearance order, with an end-of-document `## Citations` section mapping each number to its `study-<id>`. Use a small deterministic script (`references/convert_citations.py`) — never renumber by hand.
+  - Run `/usr/local/bin/python3 references/convert_citations.py TAGGED.md OUT.md [--sources sources.json] [--footer footer.md]`. Outside sources are tagged `[ext-<key>]`, with their citation text in `sources.json`. It stops if a study is not in the masters, and names the surviving record if the study was merged.
   - Unicode superscripts (¹ ² ³ … ⁵⁰) render in any Markdown viewer, not just HTML.
   - Collapse consecutive duplicate cites to one marker; join distinct adjacent cites with a thin space (e.g. ⁵³ ⁵⁴).
   - The Citations list may show bare `study-<id>` slugs; if Pete wants a human-facing render (PDF/DOCX), offer to swap in study titles + years with the slug in monospace after.
@@ -185,7 +186,7 @@ Some clusters carry `confidence=low/medium` `KEEP_SEPARATE` rows that are genuin
 
 ### How to EXTEND / CONTRIBUTE a map
 
-- **New cluster (no map exists):** build it with the same schema. The generator pattern lives at `references/gen_alias_maps.py` (drives from a probe of `_master_entities.csv` + `_master_entity_studies.csv`; survivor = max study-refs; persons/subsidiaries/ambiguous -> `KEEP_SEPARATE` with a review note). Emit `entity_alias_map_v1_<cluster>_only.csv`.
+- **New cluster (no map exists):** build it with the same schema. Use `references/gen_alias_maps.py`: `--cluster NAME --find "regex"` lists candidates; `--cluster NAME --ids a,b,c [--separate x,y] --out DIR` writes the map. Choose the ids yourself after reading the candidates; it stops if one is already in another map. (It drives from `_master_entities.csv` + `_master_entity_studies.csv`; survivor = max study-refs; persons/subsidiaries/ambiguous -> `KEEP_SEPARATE` with a review note). Emit `entity_alias_map_v1_<cluster>_only.csv`.
 - **Newly discovered alias for an existing cluster:** add a `MERGE_INTO` row (bump nothing else); keep one survivor.
 - These maps are **record-only** by default. Any actual master merge is a separate, explicitly-approved step under `kastner-archive-pipeline` (dry-run -> Pete review -> `--commit`), driven by `scripts/apply_entity_aliases_v2_sap.py` (which reads exactly this schema, one cluster file at a time).
 - Ship new/updated maps through the EOD `kastner-github` batch, not mid-session.
@@ -341,17 +342,17 @@ Only after approval:
 - Do not add master CSV files, columns, or relocate masters unless Pete explicitly approves those exact changes.
 - After any wiki markdown changes, consider Phase 5 embeddings stale until recomputed.
 
-Use the canonical phase chain when a full or partial rebuild is needed. **Prefer the orchestrator** `pipeline_canonical_v7.sh` (pins the Python interpreter; see `kastner-archive-pipeline` Gotcha 14) over hand-invoking phases. Canonical script versions as of 2026-12-24:
+Use the canonical phase chain when a full or partial rebuild is needed. **Prefer the orchestrator** `pipeline_canonical_v9.sh` (pins the Python interpreter; see `kastner-archive-pipeline` Gotcha 14) over hand-invoking phases. Canonical script versions as of 2026-12-26:
 
 | Phase | Script |
 |---|---|
-| 1 | `scripts/build/01_load_csvs_v3.py` |
+| 1 | `scripts/build/01_load_csvs_v4.py` |
 | 2 | `scripts/build/02_build_data_layer_v5.py` |
 | 0 | `scripts/build/07_audit_masters_v1.py` (regression gate, runs after Phase 2) |
-| 3 | `scripts/build/03_generate_vault_v5.py` (tier-1 LLM, about 8 h) |
+| 3 | `scripts/build/03_generate_vault_v6.py` (tier-1 LLM, about 8 h) |
 | 4 | `scripts/build/04_generate_indices_v7.py` |
 | 5 | `scripts/build/05_compute_embeddings_v5.py` |
-| 6 | `scripts/build/06_emit_scaffolding_v7.py` |
+| 6 | `scripts/build/06_emit_scaffolding_v8.py` |
 
 Always defer to `kastner-archive-pipeline` for the authoritative version chain and rebuild discipline — it is updated more often than this table.
 

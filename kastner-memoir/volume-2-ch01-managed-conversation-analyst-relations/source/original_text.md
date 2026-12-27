@@ -110,10 +110,10 @@ That, in retrospect, was the reason for the invitation to St. Martin. The strate
 The introduction was made by me. CA kept the Prudential account.
 
 ***
-## The Early Days: Waggoner Edstrom and the Hood Canal
+## The Early Days: Waggener Edstrom and the Hood Canal
 To understand how profoundly AR changed, it is worth remembering what it looked like before the apparatus was built.
 
-In the early 1990s, Microsoft's analyst relations function was handled by an outside PR agency: Waggoner Edstrom. That single fact contains a complete picture. Microsoft had not yet understood — could not yet have understood, given where the company was in its evolution — that analyst relations was a strategic function requiring dedicated professionals, institutional memory, and a managed intelligence operation. It was yet another communications problem, so it was assigned to communications professionals.
+In the early 1990s, Microsoft's analyst relations function was handled by an outside PR agency: Waggener Edstrom. That single fact contains a complete picture. Microsoft had not yet understood — could not yet have understood, given where the company was in its evolution — that analyst relations was a strategic function requiring dedicated professionals, institutional memory, and a managed intelligence operation. It was yet another communications problem, so it was assigned to communications professionals.
 
 The result was that a dozen analysts got on a seaplane in Seattle one mid-afternoon and flew west to Bill Gates' family summer home on the Hood Canal. Buffet dinner. No minders in the formal sense. Real access.
 

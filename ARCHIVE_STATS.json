@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-26T14:01:32Z",
-  "studies": 1559,
-  "observations": 25588,
+  "generated_utc": "2026-12-27T14:54:23Z",
+  "studies": 1561,
+  "observations": 25617,
   "entities": 2797,
   "technologies": 4041,
   "decades": 6,
@@ -12,10 +12,10 @@
   "enum_high": 65,
   "enum_medium": 581,
   "enum_low": 49,
-  "enum_na": 864,
+  "enum_na": 866,
   "view_high_max4": 864,
   "tight_mean42": 64,
   "sh_scores": 16566,
   "sh_verdicts": 770,
-  "embed_pages": 11141
+  "embed_pages": 10091
 }

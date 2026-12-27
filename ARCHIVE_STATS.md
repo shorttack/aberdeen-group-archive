@@ -4,13 +4,13 @@
      DO NOT hand-edit. Do NOT copy these numbers into prose elsewhere —
      link to this file instead. Regenerate after every masters change. -->
 
-_Generated 2026-12-26T14:01:32Z from the master CSVs. The embedding page count is from the wiki's last build._
+_Generated 2026-12-27T14:54:23Z from the master CSVs. The embedding page count is from the wiki's last build._
 
 ## Corpus shape
 | Metric | Count |
 |---|---:|
-| Studies | 1,559 |
-| Observations | 25,588 |
+| Studies | 1,561 |
+| Observations | 25,617 |
 | Entity rows | 2,797 |
 | Technology rows | 4,041 |
 | Decades covered | 6 (1972–2026) |
@@ -23,7 +23,7 @@ _Generated 2026-12-26T14:01:32Z from the master CSVs. The embedding page count i
 | Verdict enum = high | 65 |
 | Verdict enum = medium | 581 |
 | Verdict enum = low | 49 |
-| Verdict enum = not-applicable | 864 |
+| Verdict enum = not-applicable | 866 |
 | `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 864 |
 | `prescience_mean ≥ 4.2` (tight; 0 and -1 left out, at least 5 used) | 64 |
 
@@ -40,4 +40,4 @@ the strictest mean threshold. They measure different things — pick per your qu
 ## Wiki
 | Metric | Count |
 |---|---:|
-| Embedding index pages (bge-m3, 1024-dim) | 11,141 |
+| Embedding index pages (bge-m3, 1024-dim) | 10,091 |

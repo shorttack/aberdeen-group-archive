@@ -7,7 +7,7 @@
 
 **Current ship state:** EOD batch commit, archive + wiki
 
-**Counts:** 36 open · 1 in progress · 76 done · 0 deferred · 7 dropped
+**Counts:** 37 open · 1 in progress · 78 done · 0 deferred · 7 dropped
 
 ## Next up
 
@@ -16,21 +16,22 @@
 - [~] **Decide on fixing the scoring rules and piloting Opus against the current Sonar scores** `decide-rescoring-with-opus` — prescience,scoring · owner pete
 - [ ] **Check every reference in the masters against its source, and fix what is wrong** `masters-reference-truth-check` — masters,entities,ingest · owner agent
 
-### P2 — This week (3)
+### P2 — This week (2)
 
 - [ ] **Clean up ~/Archive/Perplexity_Only (12 GB)** `clean-up-perplexity-only-directory` — storage,hygiene · owner pete
 - [ ] **DECISION: Maxtor source files, Git history follow-up** `decide-maxtor-names-and-git-history` — privacy,masters,decision · owner pete
-- [ ] **Delete retired wiki pages at the next full rebuild** `wiki-pages-to-delete-at-full-rebuild` — wiki · owner agent
 
-### P3 — This release (9)
+### P3 — This release (11)
 
 - [ ] **Annals manuscript Two Transactions per Screen: image checks and submission decision** `annals-manuscript-two-transactions-per-screen-image-checks-a` — florida · owner pete
 - [ ] **DECISION: move the court reel PDFs to Google Drive for archive** `decide-move-ocr-reels-to-google-drive` — florida,storage,decision · owner pete
 - [ ] **DECISION: replace the archive's OCR text for the FLORIDA court reels with the new OCR** `decide-replace-florida-reel-ocr` — florida,decision · owner pete
 - [ ] **FLORIDA row 191: add the 2013 4–3 Accenture recommendation to DCF-ITN findings, One Model and README** `florida-row-191-add-the-2013-4-3-accenture-recommendation-to` — florida
+- [ ] **Rescore the corrected Blue Monday forecast** `rescore-blue-monday-forecast` — blocked on decide-rescoring-with-opus
 - [ ] **Rescore the corrected Safeway observations** `rescore-corrected-safeway-observations` — masters,prescience · owner agent
 - [ ] **v1.8.0 BACKLOG — A-class admit-orphan recovery (raised 2026-06-19 AM-3 from Q1 triage). 2 P1-admitted rows whose article body is absent …** `v1.8.0-backlog-a-class-admit-orphan-recovery-raised-2026-06`
 - [ ] **v1.8.0 BACKLOG — Re-author 244 horizon-backfilled cells with real values (raised 2026-06-19 AM-3). Backfill v2 plugged `3` (SH-3y default) …** `v1.8.0-backlog-re-author-244-horizon-backfilled-cells-with-r`
+- [ ] **Wiki leftovers: check quotation pages** `wiki-leftovers-check-quotation-pages-and-fix-the-.gitignore-` — wiki · owner agent
 - [ ] **11c. Hand-spot-check the 18 new "high"-prescience studies (small-n cohort)** `hand-spot-check-the-18-new-high-prescience-studies-small-n-c` — v1.6 · prescience
 - [ ] **1. Recover the three known-missing sources** `recover-the-three-known-missing-sources` — v1.6 · entities,ingest
 
@@ -172,6 +173,8 @@ Decisions log: `src WORKLIST.md L599-L666`
 
 ## Closed (most recent 40)
 
+- [x] Delete retired wiki pages at the next full rebuild `wiki-pages-to-delete-at-full-rebuild` — done 2026-12-26
+- [x] The Fault-Tolerant Wars: Tandem revenue sentence `finish-the-fault-tolerant-wars` — done 2026-12-26
 - [x] v1.8.0 BACKLOG — `clean_blog_artifacts_from_quotes_v1.py` (raised 2026-06-19 PM §11x; PARTIAL 2026-06-24). 11 rows in … `v1.8.0-backlog-cleanblogartifactsfromquotesv1.py-raised-2026` — done 2026-12-24
 - [x] v1.8.0 BACKLOG — `_master_studies.csv` row delta 1452→1453 (raised 2026-06-19 PM §11x). Phase 1 reported 1453 studies — one above the … `v1.8.0-backlog-masterstudies.csv-row-delta-1452-1453-raised` — done 2026-12-24
 - [x] v1.8.0 BACKLOG — `v_studies_with_high_prescience` count 124→865 investigation (raised 2026-06-19 PM §11x). The view returned 865 rows at … `v1.8.0-backlog-vstudieswithhighprescience-count-124-865-inve` — done 2026-12-24
@@ -210,7 +213,5 @@ Decisions log: `src WORKLIST.md L599-L666`
 - [x] Phase E — `[DEFERRED]`/`[REVIEW]` → `Deferred Review` sentinel migration (281 entity rows). `phase-e-deferred-review-deferred-review-sentinel-migration-2` — done 2026-12-24
 - [x] Wire `07_audit_masters_v1.py` into `02_build_data_layer_v5.py` as a `subprocess.run` at the tail of Phase 2. Ship as … `wire-07auditmastersv1.py-into-02builddatalayerv5.py-as-a-sub` — done 2026-12-24
 - [x] Capture `kw note --help` full output + `which kw` + source-code dispatch for the `note` subcommand `capture-kw-note-help-full-output-which-kw-source-code-dispat` — done 2026-12-24
-- [x] Migrate the DECtp Plaza Hotel rebuttal (`kastner-author/notes/dectp_prescience_rationale_2026_06_13.md`) into the wiki via `kw note` `migrate-the-dectp-plaza-hotel-rebuttal-kastner-author-notes` — done 2026-12-24
-- [x] Confirm the migrated note is embedded by nomic-embed and queryable in `kastner.duckdb` `confirm-the-migrated-note-is-embedded-by-nomic-embed-and-que` — done 2026-12-24
 
-_Rendered 2026-12-26T14:00Z by render_worklist_v1.py_
+_Rendered 2026-12-27T14:54Z by render_worklist_v1.py_

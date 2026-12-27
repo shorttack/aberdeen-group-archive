@@ -23,9 +23,9 @@
 | 1979–1981 | Market Planning executive | Prime Computer, Natick MA | Prime #1 NYSE stock 1980 (+272%); commercial vertical markets |
 | 1981–1987 | Marketing executive | Stratus Computer, Marlborough MA | Pair-and-Spare architecture; IBM OEM System 88; fault-tolerant wars vs. Tandem; XA 2000 launch; John Morgridge |
 | 1987–1988 | Senior Marketing Executive | Digital Equipment Corporation (DEC), Maynard MA | DECtp launch; secret IBM 3090 benchmark; TPC co-founding (1988); DECtp "most important launch after VAX" |
-| 1919–2006 | Co-founder & Chief Research Officer | Aberdeen Group, Boston MA | Partnership founding; cooperative revenue model; benchmark research; TCO & SNR frameworks; VC infusion (1998); bubble/crash; Harte-Hanks acquisition (Oct 2006) |
+| Sept 1988–June 2007 (away 2004–2006) | Co-founder & Chief Research Officer | Aberdeen Group, Boston MA | Partnership founding; cooperative revenue model; benchmark research; TCO & SNR frameworks; VC infusion (1998); bubble/crash; Harte-Hanks acquisition (Oct 2006) |
 | 1992–2015 | Expert witness (parallel) | Independent practice | A half-dozen cases; Safeway data warehouse; software project forensics; computer forensics |
-| 2006–present | Independent consultant / author | — | Post-Aberdeen Intel advisory; private equity & startup coaching; these memoirs; AI adoption startup |
+| 2007–present | Independent consultant / author | — | Post-Aberdeen Intel advisory; private equity & startup coaching; these memoirs; AI adoption startup |
 
 ---
 
@@ -52,7 +52,7 @@
 
 | Year | Revenue | Net Profit/(Loss) | Analyst Headcount | Event |
 |------|--------:|------------------:|------------------:|-------|
-| 1990 | Startup | — | 4 partners | Founding |
+| 1988 | Startup | — | 4 partners | Founding |
 | 1993 | Growing | — | ~12 | Partnership model at scale |
 | 1997 | $7.2M | ($132K) | ~30 | Venture capital idea |
 | 1998 | $9.4M | ($552K) | ~60 | Post-VC expansion begins |
@@ -109,7 +109,7 @@
 
 ### Abstract
 
-A structured career timeline spanning Kastner's six-decade arc in computing, from 1960 bookkeeping frustrations through mainframe operation, consulting, vendor marketing, and co-founding Aberdeen Group. The appendix also documents key technology platform transitions witnessed first-hand, Aberdeen Group's complete financial history (1990–2006), and a detailed founding chronology of the Transaction Processing Performance Council (TPC).
+A structured career timeline spanning Kastner's six-decade arc in computing, from 1960 bookkeeping frustrations through mainframe operation, consulting, vendor marketing, and co-founding Aberdeen Group. The appendix also documents key technology platform transitions witnessed first-hand, Aberdeen Group's complete financial history (1988–2006), and a detailed founding chronology of the Transaction Processing Performance Council (TPC).
 
 ### Document Assessment
 

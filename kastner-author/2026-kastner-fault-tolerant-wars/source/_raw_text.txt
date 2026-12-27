@@ -22,7 +22,7 @@ That architectural difference became our marketing difference. Tandem could poin
 
 The 1983 IEEE article on the Stratus/32 captured the technical core of that argument. A fault-tolerant transaction-processing environment had to combine continuous processing, distributed operation, and an application model that did not collapse under recovery complexity. That was the Stratus proposition in its cleanest form: make the machine do the hard work so the application did not have to.<sup>10</sup>
 
-Of course, the market did not decide these things by reading architecture diagrams. It decided them through benchmarks, price lists, field anecdotes, and competitive fear. By the mid-1980s, ET-1, TP-1, Debit-Credit, and later TopGun OPTP benchmarks had become weapons. Tandem circulated numbers that made Stratus look expensive or underpowered. Stratus answered by attacking configuration assumptions, response-time definitions, mirrored-disk overhead, and apples-to-oranges comparisons. The benchmark war was not a sideshow. It was the place where architecture, price, and credibility were forced into the same table. It was very time consuming and expensive.<sup>11</sup><sup>12</sup><sup>13</sup><sup>14</sup>
+Of course, the market did not decide these things by reading architecture diagrams. It decided them through benchmarks, price lists, field anecdotes, and competitive fear. By the mid-1980s, ET-1, TP-1, Debit-Credit, and later TopGun OLTP benchmarks had become weapons. Tandem circulated numbers that made Stratus look expensive or underpowered. Stratus answered by attacking configuration assumptions, response-time definitions, mirrored-disk overhead, and apples-to-oranges comparisons. The benchmark war was not a sideshow. It was the place where architecture, price, and credibility were forced into the same table. It was very time consuming and expensive.<sup>11</sup><sup>12</sup><sup>13</sup><sup>14</sup>
 
 This is one of the reasons I think of the period as the fault-tolerant wars rather than the fault-tolerant market. The vendors were not merely comparing systems. We were defining the rules under which the systems could be compared. If one vendor relaxed the response-time rule, another vendor called foul. If one benchmark counted a transaction differently, the whole price-performance story changed. Every number carried a theory of the market inside it.<sup>11</sup><sup>12</sup><sup>13</sup>
 
@@ -36,7 +36,7 @@ But the IBM relationship also exposed the ambiguity of the whole category. IBM w
 
 By 1988, the argument had moved to DEC. DECtp was Digital's attempt to take the availability-and-transaction-processing problem out of the special-purpose fault-tolerant niche and make it an open, distributed platform sale. DEC did not want to be Tandem, and it did not want to be IBM. Its pitch was that a new fault-tolerant VAXft 3000, VAXclusters, ACMS, Rdb/VMS, DECdtm, and VMS could deliver transaction processing with enough availability, scalability, better openness, and a much more attractive cost-per-transaction story than IBM or Tandem.<sup>19</sup><sup>20</sup><sup>24</sup>
 
-The DECtp marketing strategy I led was easy to describe but costly and tedious to execute. We spent months and hundreds of thousands of dollars to prove the inferiority of IBM's mainframes in OLTP with IBM's own systems engineers. The DECtp takeaway was proof of superior EC pice-performance in transacion processing against IBM mainframes, AS/400 and Tandem.<sup>21</sup><sup>25</sup>
+The DECtp marketing strategy I led was easy to describe but costly and tedious to execute. We spent months and hundreds of thousands of dollars to prove the inferiority of IBM's mainframes in OLTP with IBM's own systems engineers. The DECtp takeaway was proof of superior DEC price-performance in transaction processing against IBM mainframes, AS/400 and Tandem.<sup>21</sup><sup>25</sup>
 
 The Plaza Hotel launch in July 1988 was designed to make that argument public and measurable. DEC put Debit-Credit benchmark evidence at the center of the launch because benchmark discipline was the only way to escape vendor specmanship. The message was that DEC could deliver serious transaction throughput, compare credibly with Tandem, and attack IBM economics at the same time. A clustered pair of VAX 8810s at 53 TPS against a 16-processor Tandem system at 52 TPS was not just a performance claim. It was DEC saying: we belong in this market.<sup>21</sup><sup>25</sup>
 
@@ -52,11 +52,11 @@ In retrospect, that was both the strength and the weakness of DECtp. It was righ
 
 Tandem survived by becoming NonStop inside larger companies. Stratus survived as a specialized continuous-availability vendor after passing through two communications companies. DEC did not survive as an independent platform company, absorbed like Tandem into Hewlett-Packard. IBM endured by being IBM. 
 
-The FT technology ideas ideas lived on in places that no 1980s battlecard would have fully predicted: database recovery, clustering, failover software, storage redundancy, distributed commit, cloud availability zones, and the ordinary expectation that critical systems should keep serving users through component failure.<sup>31</sup><sup>32</sup>
+The FT technology ideas lived on in places that no 1980s battlecard would have fully predicted: database recovery, clustering, failover software, storage redundancy, distributed commit, cloud availability zones, and the ordinary expectation that critical systems should keep serving users through component failure.<sup>31</sup><sup>32</sup>
 
 ### The Casualties
 
-Sequoia is the short cautionary coda. My Stratus boss, Nicholas Bologna's Sequoia Systems shows how unforgiving the market was for smaller fault-tolerant startups. In 1987, Sequoia was trying to recover from near-collapse, raising new financing and positioning an updated OLTP system in a market dominated by IBM, Tandem, and Stratus. My quoted reaction from Stratus was sympathetic but blunt: the market was easy to run out of money in, and we would still compete vigorously. Sequoia should stand here as an exemplar, not an exception. There were other fault-tolerant aspirants and failures not mentioned in the archive. The FT need was real; the sales cycles, credibility burden, engineering cost, and channel economics were brutal.<sup>28</sup><sup>29</sup><sup>30</sup>
+Sequoia is the short cautionary coda. My Stratus boss Nicholas Bologna's Sequoia Systems shows how unforgiving the market was for smaller fault-tolerant startups. In 1987, Sequoia was trying to recover from near-collapse, raising new financing and positioning an updated OLTP system in a market dominated by IBM, Tandem, and Stratus. My quoted reaction from Stratus was sympathetic but blunt: the market was easy to run out of money in, and we would still compete vigorously. Sequoia should stand here as an exemplar, not an exception. There were other fault-tolerant aspirants and failures not mentioned in the archive. The FT need was real; the sales cycles, credibility burden, engineering cost, and channel economics were brutal.<sup>28</sup><sup>29</sup><sup>30</sup>
 
 ### The Lessons Learned
 
@@ -112,7 +112,7 @@ There is a particular kind of corporate death that Silicon Valley has always tri
 
 ## The Peak and the Pivot
 
-To understand Tandem's demise, you must understand its summit. In fiscal 1990, Tandem Computers recorded revenue of approximately $1.9 billion, its historic high-water mark [1]. It was, by any measure of the era, a genuine American technology success story: a company founded in 1974 by a Texas boy named James "Jimmy" Treybig on the principle that some computer applications simply could not afford to fail [2]. Banks. Stock exchanges. Telephone switching centers. 911 systems. The customers were institutions for whom downtime was not an inconvenience — it was a catastrophe. Tandem's NonStop architecture, built on redundant modular processors sharing no common memory, was the engineering answer to that existential threat [3]. For a long time, it worked magnificently — technologically and financially.
+To understand Tandem's demise, you must understand its summit. In fiscal 1990, Tandem Computers recorded revenue of approximately $1.9 billion [1]. It was, by any measure of the era, a genuine American technology success story: a company founded in 1974 by a Texas boy named James "Jimmy" Treybig on the principle that some computer applications simply could not afford to fail [2]. Banks. Stock exchanges. Telephone switching centers. 911 systems. The customers were institutions for whom downtime was not an inconvenience — it was a catastrophe. Tandem's NonStop architecture, built on redundant modular processors sharing no common memory, was the engineering answer to that existential threat [3]. For a long time, it worked magnificently — technologically and financially.
 
 But 1990 was the inflection. The market, never sentimental, had begun its long migration away from bespoke fault-tolerance hardware toward a different proposition: faster and cheaper, with "good enough" reliability baked in by clustering commodity systems. Sun Microsystems, Digital Equipment Corporation, and Hewlett-Packard were all crowding Tandem's turf [4]. The UNIX workstation revolution had shifted the entire computing conversation. By the time corporate IT departments started asking whether they really needed NonStop, or whether a pair of SPARC boxes with decent failover software might do the job, the answer often came back: probably the latter.
 
@@ -122,7 +122,7 @@ This was not a technology failure. Tandem's engineering remained legitimately wo
 
 ## The Long Unraveling: 1991–1995
 
-The numbers tell a merciless story. After peaking at $1.9 billion in 1990, Tandem's revenues softened materially through the early nineties, declining as the company struggled to defend both its price points and its positioning against the open-systems juggernaut [1]. The decline was not a cliff — it was an erosion, which in some ways was worse. Cliffs produce urgency. Erosions produce committees.
+The numbers tell a merciless story, but not on the top line. Revenue crept from $1.9 billion in 1990 to $2.3 billion in 1995. Profit is where it hurt: Tandem lost $41 million in 1992 and $518 million in 1993, as the company struggled to defend both its price points and its positioning against the open-systems juggernaut [17]. The decline was not a cliff — it was an erosion of margins, which in some ways was worse. Cliffs produce urgency. Erosions produce committees.
 
 In 1991, Tandem executed the first round of significant layoffs and plant closures, a psychic blow to a company culture built explicitly on employee loyalty, profit-sharing, beer-bust Fridays, and a founder's promise that people here were valued [2]. Stock options that had once made Tandem employees feel like co-owners of something ascendant now sat underwater. The sabbatical culture, the "First Friday" satellite broadcasts, Jimmy in shirttail and bolo tie walking the campus with a beer in each hand — all of it began to feel like dispatches from a better decade.
 
@@ -138,15 +138,15 @@ By 1995, Tandem's revenue was still hovering near $2.3 billion in nominal terms 
 
 Every founder exit has its own flavor of sadness. Some are dramatic — coups executed over weekend board calls with security escorts. Others are slow metabolic processes, the founder gradually starved of oxygen until he stops breathing in the building. Jimmy Treybig got the latter variety.
 
-By January 1996, the board had named Roel Pieper as president and chief executive officer, making official what had been functionally true for some months [4][7]. Treybig, who had run Tandem for 22 years — who had *invented* Tandem, had written the culture onto the backs of employee badges, had run the Los Angeles Marathon in one hour and 190 minutes by his own accounting — retained a seat on the board [2]. He used it briefly, then returned to Texas to join a venture firm [1]. The man who had once told anyone who would listen that people and company were the same thing, that workers must share in the success — that man left the company he founded the year before it was sold, and did not participate in the transaction.
+By January 1996, the board had named Roel Pieper as president and chief executive officer, making official what had been functionally true for some months [4][7]. Treybig, who had run Tandem for 22 years — who had *invented* Tandem, had written the culture onto the backs of employee badges, had run the Los Angeles Marathon in one hour and 190 minutes by his own accounting [1] — retained a seat on the board [4]. He used it briefly, then returned to Texas to join a venture firm [1]. The man who had once told anyone who would listen that people and company were the same thing, that workers must share in the success — that man left the company he founded the year before it was sold, and did not participate in the transaction.
 
-There is something worth pausing on here, for those of us who covered the technology industry in that period. Treybig was not a failed CEO in the conventional sense. He had built a billion-dollar-plus company from a $1.05 million seed round [2]. His technology had processed the majority of the world's stock transactions and credit-card authorizations [3]. His management philosophy — people-centric, communication-dense, deeply anti-hierarchical — would later be codified in every management consulting playbook Silicon Valley has ever produced. He was simply the wrong instrument for the next chapter that the board had decided was necessary. Founders rarely are.
+There is something worth pausing on here, for those of us who covered the technology industry in that period. Treybig was not a failed CEO in the conventional sense. He had built a billion-dollar-plus company from a $1.05 million seed round [1]. His technology had processed the majority of the world's stock transactions and credit-card authorizations [3]. His management philosophy — people-centric, communication-dense, deeply anti-hierarchical — would later be codified in every management consulting playbook Silicon Valley has ever produced. He was simply the wrong instrument for the next chapter that the board had decided was necessary. Founders rarely are.
 
 ---
 
 ## The Pieper Interregnum: Repositioning as Survival Mechanism
 
-Roel Pieper was a different management animal. Forty years old, Dutch-born, a computer scientist who had run AT&T's UNIX Systems division before restructuring Tandem's subsidiary UB Networks [4][7]. He came in with a mandate — unrecorded, as these mandates always are — to reshape the company for acquisition. The subsequent 18 months read, in retrospect, as a textbook pre-sale optimization.
+Roel Pieper was a different management animal. Thirty-nine years old, Dutch-born, a computer scientist who had run AT&T's UNIX Systems division before restructuring Tandem's subsidiary UB Networks [4][7]. He came in with a mandate — unrecorded, as these mandates always are — to reshape the company for acquisition. The subsequent 18 months read, in retrospect, as a textbook pre-sale optimization.
 
 Pieper's strategic thrust had three planks. First, reposition Tandem's NonStop software as platform-agnostic — a capability that could run on competing hardware, not just Tandem iron [7][12]. This was intellectually coherent and commercially urgent: if the proprietary box was the problem, decouple the software from the box. In March 1996, Tandem announced it would license its technologies to competitors, a move Pieper framed as market expansion but which analysts correctly read as an admission that the hardware business alone could not sustain the franchise [12].
 
@@ -186,15 +186,15 @@ There is a board meeting I should tell you about.
 
 ## The Last Call
 
-Jimmy Treybig's office called around Labor day of 1994, and asked if I could talk to the Tandem Board on September 27, 2004. I could and did. The topic I prepared for, titled Surfing the Parallel Architectures [citation], had 28 slides and 13 backup slides. I honestly did not know what to expect, and I was right to expect an unrehearsed grilling by an NYSE Board of Directors.
+Jimmy Treybig's office called around Labor Day of 1994, and asked if I could talk to the Tandem Board on September 27, 1994. I could and did. The topic I prepared for, titled Surfing the Parallel Architectures [16], had 28 slides and 13 backup slides. I honestly did not know what to expect, and I was right to expect an unrehearsed grilling by an NYSE Board of Directors.
 
-Sure enough, parallel architectures were the Board minutes topic for discussion. We played at that for twenty minutes. Jimmy Treybig was gracious -- for an arch enemy of Stratus Computer -- but the conversation was quickly taken over by Tom Perkins, founder and partner at Kleiner Perkins, the historic Silicon Valley venture capitol firm. Perkins was like a cross-examining lawyer, slowly establishing the base of information he didn't already have, testing my knowledge and ability, and leading inexorably to the conclusion that Tandem was (1) on a high-cost R&D and manufacturing hardware platform as the industry had moved to microprocessors (2) with a tuned operating system that did transaction processsing exceeding well but poor to mediocre at general computing and decision support (3) with a cost structure that was rapidly being assaulted head-on by other minicomputer companies and especially by X86 servers that had become "good enough" for a large portion of enterprise workloads. I wish I had the transcript from that cross-examination.
+Sure enough, parallel architectures were the Board minutes topic for discussion. We played at that for twenty minutes. Jimmy Treybig was gracious -- for an arch enemy of Stratus Computer -- but the conversation was quickly taken over by Tom Perkins, founder and partner at Kleiner Perkins, the historic Silicon Valley venture capital firm. Perkins was like a cross-examining lawyer, slowly establishing the base of information he didn't already have, testing my knowledge and ability, and leading inexorably to the conclusion that Tandem was (1) on a high-cost R&D and manufacturing hardware platform as the industry had moved to microprocessors (2) with a tuned operating system that did transaction processing exceedingly well but poor to mediocre at general computing and decision support (3) with a cost structure that was rapidly being assaulted head-on by other minicomputer companies and especially by x86 servers that had become "good enough" for a large portion of enterprise workloads. I wish I had the transcript from that cross-examination.
 
-Calmly, rationally, (largely) Perkins and I went through the morphing opportunities Tandem had. The crown jewels were the Non-Stop message-passing operating system. I recall specifically discussing how Tandem's software would be ideal as object-oriented database, transaction, office and distributed message-pasing became dominant in the late 1990s. There weren't many other high-growth/high-margin market opportunities. My presentation slides touched on those technologies and markets. nothing was said, of course, but to me the reading of the room was the Board was praying for an overlooked solution out of a big, shrinking box. I didn't have one. There wasn't one.
+Calmly, rationally, (largely) Perkins and I went through the morphing opportunities Tandem had. The crown jewels were the NonStop message-passing operating system. I recall specifically discussing how Tandem's software would be ideal as object-oriented database, transaction, office and distributed message-passing became dominant in the late 1990s. There weren't many other high-growth/high-margin market opportunities. My presentation slides touched on those technologies and markets. Nothing was said, of course, but to me the reading of the room was the Board was praying for an overlooked solution out of a big, shrinking box. I didn't have one. There wasn't one.
 
 As I drove from Cupertino back to San Francisco Airport to catch the redeye back to Boston, I knew I'd heard the last call. Tandem was not going to be the same again, and I better make plans to drum up some new clients. I only sorta realized the Internet dot.com boom was about to take off in 1995 with a blast-off in e-commerce.
 
-Roel Pieper did indeed strip the software from Tandem's proprietary boxes, enabling Compaq than HP to keep Tandem's intellectual property running critical workloads to this day.
+Roel Pieper did indeed strip the software from Tandem's proprietary boxes, enabling Compaq then HP to keep Tandem's intellectual property running critical workloads to this day.
 
 ---
 
@@ -212,17 +212,17 @@ Roel Pieper did indeed strip the software from Tandem's proprietary boxes, enabl
 
 6. "Tandem Computers: A Culture That Continues to Thrive." Herriford Consulting, October 3, 2017. https://herrifordconsulting.com/2017/10/03/tandem-computers-a-culture-that-continues-to-thrive/
 
-7. "Pieper Is New Face for Tandem." *South China Morning Post*, January 15, 1996. https://www.scmp.com/article/146250/pieper-new-face-tandem
+7. "Pieper Is New Face for Tandem." *South China Morning Post*, January 16, 1996. https://www.scmp.com/article/146250/pieper-new-face-tandem
 
 8. "Microsoft, Tandem Form Alliance to Develop 'Nonstop' Business-Critical Capabilities on Windows NT." Microsoft News, May 7, 1996. https://news.microsoft.com/source/1996/05/07/microsoft-tandem-form-alliance-to-develop-nonstop-business-critical-capabilities-on-windows-nt/
 
 9. "Short Take: Tandem Announces President, COO." CNET, October 27, 1996. https://www.cnet.com/tech/tech-industry/short-take-tandem-announces-president-coo/
 
-10. "Compaq Buys Tandem." CNET, June 22, 1997. https://www.cnet.com/tech/tech-industry/compaq-buys-tandem/
+10. "Compaq Buys Tandem." CNET, June 23, 1997. https://www.cnet.com/tech/tech-industry/compaq-buys-tandem/
 
-11. "Compaq Aims for Corporate Market With Tandem Bid." *Los Angeles Times*, June 23, 1997. https://www.latimes.com/archives/la-xpm-1997-06-24-fi-6491-story.html
+11. "Compaq Aims for Corporate Market With Tandem Bid." *Los Angeles Times*, June 24, 1997. https://www.latimes.com/archives/la-xpm-1997-06-24-fi-6491-story.html
 
-12. "Tandem to License Its Technologies to Its Rivals." *Tech Monitor*, March 12, 1996. https://www.techmonitor.ai/technology/tandem_to_license_its_technologies_to_its_rivals
+12. "Tandem to License Its Technologies to Its Rivals." *Tech Monitor*, March 13, 1996. https://www.techmonitor.ai/technology/tandem_to_license_its_technologies_to_its_rivals
 
 13. "Compaq Goes After New Market With Purchase of Tandem." *The Journal Record*, June 24, 1997. https://journalrecord.com/1997/06/24/compaq-goes-after-new-market-with-purchase-of-tandem/
 
@@ -230,4 +230,6 @@ Roel Pieper did indeed strip the software from Tandem's proprietary boxes, enabl
 
 15. "Tandem NonStop Computer Evolution." Partners Remarketing. http://www.partnersremarketing.com/tandemhistory.htm
 
+16. Kastner, Peter S. *Surfing the Parallel Architectures*. Presentation to the Tandem board, September 27, 1994. `study-1994-surfing-the-parallel-architectures--c52d66`
 
+17. Tandem Computers Incorporated. Form 10-K for the fiscal year ended September 30, 1995. Filed December 8, 1995. https://www.sec.gov/Archives/edgar/data/315180/0000950149-95-000859.txt

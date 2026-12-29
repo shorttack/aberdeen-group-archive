@@ -7,7 +7,7 @@
 
 **Current ship state:** EOD batch commit, archive + wiki
 
-**Counts:** 37 open · 1 in progress · 78 done · 0 deferred · 7 dropped
+**Counts:** 37 open · 1 in progress · 78 done · 1 deferred · 7 dropped
 
 ## Next up
 
@@ -19,7 +19,7 @@
 ### P2 — This week (2)
 
 - [ ] **Clean up ~/Archive/Perplexity_Only (12 GB)** `clean-up-perplexity-only-directory` — storage,hygiene · owner pete
-- [ ] **DECISION: Maxtor source files, Git history follow-up** `decide-maxtor-names-and-git-history` — privacy,masters,decision · owner pete
+- [ ] **Cut release v2.5.0 at the next end of day** `decide-maxtor-names-and-git-history` — privacy,masters,decision · owner agent
 
 ### P3 — This release (11)
 
@@ -214,4 +214,4 @@ Decisions log: `src WORKLIST.md L599-L666`
 - [x] Wire `07_audit_masters_v1.py` into `02_build_data_layer_v5.py` as a `subprocess.run` at the tail of Phase 2. Ship as … `wire-07auditmastersv1.py-into-02builddatalayerv5.py-as-a-sub` — done 2026-12-24
 - [x] Capture `kw note --help` full output + `which kw` + source-code dispatch for the `note` subcommand `capture-kw-note-help-full-output-which-kw-source-code-dispat` — done 2026-12-24
 
-_Rendered 2026-12-27T14:54Z by render_worklist_v1.py_
+_Rendered 2026-12-29T01:14Z by render_worklist_v1.py_

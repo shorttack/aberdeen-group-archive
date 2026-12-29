@@ -62,7 +62,7 @@ I saved about one-third of my research on paper or on disk. The Internet Archive
 
 The 750 megabytes of original research and press documents were stripped to Markdown language (pretty text and the internal source of AI models). What wasn't digital was scanned and proofed into Markdown. Then, as this ex-programmer vibe coded his way to success with a smile on his face, the original texts were culled for their essence in spreadsheet files containing master observations, technologies, entities, and others. The master spreadsheet files are run through a Python program to populate the Karpathy Wiki. Voila!
 
-On a roll, I added the concept of prescience: a digital scorer that looks at the observations in the database and scores more than 20,000 of the 25,000 right or wrong over the long run, and more than 16,000 of them at 3 and 5 years.
+On a roll, I added the concept of prescience: a digital scorer that picks out the forecasts, judgments and advice in the database and has scored more than 4,000 of them on how well they held up over the long run. A separate pass looks at 3 and 5 years.
 
 This Volume 3 was made by pointing AI at a topic and pulling out relevant research studies and observations, weaving them into the narratives you see in these chapters. Then I make it all my own, editing the way I was taught long ago by real professionals. My sidekick is Perplexity.AI. The company's giveaway of 180,000 credits worth tens of millions of tokens that expire come new year was an incentive I could not ignore. Moreover, since September, my desktop Mac Mini has a local model that follows my voice in writing. With enough data and time at the end of 2026, a person with AI can be enormously productive.
 

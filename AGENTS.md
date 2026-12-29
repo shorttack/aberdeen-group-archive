@@ -46,7 +46,7 @@ any committed file, commit message or log.
 
 ```bash
 cd ~/Desktop/Archive/aberdeen-group-archive
-/usr/local/bin/python3 scripts/audit_master_integrity_v5.py --archive . \
+/usr/local/bin/python3 scripts/audit_master_integrity_v6.py --archive . \
   --baseline scripts/ci/master_integrity_baseline_v1.json \
   --out ../Perplexity_Only/audits/master_integrity_$(date -u +%Y%m%dT%H%M%SZ)
 /usr/local/bin/python3 scripts/check_commit_refs_v1.py --repo aberdeen-group-archive=. \
@@ -59,7 +59,7 @@ on regression against the frozen baseline; re-freeze with `--write-baseline` aft
 
 ## Pipeline
 
-After a masters edit: `bash ~/Desktop/Archive/scripts/pipeline_canonical_v9.sh --commit --only 1,2`
+After a masters edit: `bash ~/Desktop/Archive/scripts/pipeline_canonical_v10.sh --commit --only 1,2`
 (Phase 1+2). Phases 3–6 (pages, indices, embeddings, scaffolding) only when `kw ask` or README counts
 must change; see the `kastner-archive-pipeline` skill in `_skills/`. Shape-audit before and after.
 

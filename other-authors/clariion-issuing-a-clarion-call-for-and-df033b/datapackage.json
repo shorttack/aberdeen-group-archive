@@ -1,0 +1,37 @@
+{
+  "name": "clariion-issuing-a-clarion-call-for-and-df033b",
+  "title": "CLARiiON: Issuing a Clarion Call for \u2014 and Technology Follow-up in \u2014 Open Storage",
+  "description": "This Strategy Profile presents the case CLARiiON, Data General\u2019s storage business unit, makes to be an enterprise storage-systems partner. It describes CLARiiON\u2019s strategy as combining technology leadership, investment protection, and software for managing distributed storage.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CLARiiON: Issuing a Clarion Call for \u2014 and Technology Follow-up in \u2014 Open Storage",
+      "path": "https://web.archive.org/web/19991012145127/http://aberdeen.com:80/ab_abstracts/1998/12/12981286.htm",
+      "sha1": "df033b42bec561a3df9162db67c9919f6dc037b2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

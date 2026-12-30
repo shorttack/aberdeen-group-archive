@@ -1,0 +1,37 @@
+{
+  "name": "commercial-risc-unix-1997-consolidating-ae7361",
+  "title": "Commercial Risc/Unix 1997: Consolidating Around Hewlett-Packard For Production Servers and Sun For the Web",
+  "description": "The abstract reports continued growth in enterprise Unix implementation, alongside slow delivery of next-generation products and the harvesting of Unix product lines by second- and third-tier suppliers. It reports record 1997 Risc/Unix platform revenues of $20.4 billion, up 12% over 1996, and describes Risc/Unix servers as solidifying their position as production-quality application hosts.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Commercial Risc/Unix 1997: Consolidating Around Hewlett-Packard For Production Servers and Sun For the Web",
+      "path": "https://web.archive.org/web/19980423163947/http://www.aberdeen.com:80/cgi-bin/rbox/SoftCart.exe/research/abstract/98020056.htm?L+agstore+evij0107+893374672",
+      "sha1": "ae736119e445be3ba01a6c5d01c8c8b8a90d8dfd"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

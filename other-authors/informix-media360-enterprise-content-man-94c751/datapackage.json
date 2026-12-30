@@ -1,0 +1,42 @@
+{
+  "name": "informix-media360-enterprise-content-man-94c751",
+  "title": "Informix Media360: Enterprise Content Management for the Internet Age",
+  "description": "This profile describes Informix Media360 as an enterprise content management solution built on Informix Internet Foundation.2000, with a core module, DataBlades, and partner technologies. It evaluates the product\u2019s technical features, industry applications, competitors, and strategic role in managing media and content assets.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Informix Media360: Enterprise Content Management for the Internet Age",
+      "path": "https://web.archive.org/web/20000816161425/http://www.informix.com:80/informix/industries/media/aberdeen.htm",
+      "sha1": "94c75160a560ca55ec48978394bd1a715aba55a5"
+    },
+    {
+      "title": "Informix Media360: Enterprise Content Management for the Internet Age",
+      "path": "https://web.archive.org/web/20001205181000/http://www.informix.com:80/informix/industries/media/aberdeen.htm",
+      "sha1": "af8cb5c3b2a9bfd122f615986a9976660d838bf0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

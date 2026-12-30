@@ -1,0 +1,42 @@
+{
+  "name": "intersolv-and-the-millennium-solution-30aa45",
+  "title": "INTERSOLV\u00ae and the Millennium Solution",
+  "description": "This profile describes the Year 2000 compliance challenges facing enterprises and the need for practical, customized assistance. It presents Intersolv\u2019s SWAT2000 service suite as a way to address specific Y2K objectives and reduce project risk.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "INTERSOLV\u00ae and the Millennium Solution",
+      "path": "https://web.archive.org/web/19981206062121/http://www.aberdeen.com:80/research/abstract/intersolv.htm",
+      "sha1": "30aa454c262a12eda8c896bfd0495b6b15596c84"
+    },
+    {
+      "title": "INTERSOLV\u00ae and the Millennium Solution",
+      "path": "https://web.archive.org/web/19991023090133/http://aberdeen.com:80/ab_abstracts/intersolv.htm",
+      "sha1": "e2dc29f389471407019b819c004a20aeb2c47fa7"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

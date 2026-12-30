@@ -1,3 +1,0 @@
-"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","study_id","notes"
-"oracle-11i","Oracle e-Business Suite 11i","application","Oracle Corporation","2000-2010","emerging","obsolete","2002-a-kinder-gentler-larry-ellison-oracle-presents-new-cb69fb","Web-based ERP suite; Premier Support ended December 2013; Sustaining Support exception through Dec 2014"
-"oracle-ebs","Oracle E-Business Suite","application","Oracle Corporation","1999-present","emerging","legacy-supported","2002-a-kinder-gentler-larry-ellison-oracle-presents-new-cb69fb","Current version 12.2 on Premier Support; 11i is legacy"

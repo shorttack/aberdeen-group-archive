@@ -1,0 +1,3 @@
+"alias_entity_id","alias_entity_name_as_stored","alias_occ","alias_study_refs","disposition","canonical_entity_id","confidence","source_rule","review_notes"
+"jamie-bedard","Jamie Bedard","2","3","CANONICAL_SURVIVOR","jamie-bedard","high","same_person_name_variant","2026-12-30"
+"james-bedard","James Bedard","0","1","MERGE_INTO","jamie-bedard","high","same_person_name_variant","2026-12-30; same Aberdeen CEO, confirmed by Pete"

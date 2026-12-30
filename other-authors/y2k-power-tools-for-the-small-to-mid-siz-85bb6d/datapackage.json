@@ -1,0 +1,37 @@
+{
+  "name": "y2k-power-tools-for-the-small-to-mid-siz-85bb6d",
+  "title": "Y2K Power Tools for the Small to Mid-Size Enterprise",
+  "description": "This page presents Aberdeen research and related material on Year 2000 software tools, including sections about INTERSOLV, small-business remediation, and embedded systems. It notes that small and mid-size companies repairing existing systems rather than replacing them need to move quickly.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Y2K Power Tools for the Small to Mid-Size Enterprise",
+      "path": "https://web.archive.org/web/19981205134550/http://www.aberdeengroup.com:80/hottopics/year2000.htm",
+      "sha1": "85bb6da577e18217db6f9c43788859e7b45c39d9"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

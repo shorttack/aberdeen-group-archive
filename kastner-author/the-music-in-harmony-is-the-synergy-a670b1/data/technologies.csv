@@ -1,0 +1,9 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"ca-openroad","CA OpenROAD","application","Computer Associates","1993-","emerging","end-of-life","Most mature OO CADE; incompatible with prior character 4GL customers","the-music-in-harmony-is-the-synergy-a670b1"
+"harmony","Harmony","middleware","Computer Associates International, Inc.","","","unknown","Added 2026-12-29 from the-music-in-harmony-is-the-synergy-a670b1","the-music-in-harmony-is-the-synergy-a670b1"
+"ingres-ii","Ingres II","application","Computer Associates","1992-2006","current","legacy","CA database product shown in web/client-server integration slide","the-music-in-harmony-is-the-synergy-a670b1"
+"jasmine","Jasmine (object-oriented database)","application","Computer Associates","1997-2005","current","legacy","CA OODB shown in integration architecture slide","the-music-in-harmony-is-the-synergy-a670b1"
+"opal","Opal","application","Computer Associates International, Inc.","","","unknown","Added 2026-12-29 from the-music-in-harmony-is-the-synergy-a670b1","the-music-in-harmony-is-the-synergy-a670b1"
+"unicenter-tng","CA Unicenter TNG (The Next Generation)","application","Computer Associates","1997-2000s","current","legacy-supported","Full enterprise management suite; $1B+ annual revenue run rate by 1997; 7,000+ customers, 200+ ISV partners, 37 OS platforms. Evolved into CA Technologies Unified Infrastructure Management. Now part of Broadcom.
+---
+[merged from TECH-NOV-009] CA's enterprise management suite. Integrated with ManageWise for WAN coverage. Evolved into CA Technologies management portfolio.","the-music-in-harmony-is-the-synergy-a670b1"

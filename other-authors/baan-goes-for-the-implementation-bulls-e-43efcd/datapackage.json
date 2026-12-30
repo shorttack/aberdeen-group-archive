@@ -1,0 +1,37 @@
+{
+  "name": "baan-goes-for-the-implementation-bulls-e-43efcd",
+  "title": "Baan Goes For The Implementation Bulls-Eye With Target Enterprise",
+  "description": "This strategy profile focuses on Baan Consulting Firm\u2019s services, methods, and technology for enterprise Baan implementations. It previews near-term enhancements being prepared for the BaanSeries release and describes Baan\u2019s industry focus and Dynamic Enterprise Modeling capabilities as contributors to its market success.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Baan Goes For The Implementation Bulls-Eye With Target Enterprise",
+      "path": "https://web.archive.org/web/19981202015020/http://www.aberdeen.com:80/research/abstract/baan.htm",
+      "sha1": "43efcd9575186a7c39f31f0b7b0ccde6a54676c0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

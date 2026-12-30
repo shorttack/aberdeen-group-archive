@@ -1,0 +1,37 @@
+{
+  "name": "novells-intranetware-look-what-youve-got-90e657",
+  "title": "Novell\u2019s IntranetWare \u2014 Look What You\u2019ve Got",
+  "description": "This Aberdeen profile examines Novell\u2019s IntranetWare as an extension of NetWare 4.11, describing its directory services, Internet and Web support, client tools, enterprise features, security, and storage services. It evaluates the product\u2019s role in preserving existing network investments while adding Internet and intranet capabilities, and concludes with recommendations for NetWare 3.x and 4.x users and organizations planning enterprise networks.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novell's IntranetWare",
+      "path": "https://web.archive.org/web/19970604103114/http://www.aberdeen.com:80/secure/profiles/novell/body.htm",
+      "sha1": "90e657c09a3f11920f17c8468446ffbd787014ee"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "comp-plans-that-motivate-incentive-syste-682ccc",
+  "title": "Comp Plans That Motivate: Incentive Systems Aligns Incentive Compensation With Corporate Goals",
+  "description": "This abstract describes Incentive Systems software for managing corporate incentive-pay planning and execution, positioned to complement existing sales-force automation and enterprise business applications. It says the Incentive product was due for availability in the last half of 1998 and emphasizes aligning compensation with corporate goals while easing program administration.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comp Plans That Motivate: Incentive Systems Aligns Incentive Compensation With Corporate Goals",
+      "path": "https://web.archive.org/web/19981202150333/http://www.aberdeen.com:80/research/abstract/09981030.htm",
+      "sha1": "682ccc8c336e78045989d63c965888993bacc22e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

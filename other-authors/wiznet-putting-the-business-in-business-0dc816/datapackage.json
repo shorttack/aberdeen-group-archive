@@ -1,0 +1,37 @@
+{
+  "name": "wiznet-putting-the-business-in-business-0dc816",
+  "title": "WIZnet: Putting the Business in Business-to-Business E-Commerce",
+  "description": "The white paper presents Internet-based procurement marketplaces as a way to reduce the cost, time, and effort of sourcing and procurement. It describes WIZnet's eCommerce Portal, including browser access, catalog imaging, and natural-language search, and suggests its model could extend to vertical industries.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "WIZnet: Putting the Business in Business-to-Business E-Commerce",
+      "path": "https://web.archive.org/web/19991012153839/http://aberdeen.com:80/ab_abstracts/1999/05/05991424.htm",
+      "sha1": "0dc8163bab3420aa9001ddf018c16e34fceac9eb"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

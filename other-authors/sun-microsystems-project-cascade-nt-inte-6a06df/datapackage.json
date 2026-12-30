@@ -1,0 +1,37 @@
+{
+  "name": "sun-microsystems-project-cascade-nt-inte-6a06df",
+  "title": "Sun Microsystems' Project Cascade: NT Interoperability Proof Point",
+  "description": "This impact brief presents Sun Microsystems' Project Cascade as a way to provide NT administrative functions through Solaris, potentially reducing server costs and administrative complexity. It also compares Solaris and Windows NT interoperability and discusses Cascade and other Sun offerings as investment protection for NT users.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sun Microsystems' Project Cascade: NT Interoperability Proof Point",
+      "path": "https://web.archive.org/web/19981201211339/http://www.aberdeen.com:80/research/comp/impacts/1998/09981034/09981034.htm",
+      "sha1": "6a06df118f715216347105f8f8596f7d8dfb67dc"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

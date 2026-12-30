@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"as400e-series","IBM AS/400e Series","platform","IBM","1997-2000","mature","legacy-supported","Rebranded AS/400 with 12-way 64-bit PowerPC SMP; renamed eServer iSeries in 2000, System i 2006, Power Systems 2008","ibm-as-400e-the-power-of-an-integrated-a-11f0a6"

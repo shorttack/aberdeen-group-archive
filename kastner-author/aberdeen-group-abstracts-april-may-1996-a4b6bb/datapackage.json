@@ -1,0 +1,47 @@
+{
+  "name": "aberdeen-group-abstracts-april-may-1996-a4b6bb",
+  "title": "Aberdeen Group Abstracts \u2014 April \u2014 May 1996",
+  "description": "This issue collects short abstracts of Aberdeen Group viewpoints, profiles, announcements, a performance profile, and an executive whitepaper on enterprise computing in 1996. Its topics include Internet architecture, operating systems, parallel systems, ERP, data warehousing, networking, customer support, and performance benchmarks.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aberdeen Abstracts 4/96-5/96",
+      "path": "https://web.archive.org/web/19970112012654/http://www.aberdeen.com:80/abstract/96-4-5.htm",
+      "sha1": "a4b6bb809833a48e41130ffe1e68294ee132c8fe"
+    },
+    {
+      "title": "IBM's POWERparallel SP: The Commercial Users Speak",
+      "path": "https://web.archive.org/web/19980131062617/http://www.aberdeen.com:80/research/abstract/96050075.htm",
+      "sha1": "dd054bd38d2412c07ded154374859a536da84366"
+    },
+    {
+      "title": "Aberdeen Abstracts 4/96-5/96",
+      "path": "https://web.archive.org/web/19961023152720/http://www.aberdeen.com:80/abstract/4-5-96.htm",
+      "sha1": "357bc1f394b6c68e57820271c6cc44dcbb173ba3"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

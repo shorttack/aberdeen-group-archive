@@ -1,0 +1,37 @@
+{
+  "name": "sagas-solutions-oriented-middleware-fram-c144d4",
+  "title": "SAGA's Solutions-Oriented Middleware Framework: Freeing Your Information Across the Enterprise",
+  "description": "The abstract describes middleware products evolving to support heterogeneous distributed environments and multiple applications, platforms, and hardware requirements. It presents Software AG Americas' advancement and marketing of technology associated with EntireX as a framework for enterprise integration initiatives.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SAGA's Solutions-Oriented Middleware Framework: Freeing Your Information Across the Enterprise",
+      "path": "https://web.archive.org/web/19981206054859/http://www.aberdeen.com:80/research/abstract/07981006.htm",
+      "sha1": "c144d47fc3782b9846aa7e5751c22785091431e3"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

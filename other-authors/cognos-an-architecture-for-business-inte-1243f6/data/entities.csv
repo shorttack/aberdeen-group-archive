@@ -1,0 +1,10 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"cognos","Cognos Incorporated","business-intelligence","Business Intelligence / Analytics","Deferred Review","IBM (acquired 2008 for $5B)","1969-present","Report sponsor; world leader in BI and performance planning software; founded 1969; 3000 employees, 22000+ customers in 135 countries at time of study; acquired by IBM January 2008 for $5B
+---
+[merged from ENT-BO-012] Named as Business Objects competitor; acquired by IBM in 2008 for $5 billion
+---
+[merged from ENT-PS-007] BI tool vendor with Prism Warehouse Directory metadata integration; acquired by IBM for $4.9B in 2008
+---
+[merged from cognos-corp] status_detail=Acquired by IBM in January 2008 for approximately $5 billion; now operates as IBM Cognos.; hq_location=Ottawa, Ontario, Canada; description=Business intelligence vendor offering Impromptu query and reporting tool and Powerplay multidimensional database.; status_source_url=https://www.ibm.com/investor/att/pdf/ircorner/08-04-03-1.pdf
+---
+[merged from e5-03] Cited in study as third-party tool (Cognos Impromptu) used with IBM BI Family for basic querying. IBM acquired Cognos for ~$5B in 2007, making Cognos the core of IBM Analytics.","cognos-an-architecture-for-business-inte-1243f6"

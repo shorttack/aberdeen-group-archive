@@ -1,0 +1,37 @@
+{
+  "name": "janna-systems-enterprise-class-relations-81b9bb",
+  "title": "Janna Systems: Enterprise-Class Relationship Management",
+  "description": "Janna Systems is profiled as a CRM provider focused on large banking, brokerage, and insurance companies, with a customer base that includes several named financial-services organizations. The profile examines Janna\u2019s technology and market-development approach and reviews major customer implementations.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Janna Systems: Enterprise-Class Relationship Management",
+      "path": "https://web.archive.org/web/19991129021615/http://www.aberdeen.com:80/ab_abstracts/1999/10/10991316.htm",
+      "sha1": "81b9bbfdc33b9292ad05168fc11532841b289a0a"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

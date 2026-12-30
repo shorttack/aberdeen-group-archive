@@ -1,0 +1,37 @@
+{
+  "name": "melding-process-manufacturing-erp-with-p-78d894",
+  "title": "Melding Process Manufacturing ERP with Plant Floor Process Control: Invensys plc Buys Marcam",
+  "description": "The brief reports that Invensys plc bought Marcam Solutions, Inc., bringing together Invensys' Wonderware plant floor control systems and Marcam's EBA software for process manufacturing. It identifies Invensys as a provider of Wonderware and Marcam as known for EBA.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Melding Process Manufacturing ERP with Plant Floor Process Control: Invensys plc Buys Marcam",
+      "path": "https://web.archive.org/web/19990831214232/http://aberdeen.com:80/ab_abstracts/1999/06/06991542.htm",
+      "sha1": "78d894d6501072927d51cb800663fa5ed6cc4fac"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

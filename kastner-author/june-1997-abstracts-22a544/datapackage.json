@@ -1,0 +1,52 @@
+{
+  "name": "june-1997-abstracts-22a544",
+  "title": "June 1997 Abstracts",
+  "description": "This collection of June 1997 abstracts summarizes Aberdeen Group white papers and profiles on customer support, enterprise software, directories, technical computing, networking, and vendor strategies. Its assessments and forecasts address products and suppliers including Primus, Digital Equipment Corporation, DynaSoft, Novell, Cisco, and SAP.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "June 1997 Abstracts",
+      "path": "https://web.archive.org/web/19971007163823/http://www.aberdeen.com:80/abstract/1997/6.htm",
+      "sha1": "22a544272228a5813ae537d19a9f6a668261a8d5"
+    },
+    {
+      "title": "SalesLogix Corporation Profile",
+      "path": "https://web.archive.org/web/19990508010054/http://www.aberdeen.com:80/ab_abstracts/1997/06/97060109.htm",
+      "sha1": "66516f588bb5633d6b64165b090157ef3848f1f4"
+    },
+    {
+      "title": "Problem Resolution: The New Mandate for World-Class Customer Support",
+      "path": "https://web.archive.org/web/19980131062453/http://www.aberdeen.com:80/research/abstract/97050080.htm",
+      "sha1": "b09f9c2d8967047e69df1614530723f22fcc1c5e"
+    },
+    {
+      "title": "Sun Microsystems\u2019 SunService, Inc.",
+      "path": "https://web.archive.org/web/19981203002114/http://www.aberdeen.com:80/research/abstract/97050075.htm",
+      "sha1": "13153d6b47519c52b1a669cbe4b44314c0ddcb25"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

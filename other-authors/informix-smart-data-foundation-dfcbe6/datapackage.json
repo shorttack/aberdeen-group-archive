@@ -1,0 +1,42 @@
+{
+  "name": "informix-smart-data-foundation-dfcbe6",
+  "title": "Informix Smart Data Foundation",
+  "description": "This profile describes Informix Smart Data Foundation, an architecture built around Informix Internet Foundation.2000 that combines object-relational database capabilities with support for components and third-party middleware. It presents the system\u2019s claimed benefits for scalability, flexibility, extensibility, deployment, and performance, and identifies application areas including Internet development, legacy integration, and data warehousing.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Informix Smart Data Foundation",
+      "path": "https://web.archive.org/web/20000120043420/http://www.informix.com:80/informix/whitepapers/aberdeen/smart_data.htm",
+      "sha1": "dfcbe657862a440887f342fe0c56082fbf969402"
+    },
+    {
+      "title": "Informix Smart Data Foundation",
+      "path": "https://web.archive.org/web/20000603115614/http://www.informix.com:80/informix/whitepapers/aberdeen/smart_data.htm",
+      "sha1": "a4a450122064d7cf7d0daa5bf718d3d755e8343b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

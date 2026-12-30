@@ -1,0 +1,37 @@
+{
+  "name": "impact-xacct-creates-call-detail-records-fc8212",
+  "title": "Impact: XACCT Creates Call Detail Records for IP",
+  "description": "The abstract describes XACCT\u2019s mediation software for combining call detail record data from varied hardware and software in IP markets. It also highlights XACCTusage\u2019s ease of use and its role alongside billing systems and IP hardware suppliers.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Impact: XACCT Creates Call Detail Records for IP",
+      "path": "https://web.archive.org/web/19981203162511/http://www.aberdeen.com:80/research/abstract/xacct.htm",
+      "sha1": "fc82128bb7a2e7dc5c416d553e0cfe7ec5c22fea"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

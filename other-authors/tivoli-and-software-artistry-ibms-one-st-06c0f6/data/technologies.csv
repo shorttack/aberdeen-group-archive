@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"tivoli-tme","IBM Tivoli Management Environment (TME 10)","application","IBM Tivoli","1994-2000s","emerging","legacy-supported","CA's primary competitor; Kastner notes TME requires remote-network-supplied configuration estimates and 'days spent in network and asset evaluation' vs. CA's 10-minute install. Evolved into IBM Tivoli suite.","tivoli-and-software-artistry-ibms-one-st-06c0f6"

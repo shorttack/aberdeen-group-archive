@@ -1,0 +1,37 @@
+{
+  "name": "century-corp-providing-sorely-needed-rem-4e2a3e",
+  "title": "Century Corp: Providing Sorely-Needed Remedies to Year 2000 Embedded Systems Problems",
+  "description": "This abstract presents embedded-systems Year 2000 problems as a major enterprise issue with potentially broad infrastructure effects. It profiles Century Corp as a consultancy helping enterprises find solutions to these problems.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Century Corp: Providing Sorely-Needed Remedies to Year 2000 Embedded Systems Problems",
+      "path": "https://web.archive.org/web/19981202054648/http://www.aberdeen.com:80/research/abstract/08981027.htm",
+      "sha1": "4e2a3e2ace15dabe9bfb3bf69f029d5e6444dd2d"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

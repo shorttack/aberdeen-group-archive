@@ -21,11 +21,11 @@
       "severity": "ERROR"
     },
     "C14": {
-      "count": 1302,
+      "count": 1288,
       "severity": "INFO"
     },
     "C14b": {
-      "count": 240,
+      "count": 238,
       "severity": "INFO"
     },
     "C15": {
@@ -33,7 +33,7 @@
       "severity": "INFO"
     },
     "C20": {
-      "count": 1150,
+      "count": 1143,
       "severity": "WARN"
     },
     "D1": {
@@ -41,7 +41,7 @@
       "severity": "INFO"
     },
     "D2": {
-      "count": 36,
+      "count": 57,
       "severity": "INFO"
     },
     "D3": {
@@ -49,31 +49,31 @@
       "severity": "INFO"
     },
     "D6": {
-      "count": 46,
+      "count": 2060,
       "severity": "INFO"
     },
     "E11": {
-      "count": 699,
+      "count": 685,
       "severity": "WARN"
     },
     "E12": {
-      "count": 6,
+      "count": 8,
       "severity": "INFO"
     },
     "E13": {
-      "count": 356,
+      "count": 358,
       "severity": "INFO"
     },
     "E14": {
-      "count": 121,
+      "count": 119,
       "severity": "WARN"
     },
     "E15": {
-      "count": 262,
+      "count": 252,
       "severity": "WARN"
     },
     "E17": {
-      "count": 110,
+      "count": 109,
       "severity": "INFO"
     },
     "E18": {
@@ -93,7 +93,7 @@
       "severity": "WARN"
     },
     "F1:_master_observations.csv": {
-      "count": 144,
+      "count": 143,
       "severity": "WARN"
     },
     "F1:_master_studies.csv": {
@@ -109,7 +109,7 @@
       "severity": "WARN"
     },
     "F2:_master_observations.csv": {
-      "count": 216,
+      "count": 214,
       "severity": "WARN"
     },
     "F2:_master_technologies.csv": {
@@ -129,7 +129,7 @@
       "severity": "WARN"
     },
     "G2b": {
-      "count": 2605,
+      "count": 2577,
       "severity": "INFO"
     },
     "G3": {
@@ -141,11 +141,11 @@
       "severity": "INFO"
     },
     "G4": {
-      "count": 654,
+      "count": 637,
       "severity": "WARN"
     },
     "G6": {
-      "count": 704,
+      "count": 723,
       "severity": "INFO"
     },
     "H1": {
@@ -157,24 +157,24 @@
       "severity": "INFO"
     }
   },
-  "frozen": "2026-12-26T23:39:08Z",
+  "frozen": "2026-12-30T20:10:27Z",
   "shape": {
-    "_collection_stats.csv": 924,
-    "_known_entities.csv": 2805,
-    "_known_technologies.csv": 4037,
+    "_collection_stats.csv": 1253,
+    "_known_entities.csv": 2919,
+    "_known_technologies.csv": 4432,
     "_master_codes.csv": 1297,
-    "_master_entities.csv": 2797,
+    "_master_entities.csv": 2911,
     "_master_entity_field_conflicts.csv": 3698,
-    "_master_entity_studies.csv": 10111,
-    "_master_observations.csv": 25617,
+    "_master_entity_studies.csv": 10689,
+    "_master_observations.csv": 29414,
     "_master_player_rebuttals.csv": 1,
-    "_master_prescience_scores.csv": 20822,
-    "_master_prescience_short_horizon.csv": 16566,
+    "_master_prescience_scores.csv": 22447,
+    "_master_prescience_short_horizon.csv": 16315,
     "_master_quotations_prescience.csv": 333,
-    "_master_studies.csv": 1561,
-    "_master_tech_studies.csv": 8469,
-    "_master_technologies.csv": 4041,
-    "_prediction_outcome_links.csv": 3318
+    "_master_studies.csv": 1873,
+    "_master_tech_studies.csv": 9374,
+    "_master_technologies.csv": 4436,
+    "_prediction_outcome_links.csv": 3283
   },
-  "version": "audit_master_integrity_v5"
+  "version": "audit_master_integrity_v6"
 }

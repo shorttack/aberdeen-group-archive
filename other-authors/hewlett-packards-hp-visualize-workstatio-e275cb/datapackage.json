@@ -1,0 +1,37 @@
+{
+  "name": "hewlett-packards-hp-visualize-workstatio-e275cb",
+  "title": "Hewlett-Packard's HP VISUALIZE Workstations: New Generation of Solutions to Maintain Its Leadership Position in Technical Markets",
+  "description": "The profile describes Hewlett-Packard's migration of the HP Kayak XW workstation platform and the launch of HP VISUALIZE P-Class and X-Class systems, alongside Unix workstations shipping with the PA-8500 microprocessor. It frames these products as strengthening HP's position in high-performance workstation markets and reports that the new generation doubled the performance of its predecessors.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hewlett-Packard's HP VISUALIZE Workstations: New Generation of Solutions to Maintain Its Leadership Position in Technical Markets",
+      "path": "https://web.archive.org/web/19991007025213/http://www.aberdeen.com:80/ab_abstracts/1999/06/06991482.htm",
+      "sha1": "e275cbccd2c06420fb721b853dd4395e48caf660"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

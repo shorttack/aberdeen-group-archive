@@ -1,0 +1,37 @@
+{
+  "name": "hire-com-automated-dynamic-internet-recr-3a36e7",
+  "title": "Hire.com = Automated, Dynamic Internet Recruiting",
+  "description": "The text presents unautomated, non-Web-enabled recruiting as a barrier to finding and retaining skilled knowledge workers. It argues that a full-featured Internet recruiting application is necessary for organizations seeking a highly skilled workforce.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hire.com = Automated, Dynamic Internet Recruiting",
+      "path": "https://web.archive.org/web/19991012224340/http://aberdeen.com:80/ab_abstracts/1999/07/07991559.htm",
+      "sha1": "3a36e791c8300448bdffce1b74926839fd6e8c77"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

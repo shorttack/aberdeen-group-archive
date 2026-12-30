@@ -1,0 +1,37 @@
+{
+  "name": "first-access-leads-the-way-in-wireless-a-5d6433",
+  "title": "First Access Leads the Way in Wireless Authentication",
+  "description": "The brief describes password-related problems that are prompting IS decision-makers to evaluate new user credential solutions. It presents First Access\u2019s secure wireless credential as a convenient option that can reduce help-desk burden and provide continuous, strong authentication without user interaction.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "First Access Leads the Way in Wireless Authentication",
+      "path": "https://web.archive.org/web/19991006084128/http://www.aberdeen.com:80/ab_abstracts/1999/03/03991416.htm",
+      "sha1": "5d643386f4eab63d15cd74b4908f2cd82ddb22cb"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

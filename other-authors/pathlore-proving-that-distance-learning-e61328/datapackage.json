@@ -1,0 +1,37 @@
+{
+  "name": "pathlore-proving-that-distance-learning-e61328",
+  "title": "Pathlore: Proving That Distance Learning Can Provide Effective Enterprise Training Solutions",
+  "description": "The abstract presents distance learning as a training alternative that is becoming viable and says it can supplement or replace classroom instruction when implemented correctly. It describes Pathlore\u2019s PHOENIX NetWorks as delivering cross-platform computer-based training and virtual classrooms across corporate networks, intranets, and the Internet.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pathlore: Proving That Distance Learning Can Provide Effective Enterprise Training Solutions",
+      "path": "https://web.archive.org/web/19991005145316/http://www.aberdeen.com:80/ab_abstracts/1999/02/02991377.htm",
+      "sha1": "e613283877b1bba93de58924eb5c1ef3024e5487"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

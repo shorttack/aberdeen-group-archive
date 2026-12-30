@@ -1,0 +1,37 @@
+{
+  "name": "unisys-technology-and-services-for-enter-324b47",
+  "title": "Unisys Technology and Services for Enterprise-Ready SAP Solutions on Windows NT",
+  "description": "The profile describes Unisys\u2019 strategy of combining Windows NT-based SAP R/3 solutions with technology enhancements and professional services. Aberdeen sees opportunity in the alignment of Windows NT adoption and SAP\u2019s focus on the platform, while judging that Unisys\u2019s success depends on collaboration with SAP and its sales and marketing team.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unisys Technology and Services for Enterprise-Ready SAP Solutions on Windows NT",
+      "path": "https://web.archive.org/web/19991005040638/http://www.aberdeen.com:80/ab_abstracts/1999/02/02991346.htm",
+      "sha1": "324b47e70a6df97490764c72a57ac0c3f8d23577"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

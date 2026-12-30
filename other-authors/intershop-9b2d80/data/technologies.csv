@@ -1,0 +1,9 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"intershop-mall","Intershop Mall","application","Intershop Communications, Inc.","","","unknown","Added 2026-12-29 from intershop-9b2d80","intershop-9b2d80"
+"intershop-online-2-0","Intershop Online 2.0","application","Intershop Communications, Inc.","","","unknown","Added 2026-12-29 from intershop-9b2d80","intershop-9b2d80"
+"sybase-system-11","Sybase System 11","database-software","Sybase's RDBMS with Named Caches (up to 2GB per cache) variable block I/O and symmetric network engines optimized for LIMD hardware","evolved","System 11 superseded by later Sybase/SAP versions; SAP ASE (Adaptive Server Enterprise) is current successor","1995","SAP ASE (Adaptive Server Enterprise)
+---
+[merged from TECH-SYB11-001] Successor to Sybase System 10. Lacked row-level locking at time of study. Evolved into Adaptive Server Enterprise (ASE). Retired after SAP acquisition.
+---
+[merged from sybase-system11] Database used by Intershop; distinguishes from ODBC-based mid-range products","intershop-9b2d80"
+"template-language-extension-tle","Template Language Extension (TLE)","language","Intershop Communications, Inc.","","","unknown","Added 2026-12-29 from intershop-9b2d80","intershop-9b2d80"

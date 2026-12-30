@@ -1,0 +1,105 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"aurum-software","Aurum Software, Inc.","company","CRM Software","dissolved","Baan (acquired May 1997)","1990-1997","SFA/CRM software vendor; acquired by Baan Co. (Dutch ERP) for ~$250M in stock (May 1997, concurrent with this report); became BaanFrontOffice Suite; Baan itself filed bankruptcy (1999) and was acquired by Invensys then SSA GT.
+---
+[merged from ent-aurum] CIS ISV partner listed in Figure 2; acquired by Baan 1997","abstracts-june-july-1996-f1ef46"
+"blyth-software","Blyth Software","company","application-development-tools","acquired","Omnis Technology Corp (1997) -> Raining Data Corp (2000) -> TigerLogic Corp (2008) -> Cliftech Solutions (2017)","1987-present","Founded as Blyth Holdings Inc in Delaware 1987; known for OMNIS 7 CADE; never achieved mainstream status","abstracts-june-july-1996-f1ef46"
+"digital-equipment-corporation","Digital Equipment Corporation (DEC)","hardware-vendor","computer-hardware-software-services","dissolved","Compaq (1998); HP (2002)","1957-1998","role_in_study=primary-subject; status_notes=Acquired by Compaq in 1998; Compaq subsequently acquired by HP in 2002. DEC brand retired.; hq_location=Nashua, NH; source_url=https://en.wikipedia.org/wiki/Digital_Equipment_Corporation; status_at_pub=active; status_current=acquired
+---
+[merged from ENT-S2-001] Acquired by Compaq for $9.6B in June 1998 (then-largest tech acquisition). Compaq acquired by HP in 2002. Alpha processor IP sold to Intel in 2001.
+---
+[merged from ENT-S4-001] Acquired by Compaq for $9.6B in June 1998. Alpha architecture discontinued 2001-2004. HPTC group dissolved.
+---
+[merged from ENT-SGI-004] Competing TPC-C benchmark participant with AlphaServer 8400 5/350; acquired by Compaq in 1998
+---
+[merged from dec-corporation] XCON expert system (1980-1993); alias for digital-equipment-corporation used in Thread 1 observations
+---
+[merged from dec-digital-equipment] Listed in chart 1 supermini/transaction-processing competitive set
+---
+[merged from digital-equipment] $13B supplier; professional services = 40% of revenue ($5.4B); being bought by Compaq for systems integration expertise and sales force; Maynard MA; number three OEM in professional services
+---
+[merged from digital-equipment-corp] DEC's Alpha/OSF1 was 5th Unix attempt in 5 years; Aberdeen strongly recommended against DEC for Hercules; DEC acquired by Compaq for $9.6B in 1998 — outcome validated Aberdeen's concerns
+---
+[merged from e1-05] Key Forte distribution partner. Acquired by Compaq in 1998; Compaq merged with HP in 2002.
+---
+[merged from e2-05] AlphaServer TruCluster cited; DEC strategy described as NT-focused which hampered UNIX sales.
+---
+[merged from e3-07] $15B revenue in 1997. Acquired by Compaq for $9.6B in June 1998.
+---
+[merged from enc-05] Major competitor in manufacturing and distributed OLTP.
+---
+[merged from dec] Primary publisher and subject; headquartered in Maynard MA; Peter S. Kastner led Marketing and the DECtp product work documented in this journal","abstracts-june-july-1996-f1ef46"
+"ernst-and-young","Ernst & Young LLP","vendor","it-professional-services","active","","1989-present","Formed from merger of Ernst & Whinney and Arthur Young in 1989; Quality Advisor program started 1992
+---
+[merged from ernst-young] :  Accenture, Arthur Andersen, Braun Consulting, Cap Gemini Ernst & Young, and Deloitte Consulting.   _**Financial Status**_   Public","abstracts-june-july-1996-f1ef46"
+"flexiinternational-software","FlexiInternational Software, Inc.","company","financial-software","active","","1991-present","Shelton CT; also known as Flexi Software; received strategic investment from Quality Standard in 2025; survived as niche insurance/financial-sector ERP vendor
+---
+[merged from flexi-international] Financial accounting solutions vendor; sponsor; SOA-enabled financial software for mid/enterprise markets; Naples, FL; web services and COM+","abstracts-june-july-1996-f1ef46"
+"forte-software","Forte Software Inc.","company","Application Development Tools","acquired","Sun Microsystems (1999), then Oracle (2010)","1991-1999","Leading second-generation CADE with integrated Commercial Messaging, repository/directory, and application partitioning
+---
+[merged from e1-01] Acquired by Sun Microsystems August 1999 for ~$540M stock deal. Products rebranded as Sun Forte. Oracle acquired Sun in 2010.","abstracts-june-july-1996-f1ef46"
+"healtheon","Healtheon","company","healthcare-technology","unknown","","","Added 2026-12-29 from abstracts-june-july-1996-f1ef46","abstracts-june-july-1996-f1ef46"
+"intergraph-computer","Intergraph Computer Systems","company","IT-hardware","dissolved","Intergraph Corp -> Hexagon AB","1969-2010","#5 NT in 1997; strong 3D graphics; vertical market focus; became separate division of Intergraph Corp; legal dispute with Intel","abstracts-june-july-1996-f1ef46"
+"intersolv-inc","Intersolv Inc.","vendor","","acquired","","","status_detail=Acquired by Micro Focus in 1998 for $534M; combined entity renamed Merant; DataDirect product line later spun off and acquired by Progress Software in 2003.; hq_location=Rockville, Maryland, USA; description=Developer of ODBC drivers, data access, and the Virtual Data Warehouse solution. Formed from merger of Sage Software and Index Technologies in 1991.; status_source_url=https://www.edm2.com/index.php/Intersolv
+---
+[merged from intersolv] PVCS version control market leader; Year 2000 services; data connectivity software; merged with Merant 1998","abstracts-june-july-1996-f1ef46"
+"longview-solutions","Longview Solutions","company","enterprise-performance-management","dissolved","Exact Software (2007) -> Marlin Equity (2014) -> insightsoftware (2020)","1994-present","Markham Ontario; founded 1994; Edison Venture Capital fund 1995; still active as Longview by insightsoftware","abstracts-june-july-1996-f1ef46"
+"microsoft","Microsoft Corporation","information-technology","Software / Operating Systems","active","","1975-present","Cited: Windows Vista OS halted in 2004; tens of millions of lines of code discarded to institute programming process change. Cited as 'bastion of technology brainpower.' Also cited: Microsoft Office as knowledge worker productivity tool. Use existing entity ID. | Source: Microsoft Corporation remains one of the largest technology companies globally. https://www.microsoft.com
+---
+[merged from ENT-BO-003] Partner in Microsoft Alliance for Data Warehousing; RDBMS provider (MS SQL Server)
+---
+[merged from ENT-DOT-003] Proponent of DCOM (Distributed Component Object Model) as competitor to CORBA
+---
+[merged from ENT-HP-006] DMTF steering committee member; OpenView partner; later developed WMI which superseded DMI
+---
+[merged from ENT-I2O-005] I2O SIG steering committee member; Windows NT I2O support was limited; WDM (Windows Driver Model) ultimately replaced I2O approach
+---
+[merged from ENT-KOD-005] Key alliance partner; Wang imaging technology embedded in Windows 95 and NT 4.0; HSM joint development agreements; CEO Bill Gates reaffirmed alliance with Kodak CEO George Fisher
+---
+[merged from ENT-LAP-002] Provider of Windows 95 Dial-Up Networking Client and Windows NT RAS; LapLink works with both; Microsoft later provided RDP as competing solution
+---
+[merged from ENT-MICROSOFT] VBX component technology referenced; evolved to ActiveX/COM.
+---
+[merged from ENT-MSFT-001] Windows NT developer. In 1995 signed business agreement with anonymous Fortune 100 company mandating total Microsoft adoption.
+---
+[merged from ENT-MSFT-NT] Windows NT Server identified as primary competitive threat to NetWare. NT ultimately won the enterprise server OS war.
+---
+[merged from ENT-MSFT-WIN95] Windows 95 beta program (400,000 beta users) used as ISV example of iterative development with early user involvement.
+---
+[merged from ENT-NOV-002] Primary competitive threat. Active Directory shipped with Windows 2000 (February 2000). AD ultimately displaced NDS as enterprise directory standard.
+---
+[merged from ENT-SB-008] Strategic alliance partner; Siebel built on MS Visual C++ and MS Foundation Classes; supports MS Office and MS BackOffice
+---
+[merged from MICROSOFT-SQL] Co-primary RDBMS for SmartStream DE alongside Sybase (MS SQL Server is based on Sybase code).
+---
+[merged from e3-03] HP co-announced Simplified Enterprise Computing with Bill Gates in March 1997. HP endorsed Exchange Server, IIS, Wolfpack clustering, ZAW initiative.
+---
+[merged from e91-04] Windows 3.0 cited as most frequently mentioned client software environment; OS/2 via IBM.
+---
+[merged from microsoft-corp] Competitor via NetMeeting; later Microsoft Teams dominates collaboration market
+---
+[merged from microsoft-corporation] role_in_study=technology-partner; status_notes=Microsoft remains independently active; OLE/COM evolved into COM+ and .NET component model.; hq_location=Redmond, WA; source_url=https://www.microsoft.com/; status_at_pub=active; status_current=active","abstracts-june-july-1996-f1ef46"
+"price-waterhouse","Price Waterhouse","company","Accounting / Consulting","unknown","PricewaterhouseCoopers (1998)","1849-1998","r<br>Clients|Bishop, Hugh|Announcement<br>Profile|| |Jun-96|Price Waterhouse (CIS '96)|Bishop, Hugh|Profile|| |Jun-96|Oracle Designer/20
+---
+[merged from ENT-SB-006] Siebel implementation partner; merged with Coopers & Lybrand to form PricewaterhouseCoopers in 1998","abstracts-june-july-1996-f1ef46"
+"siebel-systems","Siebel Systems, Inc.","company","Enterprise Software / CRM","dissolved","Oracle Corporation (acquired 2006 for $5.8B)","1993-2006","Founded 1993 by Tom Siebel; rose to ~45% CRM market share by 2002; acquired by Oracle for $5.8B in 2005; Siebel brand persists as Oracle CRM On Demand. At time of report was already the dominant SFA vendor.
+---
+[merged from ent-siebel] CIS ISV partner listed in Figure 2; acquired Scopus 1998; acquired by Oracle 2006
+---
+[merged from siebel] ........................................................ 72 Siebel Systems............................................................
+---
+[merged from ent-sb-001] Founded 1993 by Thomas Siebel and Patricia House; CRM market leader by late 1990s with 45% market share; acquired by Oracle January 2006 for $5.85 billion; Siebel brand continues as Oracle's on-premises CRM","abstracts-june-july-1996-f1ef46"
+"smart-corp","SMART Corp.","company","software","unknown","","","Added 2026-12-29 from abstracts-june-july-1996-f1ef46","abstracts-june-july-1996-f1ef46"
+"sybase","Sybase Inc","software-vendor","Database / Development Tools","acquired","SAP AG (2010, $5.8B)","1910-present","Open veneer product for common SQL front-end to multiple databases; Enterprise Server for file/multimedia storage; ETL tools; EAI category | Source: SAP acquired Sybase for $5.8 billion in July 2010. https://techcrunch.com/2010/05/12/confirmed-sap-to-acquire-sybase-for-5-8-billion-to-compete-with-oracle/; https://www.sap.com/investors/en/financial-news/ad-hoc-news/2010/05/934992.html
+---
+[merged from ENT-SYB-001] Acquired by SAP for $5.8 billion in July 2010. SAP retired the Sybase brand in 2014. Sybase SQL Server technology lineage lives on in SAP ASE.
+---
+[merged from ENT-SYBASE] Referenced as supported database target; acquired by SAP in 2010 for $5.8B.
+---
+[merged from ENT-SYBASE-DB] Sybase System 11 assessed; Sybase acquired by SAP in 2010 for $5.8B; SAP ASE/IQ products continue.
+---
+[merged from e90-04] Founded 1984; won customers through high-performance OLTP vision; acquired by SAP 2010.
+---
+[merged from sybase-inc] Adaptive Server family: Enterprise 11.5, IQ 11.5 (data warehousing), Anywhere (mobile); originally licensed SQL Server code to Microsoft; best vertical scalability claim","abstracts-june-july-1996-f1ef46"
+"tandem-computers","Tandem Computers Incorporated","hardware-vendor","fault-tolerant computing / hardware","dissolved","Compaq (1997) -> HP (2002) -> HPE NonStop (2015-present)","1974-1997","role_in_study=platform-partner; status_notes=Tandem acquired by Compaq in 1997. Compaq subsequently acquired by HP in 2002.; hq_location=Cupertino, CA; source_url=https://en.wikipedia.org/wiki/Tandem_Computers; status_at_pub=active; status_current=acquired
+---
+[merged from e3-04] Non-Stop fault-tolerant systems. Acquired by Compaq 1997. Tandem handled 70% of world monetary transactions, 66% ATM/credit card, 90% stock transactions. NonStop eventually became HPE NonStop.","abstracts-june-july-1996-f1ef46"

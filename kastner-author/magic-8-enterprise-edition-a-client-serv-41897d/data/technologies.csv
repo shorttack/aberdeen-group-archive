@@ -1,0 +1,8 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"internet","Internet / World Wide Web","platform","IETF/W3C","1990s-present","emerging-dominant","dominant","Platform for electronic commerce; 45% of US adults with access; 40000 businesses projected to grow 10x by 2000
+---
+[merged from internet-web] Used by 70%+ of physicians for research; emerging platform for enrollment, claims processing, patient information.","magic-8-enterprise-edition-a-client-serv-41897d"
+"magic-enterprise-8","Magic Enterprise 8","application","Magic Software Enterprises","","","unknown","Added 2026-12-29 from magic-8-enterprise-edition-a-client-serv-41897d","magic-8-enterprise-edition-a-client-serv-41897d"
+"oltp-systems","OLTP (Online Transaction Processing)","application","Industry Standard","1960s-present","dominant","{'lifecycle_current': 'active', 'notes': 'Online Transaction Processing (OLTP) systems are the backbone of transactional business applications. Modern OLTP runs on relational databases (Oracle, SQL Server, PostgreSQL) and cloud-native databases. Actively used and developed.', 'source': 'General knowledge'}","Read-write workload requiring high-performance tier; not a midline candidate. Bipolar response on read-only percentage.
+---
+[merged from oltp-online-transaction-processing] Stratus's primary application target; foundational to financial services, telecom, retail","magic-8-enterprise-edition-a-client-serv-41897d"

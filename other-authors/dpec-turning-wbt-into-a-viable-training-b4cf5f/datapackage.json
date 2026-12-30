@@ -1,0 +1,37 @@
+{
+  "name": "dpec-turning-wbt-into-a-viable-training-b4cf5f",
+  "title": "DPEC: Turning WBT into a Viable Training Option",
+  "description": "This brief describes Web-based Training (WBT) as self-paced HTML courses delivered over the Internet or a corporate intranet. It presents DPEC's interactive WBT course suite as a training option covering professional and technical subjects, and judges that WBT vendors have improved on earlier computer-based training.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DPEC: Turning WBT into a Viable Training Option",
+      "path": "https://web.archive.org/web/19991023061211/http://aberdeen.com:80/ab_abstracts/1999/05/05991522.htm",
+      "sha1": "b4cf5fe8d97bde4d343c7663826d3f5b78415cba"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "compaqs-leadership-strategy-for-network-328b00",
+  "title": "Compaq\u2019s Leadership Strategy for Network Storage",
+  "description": "The profile describes Compaq\u2019s organizational structure and leadership strategy for network storage, which the company calls Enterprise Network Storage Architecture. It outlines Compaq\u2019s planned effort to improve storage service levels and investment protection while lowering management costs and increasing storage labor productivity.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compaq\u2019s Leadership Strategy for Network Storage",
+      "path": "https://web.archive.org/web/19990831183923/http://aberdeen.com:80/ab_abstracts/1998/12/12981270.htm",
+      "sha1": "328b00d09eb21d8ef88306c970b5da70aa60f18f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "abstracts-june-july-1996-f1ef46",
+  "title": "Abstracts: June - July 1996",
+  "description": "This collection summarizes Aberdeen Group viewpoints and profiles on enterprise computing, software vendors, and related services, including NT workstations, universal servers, development environments, customer interaction software, data movement, and data warehousing. It also includes an announcement profile and impacts covering Internet-based sales, consulting, and health-plan services.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Abstracts: June - July 1996",
+      "path": "https://web.archive.org/web/19961023152750/http://www.aberdeen.com:80/abstract/96-6-7.htm",
+      "sha1": "f1ef46dd830f481496501d15fe1f4d100a4ffba0"
+    },
+    {
+      "title": "Visual Computing Market Explodes \u2013 and Digital's Alpha is Ready",
+      "path": "https://web.archive.org/web/19980131061955/http://www.aberdeen.com:80/research/abstract/96060081.htm",
+      "sha1": "1cd4648a05c9f5a7fba9d38d62e58b0281a99df6"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

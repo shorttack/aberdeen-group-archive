@@ -1,0 +1,37 @@
+{
+  "name": "ecredit-real-time-credit-management-solu-b4f9c1",
+  "title": "eCredit: Real-Time Credit Management Solution Creates Win-Win Opportunity for e-Enterprises and Their Customers",
+  "description": "This profile presents eCredit.com\u2019s credit management application suite as a way to assess credit in real time and integrate credit processes into Web applications. It argues that automation and Web-based self-service could help e-businesses improve transaction profitability and customer service.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "eCredit: Real-Time Credit Management Solution Creates Win-Win Opportunity for e-Enterprises and Their Customers",
+      "path": "https://web.archive.org/web/19991013005329/http://aberdeen.com:80/ab_abstracts/1999/07/07991581.htm",
+      "sha1": "b4f9c1c3379482259c591261cace4513620f86d7"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

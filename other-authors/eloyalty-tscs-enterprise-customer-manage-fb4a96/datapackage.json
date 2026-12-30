@@ -1,0 +1,37 @@
+{
+  "name": "eloyalty-tscs-enterprise-customer-manage-fb4a96",
+  "title": "eLoyalty - TSC's Enterprise Customer Management Unit Spun Off as Focused Consulting and IT Professional Services Company",
+  "description": "TSC's Enterprise Customer Management unit announced the eLoyalty name and the intention to spin the unit off as an independent consulting and IT professional services company. The announcement explains the name as combining a technology focus with customer loyalty and points to customer-interaction channels and supporting IT solutions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "eLoyalty - TSC's Enterprise Customer Management Unit Spun Off as Focused Consulting and IT Professional Services Company",
+      "path": "https://web.archive.org/web/19991013000617/http://aberdeen.com:80/ab_abstracts/1999/07/07991566.htm",
+      "sha1": "fb4a965c1423cb45e878a63e89d909dd7706a82b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

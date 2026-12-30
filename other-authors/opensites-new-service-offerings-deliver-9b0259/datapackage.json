@@ -1,0 +1,37 @@
+{
+  "name": "opensites-new-service-offerings-deliver-9b0259",
+  "title": "OpenSite's New Service Offerings Deliver Benefits of Web-based Auctions to the Masses",
+  "description": "The brief describes growing attention to Web-based auctions and outlines tradeoffs between hosting an auction site and using a broad auction storefront. It reports that OpenSite Technologies launched hosted auction services positioned to fit the requirements and budget of most companies.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenSite's New Service Offerings Deliver Benefits of Web-based Auctions to the Masses",
+      "path": "https://web.archive.org/web/19991012180047/http://aberdeen.com:80/ab_abstracts/1999/06/06991529.htm",
+      "sha1": "9b025928e3054b97d87fa2d591404df094840fe8"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

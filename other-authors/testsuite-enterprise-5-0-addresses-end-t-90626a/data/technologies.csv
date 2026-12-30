@@ -1,0 +1,6 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"java-jdk","Java JDK","platform","Sun","","","unknown","Added 2026-12-29 from testsuite-enterprise-5-0-addresses-end-t-90626a","testsuite-enterprise-5-0-addresses-end-t-90626a"
+"loadrunner-5-0","LoadRunner 5.0","application","Mercury Interactive","","","unknown","Added 2026-12-29 from testsuite-enterprise-5-0-addresses-end-t-90626a","testsuite-enterprise-5-0-addresses-end-t-90626a"
+"testdirector-5-0","TestDirector 5.0","application","Mercury Interactive","","","unknown","Added 2026-12-29 from testsuite-enterprise-5-0-addresses-end-t-90626a","testsuite-enterprise-5-0-addresses-end-t-90626a"
+"testsuite-enterprise-5-0","TestSuite Enterprise 5.0","application","Mercury Interactive","","","unknown","Added 2026-12-29 from testsuite-enterprise-5-0-addresses-end-t-90626a","testsuite-enterprise-5-0-addresses-end-t-90626a"
+"winrunner","WinRunner","application","Mercury Interactive","","","unknown","Added 2026-12-29 from testsuite-enterprise-5-0-addresses-end-t-90626a","testsuite-enterprise-5-0-addresses-end-t-90626a"

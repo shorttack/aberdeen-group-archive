@@ -1,0 +1,37 @@
+{
+  "name": "mid-market-cis-solutions-demanding-a-dif-a9b35c",
+  "title": "Mid-Market CIS Solutions - Demanding a Different Approach",
+  "description": "The abstract presents the mid-market as an opportunity for customer interaction software, with priorities that differ from those of large enterprises, including rapid deployment, easy customization, and lower cost. It points to Microsoft NT and Web-based architectures as infrastructure for feature-rich mid-market solutions and names Platinum Software's Clientele Division as an example supplier.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mid-Market CIS Solutions - Demanding a Different Approach",
+      "path": "https://web.archive.org/web/19981201190039/http://www.aberdeengroup.com:80/research/abstract/98050144.htm",
+      "sha1": "a9b35c1b722952ee4d0a6011c2d69ef2d436b366"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

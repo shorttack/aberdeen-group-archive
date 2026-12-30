@@ -1,0 +1,37 @@
+{
+  "name": "dell-and-sap-bringing-the-effectiveness-833b11",
+  "title": "Dell and SAP: Bringing the Effectiveness of the Direct Model to the ERP \"Tornado\"",
+  "description": "The profile discusses Dell\u2019s strategy for entering the SAP R/3 market, connecting its Direct Model with mid-market ERP momentum and improved enterprise readiness of Windows NT. Aberdeen judges that Dell\u2019s servers and the NT environment have advanced in performance and reliability, while noting that strategic partner alliances may be important to further market-share growth.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dell and SAP: Bringing the Effectiveness of the Direct Model to the ERP \"Tornado\"",
+      "path": "https://web.archive.org/web/19990508060312/http://www.aberdeen.com:80/ab_abstracts/1998/12/12981278.htm",
+      "sha1": "833b111210b12a890deab6d467990eebe1f3b133"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

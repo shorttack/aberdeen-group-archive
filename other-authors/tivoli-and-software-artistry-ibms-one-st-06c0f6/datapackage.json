@@ -1,0 +1,37 @@
+{
+  "name": "tivoli-and-software-artistry-ibms-one-st-06c0f6",
+  "title": "Tivoli and Software Artistry: IBM\u2019s One-Stop Shop for Comprehensive Network Management and Help Desk",
+  "description": "The brief argues that IBM\u2019s acquisition of Software Artistry will position Tivoli Systems to combine its systems and network management suite with an enterprise help desk solution. It forecasts that adding Software Artistry\u2019s Enterprise Support Management suite to the TME 10 Framework will raise competitive expectations and establish a standard for integrated solutions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tivoli and Software Artistry: IBM\u2019s One-Stop Shop for Comprehensive Network Management and Help Desk",
+      "path": "https://web.archive.org/web/19991012050900/http://aberdeen.com:80/ab_abstracts/1998/01/98010009.htm",
+      "sha1": "06c0f6a0cd0c800799017b4085ce16dbe35ad894"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

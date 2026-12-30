@@ -1,0 +1,37 @@
+{
+  "name": "cross-enterprise-integration-exchanging-64508e",
+  "title": "Cross Enterprise Integration - Exchanging Business Critical Data Within and Across Enterprises",
+  "description": "The profile describes how proprietary application interfaces make sharing business-critical data difficult and labor-intensive. It presents Tempest Software\u2019s cross-enterprise integration suite and Tempest Messenger System as tools for connecting disparate applications, with claimed benefits including flexibility, scalability, security, and easier deployment.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross Enterprise Integration - Exchanging Business Critical Data Within and Across Enterprises",
+      "path": "https://web.archive.org/web/19991007055308/http://www.aberdeen.com:80/ab_abstracts/1999/07/07991447.htm",
+      "sha1": "64508e81af0d5325d8ce3ccffc7830b000e9f47a"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

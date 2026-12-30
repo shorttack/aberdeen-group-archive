@@ -1,0 +1,37 @@
+{
+  "name": "making-sense-of-the-internet-procurement-5c6c26",
+  "title": "Making Sense of the Internet Procurement Market",
+  "description": "Aberdeen frames Internet Procurement as a fast-growing e-commerce segment whose adoption can reduce material and service prices and improve procurement and supply-chain operations. It expects revenues to more than double in 1999 and describes a crowded vendor field, comparing solutions by architecture, content and supplier management, workflow, integration, functionality, and business model.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Making Sense of the Internet Procurement Market",
+      "path": "https://web.archive.org/web/19991021235612/http://aberdeen.com:80/ab_abstracts/1999/04/0499netpro.htm",
+      "sha1": "5c6c26ae560bed8e4043b5215b45183591c693b9"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

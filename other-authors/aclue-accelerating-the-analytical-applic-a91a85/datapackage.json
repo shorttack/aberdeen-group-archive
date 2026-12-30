@@ -1,0 +1,37 @@
+{
+  "name": "aclue-accelerating-the-analytical-applic-a91a85",
+  "title": "Aclue: Accelerating the Analytical Application Life Cycle via Reuse",
+  "description": "This Strategy Profile describes Decision\u00b7ism\u2019s Aclue Decision Supportware as a process accelerator for developing and managing analytical applications. It says Aclue supports reuse by creating a common business view, translating it into different OLAP dialects, and staging data for sharing among cubes.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aclue: Accelerating the Analytical Application Life Cycle via Reuse",
+      "path": "https://web.archive.org/web/19991129003642/http://www.aberdeen.com:80/ab_abstracts/1999/09/09991651.htm",
+      "sha1": "a91a85315687cbe96cb1ac9ad3ea37843aade6cf"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "sequencias-enterprisebatch-complementing-43f68c",
+  "title": "SEQUENCIA's EnterpriseBatch: Complementing ERP in Real Time",
+  "description": "The abstract describes a gap between corporate transactional ERP systems, which determine what to make, and plant-floor process control systems, which determine how to make it. It presents SEQUENCIA's EnterpriseBatch and OpenBatch as bridging that gap and says Aberdeen expects major business benefits.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SEQUENCIA's EnterpriseBatch: Complementing ERP in Real Time",
+      "path": "https://web.archive.org/web/19981201041401/http://www.aberdeen.com:80/research/abstract/sequencia.htm",
+      "sha1": "43f68c4a189781ca72af6e56776cf81f7836023b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

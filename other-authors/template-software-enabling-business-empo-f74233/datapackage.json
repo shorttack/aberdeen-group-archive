@@ -1,0 +1,37 @@
+{
+  "name": "template-software-enabling-business-empo-f74233",
+  "title": "Template Software: Enabling Business-Empowering Internet Application Development",
+  "description": "This profile describes Template Software\u2019s object-oriented, template-based development tools for distributed enterprise applications, including Internet, workflow, and systems-management products. It assesses their architecture, platform and database support, development features, market position, competition, and potential uses in electronic commerce and customer-care applications.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Template Software: Enabling Business-Empowering Internet Application Development",
+      "path": "https://web.archive.org/web/19970604131512/http://www.aberdeen.com:80/secure/profiles/template/template.htm",
+      "sha1": "f7423388fd47382982fa255fe13099054b90cb82"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

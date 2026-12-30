@@ -1,0 +1,37 @@
+{
+  "name": "dialogic-s-ct-media-an-open-platform-for-a1e786",
+  "title": "Dialogic\u0092s CT Media: An Open Platform For Computer-Telephony Application Development",
+  "description": "This profile presents Dialogic\u0092s CT Media as an open middleware platform built around the S.100 API and standards-based CT hardware. It describes the platform\u2019s resource management, hardware abstraction and support for multiple applications, and argues that these capabilities could reduce integration costs and expand user choice.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dialogic's CT Media: An Open Platform For Computer-Telephony Application Development",
+      "path": "https://web.archive.org/web/19971007163228/http://www.aberdeen.com:80/secure/impacts/1997/dialogic/body.htm",
+      "sha1": "a1e786b30eb11b4320b274e6497eb5c2bacac5cb"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"ncr-dbc-1012","NCR DBC/1012 (Teradata)","data-warehouse-platform","NCR/Teradata","1984-1990s","mature","evolved-into-Teradata-Vantage","Teradata-branded MPP DW system; cited count of 400+ installed","can-parallel-scalable-rdbmss-break-the-d-c7ad7c"
+"parallel-query-option-pqo","Parallel Query Option (PQO)","application","Oracle","","emerging","unknown","Added 2026-12-30 from can-parallel-scalable-rdbmss-break-the-d-c7ad7c","can-parallel-scalable-rdbmss-break-the-d-c7ad7c"
+"pdq","PDQ","application","Informix","","emerging","unknown","Added 2026-12-30 from can-parallel-scalable-rdbmss-break-the-d-c7ad7c","can-parallel-scalable-rdbmss-break-the-d-c7ad7c"
+"sequent-ptx-clusters","Sequent ptx/Clusters","platform","Sequent","","","unknown","Added 2026-12-29 from sequents-architecture-led-data-warehouse-67bfa1","can-parallel-scalable-rdbmss-break-the-d-c7ad7c"
+"sybase-navigation-server","Sybase Navigation Server","application","Sybase","1994-present","emerging","legacy","Parallel MPP; poor on AT&T NCR 3600; SP2 version imminent","can-parallel-scalable-rdbmss-break-the-d-c7ad7c"

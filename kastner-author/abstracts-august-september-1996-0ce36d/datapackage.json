@@ -1,0 +1,47 @@
+{
+  "name": "abstracts-august-september-1996-0ce36d",
+  "title": "Abstracts: August - September 1996",
+  "description": "This collection summarizes Aberdeen Group viewpoints, white papers, profiles, announcements, strategy profiles, and impacts covering enterprise software, platforms, networking, security, and services. It includes product and vendor assessments, recommendations, user findings, and forecasts about subjects such as Year 2000 migration, Windows NT, enterprise data architectures, and Internet business systems.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aberdeen Group Abstracts: August\u2013September 1996",
+      "path": "https://web.archive.org/web/19970108191757/http://www.aberdeen.com:80/abstract/96-8-9.htm",
+      "sha1": "0ce36d96f9235f8bbf35fcc9b9748aa31d3b76eb"
+    },
+    {
+      "title": "Maximizing the Return on Sales Force Automation through Rapid Deployment",
+      "path": "https://web.archive.org/web/19980131062543/http://www.aberdeen.com:80/research/abstract/96090134.htm",
+      "sha1": "8526a09e86bfcb73d7fc1819bba1c947ecf4a677"
+    },
+    {
+      "title": "Accelerating the Benefits of SAP R/3 with Dynamic Industry Benefits",
+      "path": "https://web.archive.org/web/19980131062559/http://www.aberdeen.com:80/research/abstract/96080109.htm",
+      "sha1": "5a7f2902a21447d1cf02bbafbea366108135426c"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

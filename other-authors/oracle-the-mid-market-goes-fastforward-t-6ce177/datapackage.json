@@ -1,0 +1,42 @@
+{
+  "name": "oracle-the-mid-market-goes-fastforward-t-6ce177",
+  "title": "Oracle: The Mid-Market Goes FastForward To Enterprise-Capable Applications",
+  "description": "Oracle\u2019s FastForward initiative packages and implements Oracle Application components and services to make high-end application functionality available to mid-market enterprises. Aberdeen describes it as a differentiated, customer-flexible offering with fixed scope for cost, time frame and resources.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oracle: The Mid-Market Goes FastForward To Enterprise-Capable Applications",
+      "path": "https://web.archive.org/web/19981203041914/http://www.aberdeen.com:80/research/abstract/oracle.htm",
+      "sha1": "6ce1779057b769f24bf2c1f29fc878910c0a1962"
+    },
+    {
+      "title": "Oracle: The Mid-Market Goes FastForward To Enterprise-Capable Applications",
+      "path": "https://web.archive.org/web/19991007235824/http://www.aberdeen.com:80/ab_abstracts/oracle.htm",
+      "sha1": "29eb8f4bb7f8f281b41396b90843c6e4c3b0d42b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

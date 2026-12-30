@@ -1,0 +1,37 @@
+{
+  "name": "microsoft-net-a-foundation-for-connected-a785bb",
+  "title": "Microsoft .NET: A Foundation for Connected Business",
+  "description": "The white paper explains Microsoft .NET and XML Web services as an approach to connecting business applications, information, devices, and online services. It presents potential uses for mid-market companies, including application integration, lead generation, procurement, inventory management, currency conversion, and customer authentication.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft .NET: A Foundation for Connected Business",
+      "path": "https://web.archive.org/web/20061129171752/http://download.microsoft.com:80/download/c/4/c/c4c7b25d-02eb-4ec7-957a-675c28b6eff5/Aberdeen_NET_whitepaper.pdf",
+      "sha1": "a785bb69f1b2069ea863b4a8af274db86f481ccd"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

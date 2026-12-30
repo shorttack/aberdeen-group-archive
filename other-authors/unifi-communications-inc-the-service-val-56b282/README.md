@@ -1,0 +1,19 @@
+# UNIFI Communications, Inc. -- The Service Value Of Intelligent Delivery
+
+| Field | Value |
+|---|---|
+| Author | Dan Taylor |
+| Date | 1998-02-01 |
+| Type | product-profile |
+| Source | [Internet Archive](https://web.archive.org/web/19981201081846/http://www.aberdeen.com:80/research/abstract/98020048.htm) |
+| What was read | Aberdeen's short web abstract of the publication, not the full report |
+
+The profile presents UNIFI Communications as a way to reduce labor involved in delivering international faxes, using alternate routing and its Intelligent Delivery Network. It claims the service can lower the cost of an international fax by as much as 25¢ per page.
+
+## Records
+
+`data/observations.csv` has 8 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+
+## Rights
+
+The document is not in this archive. It is at the Internet Archive address above, under that site's terms of use, and its copyright remains with its owner. This metadata is CC-BY-4.0.

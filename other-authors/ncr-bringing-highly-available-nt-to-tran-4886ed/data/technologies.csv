@@ -1,0 +1,20 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"ncr-lifekeeper","NCR LifeKeeper","framework","NCR","1994-2002","emerging","obsolete","High-availability clustering software for NT; transferred to SIOS Technology","ncr-bringing-highly-available-nt-to-tran-4886ed"
+"symmetric-multiprocessing","Symmetric Multiprocessing (SMP)","system-architecture","DEC/HP/Sun/Sequent/IBM","1990-present","mainstream-rising","ubiquitous","Standard technique for multi-CPU systems; now ubiquitous in all server and desktop processors
+---
+[merged from TECH-SGI-005] Multiple processors sharing single memory under single OS; workhorses of open-systems computing
+---
+[merged from TECH-SMP] SMP became standard in server computing; foundational to modern multi-core architectures.","ncr-bringing-highly-available-nt-to-tran-4886ed"
+"t3-01","Windows NT Server","Server Operating System","Microsoft","wintel-server","growth","succeeded","Evolved to Windows 2000 Server, Windows Server 2003/2008/2012/2019/2022. Became dominant enterprise OS.
+---
+[merged from TECH-WINNT] Windows NT Server 3.51/4.0 drove Novell displacement; evolved to Windows 2000/2003/2008 Server.
+---
+[merged from TECH-WNT-SRV] Deployed as sole OS for LAN server, application server, database server, and communications server at the Company. NT 4.0 was current version. Significant scalability and stability problems documented.
+---
+[merged from t2-09] Aberdeen dismissed NT for enterprise production workloads in 1997. NT evolved to Windows 2000/Server 2003 which gained significant enterprise traction.","ncr-bringing-highly-available-nt-to-tran-4886ed"
+"top-end","TOP END (NCR)","TP-monitor","NCR","1990s","active-funder-product","discontinued","NCR's open-systems TP monitor; subject of cited Product Overview","ncr-bringing-highly-available-nt-to-tran-4886ed"
+"unicenter-tng","CA Unicenter TNG (The Next Generation)","application","Computer Associates","1997-2000s","current","legacy-supported","Full enterprise management suite; $1B+ annual revenue run rate by 1997; 7,000+ customers, 200+ ISV partners, 37 OS platforms. Evolved into CA Technologies Unified Infrastructure Management. Now part of Broadcom.
+---
+[merged from TECH-NOV-009] CA's enterprise management suite. Integrated with ManageWise for WAN coverage. Evolved into CA Technologies management portfolio.","ncr-bringing-highly-available-nt-to-tran-4886ed"
+"ncr-nt-hatp","NCR NT HATP Server","platform","NCR Corporation","1995-2002","emerging","obsolete","NCR's high-availability transaction processing NT server line; Aberdeen endorses for enterprise HATP; NCR exited commodity server market circa 2000-2002","ncr-bringing-highly-available-nt-to-tran-4886ed"
+"windows-nt-server","Windows NT Server 4.0 Enterprise Edition","operating system","Microsoft","1993-present","emerging","discontinued","Primary benchmark analyzed in study; transaction processing successor to Debit/Credit; measures TPS-A with terminal connectivity; retired in 2001 replaced by TPC-C and TPC-E","ncr-bringing-highly-available-nt-to-tran-4886ed"

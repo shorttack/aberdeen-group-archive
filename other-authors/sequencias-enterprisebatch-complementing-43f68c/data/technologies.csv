@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"enterprisebatch","EnterpriseBatch","application","SEQUENCIA","","","unknown","Added 2026-12-29 from sequencias-enterprisebatch-complementing-43f68c","sequencias-enterprisebatch-complementing-43f68c"
+"microsoft-erp-pre-dynamics","Microsoft ERP (pre-Dynamics)","software-category","Microsoft","2000-2003","rising","rebranded-to-Microsoft-Dynamics","Built on Great Plains + Navision acquisitions","sequencias-enterprisebatch-complementing-43f68c"

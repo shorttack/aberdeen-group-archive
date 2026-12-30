@@ -1,0 +1,37 @@
+{
+  "name": "sgis-mips-group-defines-business-strateg-13d9c2",
+  "title": "SGI's MIPS Group Defines Business Strategy and Technology Roadmap for Next-Generation, High-Performance Microprocessors",
+  "description": "This Aberdeen Announcement Profile reviews MIPS Group's business model, partnerships with semiconductor manufacturers, recent shipment growth, and roadmap for the R12000, H1, and H2 processors. It discusses MIPS's strategy for serving high-performance servers alongside embedded and consumer markets.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SGI's MIPS Group Defines Business Strategy and Technology Roadmap for Next-Generation, High-Performance Microprocessors",
+      "path": "https://web.archive.org/web/19971007160223/http://www.aberdeen.com:80/secure/profiles/1997/mips/body.htm",
+      "sha1": "13d9c28bf7f181bb88551aa5fc8b6f35b04c002a"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "verisign-is-executives-only-sensible-opt-cd407a",
+  "title": "VeriSign: IS Executives' Only Sensible Option for Digital Certificate Projects",
+  "description": "Aberdeen argues that enterprise-run PKI and certificate-processing operations are costly and difficult to deploy, citing early adopters' delays and extensive supplier assistance. It recommends outsourcing PKI back-end processing to VeriSign, describing the company as the market leader and its services as low cost and deployable in less than 30 days. The viewpoint also presents digital certificates as credentials for emerging virtual trading channels.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "VeriSign: IS Executives' Only Sensible Option for Digital Certificate Projects",
+      "path": "https://web.archive.org/web/19981203144216/http://www.aberdeen.com:80/research/abstract/v11n7.htm",
+      "sha1": "cd407a92d362a4ee98bdf6593cd7c47c642dec88"
+    },
+    {
+      "title": "VeriSign: IS Executives' Only Sensible Option for Digital Certificate Projects",
+      "path": "https://web.archive.org/web/19990508154515/http://www.aberdeen.com:80/ab_abstracts/v11n7.htm",
+      "sha1": "d7fd126a87e973368f5cdb6f37549ec462826c46"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

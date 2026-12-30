@@ -1,0 +1,42 @@
+{
+  "name": "the-midrange-legacy-system-paradox-f86fcd",
+  "title": "The Midrange Legacy System Paradox",
+  "description": "Aberdeen examines why organizations were replacing VAX, AS/400, and HP/3000 systems amid open-systems cost advantages, Year 2000 concerns, and demand for NT-based solutions. It argues that migration is best handled by suppliers familiar with both source and target environments, and offers criteria for choosing a migration partner.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Midrange Legacy System Paradox",
+      "path": "https://web.archive.org/web/19990129024557/http://www.digital.com:80/info/alphaserver/news/aberdeen_midrange_legacy.html",
+      "sha1": "f86fcddff6799cad253dc99cb3d290632afa86ad"
+    },
+    {
+      "title": "The Midrange Legacy System Paradox",
+      "path": "https://web.archive.org/web/19990117024130/http://www.digital.com:80/alphaserver/news/aberdeen_midrange_legacy.html",
+      "sha1": "1af0a9443c8435c33293b38911f9256a092a7610"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

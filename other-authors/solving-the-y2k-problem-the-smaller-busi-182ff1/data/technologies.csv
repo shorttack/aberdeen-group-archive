@@ -1,0 +1,7 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"personal-computer","Personal Computer (Wintel)","computing-paradigm","industry","1980s-present","mainstream-peak-Christmas-1994","matured","PC industry impacted by FDIV crisis Christmas 1994","solving-the-y2k-problem-the-smaller-busi-182ff1"
+"windows-95","Windows 95","operating-system","Microsoft Corporation","","","","Record reset 2026-12-23: its fields had described a different technology.
+---
+[merged from TECH-WIN95] Windows 95 used as ISV beta-program example; shipped August 24, 1995; 400,000 beta users. EOL December 31, 2001.
+---
+[merged from TECH-WIN95-001] Deployed for mobile users under the 1995 Microsoft mandate.","solving-the-y2k-problem-the-smaller-busi-182ff1"

@@ -1,0 +1,37 @@
+{
+  "name": "computer-associates-workgroup-editions-e-8c042b",
+  "title": "Computer Associates' Workgroup Editions: Extending Systems & Network Management Expertise into the Channel",
+  "description": "The abstract profiles Computer Associates' Workgroup Editions as a family built for independent workgroups, linking it to the company's Unicenter TNG enterprise-management offering and Cheyenne's workgroup channel. It also describes Cheyenne's claimed leadership and named successes in virus protection and storage management.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer Associates' Workgroup Editions: Extending Systems & Network Management Expertise into the Channel",
+      "path": "https://web.archive.org/web/19981205064902/http://www.aberdeengroup.com:80/research/abstract/ca2.htm",
+      "sha1": "8c042b41ecbb58bc10e8fc9ce00b252a6e6d74c0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

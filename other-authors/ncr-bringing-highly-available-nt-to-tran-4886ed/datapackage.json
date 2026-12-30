@@ -1,0 +1,52 @@
+{
+  "name": "ncr-bringing-highly-available-nt-to-tran-4886ed",
+  "title": "NCR: Bringing Highly-Available NT to Transaction-Intensive Production Environments",
+  "description": "This Aberdeen profile compares NCR\u2019s Windows NT platforms, software, applications, and services with offerings from Compaq, Hewlett-Packard, and IBM, drawing on interviews with NT users and decision makers. It presents NCR as particularly focused on high-availability transaction processing and describes its products, service programs, competitive position, and expected developments.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NCR: Bringing Highly-Available NT to Transaction-Intensive Production Environments",
+      "path": "https://web.archive.org/web/19980216134359/http://gisinfo.ncr.com:80/product/integrated/analyst_reports/aberdeen-ha-nt.htm",
+      "sha1": "4886edab58b124e7bfc1eee0479a2175f0185633"
+    },
+    {
+      "title": "NCR: Bringing Highly-Available NT to Transaction-Intensive Production Environments",
+      "path": "https://web.archive.org/web/19990508153637/http://www3.ncr.com:80/product/integrated/analyst_reports/aberdeen-ha-nt.htm",
+      "sha1": "e4b5e1e4aea9c18c4b8f93847115faf2ab78699e"
+    },
+    {
+      "title": "NCR: Bringing Highly-Available NT to Transaction-Intensive Production Environments",
+      "path": "https://web.archive.org/web/19980131041410/http://www.ncr.com:80/product/integrated/analyst_reports/aberdeen-ha-nt.htm",
+      "sha1": "dfc5b10b1279a782f3e5a4fb7e27c40e40b57f96"
+    },
+    {
+      "title": "NCR: Bringing Highly-Available NT to Transaction-Intensive Production Environments",
+      "path": "https://web.archive.org/web/19971009112317/http://www.ncr.com:80/product/integrated/analyst_reports/aberdeen-ha-nt.htm",
+      "sha1": "5487eccf881da3a624981f393e8ff65dae43aff6"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

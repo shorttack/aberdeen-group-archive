@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"snmp","SNMP (Simple Network Management Protocol)","management-protocol","open-standard","1988-present","mainstream","SNMP remains widely used for network management","lifecycle_note=SNMP remains widely used for network management; standard_body=IETF; introduced_approx=1988; role=enabling","network-and-systems-management-1996-plat-52ac56"

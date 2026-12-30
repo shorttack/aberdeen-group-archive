@@ -1,0 +1,37 @@
+{
+  "name": "valicert-ushers-in-valid-ticket-holders-7b1445",
+  "title": "ValiCert Ushers in Valid Ticket-Holders",
+  "description": "The brief describes digital certificates as a preferred user credential anticipated for e-business, while noting that enterprises need a way to verify certificate validity. It presents Certificate Revocation Lists as a potentially limited approach and identifies ValiCert as offering a solution for the e-business environments enterprises are building.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ValiCert Ushers in Valid Ticket-Holders",
+      "path": "https://web.archive.org/web/19990831201508/http://aberdeen.com:80/ab_abstracts/1999/06/06991474.htm",
+      "sha1": "7b144507a05f21be2eeaf2ecd7611cd38d1fd1bc"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

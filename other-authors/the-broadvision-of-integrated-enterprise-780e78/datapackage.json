@@ -1,0 +1,37 @@
+{
+  "name": "the-broadvision-of-integrated-enterprise-780e78",
+  "title": "The BroadVision of Integrated Enterprise Relationship Management",
+  "description": "This Aberdeen analysis profiles BroadVision\u2019s One-To-One platform and applications for integrating enterprise systems and personalizing web interactions with customers, partners, and employees. It assesses the platform\u2019s market position, architecture, potential benefits, ROI challenges, and risks, emphasizing that large enterprises were investing strategically even when returns were difficult to quantify.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The BroadVision of Integrated Enterprise Relationship Management",
+      "path": "https://web.archive.org/web/19981207021552/http://www.aberdeen.com:80/research/comp/profiles/1998/98050128/98050128.htm",
+      "sha1": "780e78b96c58b3e5651e666c8c7da45cb9afc205"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "adaptive-network-security-solutions-for-081e71",
+  "title": "Adaptive Network Security: Solutions for Managing Risk in an Interconnected World",
+  "description": "This abstract presents Adaptive Network Security tools\u2014including network scanners, intrusion detection and response, and risk and vulnerability assessment tools\u2014as an area of increased security spending. It forecasts accelerated growth for suppliers in 1998 and 1999 and promotes these solutions as a way for information systems managers to reveal and manage risk.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adaptive Network Security: Solutions for Managing Risk in an Interconnected World",
+      "path": "https://web.archive.org/web/19980423163959/http://www.aberdeen.com:80/cgi-bin/rbox/SoftCart.exe/research/abstract/98010030.htm?L+agstore+evij0107+893374672",
+      "sha1": "081e7179db32b80a1d2f04e3640670176b95ad9b"
+    },
+    {
+      "title": "Adaptive Network Security: Solutions for Managing Risk in an Interconnected World",
+      "path": "https://web.archive.org/web/19981205050246/http://www.aberdeen.com:80/research/abstract/98010030.htm",
+      "sha1": "3b9702204dd78b434f98aad226a91b422815f42f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

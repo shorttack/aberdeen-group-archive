@@ -1,0 +1,77 @@
+{
+  "name": "april-march-1997-abstracts-9eb157",
+  "title": "April - March 1997 Abstracts",
+  "description": "This collection summarizes Aberdeen Group viewpoints, profiles, announcements, performance and strategy pieces, and impacts published in April and May 1997. Its subjects range from enterprise application development, Internet and network computing, and server platforms to healthcare, telecommunications, and vendor strategies.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "April - March 1997 Abstracts",
+      "path": "https://web.archive.org/web/19971007163841/http://www.aberdeen.com:80/abstract/1997/4-5.htm",
+      "sha1": "9eb1573130d14d4aed2e218e71dd9ac3e3318aab"
+    },
+    {
+      "title": "The Infinium Series: Realizing the True Potential of the AS/400",
+      "path": "https://web.archive.org/web/19990508005043/http://www.aberdeen.com:80/ab_abstracts/1997/04/97040060.htm",
+      "sha1": "a9e13463c43d33a4132c91f516768c35e711a247"
+    },
+    {
+      "title": "OS/2 Warp: Gateway to a New Network Computing Model",
+      "path": "https://web.archive.org/web/19980131061655/http://www.aberdeen.com:80/research/abstract/97050082.htm",
+      "sha1": "bf5883a7d5504c5fd7f01350f62ccd79a5ed01f1"
+    },
+    {
+      "title": "Back on the Hot Supplier List \u2013 Data General and Its NT Strategy",
+      "path": "https://web.archive.org/web/19981201192509/http://www.aberdeen.com:80/research/abstract/97050081.htm",
+      "sha1": "9642638adb8635d9a1a118aa3a114d816acca74e"
+    },
+    {
+      "title": "Infinium Series for NT: The Shape of Things to Come",
+      "path": "https://web.archive.org/web/19981203034519/http://www.aberdeen.com:80/research/abstract/97050088.htm",
+      "sha1": "3f2ce006992831e6614e301a96faf3c9e3ee5500"
+    },
+    {
+      "title": "Versant Object Technology, Inc.",
+      "path": "https://web.archive.org/web/19981203060017/http://www.aberdeen.com:80/research/abstract/97050091.htm",
+      "sha1": "2385234b09544ec0aaab2b8a8be59e68348dbd53"
+    },
+    {
+      "title": "NeTpower: Platforms and Solutions for Power-Hungry, Next-Generation Applications on Windows NT",
+      "path": "https://web.archive.org/web/19981203111242/http://www.aberdeen.com:80/research/abstract/97040056.htm",
+      "sha1": "8326e122124c82b10309082f747753a5f1886441"
+    },
+    {
+      "title": "ACT Networks, Carrier Networks Systems Group Makes TMN A Reality with OSI.Gate",
+      "path": "https://web.archive.org/web/19981205043039/http://www.aberdeen.com:80/research/abstract/97050092.htm",
+      "sha1": "78db6520383fffcd85f75e498d1075df752a5aed"
+    },
+    {
+      "title": "Compuware Corp. - UNIFACE Seven Development Environment",
+      "path": "https://web.archive.org/web/19981205074310/http://www.aberdeen.com:80/research/abstract/97050093.htm",
+      "sha1": "5a841f434b8c9f950f7a920588474e6f2e70d314"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

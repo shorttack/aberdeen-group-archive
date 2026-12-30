@@ -1,0 +1,37 @@
+{
+  "name": "protecting-mission-critical-application-10dc12",
+  "title": "Protecting Mission-Critical Application Information in a Distributed World",
+  "description": "This profile describes Computer Associates' ARCserve data-protection and storage-management capabilities for distributed enterprise applications, databases, and platforms. It reviews centralized administration, online backup, disaster recovery, data migration, performance, replication, and a reported Windows NT backup benchmark.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Protecting Mission-Critical Application Information in a Distributed World",
+      "path": "https://web.archive.org/web/19981206095409/http://www.aberdeen.com:80/research/comp/profiles/1998/ca5/ca5.htm",
+      "sha1": "10dc123d2a39eaab70ad88fb63bca663d10c4d35"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

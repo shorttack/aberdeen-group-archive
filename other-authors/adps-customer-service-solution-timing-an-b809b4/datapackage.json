@@ -1,0 +1,37 @@
+{
+  "name": "adps-customer-service-solution-timing-an-b809b4",
+  "title": "ADP's Customer Service Solution - Timing and Pricing Drive a SQL Server Decision",
+  "description": "The case study describes ADP's choice of Microsoft SQL Server rather than Oracle as the database engine for its enterprise-wide customer service solution, ACCESS. It highlights license, support, and administration costs, along with implementation timing, distributed architecture, platform choices, and applications as factors in the decision.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADP's Customer Service Solution - Timing and Pricing Drive a SQL Server Decision",
+      "path": "https://web.archive.org/web/19991006025150/http://www.aberdeen.com:80/ab_abstracts/1999/03/03991378.htm",
+      "sha1": "b809b4bb79e6a1464ae10c930200b211379c32d6"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

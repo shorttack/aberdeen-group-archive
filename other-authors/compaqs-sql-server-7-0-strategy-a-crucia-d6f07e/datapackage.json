@@ -1,0 +1,37 @@
+{
+  "name": "compaqs-sql-server-7-0-strategy-a-crucia-d6f07e",
+  "title": "Compaq's SQL Server 7.0 Strategy: A Crucial Leg Up for Business-Critical Applications",
+  "description": "This profile presents Compaq's combination of hardware, software, and customized services for implementing and scaling Microsoft's SQL Server 7.0. It argues that business-critical SQL Server solutions require more than the database software alone, including administration and operating-system software and systems-integration services.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compaq's SQL Server 7.0 Strategy: A Crucial Leg Up for Business-Critical Applications",
+      "path": "https://web.archive.org/web/19991022020606/http://aberdeen.com:80/ab_abstracts/1999/05/05991404.htm",
+      "sha1": "d6f07e577c682eb996e7c37aa97d42a25664dfdb"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

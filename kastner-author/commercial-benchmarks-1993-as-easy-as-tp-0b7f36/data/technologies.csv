@@ -1,0 +1,25 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-INF-OL-001","Informix-OnLine","RDBMS","Informix Software","1990s","Current/Growing","Legacy (IBM Informix)","Core Informix RDBMS product. Strong SMP scalability. Became IBM Informix after 2001 acquisition. Actively maintained by HCLSoftware since 2017.","commercial-benchmarks-1993-as-easy-as-tp-0b7f36"
+"oracle7","Oracle7 / Oracle Universal Server","application","Oracle","1992-1997","mature","obsolete","Oracle 7.3 supported distributed parallel query on SMCC clusters; 5.5TB Oracle demonstration at SMCC test center","commercial-benchmarks-1993-as-easy-as-tp-0b7f36"
+"tpc-a","TPC-A Benchmark","framework","Transaction Processing Performance Council","1989-1994","production","legacy-end-of-life","First formal TPC benchmark; Kastner audited Stratus TPC-A submission; based on the debit-credit benchmark but with full pricing, independent audit, and public disclosure requirements.
+---
+[merged from tpc-a-benchmark] HP 890-400 TPC-A results higher than IBM 3090-200; DEC Alpha/OSF1 TPC-A results not yet available June 1993
+---
+[merged from tpc-benchmark-a] Industry-standard TP benchmark simulating banking environment; standardized November 1989; metrics: tpsA-Local and tpsA-Wide; succeeded by TPC-B and TPC-C; DEC participated in 1989 standardization activity","commercial-benchmarks-1993-as-easy-as-tp-0b7f36"
+"tpc-b","TPC-B Benchmark","framework","Transaction Processing Performance Council","1990-1994","production","legacy-end-of-life","Second TPC benchmark; batch variant of TPC-A; part of the suite that replaced vendor-proprietary benchmark claims.","commercial-benchmarks-1993-as-easy-as-tp-0b7f36"
+"tpc-c","TPC-C OLTP benchmark","benchmark","Transaction Processing Performance Council","1992-present","dominant","TPC-C benchmark still used for OLTP performance measurement","Complex multi-table order-entry workload benchmark; became the definitive OLTP server benchmark through the 1990s and 2000s; results published quarterly in trade press.
+---
+[merged from tech-rs6-006] S70 delivered estimated 18,000 TPM on TPC benchmarks; TPC benchmarks remain standard for OLTP performance measurement.
+---
+[merged from tpc-c-benchmark] OLTP transaction processing benchmark; referenced for Informix (many TPC-Cs) and Microsoft SQL Server 7 (>13000 TPC-C).
+---
+[merged from TECH-SGI-003] Industry-standard OLTP benchmark measuring transactions per minute (tpmC)
+---
+[merged from tpcc-benchmark] OLTP benchmark; tpmC (transactions per minute C); used to segment server market by performance tier
+---
+[merged from tpm-c] Performance rating used throughout (400-375,000 TPM-C)","commercial-benchmarks-1993-as-easy-as-tp-0b7f36"
+"tpc-d","TPC-D Benchmark","standard","TPC","1995-","emerging","legacy","Decision support benchmark; mentioned as 1996 RDBMS theme
+---
+[merged from t2-08] Decision support benchmark cited for competitive comparisons. Superseded by TPC-H.
+---
+[merged from tech-30] Decision support benchmark referenced as 1997 RDBMS industry theme; superseded by TPC-H in 1999.","commercial-benchmarks-1993-as-easy-as-tp-0b7f36"

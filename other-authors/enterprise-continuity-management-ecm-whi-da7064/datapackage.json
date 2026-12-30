@@ -1,0 +1,42 @@
+{
+  "name": "enterprise-continuity-management-ecm-whi-da7064",
+  "title": "Enterprise Continuity Management (ECM) White Paper",
+  "description": "The paper defines Enterprise Continuity Management as a set of business processes for assessing and minimizing risk to ensure enterprise continuity. It reports that Aberdeen surveyed global IT decision-makers, who saw a logical connection between ECM and ERP software and potential benefits from sharing ERP data.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enterprise Continuity Management (ECM) White Paper",
+      "path": "https://web.archive.org/web/19991003231033/http://www.aberdeen.com:80/ab_abstracts/1998/09/09981037.htm",
+      "sha1": "da7064cca7e765d1dc8a1a4f3982bc2e3f1f13c4"
+    },
+    {
+      "title": "Essential Technologies, Inc.: Enterprise Continuity Management (ECM) White Paper",
+      "path": "https://web.archive.org/web/19981202000634/http://www.aberdeen.com:80/research/abstract/09981037.htm",
+      "sha1": "5a9b9c38cdd006a9aa6a9ab43769145b8f0db83b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

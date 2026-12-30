@@ -1,0 +1,37 @@
+{
+  "name": "2way-corporation-interactive-customer-ce-85342b",
+  "title": "2WAY Corporation: Interactive, Customer-Centric Marketing Automation",
+  "description": "The abstract frames interactive technologies as important to understanding, communicating with, finding, and retaining customers. It identifies 2WAY Corporation as providing a tool for market intelligence and opinion polling with internal and external customers.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2WAY Corporation: Interactive, Customer-Centric Marketing Automation",
+      "path": "https://web.archive.org/web/19981203064530/http://www.aberdeengroup.com:80/research/abstract/08981020.htm",
+      "sha1": "85342b62e4b92c1f2d1ccc759067a07a2a4dd5da"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

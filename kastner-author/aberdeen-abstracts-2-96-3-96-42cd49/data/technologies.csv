@@ -1,0 +1,16 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"APET","Advanced Planning Engine Technologies (APET)","planning software","multiple","mid-1990s","growth","mature","Aberdeen's term for constraint-based planning/scheduling systems; evolved into modern APS (Advanced Planning and Scheduling) and S&OP software.
+---
+[merged from TECH-IRP-007] Aberdeen term for cross-company planning engines enabling supply chain visibility","aberdeen-abstracts-2-96-3-96-42cd49"
+"adabas-d","Software AG Adabas D","application","Software AG","1988-2010","mature","legacy-supported","Relational database; optimized for large memory; V6 supported 10GB+ data caches; Adabas & Natural being spun off from Software AG in 2025","aberdeen-abstracts-2-96-3-96-42cd49"
+"chameleon-internet-server","Chameleon Internet Server","application","NetManage, Inc.","","","unknown","Added 2026-12-29 from aberdeen-abstracts-2-96-3-96-42cd49","aberdeen-abstracts-2-96-3-96-42cd49"
+"delphi-2-0","Delphi 2.0","application","Borland International, Inc.","","emerging","unknown","Added 2026-12-29 from aberdeen-abstracts-2-96-3-96-42cd49","aberdeen-abstracts-2-96-3-96-42cd49"
+"ecf-enterprise-communication-framework","Enterprise Communication Framework (ECF)","framework","HP / Andover Working Group","1996-2002","emerging","legacy-supported","Adopted by HL7 for V3.0; used in PACS/RIS interoperability; component-based middleware approach","aberdeen-abstracts-2-96-3-96-42cd49"
+"hyperion-financials","Hyperion Financials","application","Hyperion Software","","","unknown","Added 2026-12-29 from aberdeen-abstracts-2-96-3-96-42cd49","aberdeen-abstracts-2-96-3-96-42cd49"
+"marcam-protean","Marcam Protean","application","Marcam Solutions","1997-","emerging","unknown","First fully object-based Process ERP solution; Windows NT; Protean 3.0 complete with process automation/financials/order management","aberdeen-abstracts-2-96-3-96-42cd49"
+"nevada-networked-voice-and-data","NeVaDa (Networked Voice and Data)","platform","Mitel","","growth","unknown","Added 2026-12-29 from new-computer-telephony-integration-does-65d985","aberdeen-abstracts-2-96-3-96-42cd49"
+"os2-warp-server","IBM OS/2 Warp Server","platform","IBM","1994-2000","declining","legacy-unsupported","NT Server competitor; IBM continued development after Microsoft exit; lost NOS market battle.","aberdeen-abstracts-2-96-3-96-42cd49"
+"rpm-dbs","RPM/dbs","application","Client/Server Labs","","emerging","unknown","Added 2026-12-29 from aberdeen-abstracts-2-96-3-96-42cd49","aberdeen-abstracts-2-96-3-96-42cd49"
+"sql-anywhere-version-5-0","SQL Anywhere version 5.0","application","Sybase, Inc.","","emerging","unknown","Added 2026-12-29 from aberdeen-abstracts-2-96-3-96-42cd49","aberdeen-abstracts-2-96-3-96-42cd49"
+"tcpip","TCP/IP","protocol","IETF","1974-present","mature","mature","[merged from TECH-XED-005] Internet protocol cited for its inability to prioritize applications or guarantee bandwidth; core limitation requiring bandwidth management overlay","aberdeen-abstracts-2-96-3-96-42cd49"
+"tech-risc-unix","RISC/Unix Servers","server-hardware","Hewlett-Packard","1986-2010s","mature","legacy","HP leading supplier of commercial RISC/Unix servers; HP K100 to T-520 (12-way, 5621 tpm-C)","aberdeen-abstracts-2-96-3-96-42cd49"

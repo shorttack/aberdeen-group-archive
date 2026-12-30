@@ -1,0 +1,37 @@
+{
+  "name": "intellicorp-ensuring-business-process-co-ae9b2c",
+  "title": "IntelliCorp - Ensuring Business Process Completion across its Any-to-Many LiveInterface 2000 to SAP R/3",
+  "description": "This brief describes IntelliCorp's LiveInterface 2000 as a way to connect non-SAP data and systems to SAP R/3 while monitoring results, detecting errors, and making corrections. It also reports customers' claims that the product reduces the time and cost of interfacing legacy systems with R/3.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IntelliCorp - Ensuring Business Process Completion across its Any-to-Many LiveInterface 2000 to SAP R/3",
+      "path": "https://web.archive.org/web/19991006225539/http://www.aberdeen.com:80/ab_abstracts/1999/04/04991454.htm",
+      "sha1": "ae9b2c50a578b00ed6e3ad98edef10c1a83d9177"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

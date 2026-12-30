@@ -1,0 +1,37 @@
+{
+  "name": "hewlett-packards-front-office-solution-t-7b1cde",
+  "title": "Hewlett-Packard's Front Office Solution Takes Aim at the Next Generation of Customer Relationship Management",
+  "description": "This profile summarizes Hewlett-Packard\u2019s June 1999 announcement of HP Front Office, a solution combining CRM applications with multi-channel customer access. Its initial phase was scheduled for July shipment, with application pre-integration planned first and data and business-rules sharing planned later in the year.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hewlett-Packard's Front Office Solution Takes Aim at the Next Generation of Customer Relationship Management",
+      "path": "https://web.archive.org/web/19990831203724/http://aberdeen.com:80/ab_abstracts/1999/06/06991475.htm",
+      "sha1": "7b1cde75932d7f9eb78e4213372b4aa47f5e5724"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

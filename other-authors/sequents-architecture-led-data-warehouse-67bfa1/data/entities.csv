@@ -1,0 +1,6 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"sequent-computer","Sequent Computer Systems, Inc.","company","enterprise-computing","dissolved","IBM (acquired 1999 for $810M)","1983-1999","|T3plus Networking, Inc.|Robbins, Charlie|Profile|| |Mar-93|Sequent Computer Systems, Inc.|Kernochan, Wayne|Profile|| |Mar-93|Oracle Cooperative
+---
+[merged from sequent] Claimed NT scaling to 28 processors; used NUMA architecture for SMP extensions; acquired by IBM 1999
+---
+[merged from sequent-computer-systems] Referenced as the provider of the NT base platform. HP's NT HA story depended on improving upon Microsoft's base platform.","sequents-architecture-led-data-warehouse-67bfa1"

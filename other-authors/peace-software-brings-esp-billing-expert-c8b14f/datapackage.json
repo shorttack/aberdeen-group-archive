@@ -1,0 +1,37 @@
+{
+  "name": "peace-software-brings-esp-billing-expert-c8b14f",
+  "title": "Peace Software Brings ESP Billing Expertise to the U.S. Market",
+  "description": "The brief presents Peace Software as bringing billing solutions developed through experience in deregulated New Zealand markets to the United States. It frames deregulation and increasing competition as driving Energy Service Providers\u2019 need for scalable, state-of-the-art billing systems.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Peace Software Brings ESP Billing Expertise to the U.S. Market",
+      "path": "https://web.archive.org/web/19991006202825/http://www.aberdeen.com:80/ab_abstracts/1999/04/04991452.htm",
+      "sha1": "c8b14fec1b3baba47fcdc45d78b4d608ca3ea079"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

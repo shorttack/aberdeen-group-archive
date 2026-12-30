@@ -1,0 +1,37 @@
+{
+  "name": "lawson-software-asks-is-your-internet-ap-a14cd8",
+  "title": "Lawson Software Asks Is Your Internet Application Self-Evident?",
+  "description": "The profile reviews Lawson Software's Internet initiatives, including the Lawson WebDesktop, Web Service Centers, Self-Evident Applications, and LOGAN. Aberdeen evaluates Lawson Insight's architecture and argues that its design supports Internet- and Intranet-based enterprise applications.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lawson Software Asks Is Your Internet Application Self-Evident?",
+      "path": "https://web.archive.org/web/19971007155955/http://www.aberdeen.com:80/secure/profiles/1997/laws1/body.htm",
+      "sha1": "a14cd88a9c99b2e1406e7f12597b33f4ca26be61"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "memco-blazes-the-trail-to-intrusion-prev-9851c7",
+  "title": "Memco Blazes the Trail to Intrusion Prevention",
+  "description": "Aberdeen examines host-based intrusion detection and response (IDR) and the staff effort required to analyze its logs, then introduces intrusion prevention as a way to block frequent attacks and reduce that workload. The brief describes Memco Software\u2019s SECURED for Internet products, including their server protections, technical features, price, platforms, and distribution.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Memco Blazes the Trail to Intrusion Prevention",
+      "path": "https://web.archive.org/web/20000830015930/http://www.cai.com:80/products/platinum/sysman/security/secured.rpt.aberdeen.pdf",
+      "sha1": "9851c75a6d2af9850dd514421be5a00f1daa5b22"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "sap-customers-validate-the-acceleratedsa-8da5fa",
+  "title": "SAP Customers Validate the AcceleratedSAP Methodology: They Say \"It Works!\"",
+  "description": "Aberdeen reports survey findings on customers' use of the AcceleratedSAP methodology, including schedule and budget performance close to plan and high overall satisfaction. Customers described the challenges of rapid R/3 implementation, early business benefits, and broad project-manager support for using ASAP in later rollout phases.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SAP Customers Validate the AcceleratedSAP Methodology: They Say \"It Works!\"",
+      "path": "https://web.archive.org/web/19981202184146/http://www.aberdeengroup.com:80/research/abstract/sap5.htm",
+      "sha1": "8da5faddfe0ca7e9a78244b600176dc8c29c4ff0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

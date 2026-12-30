@@ -1,0 +1,37 @@
+{
+  "name": "serviceware-inc-acdf14",
+  "title": "ServiceWare Inc.",
+  "description": "Aberdeen profiles ServiceWare\u2019s packaged knowledge bases and software for developing, managing, and viewing customer-support knowledge. It assesses the company\u2019s products, market position, partnerships, sales approach, and prospects for Knowledge-Pak Architect.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ServiceWare Inc.",
+      "path": "https://web.archive.org/web/19981205123126/http://www.aberdeen.com:80/research/comp/profiles/1998/98050137/98050137.htm",
+      "sha1": "acdf1417e553297394f2a49676834eec11ad7d0d"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -237,22 +237,19 @@ For a fully pre-built DuckDB database and Parquet exports against these same mas
 
 ### Ingestion and maintenance
 
-Studies are produced by the `archival-ingest` skill (v20); its assembler, validator and templates are in [`_skills/archival-ingest/`](./_skills/archival-ingest/):
+Studies are added with the [`archival-ingest`](./_skills/archival-ingest/SKILL.md) skill (v21): one record per title, always the deepest version, and every claim checked against the exact words of its source. The ingest script proposes rows and writes nothing until it is given `--commit`:
 
 ```bash
-ASM=_skills/archival-ingest/scripts/assembler.py
-python3 "$ASM" assemble    <study_dir>
-python3 "$ASM" validate    <study_dir>
-python3 "$ASM" cache-update . <study_dir>
+python3 scripts/ingest_harvest_v2.py --work WORK_FOLDER
 ```
 
 Every study is audited at three layers: per-study referential integrity (A), CSV write validation (B) and cross-study cache integrity (C).
 
-The masters feed a six-phase rebuild of the companion wiki (`scripts/pipeline_canonical_v6.sh`, phases in `scripts/build/`) and the prescience passes. The skills in [`_skills/`](./_skills/) document each operation:
+The masters feed a six-phase rebuild of the companion wiki (`scripts/pipeline_canonical_v11.sh`, phases in `scripts/build/`) and the prescience passes. The skills in [`_skills/`](./_skills/) document each operation:
 
 | Skill | Purpose |
 |---|---|
-| `archival-ingest` | Turn source documents into Frictionless study packages |
+| `archival-ingest` | Add source documents as study metadata and quote-checked claims |
 | `archive-queue-ingest` | Daily Markdown ingest with duplicate checks |
 | `expand-pc-deals` | Re-extract the PC Deals sub-corpus as per-SKU price journeys |
 | `kastner-archive-pipeline` | Master edits, backfills, wiki/DuckDB rebuilds, prescience scoring |

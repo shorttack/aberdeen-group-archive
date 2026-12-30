@@ -1,0 +1,37 @@
+{
+  "name": "a-switch-vendor-gets-the-message-on-stan-0ac999",
+  "title": "A Switch Vendor Gets the Message on Standards-Based Unified Messaging: Nortel Networks' CallPilot",
+  "description": "Aberdeen judges Nortel Networks' CallPilot an attractive PBX-based unified-messaging platform, highlighting its ease of use, support for multiple e-mail clients, and implementation of IMAP, LDAP, and VPIM. The abstract describes its server configurations and potential for IP-based fax, voice, and e-mail messaging, including intentional voicemail.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Switch Vendor Gets the Message on Standards-Based Unified Messaging: Nortel Networks' CallPilot",
+      "path": "https://web.archive.org/web/19991023012448/http://aberdeen.com:80/ab_abstracts/1999/05/05991505.htm",
+      "sha1": "0ac9990d44e393373775e4a8f7d76c7c770c0924"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"endurance-4000-array","Endurance 4000 Array","hardware","Marathon Technologies","","","unknown","Added 2026-12-29 from marathons-endurance-4000-array-deliverin-19aa0b","marathons-endurance-4000-array-deliverin-19aa0b"
+"nt-server","Microsoft Windows NT Server","operating-system","Microsoft","1993-2000","emerging","obsolete","NT Server 4.0 released July 1996; growing enterprise adoption but lacked built-in fault tolerance. Superseded by Windows Server 2000/2003/2008 line.","marathons-endurance-4000-array-deliverin-19aa0b"

@@ -1,0 +1,37 @@
+{
+  "name": "torrent-delivering-the-big-picture-of-cu-4043af",
+  "title": "Torrent: Delivering the Big Picture of Customer Behavior via Rapid and Scalable Web Analytics",
+  "description": "This Aberdeen Group profile examines Torrent Systems' Orchestrate parallel-processing software and its use in high-volume Web analytics and data mining. It describes the software's architecture and capabilities, Torrent's developing recommendation applications, examples of existing customer uses, and Aberdeen's assessment of the company's prospects in e-Business.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Torrent: Delivering the Big Picture of Customer Behavior via Rapid and Scalable Web Analytics",
+      "path": "https://web.archive.org/web/20010113103500/http://www.torrent.com:80/pages/news/AberdeenProfile.htm",
+      "sha1": "4043af6e64cef27613528b3aecd0a6304e744c2b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

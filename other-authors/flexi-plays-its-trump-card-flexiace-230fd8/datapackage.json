@@ -1,0 +1,37 @@
+{
+  "name": "flexi-plays-its-trump-card-flexiace-230fd8",
+  "title": "Flexi Plays its Trump Card -- FlexiACE",
+  "description": "The abstract presents FlexiFinancials and FlexiACE as a combination offering advantages to organizations migrating to advanced systems. It expects FlexiInternational to compete with enterprise-market rivals and gain market share, and reiterates Aberdeen\u2019s positive assessment of the company\u2019s financial acumen and technology.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flexi Plays its Trump Card -- FlexiACE",
+      "path": "https://web.archive.org/web/19981202073726/http://www.aberdeengroup.com:80/research/abstract/09981042.htm",
+      "sha1": "230fd88d2fa352e56ee6733267a59f23124e47f2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

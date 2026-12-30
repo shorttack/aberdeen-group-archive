@@ -1,0 +1,37 @@
+{
+  "name": "moss-micro-inc-a-new-generation-of-enter-2570e1",
+  "title": "Moss Micro, Inc: A New Generation of Enterprise Sales Force Automation",
+  "description": "This profile examines Moss Micro\u2019s ActiveSales 3.0, its sales force automation functions, and its use of Microsoft COM/DCOM for distributed and mobile sales organizations. It describes the product\u2019s architecture, synchronization capabilities, deployment options, and the company\u2019s market position, while offering Aberdeen\u2019s assessment of its prospects and of demand for distributed CIS solutions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Moss Micro, Inc: A New Generation of Enterprise Sales Force Automation",
+      "path": "https://web.archive.org/web/19981206023654/http://www.aberdeen.com:80/research/comp/profiles/1998/09981031/09981031.htm",
+      "sha1": "2570e16c83ed6b6d7752d624f577e0bcb0a3366e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

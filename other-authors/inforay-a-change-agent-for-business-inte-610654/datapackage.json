@@ -1,0 +1,37 @@
+{
+  "name": "inforay-a-change-agent-for-business-inte-610654",
+  "title": "InfoRay: A Change Agent for Business Intelligence",
+  "description": "The abstract frames keeping data warehouses and data marts current as increasingly challenging as users and data sources grow. It presents InfoRay\u2019s Info X-Ray software as a way to visualize data sources and their links, provide business intelligence without infrastructure hassles, and help technologists keep analytical resources aligned with business needs.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "InfoRay: A Change Agent for Business Intelligence",
+      "path": "https://web.archive.org/web/19991012164932/http://aberdeen.com:80/ab_abstracts/1999/05/05991511.htm",
+      "sha1": "6106545b99b4bca8bba1373d76739ada42abcb45"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

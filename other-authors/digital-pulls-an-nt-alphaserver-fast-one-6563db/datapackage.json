@@ -1,0 +1,37 @@
+{
+  "name": "digital-pulls-an-nt-alphaserver-fast-one-6563db",
+  "title": "Digital Pulls an NT AlphaServer FAST One",
+  "description": "This Product Viewpoint evaluates Digital\u2019s AlphaServer running Windows NT and SQL Server for enterprise OLTP, emphasizing its audited TPC-C performance and price/performance results. It also assesses the roles of Microsoft\u2019s software, application-vendor support, Digital\u2019s distribution channels, and the companies\u2019 alliance.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Digital Pulls an NT AlphaServer FAST One",
+      "path": "https://web.archive.org/web/19970112010633/http://www.aberdeen.com:80/secure/viewpnts/v9n2/v9n2.htm",
+      "sha1": "6563dbe222178bc092ee75c1eda099998fede7f2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

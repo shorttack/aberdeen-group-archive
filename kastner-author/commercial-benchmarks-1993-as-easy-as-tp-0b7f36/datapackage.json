@@ -1,0 +1,37 @@
+{
+  "name": "commercial-benchmarks-1993-as-easy-as-tp-0b7f36",
+  "title": "Commercial Benchmarks 1993: As Easy as TPC-A, -B, -C",
+  "description": "Aberdeen evaluates the TPC-A, TPC-B, and TPC-C commercial benchmarks amid controversy over Oracle7\u2019s use of discrete transactions in TPC-A tests. It judges TPC-C the most useful standardized benchmark for many OLTP environments and recommends that buyers use its results, while examining full-disclosure reports and comparing like configurations.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Commercial Benchmarks 1993: As Easy as TPC-A, -B, -C",
+      "path": "https://www.computerhistory.org/collections/catalog/102748295",
+      "sha1": "0b7f36860f763db4d63fa5942ec7021f22b74741"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"intershop-product","Intershop","application","Intershop Communications","","","unknown","Added 2026-12-29 from successfully-deploying-internet-merchant-19db6c","successfully-deploying-internet-merchant-19db6c"
+"sun-ultra-i","Sun Ultra I","hardware","Sun","","","unknown","Added 2026-12-29 from successfully-deploying-internet-merchant-19db6c","successfully-deploying-internet-merchant-19db6c"
+"tech-sybase","Sybase","database","Sybase/SAP","","active","legacy","Supported database in SoftBench 5.0; acquired by SAP in 2010; SAP ASE successor still available","successfully-deploying-internet-merchant-19db6c"
+"unix-os","Unix (commercial variants)","platform","multiple (HP, IBM, Sun, Compaq)","1969-present","emerging","legacy-supported","C language and Unix cited as software investment protection in Encore systems; now Linux dominates but Unix lineage continues","successfully-deploying-internet-merchant-19db6c"

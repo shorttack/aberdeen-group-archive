@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"ibm-saa","IBM SAA (Systems Application Architecture)","architecture-framework","IBM Corporation","1987-1995","vendor-strategy","abandoned","IBM's cross-platform portability architecture; Kastner notes it as 'still undelivered' in 1992; SAA largely failed
+---
+[merged from t91-10] IBM SAA for cooperative processing from PS/2s to CICS/DB2 still 2 years away in 1991; weak customer commitment seen.","sunconnect-a-framework-for-enterprise-in-224c90"
+"sunconnect","SunConnect","framework","Sun Microsystems","","","unknown","Added 2026-12-29 from sunconnect-a-framework-for-enterprise-in-224c90","sunconnect-a-framework-for-enterprise-in-224c90"

@@ -1,0 +1,37 @@
+{
+  "name": "cyberwalls-network-security-for-an-inter-1a68a1",
+  "title": "Cyberwalls: Network Security for an Interconnected World",
+  "description": "This white paper describes the security challenges created as businesses extend electronic processes across networks connecting suppliers and customers. It argues that perimeter firewalls remain useful but are insufficient on their own for electronic value-chain networking, and introduces Cyberwalls as a network access control solution.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cyberwalls: Network Security for an Interconnected World",
+      "path": "https://web.archive.org/web/19991111165555/http://aberdeen.com:80/ab_abstracts/1999/01/01991262.htm",
+      "sha1": "1a68a11096eca6d9fe7331075d69a64057550e13"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

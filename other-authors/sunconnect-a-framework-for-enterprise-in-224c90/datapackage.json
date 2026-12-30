@@ -1,0 +1,37 @@
+{
+  "name": "sunconnect-a-framework-for-enterprise-in-224c90",
+  "title": "SunConnect -- a Framework for Enterprise Integration",
+  "description": "The abstract introduces SunConnect and situates it among enterprise computing frameworks from Microsoft, IBM, and Hewlett-Packard. Aberdeen judges SunConnect especially notable for its interoperability approach and its certification-linked joint marketing model.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SunConnect -- a Framework for Enterprise Integration",
+      "path": "https://web.archive.org/web/19991102231320/http://aberdeen.com:80/ab_abstracts/1998/12/12981221.htm",
+      "sha1": "224c90fa85091fd3bce43c03eddfb2dc3e45f6e4"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

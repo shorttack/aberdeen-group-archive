@@ -1,0 +1,37 @@
+{
+  "name": "agentics-offers-solution-to-internet-bas-dfee70",
+  "title": "AGENTics Offers Solution to Internet-based Procurement's Catalog Management Dilemma",
+  "description": "The brief describes catalog management challenges in Internet-based procurement and notes that content aggregation and Open Buying on the Internet impose requirements some organizations may not support. It presents AGENTics, Inc.'s SupplyChannel as a distributed catalog integration approach intended to reduce content-management requirements while supporting purchasing rules and processes.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AGENTics Offers Solution to Internet-based Procurement's Catalog Management Dilemma",
+      "path": "https://web.archive.org/web/19991004211134/http://www.aberdeen.com:80/ab_abstracts/1999/01/01991395.htm",
+      "sha1": "dfee70ef7b2b84924a5176d3cd9c8464b693d911"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

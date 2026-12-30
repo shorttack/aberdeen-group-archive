@@ -1,0 +1,10 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"odbc","ODBC (Open Database Connectivity)","protocol","Microsoft/IODBC","1992-present","active","ODBC remains a widely used database connectivity standard","lifecycle_note=ODBC remains a widely used database connectivity standard; standard_body=Microsoft/X/Open; introduced_approx=1992; role=enabling
+---
+[merged from TECH-ODBC] Still widely supported but largely superseded by JDBC, ORM frameworks, and native drivers.
+---
+[merged from odbc-open-database-connectivity] description=Standard API for accessing database management systems, allowing applications to connect to any ODBC-compliant data source regardless of database vendor.; lifecycle_note=ODBC remains an active and widely supported standard for database connectivity, supplemented by JDBC and newer APIs.; successor_technology=JDBC; cloud data APIs; ODBC 4.0","template-software-enabling-business-empo-f74233"
+"snap","SNAP","framework","Template Software, Inc.","","","unknown","Added 2026-12-29 from template-software-enabling-business-empo-f74233","template-software-enabling-business-empo-f74233"
+"system-management-template","System Management Template","framework","Template Software, Inc.","","","unknown","Added 2026-12-29 from template-software-enabling-business-empo-f74233","template-software-enabling-business-empo-f74233"
+"web-template","Web Template","framework","Template Software, Inc.","","","unknown","Added 2026-12-29 from template-software-enabling-business-empo-f74233","template-software-enabling-business-empo-f74233"
+"workflow-template","Workflow Template","framework","Template Software, Inc.","","","unknown","Added 2026-12-29 from template-software-enabling-business-empo-f74233","template-software-enabling-business-empo-f74233"

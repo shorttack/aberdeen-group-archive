@@ -1,0 +1,37 @@
+{
+  "name": "cognos-charting-the-future-of-analytic-a-efd14b",
+  "title": "Cognos: Charting the Future of Analytic Applications",
+  "description": "This Aberdeen Group profile examines Cognos Analytic Applications and Metrics Manager, describing their business-question content, technical architecture, ERP connections, and guided analysis capabilities. It presents Cognos\u2019s approach as process-centric analytics and discusses how its financial applications and BI technologies support a corporate performance management offering.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cognos: Charting the Future of Analytic Applications",
+      "path": "https://web.archive.org/web/20030409073356/http://www.cognos.com:80/products/thankyou/apps_aberdeen_profile.pdf",
+      "sha1": "efd14be514cd215544a2033c4e99ed641d98c4c3"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

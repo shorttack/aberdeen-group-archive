@@ -1,0 +1,37 @@
+{
+  "name": "corepoints-universal-access-making-multi-e7c49d",
+  "title": "Corepoint's Universal Access: Making Multi-Channel Customer Interaction a Reality",
+  "description": "This brief describes Corepoint's Universal Access, a software suite intended to support customer interactions across face-to-face, telephone, e-mail, and Web channels. It outlines the product's media access, routing, and content capabilities and describes its use with Corepoint CRM applications.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Corepoint's Universal Access: Making Multi-Channel Customer Interaction a Reality",
+      "path": "https://web.archive.org/web/19990831215701/http://aberdeen.com:80/ab_abstracts/1999/06/06991544.htm",
+      "sha1": "e7c49d9f9f32a1484d88abd20f8cfa2f0e7a99bc"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

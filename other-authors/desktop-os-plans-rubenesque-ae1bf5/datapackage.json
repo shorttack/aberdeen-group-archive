@@ -1,0 +1,37 @@
+{
+  "name": "desktop-os-plans-rubenesque-ae1bf5",
+  "title": "Desktop OS Plans: Rubenesque",
+  "description": "Aberdeen reports on interviews with senior IS executives about desktop and server operating-system plans, desktop infrastructure, and related management concerns. The findings describe a shift toward Windows 95, growing interest in NT Server, and reservations about thin clients, while noting that the research is qualitative rather than statistically accurate.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Desktop OS Plans: Rubenesque",
+      "path": "https://web.archive.org/web/19981201074009/http://www.aberdeen.com:80/research/comp/onsite/case4/body.htm",
+      "sha1": "ae1bf5f1fe1f53e6f76b2df5eece6a99c9bb3577"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

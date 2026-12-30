@@ -1,0 +1,47 @@
+{
+  "name": "the-ncr-solaris-deal-everyone-under-the-0f8f98",
+  "title": "The NCR/Solaris Deal: Everyone Under the Sun \u2014 Wins",
+  "description": "Aberdeen evaluates NCR\u2019s agreement to license SunSoft\u2019s Solaris for Intel servers, judging that the deal benefits NCR, Sun, and enterprise customers seeking Unix-NT coexistence. The brief discusses expected customer benefits and forecasts consolidation around 64-bit Intel computing and a possible standard role for Solaris.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The NCR/Solaris Deal: Everyone Under the Sun \u2014 Wins",
+      "path": "https://web.archive.org/web/19980216134352/http://gisinfo.ncr.com:80/product/integrated/analyst_reports/aberdeen080597/index.htm",
+      "sha1": "0f8f980d0aa3b37be991fae3699f2d7c78b9eb59"
+    },
+    {
+      "title": "The NCR/Solaris Deal: Everyone Under the Sun \u2014 Wins",
+      "path": "https://web.archive.org/web/19980131041403/http://www.ncr.com:80/product/integrated/analyst_reports/aberdeen080597/index.htm",
+      "sha1": "c1a7f73a0c73db5b2fd3c3f5b0027262fb0c0e0f"
+    },
+    {
+      "title": "The NCR/Solaris Deal: Everyone Under the Sun \u2014 Wins",
+      "path": "https://web.archive.org/web/19971009112310/http://www.ncr.com:80/product/integrated/analyst_reports/aberdeen080597/index.htm",
+      "sha1": "66f42ea883e0dc1397410d796f8914ce204bab61"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

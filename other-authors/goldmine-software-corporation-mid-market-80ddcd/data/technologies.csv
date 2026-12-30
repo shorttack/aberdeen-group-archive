@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"goldmine-4-0","GoldMine 4.0","application","GoldMine Software Corporation","","","unknown","Added 2026-12-29 from goldmine-software-corporation-mid-market-80ddcd","goldmine-software-corporation-mid-market-80ddcd"
+"goldmine-4-0-enterprise-edition","GoldMine 4.0 Enterprise Edition","application","GoldMine Software Corporation","","","unknown","Added 2026-12-29 from goldmine-software-corporation-mid-market-80ddcd","goldmine-software-corporation-mid-market-80ddcd"
+"goldsync","GoldSync","middleware","GoldMine Software Corporation","","","unknown","Added 2026-12-29 from goldmine-software-corporation-mid-market-80ddcd","goldmine-software-corporation-mid-market-80ddcd"
+"small-business-server","Microsoft Small Business Server (SBS)","platform","Microsoft","1997-2012","new","discontinued","Succeeded by Windows Server Essentials 2012+","goldmine-software-corporation-mid-market-80ddcd"

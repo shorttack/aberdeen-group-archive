@@ -1,0 +1,11 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"edi","Electronic Data Interchange (EDI)","integration protocol","various standards bodies","1960s-present","mainstream","{'lifecycle_current': 'legacy-supported', 'notes': 'EDI remains in widespread use in B2B supply chain and retail, but is a mature/legacy standard. Still actively used in 95%+ of large-company supply chains, particularly in retail and healthcare, though newer standards (APIs, XML) are growing.', 'source': 'General knowledge / industry consensus'}","Secure messaging for B2B transactions; Aberdeen predicts continued relevance alongside internet commerce through 2000 and beyond; Achilles heel: difficulty establishing common business transaction definitions
+---
+[merged from TECH-EC-001] EDI identified as established EC foundation; still used in legacy supply chains but largely replaced by web-based B2B integration
+---
+[merged from edi-legacy] Legacy B2B ordering technology that OrderManager was designed to complement and eventually replace for wholesale distributors
+---
+[merged from electronic-data-interchange] Standard for supplier-retailer data exchange; still used in retail supply chains though gradually replaced by API integrations","sps-commerce-provides-leverage-to-electr-60918b"
+"internet","Internet / World Wide Web","platform","IETF/W3C","1990s-present","emerging-dominant","dominant","Platform for electronic commerce; 45% of US adults with access; 40000 businesses projected to grow 10x by 2000
+---
+[merged from internet-web] Used by 70%+ of physicians for research; emerging platform for enrollment, claims processing, patient information.","sps-commerce-provides-leverage-to-electr-60918b"

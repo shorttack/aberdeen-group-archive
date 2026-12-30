@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"unix-os","Unix (commercial variants)","platform","multiple (HP, IBM, Sun, Compaq)","1969-present","emerging","legacy-supported","C language and Unix cited as software investment protection in Encore systems; now Linux dominates but Unix lineage continues","commercial-risc-unix-1997-consolidating-ae7361"

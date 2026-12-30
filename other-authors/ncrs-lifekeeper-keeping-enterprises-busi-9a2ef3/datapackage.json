@@ -1,0 +1,42 @@
+{
+  "name": "ncrs-lifekeeper-keeping-enterprises-busi-9a2ef3",
+  "title": "NCR's LifeKeeper: Keeping Enterprises, Business-Critical Applications Highly Available",
+  "description": "This profile describes NCR's LifeKeeper high-availability clustering software for Unix and Windows NT environments, including supported applications, recovery features, and server-failover options. Aberdeen highlights its shared capabilities across Unix and NT and recommends that customers seeking high-availability clusters evaluate LifeKeeper closely.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NCR's LifeKeeper: Keeping Enterprises, Business-Critical Applications Highly Available",
+      "path": "https://web.archive.org/web/20000305194053/http://www3.ncr.com:80/product/analyst/aberdeen020199/index.html",
+      "sha1": "9a2ef371d1e57182490f700fca7aa703a28e7bb1"
+    },
+    {
+      "title": "NCR's LifeKeeper: Keeping Enterprises, Business-Critical Applications Highly Available",
+      "path": "https://web.archive.org/web/20001215041900/http://www3.ncr.com:80/product/analyst/aberdeen020199/index.html",
+      "sha1": "3fd2a5e6d4ff43143d45c3a4571cc978e81da046"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

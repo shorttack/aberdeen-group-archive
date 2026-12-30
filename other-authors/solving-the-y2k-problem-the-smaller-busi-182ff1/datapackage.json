@@ -1,0 +1,37 @@
+{
+  "name": "solving-the-y2k-problem-the-smaller-busi-182ff1",
+  "title": "Solving The Y2K Problem: The Smaller Business Way",
+  "description": "John Logan outlines Y2K risks and remediation priorities for smaller businesses, including multiuser applications, PCs, LAN servers, and contingency planning. Aberdeen recommends early testing and repairs, plus independent compliance verification, while warning that waiting until late 1999 could limit product and service availability.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Solving The Y2K Problem The Smaller Business Way",
+      "path": "https://web.archive.org/web/19991111191329/http://aberdeen.com:80/ab_company/researchareas/y2k/incmag.htm",
+      "sha1": "182ff102e2ea0eb77a405451340fb5f75f7401d6"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

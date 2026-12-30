@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"broadvision-one-to-one","BroadVision One-to-One Application System","application","BroadVision","1995-2005","emerging","legacy-supported","CORBA-based, object-oriented high-end dynamic web application platform; supported personalized content, CRM, knowledge management, e-commerce. Still exists as BroadVision Commerce Agility Suite in evolved form.","the-broadvision-of-integrated-enterprise-780e78"
+"one-to-one-commerce","One-To-One Commerce","application","BroadVision","","","unknown","Added 2026-12-29 from the-broadvision-of-integrated-enterprise-780e78","the-broadvision-of-integrated-enterprise-780e78"

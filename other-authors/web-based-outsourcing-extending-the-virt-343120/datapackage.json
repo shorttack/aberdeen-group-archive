@@ -1,0 +1,42 @@
+{
+  "name": "web-based-outsourcing-extending-the-virt-343120",
+  "title": "Web-Based Outsourcing: Extending the Virtual CIS Organization",
+  "description": "The Web is presented as enabling outsourcing of customer-facing functions while keeping a third party\u2019s role hidden from customers. The brief uses iisciences\u2019 WebAnswers service as an example of web-based customer support combining knowledge-management software with human research agents.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web-Based Outsourcing: Extending the Virtual CIS Organization",
+      "path": "https://web.archive.org/web/19991003161257/http://www.aberdeen.com:80/ab_abstracts/1998/08/08981016.htm",
+      "sha1": "343120783312eb6d0b0672f14390e8759a28ae68"
+    },
+    {
+      "title": "Web-Based Outsourcing: Extending the Virtual CIS Organization",
+      "path": "https://web.archive.org/web/19981205084704/http://www.aberdeen.com:80/research/abstract/08981016.htm",
+      "sha1": "6c36e346aa7e3ee2037e6b7cb1ec09313bf1e00f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

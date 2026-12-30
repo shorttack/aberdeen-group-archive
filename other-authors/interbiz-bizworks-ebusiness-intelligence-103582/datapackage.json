@@ -1,0 +1,37 @@
+{
+  "name": "interbiz-bizworks-ebusiness-intelligence-103582",
+  "title": "interBiz BizWorks eBusiness Intelligence Suite",
+  "description": "This profile evaluates interBiz's BizWorks eBusiness Intelligence Suite, describing its application-integration, messaging, analytics, and prediction capabilities. It assesses BizWorks's market position, competitors, and the case for buying an outside solution rather than developing one in-house.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "interBiz BizWorks eBusiness Intelligence Suite",
+      "path": "https://web.archive.org/web/20000829120241/http://interbiz.cai.com:80/Downloads/Files/BizWorks_aberdeen.pdf",
+      "sha1": "10358224b42ce8c893d7d1c8d0aac249d0682824"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

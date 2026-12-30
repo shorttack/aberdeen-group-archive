@@ -1,0 +1,7 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","sun-quality-at-the-top-of-the-charts-f9e403"
+"solaris","Sun Solaris OS","platform","Sun Microsystems -> Oracle","1992-present","emerging","legacy-supported","Established as production-ready OS in 1995; Solaris 9 (64-bit UltraSPARC) transition anticipated for 1996","sun-quality-at-the-top-of-the-charts-f9e403"
+"sun-enterprise-servers","Sun Enterprise Servers","hardware","Sun Microsystems","","","unknown","Added 2026-12-29 from sun-quality-at-the-top-of-the-charts-f9e403","sun-quality-at-the-top-of-the-charts-f9e403"
+"sun-ultrasparc","Sun UltraSPARC","platform","sun-microsystems","","","","Added 2026-12-23 when misfiled observations were moved here.","sun-quality-at-the-top-of-the-charts-f9e403"
+"sun-workstations","Sun Workstations","hardware","Sun Microsystems","","","unknown","Added 2026-12-29 from sun-quality-at-the-top-of-the-charts-f9e403","sun-quality-at-the-top-of-the-charts-f9e403"
+"unix-os","Unix (commercial variants)","platform","multiple (HP, IBM, Sun, Compaq)","1969-present","emerging","legacy-supported","C language and Unix cited as software investment protection in Encore systems; now Linux dominates but Unix lineage continues","sun-quality-at-the-top-of-the-charts-f9e403"

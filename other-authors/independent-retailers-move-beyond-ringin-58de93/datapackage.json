@@ -1,0 +1,37 @@
+{
+  "name": "independent-retailers-move-beyond-ringin-58de93",
+  "title": "Independent Retailers Move Beyond Ringing Up Sales to Gaining Value",
+  "description": "The report examines why independent retailers adopt computerized point-of-sale and inventory-management systems instead of electronic cash registers. It describes how POS systems can support inventory decisions, customer service, cash management, and customer-data use, and recommends considering segment-specific systems and capturing customer preferences when appropriate.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Achieving Business Benefits from Point-of-Sale Systems: Independent Retailers Move Beyond Ringing Up Sales to Gaining Value",
+      "path": "https://web.archive.org/web/20060417070954/http://download.microsoft.com:80/download/8/0/b/80b89d71-c96b-41d4-bc40-1e9740917390/Aberdeen_POS_Report.pdf",
+      "sha1": "58de93ac3281127aaf4d483dbb7250a3f47fd7eb"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

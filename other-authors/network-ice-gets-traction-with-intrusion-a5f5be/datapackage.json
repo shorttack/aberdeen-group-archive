@@ -1,0 +1,57 @@
+{
+  "name": "network-ice-gets-traction-with-intrusion-a5f5be",
+  "title": "Network ICE Gets Traction with Intrusion Detection",
+  "description": "Aberdeen assesses Network ICE\u2019s enterprise intrusion-detection products, describing their network monitoring, active response, and management capabilities. The brief evaluates the product line\u2019s handling of high-volume traffic, alert reduction, and flexible deployment, and recommends that IS decision-makers evaluate Network ICE.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Network ICE Gets Traction with Intrusion Detection",
+      "path": "https://web.archive.org/web/20010821004142/http://www.networkice.com:80/press/aberdeengroup.html",
+      "sha1": "a5f5be9ccedabba458c80b2e9c183abc09ecdf3c"
+    },
+    {
+      "title": "Network ICE Gets Traction with Intrusion Detection",
+      "path": "https://web.archive.org/web/20001205174900/http://www.networkice.com:80/html/aberdeengroup.html",
+      "sha1": "9b6a67662cbd03e04cf646603d0bf034682c7a3f"
+    },
+    {
+      "title": "Network ICE Gets Traction with Intrusion Detection",
+      "path": "https://web.archive.org/web/20010126162500/http://www.networkice.com:80/press/aberdeengroup.html",
+      "sha1": "0eb4c9999852bd53e0883d5745ec6c7fbbd8ce7a"
+    },
+    {
+      "title": "Network ICE Gets Traction with Intrusion Detection",
+      "path": "https://web.archive.org/web/20010405123016/http://networkice.com:80/press/aberdeengroup.html",
+      "sha1": "f412c250a0437e8efd574c80a8d87e11b7dfd36f"
+    },
+    {
+      "title": "Network ICE Gets Traction with Intrusion Detection",
+      "path": "https://web.archive.org/web/20010618011829/http://advice.networkice.com:80/press/aberdeengroup.html",
+      "sha1": "6a73a88ce93634f9fcd2490aefd3b43b5582ac5f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

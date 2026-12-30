@@ -1,0 +1,42 @@
+{
+  "name": "goldmine-software-corporation-mid-market-80ddcd",
+  "title": "GoldMine Software Corporation: Mid-Market Sales Force Automation",
+  "description": "This Aberdeen Group profile examines GoldMine Software Corporation\u2019s position in the mid-market sales force automation sector, describing GoldMine 4.0\u2019s architecture, capabilities, scalability, and integration options. It also reviews the company\u2019s distribution strategy and partnerships, and assesses its strengths and challenges in the market.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GoldMine Software Corporation: Mid-Market Sales Force Automation",
+      "path": "https://web.archive.org/web/19981207054038/http://www.aberdeengroup.com:80/research/comp/profiles/1998/98050126/98050126.htm",
+      "sha1": "80ddcd370671e7971682d8e20c2528604b9ec212"
+    },
+    {
+      "title": "Mid-Market Sales Force Automation",
+      "path": "https://web.archive.org/web/19991003110322/http://www.aberdeen.com:80/ab_abstracts/1998/05/98050126.htm",
+      "sha1": "f675f57f4deb201e848bf1b578dcea3547866bf0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

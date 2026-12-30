@@ -1,0 +1,37 @@
+{
+  "name": "transforming-healthcare-delivery-through-47c1ac",
+  "title": "Transforming Healthcare Delivery through Advanced Information Management: 1998",
+  "description": "This report surveys US healthcare market changes and information technology solutions for healthcare providers, with IT discussions described as having worldwide relevance. It frames managed care, cost and quality pressures, consolidation, and the need to integrate systems as drivers of change, and outlines coverage of healthcare applications, architectures, related technologies, and suppliers.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transforming Healthcare Delivery through Advanced Information Management",
+      "path": "https://web.archive.org/web/19990508124446/http://www.aberdeen.com:80/ab_reports/healthca.htm",
+      "sha1": "47c1acf2bac72b0389f57616346c2074df5923ce"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"enterprise-portals","Enterprise portals / web portals","platform","industry","1998-2012","mature","legacy-supplanted","Portal servers (IBM WebSphere Portal, SAP NetWeaver Portal, Microsoft SharePoint, Oracle WebCenter) as single-pane-of-glass enterprise UX; largely displaced by SaaS UIs and modern intranet platforms","condor-technology-solutions-creating-hig-76bd43"

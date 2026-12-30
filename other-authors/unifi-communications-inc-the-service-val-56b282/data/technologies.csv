@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"intelligent-delivery-network","Intelligent Delivery Network","platform","UNIFI Communications, Inc.","","","unknown","Added 2026-12-29 from unifi-communications-inc-the-service-val-56b282","unifi-communications-inc-the-service-val-56b282"
+"pstn","Public Switched Telephone Network (PSTN)","platform","various","1876-present","mature","legacy-transitioning","Circuit-switched voice network; 99.9999% reliability (53 min downtime/year)","unifi-communications-inc-the-service-val-56b282"

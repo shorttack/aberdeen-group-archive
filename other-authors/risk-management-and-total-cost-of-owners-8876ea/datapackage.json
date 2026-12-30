@@ -1,0 +1,42 @@
+{
+  "name": "risk-management-and-total-cost-of-owners-8876ea",
+  "title": "Risk Management and Total Cost of Ownership: Marketplace Realities",
+  "description": "Aberdeen argues that reliable, precise total cost of ownership (TCO) figures for IT systems are difficult or impossible to obtain because audits are expensive, intangible costs are hard to value, and customer circumstances vary. The white paper summarizes research with senior IS executives and presents TCO as one factor in server selection, to be considered alongside technology portfolio risk management.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Risk Management and Total Cost of Ownership: Marketplace Realities",
+      "path": "https://web.archive.org/web/19991128040752/http://www.aberdeen.com:80/ab_abstracts/1998/02/98020068.htm",
+      "sha1": "8876ea1295d7b801deb2bbeff1e4ca416fc9c3cf"
+    },
+    {
+      "title": "Risk Management and Total Cost of Ownership: Marketplace Realities",
+      "path": "https://web.archive.org/web/19981206194854/http://www.aberdeen.com:80/research/abstract/98020068.htm",
+      "sha1": "27f9e24e011e723b0ebb08a1e1e0b975fae2f672"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

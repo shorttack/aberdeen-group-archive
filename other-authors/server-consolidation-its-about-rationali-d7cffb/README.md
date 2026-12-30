@@ -1,0 +1,19 @@
+# Server Consolidation: It's about Rationalizing the Architecture
+
+| Field | Value |
+|---|---|
+| Author | Wayne T. Kernochan |
+| Date | 1999-02-01 |
+| Type | vendor-snapshot |
+| Source | [Internet Archive](https://web.archive.org/web/19991006110446/http://www.aberdeen.com:80/ab_abstracts/1999/03/03991431.htm) |
+| What was read | Aberdeen's short web abstract of the publication, not the full report |
+
+The profile argues that architecture rationalization and server consolidation can help IS organizations reduce costs and improve service and deployment outcomes. It describes the characteristics of good solution design and says partnership with IBM may help achieve those goals.
+
+## Records
+
+`data/observations.csv` has 5 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+
+## Rights
+
+The document is not in this archive. It is at the Internet Archive address above, under that site's terms of use, and its copyright remains with its owner. This metadata is CC-BY-4.0.

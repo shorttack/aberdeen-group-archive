@@ -1,0 +1,42 @@
+{
+  "name": "marketing-automation-managing-the-unmana-d5e696",
+  "title": "Marketing Automation: Managing the Unmanageable",
+  "description": "The publication presents Marketing Automation as a developing segment of Customer Interaction Software intended to improve productivity in marketing activities. Aberdeen expects it to become as significant as Sales Force Automation and customer support applications in retaining customers.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marketing Automation: Managing the Unmanageable",
+      "path": "https://web.archive.org/web/19990508030005/http://www.aberdeen.com:80/ab_abstracts/1998/01/98010100.htm",
+      "sha1": "d5e6963ee61a2a0daaa8880da19430224eee596f"
+    },
+    {
+      "title": "Marketing Automation: Managing the Unmanageable",
+      "path": "https://web.archive.org/web/19981201033516/http://www.aberdeen.com:80/research/abstract/98010100.htm",
+      "sha1": "1801411e04b75e05229579f940802e9326c8539b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

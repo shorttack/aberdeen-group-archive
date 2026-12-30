@@ -1,0 +1,102 @@
+{
+  "name": "ibms-system-390-exchange-central-for-e-b-632667",
+  "title": "IBM's System/390: Exchange-central for e-business Webs",
+  "description": "This white paper presents IBM's System/390 and OS/390 as a way to connect e-business Web users with core business applications and information while retaining centralized access controls. It describes integrated Web, security, cryptographic, application-integration, and management capabilities, and argues that consolidating these functions on the mainframe can reduce complexity and risk.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20020113143137/http://www.tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "6326679ff25364830f2144ad981d63dca719e38b"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20010810090756/http://www.tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "c18d7c72b50a9866b6174b5dce9aaa07917bcfe6"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20011006094006/http://www.tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "97eb28254736d01a8a21fbed18c442751eb12f75"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20000415103357/http://tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "5010fcb61710aadcfb817b6a5bfa99ba6c813ef7"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20000526141514/http://www.tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "c893992bac0c02390f87e72ff69ffa843cc67928"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20000618002557/http://tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "c11a703feaf5511a66921af7e266f3e18242bfae"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20000815195406/http://www.tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "194976936ad42e275c598a749d5db82234a3588b"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20000919215042/http://tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "5d6ab7f126716ecdb3be2962b16940dac0f2a4a9"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20001214153800/http://www.tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "602fd00100dffd5e802786811f8678c4888a41fc"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20010418044934/http://www.tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "7f7e7884898aeb66fb2c072d04dd425b31445c3b"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/20010608113125/http://www.tivoli.com:80/news/press/analyst/security_srv_390-aberdeen.html",
+      "sha1": "fb525ab19241f64944b9d3f7200c7d107b827a8c"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/19990202082435/http://www.tivoli.com:80/o_products/html/admin_sec_aberdeen_wp.html",
+      "sha1": "a4174a045d6ddc079e9a945d63433bc91c395d92"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/19981201234655/http://www.tivoli.com:80/o_products/html/admin_sec_aberdeen_wp.html",
+      "sha1": "1bb0c3be23d87b235c921b779bfb2ca0aa166526"
+    },
+    {
+      "title": "IBM's System/390: Exchange-central for e-business Webs",
+      "path": "https://web.archive.org/web/19991013070205/http://tivoli.com:80/products/documents/whitepapers/security_srv_390-aberdeen.html",
+      "sha1": "f65c74e3105a104885d69b6d8287fa8998b5a0ae"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

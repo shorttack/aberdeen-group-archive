@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-DATABLADE","Informix DataBlade Modules","database-extension","Informix","1995-2001","emerging","legacy","DataBlade architecture for complex data type extensions; IBM maintained basic DataBlade support post-acquisition.","informix-media360-enterprise-content-man-94c751"
+"informix-internet-foundation-2000","Informix Internet Foundation.2000","platform","Informix Software, Inc.","","","unknown","Added 2026-12-30 from informix-media360-strategic-media-manage-38c4e5","informix-media360-enterprise-content-man-94c751"
+"informix-media360","Informix Media360","application","Informix Software, Inc.","","","unknown","Added 2026-12-30 from informix-media360-strategic-media-manage-38c4e5","informix-media360-enterprise-content-man-94c751"
+"virtual-table-interface-vti","Virtual Table Interface (VTI)","middleware","Informix Software, Inc.","","","unknown","Added 2026-12-30 from informix-media360-strategic-media-manage-38c4e5","informix-media360-enterprise-content-man-94c751"

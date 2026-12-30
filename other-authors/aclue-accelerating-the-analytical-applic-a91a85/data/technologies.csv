@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-BO-007","OLAP (On-Line Analytical Processing)","Analytics Category","Multiple","1990s","emerging","mature","Multidimensional data analysis; BusinessObjects 4.0 brought OLAP to mainstream users without proprietary OLAP databases","aclue-accelerating-the-analytical-applic-a91a85"
+"aclue","Aclue","application","Decision·ism","","","unknown","Added 2026-12-29 from aclue-accelerating-the-analytical-applic-a91a85","aclue-accelerating-the-analytical-applic-a91a85"

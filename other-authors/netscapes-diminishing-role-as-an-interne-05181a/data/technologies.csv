@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","netscapes-diminishing-role-as-an-interne-05181a"

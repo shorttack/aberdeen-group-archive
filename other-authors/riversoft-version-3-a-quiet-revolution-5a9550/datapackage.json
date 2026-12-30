@@ -1,0 +1,42 @@
+{
+  "name": "riversoft-version-3-a-quiet-revolution-5a9550",
+  "title": "RiverSoft Version 3: A Quiet Revolution",
+  "description": "This profile describes RiverSoft Version 3, including its Network Management Operating System, Fault Manager, dynamic discovery, policy-based management, containment, and Active Object Classes. Aberdeen evaluates the product\u2019s root-cause analysis approach and concludes that the release merits serious consideration in the network-management market.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RiverSoft Version 3: A Quiet Revolution",
+      "path": "https://web.archive.org/web/20010630212014/http://www.riversoft.com:80/solutions/whitepapers/aberdeen-v3.html",
+      "sha1": "5a955014d367cb3801ba4ba45f753c656f1ae5f2"
+    },
+    {
+      "title": "RiverSoft Version 3: A Quiet Revolution",
+      "path": "https://web.archive.org/web/20010712130120/http://www.riversoft.com:80/solutions/aberdeen-v3.html",
+      "sha1": "9922f69d76717e12ada23b56f87843a1b9e0a5e0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

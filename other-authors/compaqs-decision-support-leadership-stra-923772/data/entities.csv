@@ -1,0 +1,107 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"aberdeen-group","Aberdeen Group / Aberdeen Laboratories","market-research","technology research / industry analysis","acquired-by-harte-hanks","Harte-Hanks (Sep 2006) -> Halyard Capital (Apr 2015) -> Spiceworks Ziff Davis (Dec 2020)","1988-2001 (original); rebranded multiple times","Publisher; community of Global 5000 executives; 100,000+ research members in 36+ countries; affiliate research channel partners with total reach >1M value chain executives. | Source: Aberdeen Group acquired by Harte-Hanks in September 2006, then sold to Halyard Capital in April 2015, then acquired by Spiceworks Ziff Davis in December 2020. https://www.mrweb.com/drno/news5946.htm; https://www.pehub.com/spiceworks-ziff-davis-buys-aberdeen/; https://en.wikipedia.org/wiki/Aberdeen_Strategy_and_Research
+---
+[merged from ENT-ABD-001] Published this independent case study. Aberdeen OnSite Analyst conducted multi-month on-site interviews. Received background from Microsoft competitors.
+---
+[merged from ENT-BO-013] Publisher of study
+---
+[merged from ENT-DOT-001] Aberdeen Group published this Technology Viewpoint; later acquired by Harte-Hanks in 2001 and subsequently rebranded
+---
+[merged from ENT-DR-004] Publisher of study; Boston-based IT research firm
+---
+[merged from ENT-DYF-002] Publisher of this vendor profile
+---
+[merged from ENT-DYS-015] Publisher of this profile
+---
+[merged from ENT-EC-001] Publisher of this white paper
+---
+[merged from ENT-HP-007] Publisher of study; Boston-based IT research firm
+---
+[merged from ENT-I2O-008] Publisher of the study
+---
+[merged from ENT-INS-003] Publisher of the study
+---
+[merged from ENT-IRP-001] Publisher of the study; Boston-based IT analyst firm
+---
+[merged from ENT-KD1-002] Publisher of the profile study
+---
+[merged from ENT-KOD-009] Publisher of the study
+---
+[merged from ENT-LAP-003] Publisher of the impact brief
+---
+[merged from ENT-LUC-005] Publisher of the impact brief
+---
+[merged from ENT-MC-003] Publisher of the study
+---
+[merged from ENT-OBJ-003] Author of impact report. Patricia Borns was the analyst.
+---
+[merged from ENT-PS-013] Publisher of this profile
+---
+[merged from ENT-SB-009] Publisher of study
+---
+[merged from ENT-SGI-007] Publisher of the study
+---
+[merged from ENT-XED-004] Publisher of the white paper
+---
+[merged from aberdeen-group-publisher] role_in_study=publisher; status_notes=Publisher of the study; same as ENT001; hq_country=US
+---
+[merged from e1-02] Aberdeen Group acquired by Harte-Hanks in 2001; brand continued under various owners.
+---
+[merged from e4-04] Author of study.
+---
+[merged from e5-04] Author of study.
+---
+[merged from e89-02] Boston-based IT research and consulting firm; principals: Casale, Kastner, Logan, Willmott.
+---
+[merged from e90-02] Survey conducted from Aberdeen's Boston office at 92 State Street.
+---
+[merged from e91-02] Boston office at 92 State Street; Peter Kastner as interviewer/author.
+---
+[merged from enc-02] Boston-based IT consulting and research firm; principals include Kastner, Casale, Logan, Willmott.
+---
+[merged from ent-aberdeen] Publisher of this study; acquired by Harte-Hanks 2001; brand continued under various owners
+---
+[merged from ent-irp-002] *==> picture [390 x 293] intentionally omitted <==**  _1995 Aberdeen Group Inc._   _1_   **==> picture [390 x 293] intentionally omitted <=","compaqs-decision-support-leadership-stra-923772"
+"compaq","Compaq Computer Corporation","corporation","PC and Enterprise Hardware","dissolved","HP (May 2002 merger); brand retired 2013","1982-2002","Acquiring Digital Equipment; sees Digital as systems integration and professional services provider; combined with Tandem and Digital becomes major EC force
+---
+[merged from ENT-HP-002] HP's primary rival in study; maker of Intelligent Manageability; acquired by HP in 2002 for $25 billion
+---
+[merged from ENT-I2O-003] I2O SIG steering committee member; major Intel architecture server vendor
+---
+[merged from ENT-SB-007] Announced alliance with Siebel in March 1997 as preferred CIS provider; acquired by HP in 2002
+---
+[merged from ENT-SGI-003] Competing TPC-C benchmark participant with ProLiant 5000 6/200; acquired by HP in 2002
+---
+[merged from compaq-computer] Canadian media theorist; quoted for 'the media is the message'; died 1980; referenced to frame WebEx's media-rich communications value proposition
+---
+[merged from compaq-computer-corporation] role=future-acquirer; status_note=Acquired Digital Equipment Corporation in 1998; itself acquired by HP in 2002.; hq_location=Houston, TX, USA
+---
+[merged from e3-02] $20B revenue in 1997. Acquired Tandem Computers 1997. Acquired DEC 1998. Acquired by HP 2002 for ~$25B.","compaqs-decision-support-leadership-stra-923772"
+"oracle-corporation","Oracle Corporation","software-vendor","database & enterprise software","active","","1977-present","Oracle Corporation; canonical Oracle entity. Entity-ID variants in archive: oracle, oracle-corp, oracle-corporation, ORACLE, ENT-006, ENT-010, ENT-011, ENT-ORACLE, ENT-ORACLE-DB, ENT-ORACLE-APP, ENT-ORA-001, ent-05, ent-06, e90-05, and 15+ additional ENT-prefixed IDs
+---
+[merged from ENT-BO-004] RDBMS partner for BusinessObjects; device drivers provided
+---
+[merged from ENT-IRP-004] Implicitly referenced as major enterprise application vendor
+---
+[merged from ENT-NOV-006] Agreed to use NDS authentication and management on shared platforms. Aberdeen predicted rolling NDS embedding announcements.
+---
+[merged from ENT-ORA-001] Referenced as leading RDBMS competitor. Oracle went on to dominate the enterprise RDBMS market.
+---
+[merged from ENT-ORACLE] Acquired Sun Microsystems in 2010; now produces SPARC-based systems under Oracle brand.
+---
+[merged from ENT-ORACLE-DB] Referenced as a supported target database via DataServer architecture.
+---
+[merged from ENT-ORACLE-DB4] Oracle 7.3 assessed; Oracle eventually released Oracle8/8i with full object-relational features; now Oracle Database dominates enterprise RDBMS.
+---
+[merged from ENT-PS-015] Oracle Designer/2000 CASE tool integrates with Prism; Oracle databases listed as Prism sources and targets
+---
+[merged from ENT-SB-002] Acquired Siebel Systems January 2006; Siebel CRM continues under Oracle brand
+---
+[merged from e90-05] Not surveyed directly; volunteered as rejected by almost every contact due to architectural weaknesses for OLTP.
+---
+[merged from oracle-corp] Oracle RDBMS selected as back-end database for SAP R3 (replacing SAP's proprietary mainframe DB); HP 9000 Series 800 was Oracle's most important Unix revenue platform
+---
+[merged from oracle] Role: primary-vendor; At-study status: active; HQ: Redwood City, CA, USA; URL: http://www.oracle.com. Publicly traded (NYSE: ORCL); Oracle Corporation remains active as of 2026 and is one of the largest enterprise software companies globally. Headquarters relocated from Redwood City, CA to Austin, TX in 2020. Revenue in 1995 was approximately $3 billion.","compaqs-decision-support-leadership-stra-923772"
+"tandem-computers","Tandem Computers Incorporated","hardware-vendor","fault-tolerant computing / hardware","dissolved","Compaq (1997) -> HP (2002) -> HPE NonStop (2015-present)","1974-1997","role_in_study=platform-partner; status_notes=Tandem acquired by Compaq in 1997. Compaq subsequently acquired by HP in 2002.; hq_location=Cupertino, CA; source_url=https://en.wikipedia.org/wiki/Tandem_Computers; status_at_pub=active; status_current=acquired
+---
+[merged from e3-04] Non-Stop fault-tolerant systems. Acquired by Compaq 1997. Tandem handled 70% of world monetary transactions, 66% ATM/credit card, 90% stock transactions. NonStop eventually became HPE NonStop.","compaqs-decision-support-leadership-stra-923772"

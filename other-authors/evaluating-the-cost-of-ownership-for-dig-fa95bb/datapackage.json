@@ -1,0 +1,42 @@
+{
+  "name": "evaluating-the-cost-of-ownership-for-dig-fa95bb",
+  "title": "Evaluating the Cost of Ownership for Digital Certificate Projects",
+  "description": "This white paper compares the cost of ownership of digital certificate projects at three deployment sizes, using supplier list prices and user experience to validate costs. It identifies VeriSign as currently providing the lowest cost of ownership and says executives can use supplier cost line items to assess their own projects.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Evaluating the Cost of Ownership for Digital Certificate Projects",
+      "path": "https://web.archive.org/web/19990508031736/http://www.aberdeen.com:80/ab_abstracts/1998/05/98050131.htm",
+      "sha1": "fa95bb2f6717b8df9b3b24e28d69cedaa6b2259f"
+    },
+    {
+      "title": "Evaluating the Cost of Ownership for Digital Certificate Projects",
+      "path": "https://web.archive.org/web/19981201220043/http://www.aberdeengroup.com:80/research/abstract/98050131.htm",
+      "sha1": "078404c353a7349518b3068ceaa9f359ac6275bb"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

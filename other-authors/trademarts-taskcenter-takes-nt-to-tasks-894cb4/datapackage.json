@@ -1,0 +1,37 @@
+{
+  "name": "trademarts-taskcenter-takes-nt-to-tasks-894cb4",
+  "title": "TRADeMART's TaskCenter Takes NT to Tasks",
+  "description": "TaskCenter is presented as a tool for controlled deployment of NT. The brief highlights its potential usefulness in task-worker environments where broad access to NT commands and capabilities is described as inefficient or undesirable.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TRADeMART's TaskCenter Takes NT to Tasks",
+      "path": "https://web.archive.org/web/19991021210105/http://aberdeen.com:80/ab_abstracts/1999/04/04991460.htm",
+      "sha1": "894cb4934986a3ccce5dd9ecdc538358d6f11cb8"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

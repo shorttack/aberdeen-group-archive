@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"enterprise-network-storage-architecture","Enterprise Network Storage Architecture","platform","Compaq","","","unknown","Added 2026-12-29 from compaqs-leadership-strategy-for-network-328b00","compaqs-leadership-strategy-for-network-328b00"
+"network-storage","Network Storage Architecture","platform","Various","1990s","emerging","dominant","Aberdeen's term for any storage a business user accesses over a network; advocates treating storage as system.","compaqs-leadership-strategy-for-network-328b00"

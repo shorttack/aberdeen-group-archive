@@ -1,0 +1,37 @@
+{
+  "name": "cas-jasmine-changing-databases-for-chang-1fc4c1",
+  "title": "CA\u2019s Jasmine: Changing Databases for Changing Times",
+  "description": "This Product Viewpoint assesses Computer Associates\u2019 Jasmine as an object database and development environment for enterprise applications involving multimedia, Internet content, and complex data relationships. It reviews Jasmine\u2019s architecture, development tools, interoperability, enterprise features, pricing, and potential role alongside relational databases.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CA\u2019s Jasmine: Changing Databases for Changing Times",
+      "path": "https://web.archive.org/web/19991023032809/http://www.cai.com:80/products/jasmine/analyst/aberdeen/body.htm",
+      "sha1": "1fc4c191357bb2fb784bcda12cab301d4397ac9b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

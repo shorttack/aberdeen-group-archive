@@ -1,0 +1,37 @@
+{
+  "name": "utilities-need-cellnets-data-deluge-7e2386",
+  "title": "Utilities Need CellNet's Data Deluge",
+  "description": "This profile describes CellNet Data Systems' Network Meter Reading service, which provides utilities with automated meter reading over a fixed wireless network on a service-contract basis. It presents the data's value for utility customer interaction and enterprise planning applications.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Utilities Need CellNet's Data Deluge",
+      "path": "https://web.archive.org/web/19991004041158/http://www.aberdeen.com:80/ab_abstracts/1998/10/10981211.htm",
+      "sha1": "7e2386d96ac02d11f0b4469dd32feee366449fdf"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

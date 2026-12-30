@@ -1,0 +1,6 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"aria","ARIA","application","Andromedia","","","unknown","Added 2026-12-29 from andromedia-masters-complex-web-site-acti-8eea2d","andromedia-masters-complex-web-site-acti-8eea2d"
+"objectstore","ObjectStore","storage","Object Design, Inc.","","","unknown","Added 2026-12-29 from andromedia-masters-complex-web-site-acti-8eea2d","andromedia-masters-complex-web-site-acti-8eea2d"
+"rdbms-general","RDBMS (Relational Database Management System)","application","Multiple (Oracle, Informix, Sybase)","1979-present","mature","active","Key driver of RISC/Unix adoption; data warehousing use growing 6-7x in 18 months; Oracle, Informix, Sybase were top three suppliers
+---
+[merged from rdbms-relational-database-management-system] description=Class of database systems based on relational model; referenced as the primary foundation for physical data warehouses.; lifecycle_note=RDBMSs remain foundational; augmented by columnar stores (Redshift, BigQuery, Snowflake) optimized for analytical workloads.; successor_technology=Columnar / analytical RDBMS; cloud data warehouses","andromedia-masters-complex-web-site-acti-8eea2d"

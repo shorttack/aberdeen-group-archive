@@ -1,0 +1,19 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"atm-sonet","ATM / SONET (OC-3 fiber backbone)","protocol","Multiple","1991-2005","emerging","obsolete","OC-3 at 155 Mbps for NeVaDa backbone; ATM cell switching for voice+data; supplanted by Ethernet/IP by 2005","new-computer-telephony-integration-does-3e6603"
+"cti","Computer Telephony Integration (CTI)","framework","multiple","1990s-2000s","emerging","legacy-supported","Critical for telemarketing/telesales; automatic number dialing; integrates telephony with CIS applications
+---
+[merged from TECH-CTI-001] Integration of telephony with computing. Nortel highlighted CTI as a differentiator. CTI became ubiquitous in call centers.
+---
+[merged from TECH-OBJ-006] Aberdeen coins 'CTVI' (Computer Telephony Video Integration) for VidModem's seamless computer-phone-video integration. CTI became standard call center technology without VidModem.
+---
+[merged from TECH-SB-007] Integration of phone systems with CRM data; Siebel 3.0 integrated with Prospect and Genesys CTI middleware
+---
+[merged from computer-telephony-integration] Key CIS-related technology; links phone systems to customer databases.
+---
+[merged from cti-computer-telephony-integration] Enabling technology linking phone systems to CRM/help desk software; Aberdeen identifies CTI as a critical CIS enabler; the technology evolved into modern UCaaS and contact-center-as-a-service (CCaaS) platforms.
+---
+[merged from cti-framework] Framework evolving from mainframe+proprietary APIs toward distributed open standards; evolved into UCaaS/WebRTC
+---
+[merged from tech-cti] Integration of telephone systems with information systems; key enabling technology for CIS; evolved into modern contact center platforms","new-computer-telephony-integration-does-3e6603"
+"mediapath","MediaPath","platform","Mitel","","emerging","unknown","Added 2026-12-29 from new-computer-telephony-integration-does-65d985","new-computer-telephony-integration-does-3e6603"
+"nevada-networked-voice-and-data","NeVaDa (Networked Voice and Data)","platform","Mitel","","growth","unknown","Added 2026-12-29 from new-computer-telephony-integration-does-65d985","new-computer-telephony-integration-does-3e6603"

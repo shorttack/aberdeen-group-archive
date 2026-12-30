@@ -1,0 +1,37 @@
+{
+  "name": "network-associates-acquires-magic-and-se-197806",
+  "title": "Network Associates Acquires Magic and Sets Compelling Strategy for Help Desk Solutions",
+  "description": "The abstract describes Network Associates\u2019 completed acquisition of Magic Solutions and the migration path offered to existing Magic customers, including continued support and development for SupportMagic SQL. It previews an analysis of how Network Associates planned to integrate Magic\u2019s strengths into Total ServiceDesk and expand that product\u2019s capabilities.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Network Associates Acquires Magic and Sets Compelling Strategy for Help Desk Solutions",
+      "path": "https://web.archive.org/web/19981202164810/http://www.aberdeen.com:80/research/abstract/08981024.htm",
+      "sha1": "1978065c909c27692c91c30077099165783de076"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

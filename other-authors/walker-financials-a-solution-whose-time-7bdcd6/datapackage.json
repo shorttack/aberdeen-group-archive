@@ -1,0 +1,37 @@
+{
+  "name": "walker-financials-a-solution-whose-time-7bdcd6",
+  "title": "Walker Financials: A Solution Whose Time Has Come \u2014 Again",
+  "description": "This profile describes Walker\u2019s financial applications for Fortune-class mainframe customers, including the Tamaris C/S financial engine and the Business Framework Series. It presents Aberdeen\u2019s assessment of Walker\u2019s position as enterprise computing incorporates client-server, Internet, and network-centric architectures.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Walker Financials: A Solution Whose Time Has Come - Again",
+      "path": "https://web.archive.org/web/19971007163210/http://www.aberdeen.com:80/secure/impacts/1997/walker/body.htm",
+      "sha1": "7bdcd643fe1dc9316fb243b8a4c2cea5b4ff95cd"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

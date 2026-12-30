@@ -1,0 +1,37 @@
+{
+  "name": "interoperability-possibility-or-elusive-4604cd",
+  "title": "Interoperability: Possibility or Elusive Dream?",
+  "description": "This executive white paper examines interoperability challenges in heterogeneous enterprise IT environments, drawing on interviews with IS and business managers and Aberdeen\u2019s comparisons of Microsoft and Sun. It outlines seven interoperability services, rates server-to-desktop and server-to-server capabilities, and offers recommendations for organizations operating mixed platforms.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Interoperability: Possibility or Elusive Dream?",
+      "path": "https://web.archive.org/web/19981202051317/http://www.aberdeen.com:80/research/comp/whtpaper/1998/98031201/98031201.htm",
+      "sha1": "4604cd44cd24b139694268724e08f1472b05f1ba"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

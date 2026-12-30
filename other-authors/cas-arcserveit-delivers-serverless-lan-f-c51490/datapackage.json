@@ -1,0 +1,37 @@
+{
+  "name": "cas-arcserveit-delivers-serverless-lan-f-c51490",
+  "title": "CA\u2019s ARCserveIT Delivers Serverless, LAN-Free, File-Level Data Protection for SANs",
+  "description": "This Aberdeen Group brief describes Computer Associates\u2019 ARCserveIT serverless backup for storage area networks, including background disk-to-tape copying and file-level restore. It evaluates the product\u2019s effects on servers, LAN traffic, backup windows, and tape-device sharing, and notes its use of the SNIA extended copy command.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CA\u2019s ARCserveIT Delivers Serverless, LAN-Free, File-Level Data Protection for SANs",
+      "path": "https://web.archive.org/web/20000817053522/http://www.cai.com:80/analyst/aberdeen_arcserveit_sans.pdf",
+      "sha1": "c514902a3c38359a1165b89f72138cdad72d950f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

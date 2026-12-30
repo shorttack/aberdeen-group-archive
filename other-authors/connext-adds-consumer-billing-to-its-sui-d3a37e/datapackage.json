@@ -1,0 +1,37 @@
+{
+  "name": "connext-adds-consumer-billing-to-its-sui-d3a37e",
+  "title": "ConneXt Adds Consumer Billing to Its Suite: a Utility Business Migration Strategy",
+  "description": "ConneXt added ConsumerLinX, a retail billing and customer information system for large, regulated utilities, to its energy-industry software suite. The publication presents the expanded suite as serving traditional utilities as well as commercial and industrial energy service providers, and notes ConneXt\u2019s focus on competitive energy companies.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ConneXt Adds Consumer Billing to Its Suite: a Utility Business Migration Strategy",
+      "path": "https://web.archive.org/web/19991116084656/http://www.aberdeen.com:80/ab_abstracts/1999/02/02991384.htm",
+      "sha1": "d3a37e12048018f586e5c0a306531043acbdf0fd"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

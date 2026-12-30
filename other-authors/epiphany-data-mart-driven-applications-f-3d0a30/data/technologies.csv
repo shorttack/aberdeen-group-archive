@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"crm","Customer Relationship Management (CRM)","application","multi-vendor","1995-present","emerging","{'lifecycle_current': 'active', 'notes': 'CRM is a core enterprise software category. Salesforce, Microsoft Dynamics, HubSpot dominate. Market growing with AI integration.', 'source': 'pre-verified'}","CRM systems cited as key IT spend driver from consumer empowerment and loyalty program trends.
+---
+[merged from TECH-SB-006] Broad category managing customer lifecycle; Siebel helped define and dominate this market","epiphany-data-mart-driven-applications-f-3d0a30"
+"epicenter","EpiCenter","application","Epiphany","","","unknown","Added 2026-12-29 from epiphany-data-mart-driven-applications-f-3d0a30","epiphany-data-mart-driven-applications-f-3d0a30"

@@ -1,0 +1,37 @@
+{
+  "name": "ncrs-leadership-challenge-in-customer-re-0a260b",
+  "title": "NCR's Leadership Challenge in Customer Relationship Management",
+  "description": "The brief describes NCR's communications-industry CRM system, built using acquired vertical-industry technology and NCR know-how, and its campaign to lead in Enterprise CRM. It highlights the system's data models and integrated components, and says its software can reduce implementation time and costs while helping mid-tier companies compete.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NCR's Leadership Challenge in Customer Relationship Management",
+      "path": "https://web.archive.org/web/19990508135248/http://www.aberdeen.com:80/ab_abstracts/1999/04/04991455.htm",
+      "sha1": "0a260bc8e60b0c68f7bb533b478de9275f14910e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

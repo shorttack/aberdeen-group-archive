@@ -1,0 +1,11 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"cis-platform","Customer Interaction Software (CIS)","application","Multiple vendors","1993-present","emerging","active","Aberdeen's term for what became CRM software; encompassed sales, service, helpdesk, field service.
+---
+[merged from cis] Umbrella term for front-office software including SFA, customer support, help desk, field service, marketing automation, sales configuration
+---
+[merged from cis-customer-interaction-software] Aberdeen's umbrella term for front-office business applications; the category was subsequently renamed CRM (Customer Relationship Management) by Siebel, Gartner, and the analyst community; CIS as a term is now obsolete though the underlying capabilities persist in modern CRM platforms.
+---
+[merged from customer-interaction-software] Category term evolved into CRM; largely superseded by Salesforce cloud CRM paradigm
+---
+[merged from tech-cis] Umbrella term for client-server apps for customer acquisition and retention; includes customer support, helpdesk, telemarketing, SFA","mid-market-cis-solutions-demanding-a-dif-a9b35c"
+"windows-nt","Windows NT Server/Workstation","Web Extension/Middleware","Digital Equipment Corporation","Windows NT 3.51","mature-EOL-approaching","Windows NT 3.5 end of life 2001; NT kernel architecture evolved through Windows 2000, XP, and into all modern Windows versions.","Windows NT 3.51 mentioned as a supported server and client platform for Oracle InterOffice. NT kernel architecture evolved into Windows 2000, XP, and all modern Windows versions; NT 3.51 itself obsolete. | Successor: Windows Server 2025","mid-market-cis-solutions-demanding-a-dif-a9b35c"

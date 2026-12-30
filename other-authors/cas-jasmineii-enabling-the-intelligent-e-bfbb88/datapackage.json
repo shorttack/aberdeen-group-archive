@@ -1,0 +1,37 @@
+{
+  "name": "cas-jasmineii-enabling-the-intelligent-e-bfbb88",
+  "title": "CA\u2019s Jasmineii: Enabling the \u2018Intelligent e-Business\u2019",
+  "description": "This Aberdeen Group impact brief profiles Computer Associates\u2019 Jasmineii as a comprehensive platform for building and operating Web-enabled business processes. It describes the platform\u2019s integration, analytics, predictive features, and potential effects on business operations, and concludes with a favorable assessment for enterprise buyers.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CA\u2019s Jasmineii: Enabling the \u2018Intelligent e-Business\u2019",
+      "path": "https://web.archive.org/web/20000817053756/http://www.cai.com:80/analyst/aberdeen_jasmineii_ebusiness.pdf",
+      "sha1": "bfbb88260df1469469ee78f90ae2ba6520c69e46"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

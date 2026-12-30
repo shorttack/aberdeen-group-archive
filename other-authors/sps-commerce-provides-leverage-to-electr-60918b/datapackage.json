@@ -1,0 +1,37 @@
+{
+  "name": "sps-commerce-provides-leverage-to-electr-60918b",
+  "title": "SPS Commerce Provides Leverage to Electronically Enable the Entire Supply Chain",
+  "description": "Aberdeen presents efficient, low-cost supply-chain operation as an emerging competitive advantage and argues that electronic interaction with suppliers will be important to successful supply-chain management. It says traditional e-commerce technologies such as EDI have constrained such interactions, while SPS Commerce's Internet-based services could enable trading partners to exchange information and conduct business electronically.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SPS Commerce Provides Leverage to Electronically Enable the Entire Supply Chain",
+      "path": "https://web.archive.org/web/19990831200629/http://aberdeen.com:80/ab_abstracts/1999/06/06991437.htm",
+      "sha1": "60918b6a8549cbb982ff32cbc7cbce8446ef8016"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

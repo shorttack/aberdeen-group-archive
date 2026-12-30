@@ -1,0 +1,8 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"acceleratedsap-asap","AcceleratedSAP (ASAP)","framework","SAP AG","1996-2015","emerging","legacy-supported","Evolved into SAP Activate methodology; ASAP branding retired ~2015
+---
+[merged from acceleratedsap] Implementation methodology with Road Map, best practices, templates; predecessor to SAP Activate; still referenced in S/4HANA migration
+---
+[merged from sap-acceleratedsap] Rapid implementation methodology addressing protracted implementation complaints; supports middle market
+---
+[merged from sap-asap] Rapid implementation methodology added by SAP to address protracted implementation complaints","acceleratedsap-works-27d5b6"

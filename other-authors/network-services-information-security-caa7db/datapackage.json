@@ -1,0 +1,37 @@
+{
+  "name": "network-services-information-security-caa7db",
+  "title": "Network Services: Information Security",
+  "description": "This page describes Aberdeen Group\u2019s information-security research and advisory work for users and suppliers. It frames security as risk management tied to business objectives, discusses the challenges of incompatible point solutions, and lists strategic market questions and suppliers followed by Aberdeen.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Information Security",
+      "path": "https://web.archive.org/web/19990901181031/http://aberdeen.com:80/ab_company/researchareas/netsvc/security.htm",
+      "sha1": "caa7db87cd49970403d7bebd74fd0cc227a60f58"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

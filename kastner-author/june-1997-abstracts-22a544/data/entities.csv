@@ -1,0 +1,137 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"ENT-DYS-001","DynaSoft AB","Technology Vendor","Enterprise Security","Acquired","Security Dynamics Inc. (July 1997, $115M)","1984-1997","Stockholm Sweden; acquired by Security Dynamics for $115M in July 1997 — just weeks after this Aberdeen profile was published","june-1997-abstracts-22a544"
+"ENT-OBJ-001","Objective Communications Inc.","Vendor","Multimedia Communications Hardware","Defunct — acquired or dissolved","Unknown","1990s-late 1990s","Maker of VidModem signal processing technology. Aberdeen evaluated positively May 1997. Company appears to have not survived the late 1990s; IP video displaced the analog FM approach.","june-1997-abstracts-22a544"
+"cisco-systems","Cisco Systems, Inc.","company","networking-hardware-software","active","[none]","1984-present","Founded 1984 by Len Bosack and Sandy Lerner at Stanford; $4B revenue trailing four quarters at time of report; $40B market cap in 1997; became largest networking company in the world; peak market cap ~$555B in March 2000 during dot-com bubble; still active and dominant as of 2026 (NASDAQ: CSCO).
+---
+[merged from ENT-CISCO-001] Cited as Nortel's primary hardware competitor. Cisco dominated IP routing while Nortel focused on ATM. Cisco survived and became the dominant enterprise networking vendor; Nortel did not.
+---
+[merged from cisco] Named as example of networking vendor angling to provide intelligent network services previously run on conventional servers — challenging Sun and traditional server suppliers. | Source: Cisco Systems Inc. remains a major publicly traded networking company (NASDAQ: CSCO). https://investor.cisco.com","june-1997-abstracts-22a544"
+"compaq","Compaq Computer Corporation","corporation","PC and Enterprise Hardware","dissolved","HP (May 2002 merger); brand retired 2013","1982-2002","Acquiring Digital Equipment; sees Digital as systems integration and professional services provider; combined with Tandem and Digital becomes major EC force
+---
+[merged from ENT-HP-002] HP's primary rival in study; maker of Intelligent Manageability; acquired by HP in 2002 for $25 billion
+---
+[merged from ENT-I2O-003] I2O SIG steering committee member; major Intel architecture server vendor
+---
+[merged from ENT-SB-007] Announced alliance with Siebel in March 1997 as preferred CIS provider; acquired by HP in 2002
+---
+[merged from ENT-SGI-003] Competing TPC-C benchmark participant with ProLiant 5000 6/200; acquired by HP in 2002
+---
+[merged from compaq-computer] Canadian media theorist; quoted for 'the media is the message'; died 1980; referenced to frame WebEx's media-rich communications value proposition
+---
+[merged from compaq-computer-corporation] role=future-acquirer; status_note=Acquired Digital Equipment Corporation in 1998; itself acquired by HP in 2002.; hq_location=Houston, TX, USA
+---
+[merged from e3-02] $20B revenue in 1997. Acquired Tandem Computers 1997. Acquired DEC 1998. Acquired by HP 2002 for ~$25B.","june-1997-abstracts-22a544"
+"crossroads-software","Crossroads Software, Inc.","company","enterprise-software","dissolved","unknown","1990s","Defendant in Crossroads Software vs. Open Systems Advisors; completed multi-million dollar branding","june-1997-abstracts-22a544"
+"digital-equipment-corporation","Digital Equipment Corporation (DEC)","hardware-vendor","computer-hardware-software-services","dissolved","Compaq (1998); HP (2002)","1957-1998","role_in_study=primary-subject; status_notes=Acquired by Compaq in 1998; Compaq subsequently acquired by HP in 2002. DEC brand retired.; hq_location=Nashua, NH; source_url=https://en.wikipedia.org/wiki/Digital_Equipment_Corporation; status_at_pub=active; status_current=acquired
+---
+[merged from ENT-S2-001] Acquired by Compaq for $9.6B in June 1998 (then-largest tech acquisition). Compaq acquired by HP in 2002. Alpha processor IP sold to Intel in 2001.
+---
+[merged from ENT-S4-001] Acquired by Compaq for $9.6B in June 1998. Alpha architecture discontinued 2001-2004. HPTC group dissolved.
+---
+[merged from ENT-SGI-004] Competing TPC-C benchmark participant with AlphaServer 8400 5/350; acquired by Compaq in 1998
+---
+[merged from dec-corporation] XCON expert system (1980-1993); alias for digital-equipment-corporation used in Thread 1 observations
+---
+[merged from dec-digital-equipment] Listed in chart 1 supermini/transaction-processing competitive set
+---
+[merged from digital-equipment] $13B supplier; professional services = 40% of revenue ($5.4B); being bought by Compaq for systems integration expertise and sales force; Maynard MA; number three OEM in professional services
+---
+[merged from digital-equipment-corp] DEC's Alpha/OSF1 was 5th Unix attempt in 5 years; Aberdeen strongly recommended against DEC for Hercules; DEC acquired by Compaq for $9.6B in 1998 — outcome validated Aberdeen's concerns
+---
+[merged from e1-05] Key Forte distribution partner. Acquired by Compaq in 1998; Compaq merged with HP in 2002.
+---
+[merged from e2-05] AlphaServer TruCluster cited; DEC strategy described as NT-focused which hampered UNIX sales.
+---
+[merged from e3-07] $15B revenue in 1997. Acquired by Compaq for $9.6B in June 1998.
+---
+[merged from enc-05] Major competitor in manufacturing and distributed OLTP.
+---
+[merged from dec] Primary publisher and subject; headquartered in Maynard MA; Peter S. Kastner led Marketing and the DECtp product work documented in this journal","june-1997-abstracts-22a544"
+"fore-systems","FORE Systems","company","Networking Equipment (ATM)","acquired","GEC Marconi -> BAE Systems -> Marconi plc","1990-1999","7|HyperParallel""s //Discovery|Hill, David|Profile|| |Jun-97|FORE Systems:  Building Strategic Business Alliances for the Next Stage","june-1997-abstracts-22a544"
+"microsoft","Microsoft Corporation","information-technology","Software / Operating Systems","active","","1975-present","Cited: Windows Vista OS halted in 2004; tens of millions of lines of code discarded to institute programming process change. Cited as 'bastion of technology brainpower.' Also cited: Microsoft Office as knowledge worker productivity tool. Use existing entity ID. | Source: Microsoft Corporation remains one of the largest technology companies globally. https://www.microsoft.com
+---
+[merged from ENT-BO-003] Partner in Microsoft Alliance for Data Warehousing; RDBMS provider (MS SQL Server)
+---
+[merged from ENT-DOT-003] Proponent of DCOM (Distributed Component Object Model) as competitor to CORBA
+---
+[merged from ENT-HP-006] DMTF steering committee member; OpenView partner; later developed WMI which superseded DMI
+---
+[merged from ENT-I2O-005] I2O SIG steering committee member; Windows NT I2O support was limited; WDM (Windows Driver Model) ultimately replaced I2O approach
+---
+[merged from ENT-KOD-005] Key alliance partner; Wang imaging technology embedded in Windows 95 and NT 4.0; HSM joint development agreements; CEO Bill Gates reaffirmed alliance with Kodak CEO George Fisher
+---
+[merged from ENT-LAP-002] Provider of Windows 95 Dial-Up Networking Client and Windows NT RAS; LapLink works with both; Microsoft later provided RDP as competing solution
+---
+[merged from ENT-MICROSOFT] VBX component technology referenced; evolved to ActiveX/COM.
+---
+[merged from ENT-MSFT-001] Windows NT developer. In 1995 signed business agreement with anonymous Fortune 100 company mandating total Microsoft adoption.
+---
+[merged from ENT-MSFT-NT] Windows NT Server identified as primary competitive threat to NetWare. NT ultimately won the enterprise server OS war.
+---
+[merged from ENT-MSFT-WIN95] Windows 95 beta program (400,000 beta users) used as ISV example of iterative development with early user involvement.
+---
+[merged from ENT-NOV-002] Primary competitive threat. Active Directory shipped with Windows 2000 (February 2000). AD ultimately displaced NDS as enterprise directory standard.
+---
+[merged from ENT-SB-008] Strategic alliance partner; Siebel built on MS Visual C++ and MS Foundation Classes; supports MS Office and MS BackOffice
+---
+[merged from MICROSOFT-SQL] Co-primary RDBMS for SmartStream DE alongside Sybase (MS SQL Server is based on Sybase code).
+---
+[merged from e3-03] HP co-announced Simplified Enterprise Computing with Bill Gates in March 1997. HP endorsed Exchange Server, IIS, Wolfpack clustering, ZAW initiative.
+---
+[merged from e91-04] Windows 3.0 cited as most frequently mentioned client software environment; OS/2 via IBM.
+---
+[merged from microsoft-corp] Competitor via NetMeeting; later Microsoft Teams dominates collaboration market
+---
+[merged from microsoft-corporation] role_in_study=technology-partner; status_notes=Microsoft remains independently active; OLE/COM evolved into COM+ and .NET component model.; hq_location=Redmond, WA; source_url=https://www.microsoft.com/; status_at_pub=active; status_current=active","june-1997-abstracts-22a544"
+"novasoft-systems-inc","NovaSoft Systems, Inc.","company","enterprise-software","unknown","","","Added 2026-12-29 from novasoft-marries-the-web-and-the-busines-cc3834","june-1997-abstracts-22a544"
+"novell","Novell, Inc.","organization","information-technology","acquired","Attachmate (2011 for $2.2B) -> Micro Focus (2014) -> OpenText (2023)","1983-present","Role: competitor-referenced; At-study status: active; HQ: Provo, UT, USA; URL: http://www.novell.com. Novell was acquired by Attachmate in 2011; Attachmate itself acquired by Micro Focus in 2014; Micro Focus acquired by OpenText in 2023. Referenced in context of groupware/messaging market competition.
+---
+[merged from ENT-HP-010] DMTF steering committee member
+---
+[merged from ENT-I2O-006] I2O SIG steering committee member; NetWare was primary OS where I2O saw some adoption
+---
+[merged from ENT-NOV-001] Headquartered Orem UT. NetWare NOS market leader in 1997. Acquired by Attachmate 2011 for $2.2B; subsequently passed to Micro Focus then OpenText.
+---
+[merged from ENT-NOVELL] Acquired by Attachmate for $2.2B in April 2011 after NT displacement. SUSE Linux business separated. Patents sold to Microsoft consortium for $450M.
+---
+[merged from e91-05] Netware 286 dominant LAN OS; Netware 386 support for Mac delayed, hurting Apple adoption.
+---
+[merged from novell-inc] NOS technology and market-share leader; NetWare and IntranetWare.","june-1997-abstracts-22a544"
+"primus-corporation","Primus Corporation","company","software","unknown","","","Added 2026-12-29 from june-1997-abstracts-22a544","june-1997-abstracts-22a544"
+"saleslogix-corp","SalesLogix","company","applications","acquired","Sage Software (2001) -> Infor (2014)","1995-present-as-Infor-CRM","Software|||||150| ||Rubric, Inc.|||||152| ||SAIC|||||154| ||SalesLogix|||||156| ||SAP AG|||||158| ||Saratoga Systems, Inc.........
+---
+[merged from saleslogix] Mid-market SFA/CRM vendor; founded 1997; acquired by Interact Commerce (merged with ACT!); Interact Commerce acquired by Sage for $260M (2001); Sage sold ACT! and SalesLogix to Swiftpage (2013) for ~$57M.
+---
+[merged from saleslogix-corporation] Targets mid-sized organizations (15 to several hundred users); acquired Opis Corporation Dec 1997 for full CIS lifecycle; extensive VAR/SI infrastructure","june-1997-abstracts-22a544"
+"sap-ag","SAP AG (later SAP SE)","corporation","enterprise-resource-planning","active (renamed SAP SE)","SAP SE (2014 rebranding)","1972-present","Founded 1972 by five former IBM employees; SAP AG became SAP SE in 2014 | status_note=Converted to SAP SE on 7 July 2014; hq_location=Walldorf, Germany; as_of_study_date=1995
+---
+[merged from ENT-BO-002] Strategic partner; designated BusinessObjects 4.0 as sole decision-support tool in Complementary Software Partner Program; acquired Business Objects in 2008
+---
+[merged from ENT-IRP-003] Implicitly referenced as incumbent ERP vendor category leader
+---
+[merged from ENT-SAP] Referenced as major commercial application targeting Sun platforms.
+---
+[merged from ENT-SAP-001] Referenced as major application requiring row-level locking support. SAP later acquired Sybase in 2010.
+---
+[merged from sap] Named as ERP vendor: IBM-Webify described as 'viable adjunct to enterprises that now define their processes using ERP systems such as those from SAP, Oracle, Infor, and Lawson.' Use existing entity ID. | Source: SAP SE remains a major publicly traded enterprise software company (NYSE: SAP).
+---
+[merged from sap] ERP vendor; subject of the longitudinal study","june-1997-abstracts-22a544"
+"sap-america","SAP America Inc.","subsidiary","ERP-software","active","part of SAP SE","1992-present","US subsidiary at 701 Lee Road Wayne PA 19087 | status_note=Continues as SAP America Inc. subsidiary of SAP SE; hq_location=Wayne, PA USA; as_of_study_date=1995","june-1997-abstracts-22a544"
+"sun-microsystems","Sun Microsystems Computer Corporation (SMCC)","information-technology","Enterprise IT Hardware/Software","Acquired by Oracle","Harte-Hanks (2008); Spiceworks Ziff Davis (later)","1911-present","Cited with trademark 'the network is the computer.' Kastner warns Sun: Cisco is angling to provide intelligent network services that have been run on conventional servers. Java development tool also cited. Use existing entity ID. | Source: Oracle acquired Sun Microsystems for $7.4 billion, completed January 2010. https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html; https://en.wikipedia.org/wiki/Acquisition_of_Sun_Microsystems_by_Oracle_Corporation
+---
+[merged from ENT-DOT-004] Key CORBA backer; later acquired by Oracle in 2010
+---
+[merged from ENT-DYS-006] Chose DynaSoft as strategic partner for Sun Security Manager offerings; incorporated BoKS technology
+---
+[merged from ENT-SUN] Founded 1982; acquired by Oracle for $7.4B (net $5.6B) completed January 27, 2010. Created Java, NFS, Solaris, SPARC.
+---
+[merged from e1-04] Acquired Forte Software in 1999. Sun itself acquired by Oracle in January 2010.
+---
+[merged from e2-03] Primary competitor to HP V-Class; Ultra Enterprise 6000/10000 cited as main OLTP/DSS rivals.
+---
+[merged from e90-15] Primary development platform for initial Sybase releases; Sybase advised customers to develop on Sun first.
+---
+[merged from ent-sun-001] r>**T**|**E**|**N**|**T**|**S**| |---|---|---|---|---|---| |Sun Microsystems Inc.|||||72| |Tut Systems, Inc.|||||74| |Ucentric Systems|LLC|||","june-1997-abstracts-22a544"
+"traveling-software","Traveling Software Inc.","company","software-remote-access","active (rebranded)","Laplink Software Inc. (renamed ~2003)","1983-present","Founded 1983 in Bothell WA; renamed Laplink Software circa 2003; still active 2026 as Laplink Software Inc.; current flagship PCmover for Windows migration; partnered with Microsoft (2014 for XP migration) and Intel (2022 Laplink Everywhere)
+---
+[merged from ENT-LAP-001] Founded 1983 in Bellevue WA; pivoted from file transfer/remote control to PC migration software (PCmover); still active as of 2026","june-1997-abstracts-22a544"

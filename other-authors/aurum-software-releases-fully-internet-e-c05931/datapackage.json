@@ -1,0 +1,37 @@
+{
+  "name": "aurum-software-releases-fully-internet-e-c05931",
+  "title": "Aurum Software Releases Fully Internet-Enabled, Component-Based Architecture for AurumFrontOffice",
+  "description": "The profile describes AurumFrontOffice\u2019s redesigned Internet-enabled, component-based architecture, its Microsoft-oriented development and application technologies, and features intended to support customization and integration. Aberdeen Group assesses the architecture\u2019s value for extending enterprises and integrating front-office applications with back-office systems, and argues that competing CIS suppliers risk falling behind if they do not adopt Internet-enabled architectures.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aurum Software Releases Fully Internet-Enabled, Component-Based Architecture for AurumFrontOffice",
+      "path": "https://web.archive.org/web/19981205011644/http://www.aberdeen.com:80/research/comp/profiles/1998/aurum/aurum.htm",
+      "sha1": "c05931ba793c9eb076c4813ca5236b63628784b2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

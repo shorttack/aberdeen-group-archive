@@ -1,0 +1,37 @@
+{
+  "name": "sun-ibm-making-e-business-dollars-and-se-28a9b3",
+  "title": "Sun/IBM - Making E-Business Dollars and Sense",
+  "description": "This profile describes Sun's announced plan to use its sales channels to bring IBM's e-business suites to market, positioning the offering as an alternative to Microsoft's Back Office initiative. It presents the partnership as a competitive move centered on cross-platform reliability and scalability, and as good news for organizations pursuing e-business.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sun/IBM - Making E-Business Dollars and Sense",
+      "path": "https://web.archive.org/web/19990831211352/http://aberdeen.com:80/ab_abstracts/1999/06/06991537.htm",
+      "sha1": "28a9b3886a2b72b788ce38116536c528244519e4"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

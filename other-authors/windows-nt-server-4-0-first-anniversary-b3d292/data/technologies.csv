@@ -1,0 +1,16 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"express-server-for-the-enterprise","Express Server for the Enterprise","platform","Microsoft and NEC","","","unknown","Added 2026-12-29 from windows-nt-server-4-0-first-anniversary-b3d292","windows-nt-server-4-0-first-anniversary-b3d292"
+"ldap","LDAP (Lightweight Directory Access Protocol)","protocol","IETF / University of Michigan","1993-present","emerging","dominant","Aberdeen predicts all proprietary directories headed for extinction as LDAP becomes entrenched; Internet directory standard; core of public infrastructure; security and management backbone.
+---
+[merged from TECH-LDAP] Aberdeen correctly predicted LDAP would become de-facto directory standard for Internet. Now ubiquitous.
+---
+[merged from TECH-NOV-003] Standards-based directory access protocol. LDAPv3 approved December 1997 as proposed Internet standard. Now universal directory protocol.","windows-nt-server-4-0-first-anniversary-b3d292"
+"novell-netware","Novell NetWare / IntranetWare","operating-system","Novell","1983-present","dominant-lan","legacy-unsupported","Dominant workgroup network OS; RISC/Unix suppliers required to provide NetWare interoperability support
+---
+[merged from netware] Long-dominant NOS; IntranetWare version incorporating Internet/extranet connectivity; threatened by NT 5.0.","windows-nt-server-4-0-first-anniversary-b3d292"
+"os2-warp-server","IBM OS/2 Warp Server","platform","IBM","1994-2000","declining","legacy-unsupported","NT Server competitor; IBM continued development after Microsoft exit; lost NOS market battle.","windows-nt-server-4-0-first-anniversary-b3d292"
+"unix-os","Unix (commercial variants)","platform","multiple (HP, IBM, Sun, Compaq)","1969-present","emerging","legacy-supported","C language and Unix cited as software investment protection in Encore systems; now Linux dominates but Unix lineage continues","windows-nt-server-4-0-first-anniversary-b3d292"
+"windows-nt-server-4","Windows NT Server 4.0","operating-system","Microsoft","1996-2000","current","end-of-life","NT platform for which professional services are provided; 5 Ss: scalability/stability/systems mgmt/storage mgmt/security.
+---
+[merged from windows-nt-server-40] Released August 24, 1996; added Windows 95 UI; IIS 2.0; PPTP; DCOM. Succeeded by Windows 2000 Server.","windows-nt-server-4-0-first-anniversary-b3d292"
+"wolfpack","Microsoft Wolfpack (Cluster Server)","application","Microsoft","1996-2008","emerging","legacy-superseded","Became Windows Server Failover Clustering; original Wolfpack limited to 2 nodes; significantly enhanced in later Windows Server releases","windows-nt-server-4-0-first-anniversary-b3d292"

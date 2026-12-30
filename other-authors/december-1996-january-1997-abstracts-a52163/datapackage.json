@@ -1,0 +1,47 @@
+{
+  "name": "december-1996-january-1997-abstracts-a52163",
+  "title": "December 1996 - January 1997 Abstracts",
+  "description": "This page collects short abstracts of Aberdeen Group viewpoints, profiles, strategy profiles, and impact briefs from December 1996 and January 1997. The topics range from Internet development tools, data warehousing, networking, and document management to healthcare systems, e-commerce, and technology transitions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "December 1996 - January 1997 Abstracts",
+      "path": "https://web.archive.org/web/19970604114530/http://www.aberdeen.com:80/abstract/1997/01.htm",
+      "sha1": "a52163b91a527dbe40e80b25f0e4dcdac7e19f1e"
+    },
+    {
+      "title": "Internet Software Development Tools: Marrying Old And New",
+      "path": "https://web.archive.org/web/19980131061816/http://www.aberdeen.com:80/research/abstract/96120183.htm",
+      "sha1": "e1112081c940f78c9b56ece76200092d3820b190"
+    },
+    {
+      "title": "Novell's IntranetWare - Look What You've Got",
+      "path": "https://web.archive.org/web/19981206090122/http://www.aberdeen.com:80/research/abstract/96100143.htm",
+      "sha1": "4e91bc6692528a3ccdc454aaa00e81a5110a1008"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

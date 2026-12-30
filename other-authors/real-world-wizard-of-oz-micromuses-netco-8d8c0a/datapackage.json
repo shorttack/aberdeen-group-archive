@@ -1,0 +1,37 @@
+{
+  "name": "real-world-wizard-of-oz-micromuses-netco-8d8c0a",
+  "title": "Real-World Wizard of Oz \u2014 Micromuse\u2019s Netcool/Impact Gives IT Infrastructure Management a Business Brain",
+  "description": "Aberdeen profiles Micromuse\u2019s Netcool/Impact, a product that connects infrastructure events with business data and rules to help prioritize and automate fault responses. The profile describes its relationship to Netcool/OMNIbus, implementation requirements, target customers, and Aberdeen\u2019s expectations for adoption and business value.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Real-World Wizard of Oz \u2014 Micromuse\u2019s Netcool/Impact Gives IT Infrastructure Management a Business Brain",
+      "path": "https://web.archive.org/web/20000822100421/http://www.micromuse.com:80/products/aberdeenpost.pdf",
+      "sha1": "8d8c0a5217b7d47f8ffa974dec223f5208b63584"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"cis-platform","Customer Interaction Software (CIS)","application","Multiple vendors","1993-present","emerging","active","Aberdeen's term for what became CRM software; encompassed sales, service, helpdesk, field service.
+---
+[merged from cis] Umbrella term for front-office software including SFA, customer support, help desk, field service, marketing automation, sales configuration
+---
+[merged from cis-customer-interaction-software] Aberdeen's umbrella term for front-office business applications; the category was subsequently renamed CRM (Customer Relationship Management) by Siebel, Gartner, and the analyst community; CIS as a term is now obsolete though the underlying capabilities persist in modern CRM platforms.
+---
+[merged from customer-interaction-software] Category term evolved into CRM; largely superseded by Salesforce cloud CRM paradigm
+---
+[merged from tech-cis] Umbrella term for client-server apps for customer acquisition and retention; includes customer support, helpdesk, telemarketing, SFA","serviceware-inc-acdf14"
+"knowledge-pak-architect","Knowledge-Pak Architect","application","ServiceWare","","","unknown","Added 2026-12-29 from serviceware-inc-acdf14","serviceware-inc-acdf14"
+"knowledge-pak-complete-suite-for-saps-r-3","Knowledge-Pak Complete Suite for SAP's R/3","application","ServiceWare","","","unknown","Added 2026-12-29 from serviceware-inc-acdf14","serviceware-inc-acdf14"
+"knowledge-pak-desktop-suite","Knowledge-Pak Desktop Suite","application","ServiceWare","","","unknown","Added 2026-12-29 from serviceware-inc-acdf14","serviceware-inc-acdf14"
+"knowledge-pak-network-suite","Knowledge-Pak Network Suite","application","ServiceWare","","","unknown","Added 2026-12-29 from serviceware-inc-acdf14","serviceware-inc-acdf14"
+"knowledge-pak-self-support-suite","Knowledge-Pak Self-Support Suite","application","ServiceWare","","","unknown","Added 2026-12-29 from serviceware-inc-acdf14","serviceware-inc-acdf14"
+"knowledge-pak-viewer","Knowledge-Pak Viewer","application","ServiceWare","","","unknown","Added 2026-12-29 from serviceware-inc-acdf14","serviceware-inc-acdf14"
+"knowledge-paks","Knowledge-Paks","application","ServiceWare","","","unknown","Added 2026-12-29 from serviceware-inc-acdf14","serviceware-inc-acdf14"

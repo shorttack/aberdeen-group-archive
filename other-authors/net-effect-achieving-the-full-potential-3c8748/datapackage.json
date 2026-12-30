@@ -1,0 +1,37 @@
+{
+  "name": "net-effect-achieving-the-full-potential-3c8748",
+  "title": "Net Effect: Achieving the Full Potential of E-Business Through Customer Care",
+  "description": "The profile presents Net Effect as an e-service supplier offering personalized customer care through text-based messaging and analysis of customer interactions. It highlights the NEware solution and Net Effect\u2019s process-oriented approach to Web-based service as ways to make e-business deployments more responsive.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Net Effect: Achieving the Full Potential of E-Business Through Customer Care",
+      "path": "https://web.archive.org/web/19991129035402/http://www.aberdeen.com:80/ab_abstracts/1999/10/10991490.htm",
+      "sha1": "3c874837f9cd5b81644bfe90e9ebbe5a34bc12d8"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

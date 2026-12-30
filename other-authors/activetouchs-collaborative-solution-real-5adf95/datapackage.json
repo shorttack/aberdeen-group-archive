@@ -1,0 +1,42 @@
+{
+  "name": "activetouchs-collaborative-solution-real-5adf95",
+  "title": "ActiveTouch's Collaborative Solution: Real-Time Customer Service For Real-Time Results",
+  "description": "The profile describes ActiveTouch's Web-based, real-time collaborative solution, including application, document and presentation sharing, Web touring, forms completion, telephone integration, workflow and message management. It presents ActiveMeetings as a product and describes modular services for integration into Web-based customer-care solutions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ActiveTouch's Collaborative Solution: Real-Time Customer Service For Real-Time Results",
+      "path": "https://web.archive.org/web/19990508051606/http://www.aberdeen.com:80/ab_abstracts/1998/09/09981039.htm",
+      "sha1": "5adf95c1fd2a9740684479d242c1790b2a6f96b7"
+    },
+    {
+      "title": "ActiveTouch's Collaborative Solution: Real-Time Customer Service For Real-Time Results",
+      "path": "https://web.archive.org/web/19981205225206/http://www.aberdeen.com:80/research/abstract/09981039.htm",
+      "sha1": "a2fb5064c37269a76837012bf2c692e76ffca703"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

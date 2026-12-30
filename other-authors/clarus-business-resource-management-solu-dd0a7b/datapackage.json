@@ -1,0 +1,37 @@
+{
+  "name": "clarus-business-resource-management-solu-dd0a7b",
+  "title": "Clarus' Business Resource Management Solution Supports Proactive Management of the Business",
+  "description": "The brief describes Business Resource Management (BRM) as automation for continuous planning, control, and analysis of operational resources. It says Clarus Corporation is positioned to support this vision through a solution integrating Internet-based process control systems with back-office budgeting and analysis tools.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clarus' Business Resource Management Solution Supports Proactive Management of the Business",
+      "path": "https://web.archive.org/web/19991012095303/http://aberdeen.com:80/ab_abstracts/1999/02/02991368.htm",
+      "sha1": "dd0a7bcdbe34f075c7088b576f2cd1f648718ffa"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

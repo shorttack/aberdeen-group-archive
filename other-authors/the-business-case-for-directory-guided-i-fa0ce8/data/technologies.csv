@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"directory-services","Directory Services (LDAP/X.500)","systems-software","multiple","1990s-present","mainstream","mainstream","Key NOS Internet Infrastructure component; Novell DNS, Active Directory, LDAP; critical service Internet requires","the-business-case-for-directory-guided-i-fa0ce8"

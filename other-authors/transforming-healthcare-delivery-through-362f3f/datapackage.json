@@ -1,0 +1,42 @@
+{
+  "name": "transforming-healthcare-delivery-through-362f3f",
+  "title": "Transforming Healthcare Delivery through Advanced Information Management",
+  "description": "The report describes how healthcare providers are under pressure to reduce costs and improve care, and presents integrated clinical and administrative information as a way to support those goals. It introduces Information Management Applications and outlines the report\u2019s intended coverage of healthcare information systems, technologies, suppliers, and purchasing concerns.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transforming Healthcare Delivery through Advanced Information Management",
+      "path": "https://web.archive.org/web/19970108185615/http://www.aberdeen.com:80/secure/reports/healthca.htm",
+      "sha1": "362f3f0986a1ca707620dcfc2c3237896f698d4a"
+    },
+    {
+      "title": "Transforming Healthcare Delivery through Advanced Information Management",
+      "path": "https://web.archive.org/web/19980131053804/http://www.aberdeen.com:80/research/reports/healthca.htm",
+      "sha1": "588298ff8aced4a77cd0b376df818ba62d1bb455"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

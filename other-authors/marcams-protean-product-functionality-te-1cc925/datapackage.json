@@ -1,0 +1,37 @@
+{
+  "name": "marcams-protean-product-functionality-te-1cc925",
+  "title": "Marcam's Protean: Product, Functionality, Technology.",
+  "description": "The profile presents Marcam's Protean Release 3 as a complete ERP suite for process manufacturers, highlighting Customer Order Management and a GUI intended to simplify complex transactions. It also praises the suite's industry-specific scope and the flexibility of its object-oriented components.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marcam's Protean: Product, Functionality, Technology.",
+      "path": "https://web.archive.org/web/19981203075027/http://www.aberdeengroup.com:80/research/abstract/98050118.htm",
+      "sha1": "1cc92582dde5433d86ed3b78e5dcd5e5f29a9cfa"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

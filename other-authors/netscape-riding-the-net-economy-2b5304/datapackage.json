@@ -1,0 +1,37 @@
+{
+  "name": "netscape-riding-the-net-economy-2b5304",
+  "title": "Netscape - Riding The Net Economy",
+  "description": "The profile presents Netscape\u2019s plan to build on its website traffic and Internet software to establish an Internet business portal and pursue a broader online business model. Aberdeen views the strategy favorably while identifying its success as dependent on winning enterprise professionals and SOHO users.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Netscape - Riding The Net Economy",
+      "path": "https://web.archive.org/web/19981202175806/http://www.aberdeen.com:80/research/abstract/98050130.htm",
+      "sha1": "2b530446c27f26a72b9b2abadf5cbdea3f28aa0d"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "consolidation-in-the-security-industry-s-a5117b",
+  "title": "Consolidation in the Security Industry: Survival of the Fittest, with a Twist!",
+  "description": "The brief reports that established information security suppliers have dissolved or been pushed into acquisitions alongside less-established brands. It forecasts continued mergers and acquisitions in 1999, new category leaders and disappearing established brands in 1999 and 2000, and consolidation spreading to other technology and service sectors.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Consolidation in the Security Industry: Survival of the Fittest, with a Twist!",
+      "path": "https://web.archive.org/web/19991111145352/http://aberdeen.com:80/ab_abstracts/1998/11/acqimp.htm",
+      "sha1": "a5117bcf2b62cb5cbe4d5f9e3681593febf6c0b3"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

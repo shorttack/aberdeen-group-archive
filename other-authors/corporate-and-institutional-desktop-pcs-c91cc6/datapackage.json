@@ -1,0 +1,37 @@
+{
+  "name": "corporate-and-institutional-desktop-pcs-c91cc6",
+  "title": "Corporate and Institutional Desktop PCs: The Pentium III Versus Celeron Processor Decision",
+  "description": "This white paper examines the choice between Celeron and Pentium III processors for corporate and institutional desktop PCs. It aims to help IS decision-makers match processors to business, user, and application requirements, including users whose needs fall between the two processor groups.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Corporate and Institutional Desktop PCs: The Pentium III Versus Celeron Processor Decision",
+      "path": "https://web.archive.org/web/19991023040518/http://aberdeen.com:80/ab_abstracts/1999/05/05991517.htm",
+      "sha1": "c91cc6e7c52b6700aa62800d149fc6f230cc1d1a"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

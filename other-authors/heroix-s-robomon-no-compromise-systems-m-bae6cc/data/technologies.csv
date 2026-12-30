@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"robomon","RoboMon","application","Heroix Corporation","","","unknown","Added 2026-12-29 from heroix-s-robomon-no-compromise-systems-m-bae6cc","heroix-s-robomon-no-compromise-systems-m-bae6cc"
+"systems-management-software","Systems Management Software","application","multiple","1990-","emerging","current","Cited as future source of application-level failover improvement
+---
+[merged from systems-management] CA Unicenter was flagship systems management platform; part of ITRM ecosystem","heroix-s-robomon-no-compromise-systems-m-bae6cc"

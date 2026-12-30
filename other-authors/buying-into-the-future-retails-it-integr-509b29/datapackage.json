@@ -1,0 +1,37 @@
+{
+  "name": "buying-into-the-future-retails-it-integr-509b29",
+  "title": "Buying into the Future -- Retail's IT Integration Imperative",
+  "description": "This announcement summarizes an Aberdeen report on retail IT integration, describing retailers' legacy infrastructure and supply-chain challenges. It outlines three integration approaches\u2014ERP, inter-application linkage, and operating-system interfaces\u2014and presents integration as a step toward broader changes in retail IT.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Buying into the Future -- Retail's IT Integration Imperative",
+      "path": "https://web.archive.org/web/19981202122306/http://www.aberdeengroup.com:80/hottopics/retail.htm",
+      "sha1": "509b29002a12077e6fe7134420a4bbd06d1369f5"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

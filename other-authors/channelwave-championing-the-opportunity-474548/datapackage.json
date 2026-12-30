@@ -1,0 +1,37 @@
+{
+  "name": "channelwave-championing-the-opportunity-474548",
+  "title": "ChannelWave: Championing the Opportunity for Partner Relationship Management Solutions",
+  "description": "The profile presents Partner Relationship Management (PRM) as a new category addressing channel-specific business needs. It characterizes ChannelWave as an early leader, citing its product and early customer successes as evidence of efficacy.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ChannelWave: Championing the Opportunity for Partner Relationship Management Solutions",
+      "path": "https://web.archive.org/web/19991127120723/http://www.aberdeen.com:80/ab_abstracts/1999/10/10991620.htm",
+      "sha1": "474548949088a0f55a43847d71528759e60f5fd8"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

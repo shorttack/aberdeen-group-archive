@@ -1,0 +1,47 @@
+{
+  "name": "cas-opal-jewel-in-the-legacy-crown-8d0c1e",
+  "title": "CA\u2019s Opal: Jewel in the Legacy Crown",
+  "description": "The profile describes Opal 2.0 as a Windows-based environment for creating graphical interfaces to host applications, integrating data, and deploying applications through browser and Java clients. It outlines the product\u2019s modules and benefits, compares its differentiators with competing approaches, and gives Aberdeen\u2019s conclusions about its usefulness and price.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CA\u2019s Opal: Jewel in the Legacy Crown",
+      "path": "https://web.archive.org/web/19991010230019/http://www.cai.com:80/products/addbm/opal/aberdeen/body.htm",
+      "sha1": "8d0c1eb2cbe4ee25505516931da3143a4148025d"
+    },
+    {
+      "title": "CA\u2019s Opal: Jewel in the Legacy Crown",
+      "path": "https://web.archive.org/web/19980205084854/http://www.cai.com:80/products/addbm/opal/aberdeen/body.htm",
+      "sha1": "4145d7e113e27777772fcee3a2cca072bacbbd8a"
+    },
+    {
+      "title": "CA\u2019s Opal: Jewel in the Legacy Crown",
+      "path": "https://web.archive.org/web/19980502045550/http://www.cai.com:80/products/addbm/opal/aberdeen/body.htm",
+      "sha1": "b3a02ed6e70b0ee228bb3ceccdb5882851507b97"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

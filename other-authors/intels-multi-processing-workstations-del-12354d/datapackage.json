@@ -1,0 +1,37 @@
+{
+  "name": "intels-multi-processing-workstations-del-12354d",
+  "title": "Intel's Multi-Processing Workstations: Delivering Real, Affordable Performance Benefits - Now",
+  "description": "This brief argues that Intel-based multiprocessor workstations offer measurable performance and productivity benefits at prices that can be justified. It presents benchmark gains, processor pricing and payback claims, software support, and Aberdeen's advice to evaluate multiprocessor systems for upcoming workstation purchases.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Intel's Multi-Processing Workstations: Delivering Real, Affordable Performance Benefits - Now",
+      "path": "https://web.archive.org/web/19990127131732/http://www.aberdeengroup.com:80/research/comp/impacts/1998/09981043/09981043.htm",
+      "sha1": "12354d55adce823d3f555eb6b886ecf15eb69168"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

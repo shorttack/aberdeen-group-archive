@@ -1,0 +1,37 @@
+{
+  "name": "the-unisys-metamorphosis-6a9ef3",
+  "title": "The Unisys Metamorphosis",
+  "description": "Aberdeen reviews Unisys\u2019s product and solutions strategy, contrasting its earlier financial and organizational problems with its improved financial condition, product realignment, and expanded professional services organization. It concludes that choosing Unisys as a trusted partner is now justifiable.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Unisys Metamorphosis",
+      "path": "https://web.archive.org/web/19990831174912/http://aberdeen.com:80/ab_abstracts/1998/12/12981251.htm",
+      "sha1": "6a9ef30bea2c94c37d3ff25bb984710d323b2766"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"h1","H1","hardware","MIPS Group","","emerging","unknown","Added 2026-12-29 from sgis-mips-group-defines-business-strateg-13d9c2","sgis-mips-group-defines-business-strateg-13d9c2"
+"h2","H2","hardware","MIPS Group","","emerging","unknown","Added 2026-12-29 from sgis-mips-group-defines-business-strateg-13d9c2","sgis-mips-group-defines-business-strateg-13d9c2"
+"ia-64","Intel IA-64 Architecture (Merced)","platform","Intel/HP","1999-2017","emerging","legacy-unsupported","First 64-bit Intel family; Merced is upcoming; Aberdeen expects 5+ year conversion timeline; key market inflection point
+---
+[merged from ia-64-merced] Microsoft planned 64-bit NT 5.0 for IA-64; Itanium released 2001 but never achieved mass market; discontinued 2021
+---
+[merged from intel-ia64] 64-bit architecture co-developed with HP; scheduled late 1999; Aberdeen predicts 5-year IA-32 to IA-64 transition.
+---
+[merged from t2-05] HP anticipated Merced integration for 1999 V-Class. Merced (Itanium) shipped 2001, not 1999. Itanium ultimately failed to displace x86-64; discontinued 2021.
+---
+[merged from t3-05] HP co-developed Merced with Intel; expected early access advantage. Itanium shipped 2001; discontinued 2021 after failing to displace x86-64.","sgis-mips-group-defines-business-strateg-13d9c2"
+"mips-v","MIPS V","platform","MIPS Group","","","unknown","Added 2026-12-29 from sgis-mips-group-defines-business-strateg-13d9c2","sgis-mips-group-defines-business-strateg-13d9c2"
+"pentium","Pentium","hardware","Intel","","","unknown","Added 2026-12-29 from sgis-mips-group-defines-business-strateg-13d9c2","sgis-mips-group-defines-business-strateg-13d9c2"
+"powerpc","PowerPC / Power Macintosh architecture","processor-architecture","IBM / Motorola / Apple (AIM alliance)","1991-2006 on Mac","pre-release","discontinued-in-Mac-2006","Next-gen CPU for RS/6000; users delaying AIX upgrade were coupling OS+HW upgrade — a high-risk approach per Aberdeen","sgis-mips-group-defines-business-strateg-13d9c2"
+"r10000","R10000","hardware","MIPS Group","","growth","unknown","Added 2026-12-29 from sgis-mips-group-defines-business-strateg-13d9c2","sgis-mips-group-defines-business-strateg-13d9c2"
+"r12000","R12000","hardware","MIPS Group","","emerging","unknown","Added 2026-12-29 from sgis-mips-group-defines-business-strateg-13d9c2","sgis-mips-group-defines-business-strateg-13d9c2"
+"r5000","R5000","hardware","MIPS Group","","","unknown","Added 2026-12-29 from sgis-mips-group-defines-business-strateg-13d9c2","sgis-mips-group-defines-business-strateg-13d9c2"
+"windows-ce","Microsoft Windows CE","operating-system","Microsoft","1996-2013","emerging","end-of-life","Microsoft embedded OS; basis of Pocket PC, Windows Mobile, Windows Phone 7; superseded by Windows Phone 8 (NT kernel) 2012; support ended 2023","sgis-mips-group-defines-business-strateg-13d9c2"

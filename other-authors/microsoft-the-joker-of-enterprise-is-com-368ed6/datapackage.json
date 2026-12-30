@@ -1,0 +1,37 @@
+{
+  "name": "microsoft-the-joker-of-enterprise-is-com-368ed6",
+  "title": "Microsoft: The Joker of Enterprise IS Computing",
+  "description": "Aberdeen evaluates Microsoft's push to position Windows NT and BackOffice for enterprise production computing, arguing that the products' current capabilities do not match the company's marketing claims. The viewpoint examines reliability, compatibility, support, and supplier-relationship concerns, and urges decision makers to evaluate Microsoft products against alternatives rather than rely on the Microsoft brand.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft: The Joker of Enterprise IS Computing",
+      "path": "https://web.archive.org/web/19981207053131/http://www.aberdeen.com:80/research/comp/viewpnts/1997/v10n20/97090178.htm",
+      "sha1": "368ed6cc39631823d5eb8c8aa18cf790aa722a5b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

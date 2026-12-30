@@ -1,0 +1,42 @@
+{
+  "name": "blowing-the-doors-off-planning-limitatio-be66a3",
+  "title": "Blowing the Doors Off Planning Limitations: i2 Exploits Compaq's Digital Alpha 64-bit VLM",
+  "description": "This profile frames the shift from make-to-stock to make-to-order strategies and the potential operational and financial benefits of better supply-chain management. It introduces a report examining i2 Technologies' RHYTHM APS suite alongside Compaq's Digital Alpha, Alpha chip, and 64-bit Digital UNIX environment.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blowing the Doors Off Planning Limitations: i2 Exploits Compaq's Digital Alpha 64-bit VLM",
+      "path": "https://web.archive.org/web/19991128065724/http://www.aberdeen.com:80/ab_abstracts/1998/08/08981008.htm",
+      "sha1": "be66a33252c47d02d046f8742fc72240d7335d9b"
+    },
+    {
+      "title": "Blowing the Doors Off Planning Limitations: i2 Exploits Compaq's Digital Alpha 64-bit VLM",
+      "path": "https://web.archive.org/web/19981205140750/http://www.aberdeen.com:80/research/abstract/08981008.htm",
+      "sha1": "aa73684161644fefae259406e51a5e945ee4faf9"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

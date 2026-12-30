@@ -1,0 +1,37 @@
+{
+  "name": "oracle-application-server-4-0-a-keystone-4b8d5e",
+  "title": "Oracle Application Server 4.0:A Keystone for the Web-Enterprise Bridge",
+  "description": "This profile assesses Oracle Application Server 4.0 as an enterprise application server and part of Oracle\u2019s Network Computing Architecture. It evaluates the product\u2019s scalability, interoperability, reliability, transaction management, development support, security, cost, and fit within Oracle\u2019s broader infrastructure strategy.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oracle Application Server 4.0: A Keystone for the Web-Enterprise Bridge",
+      "path": "https://web.archive.org/web/19981203114609/http://www.aberdeen.com:80/research/comp/profiles/1998/08981021/08981021.htm",
+      "sha1": "4b8d5e7ca70ee54bbbfa07670e496a585ab65e84"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

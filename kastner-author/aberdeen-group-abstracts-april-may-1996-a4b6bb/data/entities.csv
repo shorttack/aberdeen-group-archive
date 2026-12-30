@@ -1,0 +1,180 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"aberdeen-group","Aberdeen Group / Aberdeen Laboratories","market-research","technology research / industry analysis","acquired-by-harte-hanks","Harte-Hanks (Sep 2006) -> Halyard Capital (Apr 2015) -> Spiceworks Ziff Davis (Dec 2020)","1988-2001 (original); rebranded multiple times","Publisher; community of Global 5000 executives; 100,000+ research members in 36+ countries; affiliate research channel partners with total reach >1M value chain executives. | Source: Aberdeen Group acquired by Harte-Hanks in September 2006, then sold to Halyard Capital in April 2015, then acquired by Spiceworks Ziff Davis in December 2020. https://www.mrweb.com/drno/news5946.htm; https://www.pehub.com/spiceworks-ziff-davis-buys-aberdeen/; https://en.wikipedia.org/wiki/Aberdeen_Strategy_and_Research
+---
+[merged from ENT-ABD-001] Published this independent case study. Aberdeen OnSite Analyst conducted multi-month on-site interviews. Received background from Microsoft competitors.
+---
+[merged from ENT-BO-013] Publisher of study
+---
+[merged from ENT-DOT-001] Aberdeen Group published this Technology Viewpoint; later acquired by Harte-Hanks in 2001 and subsequently rebranded
+---
+[merged from ENT-DR-004] Publisher of study; Boston-based IT research firm
+---
+[merged from ENT-DYF-002] Publisher of this vendor profile
+---
+[merged from ENT-DYS-015] Publisher of this profile
+---
+[merged from ENT-EC-001] Publisher of this white paper
+---
+[merged from ENT-HP-007] Publisher of study; Boston-based IT research firm
+---
+[merged from ENT-I2O-008] Publisher of the study
+---
+[merged from ENT-INS-003] Publisher of the study
+---
+[merged from ENT-IRP-001] Publisher of the study; Boston-based IT analyst firm
+---
+[merged from ENT-KD1-002] Publisher of the profile study
+---
+[merged from ENT-KOD-009] Publisher of the study
+---
+[merged from ENT-LAP-003] Publisher of the impact brief
+---
+[merged from ENT-LUC-005] Publisher of the impact brief
+---
+[merged from ENT-MC-003] Publisher of the study
+---
+[merged from ENT-OBJ-003] Author of impact report. Patricia Borns was the analyst.
+---
+[merged from ENT-PS-013] Publisher of this profile
+---
+[merged from ENT-SB-009] Publisher of study
+---
+[merged from ENT-SGI-007] Publisher of the study
+---
+[merged from ENT-XED-004] Publisher of the white paper
+---
+[merged from aberdeen-group-publisher] role_in_study=publisher; status_notes=Publisher of the study; same as ENT001; hq_country=US
+---
+[merged from e1-02] Aberdeen Group acquired by Harte-Hanks in 2001; brand continued under various owners.
+---
+[merged from e4-04] Author of study.
+---
+[merged from e5-04] Author of study.
+---
+[merged from e89-02] Boston-based IT research and consulting firm; principals: Casale, Kastner, Logan, Willmott.
+---
+[merged from e90-02] Survey conducted from Aberdeen's Boston office at 92 State Street.
+---
+[merged from e91-02] Boston office at 92 State Street; Peter Kastner as interviewer/author.
+---
+[merged from enc-02] Boston-based IT consulting and research firm; principals include Kastner, Casale, Logan, Willmott.
+---
+[merged from ent-aberdeen] Publisher of this study; acquired by Harte-Hanks 2001; brand continued under various owners
+---
+[merged from ent-irp-002] *==> picture [390 x 293] intentionally omitted <==**  _1995 Aberdeen Group Inc._   _1_   **==> picture [390 x 293] intentionally omitted <=","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"attachmate","Attachmate Corporation","company","terminal-emulation-software","acquired","Micro Focus (2014) -> OpenText (2023)","1982-2014","Maker of Kea! terminal emulator, bundled with Multia as an Information Access product","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"baan-company","The Baan Company N.V.","company","enterprise-software","acquired","Invensys (2000) -> SSA Global (2003) -> Infor Global Solutions (2006)","1978-2000","5% ERP market share; founded 1978; dual HQ Putten Netherlands and Reston VA (moved from Menlo Park CA); 2,800 systems in 4,800 sites; manufacturing focus
+---
+[merged from baan] CTP client and partner; ERP leader in selected verticals; moving rapidly to extend supply chain; ahead of SAP in some innovation areas
+---
+[merged from baan-co] Annuncio||||46| |Applix||||48| |Axios Systems, Ltd.||||50| |Baan Company||||52|    Aberdeen _Group_ ii   Aberdeen _Group_   ## **Man
+---
+[merged from baan-corporation] Founded Barneveld Netherlands 1978; went public 1995; peaked ~$3B market cap 1997; 7 consecutive quarterly losses 1998-1999; sold to Invensys for $700M June 2000; Invensys sold to SSA Global for $135M June 2003; SSA merged into Infor 2006","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"bay-networks","Bay Networks, Inc.","company","enterprise-networking","acquired","Nortel Networks (1998) -> Avaya (2009, enterprise business)","1994-1998","Referenced in report as a networking vendor adding routing intelligence to switches; formed by merger of Synoptics and Wellfleet (1994); acquired by Nortel Networks for $9.1B (1998); Nortel ultimately failed; Bay Networks assets dispersed.","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"data-general-corporation","Data General Corporation","company","enterprise-computing","acquired","EMC Corporation","1968-1999","America Global Logo Partner|Irving, Susan|Profile|| |May-96|Data General Corporation|Sakakeeny, Bob|Profile|| |May-96|Bull Enterprise Informatio
+---
+[merged from data-general] Early compensation scheme skewed to customer payment; turned salesmen into 'dunning agents'; ensured initial months of quarter spent collecting rather than selling. Stock price $40 at publication.","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"dataware-technologies","Dataware Technologies","company","document-management","unknown","","","Added 2026-12-29 from aberdeen-group-abstracts-april-may-1996-a4b6bb","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"dun-bradstreet-software","Dun & Bradstreet Software","company","ERP-software","acquired","Geac Computer Corporation","1987-1998","High-end ERP competitor; sold to Geac in 1998
+---
+[merged from DB-SOFTWARE] Formed by merger of McCormack & Dodge and Management Science America in 1990. Divested by Dun & Bradstreet Corp and acquired by Geac Computer in 1998. Geac abandoned SmartStream manufacturing module in 1997.","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"gradient-technologies","Gradient Technologies","company","software","unknown","","","Added 2026-12-29 from aberdeen-group-abstracts-april-may-1996-a4b6bb","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"great-plains-software","Great Plains Software Inc.","company","ERP / CRM Software","dissolved","Microsoft Business Solutions (acquired 2001); Microsoft Dynamics GP","1981-2000","Well-known ERP supplier; introduced ServiceAdvantage Suite in 1997 for field service; targets firms with $25-$500M service revenues; key advantage: ERP integration
+---
+[merged from great-plains] tries|Maynard, Jack|Profile|| |---|---|---|---|---| |Jan-97|Great Plains Software:  A Far-Reaching Internet Strategy Raises the Bar for All<b","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"groupe-bull","Groupe Bull","company","computing/mainframe","acquired","Acquired by Atos SE in October 2014 for €620M (~$844M)","1931-2014","French IT company; Bull Enterprise Information Systems division created Sagister; 1995 revenue FF 26,656M, first profit since 1988
+---
+[merged from bull-sa] Listed as supplier in the Platforms Group practice (European OEM)","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"ibm","IBM (International Business Machines)","information-technology","Enterprise IT Hardware/Software/Services","active","","1911-present","Primary competitive target; Mercury acquisition takes HP 'a giant step closer to competing on a level playing field with IBM'; IBM's positive growth/financial performance in SOA area cited; IBM Tivoli is ESM competitor; IBM Rational in governance; IBM System z mainframe relevant to large enterprises. | Source: IBM (International Business Machines) remains a major publicly traded technology company (NYSE: IBM).
+---
+[merged from ENT-BO-009] Data Mining Initiative partner (Intelligent Miner product)
+---
+[merged from ENT-IBM] Referenced as competitor in commercial Unix server market.
+---
+[merged from ENT-IBM-001] Original OS/2 developer. The Company had 12,000 IBM OS/2-based call center clients replaced by NT under the 1995 mandate.
+---
+[merged from ENT-IBM-002] Cited as competitor in enterprise networking market.
+---
+[merged from ENT-IBM-OS2] OS/2 Warp Server mentioned as secondary competitive threat to NetWare; OS/2 ultimately lost to NT.
+---
+[merged from ENT-MC-002] Acquired Informix Software database division in 2001; continued Informix product line
+---
+[merged from ENT-NOV-004] Maker of DCE Directory and Security Server; competitor to NDS. Also partnered with Novell on ManageWise/Unicenter integration.
+---
+[merged from ENT-O2-003] Acquired Informix Software (including O2 lineage) for $1B in 2001. DB2 became the consolidated IBM database platform.
+---
+[merged from e2-04] RS/6000 SP cited as competitive MPP option; IBM mainframe Parallel Sysplex compared to EPS40.
+---
+[merged from e3-05] $76B revenue in 1997. Cited as competing with HP for enterprise NT; also offered Lotus Notes/Domino as Exchange alternative.
+---
+[merged from e4-01] $76B revenue in 1997. VisualAge IDE family eventually discontinued 2007; Eclipse framework derived from VisualAge ME.
+---
+[merged from e5-01] Business Intelligence Family products evolved through various transitions. Cognos acquired 2007 became IBM Analytics. Intelligent Miner discontinued ~2010.
+---
+[merged from e89-03] AS/400 launched June 1988; RAMP-C benchmark used to compare with HP.
+---
+[merged from e91-03] Dominant enterprise PC platform; IBM PS/2 and IBM PC architecture cited by >80% of MIS as standard.
+---
+[merged from enc-03] IBM 3090 mainframe was the dominant OLTP platform in 1988 at high-end; Series 3090-180J cited at ~40 TPS.
+---
+[merged from ibm-corp] ....................................................... 112 IBM Corporation ...........................................................
+---
+[merged from ibm-corporation] Cited in multiple practice definitions: EAS (OEM with Big-5-rivaling business strategic planning services), Platform Infrastructure (AS/400 and mainframe coverage), Platforms Group supplier
+---
+[merged from ibm-linux] Major Linux adopter and contributor; Unix/AIX platform also referenced as displacement target","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"jyacc-inc","JYACC, Inc.","company","software","unknown","","","Added 2026-12-29 from aberdeen-group-abstracts-april-may-1996-a4b6bb","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"metrix-inc","Metrix Inc.","company","Field Service Management Software","dissolved","unknown","1990-2000s","Products: OpenUPTIME (1990, 175 sites, 45000 users) and MESA (Metrix Enterprise Service Automation, announced Jan 1998); field service origin
+---
+[merged from ent-metrix] **==> picture [189 x 20] intentionally omitted <==**  ## **Metrix**   At Metrix, our promise is to Advance Your Service. We d","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"ncr-corporation","NCR Corporation","software-vendor","Enterprise IT Hardware/Data Warehousing","active (split)","Spun out of AT&T 1996; later split NCR/NCR Voyix 2023","1884-present","Subject company; acquired by AT&T 1991; spun off 1996 as independent NCR; at time of study selling NT-based HATP servers; exited commodity server market post-2000; split into NCR Voyix (digital commerce) and NCR Atleos (ATM/banking) in 2023
+---
+[merged from ncr] Added NT value in systems management and transaction processing but AT&T split raised long-term viability questions
+---
+[merged from ncr-corp] Dayton OH; spun off from AT&T 1996; banking/retail systems","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"red-brick-systems","Red Brick Systems","company","database-software","acquired","Red Brick -> IBM Informix -> IBM","1986-1999","Information Advantage's database partner for Relational OLAP; acquired by Informix 1999
+---
+[merged from ent-red-brick] Data warehousing software listed in Figure 2; acquired by Informix 1999
+---
+[merged from red-brick] Specialist in RDBMS for decision support/data warehousing; small struggling company; pre-calculated joins","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"sap-ag","SAP AG (later SAP SE)","corporation","enterprise-resource-planning","active (renamed SAP SE)","SAP SE (2014 rebranding)","1972-present","Founded 1972 by five former IBM employees; SAP AG became SAP SE in 2014 | status_note=Converted to SAP SE on 7 July 2014; hq_location=Walldorf, Germany; as_of_study_date=1995
+---
+[merged from ENT-BO-002] Strategic partner; designated BusinessObjects 4.0 as sole decision-support tool in Complementary Software Partner Program; acquired Business Objects in 2008
+---
+[merged from ENT-IRP-003] Implicitly referenced as incumbent ERP vendor category leader
+---
+[merged from ENT-SAP] Referenced as major commercial application targeting Sun platforms.
+---
+[merged from ENT-SAP-001] Referenced as major application requiring row-level locking support. SAP later acquired Sybase in 2010.
+---
+[merged from sap] Named as ERP vendor: IBM-Webify described as 'viable adjunct to enterprises that now define their processes using ERP systems such as those from SAP, Oracle, Infor, and Lawson.' Use existing entity ID. | Source: SAP SE remains a major publicly traded enterprise software company (NYSE: SAP).
+---
+[merged from sap] ERP vendor; subject of the longitudinal study","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"stampede-technologies-inc","Stampede Technologies, Inc.","company","networking-software","unknown","","","Added 2026-12-29 from aberdeen-group-abstracts-april-may-1996-a4b6bb","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"sun-microsystems","Sun Microsystems Computer Corporation (SMCC)","information-technology","Enterprise IT Hardware/Software","Acquired by Oracle","Harte-Hanks (2008); Spiceworks Ziff Davis (later)","1911-present","Cited with trademark 'the network is the computer.' Kastner warns Sun: Cisco is angling to provide intelligent network services that have been run on conventional servers. Java development tool also cited. Use existing entity ID. | Source: Oracle acquired Sun Microsystems for $7.4 billion, completed January 2010. https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html; https://en.wikipedia.org/wiki/Acquisition_of_Sun_Microsystems_by_Oracle_Corporation
+---
+[merged from ENT-DOT-004] Key CORBA backer; later acquired by Oracle in 2010
+---
+[merged from ENT-DYS-006] Chose DynaSoft as strategic partner for Sun Security Manager offerings; incorporated BoKS technology
+---
+[merged from ENT-SUN] Founded 1982; acquired by Oracle for $7.4B (net $5.6B) completed January 27, 2010. Created Java, NFS, Solaris, SPARC.
+---
+[merged from e1-04] Acquired Forte Software in 1999. Sun itself acquired by Oracle in January 2010.
+---
+[merged from e2-03] Primary competitor to HP V-Class; Ultra Enterprise 6000/10000 cited as main OLTP/DSS rivals.
+---
+[merged from e90-15] Primary development platform for initial Sybase releases; Sybase advised customers to develop on Sun first.
+---
+[merged from ent-sun-001] r>**T**|**E**|**N**|**T**|**S**| |---|---|---|---|---|---| |Sun Microsystems Inc.|||||72| |Tut Systems, Inc.|||||74| |Ucentric Systems|LLC|||","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"unisys","Unisys Corporation","corporation","Information technology / enterprise computing","active","[none]","1986-present","Technology services and solutions company; Unisys Way, Blue Bell PA; 3D Visible Enterprise approach | Source: Unisys Corporation remains active as a publicly traded IT services company (NYSE: UIS). https://www.unisys.com
+---
+[merged from unisys-corporation] era Networks, Inc.|||||155| |UltraDNS Corporation|||||158| |Unisys Corporation|||||160| |VastVideo, Inc.|||||163| |Virage|||||165| |Visual","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"vantive-corporation","The Vantive Corporation","company","CRM Software","dissolved","PeopleSoft (acquired 1999)","1992-1999","| ||Update Marketing, Inc.|||||183| ||UpShot.com|||||185| ||The Vantive Corporation|||||187|    Aberdeen _Group_ v   Aberdeen _Group_   ## **Ma
+---
+[merged from ent-vantive] Update Marketing, Inc.|||||183| ||UpShot.com|||||185| ||The Vantive Corporation|||||187|    Aberdeen _Group_ v   Aberdeen _Group_   ## **Ma
+---
+[merged from vantive-corp] Founded 1990 as ProActive Software; CRM/call center/help desk vendor; acquired by PeopleSoft in $433M stock deal (December 1999); PeopleSoft acquired by Oracle for $10.3B (2004); Vantive brand dissolved.","aberdeen-group-abstracts-april-may-1996-a4b6bb"
+"wang-laboratories","Wang Laboratories (Wang Global)","company","minicomputer-and-word-processing","bankrupt-1992","Getronics (acquired assets 1999)","Deferred Review","ng Action Technologies, AT&T, Burroughs, Staffware plc, and Wang Laboratories.   Chris is a well-known author and speaker, and has contri
+---
+[merged from ent-wang] Workflow software supplier listed in Figure 2; filed bankruptcy 1992; sold to Getronics 1999
+---
+[merged from ent-kod-003] Software division sold to Kodak for $260M; Wang's services business projected at $1.4B annual revenue in 1997; Wang acquired by Getronics in 1999","aberdeen-group-abstracts-april-may-1996-a4b6bb"

@@ -1,0 +1,13 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"avantis-pro","Avantis.Pro","application","Marcam Solutions","","growth","unknown","Added 2026-12-29 from marcam-rises-executing-a-process-only-st-4d723e","marcam-rises-executing-a-process-only-st-4d723e"
+"avantis-xa","Avantis.XA","application","Marcam Solutions","","","unknown","Added 2026-12-29 from marcam-rises-executing-a-process-only-st-4d723e","marcam-rises-executing-a-process-only-st-4d723e"
+"marcam-prism","Marcam Prism","application","Marcam Solutions","1990-","mature","unknown","Most functionally rich AS/400-based process manufacturing ERP solution per Aberdeen; process manufacturing focus","marcam-rises-executing-a-process-only-st-4d723e"
+"marcam-protean","Marcam Protean","application","Marcam Solutions","1997-","emerging","unknown","First fully object-based Process ERP solution; Windows NT; Protean 3.0 complete with process automation/financials/order management","marcam-rises-executing-a-process-only-st-4d723e"
+"oot-object-oriented-technology","Object-Oriented Technology (OOT)","framework","Multiple","1985-present","emerging-mature","mature","Componentization of enterprise apps.
+---
+[merged from TECH-IMI-002] Object-oriented programming as applied to enterprise applications. Became dominant paradigm through Java and C++ in enterprise software. Aberdeen identifies as key to adaptable core business processes.
+---
+[merged from TECH-IRP-001] One of three core convergent technologies driving IRP
+---
+[merged from oot] Object-oriented programming and component technology; cited as future promise for easier integration; seen as slow to take off but showing benefits when applied to enterprise apps.","marcam-rises-executing-a-process-only-st-4d723e"
+"sap-r3","SAP R/3 (mixed applications)","enterprise-suite","SAP AG","1992-present","mainstream","evolved-to-SAP-S4HANA","Three-tier client-server ERP suite; version 3.0 announced for AS/400 September 1995; introduced 1992 | version_in_study=3.0; successor_tech=SAP S/4HANA; status_note=SAP R/3 replaced by SAP ERP (ECC) then SAP S/4HANA; R/3 support ended 2015","marcam-rises-executing-a-process-only-st-4d723e"

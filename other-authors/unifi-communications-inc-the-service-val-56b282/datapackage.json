@@ -1,0 +1,37 @@
+{
+  "name": "unifi-communications-inc-the-service-val-56b282",
+  "title": "UNIFI Communications, Inc. -- The Service Value Of Intelligent Delivery",
+  "description": "The profile presents UNIFI Communications as a way to reduce labor involved in delivering international faxes, using alternate routing and its Intelligent Delivery Network. It claims the service can lower the cost of an international fax by as much as 25\u00a2 per page.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "UNIFI Communications, Inc. -- The Service Value Of Intelligent Delivery",
+      "path": "https://web.archive.org/web/19981201081846/http://www.aberdeen.com:80/research/abstract/98020048.htm",
+      "sha1": "56b2829f02b4d7375961354c021c2f1fe43c12db"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

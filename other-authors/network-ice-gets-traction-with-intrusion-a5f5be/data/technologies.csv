@@ -1,0 +1,4 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"blackice","BlackICE","application","Network ICE Corporation","","","unknown","Added 2026-12-30 from network-ice-gets-traction-with-intrusion-a5f5be","network-ice-gets-traction-with-intrusion-a5f5be"
+"fast-ethernet","Fast Ethernet (100BASE-T)","protocol","IEEE / industry consortium","1995-present","emerging","legacy-supported","IEEE 802.3u 100 Mbps Ethernet standard, ratified 1995; successor to 10BASE-T, preceded Gigabit Ethernet.","network-ice-gets-traction-with-intrusion-a5f5be"
+"icecap","ICEcap","application","Network ICE Corporation","","","unknown","Added 2026-12-30 from network-ice-gets-traction-with-intrusion-a5f5be","network-ice-gets-traction-with-intrusion-a5f5be"

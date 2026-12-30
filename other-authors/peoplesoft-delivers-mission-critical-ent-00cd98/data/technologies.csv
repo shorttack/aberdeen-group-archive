@@ -1,0 +1,4 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"peoplesoft-erp","PeopleSoft Enterprise Applications","application","PeopleSoft -> Oracle","1987-2013","mature","legacy-supported","HCM, Financials, Supply Chain modules; continued under Oracle as Oracle PeopleSoft; still sold and maintained as Oracle PeopleSoft Campus Solutions etc.
+---
+[merged from peoplesoft-apps] Financials/Materials Management/Distribution/Supply Chain/Manufacturing/HR; DirectPath process modeling product; version 7.5 for Order Management and Manufacturing","peoplesoft-delivers-mission-critical-ent-00cd98"

@@ -1,0 +1,29 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-SB-002","Siebel Sales Enterprise","Sales Force Automation","Siebel Systems","1995-2006","emerging","legacy/acquired","Flagship SFA product; contact manager, activity manager, scheduler, calendar, EIS reporting; version 3.0 released February 1997","aberdeen-abstracts-12-95-1-96-1ade0f"
+"alphaserver-2100","AlphaServer 2100","hardware","Digital Equipment Corporation","","","unknown","Added 2026-12-29 from aberdeen-abstracts-12-95-1-96-1ade0f","aberdeen-abstracts-12-95-1-96-1ade0f"
+"as400-advanced-series","IBM AS/400 Advanced Series","hardware-platform","ibm-as400-division","1995-2000","emerging","legacy-supported","Introduced May 1994; PowerPC AS-based models announced September 1995 for availability before end of 1995 | version_in_study=1994 introduction; successor_tech=IBM i; status_note=Renamed iSeries in 2000, then System i in 2006, then IBM i in 2008; platform still active","aberdeen-abstracts-12-95-1-96-1ade0f"
+"backoffice","Microsoft BackOffice","application-suite","Microsoft","1994-2000","emerging","obsolete","BackOffice suite (Exchange, SQL Server, SNA Server, Systems Management Server) central to Microsoft's enterprise pitch. Discontinued as bundle ca. 2002.","aberdeen-abstracts-12-95-1-96-1ade0f"
+"candle-command-center","Candle Command Center","application","Candle Corporation","","","unknown","Added 2026-12-29 from aberdeen-abstracts-12-95-1-96-1ade0f","aberdeen-abstracts-12-95-1-96-1ade0f"
+"ct-platform","CT Platform","platform","Mitel Corporation","","","unknown","Added 2026-12-29 from aberdeen-abstracts-12-95-1-96-1ade0f","aberdeen-abstracts-12-95-1-96-1ade0f"
+"ecotools","EcoTOOLS","application","Compuware","1993-2005","mature","obsolete","Application and database management environment; part of Compuware lifecycle suite","aberdeen-abstracts-12-95-1-96-1ade0f"
+"emissary-host-publishing-system","Emissary Host Publishing System","application","Attachmate Corporation","","","unknown","Added 2026-12-29 from aberdeen-abstracts-12-95-1-96-1ade0f","aberdeen-abstracts-12-95-1-96-1ade0f"
+"eti-extract-3-0","ETI•EXTRACT 3.0","application","Evolutionary Technologies International","","","unknown","Added 2026-12-29 from aberdeen-abstracts-12-95-1-96-1ade0f","aberdeen-abstracts-12-95-1-96-1ade0f"
+"hp-3000","HP 3000 (MPE)","midrange-system","Hewlett-Packard","","","","Record reset 2026-12-23: its fields had described a different technology.
+---
+[merged from hp3000] IBM's named competitive target in 2002 iSeries game plan
+---
+[merged from t89-02] HP 3000 Models 48, 70, 925LX, 935, 950, 955, 960 benchmarked. HP ended support December 31, 2010.","aberdeen-abstracts-12-95-1-96-1ade0f"
+"lawson-oed","Lawson Open Enterprise Desktop (OED)","application","Lawson Software","1995-2000","emerging","obsolete","C/C++ Win32 application framework; superceded by later Lawson Insight and web UIs.","aberdeen-abstracts-12-95-1-96-1ade0f"
+"limd-large-scale-in-memory-database","LIMD (Large-Scale In-Memory Database)","database-architecture","Database technology supporting 5+ gigabytes of in-system main memory enabling high-performance data access by eliminating I/O bottlenecks","evolved","Evolved into modern in-memory databases (SAP HANA","Oracle TimesTen","MemSQL/SingleStore), 1994, , SAP HANA; Oracle TimesTen; Redis; SingleStore","aberdeen-abstracts-12-95-1-96-1ade0f"
+"optimal-performance","Optimal Performance","application","Optimal Networks","","","unknown","Added 2026-12-29 from aberdeen-abstracts-12-95-1-96-1ade0f","aberdeen-abstracts-12-95-1-96-1ade0f"
+"oracle-interoffice","Oracle InterOffice (Pegasus)","enterprise-groupware","Oracle Corporation","1.0 (initial release, code-named Pegasus)","declining","discontinued","Oracle InterOffice was discontinued in the late 1990s as Oracle shifted strategy toward Oracle Collaboration Suite and later Oracle WebCenter. Never achieved significant market penetration against Exchange and Notes. | Successor: Oracle Collaboration Suite / Oracle WebCenter","aberdeen-abstracts-12-95-1-96-1ade0f"
+"progress-version-8-0","Progress Version 8.0","application","Progress Software Corp","","","unknown","Added 2026-12-29 from aberdeen-abstracts-12-95-1-96-1ade0f","aberdeen-abstracts-12-95-1-96-1ade0f"
+"smartobject","SMARTOBJECT","framework","Progress Software Corp","","","unknown","Added 2026-12-29 from aberdeen-abstracts-12-95-1-96-1ade0f","aberdeen-abstracts-12-95-1-96-1ade0f"
+"softbench-5","HP C++ SoftBench 5.0","IDE","Hewlett-Packard","","active","obsolete","Discontinued with HP-UX developer tools; no longer commercially available","aberdeen-abstracts-12-95-1-96-1ade0f"
+"t3-01","Windows NT Server","Server Operating System","Microsoft","wintel-server","growth","succeeded","Evolved to Windows 2000 Server, Windows Server 2003/2008/2012/2019/2022. Became dominant enterprise OS.
+---
+[merged from TECH-WINNT] Windows NT Server 3.51/4.0 drove Novell displacement; evolved to Windows 2000/2003/2008 Server.
+---
+[merged from TECH-WNT-SRV] Deployed as sole OS for LAN server, application server, database server, and communications server at the Company. NT 4.0 was current version. Significant scalability and stability problems documented.
+---
+[merged from t2-09] Aberdeen dismissed NT for enterprise production workloads in 1997. NT evolved to Windows 2000/Server 2003 which gained significant enterprise traction.","aberdeen-abstracts-12-95-1-96-1ade0f"

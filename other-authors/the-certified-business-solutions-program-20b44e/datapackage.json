@@ -1,0 +1,37 @@
+{
+  "name": "the-certified-business-solutions-program-20b44e",
+  "title": "The Certified Business Solutions Program: SAP\u2019s Rapid Solution For Under $200 Million Enterprises",
+  "description": "The publication describes SAP\u2019s Certified Business Solutions program as a bundled, locally delivered R/3 offering for companies with revenues under $200 million. It reports early customer implementation results and provider coverage, then argues that the program could make SAP more attractive to smaller enterprises.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Certified Business Solutions Program: SAP\u2019s Rapid Solution For Under $200 Million Enterprises",
+      "path": "https://web.archive.org/web/19971007163247/http://www.aberdeen.com:80/secure/impacts/1997/sapcbs/body.htm",
+      "sha1": "20b44e3f79740029d2eb19994ee9bb90b85838e1"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

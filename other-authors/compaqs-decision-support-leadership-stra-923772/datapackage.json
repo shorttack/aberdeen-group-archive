@@ -1,0 +1,37 @@
+{
+  "name": "compaqs-decision-support-leadership-stra-923772",
+  "title": "Compaq's (Decision Support) Leadership Strategy",
+  "description": "This strategy profile examines Compaq\u2019s plans to become a leading decision-support supplier through packaged and integrated data-mart and data-warehouse applications, hardware, middleware, and services. It describes near-term Oracle, insurance-claims, and credit-card marketing solutions, and assesses Compaq\u2019s technology and consulting capabilities.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compaq's (Decision Support) Leadership Strategy",
+      "path": "https://web.archive.org/web/19981201190134/http://www.aberdeengroup.com:80/research/comp/profiles/1998/compaq/98020057.htm",
+      "sha1": "923772584922f1c3b00baf01488510eb2d8abc6f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

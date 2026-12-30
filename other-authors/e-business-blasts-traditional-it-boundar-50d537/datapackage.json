@@ -1,0 +1,37 @@
+{
+  "name": "e-business-blasts-traditional-it-boundar-50d537",
+  "title": "e-Business Blasts Traditional IT Boundaries: CA Solutions Bridge Network and Web Services Management",
+  "description": "The brief argues that e-business makes unified management of networks, applications, and web services essential. It assesses Computer Associates\u2019 Unicenter framework and NetworkIT and MasterIT products, describing their capabilities and concluding that they offer value and efficiencies across heterogeneous environments.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "e-Business Blasts Traditional IT Boundaries: CA Solutions Bridge Network and Web Services Management",
+      "path": "https://web.archive.org/web/20000619032243/http://www.cai.com:80/analyst/aberdeen_ebus_netweb.pdf",
+      "sha1": "50d537a4838a1299e26dd7b621018b850a79fdde"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

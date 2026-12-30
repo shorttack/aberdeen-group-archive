@@ -1,0 +1,37 @@
+{
+  "name": "intelliguard-software-this-bud-tool-s-fo-738308",
+  "title": "Intelliguard Software: This Bud(Tool)\u2019s For You",
+  "description": "This profile presents Intelliguard Software\u2019s BudTool suite as packaged data-protection software for enterprises managing growing, heterogeneous storage environments. It describes the suite\u2019s intended benefits in restoring files, supporting Unix and Windows NT platforms, scaling with storage demand, meeting enterprise service needs, and enabling planning.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Intelliguard Software: This Bud(Tool)'s For You",
+      "path": "https://web.archive.org/web/19981205115908/http://www.aberdeen.com:80/research/abstract/98020053.htm",
+      "sha1": "738308e11697fc545ddbedca9a3c63ecbc2f735c"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

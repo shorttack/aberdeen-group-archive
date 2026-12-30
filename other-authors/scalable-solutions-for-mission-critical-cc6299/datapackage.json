@@ -1,0 +1,37 @@
+{
+  "name": "scalable-solutions-for-mission-critical-cc6299",
+  "title": "Scalable Solutions for Mission-Critical E-Business Applications",
+  "description": "The profile presents TANTAU's Application Server as part of an enterprise platform for developing and deploying scalable distributed applications. It also assesses the state of enterprise application integration and argues that middleware infrastructure can support organizations' e-business initiatives.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scalable Solutions for Mission-Critical E-Business Applications",
+      "path": "https://web.archive.org/web/19991111161642/http://aberdeen.com:80/ab_abstracts/1999/08/08991513.htm",
+      "sha1": "cc6299aea38648ab2e65debf4317d1110bf2b1f2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

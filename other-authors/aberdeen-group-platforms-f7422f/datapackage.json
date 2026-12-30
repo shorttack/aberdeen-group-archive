@@ -1,0 +1,37 @@
+{
+  "name": "aberdeen-group-platforms-f7422f",
+  "title": "Aberdeen Group -- Platforms",
+  "description": "This page outlines Aberdeen Group\u2019s Platforms research area, covering computer infrastructure such as storage, hardware architectures, operating systems, development tools, frameworks, and database management systems. It describes infrastructure challenges associated with Internet and Year 2000 efforts and poses strategic market questions about scalability, cost, and enterprise architectures.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Platforms",
+      "path": "https://web.archive.org/web/19991006181905/http://aberdeen.com:80/ab_company/researchareas/platforms/platforms.htm",
+      "sha1": "f7422f323a61bdb3bf256de5e16999a178d14a4e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

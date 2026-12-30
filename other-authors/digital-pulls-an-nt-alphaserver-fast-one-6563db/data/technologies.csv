@@ -1,0 +1,9 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"alpha-processor","Digital Alpha Microprocessor","platform","Digital Equipment Corporation","1992-2004","emerging","obsolete","10-50% performance advantage over Intel for floating-point NT workstations; future uncertain post-Compaq merger","digital-pulls-an-nt-alphaserver-fast-one-6563db"
+"alphaserver-2100-5-300","AlphaServer 2100 5/300","hardware","Digital","","","unknown","Added 2026-12-29 from digital-pulls-an-nt-alphaserver-fast-one-6563db","digital-pulls-an-nt-alphaserver-fast-one-6563db"
+"ms-sql-server-65","Microsoft SQL Server 6.5","application","Microsoft","1996-1999","emerging","obsolete","Used in one HP NT benchmark; within 20% of Oracle7 performance for SD benchmark; preferred by new NT licensees
+---
+[merged from MS-SQL-65] Co-primary RDBMS for SmartStream DE; SQL Server 6.5 released 1995.","digital-pulls-an-nt-alphaserver-fast-one-6563db"
+"prioris","Prioris","hardware","Digital","","","unknown","Added 2026-12-29 from digital-pulls-an-nt-alphaserver-fast-one-6563db","digital-pulls-an-nt-alphaserver-fast-one-6563db"
+"win64-apis","Win64 APIs","framework","Microsoft","","","unknown","Added 2026-12-29 from digital-pulls-an-nt-alphaserver-fast-one-6563db","digital-pulls-an-nt-alphaserver-fast-one-6563db"
+"windows-nt-server-3-51","Windows NT Server 3.51","operating-system","Microsoft","","mature","unknown","Added 2026-12-29 from digital-pulls-an-nt-alphaserver-fast-one-6563db","digital-pulls-an-nt-alphaserver-fast-one-6563db"

@@ -1,0 +1,19 @@
+# Linking Business Information to Business Transactions: Interleaf’s ECM Reaps ROI
+
+| Field | Value |
+|---|---|
+| Author | Katherine Jones |
+| Date | 1998-07-01 |
+| Type | impact-brief |
+| Source | [Internet Archive](https://web.archive.org/web/19981202201729/http://www.aberdeen.com:80/research/abstract/98050136.htm) |
+| What was read | Aberdeen's short web abstract of the publication, not the full report |
+
+The abstract presents Interleaf’s ECM architecture as a way to connect business information with transactions by easing access to information previously tied to documents. It emphasizes standards including XML and Microsoft Word, plus integration with major enterprise application providers, as sources of quantifiable user value.
+
+## Records
+
+`data/observations.csv` has 2 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+
+## Rights
+
+The document is not in this archive. It is at the Internet Archive address above, under that site's terms of use, and its copyright remains with its owner. This metadata is CC-BY-4.0.

@@ -1,0 +1,37 @@
+{
+  "name": "management-support-technology-specialist-76b523",
+  "title": "Management Support Technology: Specialists In Transferring Advanced Business Theory and Practice Into Enterprise Realities With Information Technology",
+  "description": "This profile describes Management Support Technology\u2019s leadership as a mix of IT academics and academics-turned-consultants focused on translating business research and practice into enterprise solutions. Aberdeen characterizes MST as using IT to provide business solutions and help enterprises achieve competitive advantages.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Management Support Technology: Specialists In Transferring Advanced Business Theory and Practice Into Enterprise Realities With Information Technology",
+      "path": "https://web.archive.org/web/19981202084355/http://www.aberdeengroup.com:80/research/abstract/98050143.htm",
+      "sha1": "76b52381cbac330cf76cb64090f4ea0415ab5db3"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "omnimark-konstructor-grasps-crux-of-comp-b6286c",
+  "title": "OmniMark Konstructor Grasps Crux Of Complex Web Site Management",
+  "description": "The publication profiles OmniMark Konstructor as a suite for building and maintaining content-rich web applications, combining database information with XML-encoded content and supporting personalization. It highlights content management, multi-channel publishing, and automated monitoring and load balancing, while describing challenges faced by managers of large, complex websites.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OmniMark Konstructor Grasps Crux Of Complex Web Site Management",
+      "path": "https://web.archive.org/web/19981203103015/http://www.aberdeen.com:80/research/comp/profiles/1998/omni/omni.htm",
+      "sha1": "b6286caeb47288f1fb6cf219ea0f6b0b2bb155da"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

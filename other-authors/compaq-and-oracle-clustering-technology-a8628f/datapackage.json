@@ -1,0 +1,37 @@
+{
+  "name": "compaq-and-oracle-clustering-technology-a8628f",
+  "title": "Compaq and Oracle Clustering Technology: A Dramatic Jump In Real-World Clustering Scalability",
+  "description": "The abstract presents clustering as a response to growing scalability demands from Internet sites, data warehouses, and business-critical packaged applications. It describes DIGITAL TruCluster software and Oracle Parallel Server as offering high-end clustering scalability for enterprise-critical, database-dependent applications.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compaq and Oracle Clustering Technology: A Dramatic Jump In Real-World Clustering Scalability",
+      "path": "https://web.archive.org/web/19981207070428/http://www.aberdeen.com:80/research/abstract/98050138.htm",
+      "sha1": "a8628f5ecd3a2370a8362cecedd9d498ca102697"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

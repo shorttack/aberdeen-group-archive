@@ -1,0 +1,37 @@
+{
+  "name": "webtrends-unveils-new-enterprise-class-w-b61157",
+  "title": "WebTrends Unveils New, Enterprise-Class Web Site Analysis and Reporting Capabilities",
+  "description": "The brief describes growing executive demand for Web site traffic analysis applications and presents WebTrends as a leader in the category. It highlights the March release of Enterprise Reporting Server and its enhanced analysis and reporting capabilities.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "WebTrends Unveils New, Enterprise-Class Web Site Analysis and Reporting Capabilities",
+      "path": "https://web.archive.org/web/19990508140018/http://www.aberdeen.com:80/ab_abstracts/1999/04/04991458.htm",
+      "sha1": "b611578820a18eb401b018359c7b9acf874ae9ba"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "navimark-getting-close-to-a-market-of-on-079c64",
+  "title": "Navimark: Getting Close To \"A Market Of One\"",
+  "description": "This short abstract profiles Naviant Technologies Inc.'s Navimark 1.0, a pre-packaged database marketing system drawing on data-mining and decision-support integration skills. It claims Navimark 1.0 can cut by half the cost, time, and risk of understanding and targeting customers individually, and says it will increase component value and shorten the time it takes enterprises to get closer to customers.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Navimark: Getting Close To \"A Market Of One\"",
+      "path": "https://web.archive.org/web/19981203070827/http://www.aberdeen.com:80/research/abstract/98020029.htm",
+      "sha1": "079c648f1891c6c2f1e763b00df805ed0a10c4de"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-PS-006","Data Warehouse (concept)","Data Architecture","Multi-vendor","1990s","Maturing","Mature/Evolved","Data warehouse architecture central to study; matured into modern data platforms cloud data warehouses (Snowflake Redshift BigQuery)","hbo-company-0bcc9f"
+"pathways-decision-support","Pathways Decision Support","application","HBO & Company","","","unknown","Added 2026-12-29 from hbo-company-0bcc9f","hbo-company-0bcc9f"

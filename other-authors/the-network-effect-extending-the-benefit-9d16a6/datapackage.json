@@ -1,0 +1,37 @@
+{
+  "name": "the-network-effect-extending-the-benefit-9d16a6",
+  "title": "The Network Effect: Extending the Benefits of Internet Procurement",
+  "description": "Aberdeen presents Internet procurement as most valuable when supported by a virtual trading environment with broad buyer and supplier participation. It judges that Ariba has made significant progress with Ariba ORMS and Ariba Network, and suggests that cXML could extend the network\u2019s reach; Hewlett-Packard provides infrastructure and related support.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Network Effect: Extending the Benefits of Internet Procurement",
+      "path": "https://web.archive.org/web/19991128221822/http://www.aberdeen.com:80/ab_abstracts/1999/09/09991448.htm",
+      "sha1": "9d16a65d721f1047f852b78dbfda2950799e3727"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

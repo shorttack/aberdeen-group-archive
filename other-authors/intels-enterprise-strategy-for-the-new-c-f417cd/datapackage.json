@@ -1,0 +1,42 @@
+{
+  "name": "intels-enterprise-strategy-for-the-new-c-f417cd",
+  "title": "Intel's Enterprise Strategy For The New Century",
+  "description": "The profile describes Intel\u2019s technology projects as a strategy to position Intel Architecture-based servers as enterprise-grade systems. It says many information-systems executives are unfamiliar with how the technologies fit together and what they mean for future computer purchasing.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Intel's Enterprise Strategy For The New Century",
+      "path": "https://web.archive.org/web/19981206195945/http://www.aberdeengroup.com:80/research/abstract/intel.htm",
+      "sha1": "f417cd76ebe54d67981b4a719cb46a0bce723863"
+    },
+    {
+      "title": "Intel's Enterprise Strategy For The New Century",
+      "path": "https://web.archive.org/web/19991007224414/http://www.aberdeen.com:80/ab_abstracts/intel.htm",
+      "sha1": "bf45035f6afa63e081a31a5d41e0c2f8bc243629"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

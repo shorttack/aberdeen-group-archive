@@ -1,0 +1,37 @@
+{
+  "name": "storagetek-putting-intelligence-and-mana-ba7f76",
+  "title": "StorageTek: Putting Intelligence and Manageability in the Storage Area Network",
+  "description": "The publication describes StorageTek\u2019s StorageNet vision and products for building and managing storage area networks, including the Access Hub and partner products for Fibre Channel and SCSI environments. It also presents StorageTek\u2019s storage and networking experience, professional services, and Aberdeen\u2019s assessment of the company\u2019s role in network storage.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "StorageTek: Putting Intelligence and Manageability in the Storage Area Network",
+      "path": "https://web.archive.org/web/19981201230717/http://www.aberdeengroup.com:80/research/comp/impacts/1998/98050122/98050122.htm",
+      "sha1": "ba7f76e2419605d6ee51ae52712b5d4387e7494b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

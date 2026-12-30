@@ -1,0 +1,37 @@
+{
+  "name": "the-decision-makers-guide-to-professiona-d6be5d",
+  "title": "The Decision-Maker's Guide to Professional Services Support for SAP America Implementations",
+  "description": "This guide examines the professional services market for SAP R/3 implementations, including service value, market dynamics, project costing, provider selection, and implementation success factors. It also profiles SAP America\u2019s Global Logo and Logo partners and emphasizes the importance of combining business-process and technology expertise with change management.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Decision-Maker's Guide to Professional Services Support for SAP America Implementations",
+      "path": "https://web.archive.org/web/19970112010050/http://www.aberdeen.com:80/sapbg.htm",
+      "sha1": "d6be5d99d7e482a6dc2aa713aed4c46cdef24921"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

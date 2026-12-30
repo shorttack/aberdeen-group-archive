@@ -1,0 +1,10 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"crm-for-communications","CRM for Communications","application","NCR","","","unknown","Added 2026-12-30 from ncr-deepening-customer-relationships-wit-7ddaa2","ncr-deepening-customer-relationships-wit-7ddaa2"
+"relationship-optimizer","Relationship Optimizer","application","NCR","","","unknown","Added 2026-12-30 from ncr-deepening-customer-relationships-wit-7ddaa2","ncr-deepening-customer-relationships-wit-7ddaa2"
+"teradata-dw","Teradata Data Warehouse","enterprise-suite","","","mature","active","Massively parallel processing data warehouse; spun off from NCR 2007
+---
+[merged from teradata-data-warehouse] NCR's large-scale data warehouse; Teradata spun off from NCR in 2007
+---
+[merged from teradata-warehouse] Enterprise-scale analytic DBMS; Kastner conviction-level endorsement
+---
+[merged from teradata-dbms] Pure database parallel platform cited as an MPP exception.","ncr-deepening-customer-relationships-wit-7ddaa2"

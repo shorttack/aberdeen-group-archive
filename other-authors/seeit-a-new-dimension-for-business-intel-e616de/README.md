@@ -1,0 +1,19 @@
+# SeeIT: A New Dimension for Business Intelligence
+
+| Field | Value |
+|---|---|
+| Author | Bob Moran |
+| Date | 1999-05-01 |
+| Type | impact-brief |
+| Source | [Internet Archive](https://web.archive.org/web/19991023024548/http://aberdeen.com:80/ab_abstracts/1999/05/05991514.htm) |
+| What was read | Aberdeen's short web abstract of the publication, not the full report |
+
+The brief presents Visible Decisions’ SeeIT visualization software as a low-cost, low-complexity way to extend business intelligence to new audiences. It describes template-based 3D visualization across data sources, including BI tools, and lists a price of $495.
+
+## Records
+
+`data/observations.csv` has 2 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+
+## Rights
+
+The document is not in this archive. It is at the Internet Archive address above, under that site's terms of use, and its copyright remains with its owner. This metadata is CC-BY-4.0.

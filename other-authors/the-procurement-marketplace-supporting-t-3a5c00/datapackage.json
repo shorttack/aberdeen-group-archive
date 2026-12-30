@@ -1,0 +1,37 @@
+{
+  "name": "the-procurement-marketplace-supporting-t-3a5c00",
+  "title": "The Procurement Marketplace: Supporting the Business Requirements of the Enterprise",
+  "description": "Aberdeen research indicates that Internet Procurement can reduce purchasing costs and transaction times, lower administrative costs, reduce inventories, and improve expenditure control. Aberdeen argues that organizations need a procurement marketplace combining centralized expenditure management with flexibility for the requirements of individual business units and sites.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Procurement Marketplace: Supporting the Business Requirements of the Enterprise",
+      "path": "https://web.archive.org/web/19990831192628/http://aberdeen.com:80/ab_abstracts/1999/04/04991381.htm",
+      "sha1": "3a5c005e25568375f8fa176608ec17180144dca0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

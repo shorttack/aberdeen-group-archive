@@ -1,0 +1,37 @@
+{
+  "name": "small-business-retailer-survival-in-the-f71754",
+  "title": "Small Business Retailer Survival in the 21st Century",
+  "description": "This report examines the pressures facing small retailers and argues that point-of-sale automation can help them manage inventory, reduce costs and errors, improve customer checkout, and reclaim time. Drawing on a survey of 50 small retailers, retailer interviews, and a competitive framework, it recommends starting with POS or migrating merchandise into the system category by category.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Avoiding Extinction: Small Business Retailer Survival in the 21st Century",
+      "path": "https://web.archive.org/web/20070330230054/http://download.microsoft.com:80/download/1/D/1/1D12927C-FD6E-4B45-9F5F-A097D3A689CF/Aberdeen_Avoid_Extinction_White_Paper.pdf",
+      "sha1": "f7175416be2d6c4bab8f2389d3989753af69ad9b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

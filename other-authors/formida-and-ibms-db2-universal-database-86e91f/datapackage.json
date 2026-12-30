@@ -1,0 +1,37 @@
+{
+  "name": "formida-and-ibms-db2-universal-database-86e91f",
+  "title": "Formida and IBM's DB2 Universal Database Pack Universal Punch",
+  "description": "This profile presents object-relational technology as an opportunity for applications using complex data, while noting that databases and tools fully supporting it are hard to find. It describes IBM's DB2 Universal Database and Formida's development tools as a combination for building applications with complex data types, and gives examples of industries and uses.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Formida and IBM's DB2 Universal Database Pack Universal Punch",
+      "path": "https://web.archive.org/web/19981205050232/http://www.aberdeen.com:80/research/abstract/97080145.htm",
+      "sha1": "86e91faa70c432bb3d86b490bb0dfbd1f9854fb5"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"bizworks","BizWorks Framework","framework","Computer Associates","1999-2002","pre-release","discontinued","Cross-platform messaging infrastructure for cross-enterprise application integration; core of interBiz strategy.","interbiz-bizworks-ebusiness-intelligence-103582"
+"ca-neugents","CA Neugents","neural-network-agents","Computer Associates","1996-2003","active-product","discontinued","Patented software-agent pattern-recognition technology; marketed as 'predictive' agents.","interbiz-bizworks-ebusiness-intelligence-103582"

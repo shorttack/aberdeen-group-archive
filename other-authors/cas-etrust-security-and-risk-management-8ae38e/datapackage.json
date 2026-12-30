@@ -1,0 +1,37 @@
+{
+  "name": "cas-etrust-security-and-risk-management-8ae38e",
+  "title": "CA\u2019s eTrust Security and Risk Management Portfolio: The Whole Is Much Greater Than the Sum of Best-in-Class Component Parts",
+  "description": "This Aberdeen Group profile examines Computer Associates\u2019 eTrust security portfolio and its strategy of linking security products through policy-driven management. It describes the capabilities of eTrust Admin and several security components, and assesses the portfolio\u2019s integration with other vendors\u2019 products.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CA\u2019s eTrust Security and Risk Management Portfolio: The Whole Is Much Greater Than the Sum of Best-in-Class Component Parts",
+      "path": "https://web.archive.org/web/20000817053556/http://www.cai.com:80/analyst/aberdeen_etrustsecurity.pdf",
+      "sha1": "8ae38ee2ccbc36672b7336b213997f216fc7d0cd"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

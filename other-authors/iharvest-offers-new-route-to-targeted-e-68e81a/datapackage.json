@@ -1,0 +1,37 @@
+{
+  "name": "iharvest-offers-new-route-to-targeted-e-68e81a",
+  "title": "iHarvest Offers New Route to Targeted E-Marketing Through Web Information Management Application",
+  "description": "The brief presents iHarvest One as a solution to Web users\u2019 difficulties managing information and suppliers\u2019 declining online marketing effectiveness. It says the application offers a new route to targeted e-marketing.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "iHarvest Offers New Route to Targeted E-Marketing Through Web Information Management Application",
+      "path": "https://web.archive.org/web/19991111161355/http://aberdeen.com:80/ab_abstracts/1999/07/07991586.htm",
+      "sha1": "68e81aa1b28eadf283535e159782fb310d266680"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

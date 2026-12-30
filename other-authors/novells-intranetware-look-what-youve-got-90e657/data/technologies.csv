@@ -1,0 +1,27 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-NOV-005","IntranetWare","Network Operating System","Novell","1995-1999","mature","obsolete","NetWare NOS with Internet/intranet capabilities. Novell's core product. Succeeded by NetWare 5/6 and eventually Open Enterprise Server on SUSE Linux.","novells-intranetware-look-what-youve-got-90e657"
+"TECH-NOV-007","GroupWise","Groupware / Email","Novell","1989-present","growth","niche","Email and groupware suite built on NDS. Competed with Lotus Notes and Microsoft Exchange. Still marketed by OpenText.","novells-intranetware-look-what-youve-got-90e657"
+"automatic-client-upgrade-acu","Automatic Client Upgrade (ACU)","application","Novell, Inc.","","","unknown","Added 2026-12-29 from novells-intranetware-look-what-youve-got-90e657","novells-intranetware-look-what-youve-got-90e657"
+"high-capacity-storage-system-hcss","High Capacity Storage System (HCSS)","storage","Novell, Inc.","","","unknown","Added 2026-12-29 from novells-intranetware-look-what-youve-got-90e657","novells-intranetware-look-what-youve-got-90e657"
+"netware-enhanced-security","NetWare Enhanced Security","middleware","Novell, Inc.","","","unknown","Added 2026-12-29 from novells-intranetware-look-what-youve-got-90e657","novells-intranetware-look-what-youve-got-90e657"
+"netware-ip","NetWare/IP","middleware","Novell, Inc.","","","unknown","Added 2026-12-29 from novells-intranetware-look-what-youve-got-90e657","novells-intranetware-look-what-youve-got-90e657"
+"netware-licensing-services-nls","NetWare Licensing Services (NLS)","middleware","Novell, Inc.","","","unknown","Added 2026-12-29 from novells-intranetware-look-what-youve-got-90e657","novells-intranetware-look-what-youve-got-90e657"
+"netware-smp","NetWare SMP","platform","Novell, Inc.","","","unknown","Added 2026-12-29 from novells-intranetware-look-what-youve-got-90e657","novells-intranetware-look-what-youve-got-90e657"
+"netware-web-server","NetWare Web Server","application","Novell, Inc.","","","unknown","Added 2026-12-29 from novells-intranetware-look-what-youve-got-90e657","novells-intranetware-look-what-youve-got-90e657"
+"novell-nds","Novell Directory Services (NDS)","application","Novell","1993-2005","mature","legacy-replaced-by-AD-LDAP","Shipping enterprise directory service; key competitive advantage over NT.
+---
+[merged from TECH-NDS] NDS/eDirectory still maintained by Micro Focus/OpenText; never achieved broad cross-platform adoption. LDAP became dominant.
+---
+[merged from TECH-NOV-001] Hierarchical enterprise directory. Introduced NetWare 4 (1993). Ported to NT/Unix 1997-1998. Rebranded eDirectory ~2000. Acquired chain led to OpenText ownership.
+---
+[merged from nds-directory] Leveraged for network directory intelligence; referenced alongside Active Directory.","novells-intranetware-look-what-youve-got-90e657"
+"novell-netware","Novell NetWare / IntranetWare","operating-system","Novell","1983-present","dominant-lan","legacy-unsupported","Dominant workgroup network OS; RISC/Unix suppliers required to provide NetWare interoperability support
+---
+[merged from netware] Long-dominant NOS; IntranetWare version incorporating Internet/extranet connectivity; threatened by NT 5.0.","novells-intranetware-look-what-youve-got-90e657"
+"t3-01","Windows NT Server","Server Operating System","Microsoft","wintel-server","growth","succeeded","Evolved to Windows 2000 Server, Windows Server 2003/2008/2012/2019/2022. Became dominant enterprise OS.
+---
+[merged from TECH-WINNT] Windows NT Server 3.51/4.0 drove Novell displacement; evolved to Windows 2000/2003/2008 Server.
+---
+[merged from TECH-WNT-SRV] Deployed as sole OS for LAN server, application server, database server, and communications server at the Company. NT 4.0 was current version. Significant scalability and stability problems documented.
+---
+[merged from t2-09] Aberdeen dismissed NT for enterprise production workloads in 1997. NT evolved to Windows 2000/Server 2003 which gained significant enterprise traction.","novells-intranetware-look-what-youve-got-90e657"

@@ -1,0 +1,37 @@
+{
+  "name": "uniting-divided-enterprises-through-ente-37b99f",
+  "title": "Uniting Divided Enterprises through Enterprise Application Access",
+  "description": "The white paper defines Enterprise Application Access (EAA) as providing an enterprise-level view of production applications, addressing data that is replicated and isolated across organizations. It argues that EAA can be implemented faster than transactional application integration and anticipates rapid adoption, while highlighting BroadQuest, Inc. as a supplier.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Uniting Divided Enterprises through Enterprise Application Access",
+      "path": "https://web.archive.org/web/19990831182721/http://aberdeen.com:80/ab_abstracts/1998/12/12981267.htm",
+      "sha1": "37b99f1a911c045fed2057376107a185a26f0563"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

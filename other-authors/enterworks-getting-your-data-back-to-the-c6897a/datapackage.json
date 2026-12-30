@@ -1,0 +1,37 @@
+{
+  "name": "enterworks-getting-your-data-back-to-the-c6897a",
+  "title": "Enterworks\u2014Getting Your Data Back To The Future",
+  "description": "The abstract says Enterworks has shown that Virtual DB can reduce the time needed to implement data-movement architectures and transform or migrate data to client-server environments. It also credits reuse across projects with conserving investment and training time, and judges that Virtual DB fits strategic IS data-movement efforts.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enterworks\u2014Getting Your Data Back To The Future",
+      "path": "https://web.archive.org/web/19981203123003/http://www.aberdeengroup.com:80/research/abstract/98020042.htm",
+      "sha1": "c6897a264ebaaee72bfab4bddb72a3f48d41ce05"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

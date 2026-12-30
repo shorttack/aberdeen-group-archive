@@ -1,0 +1,37 @@
+{
+  "name": "laplink-remote-support-easing-the-mis-bu-893145",
+  "title": "LapLink Remote Support: Easing the MIS Burden",
+  "description": "This profile describes Traveling Software\u2019s LapLink products for supporting remote users, including LapLink Host\u2019s installation, remote-control, multi-session, and security features. Aberdeen presents the products as an economical way to improve technical support and discusses possible uses beyond corporate IT.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "LapLink Remote Support: Easing the MIS Burden",
+      "path": "https://web.archive.org/web/19970604114400/http://www.aberdeen.com:80/secure/impacts/1997/laplink/body.htm",
+      "sha1": "8931455c4b25cd258cc7aa630102b308b2a6d8b3"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

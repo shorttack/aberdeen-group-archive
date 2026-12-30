@@ -1,0 +1,37 @@
+{
+  "name": "intershop-9b2d80",
+  "title": "Intershop",
+  "description": "This profile assesses Intershop\u2019s market position, products, management tools, and architecture for mid-range commerce sites and commerce service providers. It describes Intershop Online and Intershop Mall, their technical features and deployment options, and the company\u2019s competitive challenges.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Intershop",
+      "path": "https://web.archive.org/web/19971007155754/http://www.aberdeen.com:80/secure/profiles/1997/intershp/body.htm",
+      "sha1": "9b2d804c56f657f0c0d623926a5c476bee72b077"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

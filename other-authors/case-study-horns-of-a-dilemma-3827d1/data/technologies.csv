@@ -1,0 +1,24 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-NOV-007","GroupWise","Groupware / Email","Novell","1989-present","growth","niche","Email and groupware suite built on NDS. Competed with Lotus Notes and Microsoft Exchange. Still marketed by OpenText.","case-study-horns-of-a-dilemma-3827d1"
+"exchange-server","Microsoft Exchange Server","messaging","Microsoft","1996-present","emerging","active","Scalability Day claimed 1.8M emails/day with 50,000 users/server; but Kastner noted this was not yet shipping and customers reported scaling beyond a few hundred users was problematic.
+---
+[merged from TECH-EXCHANGE] Exchange referenced as groupware competitor. Exchange became dominant enterprise email/collaboration platform.
+---
+[merged from TECH-S3-011] Competing with Lotus Notes/Domino; Exchange eventually won messaging market dominance
+---
+[merged from microsoft-exchange] Microsoft Exchange cited as a groupware competitor. Exchange Server remains actively developed and widely deployed as Exchange Server 2019 and Exchange Online (Microsoft 365) as of 2026. | Successor: Microsoft Exchange Online / Microsoft 365
+---
+[merged from t3-04] HP endorsed Exchange as strategic NT messaging; HP OpenMail to provide migration services. Exchange remains a major Microsoft product.","case-study-horns-of-a-dilemma-3827d1"
+"global-mhs","Global MHS","application","Novell","","","unknown","Added 2026-12-29 from case-study-horns-of-a-dilemma-3827d1","case-study-horns-of-a-dilemma-3827d1"
+"ip","Internet Protocol (IP)","protocol","IETF","1983-present","emerging-dominant","dominant","Core next-gen network protocol; $300M U.S. services revenue 1998 vs $10B private line","case-study-horns-of-a-dilemma-3827d1"
+"nds-for-nt","NDS for NT","middleware","Novell","","","unknown","Added 2026-12-29 from case-study-horns-of-a-dilemma-3827d1","case-study-horns-of-a-dilemma-3827d1"
+"novell-netware-5","Novell NetWare 5","platform","Novell","1998-2002","pre-release","obsolete","Feature-rich successor; native IP support; Aberdeen finds beta on track for summer 1998 release.","case-study-horns-of-a-dilemma-3827d1"
+"nt-server","Microsoft Windows NT Server","operating-system","Microsoft","1993-2000","emerging","obsolete","NT Server 4.0 released July 1996; growing enterprise adoption but lacked built-in fault tolerance. Superseded by Windows Server 2000/2003/2008 line.","case-study-horns-of-a-dilemma-3827d1"
+"tcpip","TCP/IP","protocol","IETF","1974-present","mature","mature","[merged from TECH-XED-005] Internet protocol cited for its inability to prioritize applications or guarantee bandwidth; core limitation requiring bandwidth management overlay","case-study-horns-of-a-dilemma-3827d1"
+"windows-95","Windows 95","operating-system","Microsoft Corporation","","","","Record reset 2026-12-23: its fields had described a different technology.
+---
+[merged from TECH-WIN95] Windows 95 used as ISV beta-program example; shipped August 24, 1995; 400,000 beta users. EOL December 31, 2001.
+---
+[merged from TECH-WIN95-001] Deployed for mobile users under the 1995 Microsoft mandate.","case-study-horns-of-a-dilemma-3827d1"
+"windows-nt-5","Microsoft Windows NT 5.0 / Windows 2000","operating-system","Microsoft","1998-2010","emerging","legacy-supplanted","Windows NT 5.0 renamed Windows 2000; released Feb 2000; IntelliMirror, Active Directory, Group Policy; Zero Admin cornerstone","case-study-horns-of-a-dilemma-3827d1"
+"wins","WINS","middleware","Microsoft","","","unknown","Added 2026-12-29 from case-study-horns-of-a-dilemma-3827d1","case-study-horns-of-a-dilemma-3827d1"

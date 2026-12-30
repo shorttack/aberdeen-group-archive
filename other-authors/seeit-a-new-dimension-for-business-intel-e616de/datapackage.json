@@ -1,0 +1,37 @@
+{
+  "name": "seeit-a-new-dimension-for-business-intel-e616de",
+  "title": "SeeIT: A New Dimension for Business Intelligence",
+  "description": "The brief presents Visible Decisions\u2019 SeeIT visualization software as a low-cost, low-complexity way to extend business intelligence to new audiences. It describes template-based 3D visualization across data sources, including BI tools, and lists a price of $495.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SeeIT: A New Dimension for Business Intelligence",
+      "path": "https://web.archive.org/web/19991023024548/http://aberdeen.com:80/ab_abstracts/1999/05/05991514.htm",
+      "sha1": "e616dedd2eaf0d09368eba39ff6b79b8b087929b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

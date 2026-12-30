@@ -1,0 +1,82 @@
+{
+  "name": "informix-internet-foundation-2000-the-in-dea0da",
+  "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+  "description": "This Aberdeen profile evaluates Informix Internet Foundation.2000 as a database platform for Internet workloads, describing its integrated relational and object-relational capabilities, support for Internet standards, and tools for scalability, availability, and application development. It judges the product\u2019s fit for e-commerce, Web-based supply-chain and ERP applications, and integration with existing data and systems.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+      "path": "https://web.archive.org/web/20000412052116/http://www.informix.com:80/informix/whitepapers/aberdeen/iif_aberdeen.doc",
+      "sha1": "dea0dab394ad9327f92082c89b00439610c0366f"
+    },
+    {
+      "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+      "path": "https://web.archive.org/web/20011230044143/http://www.informix.com:80/informix/whitepapers/aberdeen/iif_aberdeen.htm",
+      "sha1": "b21b1815fa87a1d3185b9baafb4848c9f952e9dc"
+    },
+    {
+      "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+      "path": "https://web.archive.org/web/20000121104235/http://www.informix.com:80/informix/whitepapers/aberdeen/iif_aberdeen.htm",
+      "sha1": "0083b496bfb9b0c42b622602fec88cc40bb3474f"
+    },
+    {
+      "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+      "path": "https://web.archive.org/web/20000229050723/http://www.informix.com:80/informix/whitepapers/aberdeen/iif_aberdeen.htm",
+      "sha1": "d5717b43bf7f516f6b8fe64e9a28bc69fff1377e"
+    },
+    {
+      "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+      "path": "https://web.archive.org/web/20000603052518/http://www.informix.com:80/informix/whitepapers/aberdeen/iif_aberdeen.htm",
+      "sha1": "0911fef1f5a9b0ac8f2682162b8ae0271a66d4d1"
+    },
+    {
+      "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+      "path": "https://web.archive.org/web/20001030211708/http://www.informix.com:80/informix/whitepapers/aberdeen/iif_aberdeen.htm",
+      "sha1": "e6e3812da645ea78f901fe9e1ce62596dd233f19"
+    },
+    {
+      "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+      "path": "https://web.archive.org/web/20010726042306/http://www.redbrick.com:80/informix/whitepapers/aberdeen/iif_aberdeen.htm",
+      "sha1": "0426f38bee77213a6823f26a295c02ec0a678b08"
+    },
+    {
+      "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+      "path": "https://web.archive.org/web/20010109170200/http://www.informix.com:80/informix/whitepapers/aberdeen/iif_aberdeen.htm",
+      "sha1": "16fc98d30471778926e60642ac7bc91df57546c2"
+    },
+    {
+      "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+      "path": "https://web.archive.org/web/20010413161459/http://www.informix.com:80/informix/whitepapers/aberdeen/iif_aberdeen.htm",
+      "sha1": "4199d56a585ecd5cab3c783ce2c34cb611db4939"
+    },
+    {
+      "title": "Informix Internet Foundation.2000: The Internet Future Comes Back to Informix",
+      "path": "https://web.archive.org/web/20010628015714/http://www.informix.com:80/informix/whitepapers/aberdeen/iif_aberdeen.htm",
+      "sha1": "38ed760e48254e56f6ae1a533415def82ae4e2ce"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

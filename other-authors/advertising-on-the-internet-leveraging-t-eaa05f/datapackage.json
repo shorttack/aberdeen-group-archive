@@ -1,0 +1,37 @@
+{
+  "name": "advertising-on-the-internet-leveraging-t-eaa05f",
+  "title": "Advertising on the Internet: Leveraging the Virtual Channel for Promotion and Brand Building",
+  "description": "The page promotes a report examining Internet advertising from buyers\u2019 and sellers\u2019 perspectives, describing its benefits for marketers and publishers as well as issues facing the market. It highlights lower placement costs, campaign feedback, global reach, personalized marketing, user activity data, information distribution, point-of-sale advertising, and emerging advertising technologies.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Advertising on the Internet: Leveraging the Virtual Channel for Promotion and Brand Building",
+      "path": "https://web.archive.org/web/19990508224216/http://www.aberdeen.com:80/ab_company/hottopics/internetad/netad_about.htm",
+      "sha1": "eaa05fa3e4ddf69ffce336f34fe867a44119b4df"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

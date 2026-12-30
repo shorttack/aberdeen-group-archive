@@ -1,0 +1,30 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","desktop-os-plans-rubenesque-ae1bf5"
+"TECH-IRP-009","Thin Client","Client Architecture","Multiple","1990s-2000s","Emerging","Partially obsolete (web browser fulfilled role)","Cited as benefit of IRP—no-maintenance thin clients; browser/SaaS achieved this","desktop-os-plans-rubenesque-ae1bf5"
+"active-directory","Microsoft Active Directory","systems-software","Microsoft","1997-present","pre-release","mainstream","Microsoft's upcoming directory service (NT 5.0); Kernochan cites as critical to NOS scalability roadmap","desktop-os-plans-rubenesque-ae1bf5"
+"novell-nds","Novell Directory Services (NDS)","application","Novell","1993-2005","mature","legacy-replaced-by-AD-LDAP","Shipping enterprise directory service; key competitive advantage over NT.
+---
+[merged from TECH-NDS] NDS/eDirectory still maintained by Micro Focus/OpenText; never achieved broad cross-platform adoption. LDAP became dominant.
+---
+[merged from TECH-NOV-001] Hierarchical enterprise directory. Introduced NetWare 4 (1993). Ported to NT/Unix 1997-1998. Rebranded eDirectory ~2000. Acquired chain led to OpenText ownership.
+---
+[merged from nds-directory] Leveraged for network directory intelligence; referenced alongside Active Directory.","desktop-os-plans-rubenesque-ae1bf5"
+"novell-netware","Novell NetWare / IntranetWare","operating-system","Novell","1983-present","dominant-lan","legacy-unsupported","Dominant workgroup network OS; RISC/Unix suppliers required to provide NetWare interoperability support
+---
+[merged from netware] Long-dominant NOS; IntranetWare version incorporating Internet/extranet connectivity; threatened by NT 5.0.","desktop-os-plans-rubenesque-ae1bf5"
+"t3-01","Windows NT Server","Server Operating System","Microsoft","wintel-server","growth","succeeded","Evolved to Windows 2000 Server, Windows Server 2003/2008/2012/2019/2022. Became dominant enterprise OS.
+---
+[merged from TECH-WINNT] Windows NT Server 3.51/4.0 drove Novell displacement; evolved to Windows 2000/2003/2008 Server.
+---
+[merged from TECH-WNT-SRV] Deployed as sole OS for LAN server, application server, database server, and communications server at the Company. NT 4.0 was current version. Significant scalability and stability problems documented.
+---
+[merged from t2-09] Aberdeen dismissed NT for enterprise production workloads in 1997. NT evolved to Windows 2000/Server 2003 which gained significant enterprise traction.","desktop-os-plans-rubenesque-ae1bf5"
+"windows-95","Windows 95","operating-system","Microsoft Corporation","","","","Record reset 2026-12-23: its fields had described a different technology.
+---
+[merged from TECH-WIN95] Windows 95 used as ISV beta-program example; shipped August 24, 1995; 400,000 beta users. EOL December 31, 2001.
+---
+[merged from TECH-WIN95-001] Deployed for mobile users under the 1995 Microsoft mandate.","desktop-os-plans-rubenesque-ae1bf5"
+"windows-98","Microsoft Windows 98","operating-system","Microsoft","1998-2006","end-of-life","end-of-life","Consumer OS on 50M+ aging corporate PCs; end of support January 16 2004; central subject of replacement argument","desktop-os-plans-rubenesque-ae1bf5"
+"windows-nt-workstation","Windows NT Workstation","platform","Microsoft","1995-present","high-growth","obsolete","30%+ growth rate in 1998; 2.2M units projected by 2000; gaining low-end and midrange from Unix
+---
+[merged from TECH-WNT-WS] Deployed for developer and call center operator desktops. Most stable workstations required 2-3 reboots per day at time of study.","desktop-os-plans-rubenesque-ae1bf5"

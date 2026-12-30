@@ -1,0 +1,42 @@
+{
+  "name": "aberdeen-abstracts-12-95-1-96-1ade0f",
+  "title": "Aberdeen Abstracts 12/95 - 1/96",
+  "description": "This collection summarizes Aberdeen viewpoints, white papers, company and product profiles, announcement profiles, and an impact statement from December 1995 through January 1996. It covers enterprise platforms, software development, systems and network management, Internet integration, remote access, and computer telephony, including contemporary assessments, recommendations, and forecasts.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aberdeen Abstracts 12/95 - 1/96",
+      "path": "https://web.archive.org/web/19970108191910/http://www.aberdeen.com:80/abstract/9512-961.htm",
+      "sha1": "1ade0f8ebd84084ea4c9c2dd53fa95d32550aece"
+    },
+    {
+      "title": "Aberdeen Abstracts 12/95 - 1/96",
+      "path": "https://web.archive.org/web/19961023044301/http://www.aberdeen.com:80/abstract/12-1-96.htm",
+      "sha1": "fc13fc51fb32bf873f5b3227d939fa7d397b731e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

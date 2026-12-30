@@ -1,0 +1,4 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"dialogic-corporation","Dialogic Corporation","company","CTI-hardware","acquired","Intel -> various -> Enghouse Systems","1983-2020","Voice processing hardware; Intel acquired for $780M in 1999; subsequently sold multiple times; acquired by Enghouse for $52M in 2020
+---
+[merged from ent-dialogic] Telephony middleware vendor; HP CCM interfaces with Dialogics CT Connect product","dialogic-s-ct-media-an-open-platform-for-a1e786"

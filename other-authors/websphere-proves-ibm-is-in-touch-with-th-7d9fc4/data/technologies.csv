@@ -1,0 +1,19 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","websphere-proves-ibm-is-in-touch-with-th-7d9fc4"
+"cgi","Common Gateway Interface (CGI)","web technology","NCSA/IETF standard","mid-1990s","emerging","{'lifecycle_current': 'legacy-supported', 'notes': 'CGI (Common Gateway Interface) is technically functional and still used on some legacy servers, but has largely been replaced by FastCGI, WSGI, and modern server-side frameworks. Still supported by Apache/Nginx but not recommended for new development.', 'source': 'https://blog.apolocloud.net/cgi-common-gateway-interface-the-power/'}","Aberdeen notes suppliers moving away from CGI toward web-server-to-application-server partitioning; confirmed by Apache/IIS app servers.
+---
+[merged from common-gateway-interface] CGI was the scalability bottleneck that NetDynamics bypassed; still technically available but obsolete","websphere-proves-ibm-is-in-touch-with-th-7d9fc4"
+"ldap","LDAP (Lightweight Directory Access Protocol)","protocol","IETF / University of Michigan","1993-present","emerging","dominant","Aberdeen predicts all proprietary directories headed for extinction as LDAP becomes entrenched; Internet directory standard; core of public infrastructure; security and management backbone.
+---
+[merged from TECH-LDAP] Aberdeen correctly predicted LDAP would become de-facto directory standard for Internet. Now ubiquitous.
+---
+[merged from TECH-NOV-003] Standards-based directory access protocol. LDAPv3 approved December 1997 as proposed Internet standard. Now universal directory protocol.","websphere-proves-ibm-is-in-touch-with-th-7d9fc4"
+"t4-02","VisualAge for Java","Java IDE","IBM","network-computing","pre-release","discontinued","Upcoming at time of study (1997). VisualAge for Java evolved; Eclipse replaced it. VisualAge ME became Eclipse framework donated to open source 2001.","websphere-proves-ibm-is-in-touch-with-th-7d9fc4"
+"vpn-virtual-private-network","Virtual Private Network (VPN)","protocol","","1990s-present","emerging","dominant","Both voice and data VPN types covered; IP-based VPN emerging as preferred approach
+---
+[merged from TECH-NOV-010] Directory integration with VPN identified as key infrastructure need. VPN technology became standard enterprise connectivity.
+---
+[merged from TECH-VPN-001] Referenced as a WAN service option. VPN became a mainstream enterprise technology.","websphere-proves-ibm-is-in-touch-with-th-7d9fc4"
+"websphere","IBM WebSphere","platform","IBM","1998-present","emerging","{'lifecycle_current': 'legacy-supported', 'notes': 'IBM WebSphere Application Server Traditional (tWAS) v8.5.5 and v9.0 remain supported through 2030 (no v10 planned). IBM pushing migration to WebSphere Liberty. Actively receiving fix packs but not new features.', 'source': 'https://www.ibm.com/support/pages/recommended-updates-websphere-application-server'}","Named as single IBM initiative to approach; Aberdeen capabilities briefing to IBM Software (Tivoli & WebSphere) planned.","websphere-proves-ibm-is-in-touch-with-th-7d9fc4"
+"websphere-application-server","WebSphere Application Server","application","IBM","","","unknown","Added 2026-12-29 from websphere-proves-ibm-is-in-touch-with-th-7d9fc4","websphere-proves-ibm-is-in-touch-with-th-7d9fc4"
+"websphere-performance-pack","WebSphere Performance Pack","application","IBM","","","unknown","Added 2026-12-29 from websphere-proves-ibm-is-in-touch-with-th-7d9fc4","websphere-proves-ibm-is-in-touch-with-th-7d9fc4"

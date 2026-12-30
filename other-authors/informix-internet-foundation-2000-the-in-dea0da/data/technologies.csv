@@ -1,0 +1,7 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"activex","ActiveX/COM","framework","Microsoft","1996-2000s","emerging","obsolete","Pilot used ActiveX for chart objects; ActiveX largely obsoleted by modern web standards","informix-internet-foundation-2000-the-in-dea0da"
+"informix-internet-foundation-2000","Informix Internet Foundation.2000","platform","Informix Software, Inc.","","","unknown","Added 2026-12-30 from informix-media360-strategic-media-manage-38c4e5","informix-internet-foundation-2000-the-in-dea0da"
+"oltp-systems","OLTP (Online Transaction Processing)","application","Industry Standard","1960s-present","dominant","{'lifecycle_current': 'active', 'notes': 'Online Transaction Processing (OLTP) systems are the backbone of transactional business applications. Modern OLTP runs on relational databases (Oracle, SQL Server, PostgreSQL) and cloud-native databases. Actively used and developed.', 'source': 'General knowledge'}","Read-write workload requiring high-performance tier; not a midline candidate. Bipolar response on read-only percentage.
+---
+[merged from oltp-online-transaction-processing] Stratus's primary application target; foundational to financial services, telecom, retail","informix-internet-foundation-2000-the-in-dea0da"
+"virtual-table-interface-vti","Virtual Table Interface (VTI)","middleware","Informix Software, Inc.","","","unknown","Added 2026-12-30 from informix-media360-strategic-media-manage-38c4e5","informix-internet-foundation-2000-the-in-dea0da"

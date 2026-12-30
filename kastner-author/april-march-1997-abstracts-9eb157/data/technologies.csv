@@ -1,0 +1,24 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","april-march-1997-abstracts-9eb157"
+"atm","ATM (Asynchronous Transfer Mode)","protocol","ITU/ATM Forum standard","1988-2005","emerging-mainstream","obsolete","Cell-based switching technology positioned as future backbone. OC-3 (155 Mbps) UNI targeted for LANplex 2500 uplink in Q1 1996.
+---
+[merged from TECH-OBJ-003] VidModem interfaced with ATM as wide area transport. Telcos promoting ATM backed VidModem. ATM itself declined as IP/MPLS and Ethernet WAN superseded it.
+---
+[merged from TECH-S1-005] Did not displace TCP/IP as predicted; largely abandoned by early 2000s
+---
+[merged from TECH-XED-006] Subsequent Access Point release planned to support ATM; ATM itself largely abandoned by mid-2000s as IP/Ethernet dominated","april-march-1997-abstracts-9eb157"
+"comunity-enterprise-architecture","ComUnity Enterprise Architecture","framework","SNI","","","unknown","Added 2026-12-29 from april-march-1997-abstracts-9eb157","april-march-1997-abstracts-9eb157"
+"digital-nonstop-vldb","NonStop VLDB","Very Large Database Backup System","Digital Equipment Corporation","","","","Added 2026-12-23 when misfiled observations were moved here.","april-march-1997-abstracts-9eb157"
+"docs-open-3-5","DOCS Open 3.5","application","PC DOCS, Inc.","","","unknown","Added 2026-12-29 from april-march-1997-abstracts-9eb157","april-march-1997-abstracts-9eb157"
+"gemstone-for-java","GemStone for Java","middleware","GemStone Systems, Inc.","","","unknown","Added 2026-12-29 from april-march-1997-abstracts-9eb157","april-march-1997-abstracts-9eb157"
+"nonstop-sql-mx","NonStop SQL/MX","application","Tandem Computers / HPE","1997-","emerging","active","Cluster-optimized RDBMS; parallel query execution; still active as HPE NonStop SQL/MX","april-march-1997-abstracts-9eb157"
+"northbridge-nx801","Northbridge NX801","platform","Axil Computer","","","unknown","Added 2026-12-29 from april-march-1997-abstracts-9eb157","april-march-1997-abstracts-9eb157"
+"numa-q-2000","Sequent NUMA-Q 2000","platform","Sequent Computer","1996-1999","emerging","obsolete","ccNUMA architecture; up to 252 processors in 63 quads; discontinued after IBM acquisition 1999; technology influenced IBM x440/x445","april-march-1997-abstracts-9eb157"
+"odbms","Object Database Management System (ODBMS)","application","Multiple (ObjectStore, Versant, etc.)","1990s-present","declining","obsolete","<$200M 1997 revenues; stores objects not just rows/columns; strong in telecom and finance verticals; assimilated into mainstream primarily through ORDBMSs","april-march-1997-abstracts-9eb157"
+"os2-warp-server","IBM OS/2 Warp Server","platform","IBM","1994-2000","declining","legacy-unsupported","NT Server competitor; IBM continued development after Microsoft exit; lost NOS market battle.","april-march-1997-abstracts-9eb157"
+"osi-gate","OSI.Gate","middleware","ACT Networks","","","unknown","Added 2026-12-29 from april-march-1997-abstracts-9eb157","april-march-1997-abstracts-9eb157"
+"t1-01","Forte Release 3.0","Application Development Environment","Forte Software","client-server","growth","legacy/discontinued","Core HADE product. Acquired by Sun 1999; evolved into Sun Forte Developer; discontinued ~2002.","april-march-1997-abstracts-9eb157"
+"t2-01","HP 9000 V-Class (V2200)","Enterprise SMP Server","Hewlett-Packard","unix-server","introduction","discontinued","Announced May 1997; shipped November 1997. HP took its last orders for the PA-RISC HP 9000 line on December 31, 2008; succeeded by HP Integrity (Itanium). Source: https://www.openpa.net/pa-risc_itanium.html","april-march-1997-abstracts-9eb157"
+"vision","VISION","application","Unify","","","unknown","Added 2026-12-29 from april-march-1997-abstracts-9eb157","april-march-1997-abstracts-9eb157"
+"vision-web","VISION/Web","application","Unify","","","unknown","Added 2026-12-29 from april-march-1997-abstracts-9eb157","april-march-1997-abstracts-9eb157"
+"windows-nt","Windows NT Server/Workstation","Web Extension/Middleware","Digital Equipment Corporation","Windows NT 3.51","mature-EOL-approaching","Windows NT 3.5 end of life 2001; NT kernel architecture evolved through Windows 2000, XP, and into all modern Windows versions.","Windows NT 3.51 mentioned as a supported server and client platform for Oracle InterOffice. NT kernel architecture evolved into Windows 2000, XP, and all modern Windows versions; NT 3.51 itself obsolete. | Successor: Windows Server 2025","april-march-1997-abstracts-9eb157"

@@ -1,0 +1,37 @@
+{
+  "name": "adcenter-netgravity-takes-a-new-bull-by-480907",
+  "title": "AdCenter - NetGravity Takes a New Bull by the Horns",
+  "description": "This profile assesses NetGravity's AdServer product family and its AdCenter outsourced ad-serving service. It describes NetGravity's position among large Web publishers, AdCenter's pricing and capabilities, and a hosting and marketing relationship with IBM.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AdCenter - NetGravity Takes a New Bull by the Horns",
+      "path": "https://web.archive.org/web/19981201185819/http://www.aberdeengroup.com:80/research/comp/profiles/1998/98050150/98050150.htm",
+      "sha1": "48090720ae56610036768c4b5fb4875fc07dd1cf"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

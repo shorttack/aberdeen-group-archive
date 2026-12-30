@@ -1,0 +1,37 @@
+{
+  "name": "novasoft-marries-the-web-and-the-busines-cc3834",
+  "title": "NovaSoft Marries the Web and the Business Process",
+  "description": "This profile examines NovaSoft\u2019s NovaManage as a Web-based information management system combining document and object management with workflow, Java, and Internet standards. It describes the product\u2019s architecture, market positioning, features, planned development, and potential business uses, alongside Aberdeen\u2019s assessments and forecasts.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NovaSoft Marries the Web and the Business Process",
+      "path": "https://web.archive.org/web/19971007155846/http://www.aberdeen.com:80/secure/profiles/1997/novasoft/body.htm",
+      "sha1": "cc38340144208724d40fab82935aff95779f5b84"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

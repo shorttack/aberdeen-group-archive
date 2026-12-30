@@ -1,0 +1,37 @@
+{
+  "name": "aberdeen-group-impacts-eb984a",
+  "title": "Aberdeen Group Impacts",
+  "description": "This page lists Aberdeen Group Impacts entries, mostly dated 1998, with headlines about technology products, vendors, markets, and business applications. It provides titles rather than the underlying reports or supporting analysis.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aberdeen Group Impacts",
+      "path": "https://web.archive.org/web/19981207032941/http://www.aberdeengroup.com:80/research/impacts.htm",
+      "sha1": "eb984a96a994ddcfcd286d6a454563b59f2a850a"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

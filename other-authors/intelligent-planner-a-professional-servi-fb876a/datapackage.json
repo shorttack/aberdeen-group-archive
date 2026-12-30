@@ -1,0 +1,37 @@
+{
+  "name": "intelligent-planner-a-professional-servi-fb876a",
+  "title": "Intelligent Planner - A Professional Services Automation Solution that Optimizes Organizational Performance & Improves Profitability",
+  "description": "The brief presents Augeo Software\u2019s Intelligent Planner as a professional services automation solution for scoping, planning, staffing, and managing engagements. It frames the product as a way for professional service organizations to improve efficiency, profitability, and client satisfaction amid talent shortages, attrition, and rapid growth.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Intelligent Planner - A Professional Services Automation Solution that Optimizes Organizational Performance & Improves Profitability",
+      "path": "https://web.archive.org/web/19991007035913/http://www.aberdeen.com:80/ab_abstracts/1999/06/06991500.htm",
+      "sha1": "fb876a264acc70213a77a332f3236bbf18ad9c6b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

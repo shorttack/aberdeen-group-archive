@@ -1,0 +1,26 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"oracle-corporation","Oracle Corporation","software-vendor","database & enterprise software","active","","1977-present","Oracle Corporation; canonical Oracle entity. Entity-ID variants in archive: oracle, oracle-corp, oracle-corporation, ORACLE, ENT-006, ENT-010, ENT-011, ENT-ORACLE, ENT-ORACLE-DB, ENT-ORACLE-APP, ENT-ORA-001, ent-05, ent-06, e90-05, and 15+ additional ENT-prefixed IDs
+---
+[merged from ENT-BO-004] RDBMS partner for BusinessObjects; device drivers provided
+---
+[merged from ENT-IRP-004] Implicitly referenced as major enterprise application vendor
+---
+[merged from ENT-NOV-006] Agreed to use NDS authentication and management on shared platforms. Aberdeen predicted rolling NDS embedding announcements.
+---
+[merged from ENT-ORA-001] Referenced as leading RDBMS competitor. Oracle went on to dominate the enterprise RDBMS market.
+---
+[merged from ENT-ORACLE] Acquired Sun Microsystems in 2010; now produces SPARC-based systems under Oracle brand.
+---
+[merged from ENT-ORACLE-DB] Referenced as a supported target database via DataServer architecture.
+---
+[merged from ENT-ORACLE-DB4] Oracle 7.3 assessed; Oracle eventually released Oracle8/8i with full object-relational features; now Oracle Database dominates enterprise RDBMS.
+---
+[merged from ENT-PS-015] Oracle Designer/2000 CASE tool integrates with Prism; Oracle databases listed as Prism sources and targets
+---
+[merged from ENT-SB-002] Acquired Siebel Systems January 2006; Siebel CRM continues under Oracle brand
+---
+[merged from e90-05] Not surveyed directly; volunteered as rejected by almost every contact due to architectural weaknesses for OLTP.
+---
+[merged from oracle-corp] Oracle RDBMS selected as back-end database for SAP R3 (replacing SAP's proprietary mainframe DB); HP 9000 Series 800 was Oracle's most important Unix revenue platform
+---
+[merged from oracle] Role: primary-vendor; At-study status: active; HQ: Redwood City, CA, USA; URL: http://www.oracle.com. Publicly traded (NYSE: ORCL); Oracle Corporation remains active as of 2026 and is one of the largest enterprise software companies globally. Headquarters relocated from Redwood City, CA to Austin, TX in 2020. Revenue in 1995 was approximately $3 billion.","oracle-the-mid-market-goes-fastforward-t-6ce177"

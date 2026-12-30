@@ -1,0 +1,37 @@
+{
+  "name": "one-stop-windows95-98-and-nt-registry-ma-ee0160",
+  "title": "One-Stop Windows95/98 and NT Registry Management: KeyVision - Don't Leave Home Without IT",
+  "description": "The abstract presents IntraSoft's KeyVision as an enterprise point solution for centralized Windows NT and Windows 95/98 Registry management. It frames manageability as a weak link for IT organizations seeking mainframe-caliber reliability in distributed computing.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "One-Stop Windows95/98 and NT Registry Management: KeyVision - Don't Leave Home Without IT",
+      "path": "https://web.archive.org/web/19981206062120/http://www.aberdeen.com:80/research/abstract/98050127.htm",
+      "sha1": "ee016008b7e7747459b0dbcede29f7f572335177"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

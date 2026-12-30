@@ -1,0 +1,52 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-DYS-001","BoKS (family)","Enterprise Security / SSO","DynaSoft AB","1990s","Mature (for vendor)","Superseded/Absorbed","Absorbed into Security Dynamics/RSA Security after July 1997 acquisition; technology elements survived in RSA portfolio","june-1997-abstracts-22a544"
+"TECH-OBJ-001","VidModem","Video Modem / Signal Processing","Objective Communications","1997-late1990s","emerging","obsolete","Single-sideband FM technique for two-way broadcast-quality video over twisted pair phone wire. Product configuration: PBX switch (5-100 users) + modem-sized desktop device. Below $3000/user. Appears obsolete; company did not survive.","june-1997-abstracts-22a544"
+"acceleratedsap-asap","AcceleratedSAP (ASAP)","framework","SAP AG","1996-2015","emerging","legacy-supported","Evolved into SAP Activate methodology; ASAP branding retired ~2015
+---
+[merged from acceleratedsap] Implementation methodology with Road Map, best practices, templates; predecessor to SAP Activate; still referenced in S/4HANA migration
+---
+[merged from sap-acceleratedsap] Rapid implementation methodology addressing protracted implementation complaints; supports middle market
+---
+[merged from sap-asap] Rapid implementation methodology added by SAP to address protracted implementation complaints","june-1997-abstracts-22a544"
+"accesspath","AccessPath","platform","Cisco","","","unknown","Added 2026-12-29 from june-1997-abstracts-22a544","june-1997-abstracts-22a544"
+"atm","ATM (Asynchronous Transfer Mode)","protocol","ITU/ATM Forum standard","1988-2005","emerging-mainstream","obsolete","Cell-based switching technology positioned as future backbone. OC-3 (155 Mbps) UNI targeted for LANplex 2500 uplink in Q1 1996.
+---
+[merged from TECH-OBJ-003] VidModem interfaced with ATM as wide area transport. Telcos promoting ATM backed VidModem. ATM itself declined as IP/MPLS and Ethernet WAN superseded it.
+---
+[merged from TECH-S1-005] Did not displace TCP/IP as predicted; largely abandoned by early 2000s
+---
+[merged from TECH-XED-006] Subsequent Access Point release planned to support ATM; ATM itself largely abandoned by mid-2000s as IP/Ethernet dominated","june-1997-abstracts-22a544"
+"exchange-server","Microsoft Exchange Server","messaging","Microsoft","1996-present","emerging","active","Scalability Day claimed 1.8M emails/day with 50,000 users/server; but Kastner noted this was not yet shipping and customers reported scaling beyond a few hundred users was problematic.
+---
+[merged from TECH-EXCHANGE] Exchange referenced as groupware competitor. Exchange became dominant enterprise email/collaboration platform.
+---
+[merged from TECH-S3-011] Competing with Lotus Notes/Domino; Exchange eventually won messaging market dominance
+---
+[merged from microsoft-exchange] Microsoft Exchange cited as a groupware competitor. Exchange Server remains actively developed and widely deployed as Exchange Server 2019 and Exchange Online (Microsoft 365) as of 2026. | Successor: Microsoft Exchange Online / Microsoft 365
+---
+[merged from t3-04] HP endorsed Exchange as strategic NT messaging; HP OpenMail to provide migration services. Exchange remains a major Microsoft product.","june-1997-abstracts-22a544"
+"laplink","LapLink (remote control software)","application","Traveling Software","1983-present","mature","active","File transfer and remote control software; Laplink Gold released 1997 added internet-based remote access; product line continues as Laplink PCmover and Laplink Everywhere (2022)
+---
+[merged from TECH-LAP-001] Remote control and file transfer software; SpeedSync reduces transfer times 80%; Aberdeen's study subject","june-1997-abstracts-22a544"
+"ldap","LDAP (Lightweight Directory Access Protocol)","protocol","IETF / University of Michigan","1993-present","emerging","dominant","Aberdeen predicts all proprietary directories headed for extinction as LDAP becomes entrenched; Internet directory standard; core of public infrastructure; security and management backbone.
+---
+[merged from TECH-LDAP] Aberdeen correctly predicted LDAP would become de-facto directory standard for Internet. Now ubiquitous.
+---
+[merged from TECH-NOV-003] Standards-based directory access protocol. LDAPv3 approved December 1997 as proposed Internet standard. Now universal directory protocol.","june-1997-abstracts-22a544"
+"novamanage","NovaManage","application","NovaSoft Systems, Inc.","","","unknown","Added 2026-12-29 from novasoft-marries-the-web-and-the-busines-cc3834","june-1997-abstracts-22a544"
+"novell-nds","Novell Directory Services (NDS)","application","Novell","1993-2005","mature","legacy-replaced-by-AD-LDAP","Shipping enterprise directory service; key competitive advantage over NT.
+---
+[merged from TECH-NDS] NDS/eDirectory still maintained by Micro Focus/OpenText; never achieved broad cross-platform adoption. LDAP became dominant.
+---
+[merged from TECH-NOV-001] Hierarchical enterprise directory. Introduced NetWare 4 (1993). Ported to NT/Unix 1997-1998. Rebranded eDirectory ~2000. Acquired chain led to OpenText ownership.
+---
+[merged from nds-directory] Leveraged for network directory intelligence; referenced alongside Active Directory.","june-1997-abstracts-22a544"
+"sap-r3","SAP R/3 (mixed applications)","enterprise-suite","SAP AG","1992-present","mainstream","evolved-to-SAP-S4HANA","Three-tier client-server ERP suite; version 3.0 announced for AS/400 September 1995; introduced 1992 | version_in_study=3.0; successor_tech=SAP S/4HANA; status_note=SAP R/3 replaced by SAP ERP (ECC) then SAP S/4HANA; R/3 support ended 2015","june-1997-abstracts-22a544"
+"single-sign-on","Single Sign-On (SSO)","application","Various","1990s","emerging","{'lifecycle_current': 'active', 'notes': 'SSO is active. Known answer applied.', 'source': 'known'}","Plug-compatible security demand driver; employees need seamless authorized access.
+---
+[merged from TECH-DYS-002] SSO became foundational enterprise security architecture; modern implementations via SAML OAuth OIDC (Okta Ping Identity Microsoft AD)
+---
+[merged from sso] NT 5.0 security feature; concept remains critical in modern identity management","june-1997-abstracts-22a544"
+"solutionbuilder","SolutionBuilder","application","Primus Corporation","","","unknown","Added 2026-12-29 from june-1997-abstracts-22a544","june-1997-abstracts-22a544"
+"tech-problem-resolution","Problem Resolution Software","ai-software","multiple","1993-present","emerging","active","AI-assisted problem resolution for customer support; Carnegie Group in Figure 2; evolved into knowledge management","june-1997-abstracts-22a544"
+"windows-nt","Windows NT Server/Workstation","Web Extension/Middleware","Digital Equipment Corporation","Windows NT 3.51","mature-EOL-approaching","Windows NT 3.5 end of life 2001; NT kernel architecture evolved through Windows 2000, XP, and into all modern Windows versions.","Windows NT 3.51 mentioned as a supported server and client platform for Oracle InterOffice. NT kernel architecture evolved into Windows 2000, XP, and all modern Windows versions; NT 3.51 itself obsolete. | Successor: Windows Server 2025","june-1997-abstracts-22a544"

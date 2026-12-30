@@ -1,0 +1,37 @@
+{
+  "name": "compaq-services-a-better-answer-with-bus-0cb17c",
+  "title": "Compaq Services: A Better Answer with Business Intelligence",
+  "description": "The profile presents Compaq Services as a systems-integration partner for enterprises pursuing business-intelligence strategies. It highlights the division\u2019s systems-integration heritage and its use of the BI Lifecycle and Business Exploration Services in Compaq\u2019s Quality Program Methodology.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compaq Services: A Better Answer with Business Intelligence",
+      "path": "https://web.archive.org/web/19991006060618/http://www.aberdeen.com:80/ab_abstracts/1999/03/03991407.htm",
+      "sha1": "0cb17c0154908a01487aca9df7fac6f5de376651"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

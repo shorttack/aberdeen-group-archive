@@ -1,0 +1,37 @@
+{
+  "name": "bringing-nt-and-exchange-to-the-enterpri-746e85",
+  "title": "Bringing NT and Exchange to the Enterprise: Digital Takes a Commanding Lead",
+  "description": "This Aberdeen Group profile assesses Digital Equipment Corporation\u2019s position in enterprise migration to Microsoft Exchange and Windows NT. It describes consolidation drivers, migration challenges, Digital\u2019s services and experience, and its corporate strategy, while arguing that Digital is well placed to support large organizations.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bringing NT and Exchange to the Enterprise\u2014Digital Takes a Commanding Lead",
+      "path": "https://web.archive.org/web/19970717153930/http://www.dec.com:80/messaging/aberdeen.html",
+      "sha1": "746e85f2e687742369521abcc51ab563865f3aac"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

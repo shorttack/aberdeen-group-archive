@@ -1,0 +1,37 @@
+{
+  "name": "peoplesoft-delivers-mission-critical-ent-00cd98",
+  "title": "PeopleSoft Delivers Mission-Critical Enterprise Applications for the U.S. Federal Government",
+  "description": "This profile describes PeopleSoft's applications for federal agencies across human resources, supply chain, performance management, student administration, and financial management. It highlights the company's reported federal-agency presence and the share of its federal customers in production.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PeopleSoft Delivers Mission-Critical Enterprise Applications for the U.S. Federal Government",
+      "path": "https://web.archive.org/web/19991023003137/http://aberdeen.com:80/ab_abstracts/1999/05/05991499.htm",
+      "sha1": "00cd985a31009b59e05d6f285ceb1cb567c9fb32"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

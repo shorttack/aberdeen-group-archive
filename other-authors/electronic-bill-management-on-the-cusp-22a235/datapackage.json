@@ -1,0 +1,37 @@
+{
+  "name": "electronic-bill-management-on-the-cusp-22a235",
+  "title": "Electronic Bill Management: On the Cusp.",
+  "description": "The publication describes growing interest in electronic bill management among large billers and identifies an opportunity for software and infrastructure suppliers. It highlights implementation challenges and factors for supplier success, and forecasts that the market will begin to realize its potential in the next 18-24 months.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Electronic Bill Management: On the Cusp.",
+      "path": "https://web.archive.org/web/19990508055128/http://www.aberdeen.com:80/ab_abstracts/1998/10/v11n14.htm",
+      "sha1": "22a235b9dd79db624ae97a367e8efcf5adb00394"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

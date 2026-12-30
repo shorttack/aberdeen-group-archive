@@ -1,0 +1,37 @@
+{
+  "name": "the-new-dynamic-of-marketing-automation-272db4",
+  "title": "The New Dynamic of Marketing Automation",
+  "description": "The white paper presents marketing automation as a changing part of the customer-focused enterprise, with adoption driven by shorter product life cycles, demands for real-time marketing ROI, and technology developments. Aberdeen forecasts that marketing automation will become an integral component of most or all CIS and electronic commerce initiatives within five years, and describes it as a central resource for sales force automation and Internet commerce.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The New Dynamic of Marketing Automation",
+      "path": "https://web.archive.org/web/19991004122858/http://www.aberdeen.com:80/ab_abstracts/1999/01/01991215.htm",
+      "sha1": "272db430192223d4c6bcf708c51f40aa2832bd5d"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

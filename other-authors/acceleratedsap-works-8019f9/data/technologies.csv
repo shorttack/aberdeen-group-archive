@@ -1,0 +1,14 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"acceleratedsap-asap","AcceleratedSAP (ASAP)","framework","SAP AG","1996-2015","emerging","legacy-supported","Evolved into SAP Activate methodology; ASAP branding retired ~2015
+---
+[merged from acceleratedsap] Implementation methodology with Road Map, best practices, templates; predecessor to SAP Activate; still referenced in S/4HANA migration
+---
+[merged from sap-acceleratedsap] Rapid implementation methodology addressing protracted implementation complaints; supports middle market
+---
+[merged from sap-asap] Rapid implementation methodology added by SAP to address protracted implementation complaints","acceleratedsap-works-8019f9"
+"asap-r-3-roadmap","ASAP R/3 Roadmap","framework","SAP AG","","","unknown","Added 2026-12-29 from acceleratedsap-works-8019f9","acceleratedsap-works-8019f9"
+"bapis","BAPIs","protocol","SAP AG","","","unknown","Added 2026-12-29 from acceleratedsap-works-8019f9","acceleratedsap-works-8019f9"
+"interface-adviser","Interface Adviser","application","SAP AG","","","unknown","Added 2026-12-29 from acceleratedsap-works-8019f9","acceleratedsap-works-8019f9"
+"r-3-report-navigator","R/3 Report Navigator","application","SAP AG","","","unknown","Added 2026-12-29 from acceleratedsap-works-8019f9","acceleratedsap-works-8019f9"
+"sap-accelerated-solutions","SAP Accelerated Solutions","application","SAP AG","","","unknown","Added 2026-12-29 from acceleratedsap-works-8019f9","acceleratedsap-works-8019f9"
+"sap-r3","SAP R/3 (mixed applications)","enterprise-suite","SAP AG","1992-present","mainstream","evolved-to-SAP-S4HANA","Three-tier client-server ERP suite; version 3.0 announced for AS/400 September 1995; introduced 1992 | version_in_study=3.0; successor_tech=SAP S/4HANA; status_note=SAP R/3 replaced by SAP ERP (ECC) then SAP S/4HANA; R/3 support ended 2015","acceleratedsap-works-8019f9"

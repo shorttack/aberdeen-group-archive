@@ -1,0 +1,37 @@
+{
+  "name": "low-it-database-cost-of-ownership-study-784f39",
+  "title": "Low IT Database Cost of Ownership Study",
+  "description": "This executive white paper outlines an update to Aberdeen's cost-of-ownership comparison of Pervasive.SQL 7 and Microsoft SQL Server for small businesses and workgroups. It describes estimated visible ownership costs, two case studies of users' total cost of ownership over the prior two years, and criteria for assessing databases for the Low IT market.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Low IT Database Cost of Ownership Study",
+      "path": "https://web.archive.org/web/19991005231157/http://www.aberdeen.com:80/ab_abstracts/1999/03/03991315.htm",
+      "sha1": "784f3967a310a1ca4700b6f576004271df984c85"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

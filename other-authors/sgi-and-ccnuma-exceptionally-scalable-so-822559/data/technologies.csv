@@ -1,0 +1,7 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-SGI-002","Silicon Graphics Origin2000 Server","Server Hardware","Silicon Graphics","1996-2002","Current","Obsolete","28-way 195-MHz MIPS R10000 SMP server; 13 GB RAM; used in TPC-C benchmark","sgi-and-ccnuma-exceptionally-scalable-so-822559"
+"numa-architecture","Non-Uniform Memory Access (NUMA) server architecture","interconnect","Multiple (Sequent, NCR, DEC)","1990s-present","emerging","mainstream","Multi-processor server architecture; memory access latency varies by processor; pioneered by Sequent, Data General
+---
+[merged from microsoft-backoffice] WfMC's Workflow API was an industry standard attempt at workflow interoperability. Superseded by BPEL4WS, BPMN 2.0, and modern workflow automation platforms. | Successor: BPMN 2.0, BPEL, Camunda, Airflow
+---
+[merged from t2-04] HP planned NUMA extension for 1999 V-Class beyond 32-way SMP. NUMA became standard in modern multi-socket servers.","sgi-and-ccnuma-exceptionally-scalable-so-822559"

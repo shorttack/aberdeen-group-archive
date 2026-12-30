@@ -1,0 +1,37 @@
+{
+  "name": "landmark-systems-performanceworks-smartw-62bf4c",
+  "title": "Landmark Systems' PerformanceWorks SmartWatch; Closing the SLA Generation Gap",
+  "description": "The abstract describes the expansion of Service Level Agreements from mainframes into distributed Unix and NT environments. It presents PerformanceWorks SmartWatch as a tool for basing SLAs on events meaningful to the business.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Landmark Systems' PerformanceWorks SmartWatch; Closing the SLA Generation Gap",
+      "path": "https://web.archive.org/web/19981202020207/http://www.aberdeengroup.com:80/research/abstract/09981038.htm",
+      "sha1": "62bf4cc807af42a23933c3c93fc7a356d95c7489"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

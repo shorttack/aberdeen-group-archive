@@ -1,0 +1,37 @@
+{
+  "name": "hyperion-solutions-the-new-king-kong-of-8bf66e",
+  "title": "Hyperion Solutions -- The New King Kong of the Strategic Business Information Market",
+  "description": "The abstract presents Hyperion Solutions, to be created by the merger of Arbor Software and Hyperion Software, as a major contender in the analytic applications market. It describes the company as focused on strategic business information analysis and positioned to compete with SAP and Oracle for dominance in on-line analytical application solutions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hyperion Solutions -- The New King Kong of the Strategic Business Information Market",
+      "path": "https://web.archive.org/web/19981203070834/http://www.aberdeen.com:80/research/abstract/98050141.htm",
+      "sha1": "8bf66eaae7fdf709f81e14b1ea307b34b4beb3f4"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

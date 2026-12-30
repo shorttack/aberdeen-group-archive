@@ -1,0 +1,7 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"cobol","COBOL (Common Business-Oriented Language)","language","CODASYL/industry-standard","1959-present","mainstream-legacy","{'lifecycle_current': 'legacy-supported', 'notes': ""COBOL remains in heavy use in banking, insurance, and government, processing ~70-80% of world's business transactions. Not used for new projects but actively maintained on mainframes. Reached TIOBE Top 10 in 2024."", 'source': 'https://zmainframes.com/zlog/cobol-in-2024-is-it-still-relevant-or-a-dying-language/'}","Referenced as the business data-processing language whose structured data and file-management conventions PL/1 attempted to absorb alongside FORTRAN's scientific capabilities.
+---
+[merged from cobol-programming] Business-oriented language of the mainframe era; still runs large financial/government systems; acute shortage of expert programmers as 1960s/70s cohort retires
+---
+[merged from tech-cobol] Still used extensively in mainframe/legacy banking and government systems as of 2026","legacy-transformation-and-the-year-2000-abdc4c"
+"rescueware","RescueWare","application","Relativity Technologies, Inc.","","","unknown","Added 2026-12-29 from legacy-transformation-and-the-year-2000-abdc4c","legacy-transformation-and-the-year-2000-abdc4c"

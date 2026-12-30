@@ -1,0 +1,15 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","the-ncr-solaris-deal-everyone-under-the-0f8f98"
+"ia-64","Intel IA-64 Architecture (Merced)","platform","Intel/HP","1999-2017","emerging","legacy-unsupported","First 64-bit Intel family; Merced is upcoming; Aberdeen expects 5+ year conversion timeline; key market inflection point
+---
+[merged from ia-64-merced] Microsoft planned 64-bit NT 5.0 for IA-64; Itanium released 2001 but never achieved mass market; discontinued 2021
+---
+[merged from intel-ia64] 64-bit architecture co-developed with HP; scheduled late 1999; Aberdeen predicts 5-year IA-32 to IA-64 transition.
+---
+[merged from t2-05] HP anticipated Merced integration for 1999 V-Class. Merced (Itanium) shipped 2001, not 1999. Itanium ultimately failed to displace x86-64; discontinued 2021.
+---
+[merged from t3-05] HP co-developed Merced with Intel; expected early access advantage. Itanium shipped 2001; discontinued 2021 after failing to displace x86-64.","the-ncr-solaris-deal-everyone-under-the-0f8f98"
+"solaris","Sun Solaris OS","platform","Sun Microsystems -> Oracle","1992-present","emerging","legacy-supported","Established as production-ready OS in 1995; Solaris 9 (64-bit UltraSPARC) transition anticipated for 1996","the-ncr-solaris-deal-everyone-under-the-0f8f98"
+"unix-os","Unix (commercial variants)","platform","multiple (HP, IBM, Sun, Compaq)","1969-present","emerging","legacy-supported","C language and Unix cited as software investment protection in Encore systems; now Linux dominates but Unix lineage continues","the-ncr-solaris-deal-everyone-under-the-0f8f98"
+"unix-svr4","UNIX System V Release 4 (SVR4)","operating-system","AT&T USL","1989-1990s","mainstream-rising","obsolete-as-svr4-mature-into-solaris-aix-hpux","Underlying Unix variant for DG/UX; also referenced in Sequent DYNIX migration","the-ncr-solaris-deal-everyone-under-the-0f8f98"
+"windows-nt","Windows NT Server/Workstation","Web Extension/Middleware","Digital Equipment Corporation","Windows NT 3.51","mature-EOL-approaching","Windows NT 3.5 end of life 2001; NT kernel architecture evolved through Windows 2000, XP, and into all modern Windows versions.","Windows NT 3.51 mentioned as a supported server and client platform for Oracle InterOffice. NT kernel architecture evolved into Windows 2000, XP, and all modern Windows versions; NT 3.51 itself obsolete. | Successor: Windows Server 2025","the-ncr-solaris-deal-everyone-under-the-0f8f98"

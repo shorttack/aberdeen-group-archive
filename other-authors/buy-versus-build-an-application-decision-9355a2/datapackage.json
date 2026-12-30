@@ -1,0 +1,37 @@
+{
+  "name": "buy-versus-build-an-application-decision-9355a2",
+  "title": "Buy Versus Build: An Application Decision Point",
+  "description": "The white paper describes a shift in CRM/Customer Interaction Software growth toward midsize enterprises as the Fortune 1000 market begins to saturate. A poll of Great Plains users identified Year 2000 compliance and the desire to match larger competitors\u2019 customer-facing applications as drivers of software purchases. It also notes a move from individual applications toward multi-application suites spanning business units.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Buy Versus Build: An Application Decision Point",
+      "path": "https://web.archive.org/web/19990508102654/http://www.aberdeen.com:80/ab_abstracts/1999/03/03991310.htm",
+      "sha1": "9355a2212f5d5f556d2187271aed3a0cb4c2c4e2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

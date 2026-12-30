@@ -1,0 +1,37 @@
+{
+  "name": "aberdeen-group-profiles-profiles-1997-932839",
+  "title": "Aberdeen Group Profiles: Profiles 1997",
+  "description": "A dated directory of Aberdeen Group profiles published in 1997, listing companies, products, and topics across enterprise computing. Entries include strategy, announcement, and performance profiles, as well as other vendor and product profiles.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Profiles 1997",
+      "path": "https://web.archive.org/web/19981205124044/http://www.aberdeengroup.com:80/research/profiles97.htm",
+      "sha1": "9328390ef4befd46292ed11fec45007d7033cb62"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

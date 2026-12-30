@@ -1,0 +1,37 @@
+{
+  "name": "pivotal-software-inc-customer-interactio-8ffcd3",
+  "title": "Pivotal Software, Inc.: Customer Interaction Software for the Mid-Enterprise Business Unit",
+  "description": "This profile introduces Pivotal Software\u2019s Pivotal Relationship 99 and Pivotal eRelationship solutions for the mid-enterprise business unit. It describes their intended functionality and support for distributed sales, marketing, support, and channel partner organizations across Internet and client-server networks.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pivotal Software, Inc.: Customer Interaction Software for the Mid-Enterprise Business Unit",
+      "path": "https://web.archive.org/web/19990508091443/http://www.aberdeen.com:80/ab_abstracts/1999/02/02991369.htm",
+      "sha1": "8ffcd3b6e609e79fcd51f37720cbb4a036e71b19"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

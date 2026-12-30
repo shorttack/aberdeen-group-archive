@@ -1,0 +1,37 @@
+{
+  "name": "enterprise-javabeans-a-shark-in-the-prop-6b2330",
+  "title": "Enterprise JavaBeans - A Shark in the Proprietary Pool",
+  "description": "This white paper presents Enterprise JavaBeans (EJB) as a component specification connecting enterprise, Web, and Java computing, and outlines its claimed portability, enterprise capabilities, and development benefits. It describes supplier support and advocates open standards, while previewing recommendations for evaluating Java and EJB.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enterprise JavaBeans - A Shark in the Proprietary Pool",
+      "path": "https://web.archive.org/web/19991128112227/http://www.aberdeen.com:80/ab_abstracts/1999/06/06991531.htm",
+      "sha1": "6b2330d8633e163957000519420ee1e0f76c899e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

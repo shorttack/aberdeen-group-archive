@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"pstn","Public Switched Telephone Network (PSTN)","platform","various","1876-present","mature","legacy-transitioning","Circuit-switched voice network; 99.9999% reliability (53 min downtime/year)","transitions-in-telco-services-1997-8b9d12"

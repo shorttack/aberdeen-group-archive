@@ -1,0 +1,37 @@
+{
+  "name": "selecting-web-to-host-solutions-that-ena-3d56b8",
+  "title": "Selecting Web-to-Host Solutions That Enable Security & Control",
+  "description": "Aberdeen discusses the security, management, and deployment challenges of connecting enterprise host applications to Web users, arguing that changing user requirements make a single connectivity method impractical. It describes IBM's eNetwork Host Integration Solution and its component products, emphasizing shared security, broad connectivity options, and per-user licensing. Aberdeen judges the suite offers unusual deployment flexibility and forecasts that it could significantly affect the Host Connectivity marketplace.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Selecting Web-to-Host Solutions That Enable Security & Control",
+      "path": "https://web.archive.org/web/19981203110351/http://www.aberdeen.com:80/research/comp/viewpnts/1998/v11n10/v11n10.htm",
+      "sha1": "3d56b82a3829f87d905fcca0c025a54e8ed80e68"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

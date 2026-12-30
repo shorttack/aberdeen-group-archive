@@ -1,0 +1,37 @@
+{
+  "name": "globalink-inc-fb37f4",
+  "title": "Globalink, Inc.",
+  "description": "The profile presents language barriers as a challenge to Internet users amid expanding multilingual Web content and E-commerce. It describes Globalink as a Fairfax-based provider of machine translation software for individuals, enterprises, and service providers needing high-volume, real-time draft translations.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Globalink, Inc.",
+      "path": "https://web.archive.org/web/19981205043033/http://www.aberdeen.com:80/research/abstract/98020052.htm",
+      "sha1": "fb37f425cbb31f7c27f0ff2c360c74012966898f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

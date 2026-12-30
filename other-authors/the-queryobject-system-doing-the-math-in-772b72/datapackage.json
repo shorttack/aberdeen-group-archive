@@ -1,0 +1,37 @@
+{
+  "name": "the-queryobject-system-doing-the-math-in-772b72",
+  "title": "The QueryObject System: Doing The Math Instead Of Compounding Data And Enterprise Access Problems",
+  "description": "This profile describes QueryObject Systems Corporation\u2019s QueryObject System, a mathematically formulated data mart designed for multidimensional decision support and access to detailed source data. It outlines the system\u2019s architecture, uses, pricing, limitations, development plans, and user-reported results.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The QueryObject System: Doing The Math Instead Of Compounding Data And Enterprise Access Problems",
+      "path": "https://web.archive.org/web/19981206161910/http://www.aberdeen.com:80/research/comp/profiles/1998/queryo/queryo.htm",
+      "sha1": "772b729fe2f53fd6fb3ec74a43f2c79ce9477ea0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

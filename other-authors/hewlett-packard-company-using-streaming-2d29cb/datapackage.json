@@ -1,0 +1,37 @@
+{
+  "name": "hewlett-packard-company-using-streaming-2d29cb",
+  "title": "Hewlett-Packard Company: Using Streaming Media for Competitive Advantage",
+  "description": "This abstract introduces a case study of Hewlett-Packard Company as a leading enterprise user of streaming media. Aberdeen\u2019s stated objective was to document the business benefits and return on investment of the technology, amid slower enterprise adoption.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hewlett-Packard Company: Using Streaming Media for Competitive Advantage",
+      "path": "https://web.archive.org/web/19991127075807/http://www.aberdeen.com:80/ab_abstracts/1999/10/10991567.htm",
+      "sha1": "2d29cbc035cff550804ae8c96440da9e285061ce"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

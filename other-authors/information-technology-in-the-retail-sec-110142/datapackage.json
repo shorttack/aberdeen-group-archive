@@ -1,0 +1,37 @@
+{
+  "name": "information-technology-in-the-retail-sec-110142",
+  "title": "Information Technology in the Retail Sector: The Integration Imperative",
+  "description": "This report surveys U.S. retail IT spending, retail software and infrastructure, supplier strategies, and emerging technology challenges, including the Year 2000 crisis. It presents the Integration Imperative as a major trend: connecting headquarters and stores and extending supply-chain coordination toward suppliers and consumers, with Infinite Resource Planning as a related vision.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Information Technology in the Retail Sector: The Integration Imperative",
+      "path": "https://web.archive.org/web/19990508132218/http://www.aberdeen.com:80/ab_reports/retail.htm",
+      "sha1": "110142198498a09165e522ba2af08da730101323"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# The Business Case for Directory-Guided IT
+
+| Field | Value |
+|---|---|
+| Author | Aberdeen Group |
+| Date | 1999-03-01 |
+| Type | white-paper |
+| Source | [Internet Archive](https://web.archive.org/web/19990508130008/http://www.aberdeen.com:80/ab_abstracts/1999/03/03991413.htm) |
+| What was read | Aberdeen's short web abstract of the publication, not the full report |
+
+The paper argues that directory services should be a keystone of IT infrastructure as organizations bring e-commerce into their business processes. It presents a business rationale for directory-guided IT and aims to help business managers understand directories while giving IS teams a framework for planning and evaluation.
+
+## Records
+
+`data/observations.csv` has 6 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+
+## Rights
+
+The document is not in this archive. It is at the Internet Archive address above, under that site's terms of use, and its copyright remains with its owner. This metadata is CC-BY-4.0.

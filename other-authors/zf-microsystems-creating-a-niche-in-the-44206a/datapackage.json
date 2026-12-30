@@ -1,0 +1,37 @@
+{
+  "name": "zf-microsystems-creating-a-niche-in-the-44206a",
+  "title": "ZF MicroSystems: Creating a Niche in the Embedded Systems Market by Producing High Performance, Rugged, and Reliable Single Component Embedded PCs",
+  "description": "The profile presents ZF MicroSystems' Single-Component Computer as a small, rugged Intel x86-compatible module designed for embedded control, and describes how surface mounting can eliminate connectors and cables. It outlines the business benefits of outsourcing embedded computing functionality and gives Aberdeen's outlook for growth in the embedded processor market.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ZF MicroSystems: Creating a Niche in the Embedded Systems Market by Producing High Performance, Rugged, and Reliable Single Component Embedded PCs",
+      "path": "https://web.archive.org/web/19981205225203/http://www.aberdeen.com:80/research/abstract/zfmicro.htm",
+      "sha1": "44206a041203b669dc0ea467276309957cd0b160"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

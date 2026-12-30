@@ -1,0 +1,22 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"cis-platform","Customer Interaction Software (CIS)","application","Multiple vendors","1993-present","emerging","active","Aberdeen's term for what became CRM software; encompassed sales, service, helpdesk, field service.
+---
+[merged from cis] Umbrella term for front-office software including SFA, customer support, help desk, field service, marketing automation, sales configuration
+---
+[merged from cis-customer-interaction-software] Aberdeen's umbrella term for front-office business applications; the category was subsequently renamed CRM (Customer Relationship Management) by Siebel, Gartner, and the analyst community; CIS as a term is now obsolete though the underlying capabilities persist in modern CRM platforms.
+---
+[merged from customer-interaction-software] Category term evolved into CRM; largely superseded by Salesforce cloud CRM paradigm
+---
+[merged from tech-cis] Umbrella term for client-server apps for customer acquisition and retention; includes customer support, helpdesk, telemarketing, SFA","market-touch-context-driven-sales-effect-715a08"
+"context-aware-engine","Context-aware engine","application","Market-Touch Corporation","","emerging","unknown","Added 2026-12-29 from market-touch-context-driven-sales-effect-715a08","market-touch-context-driven-sales-effect-715a08"
+"sales-force-automation","Sales Force Automation (SFA)","application","Multiple","1990-present","emerging","active","Core CIS module; evolved into modern CRM; Salesforce.com founded 1999
+---
+[merged from TECH-SB-005] Software automating sales processes; core market for Siebel; became part of broader CRM category
+---
+[merged from sfa] Early CRM applications focused on cost reduction; now integrated into full CRM suites
+---
+[merged from sfa-application] Referenced as module in integrated suite requiring consistent customer ID across CRM, order entry, billing, support, and service modules.
+---
+[merged from sfa-sales-force-automation] Subset of CIS covering lead management, opportunity tracking, account management, and sales forecasting; Aberdeen identifies SFA as the most mature CIS module at time of study; remains a core module of all modern CRM platforms.
+---
+[merged from tech-sfa] Software for automating sales processes; key CIS application category; evolved into modern CRM","market-touch-context-driven-sales-effect-715a08"

@@ -1,0 +1,37 @@
+{
+  "name": "aberdeen-group-newsletter-july-1999-ccce74",
+  "title": "Aberdeen Group Newsletter -- July 1999",
+  "description": "This newsletter surveys Aberdeen's views on CRM's convergence with e-business, enterprise professional services, Enterprise Java, and new revenue opportunities in the service-provider market. It includes market judgments and forecasts, including a projection of CRM market growth and a forecast for technology-based training budgets.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aberdeen Group Newsletter \u2014 July/August 1999",
+      "path": "https://web.archive.org/web/19991111181341/http://aberdeen.com:80/ab_company/newsletters/07-99_news.htm",
+      "sha1": "ccce74ba4dade9d0e5a468eec08c59060528c65a"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "information-applicances-222087",
+  "title": "Information Applicances",
+  "description": "This Aberdeen Group research agenda defines information appliances and organizes them into server, mobile, Internet connection, and networked-device categories. It outlines market questions and technologies to monitor for each category and lists suppliers the group followed.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aberdeen Group -- Information Appliances",
+      "path": "https://web.archive.org/web/19990901212319/http://aberdeen.com:80/ab_company/researchareas/platforms/infoappl.htm",
+      "sha1": "2220874421bd13c68a8bbf79472132b0a50f132c"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

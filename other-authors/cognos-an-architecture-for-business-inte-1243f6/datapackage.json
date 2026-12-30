@@ -1,0 +1,47 @@
+{
+  "name": "cognos-an-architecture-for-business-inte-1243f6",
+  "title": "Cognos: An Architecture for Business Intelligence Leadership",
+  "description": "This Strategy Profile evaluates Cognos\u2019s business intelligence products, architecture, company position, and planned directions. It describes how Impromptu, PowerPlay, Scenario, and DataMerchant serve different users and analytic tasks, and assesses their integration, Web features, administration, and platform support. Aberdeen Group concludes that Cognos is well positioned in the market while identifying stored-procedure support as a shortcoming.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cognos: An Architecture for Business Intelligence Leadership",
+      "path": "https://web.archive.org/web/19980423032330/http://cogweb.cognos.com:80/busintell/aberdeen.pdf",
+      "sha1": "1243f6a8893f111f3b4e0dbd2c9f5a93a884f6ca"
+    },
+    {
+      "title": "Cognos: An Architecture for Business Intelligence Leadership",
+      "path": "https://web.archive.org/web/19990129080046/http://cogweb.cognos.com:80/busintell/aberdeen.html",
+      "sha1": "3c4a41a7a5e66a7e5d7553dac36947a92be7c712"
+    },
+    {
+      "title": "Cognos: An Architecture for Business Intelligence Leadership",
+      "path": "https://web.archive.org/web/19980423025846/http://cogweb.cognos.com:80/busintell/aberdeen.html",
+      "sha1": "ba74b1d3a85e9fbd56d5259207d15a7c38ead292"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

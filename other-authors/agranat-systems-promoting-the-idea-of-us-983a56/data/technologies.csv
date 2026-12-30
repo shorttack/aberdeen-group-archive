@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"emweb","EmWeb","middleware","Agranat Systems","","","unknown","Added 2026-12-29 from agranat-systems-promoting-the-idea-of-us-983a56","agranat-systems-promoting-the-idea-of-us-983a56"
+"web-browser","Web Browser (Netscape Navigator / MSIE)","client software","Netscape/Microsoft","1993-present","emerging","mature","Proposed thin client for decision support; $50/seat vs $1,000/seat DSS software; Aberdeen's economic centerpiece","agranat-systems-promoting-the-idea-of-us-983a56"

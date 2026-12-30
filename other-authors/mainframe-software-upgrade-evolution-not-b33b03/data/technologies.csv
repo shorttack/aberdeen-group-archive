@@ -1,0 +1,20 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"application-server-tas","Application Server (TAS)","platform","TANTAU Software","","","unknown","Added 2026-12-29 from scalable-solutions-for-mission-critical-cc6299","mainframe-software-upgrade-evolution-not-b33b03"
+"cgi","Common Gateway Interface (CGI)","web technology","NCSA/IETF standard","mid-1990s","emerging","{'lifecycle_current': 'legacy-supported', 'notes': 'CGI (Common Gateway Interface) is technically functional and still used on some legacy servers, but has largely been replaced by FastCGI, WSGI, and modern server-side frameworks. Still supported by Apache/Nginx but not recommended for new development.', 'source': 'https://blog.apolocloud.net/cgi-common-gateway-interface-the-power/'}","Aberdeen notes suppliers moving away from CGI toward web-server-to-application-server partitioning; confirmed by Apache/IIS app servers.
+---
+[merged from common-gateway-interface] CGI was the scalability bottleneck that NetDynamics bypassed; still technically available but obsolete","mainframe-software-upgrade-evolution-not-b33b03"
+"ibm-mainframe","IBM mainframe (S/370 / S/390 / zSeries)","enterprise-suite","IBM","1990s-present","shipping","legacy-supported","The proposed centralized architecture; IBM ES/9000 series mainframe family in use circa 1990-1992. Peak CPU hit 95-100% under production load. Reused from cache.","mainframe-software-upgrade-evolution-not-b33b03"
+"janus-products","Janus products","middleware","Sirius Software","","","unknown","Added 2026-12-29 from mainframe-software-upgrade-evolution-not-b33b03","mainframe-software-upgrade-evolution-not-b33b03"
+"janus-web-server","Janus Web Server","application","Sirius Software Inc.","1995-2012","emerging","legacy-supported","Model 204 web-enablement product; allowed mainframe M204 applications to serve HTTP; now Rocket Software property; still runs on z/OS, z/VSE, z/VM","mainframe-software-upgrade-evolution-not-b33b03"
+"model-204","Model 204","platform","Computer Corporation of America","1972-2010","mature","legacy-supported","High-performance mainframe DBMS; CCA acquired by Rocket Software 2010; rebranded Rocket M204; still in production use at banks and government agencies","mainframe-software-upgrade-evolution-not-b33b03"
+"t91-08","Client-Server Architecture","computing-architecture","industry","1985-present","emerging","ubiquitous","95%+ of mainframe-size applications still using dumb 3270 terminals; maturity projected for mid-1994.
+---
+[merged from TECH-IMI-004] Aberdeen Fortune-class clients moving aggressively to adopt client-server as production standard. Succeeded by web/cloud architectures in 2000s.
+---
+[merged from TECH-INS-004] Two-tier and multi-tier client-server applications; Insession enables integration with host systems
+---
+[merged from t90-05] Aberdeen notes customers needed outside consulting help to understand client-server; adoption cycle ~2-3 years.
+---
+[merged from tech-client-server] Deployment architecture for CIS; replacing mainframe/home-grown systems in Fortune 1000; evolved into web/cloud","mainframe-software-upgrade-evolution-not-b33b03"
+"tech-iif-003","Net.data (DB2 WWW Connection)","Web-to-Database Middleware","IBM","1996-~2002","Introduction","Discontinued (superseded by IBM WebSphere Application Server; JSP/servlet model)","Net.data allowed HTML/SQL macros for dynamic web-to-database interaction. Superseded by WebSphere and JSP/servlet model circa 2000-2002.","mainframe-software-upgrade-evolution-not-b33b03"
+"tp-monitor","TP Monitor (Transaction Processing Monitor)","system-software","Multiple (Novell Tuxedo, IBM/Transarc Encina, IBM CICS)","1970s-present","mature","obsolete","BroadVision combines OO middleware with TP monitor technology to handle intense internet loads; key architectural differentiation.","mainframe-software-upgrade-evolution-not-b33b03"

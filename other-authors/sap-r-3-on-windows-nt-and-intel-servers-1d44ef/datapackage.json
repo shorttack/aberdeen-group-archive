@@ -1,0 +1,37 @@
+{
+  "name": "sap-r-3-on-windows-nt-and-intel-servers-1d44ef",
+  "title": "SAP R/3 on Windows NT and Intel Servers: Coming of Age in 1998",
+  "description": "The abstract profiles SAP AG\u2019s efforts to optimize R/3 for Windows NT on Intel servers, noting SAP\u2019s 1997 announcement that Windows NT would be the first supported operating system for R/3 Version 4.0. It presents benchmark results as evidence that NT-on-Intel servers could serve medium-sized enterprises\u2019 core applications and describes their price-performance and scalability relative to larger systems.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SAP R/3 on Windows NT and Intel Servers: Coming of Age in 1998",
+      "path": "https://web.archive.org/web/19981202011504/http://www.aberdeen.com:80/research/abstract/98010027.htm",
+      "sha1": "1d44ef23e3df03ca64a00327b217677ee59e9fb3"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

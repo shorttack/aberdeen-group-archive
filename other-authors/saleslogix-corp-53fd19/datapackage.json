@@ -1,0 +1,37 @@
+{
+  "name": "saleslogix-corp-53fd19",
+  "title": "SalesLogix Corp.",
+  "description": "This profile assesses SalesLogix\u2019s position in the sales force automation market, its products, pricing, technology, organization, distribution strategy, and early customer experience. It highlights the company\u2019s effort to bridge contact management and higher-end SFA, with particular attention to usability, compatibility with ACT! and Goldmine, and remote synchronization.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SalesLogix Corporation",
+      "path": "https://web.archive.org/web/19971007160205/http://www.aberdeen.com:80/secure/profiles/1997/saleslog/body.htm",
+      "sha1": "53fd1913a18be7a7f8c4e6d6c00845754516cbeb"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

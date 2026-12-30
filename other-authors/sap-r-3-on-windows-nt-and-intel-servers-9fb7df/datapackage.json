@@ -1,0 +1,37 @@
+{
+  "name": "sap-r-3-on-windows-nt-and-intel-servers-9fb7df",
+  "title": "SAP R/3 on Windows NT and Intel Servers: The Performance Improvements Keep on Coming",
+  "description": "The abstract describes SAP R/3 performance on Windows NT and Intel-based servers, citing partner benchmarks with Oracle, Informix, and Microsoft SQL Server. It says the results indicate suitability for core applications in medium-sized enterprises and suggest possible readiness for larger organizations within eight to fourteen months.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SAP R/3 on Windows NT and Intel Servers: The Performance Improvements Keep on Coming",
+      "path": "https://web.archive.org/web/19981205140738/http://www.aberdeen.com:80/research/abstract/97080144.htm",
+      "sha1": "9fb7df38ab4ce3d1db88fa4b4da35945a666ae21"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

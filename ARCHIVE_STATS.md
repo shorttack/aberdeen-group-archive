@@ -4,28 +4,28 @@
      DO NOT hand-edit. Do NOT copy these numbers into prose elsewhere —
      link to this file instead. Regenerate after every masters change. -->
 
-_Generated 2026-12-29T15:40:17Z from the master CSVs. The embedding page count is from the wiki's last build._
+_Generated 2026-12-30T20:13:58Z from the master CSVs. The embedding page count is from the wiki's last build._
 
 ## Corpus shape
 | Metric | Count |
 |---|---:|
-| Studies | 1,561 |
-| Observations | 25,617 |
-| Entity rows | 2,797 |
-| Technology rows | 4,041 |
+| Studies | 1,873 |
+| Observations | 29,414 |
+| Entity rows | 2,911 |
+| Technology rows | 4,436 |
 | Decades covered | 6 (1972–2026) |
 
 ## Long-horizon (holistic) prescience
 | Metric | Count |
 |---|---:|
-| Observation-level scores (`_master_prescience_scores.csv`) | 21,382 |
-| Observations carrying a long-horizon score | 21,223 |
-| Verdict enum = high | 246 |
-| Verdict enum = medium | 467 |
-| Verdict enum = low | 36 |
-| Verdict enum = not-applicable | 812 |
-| `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 921 |
-| `prescience_mean ≥ 4.2` (tight; 0 and -1 left out; at least 3 evidence-based scores, or 5 older ones) | 245 |
+| Observation-level scores (`_master_prescience_scores.csv`) | 22,447 |
+| Observations carrying a long-horizon score | 22,288 |
+| Verdict enum = high | 336 |
+| Verdict enum = medium | 524 |
+| Verdict enum = low | 43 |
+| Verdict enum = not-applicable | 970 |
+| `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 1,081 |
+| `prescience_mean ≥ 4.2` (tight; 0 and -1 left out; at least 3 evidence-based scores, or 5 older ones) | 335 |
 
 The **enum** is the mean verdict (the scorer makes the call; not hand-overridden). Studies whose
 rationale starts "Evidence rule over" were scored in December 2026 from searched, quoted sources and
@@ -36,10 +36,10 @@ the strictest mean threshold. They measure different things — pick per your qu
 ## Short-horizon prescience (3y / 5y)
 | Metric | Count |
 |---|---:|
-| Short-horizon observation scores (`_master_prescience_short_horizon.csv`) | 16,566 |
-| Studies with rolled-up 3y/5y verdicts | 770 |
+| Short-horizon observation scores (`_master_prescience_short_horizon.csv`) | 16,315 |
+| Studies with rolled-up 3y/5y verdicts | 755 |
 
 ## Wiki
 | Metric | Count |
 |---|---:|
-| Embedding index pages (bge-m3, 1024-dim) | 10,091 |
+| Embedding index pages (bge-m3, 1024-dim) | 10,914 |

@@ -1,0 +1,37 @@
+{
+  "name": "next-generation-i-o-a-new-approach-to-se-24eb1b",
+  "title": "Next Generation I/O: A New Approach to Server I/O Architectures",
+  "description": "The abstract describes rising server I/O demands from I/O-centric applications and changes in IT infrastructure. It introduces Next Generation I/O (NGIO), an initiative by six companies intended to address PCI bus limitations and server reliability and scalability.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Next Generation I/O: A New Approach to Server I/O Architectures",
+      "path": "https://web.archive.org/web/19991005055152/http://www.aberdeen.com:80/ab_abstracts/1999/02/02991357.htm",
+      "sha1": "24eb1b916330cd6c8f74cc45f96205ccfad51295"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "making-windows-nt-enterprise-ready-ibms-b64ac2",
+  "title": "Making Windows NT Enterprise Ready \u2014 IBM\u2019s NT Strategy Revisited",
+  "description": "Aberdeen revisits IBM\u2019s efforts to make Windows NT suitable for enterprise use, highlighting its expanded software portfolio, the Netfinity 7000 server, and SystemXtra services and financing. It also describes IBM\u2019s recruitment of independent software vendors to integrate applications with IBM technologies, and forecasts benefits for the industry if those efforts succeed.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Making Windows NT Enterprise Ready: IBM's NT Strategy Revisited",
+      "path": "https://web.archive.org/web/19990831164633/http://aberdeen.com:80/ab_abstracts/1998/02/98020043.htm",
+      "sha1": "b64ac2497e4114dedb193ff632d26254639e6832"
+    },
+    {
+      "title": "Making Windows NT Enterprise Ready -- IBM's NT Strategy Revisited",
+      "path": "https://web.archive.org/web/19981202101659/http://www.aberdeen.com:80/research/abstract/98020043.htm",
+      "sha1": "1148c97c7d062c42c442760b8bc731f11c1ad7ef"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "the-music-in-harmony-is-the-synergy-a670b1",
+  "title": "The Music in Harmony is the Synergy",
+  "description": "This Aberdeen brief assesses Computer Associates' Harmony strategy for integrating CA and third-party products, modernizing legacy applications, and connecting diverse enterprise information sources. It describes Harmony's underlying technologies and expected additions, outlines claimed benefits for IT organizations, and compares the strategy with offerings from IBM and Oracle.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Music in Harmony is the Synergy",
+      "path": "https://web.archive.org/web/19981203144222/http://www.aberdeen.com:80/research/comp/profiles/1998/ca1/ca1.htm",
+      "sha1": "a670b15cb65cf1d95cbb7c0b6b97c87e030df3b2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

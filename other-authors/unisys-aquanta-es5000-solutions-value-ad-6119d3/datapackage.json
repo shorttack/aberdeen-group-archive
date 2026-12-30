@@ -1,0 +1,37 @@
+{
+  "name": "unisys-aquanta-es5000-solutions-value-ad-6119d3",
+  "title": "Unisys Aquanta ES5000 Solutions: Value Added for NT Scaling and Server Consolidation",
+  "description": "This profile presents Unisys Aquanta ES5000 servers, integrated software, and services as a way to improve Windows NT scalability, availability, reliability, and administration. It describes server consolidation as a cost- and complexity-reduction opportunity while noting rapid technological change and competition in the market.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unisys Aquanta ES5000 Solutions: Value Added for NT Scaling and Server Consolidation",
+      "path": "https://web.archive.org/web/19991012211711/http://aberdeen.com:80/ab_abstracts/1999/01/01991247.htm",
+      "sha1": "6119d38ec16d5083b64945531e3281ba96a9a974"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

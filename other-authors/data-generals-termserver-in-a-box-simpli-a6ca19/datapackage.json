@@ -1,0 +1,37 @@
+{
+  "name": "data-generals-termserver-in-a-box-simpli-a6ca19",
+  "title": "Data General's TermServer-In-A-Box: Simplifying the Complexity of Multi-User NT-based Computing",
+  "description": "The profile examines Data General's approach to thin-client, server-centric, NT multi-user computing, including its strategy, market positioning, core products\u2014especially TermServer-in-a-Box\u2014and professional services. Aberdeen concludes that Data General is well positioned for strong growth in the multi-user NT computing marketplace.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data General's TermServer-In-A-Box: Simplifying the Complexity of Multi-User NT-based Computing",
+      "path": "https://web.archive.org/web/19991022232206/http://aberdeen.com:80/ab_abstracts/1999/05/05991494.htm",
+      "sha1": "a6ca19829f1fe3505280bf2826818627cd58d691"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

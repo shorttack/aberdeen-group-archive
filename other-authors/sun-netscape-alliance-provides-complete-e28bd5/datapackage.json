@@ -1,0 +1,37 @@
+{
+  "name": "sun-netscape-alliance-provides-complete-e28bd5",
+  "title": "Sun-Netscape Alliance Provides Complete Solution for Managing Supply Chain Relationships",
+  "description": "The brief presents supply chain management as a competitive differentiator and describes Internet-based procurement automation as a way to improve supply-chain management and reduce costs. It characterizes the Sun-Netscape Alliance\u2019s applications as a foundation for managing supply-chain processes and relationships.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sun-Netscape Alliance Provides Complete Solution for Managing Supply Chain Relationships",
+      "path": "https://web.archive.org/web/19991111165038/http://aberdeen.com:80/ab_abstracts/1999/06/06991549.htm",
+      "sha1": "e28bd577b55bfe497f0bf68b4d0b577e5583208b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

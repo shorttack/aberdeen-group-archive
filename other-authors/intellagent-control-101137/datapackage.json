@@ -1,0 +1,37 @@
+{
+  "name": "intellagent-control-101137",
+  "title": "IntellAgent Control",
+  "description": "This Aberdeen profile examines Intell Agent Control's relationship management application, including its sales and customer-support functions, design approach, Notes-based architecture, pricing, services, and partnerships. It also describes the planned Independence technology for browser access and offers Aberdeen's assessment and recommendation.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IntellAgent Control",
+      "path": "https://web.archive.org/web/19970604112816/http://www.aberdeen.com:80/secure/profiles/1997/intella/body.htm",
+      "sha1": "1011370ad553b53b9082ea30fc5c578069f2876b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

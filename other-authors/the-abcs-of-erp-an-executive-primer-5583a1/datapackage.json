@@ -1,0 +1,37 @@
+{
+  "name": "the-abcs-of-erp-an-executive-primer-5583a1",
+  "title": "The ABCs of ERP: An Executive Primer",
+  "description": "The primer explains ERP as an integrated business software suite that connects internal functions and external business processes, then describes benefits and implementation considerations. It also summarizes SMB challenges and strategies, discusses areas where ERP-related applications may help, and offers recommendations for evaluating goals, solutions, suppliers, and partners.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The ABCs of ERP: An Executive Primer",
+      "path": "https://web.archive.org/web/20051214092523/http://download.microsoft.com:80/download/6/e/e/6ee823c4-00a4-4ca2-8836-7f3fd5c78c1e/erp_primer_aberdeen.pdf",
+      "sha1": "5583a12436fd2eadb23d3ac282d9178c0e8a5b55"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

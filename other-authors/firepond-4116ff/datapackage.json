@@ -1,0 +1,37 @@
+{
+  "name": "firepond-4116ff",
+  "title": "FirePond",
+  "description": "The profile presents FirePond as a supplier of sales and marketing solutions combining CRM and e-business capabilities for direct and Internet-based sales. It also summarizes the company\u2019s history, from its founding as CWC, Inc. in 1983 to its move into packaged applications in 1997.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FirePond",
+      "path": "https://web.archive.org/web/19991127184514/http://www.aberdeen.com:80/ab_abstracts/1999/10/10991703.htm",
+      "sha1": "4116ff8f747fc0db0739fbcb2b76b2b66caae42f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

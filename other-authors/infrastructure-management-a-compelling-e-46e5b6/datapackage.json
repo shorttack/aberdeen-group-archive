@@ -1,0 +1,37 @@
+{
+  "name": "infrastructure-management-a-compelling-e-46e5b6",
+  "title": "Infrastructure Management: A Compelling Evolution for Help Desk Technology",
+  "description": "Aberdeen presents Infrastructure Management as an evolution of Internal Help Desk systems, extending support from IT to mission-critical enterprise assets and adding financial and functional management. The paper describes the market context, the capabilities and integration required, and the anticipated business value of the approach.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Infrastructure Management: A Compelling Evolution for Help Desk Technology",
+      "path": "https://web.archive.org/web/19981202142909/http://www.aberdeen.com:80/research/comp/whtpaper/1998/peregrin/peregrin.htm",
+      "sha1": "46e5b64e57cbe396fd48b693cc0b2253f7f41b41"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

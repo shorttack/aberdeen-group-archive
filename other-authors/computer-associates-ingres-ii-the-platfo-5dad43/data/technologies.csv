@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"ca-ingres-dbms","CA Ingres/DBMS (formerly OpenIngres)","application","Computer Associates","1997-present","mature","legacy","Relational half of CA DBMS strategy; mid-range Unix; excellent replication and distributed administration tools; part of Ingres II family","computer-associates-ingres-ii-the-platfo-5dad43"
+"ingres-ii","Ingres II","application","Computer Associates","1992-2006","current","legacy","CA database product shown in web/client-server integration slide","computer-associates-ingres-ii-the-platfo-5dad43"

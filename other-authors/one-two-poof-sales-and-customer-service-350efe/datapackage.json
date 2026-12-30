@@ -1,0 +1,37 @@
+{
+  "name": "one-two-poof-sales-and-customer-service-350efe",
+  "title": "One, Two, _ Poof, . . . \"Sales and Customer Service Are Dead!\"",
+  "description": "The brief warns that the lack of anti-virus software for Palm Pilots and Windows CE PDAs poses a threat to customer sales and servicing operations. It forecasts interruptions from virally infected PDAs.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "One, Two, -- Poof, . . . \"Sales and Customer Service Are Dead!\"",
+      "path": "https://web.archive.org/web/19991007014831/http://www.aberdeen.com:80/ab_abstracts/1999/05/0599pdavirus.htm",
+      "sha1": "350efe330f5a9b7e9cdb059316e56ba99d6c2d2b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

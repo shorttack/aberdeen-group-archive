@@ -1,0 +1,4 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"baan-dem","Dynamic Enterprise Modeling (DEM)","framework","Baan Company","1996-2003","emerging","obsolete","Most mature process modeling entry per Aberdeen; Baan's Target Enterprise implementation methodology included","baan-goes-for-the-implementation-bulls-e-43efcd"
+"baan-series","BaanSeries","application","Baan Company","1997-","emerging","unknown","Componentized ERP suite including ERP/supply chain/customer interaction; Dynamic Enterprise Modeler included","baan-goes-for-the-implementation-bulls-e-43efcd"
+"global-enterprise-resource-planning-erp","Global Enterprise Resource Planning (ERP)","application","Baan","","","unknown","Added 2026-12-29 from baan-goes-for-the-implementation-bulls-e-43efcd","baan-goes-for-the-implementation-bulls-e-43efcd"

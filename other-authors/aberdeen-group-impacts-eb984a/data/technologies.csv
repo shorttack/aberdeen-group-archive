@@ -1,0 +1,21 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"acceleratedsap-asap","AcceleratedSAP (ASAP)","framework","SAP AG","1996-2015","emerging","legacy-supported","Evolved into SAP Activate methodology; ASAP branding retired ~2015
+---
+[merged from acceleratedsap] Implementation methodology with Road Map, best practices, templates; predecessor to SAP Activate; still referenced in S/4HANA migration
+---
+[merged from sap-acceleratedsap] Rapid implementation methodology addressing protracted implementation complaints; supports middle market
+---
+[merged from sap-asap] Rapid implementation methodology added by SAP to address protracted implementation complaints","aberdeen-group-impacts-eb984a"
+"autopilot","AutoPilot","application","NasTel Technologies","","","unknown","Added 2026-12-29 from nastels-autopilot-creating-a-new-value-c-b7fb61","aberdeen-group-impacts-eb984a"
+"endurance-4000-array","Endurance 4000 Array","hardware","Marathon Technologies","","","unknown","Added 2026-12-29 from marathons-endurance-4000-array-deliverin-19aa0b","aberdeen-group-impacts-eb984a"
+"frontline-manager","FrontLine Manager","application","Manage.Com","","","unknown","Added 2026-12-29 from manage-coms-frontline-manager-web-centri-6ba3da","aberdeen-group-impacts-eb984a"
+"mvl-technology","MVL Technology","hardware","Paradyne","","","unknown","Added 2026-12-29 from aberdeen-group-impacts-eb984a","aberdeen-group-impacts-eb984a"
+"san","Storage Area Network (SAN)","platform","Industry Standard","1990s-present","emerging","{'lifecycle_current': 'active', 'notes': 'Storage Area Networks remain active in enterprise data centers. Fibre Channel SANs (Gen 7, 64GFC) and iSCSI SANs widely deployed. Market still active though Ethernet-based storage gaining share.', 'source': 'General knowledge'}","Primary enterprise storage network for the survey respondents; mid-line storage must integrate into existing SAN/NAS environments
+---
+[merged from TECH-SAN-001] High-performance block-level storage network using Fibre Channel. Enterprise SAN market exploded in the late 1990s/2000s.
+---
+[merged from storage-area-network] Cited as part of datacenter deconstruction: 'traditional computers are already splitting into compute servers and Storage Area Networks.'
+---
+[merged from storage-san] Underlying infrastructure for Pools of Storage.","aberdeen-group-impacts-eb984a"
+"sap-r3","SAP R/3 (mixed applications)","enterprise-suite","SAP AG","1992-present","mainstream","evolved-to-SAP-S4HANA","Three-tier client-server ERP suite; version 3.0 announced for AS/400 September 1995; introduced 1992 | version_in_study=3.0; successor_tech=SAP S/4HANA; status_note=SAP R/3 replaced by SAP ERP (ECC) then SAP S/4HANA; R/3 support ended 2015","aberdeen-group-impacts-eb984a"
+"websphere","IBM WebSphere","platform","IBM","1998-present","emerging","{'lifecycle_current': 'legacy-supported', 'notes': 'IBM WebSphere Application Server Traditional (tWAS) v8.5.5 and v9.0 remain supported through 2030 (no v10 planned). IBM pushing migration to WebSphere Liberty. Actively receiving fix packs but not new features.', 'source': 'https://www.ibm.com/support/pages/recommended-updates-websphere-application-server'}","Named as single IBM initiative to approach; Aberdeen capabilities briefing to IBM Software (Tivoli & WebSphere) planned.","aberdeen-group-impacts-eb984a"

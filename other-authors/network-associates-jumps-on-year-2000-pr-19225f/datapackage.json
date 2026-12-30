@@ -1,0 +1,37 @@
+{
+  "name": "network-associates-jumps-on-year-2000-pr-19225f",
+  "title": "Network Associates Jumps on Year 2000 Problems for PCs",
+  "description": "The abstract presents Network Associates' problem detection and reporting expertise as newly applied to the Year 2000 problem for PCs. It says IS organizations can begin focusing on the PC problem now rather than waiting for task forces next year.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Network Associates Jumps on Year 2000 Problems for PCs",
+      "path": "https://web.archive.org/web/19981203032104/http://www.aberdeengroup.com:80/research/abstract/98050149.htm",
+      "sha1": "19225f09d4d63a570fc6bda8a1a0525bf58eb3c8"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

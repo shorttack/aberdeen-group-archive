@@ -1,0 +1,42 @@
+{
+  "name": "technology-for-the-new-marketing-dynamic-849e76",
+  "title": "Technology for The New Marketing Dynamic",
+  "description": "This brief presents Rubric Enterprise Marketing Automation (EMA), an Internet-based application for creating and managing customer leads and opportunities and monitoring enterprise responses. It suggests the application can significantly change how enterprises interact with customers.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Technology for The New Marketing Dynamic",
+      "path": "https://web.archive.org/web/19990508042433/http://www.aberdeen.com:80/ab_abstracts/1998/08/08981018.htm",
+      "sha1": "849e76bab401996ed49e0691bbf00f7cd4e31132"
+    },
+    {
+      "title": "Rubric, Inc.: Technology for The New Marketing Dynamic",
+      "path": "https://web.archive.org/web/19981203005503/http://www.aberdeen.com:80/research/abstract/08981018.htm",
+      "sha1": "098fd587a5fa994f90d231f695c18456853d57cb"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

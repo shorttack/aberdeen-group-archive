@@ -1,0 +1,37 @@
+{
+  "name": "no-longer-an-internet-commerce-paper-tig-8d896c",
+  "title": "No Longer an Internet Commerce Paper Tiger, Netscape's CommerceXpert is Now in the Hunt",
+  "description": "This profile evaluates Netscape's CommerceXpert family of Internet commerce products, describing its applications, underlying architecture, integrations, release status, and distribution strategy. Aberdeen judges the suite unusually broad and functionally complete while noting that much of it remains a work in progress and that Netscape still needs to execute its product and sales-channel plans.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "No Longer an Internet Commerce Paper Tiger, Netscape's CommerceXpert is Now in the Hunt",
+      "path": "https://web.archive.org/web/19981203162507/http://www.aberdeen.com:80/research/comp/profiles/1998/98020072/98020072.htm",
+      "sha1": "8d896cdd78272ce4c98c094c344d8f416eff5517"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

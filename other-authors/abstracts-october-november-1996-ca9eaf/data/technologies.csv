@@ -1,0 +1,16 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"cybershield","DG Cybershield","platform","Data General","1996-1999","emerging","obsolete","Integrated intranet/e-commerce security platform on AViiON; discontinued after EMC acquisition","abstracts-october-november-1996-ca9eaf"
+"laplink","LapLink (remote control software)","application","Traveling Software","1983-present","mature","active","File transfer and remote control software; Laplink Gold released 1997 added internet-based remote access; product line continues as Laplink PCmover and Laplink Everywhere (2022)
+---
+[merged from TECH-LAP-001] Remote control and file transfer software; SpeedSync reduces transfer times 80%; Aberdeen's study subject","abstracts-october-november-1996-ca9eaf"
+"nfs","Sun NFS (Network File System)","protocol","Sun Microsystems (open standard)","1984-present","mature","current","Unix-native file sharing; NetApp's original protocol; still widely used","abstracts-october-november-1996-ca9eaf"
+"peoplesoft-6","PeopleSoft 6","application","PeopleSoft","","","unknown","Added 2026-12-29 from abstracts-october-november-1996-ca9eaf","abstracts-october-november-1996-ca9eaf"
+"peoplesoft-hrms","PeopleSoft HRMS","application","PeopleSoft","1989-","mature","unknown","Market-leading HR management system since 1989; foundation product; expanded into manufacturing, distribution, finance","abstracts-october-november-1996-ca9eaf"
+"rdbms-general","RDBMS (Relational Database Management System)","application","Multiple (Oracle, Informix, Sybase)","1979-present","mature","active","Key driver of RISC/Unix adoption; data warehousing use growing 6-7x in 18 months; Oracle, Informix, Sybase were top three suppliers
+---
+[merged from rdbms-relational-database-management-system] description=Class of database systems based on relational model; referenced as the primary foundation for physical data warehouses.; lifecycle_note=RDBMSs remain foundational; augmented by columnar stores (Redshift, BigQuery, Snowflake) optimized for analytical workloads.; successor_technology=Columnar / analytical RDBMS; cloud data warehouses","abstracts-october-november-1996-ca9eaf"
+"rs6000","IBM RS/6000","hardware-platform","IBM","1990-present","growing","RS/6000 line evolved into IBM Power Systems","lifecycle_note=RS/6000 line evolved into IBM Power Systems; standard_body=IBM; introduced_approx=1990; role=enabling
+---
+[merged from ibm-rs6000] 15% RISC/Unix market share 1992; AIX 3.2 stability issues; RIOS processor end-of-life visible; successor PowerPC 600 not yet released
+---
+[merged from tech-027] IBM RS/6000 with AIX cited as Oracle InterOffice supported platform. RS/6000 evolved into IBM Power Systems; AIX remains actively supported for IBM Power as of 2026. | Successor: IBM Power10 / AIX 7.3","abstracts-october-november-1996-ca9eaf"

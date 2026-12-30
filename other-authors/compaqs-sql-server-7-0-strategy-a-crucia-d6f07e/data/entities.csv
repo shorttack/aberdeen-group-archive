@@ -1,0 +1,16 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"compaq","Compaq Computer Corporation","corporation","PC and Enterprise Hardware","dissolved","HP (May 2002 merger); brand retired 2013","1982-2002","Acquiring Digital Equipment; sees Digital as systems integration and professional services provider; combined with Tandem and Digital becomes major EC force
+---
+[merged from ENT-HP-002] HP's primary rival in study; maker of Intelligent Manageability; acquired by HP in 2002 for $25 billion
+---
+[merged from ENT-I2O-003] I2O SIG steering committee member; major Intel architecture server vendor
+---
+[merged from ENT-SB-007] Announced alliance with Siebel in March 1997 as preferred CIS provider; acquired by HP in 2002
+---
+[merged from ENT-SGI-003] Competing TPC-C benchmark participant with ProLiant 5000 6/200; acquired by HP in 2002
+---
+[merged from compaq-computer] Canadian media theorist; quoted for 'the media is the message'; died 1980; referenced to frame WebEx's media-rich communications value proposition
+---
+[merged from compaq-computer-corporation] role=future-acquirer; status_note=Acquired Digital Equipment Corporation in 1998; itself acquired by HP in 2002.; hq_location=Houston, TX, USA
+---
+[merged from e3-02] $20B revenue in 1997. Acquired Tandem Computers 1997. Acquired DEC 1998. Acquired by HP 2002 for ~$25B.","compaqs-sql-server-7-0-strategy-a-crucia-d6f07e"

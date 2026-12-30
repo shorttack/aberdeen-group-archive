@@ -1,0 +1,10 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"business-information-warehouse","Business Information Warehouse","application","SAP","","","unknown","Added 2026-12-29 from compaqs-decision-support-leadership-stra-923772","compaqs-decision-support-leadership-stra-923772"
+"compaq-proliant-servers","Compaq ProLiant Servers","platform","Compaq","1990-2002","mature","legacy-supported","Server line continued under HP after 2002 acquisition; ProLiant brand still active as HPE ProLiant","compaqs-decision-support-leadership-stra-923772"
+"knowledgeseeker","Angoss KnowledgeSEEKER","application","Angoss Software","1993-2018","emerging","obsolete","Decision-tree data mining tool; company acquired by Datawatch 2018","compaqs-decision-support-leadership-stra-923772"
+"oracle-data-mart-suite","Oracle Data Mart Suite","application","Oracle","","","unknown","Added 2026-12-29 from compaqs-decision-support-leadership-stra-923772","compaqs-decision-support-leadership-stra-923772"
+"proliant-e2000-architecture","ProLiant E2000 architecture","platform","Compaq","","","unknown","Added 2026-12-29 from compaqs-decision-support-leadership-stra-923772","compaqs-decision-support-leadership-stra-923772"
+"tandem-nonstop-sql","Tandem NonStop SQL","application","Tandem Computers / HPE","1980s-1990s","shipping","legacy-supported","NonStop SQL (now NonStop SQL/MX) continues under HPE NonStop division; highly durable
+---
+[merged from nonstop-sql] Tandem's relational DBMS; Kastner critiqued TopGun's relative-record-key extensions","compaqs-decision-support-leadership-stra-923772"
+"tivoli-tme","IBM Tivoli Management Environment (TME 10)","application","IBM Tivoli","1994-2000s","emerging","legacy-supported","CA's primary competitor; Kastner notes TME requires remote-network-supplied configuration estimates and 'days spent in network and asset evaluation' vs. CA's 10-minute install. Evolved into IBM Tivoli suite.","compaqs-decision-support-leadership-stra-923772"

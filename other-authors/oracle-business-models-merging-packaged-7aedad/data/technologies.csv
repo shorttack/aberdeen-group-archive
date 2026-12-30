@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"business-process-modeling","Business Process Modeling / Management (BPM)","process-management","vendor-neutral","2000s","emerging","mature","Listed as development technology with SOA and composite applications; improves developer/analyst productivity.","oracle-business-models-merging-packaged-7aedad"
+"oracle-business-models-obm","Oracle Business Models (OBM)","framework","Oracle Corp.","","","unknown","Added 2026-12-29 from oracle-business-models-merging-packaged-7aedad","oracle-business-models-merging-packaged-7aedad"

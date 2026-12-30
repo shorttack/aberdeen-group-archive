@@ -1,0 +1,6 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"aurumbis","AurumBIS","application","Aurum Software","","","unknown","Added 2026-12-29 from aurum-profile-8ee08a","aurum-profile-8ee08a"
+"aurumconfiguration","AurumConfiguration","application","Aurum Software","","","unknown","Added 2026-12-29 from aurum-profile-8ee08a","aurum-profile-8ee08a"
+"aurumdbsync","AurumDBSync","middleware","Aurum Software","","","unknown","Added 2026-12-29 from aurum-profile-8ee08a","aurum-profile-8ee08a"
+"aurumeis","AurumEIS","middleware","Aurum Software","","","unknown","Added 2026-12-29 from aurum-profile-8ee08a","aurum-profile-8ee08a"
+"aurumfrontoffice","AurumFrontOffice","application","Aurum Software","","","unknown","Added 2026-12-29 from aurum-software-releases-fully-internet-e-c05931","aurum-profile-8ee08a"

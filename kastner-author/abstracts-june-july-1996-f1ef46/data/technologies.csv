@@ -1,0 +1,18 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-UNIVERSAL-SERVER","Universal Server (Object-Relational DBMS)","database-system","multiple","1995-2005","emerging","absorbed","Universal Server concept absorbed into mainstream RDBMS by 2000; PostgreSQL remains canonical open-source implementation.","abstracts-june-july-1996-f1ef46"
+"TECH-XED-004","Frame Relay","WAN Protocol","Multiple","1992-2010","Dominant (WAN)","Obsolete (replaced by MPLS/broadband)","Most widely used WAN transmission uplink technology cited by Aberdeen; Access Point first release supports Frame Relay; declined as MPLS and broadband alternatives grew
+---
+[merged from TECH-FRM-001] Standard WAN protocol at time of study. Customer testimonial involved 10-county frame relay network.","abstracts-june-july-1996-f1ef46"
+"allegris","Allegris","application","Intersolv","","","unknown","Added 2026-12-29 from abstracts-june-july-1996-f1ef46","abstracts-june-july-1996-f1ef46"
+"customer-asset-management-solution","Customer Asset Management Solution","application","Aurum Software","","","unknown","Added 2026-12-29 from abstracts-june-july-1996-f1ef46","abstracts-june-july-1996-f1ef46"
+"ernie","Ernie","application","Ernst & Young","","","unknown","Added 2026-12-29 from abstracts-june-july-1996-f1ef46","abstracts-june-july-1996-f1ef46"
+"forte-release-2-0","Forte Release 2.0","application","Forte Software","","","unknown","Added 2026-12-29 from abstracts-june-july-1996-f1ef46","abstracts-june-july-1996-f1ef46"
+"internet","Internet / World Wide Web","platform","IETF/W3C","1990s-present","emerging-dominant","dominant","Platform for electronic commerce; 45% of US adults with access; 40000 businesses projected to grow 10x by 2000
+---
+[merged from internet-web] Used by 70%+ of physicians for research; emerging platform for enrollment, claims processing, patient information.","abstracts-june-july-1996-f1ef46"
+"khalix-version-2-0","Khalix version 2.0","application","Longview Solutions Inc.","","","unknown","Added 2026-12-29 from abstracts-june-july-1996-f1ef46","abstracts-june-july-1996-f1ef46"
+"netscape-browser","Netscape browser","application","Netscape","","","unknown","Added 2026-12-29 from abstracts-june-july-1996-f1ef46","abstracts-june-july-1996-f1ef46"
+"nt-workstation","Microsoft NT Workstation","platform","Microsoft","1993-2001","emerging","obsolete","Fat-client PC; 24 MB RAM recommended; $4,900 vs $1,940 for 5250 terminal per study","abstracts-june-july-1996-f1ef46"
+"smart-db-workbench","Smart DB Workbench","application","SMART Corp.","","","unknown","Added 2026-12-29 from abstracts-june-july-1996-f1ef46","abstracts-june-july-1996-f1ef46"
+"sna-server","SNA Server","middleware","Microsoft","","","unknown","Added 2026-12-29 from abstracts-june-july-1996-f1ef46","abstracts-june-july-1996-f1ef46"
+"sql-anywhere-version-5-0","SQL Anywhere version 5.0","application","Sybase, Inc.","","emerging","unknown","Added 2026-12-29 from aberdeen-abstracts-2-96-3-96-42cd49","abstracts-june-july-1996-f1ef46"

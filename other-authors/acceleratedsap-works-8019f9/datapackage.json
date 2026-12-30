@@ -1,0 +1,37 @@
+{
+  "name": "acceleratedsap-works-8019f9",
+  "title": "AcceleratedSAP Works!",
+  "description": "This white paper reports an Aberdeen Group survey of fifteen live R/3 sites using AcceleratedSAP, examining implementation schedules, costs, success factors, challenges, business benefits, and customer satisfaction. Aberdeen finds generally close schedule and cost performance while highlighting knowledge transfer, training, interfaces, and reporting as areas requiring attention.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AcceleratedSAP Works!",
+      "path": "https://web.archive.org/web/19981201045439/http://www.aberdeen.com:80/research/comp/whtpaper/1998/sap1/sap1.htm",
+      "sha1": "8019f9c0129f4c84e6ab3dbf18344fe5242033c5"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

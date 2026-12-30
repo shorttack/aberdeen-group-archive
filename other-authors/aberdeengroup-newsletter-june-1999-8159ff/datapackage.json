@@ -1,0 +1,37 @@
+{
+  "name": "aberdeengroup-newsletter-june-1999-8159ff",
+  "title": "AberdeenGroup Newsletter -- June 1999",
+  "description": "This newsletter announces Aberdeen multi-client studies on PKI, IP telephony in call centers, and Linux, and introduces new research practices covering information appliances, call centers, multimedia, Web-to-Host, and Linux. It also reports Aberdeen\u2019s first-quarter 1999 growth and previews upcoming research reports, including figures and forecasts about technology adoption and spending.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aberdeen Group Newsletter -- June 1999",
+      "path": "https://web.archive.org/web/19991128081040/http://www.aberdeen.com:80/ab_company/newsletters/06-99_news.htm",
+      "sha1": "8159ffcd6042a817035ce30b65a3727a4658dfab"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

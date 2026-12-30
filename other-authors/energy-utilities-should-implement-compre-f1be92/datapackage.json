@@ -1,0 +1,37 @@
+{
+  "name": "energy-utilities-should-implement-compre-f1be92",
+  "title": "Energy Utilities Should Implement Comprehensive Solutions for Asset Protection",
+  "description": "The brief argues that deregulation is making operational efficiency and customer service more important to U.S. utilities, while legacy systems and integration challenges create a case for enterprise-wide IT. It recommends linking customer care, asset management, and operational systems, and discusses utility-focused enterprise offerings from SAP, Indus International, and J.D. Edwards.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Energy Utilities Should Implement Comprehensive Solutions for Asset Protection",
+      "path": "https://web.archive.org/web/19981201190126/http://www.aberdeengroup.com:80/research/comp/impacts/1998/utilities/utilities.htm",
+      "sha1": "f1be92bab44c520983a68417090877b31ce9f409"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

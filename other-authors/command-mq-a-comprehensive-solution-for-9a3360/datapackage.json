@@ -1,0 +1,37 @@
+{
+  "name": "command-mq-a-comprehensive-solution-for-9a3360",
+  "title": "Command MQ: A Comprehensive Solution For Effectively Managing and Automating the Messaging Middleware Infrastructure",
+  "description": "Aberdeen profiles Boole & Babbage's Command MQ, a product for managing and automating messaging middleware such as IBM MQSeries and Microsoft MSMQ. The profile describes its tiered management capabilities, supported platforms, integration with enterprise management tools, competitive positioning, and potential uses in complex middleware environments.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Command MQ: A Comprehensive Solution For Effectively Managing and Automating the Messaging Middleware Infrastructure",
+      "path": "https://web.archive.org/web/19981202112446/http://www.aberdeen.com:80/research/comp/profiles/1998/boole/boole.htm",
+      "sha1": "9a33602c10c889e60de0b9a5bc1fbd8dc563eec4"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

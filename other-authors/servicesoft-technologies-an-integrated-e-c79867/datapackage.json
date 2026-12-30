@@ -1,0 +1,37 @@
+{
+  "name": "servicesoft-technologies-an-integrated-e-c79867",
+  "title": "ServiceSoft Technologies: An Integrated E-Service Solutions Provider",
+  "description": "The profile describes the February 1999 merger of ServiceSoft Corporation and Balisoft Technologies to form ServiceSoft Technologies Corporation, combining customer self-service, e-mail management, and real-time collaboration applications. It outlines the new company\u2019s planned offerings and the advantages Aberdeen attributes to an integrated e-service supplier.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ServiceSoft Technologies: An Integrated E-Service Solutions Provider",
+      "path": "https://web.archive.org/web/19991004165017/http://www.aberdeen.com:80/ab_abstracts/1999/01/01991311.htm",
+      "sha1": "c79867e6833d66d1d32fcb41e13b1d9f9de708c4"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

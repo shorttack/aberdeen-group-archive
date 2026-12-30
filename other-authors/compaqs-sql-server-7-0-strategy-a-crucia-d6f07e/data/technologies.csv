@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"microsoft-sql-server-7","Microsoft SQL Server 7.0","application","Microsoft","1998-planned","pre-release","legacy","Due H2 1998; Aberdeen calls it 'biggest DBMS story of 1998'; adds scalability, replication, data warehousing support, row-level locking, simplifies administration","compaqs-sql-server-7-0-strategy-a-crucia-d6f07e"

@@ -1,0 +1,7 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","selecting-web-to-host-solutions-that-ena-3d56b8"
+"enetwork-communications-server","eNetwork Communications Server","middleware","IBM","","","unknown","Added 2026-12-29 from selecting-web-to-host-solutions-that-ena-3d56b8","selecting-web-to-host-solutions-that-ena-3d56b8"
+"enetwork-host-integration-solution","eNetwork Host Integration Solution","middleware","IBM","","","unknown","Added 2026-12-29 from selecting-web-to-host-solutions-that-ena-3d56b8","selecting-web-to-host-solutions-that-ena-3d56b8"
+"enetwork-host-on-demand","eNetwork Host On-Demand","application","IBM","","","unknown","Added 2026-12-29 from selecting-web-to-host-solutions-that-ena-3d56b8","selecting-web-to-host-solutions-that-ena-3d56b8"
+"enetwork-personal-communications","eNetwork Personal Communications","application","IBM","","","unknown","Added 2026-12-29 from selecting-web-to-host-solutions-that-ena-3d56b8","selecting-web-to-host-solutions-that-ena-3d56b8"
+"host-publisher","Host Publisher","application","IBM","","","unknown","Added 2026-12-29 from selecting-web-to-host-solutions-that-ena-3d56b8","selecting-web-to-host-solutions-that-ena-3d56b8"

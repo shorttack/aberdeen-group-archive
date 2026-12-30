@@ -1,0 +1,37 @@
+{
+  "name": "acceleratedsap-works-27d5b6",
+  "title": "AcceleratedSAP Works!",
+  "description": "Aberdeen Group summarizes a survey of R/3 customers who used AcceleratedSAP and had reached production, reporting that the methodology delivered fast, on-time, and on-budget implementations. The abstract also highlights implementation challenges, reported business benefits, and recommendations for R/3 projects using rapid implementation methods.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AcceleratedSAP Works!",
+      "path": "https://web.archive.org/web/19981203130524/http://www.aberdeengroup.com:80/research/abstract/sap1.htm",
+      "sha1": "27d5b6579ff585a0ed0200dac40937bcdc8f8a16"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

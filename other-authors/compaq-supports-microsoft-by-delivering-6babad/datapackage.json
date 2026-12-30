@@ -1,0 +1,42 @@
+{
+  "name": "compaq-supports-microsoft-by-delivering-6babad",
+  "title": "Compaq Supports Microsoft By Delivering An Enterprise Collaborative Solution For Exchange - Changing The Market Forever",
+  "description": "The publication profiles Compaq\u2019s Work Expeditor as a business-process and collaboration product built around Microsoft Exchange, Outlook, BackOffice, and SQL Server. It argues that Expeditor combines end-user collaboration with centralized enterprise management, describes benefits for users and MIS, and predicts that Compaq\u2019s capabilities will pressure smaller vendors.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compaq Supports Microsoft By Delivering An Enterprise Collaborative Solution For Exchange - Changing The Market Forever",
+      "path": "https://web.archive.org/web/19981201181432/http://www.aberdeen.com:80/research/comp/profiles/1998/08981022/08981022.htm",
+      "sha1": "6babad404e696eb3f668bd23029d027c5462051b"
+    },
+    {
+      "title": "Compaq Supports Microsoft By Delivering An Enterprise Collaborative Solution For Exchange - Changing The Market Forever",
+      "path": "https://web.archive.org/web/19981202183241/http://www.aberdeen.com:80/research/abstract/08981022.htm",
+      "sha1": "00405bca3bbb0bc75ad106051b48ad67e132f015"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

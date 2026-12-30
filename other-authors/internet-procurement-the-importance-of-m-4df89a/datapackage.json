@@ -1,0 +1,37 @@
+{
+  "name": "internet-procurement-the-importance-of-m-4df89a",
+  "title": "Internet Procurement: The Importance of Maintenance and Repair",
+  "description": "The white paper argues that Internet-based procurement can improve the management and acquisition of MRO supplies, while noting that many solutions focus on operating expenses and lack the data or flexibility needed for maintenance and repair purchasing. It presents MRO.com\u2019s product family as a solution designed to support MRO purchasing and indirect supply-chain e-commerce.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Internet Procurement: The Importance of Maintenance and Repair",
+      "path": "https://web.archive.org/web/19990831194520/http://aberdeen.com:80/ab_abstracts/1999/06/06991363.htm",
+      "sha1": "4df89a335a5527ebd4ea0203562c9e01600a7d20"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

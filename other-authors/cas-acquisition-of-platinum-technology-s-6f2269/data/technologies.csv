@@ -1,0 +1,14 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"aion","Aion","application","Computer Associates International, Inc.","","","unknown","Added 2026-12-30 from cas-acquisition-of-platinum-technology-s-6f2269","cas-acquisition-of-platinum-technology-s-6f2269"
+"bi-business-intelligence","Business Intelligence (BI)","platform","various","1995-present","current","active","FVCM specialists need BI partners for analytical aggregation across financial chain
+---
+[merged from TECH-BO-011] Broad category for analytics and reporting tools; Business Objects was a founding vendor of the category","cas-acquisition-of-platinum-technology-s-6f2269"
+"ca-neugents","CA Neugents","neural-network-agents","Computer Associates","1996-2003","active-product","discontinued","Patented software-agent pattern-recognition technology; marketed as 'predictive' agents.","cas-acquisition-of-platinum-technology-s-6f2269"
+"etl","ETL (Extract Transform Load)","application","multiple","1970s-present","mainstream","active","$117M (1999) to $192M (2002) at 18% CAGR; BI infrastructure segment; Moran beat: ETL coverage by Sheina
+---
+[merged from TECH-PS-013] The ETL paradigm Prism implements became the standard data integration pattern; evolved to ELT for cloud","cas-acquisition-of-platinum-technology-s-6f2269"
+"infobeacon","InfoBeacon","application","Computer Associates International, Inc.","","","unknown","Added 2026-12-30 from cas-acquisition-of-platinum-technology-s-6f2269","cas-acquisition-of-platinum-technology-s-6f2269"
+"inforeports","InfoReports","application","Computer Associates International, Inc.","","","unknown","Added 2026-12-30 from cas-acquisition-of-platinum-technology-s-6f2269","cas-acquisition-of-platinum-technology-s-6f2269"
+"ingres-ii","Ingres II","application","Computer Associates","1992-2006","current","legacy","CA database product shown in web/client-server integration slide","cas-acquisition-of-platinum-technology-s-6f2269"
+"platinum-forest-trees","PLATINUM Forest & Trees","application","PLATINUM technology inc.","1990-2002","mature","obsolete","Desktop decision-support software foundation for RiskAdvisor client-side modules; Windows 3.1 and higher","cas-acquisition-of-platinum-technology-s-6f2269"
+"repository-mvs","Repository/MVS","storage","Computer Associates International, Inc.","","","unknown","Added 2026-12-30 from cas-acquisition-of-platinum-technology-s-6f2269","cas-acquisition-of-platinum-technology-s-6f2269"

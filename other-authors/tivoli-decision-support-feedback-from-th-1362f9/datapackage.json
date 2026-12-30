@@ -1,0 +1,47 @@
+{
+  "name": "tivoli-decision-support-feedback-from-th-1362f9",
+  "title": "Tivoli Decision Support: Feedback from the Field",
+  "description": "Based on interviews with early users, the white paper examines Tivoli Decision Support\u2019s value, implementation experiences, and use of multidimensional analysis and reporting for help desk and customer support operations. It reports user benefits and requested product improvements, and presents Aberdeen\u2019s judgments and forecasts about the product\u2019s market position and future influence.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tivoli Decision Support: Feedback from the Field",
+      "path": "https://web.archive.org/web/19990222120231/http://www2.tivoli.com:80/o_products/html/tds_aberdeen_wp.html",
+      "sha1": "1362f9fba2b6353cc6a49cfb2a59f2c2dd97d91f"
+    },
+    {
+      "title": "Tivoli Decision Support: Feedback from the Field",
+      "path": "https://web.archive.org/web/19981206060224/http://www.tivoli.com:80/o_products/html/tds_aberdeen_wp.html",
+      "sha1": "0efd9fe61b229cd760b935b2fbb6aec5edcba83b"
+    },
+    {
+      "title": "Tivoli Decision Support: Feedback from the Field",
+      "path": "https://web.archive.org/web/19981205205632/http://www.tivoli.com:80/o_products/html/tsd_aberdeen_wp.html",
+      "sha1": "16f12584ef94d9965fb13399371f80da370076d2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

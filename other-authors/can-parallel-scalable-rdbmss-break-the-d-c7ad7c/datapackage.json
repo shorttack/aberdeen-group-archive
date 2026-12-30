@@ -1,0 +1,37 @@
+{
+  "name": "can-parallel-scalable-rdbmss-break-the-d-c7ad7c",
+  "title": "Can Parallel-Scalable RDBMSs Break The Downsizing Logjam?",
+  "description": "Aberdeen examines growing enterprise demand for database access and argues that limited RDBMS scalability is holding back downsizing. It assesses upcoming parallel-scalable database products, their potential performance and scale benefits, and the implementation issues users should evaluate. The publication recommends including this technology in 1994 IS planning.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Can Parallel-Scalable RDBMSs Break The Downsizing Logjam?",
+      "path": "https://www.computerhistory.org/collections/catalog/102748295",
+      "sha1": "c7ad7c5460ad78cb20c32034fc4d7133e15b494c"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

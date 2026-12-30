@@ -1,0 +1,37 @@
+{
+  "name": "down-to-the-wire-the-importance-of-indep-7ea5c8",
+  "title": "Down to the Wire: The Importance of Independently Testing and Verifying Year 2000 Remediation Projects",
+  "description": "This white paper argues that enterprises should independently validate Year 2000 remediation, citing project history, residual defects in tested code, and the need for due-diligence documentation. It includes estimates for testing budgets and residual faulty code, and recommends an audit trail of remediation efforts.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Down to the Wire: The Importance of Independently Testing and Verifying Year 2000 Remediation Projects",
+      "path": "https://web.archive.org/web/19990831191748/http://aberdeen.com:80/ab_abstracts/1999/02/02991338.htm",
+      "sha1": "7ea5c8918201facc0c12baba68898e300f22c073"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

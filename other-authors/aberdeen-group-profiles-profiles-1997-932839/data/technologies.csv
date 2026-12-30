@@ -1,0 +1,17 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"rs6000","IBM RS/6000","hardware-platform","IBM","1990-present","growing","RS/6000 line evolved into IBM Power Systems","lifecycle_note=RS/6000 line evolved into IBM Power Systems; standard_body=IBM; introduced_approx=1990; role=enabling
+---
+[merged from ibm-rs6000] 15% RISC/Unix market share 1992; AIX 3.2 stability issues; RIOS processor end-of-life visible; successor PowerPC 600 not yet released
+---
+[merged from tech-027] IBM RS/6000 with AIX cited as Oracle InterOffice supported platform. RS/6000 evolved into IBM Power Systems; AIX remains actively supported for IBM Power as of 2026. | Successor: IBM Power10 / AIX 7.3","aberdeen-group-profiles-profiles-1997-932839"
+"tpc-c","TPC-C OLTP benchmark","benchmark","Transaction Processing Performance Council","1992-present","dominant","TPC-C benchmark still used for OLTP performance measurement","Complex multi-table order-entry workload benchmark; became the definitive OLTP server benchmark through the 1990s and 2000s; results published quarterly in trade press.
+---
+[merged from tech-rs6-006] S70 delivered estimated 18,000 TPM on TPC benchmarks; TPC benchmarks remain standard for OLTP performance measurement.
+---
+[merged from tpc-c-benchmark] OLTP transaction processing benchmark; referenced for Informix (many TPC-Cs) and Microsoft SQL Server 7 (>13000 TPC-C).
+---
+[merged from TECH-SGI-003] Industry-standard OLTP benchmark measuring transactions per minute (tpmC)
+---
+[merged from tpcc-benchmark] OLTP benchmark; tpmC (transactions per minute C); used to segment server market by performance tier
+---
+[merged from tpm-c] Performance rating used throughout (400-375,000 TPM-C)","aberdeen-group-profiles-profiles-1997-932839"

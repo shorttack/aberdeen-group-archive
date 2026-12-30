@@ -1,0 +1,37 @@
+{
+  "name": "tandems-nonstop-clusters-for-sco-unixwar-da7148",
+  "title": "Tandem's NonStop Clusters for SCO UnixWare: Robustness And SMP-Like Scalability",
+  "description": "The profile presents Tandem's NonStop Clusters for SCO UnixWare as a candidate for combining high availability with cost-effective scalability. Aberdeen highlights clustering's established availability benefits and UnixWare's new Single System Image technology as offering scalability comparable to SMP architectures.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tandem's NonStop Clusters for SCO UnixWare: Robustness And SMP-Like Scalability",
+      "path": "https://web.archive.org/web/19981206065319/http://www.aberdeen.com:80/research/abstract/98050134.htm",
+      "sha1": "da7148f30c726ae4d8f67771231ae8d5dc2f1f3d"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

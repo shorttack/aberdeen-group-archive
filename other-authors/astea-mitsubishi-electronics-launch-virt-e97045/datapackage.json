@@ -1,0 +1,37 @@
+{
+  "name": "astea-mitsubishi-electronics-launch-virt-e97045",
+  "title": "Astea & Mitsubishi Electronics Launch Virtual Service Corporation",
+  "description": "Astea International and Mitsubishi Electronics America announced Virtual Service Corporation (VSC), which hosts customer support and field service management software on its servers and provides access over the Internet for a monthly fee. Aberdeen judges that this model could suit companies seeking to manage these activities without a large initial investment or many implementation and administrative burdens.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Astea & Mitsubishi Electronics Launch Virtual Service Corporation",
+      "path": "https://web.archive.org/web/19981205050247/http://www.aberdeen.com:80/research/abstract/astea.htm",
+      "sha1": "e9704534bcdd704fedd7733c74da166986f3e05b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

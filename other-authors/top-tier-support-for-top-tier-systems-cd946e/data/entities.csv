@@ -1,0 +1,16 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"sun-microsystems","Sun Microsystems Computer Corporation (SMCC)","information-technology","Enterprise IT Hardware/Software","Acquired by Oracle","Harte-Hanks (2008); Spiceworks Ziff Davis (later)","1911-present","Cited with trademark 'the network is the computer.' Kastner warns Sun: Cisco is angling to provide intelligent network services that have been run on conventional servers. Java development tool also cited. Use existing entity ID. | Source: Oracle acquired Sun Microsystems for $7.4 billion, completed January 2010. https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html; https://en.wikipedia.org/wiki/Acquisition_of_Sun_Microsystems_by_Oracle_Corporation
+---
+[merged from ENT-DOT-004] Key CORBA backer; later acquired by Oracle in 2010
+---
+[merged from ENT-DYS-006] Chose DynaSoft as strategic partner for Sun Security Manager offerings; incorporated BoKS technology
+---
+[merged from ENT-SUN] Founded 1982; acquired by Oracle for $7.4B (net $5.6B) completed January 27, 2010. Created Java, NFS, Solaris, SPARC.
+---
+[merged from e1-04] Acquired Forte Software in 1999. Sun itself acquired by Oracle in January 2010.
+---
+[merged from e2-03] Primary competitor to HP V-Class; Ultra Enterprise 6000/10000 cited as main OLTP/DSS rivals.
+---
+[merged from e90-15] Primary development platform for initial Sybase releases; Sybase advised customers to develop on Sun first.
+---
+[merged from ent-sun-001] r>**T**|**E**|**N**|**T**|**S**| |---|---|---|---|---|---| |Sun Microsystems Inc.|||||72| |Tut Systems, Inc.|||||74| |Ucentric Systems|LLC|||","top-tier-support-for-top-tier-systems-cd946e"

@@ -1,0 +1,16 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"decisionpoint","DecisionPoint","application","Sequent","","","unknown","Added 2026-12-29 from sequents-architecture-led-data-warehouse-67bfa1","sequents-architecture-led-data-warehouse-67bfa1"
+"massively-parallel-processing","Massively Parallel Processing (MPP)","computer-architecture","Multiple","","","","Record reset 2026-12-23: its fields had described a different technology.","sequents-architecture-led-data-warehouse-67bfa1"
+"ptx-svm","ptx/SVM","storage","Sequent","","","unknown","Added 2026-12-29 from sequents-architecture-led-data-warehouse-67bfa1","sequents-architecture-led-data-warehouse-67bfa1"
+"rdbms","Relational Database Management System (RDBMS)","application","Multiple (Oracle, Sybase, Informix, SQL Server)","1970s-present","mainstream","{'lifecycle_current': 'active', 'notes': 'Relational databases remain the dominant data storage paradigm. MySQL, PostgreSQL, Oracle DB, SQL Server all actively developed and widely deployed.', 'source': 'General knowledge / industry consensus'}","Kastner’s personal mission 1985–1995: championing RDBMS that could handle both OLTP and query/reporting. Aberdeen predicted relational model would dominate universally.
+---
+[merged from TECH-O2-004] Remained dominant. IDC 1999: $11.1B RDBMS revenue. Annual growth rate 18.2% through 2004 vs 12.5% for OODBMS.
+---
+[merged from tech-rdbms] RDBMS remained dominant database paradigm; Universal Server features absorbed into mainstream RDBMS.","sequents-architecture-led-data-warehouse-67bfa1"
+"sequent-ptx-clusters","Sequent ptx/Clusters","platform","Sequent","","","unknown","Added 2026-12-29 from sequents-architecture-led-data-warehouse-67bfa1","sequents-architecture-led-data-warehouse-67bfa1"
+"symmetric-multiprocessing","Symmetric Multiprocessing (SMP)","system-architecture","DEC/HP/Sun/Sequent/IBM","1990-present","mainstream-rising","ubiquitous","Standard technique for multi-CPU systems; now ubiquitous in all server and desktop processors
+---
+[merged from TECH-SGI-005] Multiple processors sharing single memory under single OS; workhorses of open-systems computing
+---
+[merged from TECH-SMP] SMP became standard in server computing; foundational to modern multi-core architectures.","sequents-architecture-led-data-warehouse-67bfa1"
+"symmetry","Symmetry","platform","Sequent","","","unknown","Added 2026-12-29 from sequents-architecture-led-data-warehouse-67bfa1","sequents-architecture-led-data-warehouse-67bfa1"

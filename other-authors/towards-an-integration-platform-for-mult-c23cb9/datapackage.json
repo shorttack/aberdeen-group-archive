@@ -1,0 +1,42 @@
+{
+  "name": "towards-an-integration-platform-for-mult-c23cb9",
+  "title": "Towards An Integration Platform for Multivendor Customer Interaction Software",
+  "description": "Aberdeen identifies intra-CIS integration among modules and extra-CIS integration with ERP and other business applications as two immediate needs. It says packaged products address extra-CIS integration, while POINT Information Systems\u2019 proposed Open Interact architecture may address multivendor intra-CIS integration and offers additional enterprise-scale integration services.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Towards An Integration Platform for Multivendor Customer Interaction Software",
+      "path": "https://web.archive.org/web/19981201041416/http://www.aberdeen.com:80/research/abstract/point.htm",
+      "sha1": "c23cb9a2c3f910a066b09f3f38e02ace54f54200"
+    },
+    {
+      "title": "Towards An Integration Platform for Multivendor Customer Interaction Software",
+      "path": "https://web.archive.org/web/19981202173410/http://www.aberdeengroup.com:80/research/abstract/98010002.htm",
+      "sha1": "19137c5e36eebb223b47608bcc17639dae7740ad"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

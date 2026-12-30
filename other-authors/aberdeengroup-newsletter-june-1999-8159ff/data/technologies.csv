@@ -1,0 +1,7 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"appliance-servers","Appliance Servers","systems-hardware","Cobalt/Encanto/Network-Engines","2000","emerging","retired","Strategy-Market-Question topic in Platforms Group practice","aberdeengroup-newsletter-june-1999-8159ff"
+"ip-telephony","IP Telephony / VoIP","protocol","industry","1995-present","early-1999","ubiquitous","Voice over IP; identified as key strategic question for telecom service providers","aberdeengroup-newsletter-june-1999-8159ff"
+"linux","Linux (Red Hat Advanced Server)","platform","Open Source / Red Hat / SUSE","1990s-present","emerging-enterprise","{'lifecycle_current': 'active', 'notes': 'Linux kernel and operating system actively developed. Linux 6.x kernel series current. Dominant OS for servers, cloud, embedded, and supercomputing.', 'source': 'https://www.kernel.org/'}","Aberdeen hired a dedicated Linux analyst when Red Hat took off. Linux won open-architecture battle through open licensing and community development rather than technical standardization.","aberdeengroup-newsletter-june-1999-8159ff"
+"pki","Public Key Infrastructure (PKI)","framework","Entrust; VeriSign","1995-present","emerging","active","Digital certificate infrastructure for authentication; driving identity and authentication spending.
+---
+[merged from pki-adoption] Subject of Aberdeen quantitative and vertical market research engagement","aberdeengroup-newsletter-june-1999-8159ff"

@@ -1,0 +1,37 @@
+{
+  "name": "reliant-a-strong-data-conversion-solutio-cc50dd",
+  "title": "Reliant \u2014 A Strong Data-Conversion Solution For \"Any to Any-Many to Many\"",
+  "description": "This profile describes Reliant Data Systems\u2019 DCLE Engine as a reusable, codeless tool for converting, cleansing, loading, and extracting data across different environments. It outlines the product\u2019s architecture and features, assesses its usefulness for enterprise data migration, and recommends evaluating solutions for ongoing value as well as immediate project needs.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reliant - A Strong Data-Conversion Solution For \"Any to Any-Many to Many\"",
+      "path": "https://web.archive.org/web/19971210211754/http://www.aberdeen.com:80/secure/impacts/1997/reliant/body.htm",
+      "sha1": "cc50dd29ad50cf94da466de78d405015a30fed85"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

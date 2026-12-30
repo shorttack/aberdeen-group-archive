@@ -1,0 +1,37 @@
+{
+  "name": "computer-associates-ingres-ii-the-platfo-5dad43",
+  "title": "Computer Associates' Ingres II: The Platform for Integrated Enterprise Applications",
+  "description": "The brief presents Computer Associates' Ingres II family as a platform for developing multi-tier enterprise applications and managing information infrastructures. It describes Ingres/DBMS, formerly OpenIngres, as the data-management foundation for the product family.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer Associates' Ingres II: The Platform for Integrated Enterprise Applications",
+      "path": "https://web.archive.org/web/19991005085708/http://www.aberdeen.com:80/ab_abstracts/1999/02/02991361.htm",
+      "sha1": "5dad43fd7dcd26ca605566eebfec8caa4529734c"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

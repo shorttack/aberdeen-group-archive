@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"tcpip","TCP/IP","protocol","IETF","1974-present","mature","mature","[merged from TECH-XED-005] Internet protocol cited for its inability to prioritize applications or guarantee bandwidth; core limitation requiring bandwidth management overlay","internet-procurement-automation-separati-c464d8"

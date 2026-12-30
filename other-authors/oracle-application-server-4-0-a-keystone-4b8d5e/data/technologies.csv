@@ -1,0 +1,10 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"ldap","LDAP (Lightweight Directory Access Protocol)","protocol","IETF / University of Michigan","1993-present","emerging","dominant","Aberdeen predicts all proprietary directories headed for extinction as LDAP becomes entrenched; Internet directory standard; core of public infrastructure; security and management backbone.
+---
+[merged from TECH-LDAP] Aberdeen correctly predicted LDAP would become de-facto directory standard for Internet. Now ubiquitous.
+---
+[merged from TECH-NOV-003] Standards-based directory access protocol. LDAPv3 approved December 1997 as proposed Internet standard. Now universal directory protocol.","oracle-application-server-4-0-a-keystone-4b8d5e"
+"oracle-application-server-4-0","Oracle Application Server 4.0","middleware","Oracle Corporation","","","unknown","Added 2026-12-29 from oracle-application-server-4-0-a-keystone-c51c42","oracle-application-server-4-0-a-keystone-4b8d5e"
+"oracle-nca","Oracle Network Computing Architecture (NCA)","framework","Oracle Corporation","1996-2001","declining","discontinued","Ellison's vision of thin-client NC replacing PC; Java cartridge model; partially right on Java; NC hardware failed
+---
+[merged from tech-17] Server-based MDB listed alongside Essbase and Express; acquired into Seagate/Crystal/Business Objects","oracle-application-server-4-0-a-keystone-4b8d5e"

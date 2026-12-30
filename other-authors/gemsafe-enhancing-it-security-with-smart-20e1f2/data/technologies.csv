@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"gemsafe-development-kit","GemSAFE development kit","framework","Gemplus","","","unknown","Added 2026-12-29 from gemsafe-enhancing-it-security-with-smart-20e1f2","gemsafe-enhancing-it-security-with-smart-20e1f2"
+"smart-cards","Smart Cards (chip-based payment/identity cards)","platform","multiple","1994-present","emerging","active","Aberdeen predicted smart cards would bridge internet and physical retail; chip cards now universal (EMV standard) but used differently than Aberdeen envisioned.","gemsafe-enhancing-it-security-with-smart-20e1f2"

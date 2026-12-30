@@ -1,0 +1,37 @@
+{
+  "name": "beyond-sfa-sales-force-effectiveness-for-35e062",
+  "title": "Beyond SFA:Sales Force Effectiveness for CIS and E-Commerce",
+  "description": "This white paper describes SFA adoption and implementation challenges, especially resistance from sales professionals when applications serve management needs more than sales work. Aberdeen expects sales effectiveness technologies to extend SFA, improve adoption, and eventually support customer-facing and e-commerce activities.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beyond SFA: Sales Force Effectiveness for CIS and E-Commerce",
+      "path": "https://web.archive.org/web/19991006144019/http://www.aberdeen.com:80/ab_abstracts/1999/04/04991417.htm",
+      "sha1": "35e062d065b1025854d013b27c907383fa950f3c"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

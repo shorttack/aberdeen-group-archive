@@ -1,0 +1,37 @@
+{
+  "name": "apptivity-tools-for-building-java-busine-8dca59",
+  "title": "Apptivity: Tools for Building Java Business Applications",
+  "description": "This profile presents Progress Software Corp.\u2019s Apptivity 2.0 as a multi-tier Java development tool for rapidly building thin-client business applications for the Internet or an Intranet. It highlights minimal maintenance, collaboration, and multi-tier distributed network support as features for Internet applications.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apptivity: Tools for Building Java Business Applications",
+      "path": "https://web.archive.org/web/19981206054913/http://www.aberdeen.com:80/research/abstract/97110239.htm",
+      "sha1": "8dca597ab082f99bd31ef7c214c6df45fc2eb192"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

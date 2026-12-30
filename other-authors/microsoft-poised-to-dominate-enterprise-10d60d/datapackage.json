@@ -1,0 +1,37 @@
+{
+  "name": "microsoft-poised-to-dominate-enterprise-10d60d",
+  "title": "Microsoft: Poised to Dominate Enterprise PDAs",
+  "description": "This viewpoint frames personal digital assistants as an emerging platform battleground, fueled by customer interaction software and enterprise demand for portable computing. It argues that application and independent software vendor ecosystems will determine platform dominance, and identifies Microsoft Windows CE as the odds-on favorite to win.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft: Poised to Dominate Enterprise PDAs",
+      "path": "https://web.archive.org/web/19991005191222/http://www.aberdeen.com:80/ab_abstracts/1999/02/02991385.htm",
+      "sha1": "10d60da9cde99e6c9cdf3e7e9318ac882da17af7"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

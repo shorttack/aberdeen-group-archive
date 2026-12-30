@@ -1,0 +1,11 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"application-server-tas","Application Server (TAS)","platform","TANTAU Software","","","unknown","Added 2026-12-29 from scalable-solutions-for-mission-critical-cc6299","scalable-solutions-for-mission-critical-cc6299"
+"eai","Enterprise Application Integration (EAI)","application","various (webMethods/TIBCO/Vitria/SeeBeyond)","1990s-2000s","emerging","displaced-by-api-economy","EAI platforms named as part of the integration technology market explosion across 2000-2006, alongside ETL tools, data quality software, MDM systems, and SOA infrastructure.
+---
+[merged from eai-general] Listed as key enterprise integration technology alongside SOA, ETL, B2BI, EII, XML, CORBA.
+---
+[merged from eai-technology] EAI market $2.2B (2002) growing to $3.0B (2004); many ETL tools packaged as part of EAI; Aberdeen segments EAI as complementary to EII
+---
+[merged from enterprise-application-integration] Application integration as 'duct tape, chewing gum, and string'; being replaced by SOA-based approaches
+---
+[merged from enterprise-application-integration-eai] Traditional EAI/EII players: IONA, Informatica, iWay, FusionWare, Sterling Commerce, SUN/SeeBeyond, TIBCO, webMethods. Good entrenchment; speed and cost of implementations challenged by SOA pioneers.","scalable-solutions-for-mission-critical-cc6299"

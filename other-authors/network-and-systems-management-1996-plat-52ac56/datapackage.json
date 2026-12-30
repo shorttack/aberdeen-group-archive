@@ -1,0 +1,37 @@
+{
+  "name": "network-and-systems-management-1996-plat-52ac56",
+  "title": "Network and Systems Management 1996: Platforms in Transition",
+  "description": "This report overview describes challenges in selecting network and systems management platforms and argues that management products are likely to remain specialized rather than merge into enterprise-wide solutions. It identifies scalability, information sharing, and automation as areas in which these products must evolve, and says the report draws on supplier announcements and customer interviews.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Network and Systems Management 1996: Platforms in Transition",
+      "path": "https://web.archive.org/web/19970112005844/http://www.aberdeen.com:80/secure/reports/n&sm1996.htm",
+      "sha1": "52ac5617740758e466a81c3afe46b1259d2358a8"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "the-business-case-for-directory-guided-i-fa0ce8",
+  "title": "The Business Case for Directory-Guided IT",
+  "description": "The paper argues that directory services should be a keystone of IT infrastructure as organizations bring e-commerce into their business processes. It presents a business rationale for directory-guided IT and aims to help business managers understand directories while giving IS teams a framework for planning and evaluation.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Business Case for Directory-Guided IT",
+      "path": "https://web.archive.org/web/19990508130008/http://www.aberdeen.com:80/ab_abstracts/1999/03/03991413.htm",
+      "sha1": "fa0ce84c379ad9c44b0ba56ce2d7c699020bc871"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

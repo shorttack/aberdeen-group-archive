@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"autopilot-p-sa","AutoPilot P/SA","application","MCSB Technology","","","unknown","Added 2026-12-29 from boosting-smp-intel-based-servers-to-new-f4d681","boosting-smp-intel-based-servers-to-new-f4d681"
+"pentium-pro","Intel Pentium Pro (P6)","processor","Intel","1995-1999","emerging","obsolete","Used in Digital's TPC-C record server; next-gen Klamath (266 MHz) and Deschutes (333 MHz) projected","boosting-smp-intel-based-servers-to-new-f4d681"

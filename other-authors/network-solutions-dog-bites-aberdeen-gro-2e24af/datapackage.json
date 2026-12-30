@@ -1,0 +1,37 @@
+{
+  "name": "network-solutions-dog-bites-aberdeen-gro-2e24af",
+  "title": "Network Solutions Dog Bites Aberdeen Group, Aberdeen Bites Back",
+  "description": "Aberdeen Group recounts how Network Solutions removed its site from DNS after a disputed $35 registration payment, leaving its Web and e-mail services inaccessible. Aberdeen uses the outage to warn about risks to Web-dependent businesses, criticize domain-registration termination procedures, and call for greater care by registrars.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Network Solutions Dog Bites Aberdeen Group, Aberdeen Bites Back",
+      "path": "https://web.archive.org/web/19990508143945/http://www.aberdeen.com:80/ab_research/1999/04/0499internic/0499internic.htm",
+      "sha1": "2e24aff17ddc85851afc7b20adad23b9907a262e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

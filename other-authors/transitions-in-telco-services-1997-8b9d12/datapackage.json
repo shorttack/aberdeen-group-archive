@@ -1,0 +1,42 @@
+{
+  "name": "transitions-in-telco-services-1997-8b9d12",
+  "title": "Transitions in Telco Services 1997",
+  "description": "This synopsis presents a report on changes in telecommunications markets, services, pricing, quality, technology, and regional telephone company mergers. It advertises analysis and supplier profiles intended to help corporate buyers evolve their telecommunications implementations and lower costs.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transitions in Telco Services: 1997",
+      "path": "https://web.archive.org/web/19970112005826/http://www.aberdeen.com:80/secure/reports/telco.htm",
+      "sha1": "8b9d129a2bed0b5e80001b0dcb19488a6ea68642"
+    },
+    {
+      "title": "Transitions in Telco Services",
+      "path": "https://web.archive.org/web/19990508133949/http://www.aberdeen.com:80/ab_reports/telco.htm",
+      "sha1": "66e3512e3ef22254902b9f27fd437882a2f0dfd9"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

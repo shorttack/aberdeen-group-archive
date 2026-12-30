@@ -1,0 +1,37 @@
+{
+  "name": "ibm-as-400-java-strategy-three-keys-to-t-6b566b",
+  "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+  "description": "Aberdeen identifies three needs for Java e-business development: a supplier-neutral way to measure scalability, a Java implementation addressing scalability, robustness, and flexibility, and an integrated software, hardware, and architecture solution. The brief describes IBM\u2019s server-side Java benchmark, implementation, and solutions, and praises IBM\u2019s work to add scalability to its Java implementation.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/19990831205614/http://aberdeen.com:80/ab_abstracts/1999/06/06991487.htm",
+      "sha1": "6b566b72e3751a622883fa3a6c20c0d4bdcefcf5"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

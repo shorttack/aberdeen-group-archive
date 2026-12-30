@@ -1,0 +1,11 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-FIBRE-001","Fibre Channel","Storage Networking Protocol","Multiple","1990s","Emerging","Mature/Declining (vs iSCSI)","Primary SAN interconnect protocol in late 1990s. Still used in high-performance enterprise environments.","storagetek-putting-intelligence-and-mana-ba7f76"
+"san","Storage Area Network (SAN)","platform","Industry Standard","1990s-present","emerging","{'lifecycle_current': 'active', 'notes': 'Storage Area Networks remain active in enterprise data centers. Fibre Channel SANs (Gen 7, 64GFC) and iSCSI SANs widely deployed. Market still active though Ethernet-based storage gaining share.', 'source': 'General knowledge'}","Primary enterprise storage network for the survey respondents; mid-line storage must integrate into existing SAN/NAS environments
+---
+[merged from TECH-SAN-001] High-performance block-level storage network using Fibre Channel. Enterprise SAN market exploded in the late 1990s/2000s.
+---
+[merged from storage-area-network] Cited as part of datacenter deconstruction: 'traditional computers are already splitting into compute servers and Storage Area Networks.'
+---
+[merged from storage-san] Underlying infrastructure for Pools of Storage.","storagetek-putting-intelligence-and-mana-ba7f76"
+"storagenet","StorageNet","platform","StorageTek","","","unknown","Added 2026-12-29 from storagetek-putting-intelligence-and-mana-ba7f76","storagetek-putting-intelligence-and-mana-ba7f76"
+"storagenet-access-hub","StorageNet Access Hub","hardware","StorageTek","","","unknown","Added 2026-12-29 from storagetek-putting-intelligence-and-mana-ba7f76","storagetek-putting-intelligence-and-mana-ba7f76"

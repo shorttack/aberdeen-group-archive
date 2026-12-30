@@ -1,0 +1,37 @@
+{
+  "name": "linking-business-information-to-business-a26028",
+  "title": "Linking Business Information to Business Transactions: Interleaf\u2019s ECM Reaps ROI",
+  "description": "The abstract presents Interleaf\u2019s ECM architecture as a way to connect business information with transactions by easing access to information previously tied to documents. It emphasizes standards including XML and Microsoft Word, plus integration with major enterprise application providers, as sources of quantifiable user value.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linking Business Information to Business Transactions: Interleaf\u2019s ECM Reaps ROI",
+      "path": "https://web.archive.org/web/19981202201729/http://www.aberdeen.com:80/research/abstract/98050136.htm",
+      "sha1": "a2602882b4e7ba6d8f9d8b417107a4c5ace91b8e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

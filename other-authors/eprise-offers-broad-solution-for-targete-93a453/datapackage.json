@@ -1,0 +1,37 @@
+{
+  "name": "eprise-offers-broad-solution-for-targete-93a453",
+  "title": "Eprise Offers Broad Solution for Targeted E-Business",
+  "description": "The brief describes Eprise\u2019s Participant Server as an out-of-the-box solution for targeted e-business and Web content management. It frames the product as an alternative for organizations that find advanced personalization technologies too costly or resource-intensive.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eprise Offers Broad Solution for Targeted E-Business",
+      "path": "https://web.archive.org/web/19990508133654/http://www.aberdeen.com:80/ab_abstracts/1999/04/04991453.htm",
+      "sha1": "93a453686ca90a00a3c9217262413f611bcb2959"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

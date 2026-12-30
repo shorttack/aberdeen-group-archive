@@ -1,0 +1,37 @@
+{
+  "name": "sirius-the-case-for-web-enablement-by-ma-5b692e",
+  "title": "Sirius: The Case For Web Enablement By Mainframe Upgrade",
+  "description": "Aberdeen argues that enterprises should generally Web-enable business-critical mainframe applications in place rather than migrate or rewrite them for Web servers. It assesses CGI and Internet middleware, then describes IBM Net.data and Sirius Software\u2019s Janus Web Server as options for connecting Web applications to existing mainframe systems.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sirius: The Case For Web Enablement By Mainframe Upgrade",
+      "path": "https://web.archive.org/web/19971007155645/http://www.aberdeen.com:80/secure/profiles/1997/sirius1/body.htm",
+      "sha1": "5b692ebd6a2157973f4d1706e018e58605b2bf9f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

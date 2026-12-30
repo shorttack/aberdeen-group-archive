@@ -1,0 +1,37 @@
+{
+  "name": "isss-managed-intrusion-detection-service-6880fb",
+  "title": "ISS\u2019s Managed Intrusion Detection Services: Helping IS Achieve Wild Hopes",
+  "description": "This brief presents Aberdeen research on business spending plans for intrusion detection and buyer preferences for managed security services. It assesses supplier credibility and describes Internet Security Systems\u2019 managed service, including compatibility with deployed solutions and access to worldwide operations centers.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ISS\u2019s Managed Intrusion Detection Services: Helping IS Achieve Wild Hopes",
+      "path": "https://web.archive.org/web/20010602234724/http://documents.iss.net:80/whitepapers/aberdeen.pdf",
+      "sha1": "6880fb2fbfb705294dc0c6ec30fdbe8144fe3fef"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

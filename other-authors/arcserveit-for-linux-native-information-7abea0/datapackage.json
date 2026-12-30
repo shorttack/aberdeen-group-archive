@@ -1,0 +1,37 @@
+{
+  "name": "arcserveit-for-linux-native-information-7abea0",
+  "title": "ARCserveIT for Linux: Native Information Protection",
+  "description": "This Aberdeen Group Impact evaluates Computer Associates\u2019 ARCserveIT for Linux, emphasizing native backup and restore, integration with existing management tools, and centralized oversight through Unicenter TNG. It judges native-mode management important to Linux\u2019s enterprise readiness and recommends investigating the product when Linux is under consideration.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ARCserveIT for Linux: Native Information Protection",
+      "path": "https://web.archive.org/web/20000817053620/http://www.cai.com:80/analyst/aberdeen_arcserveit_linux.pdf",
+      "sha1": "7abea00cd8460a13c1e2bb36a558a39031818f28"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

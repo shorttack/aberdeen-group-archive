@@ -1,0 +1,37 @@
+{
+  "name": "streamlining-support-with-motive-communi-44d2e2",
+  "title": "Streamlining Support with Motive Communications",
+  "description": "The profile describes Motive Communications\u2019 Motive System, an Internet-based help desk product that uses downloadable Motive Maps agents to diagnose desktop problems and convey information to support organizations. It highlights the product\u2019s role in addressing communication-related support problems and its integration with named support vendors.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Streamlining Support with Motive Communications",
+      "path": "https://web.archive.org/web/19981206054857/http://www.aberdeen.com:80/research/abstract/98050132.htm",
+      "sha1": "44d2e285cc4a9a6197ecf6cb26e1cde39215dee8"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

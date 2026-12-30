@@ -1,0 +1,37 @@
+{
+  "name": "enterprise-business-applications-e51c4b",
+  "title": "Enterprise Business Applications",
+  "description": "This page describes Aberdeen Group\u2019s enterprise business applications research practice, focused on advanced packaged applications and their growing integration. It identifies strategic questions around finance, analytics, manufacturing, human resources, CRM, SFA, and ERP.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enterprise Business Applications",
+      "path": "https://web.archive.org/web/19991006131453/http://aberdeen.com:80/ab_company/researchareas/eba/eba.htm",
+      "sha1": "e51c4ba16924a5bff1d153a979559eaf4095549d"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

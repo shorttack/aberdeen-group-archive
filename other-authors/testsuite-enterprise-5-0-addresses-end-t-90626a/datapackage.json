@@ -1,0 +1,37 @@
+{
+  "name": "testsuite-enterprise-5-0-addresses-end-t-90626a",
+  "title": "TestSuite Enterprise 5.0 Addresses End-to-End Application Testing Across Client, Network, and Server",
+  "description": "This profile reviews Mercury Interactive\u2019s TestSuite Enterprise 5.0, describing its component tools, script maintenance, performance monitoring, Java testing, and integration features. It reports favorable user experiences and concludes with Aberdeen Group\u2019s recommendation of the suite.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TestSuite Enterprise 5.0 Addresses End-to-End Application Testing Across Client, Network, and Server",
+      "path": "https://web.archive.org/web/19981201081906/http://www.aberdeen.com:80/research/comp/impacts/1998/testsuite/testsuite.htm",
+      "sha1": "90626a836eea2e078ce67efb0c830ea94ae16bb6"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

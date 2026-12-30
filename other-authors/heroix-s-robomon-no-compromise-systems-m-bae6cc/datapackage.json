@@ -1,0 +1,37 @@
+{
+  "name": "heroix-s-robomon-no-compromise-systems-m-bae6cc",
+  "title": "Heroix\u0092s RoboMon: \u0091No-Compromise\u0092 Systems Management Power",
+  "description": "The brief profiles Heroix's RoboMon as capable systems-management software with strong specialist appeal but weak market visibility. It links the product's disadvantage in head-to-head competition to marketing and CIO perceptions, despite user loyalty across roughly 1,000 organizations.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Heroix\u2019s RoboMon: \u2018No-Compromise\u2019 Systems Management Power",
+      "path": "https://web.archive.org/web/19991012184259/http://aberdeen.com:80/ab_abstracts/1998/12/12981390.htm",
+      "sha1": "bae6cc9ba6d8aefd26b5b5950bfb245c3ea68a47"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

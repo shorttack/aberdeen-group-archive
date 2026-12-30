@@ -1,0 +1,22 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"cis-platform","Customer Interaction Software (CIS)","application","Multiple vendors","1993-present","emerging","active","Aberdeen's term for what became CRM software; encompassed sales, service, helpdesk, field service.
+---
+[merged from cis] Umbrella term for front-office software including SFA, customer support, help desk, field service, marketing automation, sales configuration
+---
+[merged from cis-customer-interaction-software] Aberdeen's umbrella term for front-office business applications; the category was subsequently renamed CRM (Customer Relationship Management) by Siebel, Gartner, and the analyst community; CIS as a term is now obsolete though the underlying capabilities persist in modern CRM platforms.
+---
+[merged from customer-interaction-software] Category term evolved into CRM; largely superseded by Salesforce cloud CRM paradigm
+---
+[merged from tech-cis] Umbrella term for client-server apps for customer acquisition and retention; includes customer support, helpdesk, telemarketing, SFA","infrastructure-management-a-compelling-e-46e5b6"
+"erp","Enterprise Resource Planning (ERP)","application","Various (SAP Oracle PeopleSoft Baan)","1990s-present","current","dominant","ERP providers have best way in to enterprise; web-enabled ERP applications coming into own; ERP data available to less than 15% of users within organizations
+---
+[merged from enterprise-resource-planning] Referenced in software project failure pattern section; ERP implementations frequently encountered Y2K remediation priority conflicts.
+---
+[merged from erp-1998] SAP/Oracle/Baan/JDE/PeopleSoft era; evolved into cloud ERP
+---
+[merged from erp-platform] Generic ERP category relevant to acquisition battle context","infrastructure-management-a-compelling-e-46e5b6"
+"unicenter","CA Unicenter (TNG)","application","Computer Associates","1993-2005","current","discontinued","Enterprise IT management platform; conference host product
+---
+[merged from ca-unicenter-tng] Direct competitor; comprehensive all-or-nothing approach; visual 3D management console
+---
+[merged from ca-unicenter] Heterogeneous systems management; partnered with DEC POLYCENTER for NT enterprise management","infrastructure-management-a-compelling-e-46e5b6"

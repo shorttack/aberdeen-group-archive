@@ -1,0 +1,37 @@
+{
+  "name": "walker-financial-solutions-perseverance-c64ed1",
+  "title": "Walker Financial Solutions: Perseverance Pays Off",
+  "description": "The profile describes the mainframe's continued role for demanding applications and IBM's evolution of its mainframe platform and operating system. It presents Walker Financial Solutions' focus on financial functionality for Fortune 500 mainframe customers and its Walker Smart Financials solution.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Walker Financial Solutions: Perseverance Pays Off",
+      "path": "https://web.archive.org/web/19981202072800/http://www.aberdeen.com:80/research/abstract/97110254.htm",
+      "sha1": "c64ed1dd6d4a41287559b214b9fde73d79418442"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

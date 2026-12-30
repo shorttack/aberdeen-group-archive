@@ -1,0 +1,37 @@
+{
+  "name": "novells-netware-5-an-elegant-interoperab-086484",
+  "title": "Novell's NetWare 5: An Elegant Interoperability Solution",
+  "description": "Aberdeen evaluates Novell NetWare 5 as a network operating system for managing heterogeneous enterprise networks, emphasizing Novell Directory Services, interoperability, manageability, security, scalability, and application support. It recommends NetWare 5 in several environments, including alongside Microsoft NT Server, and contrasts its capabilities with NT 4.0 and planned NT 5.0 features.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novell's NetWare 5: An Elegant Interoperability Solution",
+      "path": "https://web.archive.org/web/19981202062907/http://www.aberdeengroup.com:80/research/comp/viewpnts/1998/v11n13/09981035.htm",
+      "sha1": "086484b6f95ae16a18edb127e1f7b4c9931dcb5e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

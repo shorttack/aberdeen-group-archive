@@ -1,0 +1,42 @@
+{
+  "name": "top-tier-support-for-top-tier-systems-cd946e",
+  "title": "Top-Tier Support for Top-Tier Systems",
+  "description": "This profile reviews SunService\u2019s support, education and training, and professional services for commercial customers, drawing on customer interviews in North America, Europe and Latin America. It describes Sun\u2019s commercial-market position and service offerings, and assesses customer satisfaction, support capabilities, and Sun\u2019s integration work.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Top-Tier Support for Top-Tier Systems",
+      "path": "https://web.archive.org/web/19981205081505/http://www.aberdeen.com:80/research/comp/profiles/1997/sunserv/97050075.htm",
+      "sha1": "cd946e7aabf99a4e60b793a720660876b92d5452"
+    },
+    {
+      "title": "Top-Tier Support for Top-Tier Systems: Sun Microsystems' SunService, Inc.",
+      "path": "https://web.archive.org/web/19971007160136/http://www.aberdeen.com:80/secure/profiles/1997/sunserv/body.htm",
+      "sha1": "29df0e7b5b911128999eee755bedd9ab175ad2ea"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

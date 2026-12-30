@@ -1,0 +1,37 @@
+{
+  "name": "internet-procurement-automation-separati-c464d8",
+  "title": "Internet Procurement Automation: Separating the EC Wheat from the Chaff",
+  "description": "This abstract introduces Aberdeen\u2019s January 1998 survey of the Internet procurement automation market, identifying eighteen focused companies, including fifteen independent software start-ups. It describes the market as nascent and outlines application benefits, investment levels, and reported payback assumptions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Internet Procurement Automation: Separating the EC Wheat from the Chaff",
+      "path": "https://web.archive.org/web/19980423163936/http://www.aberdeen.com:80/cgi-bin/rbox/SoftCart.exe/research/abstract/98020063.htm?L+agstore+evij0107+893374672",
+      "sha1": "c464d81de85cbcf7b39c56461bf90d000b45c5c1"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

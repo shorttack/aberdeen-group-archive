@@ -1,0 +1,37 @@
+{
+  "name": "component-based-development-today-s-real-d0eb55",
+  "title": "Component-based Development: Today\u0092s Reality",
+  "description": "This profile describes component-based development as a flexible approach to reuse, integration, and application assembly, and presents Aberdeen\u2019s assessment of its prospects relative to object-oriented programming and 3GLs. It profiles SuperNova Inc.\u2019s tools for wrapping, assembling, and deploying components, including products for multi-tier application development and pre-built business components.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Component-based Development: Today\u2019s Reality",
+      "path": "https://web.archive.org/web/19981205043040/http://www.aberdeen.com:80/research/abstract/97110240.htm",
+      "sha1": "d0eb55ed45303b1b375621f151d5ae64d174c9e9"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

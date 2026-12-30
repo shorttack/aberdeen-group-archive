@@ -1,0 +1,42 @@
+{
+  "name": "sap-r3-on-compaq-nt-servers-playing-a-tr-081bb6",
+  "title": "SAP/R3 on Compaq NT Servers: Playing a Trump Card in the Enterprise Game",
+  "description": "This Aberdeen Group publication assesses Compaq\u2019s strategy for delivering SAP R/3 on Windows NT servers, emphasizing its engineering centers, standardized installation processes, sizing tools, partner support, and Ready-to-Run offering. It reports market position, implementation-effort estimates, system specifications, and performance claims, while identifying indirect-channel service consistency as a continuing challenge.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SAP/R3 on Compaq NT Servers: Playing a Trump Card in the Enterprise Game",
+      "path": "https://web.archive.org/web/19971007155736/http://www.aberdeen.com:80/secure/profiles/1997/compaq/body.htm",
+      "sha1": "081bb60c5d4fb086dd0335fb5878903364ec1dc8"
+    },
+    {
+      "title": "SAP R/3 on Compaq NT Servers: Playing a Trump Card in the Enterprise Game",
+      "path": "https://web.archive.org/web/19981202015027/http://www.aberdeen.com:80/research/abstract/97080138.htm",
+      "sha1": "f403733890b399f06c752b94728bc2c94dd75c31"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

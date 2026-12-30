@@ -1,0 +1,72 @@
+{
+  "name": "july-1997-abstracts-244f1c",
+  "title": "July 1997 Abstracts",
+  "description": "This collection summarizes Aberdeen Group viewpoints, company profiles, strategy and performance profiles, and impact pieces from July 1997. Its subjects range from enterprise applications and Internet services to network management, computing platforms, telecommunications, and database performance.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "July 1997 Abstracts",
+      "path": "https://web.archive.org/web/19971007163806/http://www.aberdeen.com:80/abstract/1997/7.htm",
+      "sha1": "244f1cd410ba8bbc695e58b3ead8dc723752f45e"
+    },
+    {
+      "title": "Commerce One: Catching the EC Wave",
+      "path": "https://web.archive.org/web/19990508012014/http://www.aberdeen.com:80/ab_abstracts/1997/07/97070114.htm",
+      "sha1": "88834be53588355c8edc3472f7cebdaf9e184c91"
+    },
+    {
+      "title": "Netgain, Inc. Profile",
+      "path": "https://web.archive.org/web/19990508012613/http://www.aberdeen.com:80/ab_abstracts/1997/07/97070125.htm",
+      "sha1": "b5cf808273d7cad89d71a36c085fc9348fd5544f"
+    },
+    {
+      "title": "The Information Skyway: New Network Options For The Global User",
+      "path": "https://web.archive.org/web/19980131061533/http://www.aberdeen.com:80/research/abstract/97070124.htm",
+      "sha1": "f7146a06a1f843f3f85910dab19c3e3ab73a57f0"
+    },
+    {
+      "title": "Dynatech Corporation -- Transformed for the 21st Century",
+      "path": "https://web.archive.org/web/19981202124609/http://www.aberdeen.com:80/research/abstract/97070130.htm",
+      "sha1": "652e11b468e24da8c99a4d3a9e98a8344a122a69"
+    },
+    {
+      "title": "Netgain, Inc.",
+      "path": "https://web.archive.org/web/19981205140732/http://www.aberdeen.com:80/research/abstract/97070125.htm",
+      "sha1": "7af98ece73ae6404d43985545df299c12f67e22b"
+    },
+    {
+      "title": "Optimal Networks",
+      "path": "https://web.archive.org/web/19981206054858/http://www.aberdeen.com:80/research/abstract/97070127.htm",
+      "sha1": "97be3ea158be070a04832b46c271154b7e126589"
+    },
+    {
+      "title": "RTS, Inc.",
+      "path": "https://web.archive.org/web/19981207024818/http://www.aberdeen.com:80/research/abstract/97070112.htm",
+      "sha1": "3e3ed6c94c1a6fb3d868ad79d298699c5b927307"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

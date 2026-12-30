@@ -1,0 +1,42 @@
+{
+  "name": "the-ncr-4700-and-5150-announcing-a-new-p-75dd85",
+  "title": "The NCR 4700 and 5150: Announcing A New Price Sensitive NCR",
+  "description": "Aberdeen assesses NCR\u2019s WorldMark 4700 and 5150 as Intel-based servers for data warehouse and decision support workloads, emphasizing their scalability, management features, and upgrade paths. It highlights their storage capacities, price positioning, and potential role in small, medium, and high-end installations.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The NCR 4700 and 5150: Announcing A New Price Sensitive NCR",
+      "path": "https://web.archive.org/web/19980216134345/http://gisinfo.ncr.com:80/product/integrated/analyst_reports/aberdeen092497/index.htm",
+      "sha1": "75dd85bd4da37fe40f8df8c0241a91cfc7c1a7e2"
+    },
+    {
+      "title": "The NCR 4700 and 5150: Announcing A New Price Sensitive NCR",
+      "path": "https://web.archive.org/web/19980131041356/http://www.ncr.com:80/product/integrated/analyst_reports/aberdeen092497/index.htm",
+      "sha1": "21f6e983eae14ca8df61310b7eec0f3025af011c"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

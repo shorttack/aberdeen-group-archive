@@ -1,0 +1,37 @@
+{
+  "name": "envives-collaborative-service-level-suit-f2ec10",
+  "title": "Envive's Collaborative Service Level Suite: Managing SAP R/3 in the Real World",
+  "description": "This profile examines Envive Corporation's approach to managing SAP environments through its Service Level Suite, focusing on business objectives, functional approach, architecture, partnerships, and execution. It frames SAP management solutions as strategic and proposes evaluating vendors by their vision and ability to execute rather than by a volatile feature checklist.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Envive's Collaborative Service Level Suite: Managing SAP R/3 in the Real World",
+      "path": "https://web.archive.org/web/19990508065452/http://www.aberdeen.com:80/ab_abstracts/1999/02/02991339.htm",
+      "sha1": "f2ec104adf635eea7843e8d2123fd0aef3e8d8c3"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

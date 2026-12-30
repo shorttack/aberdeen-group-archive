@@ -1,0 +1,37 @@
+{
+  "name": "collaborative-sales-solutions-with-micro-553247",
+  "title": "Collaborative Sales Solutions with Microsoft Exchange \u2014 Eastman Software\u2019s Work Management",
+  "description": "Eastman Software\u2019s Work Management is presented as a way to use Microsoft Exchange for collaborative creation and management of sales documents, with structured foldering and document management. Aberdeen views the offering as an attractive integration target for Microsoft-centric sales automation solutions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Collaborative Sales Solutions with Microsoft Exchange \u2013 Eastman Software\u2019s Work Management",
+      "path": "https://web.archive.org/web/19991012160904/http://aberdeen.com:80/ab_abstracts/1998/12/12981289.htm",
+      "sha1": "553247aeac63de314c5bd9c22dd39677ec839532"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

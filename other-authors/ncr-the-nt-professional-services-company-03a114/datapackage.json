@@ -1,0 +1,37 @@
+{
+  "name": "ncr-the-nt-professional-services-company-03a114",
+  "title": "NCR: The NT Professional Services Company",
+  "description": "NCR describes a focus on improving NT infrastructure, expanding NT professional services, and defining its applications focus. Aberdeen judges that NCR has completed the due diligence needed to compete in its chosen NT markets.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NCR: The NT Professional Services Company",
+      "path": "https://web.archive.org/web/19981201212323/http://www.aberdeengroup.com:80/research/abstract/08981019.htm",
+      "sha1": "03a1147f9f42d51e47656d917e9b0cc9c58c4e0f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

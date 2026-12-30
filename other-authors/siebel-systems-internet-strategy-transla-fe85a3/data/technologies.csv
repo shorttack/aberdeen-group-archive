@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-SB-002","Siebel Sales Enterprise","Sales Force Automation","Siebel Systems","1995-2006","emerging","legacy/acquired","Flagship SFA product; contact manager, activity manager, scheduler, calendar, EIS reporting; version 3.0 released February 1997","siebel-systems-internet-strategy-transla-fe85a3"
+"internet","Internet / World Wide Web","platform","IETF/W3C","1990s-present","emerging-dominant","dominant","Platform for electronic commerce; 45% of US adults with access; 40000 businesses projected to grow 10x by 2000
+---
+[merged from internet-web] Used by 70%+ of physicians for research; emerging platform for enrollment, claims processing, patient information.","siebel-systems-internet-strategy-transla-fe85a3"

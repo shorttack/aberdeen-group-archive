@@ -1,0 +1,25 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"avantis-pro","Avantis.Pro","application","Marcam Solutions","","growth","unknown","Added 2026-12-29 from marcam-rises-executing-a-process-only-st-4d723e","distributed-components-building-blocks-f-35a04b"
+"com-plus","COM+ / DCOM (Distributed COM)","middleware","Microsoft","1999-2000s","emerging","legacy-declining","Microsoft's competing model for Extranet/enterprise computing; NT-centric; implemented in NT OS; COM+ on non-MS Unix platforms a key watch area; COM+ demanded new programming approach.","distributed-components-building-blocks-f-35a04b"
+"corba","CORBA (Common Object Request Broker Architecture)","middleware","Object Management Group","1991-present","emerging","legacy-supported","OMG standard for distributed object communication; Aberdeen reports Oracle and BroadVision promoting CORBA for enterprise internet commerce; InterWorld's Oasis neutral between CORBA and DCOM; CORBA largely superseded by REST, SOAP, and API-based integration by 2010.
+---
+[merged from TECH-DOT-002] CORBA became popular in mid-1990s then declined after early 2000s; still used in legacy telecom and defense systems
+---
+[merged from TECH-IRP-005] OMG standard for distributed object communication; superseded by REST/web services
+---
+[merged from corba-common-object-request-broker-architecture] description=OMG standard for distributed object interoperability using Interface Definition Language (IDL). ObjectBroker conforms to CORBA 1.2 at time of study.; lifecycle_notes=CORBA remains technically active in some sectors (finance, defense, telecoms via IONA/Micro Focus) but is broadly considered legacy middleware displaced by REST/SOAP/gRPC.; related_entity_id=OMG
+---
+[merged from corba-general] Still listed among enterprise integration technologies in 2006 Aberdeen coverage, indicating continued but declining relevance.","distributed-components-building-blocks-f-35a04b"
+"dcom","DCOM (Distributed Component Object Model)","framework","Microsoft","1996-present","emerging","legacy-supported","Microsoft's distributed object model for Windows-based internet commerce; competing with CORBA for enterprise internet commerce standard; InterWorld's Oasis supports DCOM without translation gateways; DCOM largely obsolete, superseded by WCF, REST, and cloud APIs.
+---
+[merged from TECH-DOT-003] Microsoft dropped DCOM after failed attempts to scale; replaced by .NET Remoting then WCF then REST APIs","distributed-components-building-blocks-f-35a04b"
+"ejb","Enterprise JavaBeans (EJB)","framework","Sun/Java Alliance","1997+","emerging","legacy-active","Viable core for Internet Infrastructure alongside COM+; immature in 1998; supplier alliance forming around it; major vendors rushing in with proprietary EJB environments.
+---
+[merged from enterprise-javabeans] 500,000 developers and 2,000 solutions mentioned; EJB remained in use but overtaken by Spring framework","distributed-components-building-blocks-f-35a04b"
+"indus-internet-framework","Indus Internet Framework","framework","Indus International","","","unknown","Added 2026-12-30 from distributed-components-building-blocks-f-35a04b","distributed-components-building-blocks-f-35a04b"
+"maximo","MAXIMO","application","PSDI","","","unknown","Added 2026-12-30 from distributed-components-building-blocks-f-35a04b","distributed-components-building-blocks-f-35a04b"
+"mims-open-enterprise","MIMS Open Enterprise","application","Mincom","","","unknown","Added 2026-12-30 from distributed-components-building-blocks-f-35a04b","distributed-components-building-blocks-f-35a04b"
+"mp2i","MP2i","application","Datastream","","","unknown","Added 2026-12-30 from distributed-components-building-blocks-f-35a04b","distributed-components-building-blocks-f-35a04b"
+"mp5i","MP5i","application","Datastream","","","unknown","Added 2026-12-30 from distributed-components-building-blocks-f-35a04b","distributed-components-building-blocks-f-35a04b"
+"windows-dna","Windows DNA (Distributed iNternet Architecture)","framework","Microsoft","1997-2002","emerging","obsolete","Microsoft's Internet Infrastructure strategy; tied to NT OS; lacks scalability and platform independence for large-scale systems; not made for inter-enterprise computing.","distributed-components-building-blocks-f-35a04b"
+"xml","XML (Extensible Markup Language)","standards","W3C","1998-present","emerging","{'lifecycle_current': 'active', 'notes': 'XML is a standard-current W3C technology. Widely used in configuration files, data exchange, and web services. Not growing for new APIs (JSON preferred) but remains broadly deployed.', 'source': 'https://www.w3.org/XML/'}","Cited as most positive movement toward standardized data sharing; supported by Microsoft, Oracle, SAP, and RosettaNet/OAGI standards bodies.","distributed-components-building-blocks-f-35a04b"

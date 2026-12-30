@@ -1,0 +1,4 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"netcool-impact","Netcool/Impact","application","Micromuse","","emerging","unknown","Added 2026-12-30 from real-world-wizard-of-oz-micromuses-netco-8d8c0a","real-world-wizard-of-oz-micromuses-netco-8d8c0a"
+"netcool-object-server","Netcool Object Server","middleware","Micromuse","","","unknown","Added 2026-12-30 from real-world-wizard-of-oz-micromuses-netco-8d8c0a","real-world-wizard-of-oz-micromuses-netco-8d8c0a"
+"netcool-omnibus","Netcool/OMNIbus","application","Micromuse","","","unknown","Added 2026-12-30 from real-world-wizard-of-oz-micromuses-netco-8d8c0a","real-world-wizard-of-oz-micromuses-netco-8d8c0a"

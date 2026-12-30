@@ -1,0 +1,42 @@
+{
+  "name": "peoplesoft-and-the-as-400-when-leading-t-7460cb",
+  "title": "PeopleSoft And The AS/400: When Leading Technologies Combine",
+  "description": "The profile frames advanced systems capabilities as increasingly central to business advantage, while noting that operational complexity is difficult for enterprises to manage. It presents the availability of PeopleSoft enterprise business application solutions on IBM AS/400 as a possible response to that challenge.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PeopleSoft And The AS/400: When Leading Technologies Combine",
+      "path": "https://web.archive.org/web/19990508020543/http://www.aberdeen.com:80/ab_abstracts/1997/09/97090166.htm",
+      "sha1": "7460cb7ef9141d3f431aa0db437ced7178cedf83"
+    },
+    {
+      "title": "PeopleSoft And The AS/400: When Leading Technologies Combine",
+      "path": "https://web.archive.org/web/19981205084651/http://www.aberdeen.com:80/research/abstract/97090166.htm",
+      "sha1": "2267b6c7ad3b0a7454b0d25e92a9a11a7d01a254"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

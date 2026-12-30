@@ -1,0 +1,37 @@
+{
+  "name": "andromedia-revs-up-for-race-to-e-marketi-50c7fd",
+  "title": "Andromedia Revs-up for Race to E-Marketing",
+  "description": "The brief presents Andromedia as a forerunner in Web site activity analysis and describes its move into e-marketing following its 1998 acquisition of Likeminds and its personalization technology. It says Andromedia has deployed an eMarketing Intelligence Platform intended to provide a more complete solution for Web marketers.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Andromedia Revs-up for Race to E-Marketing",
+      "path": "https://web.archive.org/web/19991012112156/http://aberdeen.com:80/ab_abstracts/1999/03/03991400.htm",
+      "sha1": "50c7fd4d78799a0b248f1708d73a2362f3b46613"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

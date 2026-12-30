@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"ca-etrust","CA eTrust Security Suite","application","Computer Associates","1999-2015","emerging","obsolete","Integrated enterprise security suite covering PKI, antivirus, firewall, VPN, intrusion detection, authentication, authorization","cas-etrust-security-and-risk-management-8ae38e"
+"virus-wall","Virus Wall","application","Computer Associates International","","","unknown","Added 2026-12-30 from cas-etrust-security-and-risk-management-8ae38e","cas-etrust-security-and-risk-management-8ae38e"

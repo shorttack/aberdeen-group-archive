@@ -1,0 +1,8 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"microsoft-windows-nt","Microsoft Windows NT","operating-system","Microsoft","1993-2000","scaling-challenged","legacy-superseded","Subject of scalability critique; author says 'Not There' for enterprise
+---
+[merged from microsoft-nt] 1991 Aberdeen Logan deck forecasts MS-NT by 1994","sun-microsystems-project-cascade-nt-inte-6a06df"
+"project-cascade","Project Cascade","application","Sun Microsystems","","emerging","unknown","Added 2026-12-29 from sun-microsystems-project-cascade-nt-inte-6a06df","sun-microsystems-project-cascade-nt-inte-6a06df"
+"solaris","Sun Solaris OS","platform","Sun Microsystems -> Oracle","1992-present","emerging","legacy-supported","Established as production-ready OS in 1995; Solaris 9 (64-bit UltraSPARC) transition anticipated for 1996","sun-microsystems-project-cascade-nt-inte-6a06df"
+"sunpci-co-processor-card","SunPCI co-processor card","hardware","Sun Microsystems","","","unknown","Added 2026-12-29 from sun-microsystems-project-cascade-nt-inte-6a06df","sun-microsystems-project-cascade-nt-inte-6a06df"
+"windows-nt-5","Microsoft Windows NT 5.0 / Windows 2000","operating-system","Microsoft","1998-2010","emerging","legacy-supplanted","Windows NT 5.0 renamed Windows 2000; released Feb 2000; IntelliMirror, Active Directory, Group Policy; Zero Admin cornerstone","sun-microsystems-project-cascade-nt-inte-6a06df"

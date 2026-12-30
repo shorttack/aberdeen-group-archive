@@ -1,0 +1,37 @@
+{
+  "name": "legacy-transformation-and-the-year-2000-abdc4c",
+  "title": "Legacy Transformation and the Year 2000",
+  "description": "The profile describes the pressure Y2K compliance placed on organizations to decide whether to remediate, replace, or retain legacy systems and their business logic. Aberdeen recommends hybrid systems or preserving legacy knowledge on modern platforms, and presents Relativity Technologies\u2019 RescueWare as a tool for transforming COBOL applications for client-server and Web use.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Legacy Transformation and the Year 2000",
+      "path": "https://web.archive.org/web/19981202084626/http://www.aberdeengroup.com:80/research/abstract/98010011.htm",
+      "sha1": "abdc4cf2b15d59c1f1a8f09fe0d7e1314f298e8e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

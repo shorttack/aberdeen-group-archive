@@ -1,0 +1,37 @@
+{
+  "name": "cas-acquisition-of-platinum-technology-s-6f2269",
+  "title": "CA\u2019s Acquisition of PLATINUM technology: Signs of True Business Intelligence",
+  "description": "The profile evaluates Computer Associates International\u2019s acquisition of PLATINUM technology and its resulting business-intelligence portfolio, covering database management, ETL, reporting and analysis, repositories, visualization, and intelligent agents. Aberdeen judges CA a strong contender in BI and forecasts that its tools and predictive capabilities could make it a one-stop supplier and change the field\u2019s definition.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CA\u2019s Acquisition of PLATINUM technology: Signs of True Business Intelligence",
+      "path": "https://web.archive.org/web/20000817053929/http://www.cai.com:80/analyst/131/aberdeen_intelligence.pdf",
+      "sha1": "6f2269200f554fabc18b146f4b12a1926b531afb"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

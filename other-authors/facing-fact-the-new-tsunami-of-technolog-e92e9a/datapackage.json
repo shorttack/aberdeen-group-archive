@@ -1,0 +1,37 @@
+{
+  "name": "facing-fact-the-new-tsunami-of-technolog-e92e9a",
+  "title": "Facing \"FACT\": The New Tsunami of Technology-Induced Business Change",
+  "description": "Aberdeen Group predicts that XML, LDAP-enabled directories, and PKI will converge into a directory-centered Fine-grained Access Control and Trust (FACT) infrastructure for business-to-business information and e-transactions. It argues that FACT could help large organizations use existing applications and data to compete with Internet start-ups.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Facing \"FACT\": The New Tsunami of Technology-Induced Business Change",
+      "path": "https://web.archive.org/web/19991128203707/http://www.aberdeen.com:80/ab_abstracts/1999/08/0899fact.htm",
+      "sha1": "e92e9a13418aabbf73c663abebc80479be752920"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

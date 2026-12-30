@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"as400-advanced-series","IBM AS/400 Advanced Series","hardware-platform","ibm-as400-division","1995-2000","emerging","legacy-supported","Introduced May 1994; PowerPC AS-based models announced September 1995 for availability before end of 1995 | version_in_study=1994 introduction; successor_tech=IBM i; status_note=Renamed iSeries in 2000, then System i in 2006, then IBM i in 2008; platform still active","profiles-1996-6fcaf9"
+"microsoft-erp-pre-dynamics","Microsoft ERP (pre-Dynamics)","software-category","Microsoft","2000-2003","rising","rebranded-to-Microsoft-Dynamics","Built on Great Plains + Navision acquisitions","profiles-1996-6fcaf9"
+"pa-8000","PA-8000 Processor (64-bit, 180MHz)","platform","Hewlett-Packard","1996-2001","emerging","obsolete","64-bit RISC processor introduced 1996; succeeded by PA-8200, PA-8500","profiles-1996-6fcaf9"
+"stackprobe","StackProbe","application","Bay","","","unknown","Added 2026-12-29 from profiles-1996-6fcaf9","profiles-1996-6fcaf9"

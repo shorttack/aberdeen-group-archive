@@ -1,0 +1,37 @@
+{
+  "name": "agranat-systems-promoting-the-idea-of-us-983a56",
+  "title": "Agranat Systems: Promoting the Idea of Using Web Browsers to Centrally Manage Everything from Office Equipment to Manufacturing Equipment",
+  "description": "The abstract describes enterprises\u2019 interest in easier management of devices containing embedded systems and recommends considering Web-based management as part of design and management strategy. Aberdeen expects networked embedded systems to be managed centrally through Web browsers, and identifies Agranat\u2019s EmWeb as helping lead that direction.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Agranat Systems: Promoting the Idea of Using Web Browsers to Centrally Manage Everything from Office Equipment to Manufacturing Equipment",
+      "path": "https://web.archive.org/web/19981202090853/http://www.aberdeen.com:80/research/abstract/agranat.htm",
+      "sha1": "983a56de479da3e7c0ce3a6f82677bdbcdd79cf9"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

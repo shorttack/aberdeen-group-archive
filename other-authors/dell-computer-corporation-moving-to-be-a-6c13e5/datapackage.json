@@ -1,0 +1,37 @@
+{
+  "name": "dell-computer-corporation-moving-to-be-a-6c13e5",
+  "title": "Dell Computer Corporation: Moving To Be A Leading NT Workstation Supplier For The Enterprise",
+  "description": "This profile describes Dell\u2019s NT workstation products, market positioning, strategies, ISV relationships, and service and support offerings. It assesses the Precision 410 and 610, their hardware and graphics options, and Dell\u2019s efforts to compete for enterprise customers.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dell Computer Corporation: Moving To Be A Leading NT Workstation Supplier For The Enterprise",
+      "path": "https://web.archive.org/web/19981205161617/http://www.aberdeen.com:80/research/comp/profiles/1998/98050135/98050135.htm",
+      "sha1": "6c13e567086c43d55571847f7bf120e1990810b7"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

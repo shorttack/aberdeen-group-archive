@@ -1,329 +1,120 @@
 # Off-GitHub Archival Files — Register
 
-Generated 2026-12-24T16:24:41Z by `scripts/off_github_manifest_v1.py` v1.0. Read-only scan; nothing was moved or deleted.
+Generated 2026-12-30T15:54:07Z by `scripts/off_github_manifest_v1.py` v1.0. Read-only scan; nothing was moved or deleted.
 
 Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the latest GitHub release. "On GitHub" means the SHA-256 appears in `releases/MANIFEST_v2.2.2.sha256`.
 
-- Distinct files registered: **175**, total 10,295,668,697 bytes (one copy each)
-- Locations registered: 284
+- Distinct files registered: **176**, total 7,810,334,574 bytes (one copy each)
+- Locations registered: 231
 - Candidates skipped because identical to a file on GitHub: 46
-- Roots: git-ignored files in `/Users/scott/Archive/aberdeen-group-archive`; `/Users/scott/Desktop/Memoirs/FLORIDA-documents`; `/private/tmp/FLORIDA`; home-folder size-match search of `/Users/scott` (63 same-size files checked)
+- Roots: git-ignored files in `/Users/scott/Archive/aberdeen-group-archive`; `/Volumes/8D/FLORIDA`; `/Users/scott/Desktop/Memoirs/FLORIDA-documents`; home-folder search not run
 - Backup status is **not** asserted here. Time Machine or iCloud copies count only after a separate check.
 
 ## Changes since the previous register
 
 | Change | Path | SHA-256 |
 |---|---|---|
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/DOAH/88002942Docket_ocr.pdf` | `14c3101745dc75b6…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/DOAH/Record_Disposition_Documents_ocr.pdf` | `60f182fbc80eaf5d…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/G320-9705-01_The_IBM_3090_May87_ocr.pdf` | `103208f872302166…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12061-p130-166_fixed.pdf` | `145a4125e119a986…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12581_ocr.pdf` | `cc05f17cb8f4f812…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12583_ocr.pdf` | `bba1fe429b0e0a16…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12656_ocr.pdf` | `2dc1add1a16a865e…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12886_ocr.pdf` | `5d271cf19845804e…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13043_ocr.pdf` | `90ff64f90699889c…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13256-vol1.pdf` | `512ccaab8f0dbd07…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13287_ocr.pdf` | `ff5b29a3a8d0cda6…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2016-046_ocr.pdf` | `e324d335e12dad34…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2017-009_ocr.pdf` | `875aef3d1c8e6012…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2019-022_ocr.pdf` | `ed83e419fe2edd8a…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-11178.pdf` | `96b83b66a971ec45…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-11619.pdf` | `d4be6de0d56d1954…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-12061.pdf` | `87c26ad61fb60701…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256-vol1.pdf` | `2b8f41d5b349d965…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256-vol2.pdf` | `ade61a15365db6cc…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256.pdf` | `2337a605d3811d4a…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21.pdf` | `88e1b42d22ce45b1…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21_ocr.pdf` | `a0c8cb5c8d48059b…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573.pdf` | `774763fb8aa7bb7e…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf` | `6e24cca9b84e7a66…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574.pdf` | `bb1dd20a7dcbb342…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574_ocr.pdf` | `73f520d0da112b7b…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2575.pdf` | `d53b9f4b71e6f2ff…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2575_ocr.pdf` | `cbf99541739480bc…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf` | `9637210cddc51563…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M01-40-usc-11312-capital-planning/original.pdf` | `94e878e1decf3301…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M02-42-cfr-433-112-medicaid-mmis-ffp/page.pdf` | `09377dfb64378f5d…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M03-45-cfr-1355-52-ccwis-requirements/page.pdf` | `8c270d6ad7aece2c…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M04-45-cfr-205-37-acf-responsibilities-govinfo/original.pdf` | `d4a601a17c70ff90…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M05-45-cfr-205-37-acf-responsibilities-cornell-lii/page.pdf` | `f2ae2ee5b313ef40…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M06-45-cfr-307-10-functional-requirements-child-support/page.pdf` | `af26a425bf9c7c2b…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M07-45-cfr-95-subpart-f-adp-conditions-ffp/page.pdf` | `019a62fbf836ad9e…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M08-fr-1994-famis-enhanced-funding-elimination/page.pdf` | `efe2badfb46994a9…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M09-7-cfr-277-18-1999-annual-edition-adp/original.pdf` | `7459a5ec3f3d2d60…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M10-7-cfr-277-18-current-ecfr-full/page.pdf` | `303f7954ac16c1a0…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M11-7-cfr-277-18-current-snap-is-apd/page.pdf` | `108699aa9d1b3316…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M12-pl-98-378-child-support-enforcement-amendments-1984/original.pdf` | `02c2f99534db490b…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M13-pl-105-200-cspia-1998/page.pdf` | `0ad1e73d2753f3a3…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M14-pl-100-485-family-support-act-1988/original.pdf` | `12173dea81c15d0e…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M15-federal-acquisition-streamlining-act-1994-s1587/page.pdf` | `935a3e80f270b656…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M16-florida-supreme-court-statewide-grand-jury/page.pdf` | `b28c102db6501f78…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M17-gao-aimd-94-52fs-automated-welfare-systems/page.pdf` | `c0d53998870eb72f…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M18-gpra-1993-pl-103-62-s20/original.pdf` | `6abf3a2ce30fc5a0…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M19-h-rept-104-250-automation-deadline-extension/page.pdf` | `2bc456b84aa944de…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M20-cahoo-v-sas-analytics-michigan-midas-6th-circuit-2019/page.pdf` | `52e2a969c3ea7edf…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M21-prwora-pl-104-193/original.pdf` | `f85123e346f5a40c…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M22-state-dhrs-v-eds-federal-corp-631so2d353/page.pdf` | `6288d0e8695b2d25…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M23-florida-auditor-general-2010-066/original.pdf` | `b7e2b6926db69e41…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M26-florida-auditor-general-2025-162/original.pdf` | `db345d53c4c74b85…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M27-florida-auditor-general-fy1995-96-listing/page.pdf` | `023b5fa6a6d813fa…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M28-florida-auditor-general-fy1997-98-listing/page.pdf` | `b98d11efc8a1a20f…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M29-gartner-ahca-feasibility-study/original.pdf` | `17f52b4bb5ffe51a…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M30-gartner-ahca-feasibility-study-annals/original.pdf` | `17f52b4bb5ffe51a…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M31-gartner-report-jlbc-2012/original.pdf` | `ff686006c78ce4cd…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M32-gao-23-105478/page.pdf` | `e289d461ef9c6367…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M32-gao-23-105478/wayback.pdf` | `b23b154f13c564db…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M33-gao-aimd-97-72/page.pdf` | `3d24206140d57861…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M33-gao-aimd-97-72/report_original.pdf` | `f26cd91b40f0caf8…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M34-gao-aimd-98-134/page.pdf` | `1352e393f17d8cf7…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M34-gao-aimd-98-134/wayback.pdf` | `4f1f0e6b86526037…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M35-gao-hr-95-1/page.pdf` | `92378bc8d19118d7…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M35-gao-hr-95-1/wayback.pdf` | `44fa22947ed8e248…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M36-gao-hr-97-9/original.pdf` | `d63dc21f18f1cf08…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M36-gao-hr-97-9/page.pdf` | `9cbe66afa59d0e2f…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M37-gao-hrd-81-119/page.pdf` | `c3d033cd001d68aa…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M37-gao-hrd-81-119/report_original.pdf` | `4df4a996fb251818…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M37-gao-hrd-81-119/report_wayback.pdf` | `0321a4d4f9e15332…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M38-gao-imtec-92-29/page.pdf` | `b3aca17799c91e3c…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M38-gao-imtec-92-29/report_original.pdf` | `e5a5baf15587311c…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M39-gao-imtec-92-46/page.pdf` | `957fa48627e30b92…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M39-gao-imtec-92-46/wayback.pdf` | `f5fac315dbfef73f…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M40-hhs-dab-1520-1995/page.pdf` | `32eff7f23d0e8f59…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M41-hhs-oig-child-support-certified-data-systems-1997/page.pdf` | `1fe487a649aa4a7e…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M41-hhs-oig-child-support-certified-data-systems-1997/wayback.pdf` | `b9c4f5d4c0306d32…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M42-hhs-oig-florida-afdc-ssi-coordination-1995/page.pdf` | `bd0a75ce2fb8fb66…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M43-aspe-hhs-afdc-quality-control-historical-data/page.pdf` | `a5af3ab5445b8e05…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M44-omb-memorandum-m-97-02-raines-rules-1996/original.pdf` | `e3abd1f5b5e86ea5…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M45-national-archives-nara-homepage/page.pdf` | `a3c5469cdd358969…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M46-usda-fns-modernization-food-stamp-program-florida-2008/original.pdf` | `77f283dcc8e4d8e5…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M47-usda-oig-audit-27004-3-at-florida-food-stamp-2001/original.pdf` | `96be2f59bf41be17…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M48-acm-computing-surveys-best1-queueing-model/page.pdf` | `ceca3b8f0173cfb9…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M48-acm-computing-surveys-best1-queueing-model/wayback.pdf` | `e2e23e4d1c1e25bb…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M49-bitsavers-ibm-systems-journal-1979-stewart/original.pdf` | `c3c15d65ce4ba6b6…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M50-ibm-redbook-communication-controller-migration/original.pdf` | `36219f9e655f659b…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M51-ibm-gddm-distributed-function-terminals/page.pdf` | `1ad4a2e377aa7c0d…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M52-ibm-ims-extended-terminal-option/page.pdf` | `8c6cb663dbce035d…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M53-ibm-program-directory-eto/original.pdf` | `66a1de610408616e…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M54-ims-migration-guide-glossary/original.pdf` | `8f23850d5fcc6806…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M55-ims-system-definition-manual/original.pdf` | `956cbcddd2add81c…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M56-ibm-lspr-large-systems-performance-reference/original.pdf` | `42bebc43ec16a170…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M57-chianne-d-defendants-proposed-findings/original.pdf` | `7e8d9cf27601f3f2…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M58-ibm-systems-journal-1979-stewart-snapshot/original.pdf` | `c3c15d65ce4ba6b6…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M59-advanced-systems-design-v-strawn-1997/page.pdf` | `49f4e805785c0480…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M60-wikipedia-ibm-3090/page.pdf` | `4bb830b942e804ec…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M61-ca-state-auditor-97116-sacss-lockheed/original.pdf` | `35fe68b4e2e43c30…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M62-lao-2025-26-budget-cws-cares/page.pdf` | `fa7151138abf0707…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M63-casemine-eds-v-hrs-florida-dispute-resolution/page.pdf` | `fe756b809e689c01…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M64-clinger-cohen-act-1996/original.pdf` | `84d55704b3379a56…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M65-cover-oregon-doj-complaint-oracle/original.pdf` | `82a8ff5df52fd5a3…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M67-dol-oig-report-19-23-008-03-315/original.pdf` | `5d5ffc5b025c660b…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M68-eric-ed407606-family-transition-program/original.pdf` | `a637be397645a6cc…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M70-florida-legislature-1992-summary-general-legislation/original.pdf` | `0b8c1b5009a036e3…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M71-house-ways-means-child-support-1997/page.pdf` | `b9d0a211315700a3…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M72-ibm-network-control-program-wikipedia/page.pdf` | `d545719b6cddc72c…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M73-in-the-public-interest-florida-child-welfare-privatization/original.pdf` | `7f53b5c6370e41e9…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M74-indiana-v-ibm-supreme-court-2016/page.pdf` | `c6d77d46816898ce…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M75-massachusetts-state-auditor-2005-beacon-dta/page.pdf` | `2f04bc09dea10e23…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M75-massachusetts-state-auditor-2005-beacon-dta/wayback.pdf` | `ca9e89550f334539…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M76-michigan-oag-micses-performance-audit-2006/original.pdf` | `4b63ded28df67f8a…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M77-michigan-senate-fiscal-agency-micses-2003/wayback.pdf` | `014fb471b2a34ee3…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M78-ohio-aos-sets-implementation-1999/wayback.pdf` | `7410b2ffac8ae7c5…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M79-oppaga-08-13-access-2008/original.pdf` | `17e27154befe5258…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M80-rhode-island-uhip-30-day-assessment-2017/original.pdf` | `e5cc62e12475b02f…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M81-tennessee-teds-amc-v-smith-case-explainer-2024/original.pdf` | `a88bcb3ff689d8e1…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M82-45-cfr-205-govregs-adp-planning/page.pdf` | `b8ca3361e8631d38…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P01-archive-org-computerworld2537unse-p131/page.pdf` | `9776e53ee307a906…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P02-floridapolitics-409408-connect-investigation-first-findings-deloit/page.pdf` | `b65e30f2b07b4376…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P03-govtech-large-project-software-scare-html/page.pdf` | `3d3d837bb8fbe246…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P04-latimes-1993-05-02-la-xpm-1993-05-02-mn-30237-story-html/page.pdf` | `2d91d0f0a64554f6…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P05-latimes-1995-04-19-la-xpm-1995-04-19-mn-56404-story-html/page.pdf` | `baa13e4ea7a1f680…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P06-latimes-la-xpm-1997-nov-21-mn-56038-story-html/page.pdf` | `73c7c854a8070961…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P07-masslive-massachusetts-health-connector-3-html/page.pdf` | `8da6c8823e10c39c…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P09-news-2021-03-08-inspector-general-report-injected-into-lawsuit-ove/page.pdf` | `4857e5388d03198f…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P10-news-journalonline-2021-03-09-consulting-firm-deloitte-defends-firms-work-florid/page.pdf` | `86a3f5a01d939c7a…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P11-nj-nj-unemployment-claims-are-processed-by-a-40-year/page.pdf` | `906c5d26b671219b…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P12-tampabay-1992-08-03-state-faces-fine-of-5-million-for-food-stamp-error/page.pdf` | `d0258940fdefeed5…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P13-tampabay-1993-04-28-eds-wins-another-computer-contract/page.pdf` | `a779e48d12042f9b…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P14-tampabay-1993-08-19-former-hrs-officials-indicted/page.pdf` | `dc1fb1220ba8ec40…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P15-tampabay-1993-09-08-media-access-to-computer-hearing-denied/page.pdf` | `33e12858636864b8…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P16-tampabay-1994-05-26-ex-computer-chief-receives-a-split-verdict/page.pdf` | `95e7906cc261352d…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P17-tampabay-1995-08-16-faulty-computer-could-cost-state-more/page.pdf` | `e65d4ff00363c3ff…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P18-tampabay-1995-09-15-hrs-supercomputer-can-t-hack-it-report-says/page.pdf` | `9ca8bcbef676c93c…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P19-tampabay-2021-03-09-dont-blame-us-for-unemployment-failures-deloitte-t/page.pdf` | `08b41d325573c28a…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P20-techmonitor-ibm-improves-batch-performance-seeks-to-trip-up-le/page.pdf` | `07aff12877149d01…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P21-techmonitor-ibmes3-9-0/page.pdf` | `5c5ce4abce6aac09…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P22-texastribune-2020-05-19-texas-unemployment-benefits-coronavirus/page.pdf` | `f5553864bbf0c81e…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P23-thecapitolist-its-time-to-reform-floridas-information-technology/original.pdf` | `def5f37a30de330b…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P24-washingtonpost-2015-07-21-cb9b7028-2fd5-11e5-8353-1215475949f4-story-html/page.pdf` | `6efd5f7493f27d29…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P25-web-department-of-children-and-families-asks-for-74m-f/page.pdf` | `162590b6f3280d63…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P27-wusf-2026-06-26-usda-releases-florida-snap-error-rate-comes-with-p/page.pdf` | `2d8f88b07a77b49c…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F11370_20121113DCF13ACCESSFloridaSystemProjectITNADDENDUM7_d02783d1/ocr/F11370_20121113DCF13ACCESSFloridaSystemProjectITNADDENDUM7_ocr.pdf` | `1e524b2a7646f491…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F12906_ITN03F12GC1Addendum8_29f2421a/ocr/F12906_ITN03F12GC1Addendum8_ocr.pdf` | `a88eed2b7a17ebb1…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F13332_SHORTLISTOFVENDORS_5f3d0b74/ocr/F13332_SHORTLISTOFVENDORS_ocr.pdf` | `1512bbbc4f2c8046…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F13593_Addendum11_56bc7048/ocr/F13593_Addendum11_ocr.pdf` | `049d4043430cedb4…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F14148_Addendum5_f0258e97/ocr/F14148_Addendum5_ocr.pdf` | `f9b454c35d5811d6…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F14628_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum14_46cadd44/ocr/F14628_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum14_ocr.pdf` | `dce1f392c92da2fb…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F1467_20121113DCF13ACCESSFloridaSystemProjectITNADDENDUM7_17190594/ocr/F1467_20121113DCF13ACCESSFloridaSystemProjectITNADDENDUM7_ocr.pdf` | `9b81cf22ca3be625…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F1909_Addendum10_0a6a25e1/ocr/F1909_Addendum10_ocr.pdf` | `559fbd582171ca94…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F19431_ITN03F12GC1Addendum3_3e761eab/ocr/F19431_ITN03F12GC1Addendum3_ocr.pdf` | `9beac75f16c71045…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F21251_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum15_06343775/ocr/F21251_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum15_ocr.pdf` | `e97a226ba83805e0…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F21686_20130206DCF13ACCESSFloridaSystemProjectITNADDENDUM12_c2033839/ocr/F21686_20130206DCF13ACCESSFloridaSystemProjectITNADDENDUM12_ocr.pdf` | `caa3a32a69adfbd9…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F24466_F19431_ITN03F12GC1Addendum6_e82d4b44/ocr/F24466_F19431_ITN03F12GC1Addendum6_ocr.pdf` | `a3794db9050812bd…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F25539_ITN03F12GC1Addendum1UpdatetoScheduleofEventsandDeadlines_3da53bc2/ocr/F25539_ITN03F12GC1Addendum1UpdatetoScheduleofEventsandDeadlines_ocr.pdf` | `fc9b64b2f07418ac…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F26277_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum13_a95b9288/ocr/F26277_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum13_ocr.pdf` | `7035c165e222970b…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F26343_Addendum9_6fa59cf5/ocr/F26343_Addendum9_ocr.pdf` | `42a581a95c710771…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F26854_ITN03F12GC1ResponsetoInquiries_028ea176/ocr/F26854_ITN03F12GC1ResponsetoInquiries_ocr.pdf` | `7b975a115d40c555…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F30667_ACCESSFloridaReplacementITNv10Addendum8_68c41899/ocr/F30667_ACCESSFloridaReplacementITNv10Addendum8_ocr.pdf` | `701abaf4f52e4951…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F31660_ReplyOpeningNoticeVBSv2_3bf0bb65/ocr/F31660_ReplyOpeningNoticeVBSv2_ocr.pdf` | `efb97c1118c7206d…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F31900_ITN03F12GC1Addendum2_4c80815c/ocr/F31900_ITN03F12GC1Addendum2_ocr.pdf` | `314c7c18e2630915…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F4863_20120622DCF10ACCESSFloridaReplacementITNv1.0_a2617288/ocr/F4863_20120622DCF10ACCESSFloridaReplacementITNv1.0_ocr.pdf` | `b9e0ed7044d62802…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F7380_ITN03F12GC1Addendum4_01f3ee9e/ocr/F7380_ITN03F12GC1Addendum4_ocr.pdf` | `786b58700df3dc6f…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/VBS Advertisement - Intent to award_ddde5069/ocr/VBS Advertisement - Intent to award_ocr.pdf` | `dd2117f2f8c607ba…` |
-| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/Leon-County-Clerk-letter-Viann-Hardy-no-information-found_ocr.pdf` | `3c1e4401fe12c434…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/DOAH/88002942Docket_ocr.pdf` | `14c3101745dc75b6…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/DOAH/Record_Disposition_Documents_ocr.pdf` | `60f182fbc80eaf5d…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/G320-9705-01_The_IBM_3090_May87_ocr.pdf` | `103208f872302166…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12061-p130-166_fixed.pdf` | `145a4125e119a986…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12581_ocr.pdf` | `cc05f17cb8f4f812…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12583_ocr.pdf` | `bba1fe429b0e0a16…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12656_ocr.pdf` | `2dc1add1a16a865e…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12886_ocr.pdf` | `5d271cf19845804e…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13043_ocr.pdf` | `90ff64f90699889c…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13256-vol1.pdf` | `512ccaab8f0dbd07…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13287_ocr.pdf` | `ff5b29a3a8d0cda6…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2016-046_ocr.pdf` | `e324d335e12dad34…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2017-009_ocr.pdf` | `875aef3d1c8e6012…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-2019-022_ocr.pdf` | `ed83e419fe2edd8a…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-11178.pdf` | `96b83b66a971ec45…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-11619.pdf` | `d4be6de0d56d1954…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-12061.pdf` | `87c26ad61fb60701…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256-vol1.pdf` | `2b8f41d5b349d965…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256-vol2.pdf` | `ade61a15365db6cc…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256.pdf` | `2337a605d3811d4a…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21.pdf` | `88e1b42d22ce45b1…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21_ocr.pdf` | `a0c8cb5c8d48059b…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573.pdf` | `774763fb8aa7bb7e…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf` | `6e24cca9b84e7a66…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574.pdf` | `bb1dd20a7dcbb342…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574_ocr.pdf` | `73f520d0da112b7b…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf` | `9637210cddc51563…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F11370_20121113DCF13ACCESSFloridaSystemProjectITNADDENDUM7_d02783d1/ocr/F11370_20121113DCF13ACCESSFloridaSystemProjectITNADDENDUM7_ocr.pdf` | `1e524b2a7646f491…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F12906_ITN03F12GC1Addendum8_29f2421a/ocr/F12906_ITN03F12GC1Addendum8_ocr.pdf` | `a88eed2b7a17ebb1…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F13332_SHORTLISTOFVENDORS_5f3d0b74/ocr/F13332_SHORTLISTOFVENDORS_ocr.pdf` | `1512bbbc4f2c8046…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F13593_Addendum11_56bc7048/ocr/F13593_Addendum11_ocr.pdf` | `049d4043430cedb4…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F14148_Addendum5_f0258e97/ocr/F14148_Addendum5_ocr.pdf` | `f9b454c35d5811d6…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F14628_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum14_46cadd44/ocr/F14628_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum14_ocr.pdf` | `dce1f392c92da2fb…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F1467_20121113DCF13ACCESSFloridaSystemProjectITNADDENDUM7_17190594/ocr/F1467_20121113DCF13ACCESSFloridaSystemProjectITNADDENDUM7_ocr.pdf` | `9b81cf22ca3be625…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F1909_Addendum10_0a6a25e1/ocr/F1909_Addendum10_ocr.pdf` | `559fbd582171ca94…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F19431_ITN03F12GC1Addendum3_3e761eab/ocr/F19431_ITN03F12GC1Addendum3_ocr.pdf` | `9beac75f16c71045…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F21251_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum15_06343775/ocr/F21251_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum15_ocr.pdf` | `e97a226ba83805e0…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F21686_20130206DCF13ACCESSFloridaSystemProjectITNADDENDUM12_c2033839/ocr/F21686_20130206DCF13ACCESSFloridaSystemProjectITNADDENDUM12_ocr.pdf` | `caa3a32a69adfbd9…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F24466_F19431_ITN03F12GC1Addendum6_e82d4b44/ocr/F24466_F19431_ITN03F12GC1Addendum6_ocr.pdf` | `a3794db9050812bd…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F25539_ITN03F12GC1Addendum1UpdatetoScheduleofEventsandDeadlines_3da53bc2/ocr/F25539_ITN03F12GC1Addendum1UpdatetoScheduleofEventsandDeadlines_ocr.pdf` | `fc9b64b2f07418ac…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F26277_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum13_a95b9288/ocr/F26277_20130211DCF13ACCESSFloridaSystemReplacementITN.v.1.0Addendum13_ocr.pdf` | `7035c165e222970b…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F26343_Addendum9_6fa59cf5/ocr/F26343_Addendum9_ocr.pdf` | `42a581a95c710771…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F26854_ITN03F12GC1ResponsetoInquiries_028ea176/ocr/F26854_ITN03F12GC1ResponsetoInquiries_ocr.pdf` | `7b975a115d40c555…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F30667_ACCESSFloridaReplacementITNv10Addendum8_68c41899/ocr/F30667_ACCESSFloridaReplacementITNv10Addendum8_ocr.pdf` | `701abaf4f52e4951…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F31660_ReplyOpeningNoticeVBSv2_3bf0bb65/ocr/F31660_ReplyOpeningNoticeVBSv2_ocr.pdf` | `efb97c1118c7206d…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F31900_ITN03F12GC1Addendum2_4c80815c/ocr/F31900_ITN03F12GC1Addendum2_ocr.pdf` | `314c7c18e2630915…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F4863_20120622DCF10ACCESSFloridaReplacementITNv1.0_a2617288/ocr/F4863_20120622DCF10ACCESSFloridaReplacementITNv1.0_ocr.pdf` | `b9e0ed7044d62802…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/F7380_ITN03F12GC1Addendum4_01f3ee9e/ocr/F7380_ITN03F12GC1Addendum4_ocr.pdf` | `786b58700df3dc6f…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/DCF-P257878-072926/run_20261122t020853Z_dcs/VBS Advertisement - Intent to award_ddde5069/ocr/VBS Advertisement - Intent to award_ocr.pdf` | `dd2117f2f8c607ba…` |
-| GONE | `/Users/scott/Desktop/Archive/aberdeen-group-archive/FLORIDA/PDFs/records-requests/Leon-County-Clerk-letter-Viann-Hardy-no-information-found_ocr.pdf` | `3c1e4401fe12c434…` |
-| NEW | `/Users/scott/Desktop/Memoirs/OpenCode/reel2575_20261222/Reel_2575_Complete.pdf` | `d53b9f4b71e6f2ff…` |
-| NEW | `/Users/scott/Downloads/1992CA003618_Docket_with_Highlights (1).pdf` | `eb5483a593277875…` |
-| NEW | `/Users/scott/Downloads/6_08211992_Complaint.pdf` | `88e1b42d22ce45b1…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/11178.pdf` | `96b83b66a971ec45…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/11619.pdf` | `d4be6de0d56d1954…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/12061.pdf` | `87c26ad61fb60701…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/13256 SSAF.pdf` | `2337a605d3811d4a…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/13256 vol 1 of 2.pdf` | `2b8f41d5b349d965…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/13256 vol 2 of 2.pdf` | `ade61a15365db6cc…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/1992CA003618_Docket_with_Highlights.pdf` | `eb5483a593277875…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/AG/11178-1986-87.pdf` | `96b83b66a971ec45…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/AG/11619-1991.pdf` | `d4be6de0d56d1954…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/AG/12061-1992.pdf` | `87c26ad61fb60701…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/AG/13256 SSAF.pdf` | `2337a605d3811d4a…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/AG/13256 vol 1 of 2.pdf` | `2b8f41d5b349d965…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/AG/13256 vol 2 of 2.pdf` | `ade61a15365db6cc…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12583_ocr.pdf` | `bba1fe429b0e0a16…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12656_ocr.pdf` | `2dc1add1a16a865e…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12886_ocr.pdf` | `5d271cf19845804e…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/13287_ocr.pdf` | `ff5b29a3a8d0cda6…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/FLORIDA and federal legislation_ the failures of t.pdf` | `fb64fff9b264342f…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/OneDrive_1_9-5-2026.zip` | `bdf77ff53b246d81…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/Presentment_-_08-18-1993.pdf` | `9637210cddc51563…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI (1).zip` | `edb7de61be8ddce5…` |
-| NEW | `/Users/scott/Downloads/FLORIDA/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI.zip` | `edb7de61be8ddce5…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M12-pl-98-378-child-support-enforcement-amendments-1984/original.pdf` | `02c2f99534db490b…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M14-pl-100-485-family-support-act-1988/original.pdf` | `12173dea81c15d0e…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M26-florida-auditor-general-2025-162/original.pdf` | `db345d53c4c74b85…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M29-gartner-ahca-feasibility-study/original.pdf` | `17f52b4bb5ffe51a…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M30-gartner-ahca-feasibility-study-annals/original.pdf` | `17f52b4bb5ffe51a…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M32-gao-23-105478/wayback.pdf` | `b23b154f13c564db…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M37-gao-hrd-81-119/report_original.pdf` | `4df4a996fb251818…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M38-gao-imtec-92-29/report_original.pdf` | `e5a5baf15587311c…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M39-gao-imtec-92-46/wayback.pdf` | `f5fac315dbfef73f…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M41-hhs-oig-child-support-certified-data-systems-1997/wayback.pdf` | `b9c4f5d4c0306d32…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M46-usda-fns-modernization-food-stamp-program-florida-2008/original.pdf` | `77f283dcc8e4d8e5…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M47-usda-oig-audit-27004-3-at-florida-food-stamp-2001/original.pdf` | `96be2f59bf41be17…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M48-acm-computing-surveys-best1-queueing-model/wayback.pdf` | `e2e23e4d1c1e25bb…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M50-ibm-redbook-communication-controller-migration/original.pdf` | `36219f9e655f659b…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M54-ims-migration-guide-glossary/original.pdf` | `8f23850d5fcc6806…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M55-ims-system-definition-manual/original.pdf` | `956cbcddd2add81c…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M57-chianne-d-defendants-proposed-findings/original.pdf` | `7e8d9cf27601f3f2…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M59-advanced-systems-design-v-strawn-1997/page.pdf` | `49f4e805785c0480…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M61-ca-state-auditor-97116-sacss-lockheed/original.pdf` | `35fe68b4e2e43c30…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M65-cover-oregon-doj-complaint-oracle/original.pdf` | `82a8ff5df52fd5a3…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M68-eric-ed407606-family-transition-program/original.pdf` | `a637be397645a6cc…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M70-florida-legislature-1992-summary-general-legislation/original.pdf` | `0b8c1b5009a036e3…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M71-house-ways-means-child-support-1997/page.pdf` | `b9d0a211315700a3…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M73-in-the-public-interest-florida-child-welfare-privatization/original.pdf` | `7f53b5c6370e41e9…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P01-archive-org-computerworld2537unse-p131/page.pdf` | `9776e53ee307a906…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P05-latimes-1995-04-19-la-xpm-1995-04-19-mn-56404-story-html/page.pdf` | `baa13e4ea7a1f680…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P06-latimes-la-xpm-1997-nov-21-mn-56038-story-html/page.pdf` | `73c7c854a8070961…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P09-news-2021-03-08-inspector-general-report-injected-into-lawsuit-ove/page.pdf` | `4857e5388d03198f…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P12-tampabay-1992-08-03-state-faces-fine-of-5-million-for-food-stamp-error/page.pdf` | `d0258940fdefeed5…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P13-tampabay-1993-04-28-eds-wins-another-computer-contract/page.pdf` | `a779e48d12042f9b…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P14-tampabay-1993-08-19-former-hrs-officials-indicted/page.pdf` | `dc1fb1220ba8ec40…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P15-tampabay-1993-09-08-media-access-to-computer-hearing-denied/page.pdf` | `33e12858636864b8…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P16-tampabay-1994-05-26-ex-computer-chief-receives-a-split-verdict/page.pdf` | `95e7906cc261352d…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P17-tampabay-1995-08-16-faulty-computer-could-cost-state-more/page.pdf` | `e65d4ff00363c3ff…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P18-tampabay-1995-09-15-hrs-supercomputer-can-t-hack-it-report-says/page.pdf` | `9ca8bcbef676c93c…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P19-tampabay-2021-03-09-dont-blame-us-for-unemployment-failures-deloitte-t/page.pdf` | `08b41d325573c28a…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P23-thecapitolist-its-time-to-reform-floridas-information-technology/original.pdf` | `def5f37a30de330b…` |
-| NEW | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P27-wusf-2026-06-26-usda-releases-florida-snap-error-rate-comes-with-p/page.pdf` | `2d8f88b07a77b49c…` |
+| CHANGED | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf` | `b389384893a0c90a…` |
+| CHANGED | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574_ocr.pdf` | `78eef9b19b2ce106…` |
+| NEW | `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M83-dcf-access-community-partner-resource-guide-2008/original.pdf` | `751b17559527d746…` |
+| GONE | `/Users/scott/Desktop/Memoirs/OpenCode/reel2575_20261222/Reel_2575_Complete.pdf` | `d53b9f4b71e6f2ff…` |
+| GONE | `/Users/scott/Downloads/1992CA003618_Docket_with_Highlights (1).pdf` | `eb5483a593277875…` |
+| GONE | `/Users/scott/Downloads/6_08211992_Complaint.pdf` | `88e1b42d22ce45b1…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/11178.pdf` | `96b83b66a971ec45…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/11619.pdf` | `d4be6de0d56d1954…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/12061.pdf` | `87c26ad61fb60701…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/13256 SSAF.pdf` | `2337a605d3811d4a…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/13256 vol 1 of 2.pdf` | `2b8f41d5b349d965…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/13256 vol 2 of 2.pdf` | `ade61a15365db6cc…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/1992CA003618_Docket_with_Highlights.pdf` | `eb5483a593277875…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/AG/11178-1986-87.pdf` | `96b83b66a971ec45…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/AG/11619-1991.pdf` | `d4be6de0d56d1954…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/AG/12061-1992.pdf` | `87c26ad61fb60701…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/AG/13256 SSAF.pdf` | `2337a605d3811d4a…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/AG/13256 vol 1 of 2.pdf` | `2b8f41d5b349d965…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/AG/13256 vol 2 of 2.pdf` | `ade61a15365db6cc…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12583_ocr.pdf` | `bba1fe429b0e0a16…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12656_ocr.pdf` | `2dc1add1a16a865e…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12886_ocr.pdf` | `5d271cf19845804e…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/13287_ocr.pdf` | `ff5b29a3a8d0cda6…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/FLORIDA and federal legislation_ the failures of t.pdf` | `fb64fff9b264342f…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/OneDrive_1_9-5-2026.zip` | `bdf77ff53b246d81…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/Presentment_-_08-18-1993.pdf` | `9637210cddc51563…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI (1).zip` | `edb7de61be8ddce5…` |
+| GONE | `/Users/scott/Downloads/FLORIDA/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI.zip` | `edb7de61be8ddce5…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M12-pl-98-378-child-support-enforcement-amendments-1984/original.pdf` | `02c2f99534db490b…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M14-pl-100-485-family-support-act-1988/original.pdf` | `12173dea81c15d0e…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M26-florida-auditor-general-2025-162/original.pdf` | `db345d53c4c74b85…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M29-gartner-ahca-feasibility-study/original.pdf` | `17f52b4bb5ffe51a…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M30-gartner-ahca-feasibility-study-annals/original.pdf` | `17f52b4bb5ffe51a…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M32-gao-23-105478/wayback.pdf` | `b23b154f13c564db…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M37-gao-hrd-81-119/report_original.pdf` | `4df4a996fb251818…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M38-gao-imtec-92-29/report_original.pdf` | `e5a5baf15587311c…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M39-gao-imtec-92-46/wayback.pdf` | `f5fac315dbfef73f…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M41-hhs-oig-child-support-certified-data-systems-1997/wayback.pdf` | `b9c4f5d4c0306d32…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M46-usda-fns-modernization-food-stamp-program-florida-2008/original.pdf` | `77f283dcc8e4d8e5…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M47-usda-oig-audit-27004-3-at-florida-food-stamp-2001/original.pdf` | `96be2f59bf41be17…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M48-acm-computing-surveys-best1-queueing-model/wayback.pdf` | `e2e23e4d1c1e25bb…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M50-ibm-redbook-communication-controller-migration/original.pdf` | `36219f9e655f659b…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M54-ims-migration-guide-glossary/original.pdf` | `8f23850d5fcc6806…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M55-ims-system-definition-manual/original.pdf` | `956cbcddd2add81c…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M57-chianne-d-defendants-proposed-findings/original.pdf` | `7e8d9cf27601f3f2…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M59-advanced-systems-design-v-strawn-1997/page.pdf` | `49f4e805785c0480…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M61-ca-state-auditor-97116-sacss-lockheed/original.pdf` | `35fe68b4e2e43c30…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M65-cover-oregon-doj-complaint-oracle/original.pdf` | `82a8ff5df52fd5a3…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M68-eric-ed407606-family-transition-program/original.pdf` | `a637be397645a6cc…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M70-florida-legislature-1992-summary-general-legislation/original.pdf` | `0b8c1b5009a036e3…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M71-house-ways-means-child-support-1997/page.pdf` | `b9d0a211315700a3…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M73-in-the-public-interest-florida-child-welfare-privatization/original.pdf` | `7f53b5c6370e41e9…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P01-archive-org-computerworld2537unse-p131/page.pdf` | `9776e53ee307a906…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P05-latimes-1995-04-19-la-xpm-1995-04-19-mn-56404-story-html/page.pdf` | `baa13e4ea7a1f680…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P06-latimes-la-xpm-1997-nov-21-mn-56038-story-html/page.pdf` | `73c7c854a8070961…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P09-news-2021-03-08-inspector-general-report-injected-into-lawsuit-ove/page.pdf` | `4857e5388d03198f…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P12-tampabay-1992-08-03-state-faces-fine-of-5-million-for-food-stamp-error/page.pdf` | `d0258940fdefeed5…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P13-tampabay-1993-04-28-eds-wins-another-computer-contract/page.pdf` | `a779e48d12042f9b…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P14-tampabay-1993-08-19-former-hrs-officials-indicted/page.pdf` | `dc1fb1220ba8ec40…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P15-tampabay-1993-09-08-media-access-to-computer-hearing-denied/page.pdf` | `33e12858636864b8…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P16-tampabay-1994-05-26-ex-computer-chief-receives-a-split-verdict/page.pdf` | `95e7906cc261352d…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P17-tampabay-1995-08-16-faulty-computer-could-cost-state-more/page.pdf` | `e65d4ff00363c3ff…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P18-tampabay-1995-09-15-hrs-supercomputer-can-t-hack-it-report-says/page.pdf` | `9ca8bcbef676c93c…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P19-tampabay-2021-03-09-dont-blame-us-for-unemployment-failures-deloitte-t/page.pdf` | `08b41d325573c28a…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P23-thecapitolist-its-time-to-reform-floridas-information-technology/original.pdf` | `def5f37a30de330b…` |
+| GONE | `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P27-wusf-2026-06-26-usda-releases-florida-snap-error-rate-comes-with-p/page.pdf` | `2d8f88b07a77b49c…` |
+| NEW | `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21.pdf` | `88e1b42d22ce45b1…` |
+| NEW | `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21_ocr.pdf` | `a0c8cb5c8d48059b…` |
+| NEW | `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2573.pdf` | `774763fb8aa7bb7e…` |
+| NEW | `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf` | `b389384893a0c90a…` |
+| NEW | `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2574.pdf` | `bb1dd20a7dcbb342…` |
+| NEW | `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2574_ocr.pdf` | `78eef9b19b2ce106…` |
+| NEW | `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2575.pdf` | `d53b9f4b71e6f2ff…` |
+| NEW | `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2575_ocr.pdf` | `cbf99541739480bc…` |
+| NEW | `/Volumes/8D/FLORIDA/courts/Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf` | `9637210cddc51563…` |
 
 ## Files
 
-### EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf
-
-- SHA-256: `6e24cca9b84e7a66a9c0eff551237e138993700d2df56bbde91e333873ced163`
-- Size: 3,031,772,582 bytes
-- Copies: 1 — SINGLE durable copy
-  - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf`
-
 ### EDS-v-HRS-1992CA003618-reel-2574_ocr.pdf
 
-- SHA-256: `73f520d0da112b7b6b2e3884d488f70c5c944c44158132d8dcdf978295e39ce8`
-- Size: 1,541,351,938 bytes
-- Copies: 1 — SINGLE durable copy
+- SHA-256: `78eef9b19b2ce1060041fceca554adb8d2d5cb4b94922e0c4d897ec5b490eea8`
+- Size: 1,230,995,135 bytes
+- Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574_ocr.pdf`
+  - elsewhere on Mac (scatter): `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2574_ocr.pdf`
 
 ### EDS-v-HRS-1992CA003618-reel-2575_ocr.pdf
 
 - SHA-256: `cbf99541739480bccca57616fba5fb9c5980a0bbd0cc3cf4555174ed83f5d3ae`
 - Size: 1,205,146,506 bytes
-- Copies: 1 — SINGLE durable copy
+- Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2575_ocr.pdf`
+  - elsewhere on Mac (scatter): `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2575_ocr.pdf`
 
 ### EDS-v-HRS-1992CA003618-reel-2574.pdf
 
 - SHA-256: `bb1dd20a7dcbb342da37642dfa871d5bb6501e9c6381e0b296375be5a73a884d`
 - Size: 1,119,964,714 bytes
-- Copies: 1 — SINGLE durable copy
+- Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2574.pdf`
+  - elsewhere on Mac (scatter): `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2574.pdf`
 
 ### EDS-v-HRS-1992CA003618-reel-2575.pdf
 
@@ -331,22 +122,32 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 - Size: 1,101,096,454 bytes
 - Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2575.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Desktop/Memoirs/OpenCode/reel2575_20261222/Reel_2575_Complete.pdf`
+  - elsewhere on Mac (scatter): `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2575.pdf`
+
+### EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf
+
+- SHA-256: `b389384893a0c90ac408870acda7e92a9ce2744888fd9da0cc87467e12082d57`
+- Size: 847,408,384 bytes
+- Copies: 2 — OK: 2+ durable copies
+  - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf`
+  - elsewhere on Mac (scatter): `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2573_ocr.pdf`
 
 ### EDS-v-HRS-1992CA003618-reel-2573.pdf
 
 - SHA-256: `774763fb8aa7bb7e858187db774af511d2128238873b2a7508f44dad4c92f09d`
 - Size: 750,083,006 bytes
-- Copies: 1 — SINGLE durable copy
+- Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-reel-2573.pdf`
+  - elsewhere on Mac (scatter): `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-reel-2573.pdf`
 
 ### EDS-v-HRS-1992CA003618-complaint-1992-08-21_ocr.pdf
 
 - SHA-256: `a0c8cb5c8d48059b6d2ba810f3395df8f13d0d86a7a65da021359c58287e7e5d`
 - Size: 257,142,353 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21_ocr.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/run_20261121t161910Z_prod/6_08211992_Complaint copy_88e1b42d/ocr/6_08211992_Complaint copy_ocr.pdf`
+  - elsewhere on Mac (scatter): `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21_ocr.pdf`
 
 ### EDS-v-HRS-1992CA003618-complaint-1992-08-21.pdf
 
@@ -355,15 +156,14 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 - Copies: 3 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/run_20261121t161910Z_prod/_source-original/6_08211992_Complaint copy.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/6_08211992_Complaint.pdf`
+  - elsewhere on Mac (scatter): `/Volumes/8D/FLORIDA/courts/EDS-v-HRS-1992CA003618-complaint-1992-08-21.pdf`
 
 ### OneDrive_1_9-5-2026.zip
 
 - SHA-256: `bdf77ff53b246d812c4ef9bd4dea452a26e2740d6fe2d1c047daa51f81062f19`
 - Size: 171,070,082 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/OneDrive_1_9-5-2026.zip`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/OneDrive_1_9-5-2026.zip`
 
 ### Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf
 
@@ -372,27 +172,23 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 - Copies: 3 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/courts/Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Presentment_-_08-18-1993.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/Presentment_-_08-18-1993.pdf`
+  - elsewhere on Mac (scatter): `/Volumes/8D/FLORIDA/courts/Leon-County-Grand-Jury-Presentment-1993-08-18-original-scan.pdf`
 
 ### AG-13256-vol1.pdf
 
 - SHA-256: `2b8f41d5b349d965859378e909f4929dd491589f17b1b276785060fbf5341a71`
 - Size: 101,640,594 bytes
-- Copies: 5 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256-vol1.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/13256 vol 1 of 2.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/13256 vol 1 of 2.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/13256 vol 1 of 2.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/13256 vol 1 of 2.pdf`
 
 ### 1992CA003618_Docket_with_Highlights.pdf
 
 - SHA-256: `eb5483a593277875da3a1c14414f74459c7ea9c4b26c3ba13cafb5dbcdd236d7`
 - Size: 99,062,568 bytes
-- Copies: 3 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/1992CA003618_Docket_with_Highlights.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/1992CA003618_Docket_with_Highlights (1).pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/1992CA003618_Docket_with_Highlights.pdf`
 
 ### AG-13256-vol1.pdf
 
@@ -406,34 +202,28 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `2337a605d3811d4a6a2fbb1f3f0fe6b34c2308202fc84af93b6e45c87f1d0afa`
 - Size: 44,482,083 bytes
-- Copies: 5 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/13256 SSAF.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/13256 SSAF.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/13256 SSAF.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/13256 SSAF.pdf`
 
 ### AG-12061.pdf
 
 - SHA-256: `87c26ad61fb6070102d7af4261ba0b12f77cb430f66daf196735dc308bdf2691`
 - Size: 42,901,530 bytes
-- Copies: 5 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-12061.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/12061.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/12061-1992.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/12061.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/12061-1992.pdf`
 
 ### AG-13256-vol2.pdf
 
 - SHA-256: `ade61a15365db6cca5f428975825b27ba1a24277208e2ffc21b71d4a53915fc7`
 - Size: 38,906,731 bytes
-- Copies: 5 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-13256-vol2.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/13256 vol 2 of 2.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/13256 vol 2 of 2.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/13256 vol 2 of 2.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/13256 vol 2 of 2.pdf`
 
 ### AG-12061-p130-166_fixed.pdf
 
@@ -446,57 +236,49 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `d4be6de0d56d195474e85a3a2a73c094359bf3c9502ecf82293dcc4cf233d0bc`
 - Size: 32,056,513 bytes
-- Copies: 5 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-11619.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/11619.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/11619-1991.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/11619.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/11619-1991.pdf`
 
 ### AG-12656_ocr.pdf
 
 - SHA-256: `2dc1add1a16a865ed851e576fcecb86d33d4e7913208818381b8da342be55d34`
 - Size: 29,257,616 bytes
-- Copies: 3 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12656_ocr.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/12656_ocr.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12656_ocr.pdf`
 
 ### AG-11178.pdf
 
 - SHA-256: `96b83b66a971ec45db233436df0ac72208435027efa34c5ef98d53008bc479f9`
 - Size: 25,469,366 bytes
-- Copies: 5 — OK: 2+ durable copies
+- Copies: 3 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/originals/AG-11178.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/11178.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/AG/11178-1986-87.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/11178.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/AG/11178-1986-87.pdf`
 
 ### original.pdf
 
 - SHA-256: `0b8c1b5009a036e3e8e72209a9f168a695d50e7d9fa0e06c417879e6fdfa36e5`
 - Size: 22,331,882 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M70-florida-legislature-1992-summary-general-legislation/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M70-florida-legislature-1992-summary-general-legislation/original.pdf`
 
 ### AG-12886_ocr.pdf
 
 - SHA-256: `5d271cf19845804edcec0f36fc652b0c42cb43da62c3ca03e90608052709c4dc`
 - Size: 17,379,776 bytes
-- Copies: 3 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12886_ocr.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/12886_ocr.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12886_ocr.pdf`
 
 ### original.pdf
 
 - SHA-256: `12173dea81c15d0e68aac8ef2623da99c0f3f752fc5e1421c373bb392fb6f7df`
 - Size: 14,585,604 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M14-pl-100-485-family-support-act-1988/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M14-pl-100-485-family-support-act-1988/original.pdf`
 
 ### AG-12581_ocr.pdf
 
@@ -509,10 +291,9 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `ff5b29a3a8d0cda66916a98b9d08691980f882e6fef5c560fd0b93eb4ed0bfe1`
 - Size: 14,248,809 bytes
-- Copies: 3 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-13287_ocr.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/13287_ocr.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/13287_ocr.pdf`
 
 ### Leon-County-Clerk-letter-Viann-Hardy-no-information-found_ocr.pdf
 
@@ -523,21 +304,25 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 ### original.pdf
 
+- SHA-256: `751b17559527d7468397e6b7838c497a8a57c2ac9a3af804d7ce8fc4818dde16`
+- Size: 9,386,878 bytes
+- Copies: 1 — SINGLE durable copy
+  - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M83-dcf-access-community-partner-resource-guide-2008/original.pdf`
+
+### original.pdf
+
 - SHA-256: `8f23850d5fcc680671ec3eda4f3e8c9fda56ca23dc63d9a6857b742c3accf05e`
 - Size: 8,327,771 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M54-ims-migration-guide-glossary/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M54-ims-migration-guide-glossary/original.pdf`
 
 ### user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI (1).zip
 
 - SHA-256: `edb7de61be8ddce582876bbfe86fd5da6a3dbb667af4ff78cfb088235e4e4d59`
 - Size: 5,461,411 bytes
-- Copies: 4 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI (1).zip`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI.zip`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI (1).zip`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/user_data_export_2026-08-19-22-02-10_5152b22a-ed2e-4082-8c77-856a4fe4690b_evVsI.zip`
 
 ### AG-2016-046_ocr.pdf
 
@@ -550,33 +335,29 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `36219f9e655f659bcfb4296d3a03ee60cfa53222e0ecc7e3867a13e798c75db3`
 - Size: 5,190,091 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M50-ibm-redbook-communication-controller-migration/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M50-ibm-redbook-communication-controller-migration/original.pdf`
 
 ### report_original.pdf
 
 - SHA-256: `e5a5baf15587311c71675deb9c417388f3b5fd21fab8cf1c847395ec9de6a0d1`
 - Size: 5,136,066 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M38-gao-imtec-92-29/report_original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M38-gao-imtec-92-29/report_original.pdf`
 
 ### original.pdf
 
 - SHA-256: `02c2f99534db490bc49209f0dae9448b3cec00db19c27e9b1ce094235dc492c3`
 - Size: 4,619,270 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M12-pl-98-378-child-support-enforcement-amendments-1984/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M12-pl-98-378-child-support-enforcement-amendments-1984/original.pdf`
 
 ### original.pdf
 
 - SHA-256: `956cbcddd2add81c0c76d473126d0b4690a1525c71ae9c44f97ad9f50dee3354`
 - Size: 4,567,178 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M55-ims-system-definition-manual/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M55-ims-system-definition-manual/original.pdf`
 
 ### Record_Disposition_Documents_ocr.pdf
 
@@ -603,58 +384,51 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `2d8f88b07a77b49c034bc72d4d4b90c1316b7b0b69f3e4c5da9be9358d63562f`
 - Size: 3,926,594 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P27-wusf-2026-06-26-usda-releases-florida-snap-error-rate-comes-with-p/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P27-wusf-2026-06-26-usda-releases-florida-snap-error-rate-comes-with-p/page.pdf`
 
 ### original.pdf
 
 - SHA-256: `db345d53c4c74b85c03b78a561b125f4aca5fec21810f593f18d80f487c6e76b`
 - Size: 3,907,466 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M26-florida-auditor-general-2025-162/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M26-florida-auditor-general-2025-162/original.pdf`
 
 ### AG-12583_ocr.pdf
 
 - SHA-256: `bba1fe429b0e0a16378f9c26d659a32d376faa27e63b891cc6938101037cab08`
 - Size: 3,613,651 bytes
-- Copies: 3 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/auditor-general/AG-12583_ocr.pdf`
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/Auditor General reports/sources/12583_ocr.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/Auditor General reports/sources/12583_ocr.pdf`
 
 ### original.pdf
 
 - SHA-256: `7f53b5c6370e41e9c20c7a1b528b1a92feb99703b570078552a6556ea224201c`
 - Size: 3,045,065 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M73-in-the-public-interest-florida-child-welfare-privatization/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M73-in-the-public-interest-florida-child-welfare-privatization/original.pdf`
 
 ### original.pdf
 
 - SHA-256: `77f283dcc8e4d8e5295276f60b62e2e904ceeea63f883696a58508a3be4f2701`
 - Size: 3,021,556 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M46-usda-fns-modernization-food-stamp-program-florida-2008/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M46-usda-fns-modernization-food-stamp-program-florida-2008/original.pdf`
 
 ### original.pdf
 
 - SHA-256: `82a8ff5df52fd5a35abe8a8b75f8311df0a409fc7036d52317666a6b778e5b59`
 - Size: 2,977,014 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M65-cover-oregon-doj-complaint-oracle/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M65-cover-oregon-doj-complaint-oracle/original.pdf`
 
 ### wayback.pdf
 
 - SHA-256: `b23b154f13c564db64af8e4ba25a89a792ff0cc395571a54cc578ea709dbc674`
 - Size: 2,804,704 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M32-gao-23-105478/wayback.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M32-gao-23-105478/wayback.pdf`
 
 ### AG-2019-022_ocr.pdf
 
@@ -667,33 +441,29 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `f5fac315dbfef73f718514e1744151c3232083912abf38b593a97e5d69345218`
 - Size: 2,412,791 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M39-gao-imtec-92-46/wayback.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M39-gao-imtec-92-46/wayback.pdf`
 
 ### page.pdf
 
 - SHA-256: `baa13e4ea7a1f6805a679302158fa22768e9d1d5efdaf642f51bcecb57bb29dd`
 - Size: 2,372,836 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P05-latimes-1995-04-19-la-xpm-1995-04-19-mn-56404-story-html/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P05-latimes-1995-04-19-la-xpm-1995-04-19-mn-56404-story-html/page.pdf`
 
 ### original.pdf
 
 - SHA-256: `a637be397645a6ccb23c2da0bdf57efa7d5e2511f7ca3ab52030dfde62e4cb7d`
 - Size: 2,218,140 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M68-eric-ed407606-family-transition-program/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M68-eric-ed407606-family-transition-program/original.pdf`
 
 ### original.pdf
 
 - SHA-256: `96be2f59bf41be17bc915c973c2859d36937aa0f1ff19f397ce7cff966291ce6`
 - Size: 2,150,495 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M47-usda-oig-audit-27004-3-at-florida-food-stamp-2001/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M47-usda-oig-audit-27004-3-at-florida-food-stamp-2001/original.pdf`
 
 ### AG-13043_ocr.pdf
 
@@ -706,171 +476,149 @@ Archival files (PDF, Office, ZIP, audio/video) whose bytes are **not** in the la
 
 - SHA-256: `73c7c854a807096133ca247468eaf2973627b00f6495056c70ad7e5e5e62dadc`
 - Size: 2,065,444 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P06-latimes-la-xpm-1997-nov-21-mn-56038-story-html/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P06-latimes-la-xpm-1997-nov-21-mn-56038-story-html/page.pdf`
 
 ### page.pdf
 
 - SHA-256: `08b41d325573c28a1a51dab845710799b4719dae34a367c882034bef0b89a631`
 - Size: 1,882,095 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P19-tampabay-2021-03-09-dont-blame-us-for-unemployment-failures-deloitte-t/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P19-tampabay-2021-03-09-dont-blame-us-for-unemployment-failures-deloitte-t/page.pdf`
 
 ### original.pdf
 
 - SHA-256: `17f52b4bb5ffe51a256b28f4468109efca05d6c8b080512b93a3ab4b1b1f5b0c`
 - Size: 1,810,727 bytes
-- Copies: 4 — OK: 2+ durable copies
+- Copies: 2 — OK: 2+ durable copies
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M29-gartner-ahca-feasibility-study/original.pdf`
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M30-gartner-ahca-feasibility-study-annals/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M29-gartner-ahca-feasibility-study/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M30-gartner-ahca-feasibility-study-annals/original.pdf`
 
 ### page.pdf
 
 - SHA-256: `a779e48d12042f9b22c448676101407ad82f10b74aff73945ef8695bd10ac89f`
 - Size: 1,733,446 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P13-tampabay-1993-04-28-eds-wins-another-computer-contract/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P13-tampabay-1993-04-28-eds-wins-another-computer-contract/page.pdf`
 
 ### page.pdf
 
 - SHA-256: `4857e5388d03198f7cf2571d96071e3bf81da55f074912235ceb3cd01dccea26`
 - Size: 1,726,791 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P09-news-2021-03-08-inspector-general-report-injected-into-lawsuit-ove/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P09-news-2021-03-08-inspector-general-report-injected-into-lawsuit-ove/page.pdf`
 
 ### page.pdf
 
 - SHA-256: `95e7906cc261352dab0fb741f799ebd2ec5639e43d9cb743f428e015f7809655`
 - Size: 1,681,862 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P16-tampabay-1994-05-26-ex-computer-chief-receives-a-split-verdict/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P16-tampabay-1994-05-26-ex-computer-chief-receives-a-split-verdict/page.pdf`
 
 ### wayback.pdf
 
 - SHA-256: `b9c4f5d4c0306d322c1bd85d8e3b11730f8d2a7f633dcfb94396d78e72f553e5`
 - Size: 1,636,922 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M41-hhs-oig-child-support-certified-data-systems-1997/wayback.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M41-hhs-oig-child-support-certified-data-systems-1997/wayback.pdf`
 
 ### page.pdf
 
 - SHA-256: `dc1fb1220ba8ec4032514663ff20a9e52bde232d80c8854d634c2be56346ef8d`
 - Size: 1,624,854 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P14-tampabay-1993-08-19-former-hrs-officials-indicted/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P14-tampabay-1993-08-19-former-hrs-officials-indicted/page.pdf`
 
 ### page.pdf
 
 - SHA-256: `e65d4ff00363c3ffd1a1fb717afd05753a0950755e7cdff04e38765383095a2c`
 - Size: 1,581,667 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P17-tampabay-1995-08-16-faulty-computer-could-cost-state-more/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P17-tampabay-1995-08-16-faulty-computer-could-cost-state-more/page.pdf`
 
 ### page.pdf
 
 - SHA-256: `33e12858636864b8fe5637581525b1b06d9a58e8a3544f962da2638b6c36b527`
 - Size: 1,565,365 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P15-tampabay-1993-09-08-media-access-to-computer-hearing-denied/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P15-tampabay-1993-09-08-media-access-to-computer-hearing-denied/page.pdf`
 
 ### report_original.pdf
 
 - SHA-256: `4df4a996fb251818e9e5f06a973ca7b620ab5451f712c26b46502b3dc0379be5`
 - Size: 1,505,381 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M37-gao-hrd-81-119/report_original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M37-gao-hrd-81-119/report_original.pdf`
 
 ### page.pdf
 
 - SHA-256: `49f4e805785c048030cc9a2f795f3cba4c9852bc2aafdceb44ed6eb7123b53c5`
 - Size: 1,349,867 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M59-advanced-systems-design-v-strawn-1997/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M59-advanced-systems-design-v-strawn-1997/page.pdf`
 
 ### original.pdf
 
 - SHA-256: `def5f37a30de330b27f033abe76389d290a29cae0e55482e5f22fbaf5cb9f3c2`
 - Size: 1,336,795 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P23-thecapitolist-its-time-to-reform-floridas-information-technology/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P23-thecapitolist-its-time-to-reform-floridas-information-technology/original.pdf`
 
 ### original.pdf
 
 - SHA-256: `35fe68b4e2e43c3088623bff5569087449193a4396657c897ddd50d38c777c73`
 - Size: 1,318,440 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M61-ca-state-auditor-97116-sacss-lockheed/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M61-ca-state-auditor-97116-sacss-lockheed/original.pdf`
 
 ### original.pdf
 
 - SHA-256: `7e8d9cf27601f3f25aad6cba051725d5252ae9149f8ec2d3cb0fc511afd0e2cf`
 - Size: 1,281,288 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M57-chianne-d-defendants-proposed-findings/original.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M57-chianne-d-defendants-proposed-findings/original.pdf`
 
 ### page.pdf
 
 - SHA-256: `d0258940fdefeed5b2ec9e5b21a5153752d78cc95bb0b1565fb78f49df57778e`
 - Size: 1,194,053 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P12-tampabay-1992-08-03-state-faces-fine-of-5-million-for-food-stamp-error/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P12-tampabay-1992-08-03-state-faces-fine-of-5-million-for-food-stamp-error/page.pdf`
 
 ### page.pdf
 
 - SHA-256: `9776e53ee307a9065ea8a1caa62d014ce8b17bc29b6a7121c30d0e62cf3b15e3`
 - Size: 1,112,742 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P01-archive-org-computerworld2537unse-p131/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P01-archive-org-computerworld2537unse-p131/page.pdf`
 
 ### page.pdf
 
 - SHA-256: `b9d0a211315700a3ff994cd4ba8b72509e6c3a92146c941fa591c7ec95e92375`
 - Size: 1,104,619 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M71-house-ways-means-child-support-1997/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M71-house-ways-means-child-support-1997/page.pdf`
 
 ### page.pdf
 
 - SHA-256: `9ca8bcbef676c93c8e56b76ed43de921d61e42bd3ee667bc00f1ce8540ea4ae1`
 - Size: 1,103,927 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/press/P18-tampabay-1995-09-15-hrs-supercomputer-can-t-hack-it-report-says/page.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/press-captures/P18-tampabay-1995-09-15-hrs-supercomputer-can-t-hack-it-report-says/page.pdf`
 
 ### wayback.pdf
 
 - SHA-256: `e2e23e4d1c1e25bb9958dfe2aa6dfcac583e62efc4bc35322f7f6f24e4bfcf09`
 - Size: 1,087,459 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - archive-repo (git-ignored): `/Users/scott/Archive/aberdeen-group-archive/FLORIDA/PDFs/mirrors/M48-acm-computing-surveys-best1-queueing-model/wayback.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Repos/kastner-restricted-sources/florida/mirror-captures/M48-acm-computing-surveys-best1-queueing-model/wayback.pdf`
 
 ### FLORIDA and federal legislation_ the failures of t.pdf
 
 - SHA-256: `fb64fff9b264342fb2a78d812a6938142cbfde2357a321be526ef60e216b0f97`
 - Size: 1,060,092 bytes
-- Copies: 2 — OK: 2+ durable copies
+- Copies: 1 — SINGLE durable copy
   - Memoirs preservation area: `/Users/scott/Desktop/Memoirs/FLORIDA-documents/downloads-FLORIDA-intake-20261122/FLORIDA and federal legislation_ the failures of t.pdf`
-  - elsewhere on Mac (scatter): `/Users/scott/Downloads/FLORIDA/FLORIDA and federal legislation_ the failures of t.pdf`
 
 ### F4863_20120622DCF10ACCESSFloridaReplacementITNv1.0_ocr.pdf
 

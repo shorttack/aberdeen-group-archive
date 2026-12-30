@@ -1,0 +1,37 @@
+{
+  "name": "sgi-and-ccnuma-exceptionally-scalable-so-822559",
+  "title": "SGI and ccNUMA - Exceptionally Scalable Solutions",
+  "description": "The profile describes SGI's ccNUMA server position, reporting sales of about 25,000 NUMA systems and use of at least half of them in the commercial market. It explains NUMA architecture, labels its scalability techniques \u201cfusion technology,\u201d and recommends attention to SGI's Origin2000 when performance is the main buying criterion.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SGI and ccNUMA - Exceptionally Scalable Solutions",
+      "path": "https://web.archive.org/web/19991023070356/http://aberdeen.com:80/ab_abstracts/1999/05/05991600.htm",
+      "sha1": "822559d747c010521630e8e8a9c0dd64ed8d4405"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

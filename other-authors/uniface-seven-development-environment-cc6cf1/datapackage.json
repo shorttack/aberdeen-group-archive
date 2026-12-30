@@ -1,0 +1,37 @@
+{
+  "name": "uniface-seven-development-environment-cc6cf1",
+  "title": "UNIFACE Seven Development Environment",
+  "description": "This profile describes Compuware's UNIFACE Seven application development environment, including its model-driven development process, component architecture, deployment options, interoperability, and lifecycle tools. Aberdeen assesses its strengths and challenges and identifies environments where buyers should consider it.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "UNIFACE Seven Development Environment",
+      "path": "https://web.archive.org/web/19971007160414/http://www.aberdeen.com:80/secure/profiles/1997/uniface/body.htm",
+      "sha1": "cc6cf17bd5b1e596d84641680e5b9b5348c0a5c2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

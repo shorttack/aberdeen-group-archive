@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"hp-kayak-xw-pc-workstation","HP Kayak XW PC Workstation","platform","Hewlett-Packard","","","unknown","Added 2026-12-29 from hewlett-packards-hp-visualize-workstatio-e275cb","hewlett-packards-hp-visualize-workstatio-e275cb"
+"hp-visualize-p-class","HP VISUALIZE P-Class","platform","Hewlett-Packard","","","unknown","Added 2026-12-29 from hewlett-packards-hp-visualize-workstatio-e275cb","hewlett-packards-hp-visualize-workstatio-e275cb"
+"pa-8500","PA-8500 Processor","platform","Hewlett-Packard","1998-2001","emerging","obsolete","Projected 2x PA-8000 performance; delivered 1H1998","hewlett-packards-hp-visualize-workstatio-e275cb"
+"unix-os","Unix (commercial variants)","platform","multiple (HP, IBM, Sun, Compaq)","1969-present","emerging","legacy-supported","C language and Unix cited as software investment protection in Encore systems; now Linux dominates but Unix lineage continues","hewlett-packards-hp-visualize-workstatio-e275cb"

@@ -1,0 +1,61 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"ibm","IBM (International Business Machines)","information-technology","Enterprise IT Hardware/Software/Services","active","","1911-present","Primary competitive target; Mercury acquisition takes HP 'a giant step closer to competing on a level playing field with IBM'; IBM's positive growth/financial performance in SOA area cited; IBM Tivoli is ESM competitor; IBM Rational in governance; IBM System z mainframe relevant to large enterprises. | Source: IBM (International Business Machines) remains a major publicly traded technology company (NYSE: IBM).
+---
+[merged from ENT-BO-009] Data Mining Initiative partner (Intelligent Miner product)
+---
+[merged from ENT-IBM] Referenced as competitor in commercial Unix server market.
+---
+[merged from ENT-IBM-001] Original OS/2 developer. The Company had 12,000 IBM OS/2-based call center clients replaced by NT under the 1995 mandate.
+---
+[merged from ENT-IBM-002] Cited as competitor in enterprise networking market.
+---
+[merged from ENT-IBM-OS2] OS/2 Warp Server mentioned as secondary competitive threat to NetWare; OS/2 ultimately lost to NT.
+---
+[merged from ENT-MC-002] Acquired Informix Software database division in 2001; continued Informix product line
+---
+[merged from ENT-NOV-004] Maker of DCE Directory and Security Server; competitor to NDS. Also partnered with Novell on ManageWise/Unicenter integration.
+---
+[merged from ENT-O2-003] Acquired Informix Software (including O2 lineage) for $1B in 2001. DB2 became the consolidated IBM database platform.
+---
+[merged from e2-04] RS/6000 SP cited as competitive MPP option; IBM mainframe Parallel Sysplex compared to EPS40.
+---
+[merged from e3-05] $76B revenue in 1997. Cited as competing with HP for enterprise NT; also offered Lotus Notes/Domino as Exchange alternative.
+---
+[merged from e4-01] $76B revenue in 1997. VisualAge IDE family eventually discontinued 2007; Eclipse framework derived from VisualAge ME.
+---
+[merged from e5-01] Business Intelligence Family products evolved through various transitions. Cognos acquired 2007 became IBM Analytics. Intelligent Miner discontinued ~2010.
+---
+[merged from e89-03] AS/400 launched June 1988; RAMP-C benchmark used to compare with HP.
+---
+[merged from e91-03] Dominant enterprise PC platform; IBM PS/2 and IBM PC architecture cited by >80% of MIS as standard.
+---
+[merged from enc-03] IBM 3090 mainframe was the dominant OLTP platform in 1988 at high-end; Series 3090-180J cited at ~40 TPS.
+---
+[merged from ibm-corp] ....................................................... 112 IBM Corporation ...........................................................
+---
+[merged from ibm-corporation] Cited in multiple practice definitions: EAS (OEM with Big-5-rivaling business strategic planning services), Platform Infrastructure (AS/400 and mainframe coverage), Platforms Group supplier
+---
+[merged from ibm-linux] Major Linux adopter and contributor; Unix/AIX platform also referenced as displacement target","sgis-mips-group-defines-business-strateg-13d9c2"
+"intel","Intel Corporation","semiconductor","semiconductor / microprocessor","active","","1968-present","Kastner retained Intel as a retainer client during the 2003-2006 period when he stepped aside from Aberdeen leadership; returned to Aberdeen in 2006 to drive SOA research.
+---
+[merged from ENT-HP-005] DMTF steering committee member; DMI-compatible management software partner
+---
+[merged from ENT-I2O-002] I2O SIG steering committee member; primary I/O architecture platform
+---
+[merged from e3-08] HP co-developing IA-64 (Merced) with Intel; HP expected early chip access advantage.
+---
+[merged from intel-corp] Reported Q1 2003 earnings April 15 2003; stock ended week at $18.66
+---
+[merged from intel-corporation] AI hardware arc: Gaudi AI accelerator (2019) and Falcon Shores (2025); zero pre-2010 AI product claims in archive; enables AI rather than building it","sgis-mips-group-defines-business-strateg-13d9c2"
+"mips-computer","MIPS Computer Systems","company","computing","acquired","Silicon Graphics (1992)","1984-1992","MIPS 3330 in TPC-B chart
+---
+[merged from mips-computer-systems] R4000 64-bit; ACE consortium collapsed; acquired by SGI 1992","sgis-mips-group-defines-business-strateg-13d9c2"
+"silicon-graphics","Silicon Graphics, Inc. (SGI)","company","workstation-computing","dissolved","Bankruptcy 2006; assets acquired by Rackable Systems (2009 for $25M); renamed SGI; then acquired by HPE (2016)","1981-2009","Filed Chapter 11 bankruptcy May 2006; assets acquired by Rackable Systems for ~$42.5M in 2009; Rackable renamed to SGI; SGI acquired by HPE for $275M in 2016
+---
+[merged from ENT-BO-010] Data Mining Initiative partner (MINESET product); bankrupt 2006; acquired by Rackable Systems 2009
+---
+[merged from silicon-graphics-inc-sgi] role_in_study=subject; status_notes=Filed bankruptcy 2009; assets acquired by Rackable Systems (renamed SGI); that SGI acquired by HPE 2016; hq_country=US; acquired_by=HPE
+---
+[merged from silicon-graphics-sgi] Indigo 2 R440 250 MHz benchmarked against Digital Alpha XL; DEC outperformed by 69% at half the cost
+---
+[merged from sgi] Referenced via MIPS processor dependence and strong SMP scalability.","sgis-mips-group-defines-business-strateg-13d9c2"

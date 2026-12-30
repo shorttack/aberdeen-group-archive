@@ -1,0 +1,37 @@
+{
+  "name": "directory-guided-it-a-planning-manifesto-dd8393",
+  "title": "Directory-Guided IT: a Planning Manifesto",
+  "description": "This Executive Viewpoint argues that LDAP and meta-directory concepts do not go far enough, and describes directory requirements including extensibility, scalability, and portability. It introduces Directory-Guided IT as an architecture and planning framework intended to help organizations implement directory services.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Directory-Guided IT: a Planning Manifesto",
+      "path": "https://web.archive.org/web/19990508070747/http://www.aberdeen.com:80/ab_abstracts/1999/02/02991342.htm",
+      "sha1": "dd839348e10cb97d8de5f12c05edb9c641dddc9a"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

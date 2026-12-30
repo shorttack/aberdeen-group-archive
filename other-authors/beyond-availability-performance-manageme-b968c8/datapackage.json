@@ -1,0 +1,37 @@
+{
+  "name": "beyond-availability-performance-manageme-b968c8",
+  "title": "Beyond Availability -- Performance Management Comes of Age",
+  "description": "This white paper describes the renewed relevance of performance management across heterogeneous client/server environments, contrasting distributed systems with earlier mainframe practices. It outlines trends and predictions and aims to help corporations develop a methodical approach to selecting performance management solutions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beyond Availability -- Performance Management Comes of Age",
+      "path": "https://web.archive.org/web/19990831185914/http://aberdeen.com:80/ab_abstracts/1998/12/12981276.htm",
+      "sha1": "b968c8d786343aadb19e27414e42048b933a2738"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

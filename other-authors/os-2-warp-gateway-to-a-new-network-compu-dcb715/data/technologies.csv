@@ -1,0 +1,14 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","os-2-warp-gateway-to-a-new-network-compu-dcb715"
+"dss-os2","Directory and Security Server (DSS)","application","IBM","1996-2001","emerging","obsolete","DCE-based enterprise directory add-on for OS/2 Warp Server","os-2-warp-gateway-to-a-new-network-compu-dcb715"
+"os-2-warp-client","OS/2 Warp client","operating-system","IBM","","declining","unknown","Added 2026-12-29 from os-2-warp-gateway-to-a-new-network-compu-dcb715","os-2-warp-gateway-to-a-new-network-compu-dcb715"
+"os-2-warp-server-smp","OS/2 Warp Server SMP","operating-system","IBM","","","unknown","Added 2026-12-29 from os-2-warp-gateway-to-a-new-network-compu-dcb715","os-2-warp-gateway-to-a-new-network-compu-dcb715"
+"os2-warp-server","IBM OS/2 Warp Server","platform","IBM","1994-2000","declining","legacy-unsupported","NT Server competitor; IBM continued development after Microsoft exit; lost NOS market battle.","os-2-warp-gateway-to-a-new-network-compu-dcb715"
+"t3-01","Windows NT Server","Server Operating System","Microsoft","wintel-server","growth","succeeded","Evolved to Windows 2000 Server, Windows Server 2003/2008/2012/2019/2022. Became dominant enterprise OS.
+---
+[merged from TECH-WINNT] Windows NT Server 3.51/4.0 drove Novell displacement; evolved to Windows 2000/2003/2008 Server.
+---
+[merged from TECH-WNT-SRV] Deployed as sole OS for LAN server, application server, database server, and communications server at the Company. NT 4.0 was current version. Significant scalability and stability problems documented.
+---
+[merged from t2-09] Aberdeen dismissed NT for enterprise production workloads in 1997. NT evolved to Windows 2000/Server 2003 which gained significant enterprise traction.","os-2-warp-gateway-to-a-new-network-compu-dcb715"
+"winframe-enterprise","WinFrame/Enterprise","application","Citrix","","","unknown","Added 2026-12-29 from os-2-warp-gateway-to-a-new-network-compu-dcb715","os-2-warp-gateway-to-a-new-network-compu-dcb715"

@@ -1,0 +1,37 @@
+{
+  "name": "openconnect-now-integrating-enterprise-r-28cc9e",
+  "title": "OpenConnect - Now Integrating Enterprise Resources to the Web",
+  "description": "The profile describes OpenConnect\u2019s I-WARE product family and its three-step approach to connecting enterprise applications and resources to the Web, partners through an Extranet, and Web-commerce solutions. It highlights application connectors for existing enterprise assets and says OpenConnect adds connectivity without requiring a new application server.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenConnect - Now Integrating Enterprise Resources to the Web",
+      "path": "https://web.archive.org/web/19990508115444/http://www.aberdeen.com:80/ab_abstracts/1999/03/03991350.htm",
+      "sha1": "28cc9e14e585cbcfbfd7d7af2ef817741e3a2c46"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

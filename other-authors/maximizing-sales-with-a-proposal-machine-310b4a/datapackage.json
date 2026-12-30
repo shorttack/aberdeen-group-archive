@@ -1,0 +1,42 @@
+{
+  "name": "maximizing-sales-with-a-proposal-machine-310b4a",
+  "title": "Maximizing Sales With a Proposal Machine",
+  "description": "The brief describes Pragmatech Software\u2019s RFP Machine, a tool for building proposals from company and product information through natural-language search, with a newer version accessible via the Web. It presents the product as potentially valuable for organizations that handle substantial business through RFPs and want to standardize and improve proposal preparation.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maximizing Sales With a Proposal Machine",
+      "path": "https://web.archive.org/web/19990508040006/http://www.aberdeen.com:80/ab_abstracts/1998/08/08981015.htm",
+      "sha1": "310b4ac5c9fb2c3f39d34f47d84f99667556c626"
+    },
+    {
+      "title": "Maximizing Sales With a Proposal Machine",
+      "path": "https://web.archive.org/web/19981205185705/http://www.aberdeen.com:80/research/abstract/08981015.htm",
+      "sha1": "8b903e91845c42e4b4d98f5fe080462f1beb6273"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

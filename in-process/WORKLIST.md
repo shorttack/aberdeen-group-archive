@@ -7,30 +7,27 @@
 
 **Current ship state:** EOD batch commit, archive + wiki
 
-**Counts:** 37 open · 1 in progress · 78 done · 1 deferred · 7 dropped
+**Counts:** 35 open · 0 in progress · 93 done · 2 deferred · 7 dropped
 
 ## Next up
 
-### P1 — Today (2)
+### P1 — Today (1)
 
-- [~] **Decide on fixing the scoring rules and piloting Opus against the current Sonar scores** `decide-rescoring-with-opus` — prescience,scoring · owner pete
 - [ ] **Check every reference in the masters against its source, and fix what is wrong** `masters-reference-truth-check` — masters,entities,ingest · owner agent
 
-### P2 — This week (2)
+### P2 — This week (3)
 
 - [ ] **Clean up ~/Archive/Perplexity_Only (12 GB)** `clean-up-perplexity-only-directory` — storage,hygiene · owner pete
-- [ ] **Cut release v2.5.0 at the next end of day** `decide-maxtor-names-and-git-history` — privacy,masters,decision · owner agent
+- [ ] **Fix two mislabelled study records** `mislabelled-study-records` — masters · owner agent
+- [ ] **Replace shortened source texts in about 17 studies** `replace-rewritten-source-texts` — masters,internet-archive · owner agent
 
-### P3 — This release (11)
+### P3 — This release (8)
 
-- [ ] **Annals manuscript Two Transactions per Screen: image checks and submission decision** `annals-manuscript-two-transactions-per-screen-image-checks-a` — florida · owner pete
-- [ ] **DECISION: move the court reel PDFs to Google Drive for archive** `decide-move-ocr-reels-to-google-drive` — florida,storage,decision · owner pete
-- [ ] **DECISION: replace the archive's OCR text for the FLORIDA court reels with the new OCR** `decide-replace-florida-reel-ocr` — florida,decision · owner pete
 - [ ] **FLORIDA row 191: add the 2013 4–3 Accenture recommendation to DCF-ITN findings, One Model and README** `florida-row-191-add-the-2013-4-3-accenture-recommendation-to` — florida
-- [ ] **Rescore the corrected Blue Monday forecast** `rescore-blue-monday-forecast` — blocked on decide-rescoring-with-opus
+- [ ] **Ingest the next batch of Internet Archive finds** `ingest-next-internet-archive-batch` — internet-archive,ingest · owner agent · blocked on search jobs in another session still adding files
+- [ ] **Rescore the corrected Blue Monday forecast** `rescore-blue-monday-forecast`
 - [ ] **Rescore the corrected Safeway observations** `rescore-corrected-safeway-observations` — masters,prescience · owner agent
 - [ ] **v1.8.0 BACKLOG — A-class admit-orphan recovery (raised 2026-06-19 AM-3 from Q1 triage). 2 P1-admitted rows whose article body is absent …** `v1.8.0-backlog-a-class-admit-orphan-recovery-raised-2026-06`
-- [ ] **v1.8.0 BACKLOG — Re-author 244 horizon-backfilled cells with real values (raised 2026-06-19 AM-3). Backfill v2 plugged `3` (SH-3y default) …** `v1.8.0-backlog-re-author-244-horizon-backfilled-cells-with-r`
 - [ ] **Wiki leftovers: check quotation pages** `wiki-leftovers-check-quotation-pages-and-fix-the-.gitignore-` — wiki · owner agent
 - [ ] **11c. Hand-spot-check the 18 new "high"-prescience studies (small-n cohort)** `hand-spot-check-the-18-new-high-prescience-studies-small-n-c` — v1.6 · prescience
 - [ ] **1. Recover the three known-missing sources** `recover-the-three-known-missing-sources` — v1.6 · entities,ingest
@@ -173,6 +170,21 @@ Decisions log: `src WORKLIST.md L599-L666`
 
 ## Closed (most recent 40)
 
+- [x] Annals manuscript Two Transactions per Screen: image checks and submission decision `annals-manuscript-two-transactions-per-screen-image-checks-a` — done 2026-12-30
+- [x] DECISION: replace the archive's OCR text for the FLORIDA court reels with the new OCR `decide-replace-florida-reel-ocr` — done 2026-12-30
+- [x] DECISION: move the court reel PDFs to Google Drive for archive `decide-move-ocr-reels-to-google-drive` — done 2026-12-30
+- [x] Decide on fixing the scoring rules and piloting Opus against the current Sonar scores `decide-rescoring-with-opus` — done 2026-12-30
+- [x] Show the overall prescience verdict in study page text at the next end of day `overall-verdict-in-study-page-text` — done 2026-12-30
+- [x] Move Internet Archive downloads to 2026-external as they are ingested `move-ingested-downloads-to-2026-external` — done 2026-12-30
+- [x] Look at 24 possible matches in the 1988-1998 publications list `publications-list-possible-matches` — done 2026-12-30
+- [x] Finish evidence-based scoring of the Internet Archive studies `score-internet-archive-studies` — done 2026-12-30
+- [x] Review and install ingest skill v21 `install-ingest-skill-v21` — done 2026-12-30
+- [x] Drop abstract pages where the archive holds the full report `merge-abstracts-with-full-reports` — done 2026-12-30
+- [x] Merge duplicate analyst rows in the entity master `merge-duplicate-analyst-rows` — done 2026-12-30
+- [x] Cut release v2.5.0 at the next end of day `decide-maxtor-names-and-git-history` — done 2026-12-29
+- [x] Sort 115 Internet Archive items whose titles match a study in the masters `internet-archive-title-duplicates` — done 2026-12-29
+- [x] Choose the model that reads the Internet Archive documents `ingest-reader-model-choice` — done 2026-12-29
+- [x] Write ingest skill v21 and dry-run the 338 Internet Archive studies `ingest-skill-v21-and-dry-run` — done 2026-12-29
 - [x] Delete retired wiki pages at the next full rebuild `wiki-pages-to-delete-at-full-rebuild` — done 2026-12-26
 - [x] The Fault-Tolerant Wars: Tandem revenue sentence `finish-the-fault-tolerant-wars` — done 2026-12-26
 - [x] v1.8.0 BACKLOG — `clean_blog_artifacts_from_quotes_v1.py` (raised 2026-06-19 PM §11x; PARTIAL 2026-06-24). 11 rows in … `v1.8.0-backlog-cleanblogartifactsfromquotesv1.py-raised-2026` — done 2026-12-24
@@ -198,20 +210,5 @@ Decisions log: `src WORKLIST.md L599-L666`
 - [x] 5. The 1,890 zero-occurrence entities + 1,323 zero-occurrence technologies `the-1-890-zero-occurrence-entities-1-323-zero-occurrence-tec` — done 2026-12-24
 - [x] 8. Canonical layout migration cleanup `canonical-layout-migration-cleanup` — done 2026-12-24
 - [x] 9. Schema contract enforcement `schema-contract-enforcement` — done 2026-12-24
-- [x] 9a. Embeddings / pages_manifest hygiene (discovered 2026-05-28 via kw_note v3) `embeddings-pagesmanifest-hygiene-discovered-2026-05-28-via-k` — done 2026-12-24
-- [x] 11e. Retry 11 failed Pass C observations `retry-11-failed-pass-c-observations` — done 2026-12-24
-- [x] 11h. Update `readme_prescience.md` with §8 evidence-layer subsection `update-readmeprescience.md-with-8-evidence-layer-subsection` — done 2026-12-24
-- [x] 11j. Resolve dual scripts directories (~/Desktop/Archive/aberdeen-group-archive/scripts/build/ vs /Archive/scripts/) `resolve-dual-scripts-directories-desktop-archive-aberdeen-gr` — done 2026-12-24
-- [x] 13. Incremental embeddings `incremental-embeddings` — done 2026-12-24
-- [x] 20. TPC entity slug normalization (raised 2026-06-07) `tpc-entity-slug-normalization-raised-2026-06-07` — done 2026-12-24
-- [x] 21. Memoir TPC content missing from entity/technology observations (raised 2026-06-07) `memoir-tpc-content-missing-from-entity-technology-observatio` — done 2026-12-24
-- [x] Trash stuck scratch folder (raised 2026-12-20). `~/Desktop/Archive/Perplexity_Only/transfer/bridge_test_extract_20261220/` (scratch copy of … `trash-stuck-scratch-folder-raised-2026-12-20.-desktop-archiv` — done 2026-12-24
-- [x] KW Notes render patch for `\n---\n` delimiter — the concat delimiter approved as Q4 will trigger `<hr>` if it lands mid-paragraph in an … `kw-notes-render-patch-for-n-n-delimiter-the-concat-delimiter` — done 2026-12-24
-- [x] `CANONICAL_IDS.md` back-fill for slugs formalized this session but not yet listed there: `oltp` (already implicitly canonical, add row); … `canonicalids.md-back-fill-for-slugs-formalized-this-session` — done 2026-12-24
-- [x] Phase D — full tech alias sweep (~130 clusters, ~328 aliases). Follows same pattern as Phase C-narrow but at scale. Schedule after Phase A … `phase-d-full-tech-alias-sweep-130-clusters-328-aliases.-foll` — done 2026-12-24
-- [x] Phase C-broad — full entity alias sweep (~150 clusters, ~388 aliases including Microsoft-11, Oracle-13, IBM-12+5, HP-7, Sybase-6, DEC-7, … `phase-c-broad-full-entity-alias-sweep-150-clusters-388-alias` — done 2026-12-24
-- [x] Phase E — `[DEFERRED]`/`[REVIEW]` → `Deferred Review` sentinel migration (281 entity rows). `phase-e-deferred-review-deferred-review-sentinel-migration-2` — done 2026-12-24
-- [x] Wire `07_audit_masters_v1.py` into `02_build_data_layer_v5.py` as a `subprocess.run` at the tail of Phase 2. Ship as … `wire-07auditmastersv1.py-into-02builddatalayerv5.py-as-a-sub` — done 2026-12-24
-- [x] Capture `kw note --help` full output + `which kw` + source-code dispatch for the `note` subcommand `capture-kw-note-help-full-output-which-kw-source-code-dispat` — done 2026-12-24
 
-_Rendered 2026-12-29T01:14Z by render_worklist_v1.py_
+_Rendered 2026-12-30T20:07Z by render_worklist_v1.py_

@@ -1,0 +1,3 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-PS-006","Data Warehouse (concept)","Data Architecture","Multi-vendor","1990s","Maturing","Mature/Evolved","Data warehouse architecture central to study; matured into modern data platforms cloud data warehouses (Snowflake Redshift BigQuery)","carleton-corporation-obtaining-a-purer-v-fe0581"
+"pure-view","Pure·View","application","Carleton Corporation","","","unknown","Added 2026-12-29 from carleton-corporation-obtaining-a-purer-v-fe0581","carleton-corporation-obtaining-a-purer-v-fe0581"

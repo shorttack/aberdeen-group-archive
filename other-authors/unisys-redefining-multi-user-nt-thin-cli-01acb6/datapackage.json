@@ -1,0 +1,37 @@
+{
+  "name": "unisys-redefining-multi-user-nt-thin-cli-01acb6",
+  "title": "Unisys: Redefining Multi-User NT(Thin Client/Server-Centric) Computing",
+  "description": "Aberdeen portrays Unisys as defining a distinctive position in NT multi-user computing, with powerful NT servers and plans to improve future Aquanta server performance. It judges that Unisys' thin-client hardware and software packaging, together with system tuning, could make it the foremost provider of NT-based multi-user solutions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unisys: Redefining Multi-User NT(Thin Client/Server-Centric) Computing",
+      "path": "https://web.archive.org/web/19991022223621/http://aberdeen.com:80/ab_abstracts/1999/05/05991489.htm",
+      "sha1": "01acb600b987f933173c998769b544ad09edec1f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

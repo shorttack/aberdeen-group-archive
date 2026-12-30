@@ -1,0 +1,17 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"att-5100m","AT&T 5100M Server","computer-system","AT&T GIS / NCR","1995-1990s","current-1995","obsolete","Intel Pentium based; visible in ad imagery","the-ncr-4700-and-5150-announcing-a-new-p-75dd85"
+"bynet","Bynet","middleware","NCR","","","unknown","Added 2026-12-30 from the-ncr-4700-and-5150-announcing-a-new-p-75dd85","the-ncr-4700-and-5150-announcing-a-new-p-75dd85"
+"ncr-worldmark","NCR WorldMark Servers","platform","NCR","1994-2002","mature","obsolete","NCR's SMP server hardware line for NT enterprise OLTP","the-ncr-4700-and-5150-announcing-a-new-p-75dd85"
+"pentium-pro","Intel Pentium Pro (P6)","processor","Intel","1995-1999","emerging","obsolete","Used in Digital's TPC-C record server; next-gen Klamath (266 MHz) and Deschutes (333 MHz) projected","the-ncr-4700-and-5150-announcing-a-new-p-75dd85"
+"rs6000-sp","IBM RS/6000 SP (Scalable PowerParallel)","mpp-hardware","IBM","1993-2002","emerging","RS/6000 SP evolved into IBM Blue Gene and later HPC platforms","lifecycle_note=RS/6000 SP evolved into IBM Blue Gene and later HPC platforms; standard_body=IBM; introduced_approx=1993; role=enabling
+---
+[merged from ibm-rs6000-sp] Primary competitor to HP EPS; single-processor nodes only; IBM executives described as 'not-yet-ready-for-production'
+---
+[merged from TECH-S4-011] IBM's MPP architecture; Aberdeen criticized as overly expensive for typical HPTC. Evolved into IBM Blue Gene and Power Systems; defeated Kasparov in chess (Deep Blue).","the-ncr-4700-and-5150-announcing-a-new-p-75dd85"
+"teradata-dw","Teradata Data Warehouse","enterprise-suite","","","mature","active","Massively parallel processing data warehouse; spun off from NCR 2007
+---
+[merged from teradata-data-warehouse] NCR's large-scale data warehouse; Teradata spun off from NCR in 2007
+---
+[merged from teradata-warehouse] Enterprise-scale analytic DBMS; Kastner conviction-level endorsement
+---
+[merged from teradata-dbms] Pure database parallel platform cited as an MPP exception.","the-ncr-4700-and-5150-announcing-a-new-p-75dd85"

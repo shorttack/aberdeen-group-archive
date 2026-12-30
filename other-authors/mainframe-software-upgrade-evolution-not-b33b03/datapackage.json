@@ -1,0 +1,42 @@
+{
+  "name": "mainframe-software-upgrade-evolution-not-b33b03",
+  "title": "Mainframe Software Upgrade: Evolution, Not Revolution",
+  "description": "Aberdeen argues that enterprises should upgrade business-critical mainframe applications in place rather than routinely migrate, rewrite, or replace them. It compares the risks of client-server and Internet architectures with the capabilities of mainframe upgrade tools and profiles IBM Net.data, DB2 Connect, and Sirius Software\u2019s Janus products.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mainframe Software Upgrade: Evolution, Not Revolution",
+      "path": "https://web.archive.org/web/19971007155719/http://www.aberdeen.com:80/secure/profiles/1997/sirius2/body.htm",
+      "sha1": "b33b03872d185f1cfcec51590b38acf33557de60"
+    },
+    {
+      "title": "Sirius \u2013 Mainframe Software Upgrade: Evolution, Not Revolution",
+      "path": "https://web.archive.org/web/19981206065322/http://www.aberdeen.com:80/research/abstract/97090174.htm",
+      "sha1": "f3134d09417cdaf09f36e2913a79a3d2b6cc4624"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

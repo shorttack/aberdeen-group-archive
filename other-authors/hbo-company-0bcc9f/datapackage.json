@@ -1,0 +1,37 @@
+{
+  "name": "hbo-company-0bcc9f",
+  "title": "HBO & Company",
+  "description": "The profile introduces HBO & Company\u2019s Pathways Decision Support, a healthcare data warehouse built on an extensible healthcare data model and including WorldWideWeb-enabled client-server applications. It presents the solution as reducing warehouse implementation time and helping providers respond to technological, organizational, and regulatory change while benchmarking against industry practices.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HBO & Company",
+      "path": "https://web.archive.org/web/19981203060035/http://www.aberdeen.com:80/research/abstract/98010012.htm",
+      "sha1": "0bcc9ffa101c6ecd7fa560afe4b06511a33ceb1c"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

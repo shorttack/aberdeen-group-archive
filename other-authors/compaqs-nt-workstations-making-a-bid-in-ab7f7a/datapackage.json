@@ -1,0 +1,37 @@
+{
+  "name": "compaqs-nt-workstations-making-a-bid-in-ab7f7a",
+  "title": "Compaq's NT Workstations - Making A Bid In 1998 To Become The Solution For The Enterprise",
+  "description": "Aberdeen profiles Compaq\u2019s NT workstation strategy, product lines, and acquisition of Digital Equipment Corporation. It evaluates Compaq\u2019s position in the workstation market and its prospects for challenging established suppliers, while detailing the hardware, graphics, operating-system, and services capabilities of the combined company.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compaq's NT Workstations - Making A Bid In 1998 To Become The Solution For The Enterprise",
+      "path": "https://web.archive.org/web/19981201211354/http://www.aberdeen.com:80/research/comp/profiles/1998/98050139/98050139.htm",
+      "sha1": "ab7f7a4ea2a53139722b0a674e8b56d4bdcc0837"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

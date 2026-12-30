@@ -1,0 +1,37 @@
+{
+  "name": "strategic-industry-alliance-forms-to-dri-cb97d6",
+  "title": "STRATEGIC INDUSTRY ALLIANCE FORMS TO DRIVE YEAR 2000 SOLUTIONS",
+  "description": "Aberdeen Group, INTERSOLV, and Management Support Technology announced the Year 2000 Solutions Alliance, combining business advice, project management, and software-renovation services. The release describes the partners\u2019 roles, the alliance\u2019s intended client services, and the availability and pricing of those services.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Strategic Industry Alliance Forms to Drive Year 2000 Solutions",
+      "path": "https://web.archive.org/web/19991013140143/http://aberdeen.com:80/ab_company/researchareas/y2k/y2kpr/y2k.htm",
+      "sha1": "cb97d64e3c15593fa42bd582fe5a6229cedd6cda"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"cisco-systems","Cisco Systems, Inc.","company","networking-hardware-software","active","[none]","1984-present","Founded 1984 by Len Bosack and Sandy Lerner at Stanford; $4B revenue trailing four quarters at time of report; $40B market cap in 1997; became largest networking company in the world; peak market cap ~$555B in March 2000 during dot-com bubble; still active and dominant as of 2026 (NASDAQ: CSCO).
+---
+[merged from ENT-CISCO-001] Cited as Nortel's primary hardware competitor. Cisco dominated IP routing while Nortel focused on ATM. Cisco survived and became the dominant enterprise networking vendor; Nortel did not.
+---
+[merged from cisco] Named as example of networking vendor angling to provide intelligent network services previously run on conventional servers — challenging Sun and traditional server suppliers. | Source: Cisco Systems Inc. remains a major publicly traded networking company (NASDAQ: CSCO). https://investor.cisco.com","abstracts-october-november-1996-ca9eaf"
+"data-general-corporation","Data General Corporation","company","enterprise-computing","acquired","EMC Corporation","1968-1999","America Global Logo Partner|Irving, Susan|Profile|| |May-96|Data General Corporation|Sakakeeny, Bob|Profile|| |May-96|Bull Enterprise Informatio
+---
+[merged from data-general] Early compensation scheme skewed to customer payment; turned salesmen into 'dunning agents'; ensured initial months of quarter spent collecting rather than selling. Stock price $40 at publication.","abstracts-october-november-1996-ca9eaf"
+"ibm","IBM (International Business Machines)","information-technology","Enterprise IT Hardware/Software/Services","active","","1911-present","Primary competitive target; Mercury acquisition takes HP 'a giant step closer to competing on a level playing field with IBM'; IBM's positive growth/financial performance in SOA area cited; IBM Tivoli is ESM competitor; IBM Rational in governance; IBM System z mainframe relevant to large enterprises. | Source: IBM (International Business Machines) remains a major publicly traded technology company (NYSE: IBM).
+---
+[merged from ENT-BO-009] Data Mining Initiative partner (Intelligent Miner product)
+---
+[merged from ENT-IBM] Referenced as competitor in commercial Unix server market.
+---
+[merged from ENT-IBM-001] Original OS/2 developer. The Company had 12,000 IBM OS/2-based call center clients replaced by NT under the 1995 mandate.
+---
+[merged from ENT-IBM-002] Cited as competitor in enterprise networking market.
+---
+[merged from ENT-IBM-OS2] OS/2 Warp Server mentioned as secondary competitive threat to NetWare; OS/2 ultimately lost to NT.
+---
+[merged from ENT-MC-002] Acquired Informix Software database division in 2001; continued Informix product line
+---
+[merged from ENT-NOV-004] Maker of DCE Directory and Security Server; competitor to NDS. Also partnered with Novell on ManageWise/Unicenter integration.
+---
+[merged from ENT-O2-003] Acquired Informix Software (including O2 lineage) for $1B in 2001. DB2 became the consolidated IBM database platform.
+---
+[merged from e2-04] RS/6000 SP cited as competitive MPP option; IBM mainframe Parallel Sysplex compared to EPS40.
+---
+[merged from e3-05] $76B revenue in 1997. Cited as competing with HP for enterprise NT; also offered Lotus Notes/Domino as Exchange alternative.
+---
+[merged from e4-01] $76B revenue in 1997. VisualAge IDE family eventually discontinued 2007; Eclipse framework derived from VisualAge ME.
+---
+[merged from e5-01] Business Intelligence Family products evolved through various transitions. Cognos acquired 2007 became IBM Analytics. Intelligent Miner discontinued ~2010.
+---
+[merged from e89-03] AS/400 launched June 1988; RAMP-C benchmark used to compare with HP.
+---
+[merged from e91-03] Dominant enterprise PC platform; IBM PS/2 and IBM PC architecture cited by >80% of MIS as standard.
+---
+[merged from enc-03] IBM 3090 mainframe was the dominant OLTP platform in 1988 at high-end; Series 3090-180J cited at ~40 TPS.
+---
+[merged from ibm-corp] ....................................................... 112 IBM Corporation ...........................................................
+---
+[merged from ibm-corporation] Cited in multiple practice definitions: EAS (OEM with Big-5-rivaling business strategic planning services), Platform Infrastructure (AS/400 and mainframe coverage), Platforms Group supplier
+---
+[merged from ibm-linux] Major Linux adopter and contributor; Unix/AIX platform also referenced as displacement target","abstracts-october-november-1996-ca9eaf"
+"network-appliance","Network Appliance, Inc. (NetApp)","company","network-attached-storage","active","NetApp Inc. (NASDAQ: NTAP)","1992-present","NAS specialist; 4.5% external storage share 2003; key NAS platform; became NetApp; still major independent storage vendor
+---
+[merged from ENT-NETAPP-001] Key NAS vendor emerging in the mid-1990s. NetApp validated the 'network storage' model Hill describes. Later became a dominant NAS/SAN vendor.
+---
+[merged from netapp] NAS storage vendor; part of enterprise storage landscape; later adopted tiered storage architectures","abstracts-october-november-1996-ca9eaf"
+"peoplesoft","PeopleSoft Incorporated","corporation","ERP-enterprise-applications","dissolved","PeopleSoft -> Oracle (hostile acquisition 2004)","1884-present","Mentioned as ETL adapter target for EAI tools | Source: Oracle completed hostile acquisition of PeopleSoft for $10.3 billion in December 2004. https://www.oracle.com/corporate/pressrelease/oracle-buys-peoplesoft-121304.html
+---
+[merged from ENT-IRP-005] Major HR/ERP vendor relevant to IRP discussion
+---
+[merged from peoplesoft-inc] ERP vendor that acquired Vantive in 1999 to enter CRM market; acquired by Oracle for $10.3B in 2004
+---
+[merged from peoplesoft-incorporated] Pleasanton CA; acquired by Oracle for $10.3B in 2005 after hostile takeover battle","abstracts-october-november-1996-ca9eaf"
+"traveling-software","Traveling Software Inc.","company","software-remote-access","active (rebranded)","Laplink Software Inc. (renamed ~2003)","1983-present","Founded 1983 in Bothell WA; renamed Laplink Software circa 2003; still active 2026 as Laplink Software Inc.; current flagship PCmover for Windows migration; partnered with Microsoft (2014 for XP migration) and Intel (2022 Laplink Everywhere)
+---
+[merged from ENT-LAP-001] Founded 1983 in Bellevue WA; pivoted from file transfer/remote control to PC migration software (PCmover); still active as of 2026","abstracts-october-november-1996-ca9eaf"

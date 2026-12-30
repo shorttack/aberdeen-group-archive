@@ -1,0 +1,37 @@
+{
+  "name": "case-study-horns-of-a-dilemma-3827d1",
+  "title": "Case Study: Horns of a Dilemma",
+  "description": "This case study examines a European organization\u2019s migration from Novell Global MHS to Microsoft Exchange, including vendor support, implementation difficulties, and recurring problems with NT Server and WINS. It outlines possible responses, including replacing the network backbone, using third-party applications, waiting for a future NT Server release, or adding Novell directory services.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Case Study: Horns of a Dilemma",
+      "path": "https://web.archive.org/web/19980131054018/http://www.aberdeen.com:80/research/comp/onsite/case2/body.htm",
+      "sha1": "3827d1375ca8ab0e10627850dbd8cfa3533e79c9"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

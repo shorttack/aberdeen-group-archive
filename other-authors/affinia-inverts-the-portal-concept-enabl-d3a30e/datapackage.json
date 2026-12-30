@@ -1,0 +1,37 @@
+{
+  "name": "affinia-inverts-the-portal-concept-enabl-d3a30e",
+  "title": "Affinia Inverts the Portal Concept, Enabling Small Web Sites to Become \"Instant Shopping Portals\"",
+  "description": "Affinia launched a service enabling small businesses to create storefronts featuring targeted products from participating suppliers. The publication suggests Affinia\u2019s model could signal a shift in e-commerce revenue from large mall sites to smaller, targeted websites.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Affinia Inverts the Portal Concept, Enabling Small Web Sites to Become \"Instant Shopping Portals\"",
+      "path": "https://web.archive.org/web/19991127163319/http://www.aberdeen.com:80/ab_abstracts/1999/10/10991690.htm",
+      "sha1": "d3a30e9ba6ad47918a4d4bb1cd4e24e3ea3b6cf5"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

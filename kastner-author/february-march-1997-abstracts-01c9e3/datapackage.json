@@ -1,0 +1,52 @@
+{
+  "name": "february-march-1997-abstracts-01c9e3",
+  "title": "February - March 1997 Abstracts",
+  "description": "This compilation summarizes Aberdeen Group market viewpoints, product and company profiles, announcement profiles, performance profiles, strategy profiles, and impacts from February and March 1997. Its subjects include Risc/Unix and Windows NT markets, Internet and network-computing strategies, enterprise software products, and vendor assessments.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "February - March 1997 Abstracts",
+      "path": "https://web.archive.org/web/19970604114519/http://www.aberdeen.com:80/abstract/1997/2-3.htm",
+      "sha1": "01c9e3508f32bec4557f5b845a30874cadf2ead0"
+    },
+    {
+      "title": "ForeSite: A Tool for Deploying Business Critical Web Sites",
+      "path": "https://web.archive.org/web/19981202011512/http://www.aberdeen.com:80/research/abstract/97030034.htm",
+      "sha1": "e8db73f184ee6617319d49cf7062204f06c66e1e"
+    },
+    {
+      "title": "Cyborg Systems",
+      "path": "https://web.archive.org/web/19981203034518/http://www.aberdeen.com:80/research/abstract/97030048.htm",
+      "sha1": "7ef90dd89c6d653f6854accf3e8c261c8483ce4a"
+    },
+    {
+      "title": "Baan Company",
+      "path": "https://web.archive.org/web/19981206113046/http://www.aberdeen.com:80/research/abstract/97020023.htm",
+      "sha1": "e64127d08393fcfb9df642e0139c1e907b11d39d"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

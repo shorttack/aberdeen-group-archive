@@ -1,0 +1,37 @@
+{
+  "name": "andromedia-masters-complex-web-site-acti-8eea2d",
+  "title": "Andromedia Masters Complex Web Site Activity Tracking and Reporting",
+  "description": "This Aberdeen Group Product Viewpoint evaluates Andromedia\u2019s ARIA for tracking and reporting activity on high-volume, complex Web sites. It describes ARIA\u2019s architecture and capabilities, compares approaches to Web reporting and analysis, and discusses the product\u2019s potential role in real-time Web applications.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Andromedia Masters Complex Web Site Activity Tracking and Reporting",
+      "path": "https://web.archive.org/web/19981205193847/http://www.aberdeen.com:80/research/comp/viewpnts/1997/v10n21/97110218.htm",
+      "sha1": "8eea2d3be1415ff495a67c19cf3b00009fb0ba3f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

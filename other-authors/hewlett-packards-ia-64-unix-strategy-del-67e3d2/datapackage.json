@@ -1,0 +1,37 @@
+{
+  "name": "hewlett-packards-ia-64-unix-strategy-del-67e3d2",
+  "title": "Hewlett-Packard's IA-64/UNIX Strategy: Delivering Customer Advantage",
+  "description": "The abstract describes Hewlett-Packard's strategy for adding value to its HP 9000 Enterprise Server line as it adopts Intel's IA-64 architecture and UNIX. It notes that major enterprise-server suppliers had announced support for IA-64, and that most planned to deliver servers using Merced shortly after its slated arrival.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hewlett-Packard's IA-64/UNIX Strategy: Delivering Customer Advantage",
+      "path": "https://web.archive.org/web/19981202065351/http://www.aberdeen.com:80/research/abstract/98051101.htm",
+      "sha1": "67e3d2235038227479bca6ec886443f6d65a4e65"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

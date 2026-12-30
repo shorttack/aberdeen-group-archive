@@ -1,0 +1,37 @@
+{
+  "name": "ncr-deepening-customer-relationships-wit-7ddaa2",
+  "title": "NCR: Deepening Customer Relationships with \u201cReal-Time\u201d Customer Intelligence for Communications",
+  "description": "The brief describes NCR\u2019s CRM for Communications as a system for using customer data, business rules, and event-driven software to support personalized marketing and customer care. It outlines the roles of Teradata, Relationship Optimizer, and Marketing Agent, and gives examples involving customer activity patterns and service outages.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NCR: Deepening Customer Relationships with \u201cReal-Time\u201d Customer Intelligence for Communications",
+      "path": "https://web.archive.org/web/20000510211508/http://www.ncr.com:80/research_reports/communication/pdf/aberdeen_impact.pdf",
+      "sha1": "7ddaa25311f8d2fc7882812fac59767b91f46609"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "successfully-deploying-internet-merchant-19db6c",
+  "title": "Successfully Deploying Internet Merchant Services: A Case Study of Telecom New Zealand LTD.'s XSHOP From XTRA",
+  "description": "This case study examines Telecom New Zealand\u2019s XTRA merchant-commerce service, XSHOP, including its pricing, marketing approach, technology choices, operations, and customer examples. It describes how XTRA combined Internet access customers and hosted storefronts, and discusses deployment challenges and planned service additions.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Successfully Deploying Internet Merchant Services: A Case Study of Telecom New Zealand LTD.'s XSHOP From XTRA",
+      "path": "https://web.archive.org/web/19981205115922/http://www.aberdeen.com:80/research/comp/onsite/1998/98050129/98050129.htm",
+      "sha1": "19db6c74c8c161834d85d5d28c5e950cc54688ea"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "informix-media360-strategic-media-manage-38c4e5",
+  "title": "Informix Media360: Strategic Media Management for the Internet Age",
+  "description": "This profile assesses Informix Media360, a media asset management solution built on Informix Internet Foundation.2000 and supplemented by Informix and third-party products. It describes the solution\u2019s multimedia database capabilities, asset lifecycle and workflow support, integrations, industry uses, partners, and competitive position.",
+  "created": "2026-12-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Informix Media360: Strategic Media Management for the Internet Age",
+      "path": "https://web.archive.org/web/20000925222402/http://www.informix.com:80/informix/whitepapers/aberdeen/media360.doc",
+      "sha1": "38c4e5c46f53cec8c828ae9ad3eb093abb1a8843"
+    },
+    {
+      "title": "Informix Media360: Strategic Media Management for the Internet Age",
+      "path": "https://web.archive.org/web/19991128232343/http://www.informix.com:80/informix/whitepapers/aberdeen/media360.htm",
+      "sha1": "5810dfdb0827c0329af64fdf61946ccf5336777c"
+    },
+    {
+      "title": "Informix Media360: Strategic Media Management for the Internet Age",
+      "path": "https://web.archive.org/web/20000524033826/http://www.informix.com:80/informix/whitepapers/aberdeen/media360.htm",
+      "sha1": "98805b31df756f6da3af4122e8ab5bb95849f625"
+    },
+    {
+      "title": "Informix Media360: Strategic Media Management for the Internet Age",
+      "path": "https://web.archive.org/web/20010913180804/http://www.informix.com:80/informix/whitepapers/aberdeen/media360.htm",
+      "sha1": "972237ac4f6f131f3feed927184210d98ad13fbb"
+    },
+    {
+      "title": "Informix Media360: Strategic Media Management for the Internet Age",
+      "path": "https://web.archive.org/web/20011108152218/http://www.informix.com:80/informix/whitepapers/aberdeen/media360.htm",
+      "sha1": "cf03637c9d9173a975c2e51461aafc16c4f172e9"
+    },
+    {
+      "title": "Informix Media360: Strategic Media Management for the Internet Age",
+      "path": "https://web.archive.org/web/20010711174658/http://www.informix.com:80/informix/whitepapers/aberdeen/media360.htm",
+      "sha1": "cb46ccd1138c02af4ef134d0bc2781c78158074f"
+    },
+    {
+      "title": "Informix Media360: Strategic Media Management for the Internet Age",
+      "path": "https://web.archive.org/web/20001030213654/http://www.informix.com:80/informix/whitepapers/aberdeen/media360.htm",
+      "sha1": "f6db8ee4e000e8f38a45ad6fc5e386728c69aba3"
+    },
+    {
+      "title": "Informix Media360: Strategic Media Management for the Internet Age",
+      "path": "https://web.archive.org/web/20010124104300/http://www.informix.com:80/informix/whitepapers/aberdeen/media360.htm",
+      "sha1": "a646d5e23c4fea3111d3ede3bb3c6b32f8d370a9"
+    },
+    {
+      "title": "Informix Media360: Strategic Media Management for the Internet Age",
+      "path": "https://web.archive.org/web/20010504024127/http://www.informix.com:80/informix/whitepapers/aberdeen/media360.htm",
+      "sha1": "eae1c35d775bdd6dc0f52c9ca5e6ec16e8be4054"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -28,3 +28,6 @@ All items were approved by Pete Kastner between December 27 and 29, 2026.
 **Tools and skills**
 - Pipeline v10 and integrity check v6 follow both rules. The integrity check passed with no regression.
 - Shape after the rebuild: 1,561 studies, 25,617 observations, 2,797 entities, 4,041 technologies, 921 studies with at least one score of 4 or more.
+
+**Held for the next end of day** (added December 29, after the release)
+- Show the overall prescience verdict in the text of every study page, beside the 3-year and 5-year verdicts. It is now only in the page header, which `kw ask` does not pass to the model, so `kw ask` cannot answer questions about overall ratings. Needs a new page builder version, a refresh of all 1,561 study pages and new search data. No scores or masters change. Kastner decided on December 29 to hold it until then.

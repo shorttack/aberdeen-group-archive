@@ -1,0 +1,14 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"business-framework-series","Business Framework Series","application","Walker","","","unknown","Added 2026-12-29 from walker-financials-a-solution-whose-time-7bdcd6","walker-financials-a-solution-whose-time-7bdcd6"
+"mainframe-computing","Mainframe Computing","computing-paradigm","IBM/Amdahl/Hitachi","1960s-present","incumbent-targeted-for-replacement","shrinking-but-extant","Aberdeen Mainframe Barometer tracked declining but persistent mainframe use; IBM z-series still active in financial services","walker-financials-a-solution-whose-time-7bdcd6"
+"os390","IBM OS/390","platform","IBM","1995-2001","mature","obsolete","Superseded by z/OS in 2001; IBM mainframe OS lineage continues","walker-financials-a-solution-whose-time-7bdcd6"
+"t91-08","Client-Server Architecture","computing-architecture","industry","1985-present","emerging","ubiquitous","95%+ of mainframe-size applications still using dumb 3270 terminals; maturity projected for mid-1994.
+---
+[merged from TECH-IMI-004] Aberdeen Fortune-class clients moving aggressively to adopt client-server as production standard. Succeeded by web/cloud architectures in 2000s.
+---
+[merged from TECH-INS-004] Two-tier and multi-tier client-server applications; Insession enables integration with host systems
+---
+[merged from t90-05] Aberdeen notes customers needed outside consulting help to understand client-server; adoption cycle ~2-3 years.
+---
+[merged from tech-client-server] Deployment architecture for CIS; replacing mainframe/home-grown systems in Fortune 1000; evolved into web/cloud","walker-financials-a-solution-whose-time-7bdcd6"
+"tamaris-c-s","Tamaris C/S","application","Walker","","","unknown","Added 2026-12-29 from walker-financials-a-solution-whose-time-7bdcd6","walker-financials-a-solution-whose-time-7bdcd6"

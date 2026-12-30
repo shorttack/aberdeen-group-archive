@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"ibm-s390","IBM S/390 Parallel Enterprise Server","platform","IBM","1990-2000","mature","legacy-supported","Evolved into IBM zSeries (2000) then IBM z Systems; primary incumbent competitor in financial services","walker-financial-solutions-perseverance-c64ed1"
+"mainframe-computing","Mainframe Computing","computing-paradigm","IBM/Amdahl/Hitachi","1960s-present","incumbent-targeted-for-replacement","shrinking-but-extant","Aberdeen Mainframe Barometer tracked declining but persistent mainframe use; IBM z-series still active in financial services","walker-financial-solutions-perseverance-c64ed1"
+"os390","IBM OS/390","platform","IBM","1995-2001","mature","obsolete","Superseded by z/OS in 2001; IBM mainframe OS lineage continues","walker-financial-solutions-perseverance-c64ed1"
+"walker-smart-financials","Walker Smart Financials","application","Walker Financial Solutions","","","unknown","Added 2026-12-29 from walker-financial-solutions-perseverance-c64ed1","walker-financial-solutions-perseverance-c64ed1"

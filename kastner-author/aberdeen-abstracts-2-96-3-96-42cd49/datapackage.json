@@ -1,0 +1,42 @@
+{
+  "name": "aberdeen-abstracts-2-96-3-96-42cd49",
+  "title": "Aberdeen Abstracts 2/96 - 3/96",
+  "description": "This collection presents Aberdeen Group abstracts on server markets, data warehousing, client-server development, networking, software products, and supplier strategies. It includes market figures and forecasts alongside technology assessments, recommendations, product profiles, and announcements from February through March 1996, with some individual entries dated April 1996.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aberdeen Abstracts 2/96 - 3/96",
+      "path": "https://web.archive.org/web/19970112012740/http://www.aberdeen.com:80/abstract/96-2-3.htm",
+      "sha1": "42cd49423ee8a061333b3fda4e410316888718b5"
+    },
+    {
+      "title": "Aberdeen Abstracts 2/96 - 3/96",
+      "path": "https://web.archive.org/web/19961023152647/http://www.aberdeen.com:80/abstract/2-3-96.htm",
+      "sha1": "5adf48ef7194f7f63cd881c17a8e4a9d06e06003"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

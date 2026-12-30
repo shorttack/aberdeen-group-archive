@@ -1,0 +1,42 @@
+{
+  "name": "epiphany-data-mart-driven-applications-f-3d0a30",
+  "title": "Epiphany: Data Mart-Driven Applications for Integrating the Enterprise with its Customer Relationships",
+  "description": "The profile presents Epiphany\u2019s EpiCenter and associated applications as an integrated, data-mart-driven, web-enabled suite for customer-relationship management. It describes the suite as a way to help enterprises reshape customer interactions and business processes.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Epiphany: Data Mart-Driven Applications for Integrating the Enterprise with its Customer Relationships",
+      "path": "https://web.archive.org/web/19981205120756/http://www.aberdeengroup.com:80/research/abstract/epi.htm",
+      "sha1": "3d0a30475fb0360aac08cf73ef9f60200704df76"
+    },
+    {
+      "title": "Data Mart-Driven Applications for Integrating the Enterprise with its Customer Relationships",
+      "path": "https://web.archive.org/web/19990508151842/http://www.aberdeen.com:80/ab_abstracts/epi.htm",
+      "sha1": "d0e5643a0a6b4b840eb2222bc6641cedce037f48"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"as400-advanced-series","IBM AS/400 Advanced Series","hardware-platform","ibm-as400-division","1995-2000","emerging","legacy-supported","Introduced May 1994; PowerPC AS-based models announced September 1995 for availability before end of 1995 | version_in_study=1994 introduction; successor_tech=IBM i; status_note=Renamed iSeries in 2000, then System i in 2006, then IBM i in 2008; platform still active","peoplesoft-and-the-as-400-when-leading-t-7460cb"

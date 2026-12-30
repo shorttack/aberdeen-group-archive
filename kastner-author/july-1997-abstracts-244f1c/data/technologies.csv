@@ -1,0 +1,33 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"TECH-DYF-001","PushMail","Internet Email Solution","DynaFlo Systems","1990s","Emerging","Defunct","DynaFlo's flagship product; Internet email for ISPs targeting non-early-adopter businesses; did not survive ISP consolidation","july-1997-abstracts-244f1c"
+"TECH-IMI-003","Enterprise Business Application (EBA)","Application Category","Various","1990s-present","emerging","dominant","Aberdeen's term for integrated enterprise applications supporting inter-business operations. Corresponds to what became ERP/SCM/CRM suites from SAP Oracle and others.","july-1997-abstracts-244f1c"
+"broadvision-one-to-one","BroadVision One-to-One Application System","application","BroadVision","1995-2005","emerging","legacy-supported","CORBA-based, object-oriented high-end dynamic web application platform; supported personalized content, CRM, knowledge management, e-commerce. Still exists as BroadVision Commerce Agility Suite in evolved form.","july-1997-abstracts-244f1c"
+"cis-platform","Customer Interaction Software (CIS)","application","Multiple vendors","1993-present","emerging","active","Aberdeen's term for what became CRM software; encompassed sales, service, helpdesk, field service.
+---
+[merged from cis] Umbrella term for front-office software including SFA, customer support, help desk, field service, marketing automation, sales configuration
+---
+[merged from cis-customer-interaction-software] Aberdeen's umbrella term for front-office business applications; the category was subsequently renamed CRM (Customer Relationship Management) by Siebel, Gartner, and the analyst community; CIS as a term is now obsolete though the underlying capabilities persist in modern CRM platforms.
+---
+[merged from customer-interaction-software] Category term evolved into CRM; largely superseded by Salesforce cloud CRM paradigm
+---
+[merged from tech-cis] Umbrella term for client-server apps for customer acquisition and retention; includes customer support, helpdesk, telemarketing, SFA","july-1997-abstracts-244f1c"
+"commerce-chain","Commerce Chain","application","Commerce One","","","unknown","Added 2026-12-29 from july-1997-abstracts-244f1c","july-1997-abstracts-244f1c"
+"directmodel","DirectModel","framework","Hewlett-Packard","","","unknown","Added 2026-12-29 from july-1997-abstracts-244f1c","july-1997-abstracts-244f1c"
+"dmi","Desktop Management Interface (DMI)","protocol","DMTF","1990s","growing","superseded","DMTF open standard bringing desktop management into enterprise management fold.
+---
+[merged from TECH-HP-001] DMTF standard for desktop PC management; DMI 2.0 released June 1998; end-of-life declared March 31 2005; superseded by CIM and WMI","july-1997-abstracts-244f1c"
+"phonemiser","PhoneMiser","application","Media Com Corporation","","","unknown","Added 2026-12-29 from july-1997-abstracts-244f1c","july-1997-abstracts-244f1c"
+"self-evident-applications","Self-Evident Applications","application","Lawson Software","","","unknown","Added 2026-12-29 from lawson-software-asks-is-your-internet-ap-a14cd8","july-1997-abstracts-244f1c"
+"tpc-c","TPC-C OLTP benchmark","benchmark","Transaction Processing Performance Council","1992-present","dominant","TPC-C benchmark still used for OLTP performance measurement","Complex multi-table order-entry workload benchmark; became the definitive OLTP server benchmark through the 1990s and 2000s; results published quarterly in trade press.
+---
+[merged from tech-rs6-006] S70 delivered estimated 18,000 TPM on TPC benchmarks; TPC benchmarks remain standard for OLTP performance measurement.
+---
+[merged from tpc-c-benchmark] OLTP transaction processing benchmark; referenced for Informix (many TPC-Cs) and Microsoft SQL Server 7 (>13000 TPC-C).
+---
+[merged from TECH-SGI-003] Industry-standard OLTP benchmark measuring transactions per minute (tpmC)
+---
+[merged from tpcc-benchmark] OLTP benchmark; tpmC (transactions per minute C); used to segment server market by performance tier
+---
+[merged from tpm-c] Performance rating used throughout (400-375,000 TPM-C)","july-1997-abstracts-244f1c"
+"unicenter-tng-framework","Unicenter TNG Framework","application","Computer Associates","1997-2005","emerging","obsolete","Free/bundled subset of Unicenter TNG announced July 14, 1997; includes auto-discovery, object repository, 2D/3D mapping, event management, scheduling, virus scanning. 10-minute installation. 20,000 CDs distributed at CA World.","july-1997-abstracts-244f1c"
+"unix-os","Unix (commercial variants)","platform","multiple (HP, IBM, Sun, Compaq)","1969-present","emerging","legacy-supported","C language and Unix cited as software investment protection in Encore systems; now Linux dominates but Unix lineage continues","july-1997-abstracts-244f1c"

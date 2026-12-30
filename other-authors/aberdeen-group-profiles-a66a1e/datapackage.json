@@ -1,0 +1,37 @@
+{
+  "name": "aberdeen-group-profiles-a66a1e",
+  "title": "Aberdeen Group Profiles",
+  "description": "This page indexes Aberdeen Group profiles, strategy profiles, announcement profiles, and performance profiles, with entries dated from January through October 1998. It also links to profile collections from 1997 and 1996.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aberdeen Group Profiles",
+      "path": "https://web.archive.org/web/19981205064705/http://www.aberdeengroup.com:80/research/profiles.htm",
+      "sha1": "a66a1e6ea66ed0c773277205d8dcd9a78b8f2e0b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

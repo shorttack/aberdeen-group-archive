@@ -1,0 +1,2 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"nt-server","Microsoft Windows NT Server","operating-system","Microsoft","1993-2000","emerging","obsolete","NT Server 4.0 released July 1996; growing enterprise adoption but lacked built-in fault tolerance. Superseded by Windows Server 2000/2003/2008 line.","total-cost-of-ownership-monkey-see-monke-13c101"

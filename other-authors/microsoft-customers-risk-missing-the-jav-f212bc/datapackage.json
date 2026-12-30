@@ -1,0 +1,37 @@
+{
+  "name": "microsoft-customers-risk-missing-the-jav-f212bc",
+  "title": "Microsoft Customers Risk Missing the Java Boat",
+  "description": "Aberdeen argues that Java and Internet Object Computing are gaining enterprise support because they offer platform independence, component reuse, and reduced vendor lock-in. It contrasts the Java Alliance\u2019s approach with Microsoft\u2019s Windows DNA strategy and urges Microsoft-focused developers and organizations to consider the risks of remaining tied to that path.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Customers Risk Missing the Java Boat",
+      "path": "https://web.archive.org/web/19981202190803/http://www.aberdeen.com:80/research/comp/viewpnts/1997/v10n24/v10n24.htm",
+      "sha1": "f212bcca8cbff7f6c7ea163d4442e3096084b8a8"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "marathons-endurance-4000-array-deliverin-19aa0b",
+  "title": "Marathon's Endurance\u00ae 4000 Array: Delivering Fault Tolerance on NT Servers",
+  "description": "The brief presents Marathon\u2019s Endurance 4000 as a fault-tolerant solution for mission-critical applications on Microsoft NT Server. It claims the system can raise application availability to about 99.999% uptime, transparently to packaged applications running on Intel hardware.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marathon's Endurance\u00ae 4000 Array: Delivering Fault Tolerance on NT Servers",
+      "path": "https://web.archive.org/web/19990508053805/http://www.aberdeen.com:80/ab_abstracts/1998/10/10981059.htm",
+      "sha1": "19aa0bc2fa7a6af914c81ddda73d22c7df5c760e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

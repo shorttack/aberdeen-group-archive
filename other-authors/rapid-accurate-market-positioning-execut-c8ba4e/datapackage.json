@@ -1,0 +1,37 @@
+{
+  "name": "rapid-accurate-market-positioning-execut-c8ba4e",
+  "title": "Rapid Accurate Market Positioning: Executive Summary",
+  "description": "The executive summary presents Aberdeen Group\u2019s Rapid Accurate Market Positioning (RAMP) as a custom market-research methodology for assessing buyers\u2019 actual intentions. It describes the research process, its turnaround time, and clients\u2019 reported comparison with focus groups.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rapid Accurate Market Positioning: Executive Summary",
+      "path": "https://web.archive.org/web/19961023051354/http://www.aberdeen.com:80/rampexe.htm",
+      "sha1": "c8ba4e45b1e4fc5638d70c4d3df040bc7df99b6a"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

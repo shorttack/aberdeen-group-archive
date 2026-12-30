@@ -1,0 +1,37 @@
+{
+  "name": "carleton-corporation-obtaining-a-purer-v-fe0581",
+  "title": "Carleton Corporation: Obtaining a Purer View of Customers",
+  "description": "This brief presents Carleton Corporation\u2019s Pure\u00b7View as an ETL tool for creating a single view of customers for decision-support applications and updating operational systems. It says that linking those environments helps establish a foundation for the customer-centric enterprise.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Carleton Corporation: Obtaining a Purer View of Customers",
+      "path": "https://web.archive.org/web/19991012172249/http://aberdeen.com:80/ab_abstracts/1998/12/12981294.htm",
+      "sha1": "fe058128bd8ef66b43c3d37d0ee622e337c82d6e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

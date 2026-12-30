@@ -1,0 +1,9 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","informix-smart-data-foundation-dfcbe6"
+"TECH-DATABLADE","Informix DataBlade Modules","database-extension","Informix","1995-2001","emerging","legacy","DataBlade architecture for complex data type extensions; IBM maintained basic DataBlade support post-acquisition.","informix-smart-data-foundation-dfcbe6"
+"informix-dsa","Informix Dynamic Scalable Architecture (DSA)","database-architecture","Informix","1994-2000s","growth","absorbed-into-IBM-Informix","Dynamic Scalable Architecture; Sequent had 6-month exclusivity on parallelism
+---
+[merged from TECH-MC-002] Core Informix RDBMS architecture for scalability and performance","informix-smart-data-foundation-dfcbe6"
+"informix-internet-foundation-2000","Informix Internet Foundation.2000","platform","Informix Software, Inc.","","","unknown","Added 2026-12-30 from informix-media360-strategic-media-manage-38c4e5","informix-smart-data-foundation-dfcbe6"
+"universal-data-option-udo","Universal Data Option (UDO)","platform","Informix Software, Inc.","","","unknown","Added 2026-12-30 from informix-smart-data-foundation-dfcbe6","informix-smart-data-foundation-dfcbe6"
+"virtual-table-interface-vti","Virtual Table Interface (VTI)","middleware","Informix Software, Inc.","","","unknown","Added 2026-12-30 from informix-media360-strategic-media-manage-38c4e5","informix-smart-data-foundation-dfcbe6"

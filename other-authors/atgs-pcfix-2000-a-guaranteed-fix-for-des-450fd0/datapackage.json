@@ -1,0 +1,37 @@
+{
+  "name": "atgs-pcfix-2000-a-guaranteed-fix-for-des-450fd0",
+  "title": "ATG's PCfix 2000: A Guaranteed Fix for Desktop PCs BIOS and CMOS (Real Time Clock)",
+  "description": "This brief examines whether About Time Group's PCfix 2000 can fix noncompliant desktop PC BIOS and CMOS. It warns that replacing PCs may not have solved buyers' Year 2000 problem, since many PCs sold in the prior year were not fully compliant.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ATG's PCfix 2000: A Guaranteed Fix for Desktop PCs BIOS and CMOS (Real Time Clock)",
+      "path": "https://web.archive.org/web/19991013015002/http://aberdeen.com:80/ab_abstracts/1999/01/01991296.htm",
+      "sha1": "450fd06bd9359c1a3729e84bd2a43eb3a875d7da"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

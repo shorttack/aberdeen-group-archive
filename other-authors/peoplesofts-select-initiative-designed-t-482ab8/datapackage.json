@@ -1,0 +1,37 @@
+{
+  "name": "peoplesofts-select-initiative-designed-t-482ab8",
+  "title": "PeopleSoft's Select Initiative: Designed to Deliver Value and Advantage to the Middle Market",
+  "description": "PeopleSoft introduced a middle-market strategy and created its Select division in late 1997, then began moving the strategy into implementation alongside the availability of Release 7.5. The profile presents PeopleSoft\u2019s approach to serving the middle market and assesses the program\u2019s potential for long-term success.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PeopleSoft's Select Initiative: Designed to Deliver Value and Advantage to the Middle Market",
+      "path": "https://web.archive.org/web/19981207060118/http://www.aberdeen.com:80/research/abstract/08981028.htm",
+      "sha1": "482ab884827228f3c1b666cc1fea2a2866e8c7a8"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

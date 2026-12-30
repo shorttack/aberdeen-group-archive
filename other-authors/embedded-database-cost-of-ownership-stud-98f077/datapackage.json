@@ -1,0 +1,37 @@
+{
+  "name": "embedded-database-cost-of-ownership-stud-98f077",
+  "title": "Embedded Database Cost of Ownership Study",
+  "description": "This preliminary report summarizes findings from a study comparing the cost of ownership of Microsoft SQL Server 7.0 and Progress Workgroup Server V9. It recommends considering Internet-access licensing for implementations likely to exceed 25 users and identifies server administration and maintenance as the largest long-term database ownership expense, with costs varying by application.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Embedded Database Cost of Ownership Study",
+      "path": "https://web.archive.org/web/19991023044419/http://aberdeen.com:80/ab_abstracts/1999/05/05991521.htm",
+      "sha1": "98f077488f05ab6c46d34de55b93034e08808f9f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

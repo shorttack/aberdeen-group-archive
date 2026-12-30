@@ -1,0 +1,37 @@
+{
+  "name": "primeons-y2k-and-euro-code-conversion-se-4c0473",
+  "title": "Primeon's Y2K and Euro Code Conversion Services with a Distributed Systems Focus: Good People + Good Tools = Great Results",
+  "description": "Aberdeen profiles Primeon\u2019s Y2K and Euro code remediation and validation services, focusing on its analysis tools, methods, distributed-systems expertise, and staff. The profile also describes customer experiences, competitive positioning, possible future applications, and Aberdeen\u2019s recommendations concerning validation testing.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Primeon's Y2K and Euro Code Conversion Services with a Distributed Systems Focus: Good People + Good Tools = Great Results",
+      "path": "https://web.archive.org/web/19981203112405/http://www.aberdeengroup.com:80/research/comp/profiles/1998/98050140/98050140.htm",
+      "sha1": "4c04731a7be07ce381392e679326346ac4c14851"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

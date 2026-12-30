@@ -1,0 +1,37 @@
+{
+  "name": "aberdeen-group-viewpoints-1cf86c",
+  "title": "Aberdeen Group Viewpoints",
+  "description": "This page lists Aberdeen Group Viewpoints titles and volume/date information, spanning topics from enterprise software and networks to healthcare and Year 2000 transition. Several titles make brief market or technology claims, including claims about RISC/Unix market share and named vendors.",
+  "created": "2026-12-29",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aberdeen Group Viewpoints",
+      "path": "https://web.archive.org/web/19981202143857/http://www.aberdeengroup.com:80/research/vpoints.htm",
+      "sha1": "1cf86c3f9ab20cc3eabf9df0c3379966b8c6bc59"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

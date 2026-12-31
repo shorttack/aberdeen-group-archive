@@ -12,7 +12,7 @@ This profile summarizes Hewlett-Packard’s June 1999 announcement of HP Front O
 
 ## Records
 
-`data/observations.csv` has 4 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 4 claims. Each rests on words quoted from the source, given in `notes` and checked by script. The study is not scorable for prescience: all 3 of its forecasts, judgments and advice only report someone else's plan or view.
 
 ## Rights
 

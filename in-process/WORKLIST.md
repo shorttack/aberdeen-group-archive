@@ -211,4 +211,4 @@ Decisions log: `src WORKLIST.md L599-L666`
 - [x] 8. Canonical layout migration cleanup `canonical-layout-migration-cleanup` — done 2026-12-24
 - [x] 9. Schema contract enforcement `schema-contract-enforcement` — done 2026-12-24
 
-_Rendered 2026-12-31T14:08Z by render_worklist_v1.py_
+_Rendered 2026-12-31T21:47Z by render_worklist_v1.py_

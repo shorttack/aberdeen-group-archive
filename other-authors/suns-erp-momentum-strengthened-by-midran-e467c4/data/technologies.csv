@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"solaris-2-6","Solaris 2.6","operating-system","Sun Microsystems","","","unknown","Added 2026-12-29 from interoperability-possibility-or-elusive-4604cd","suns-erp-momentum-strengthened-by-midran-e467c4"
+"sun-enterprise-10000-starfire","Sun Enterprise 10000 (Starfire)","hardware","Sun Microsystems","","","unknown","Added 2026-12-31 from suns-erp-momentum-strengthened-by-midran-e467c4","suns-erp-momentum-strengthened-by-midran-e467c4"
+"sun-enterprise-3500","Sun Enterprise 3500","hardware","Sun Microsystems","","","unknown","Added 2026-12-31 from suns-erp-momentum-strengthened-by-midran-e467c4","suns-erp-momentum-strengthened-by-midran-e467c4"
+"unix-os","Unix (commercial variants)","platform","multiple (HP, IBM, Sun, Compaq)","1969-present","emerging","legacy-supported","C language and Unix cited as software investment protection in Encore systems; now Linux dominates but Unix lineage continues","suns-erp-momentum-strengthened-by-midran-e467c4"

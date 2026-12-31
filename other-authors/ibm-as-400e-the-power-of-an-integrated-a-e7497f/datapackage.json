@@ -1,0 +1,57 @@
+{
+  "name": "ibm-as-400e-the-power-of-an-integrated-a-e7497f",
+  "title": "IBM AS/400e: The Power of an Integrated Architecture to Leverage Business-Critical Applications",
+  "description": "Aberdeen assesses IBM's AS/400e as an integrated server platform, emphasizing its performance, scalability, application support, Java and Web capabilities, and roles in ERP, data warehousing, e-business, and server consolidation. The profile also identifies a weakness in IBM's distribution channels and presents benchmark results, product capabilities, and forecasts for upcoming improvements.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IBM AS/400e: The Power of an Integrated Architecture to Leverage Business-Critical Applications",
+      "path": "https://web.archive.org/web/19991130030340/http://www.as400.ibm.com:80/conslt/power.htm",
+      "sha1": "e7497fe07f4a1eb46459f76573bd2bbbff016452"
+    },
+    {
+      "title": "IBM AS/400e: The Power of an Integrated Architecture to Leverage Business-Critical Applications",
+      "path": "https://web.archive.org/web/20000823075748/http://www.as400.ibm.com:80/conslt/power1.htm",
+      "sha1": "1a3fe15d2ebf49fba76d7ba54c5b718fcc838f78"
+    },
+    {
+      "title": "IBM AS/400e: The Power of an Integrated Architecture to Leverage Business-Critical Applications",
+      "path": "https://web.archive.org/web/20000823075752/http://www.as400.ibm.com:80/conslt/power2.htm",
+      "sha1": "799ae19841a13bcb46f2e2f22abb2170f7fe2f50"
+    },
+    {
+      "title": "IBM AS/400e: The Power of an Integrated Architecture to Leverage Business-Critical Applications",
+      "path": "https://web.archive.org/web/20000823075756/http://www.as400.ibm.com:80/conslt/power3.htm",
+      "sha1": "921387405557589daa498895c4fea8a898cb1b0b"
+    },
+    {
+      "title": "IBM AS/400e: The Power of an Integrated Architecture to Leverage Business-Critical Applications",
+      "path": "https://web.archive.org/web/20010123073400/http://www.as400.ibm.com:80/conslt/power4.htm",
+      "sha1": "accfd8136181866651d5f01450cd00901c6f3a1e"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": "ibm-as-400-java-strategy-three-keys-to-t-9064ef",
+  "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+  "description": "This white paper assesses IBM\u2019s AS/400 Java benchmarks, Java implementation, and integrated server solution for e-business development and deployment. It describes the capabilities and limitations of jBOB and pBOB, reviews AS/400 Java features and performance claims, and argues that IBM\u2019s combination of benchmark, implementation, and platform addresses scalability, robustness, and flexibility needs.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20010210233728/http://www.as400.ibm.com:80/conslt/aberdeen3.htm",
+      "sha1": "9064ef9571e6c3d662e4370048fe5c5adf2433f9"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20010214234725/http://www.as400.ibm.com:80/conslt/aberdeen3_1.htm",
+      "sha1": "2b55dba7617862f2ec29b17e7a7d318d70d5d0d5"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20000903162756/http://www.as400.ibm.com:80/conslt/aberdeen3_2.htm",
+      "sha1": "ed79a3b0f4cd40137992aa7e022389fdf90edc2c"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20000903162801/http://www.as400.ibm.com:80/conslt/aberdeen3_3.htm",
+      "sha1": "4cdfb9cbb6eeb0e7b1088ec1f2607bba27d8687b"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20010215000320/http://www.as400.ibm.com:80/conslt/aberdeen3_4.htm",
+      "sha1": "a76be4109f613a867a72a698dfb22a3629316476"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20010215000404/http://www.as400.ibm.com:80/conslt/aberdeen3_5.htm",
+      "sha1": "1e7176ca52dd2860dce9e3999e72ef753b90ed2c"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20010215001043/http://www.as400.ibm.com:80/conslt/aberdeen3_6.htm",
+      "sha1": "651330ba3891dd1f26fdf4d624b2cfad396b4235"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20010215000538/http://www.as400.ibm.com:80/conslt/aberdeen3_7.htm",
+      "sha1": "1f9257c3ce7b2671971c763283e163c7d7203736"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20000302205910/http://www.as400.ibm.com:80/conslt/aberdeen3.htm",
+      "sha1": "bc3368e11670d320d10a3f02f041a99ac4439065"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20000818011106/http://www.as400.ibm.com:80/conslt/aberdeen3.htm",
+      "sha1": "025ccf388fe53a25ac0672c4944792c5addc42ad"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20010107004800/http://www.as400.ibm.com:80/conslt/aberdeen3.htm",
+      "sha1": "c79ea1c9ff96574bddc682b49d3b7d7c5ef09dd5"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20000903162807/http://www.as400.ibm.com:80/conslt/aberdeen3_4.htm",
+      "sha1": "53a808af1bdf5d758d69372a9f3615a029cc1b5e"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20000903162814/http://www.as400.ibm.com:80/conslt/aberdeen3_5.htm",
+      "sha1": "6e3b1d04453f4c3997916696bbecbc4cc9da650b"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20000903162822/http://www.as400.ibm.com:80/conslt/aberdeen3_6.htm",
+      "sha1": "72c278461e84d053d081402d779fa234ac2d8e71"
+    },
+    {
+      "title": "IBM AS/400 Java Strategy: Three Keys to the Future",
+      "path": "https://web.archive.org/web/20000903162828/http://www.as400.ibm.com:80/conslt/aberdeen3_7.htm",
+      "sha1": "0bdc900934a99184ba023657e0acb74a00717b75"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

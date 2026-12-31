@@ -1,0 +1,12 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"as400","IBM AS/400","midrange computing","IBM","late-1980s to 1990s","legacy-supported","legacy-supported","AS/400 E70 TPC-A price-performance 77% more expensive than E10 model; price-performance curve significantly less flat than VAX.
+---
+[merged from as400-platform] Named as production-quality enterprise platform that Microsoft products are positioned to replace.
+---
+[merged from ibm-as400] Entry level ~$8,000; OS/400 V3R6/V3R7 Year 2000 compliant; evolved to iSeries (2000), System i (2006), IBM Power Systems running IBM i (2008-present)
+---
+[merged from t89-01] Aberdeen rated AS/400 as immature in 1989: lacking C compiler, 1MB program limit, journaling reduces TPS by up to 60%.","sun-eclipses-the-competition-with-sap-r-de8bfd"
+"oracle8","Oracle8 Database","application","Oracle","1997-present","emerging","obsolete","De facto standard on Unix servers; projected 1998 license revenues ~$2B; object-relational; Object-Relational DBMS flagship; Network Computing Architecture integration","sun-eclipses-the-competition-with-sap-r-de8bfd"
+"sap-r3","SAP R/3 (mixed applications)","enterprise-suite","SAP AG","1992-present","mainstream","evolved-to-SAP-S4HANA","Three-tier client-server ERP suite; version 3.0 announced for AS/400 September 1995; introduced 1992 | version_in_study=3.0; successor_tech=SAP S/4HANA; status_note=SAP R/3 replaced by SAP ERP (ECC) then SAP S/4HANA; R/3 support ended 2015","sun-eclipses-the-competition-with-sap-r-de8bfd"
+"sun-enterprise-10000-starfire","Sun Enterprise 10000 (Starfire)","hardware","Sun Microsystems","","","unknown","Added 2026-12-31 from suns-erp-momentum-strengthened-by-midran-e467c4","sun-eclipses-the-competition-with-sap-r-de8bfd"
+"windows-nt","Windows NT Server/Workstation","Web Extension/Middleware","Digital Equipment Corporation","Windows NT 3.51","mature-EOL-approaching","Windows NT 3.5 end of life 2001; NT kernel architecture evolved through Windows 2000, XP, and into all modern Windows versions.","Windows NT 3.51 mentioned as a supported server and client platform for Oracle InterOffice. NT kernel architecture evolved into Windows 2000, XP, and all modern Windows versions; NT 3.51 itself obsolete. | Successor: Windows Server 2025","sun-eclipses-the-competition-with-sap-r-de8bfd"

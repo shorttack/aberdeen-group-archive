@@ -1,0 +1,102 @@
+{
+  "name": "sun-eclipses-the-competition-with-sap-r-de8bfd",
+  "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+  "description": "This brief analyzes Sun\u2019s SAP R/3 Sales and Distribution benchmark of 14,400 users, comparing its throughput, response time, processor utilization, and server configuration with competing results. It also reviews Sun\u2019s ERP announcements and Aberdeen\u2019s expectation of further performance and sales success.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20020406211037/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap_print.html",
+      "sha1": "de8bfd65579dc0cd9d32896f05181fbe32e37b41"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20000425070448/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html",
+      "sha1": "96a0114753ee0b9882dc362bbec23291292803d1"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20000623132533/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html",
+      "sha1": "6065b0d1f3577216185a1ac7b782777f91ea9b19"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20000829120729/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html",
+      "sha1": "326920412dcd50cb5b48e652f6c9afff0644a3cb"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20001009175314/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html",
+      "sha1": "35e540cff6ea1492623ebbeb29f2aba637d8445d"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20001117074000/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html;$sessionid$RKQIYJQAAAZIZAMTA1FU45Q",
+      "sha1": "cfdc11e5f9dee7765d30400bea96cb1e2d36d631"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20010219154343/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html",
+      "sha1": "4d3624ca49d75d481943fb0cf4fbd7afbb497eff"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20010627140604/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html",
+      "sha1": "8a280de304711f37aef53bb87592afcd66bd4080"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20010904222239/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html",
+      "sha1": "ca7abd58541ca4333c434699a0cf0048dc50a42c"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20011105090716/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html",
+      "sha1": "08c69fdbe3e85c51ddb76e893672e20b7849eecb"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20010107051100/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html;$sessionid$2CXRBPIAAAEZLAMTA1FU4GQ",
+      "sha1": "48339ee5952d9a8705e282ea607282a06c2988eb"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20010108091200/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html;$sessionid$3MGKYAQAAG1SJAMTA1LU4GQ",
+      "sha1": "2d83fc6adde7c82efcfdb77df80c2f2b85e6221c"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20010111041600/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html;$sessionid$3Y0FXUAAAIIFRAMTA1LU3NQ",
+      "sha1": "9ef5affa98ca1aad31db14e71f66c06d829f8a0d"
+    },
+    {
+      "title": "Sun Eclipses the Competition with SAP R/3 Benchmark Result of 14,400 SD Users",
+      "path": "https://web.archive.org/web/20020217061254/http://www.sun.com:80/servers/highend/10000/performance/oltp/aberdeengroupsap.html",
+      "sha1": "4073a4446032b6b8af0b53b1d35aa83a00e9ebf6"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

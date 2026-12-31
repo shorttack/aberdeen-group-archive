@@ -1,0 +1,12 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","ibm-as-400-java-strategy-three-keys-to-t-9064ef"
+"as400","IBM AS/400","midrange computing","IBM","late-1980s to 1990s","legacy-supported","legacy-supported","AS/400 E70 TPC-A price-performance 77% more expensive than E10 model; price-performance curve significantly less flat than VAX.
+---
+[merged from as400-platform] Named as production-quality enterprise platform that Microsoft products are positioned to replace.
+---
+[merged from ibm-as400] Entry level ~$8,000; OS/400 V3R6/V3R7 Year 2000 compliant; evolved to iSeries (2000), System i (2006), IBM Power Systems running IBM i (2008-present)
+---
+[merged from t89-01] Aberdeen rated AS/400 as immature in 1989: lacking C compiler, 1MB program limit, journaling reduces TPS by up to 60%.","ibm-as-400-java-strategy-three-keys-to-t-9064ef"
+"ibm-northstar-processor","IBM Northstar processor","hardware","IBM","","","unknown","Added 2026-12-31 from ibm-as-400-java-strategy-three-keys-to-t-9064ef","ibm-as-400-java-strategy-three-keys-to-t-9064ef"
+"jbob","jBOB","application","IBM","","","unknown","Added 2026-12-31 from ibm-as-400-java-strategy-three-keys-to-t-9064ef","ibm-as-400-java-strategy-three-keys-to-t-9064ef"
+"pbob","pBOB","application","IBM","","","unknown","Added 2026-12-31 from ibm-as-400-java-strategy-three-keys-to-t-9064ef","ibm-as-400-java-strategy-three-keys-to-t-9064ef"

@@ -1,0 +1,42 @@
+{
+  "name": "suns-erp-momentum-strengthened-by-midran-e467c4",
+  "title": "Sun\u2019s ERP Momentum Strengthened By Midrange Server and Alliance Initiatives",
+  "description": "This Aberdeen brief evaluates Sun Microsystems\u2019 growing role as an ERP platform supplier, emphasizing its midrange Enterprise servers, Solaris 2.6, benchmark results, partner relationships, and service support. It assembles growth figures and customer and partner evidence involving SAP, Baan, PeopleSoft, and Oracle to assess Sun\u2019s position in ERP computing.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sun\u2019s ERP Momentum Strengthened By Midrange Server and Alliance Initiatives",
+      "path": "https://web.archive.org/web/20000817032510/http://www.sun.com:80/servers/aberdeen-erp.ps",
+      "sha1": "e467c45934800bf72e32e405f0c0fed943868736"
+    },
+    {
+      "title": "Sun\u2019s ERP Momentum Strengthened By Midrange Server and Alliance Initiatives",
+      "path": "https://web.archive.org/web/20030221095014/http://www.sun.com:80/servers/aberdeen-erp.ps?DMW_FORMAT=pdf",
+      "sha1": "1918a8156a9e2f251c2299861d9315c55601218a"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -12,7 +12,7 @@ The brief describes Eprise’s Participant Server as an out-of-the-box solution 
 
 ## Records
 
-`data/observations.csv` has 4 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 4 claims. Each rests on words quoted from the source, given in `notes` and checked by script. The study is not scorable for prescience: it has 2 forecasts, judgments or advice, and a rating needs at least 3.
 
 ## Rights
 

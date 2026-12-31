@@ -1,0 +1,14 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"ibm-lpar-logical-partitioning","IBM LPAR (logical partitioning)","platform","IBM","","","unknown","Added 2026-12-31 from sun-fire-v480-and-v880-servers-offer-sig-3de2a2","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"
+"ibm-p630","IBM p630","platform","IBM","","","unknown","Added 2026-12-31 from sun-fire-v480-and-v880-servers-offer-sig-3de2a2","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"
+"ibm-p650","IBM p650","platform","IBM","","","unknown","Added 2026-12-31 from sun-fire-v480-and-v880-servers-offer-sig-3de2a2","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"
+"linux-for-pseries","Linux for pSeries","operating-system","IBM","","","unknown","Added 2026-12-31 from sun-fire-v480-and-v880-servers-offer-sig-3de2a2","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"
+"project-orion","Sun Project Orion","platform","Sun Microsystems","2002-2004","emerging","obsolete","Internal Sun initiative for grid/utility computing","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"
+"solaris","Sun Solaris OS","platform","Sun Microsystems -> Oracle","1992-present","emerging","legacy-supported","Established as production-ready OS in 1995; Solaris 9 (64-bit UltraSPARC) transition anticipated for 1996","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"
+"sun-n1","Sun N1 Grid Architecture","framework","Sun Microsystems","2002-2008","emerging","obsolete","Foreshadowed modern cloud/SDI; discontinued after Oracle acquisition","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"
+"sun-one-middleware","Sun ONE middleware","middleware","Sun","","","unknown","Added 2026-12-31 from sun-fire-v480-and-v880-servers-offer-sig-3de2a2","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"
+"sun-v880","Sun Fire V880","platform","Sun Microsystems","2001-2005","mature","retired","Mapped to iSeries 820","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"
+"tech-ets-005","DB2 (Database Server)","Relational Database","IBM","1983-present","Growth","Active (IBM Db2; rebranded 2017; Db2 12.1 released 2024)","DB2 became IBM Db2 in 2017. Remains a major enterprise RDBMS for z/OS and distributed platforms.
+---
+[merged from tech-iif-005] DataJoiner and DataPropagator tightly integrated with DB2. DB2 rebranded Db2 in 2017; active.","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"
+"websphere-application-server","WebSphere Application Server","application","IBM","","","unknown","Added 2026-12-29 from websphere-proves-ibm-is-in-touch-with-th-7d9fc4","sun-fire-v480-and-v880-servers-offer-sig-3de2a2"

@@ -12,7 +12,7 @@ This profile describes Computer Associates' Unicenter TNG version 2.2 and the co
 
 ## Records
 
-`data/observations.csv` has 4 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 4 claims. Each rests on words quoted from the source, given in `notes` and checked by script. The study is not scorable for prescience: it has 1 forecast, judgment or piece of advice, and a rating needs at least 3.
 
 ## Rights
 

@@ -1,0 +1,37 @@
+{
+  "name": "sun-fire-v480-and-v880-servers-offer-sig-3de2a2",
+  "title": "Sun Fire V480 and V880 Servers Offer Significant Cost Savings over IBM p630 and p650 Servers",
+  "description": "This white paper compares Sun Fire V480 and V880 servers with IBM p630, p650, and x440 servers, focusing on purchase and upgrade costs, standard features, software, compatibility, and logical partitioning. It argues that Sun servers offer advantages in cost and complexity, and discloses that Sun underwrote the research.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sun Fire V480 and V880 Servers Offer Significant Cost Savings over IBM p630 and p650 Servers",
+      "path": "https://web.archive.org/web/20031004165053/http://www.sun.com:80/servers/entry/docs/aberdeen_ibm_wp.pdf",
+      "sha1": "3de2a2700ee0581e65dc24ba694fc1b4ee3add84"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

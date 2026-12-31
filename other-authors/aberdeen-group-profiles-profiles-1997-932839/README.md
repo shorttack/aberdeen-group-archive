@@ -12,7 +12,7 @@ A dated directory of Aberdeen Group profiles published in 1997, listing companie
 
 ## Records
 
-`data/observations.csv` has 5 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 5 claims. Each rests on words quoted from the source, given in `notes` and checked by script. The study is not scorable for prescience: it has no forecasts, judgments or advice, and a rating needs at least 3.
 
 ## Rights
 

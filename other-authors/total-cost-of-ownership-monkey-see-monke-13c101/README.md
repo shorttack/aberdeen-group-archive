@@ -12,7 +12,7 @@ The page summarizes debate over total cost of ownership (TCO) for networked PCs 
 
 ## Records
 
-`data/observations.csv` has 4 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 4 claims. Each rests on words quoted from the source, given in `notes` and checked by script. The study is not scorable for prescience: it has no forecasts, judgments or advice, and a rating needs at least 3.
 
 ## Rights
 

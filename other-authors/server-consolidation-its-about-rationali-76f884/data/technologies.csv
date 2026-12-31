@@ -1,0 +1,10 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"microsoft-windows-nt","Microsoft Windows NT","operating-system","Microsoft","1993-2000","scaling-challenged","legacy-superseded","Subject of scalability critique; author says 'Not There' for enterprise
+---
+[merged from microsoft-nt] 1991 Aberdeen Logan deck forecasts MS-NT by 1994","server-consolidation-its-about-rationali-76f884"
+"netfinity","IBM NetFinity","application","IBM","1995-2002","emerging","obsolete","Systems management component included in OS/2 Warp Server","server-consolidation-its-about-rationali-76f884"
+"rs6000-sp","IBM RS/6000 SP (Scalable PowerParallel)","mpp-hardware","IBM","1993-2002","emerging","RS/6000 SP evolved into IBM Blue Gene and later HPC platforms","lifecycle_note=RS/6000 SP evolved into IBM Blue Gene and later HPC platforms; standard_body=IBM; introduced_approx=1993; role=enabling
+---
+[merged from ibm-rs6000-sp] Primary competitor to HP EPS; single-processor nodes only; IBM executives described as 'not-yet-ready-for-production'
+---
+[merged from TECH-S4-011] IBM's MPP architecture; Aberdeen criticized as overly expensive for typical HPTC. Evolved into IBM Blue Gene and Power Systems; defeated Kasparov in chess (Deep Blue).","server-consolidation-its-about-rationali-76f884"

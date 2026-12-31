@@ -1,0 +1,23 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"as-400-client-access","AS/400 Client Access","application","IBM","","","unknown","Added 2026-12-31 from ibm-as-400-integrated-pc-server-intellig-d94fc6","ibm-as-400-integrated-pc-server-intellig-d94fc6"
+"backup-exec","Backup Exec","application","Seagate","","","unknown","Added 2026-12-31 from ibm-as-400-integrated-pc-server-intellig-d94fc6","ibm-as-400-integrated-pc-server-intellig-d94fc6"
+"datapropagator","DataPropagator","replication-tool","","","legacy","DataPropagator functionality absorbed into IBM InfoSphere Data Replication and IBM Data Replication products","lifecycle_note=DataPropagator functionality absorbed into IBM InfoSphere Data Replication and IBM Data Replication products; standard_body=IBM; introduced_approx=1993; role=related","ibm-as-400-integrated-pc-server-intellig-d94fc6"
+"ibm-mqseries","IBM MQSeries (IBM MQ)","application","IBM","1993-present","emerging","active","Renamed IBM MQ in 2014; Aberdeen identifies as leading Commercial Messaging product; supports multithreading, assured once-and-only-once delivery, CICS/Tuxedo/Encina integration
+---
+[merged from mq-series] Message queuing product; widely popular; criticized in 1998 for inadequate admin/dev tools
+---
+[merged from tech-ets-001] Launched 1993; renamed WebSphere MQ 2002; renamed IBM MQ 2014. Active as of 2026. One of the most durable enterprise middleware products.
+---
+[merged from tech-iif-004] Also featured in Information Integration family for data movement. Renamed WebSphere MQ 2002; IBM MQ 2014. Active through 2026.","ibm-as-400-integrated-pc-server-intellig-d94fc6"
+"integrated-pc-server","IBM Integrated PC Server (FSIOP)","platform","IBM","1994-2002","emerging","obsolete","Intel Pentium Pro 200MHz board in AS/400 slot; original name FSIOP ('fizzy-op')","ibm-as-400-integrated-pc-server-intellig-d94fc6"
+"netfinity","IBM NetFinity","application","IBM","1995-2002","emerging","obsolete","Systems management component included in OS/2 Warp Server","ibm-as-400-integrated-pc-server-intellig-d94fc6"
+"novell-netware","Novell NetWare / IntranetWare","operating-system","Novell","1983-present","dominant-lan","legacy-unsupported","Dominant workgroup network OS; RISC/Unix suppliers required to provide NetWare interoperability support
+---
+[merged from netware] Long-dominant NOS; IntranetWare version incorporating Internet/extranet connectivity; threatened by NT 5.0.","ibm-as-400-integrated-pc-server-intellig-d94fc6"
+"t3-01","Windows NT Server","Server Operating System","Microsoft","wintel-server","growth","succeeded","Evolved to Windows 2000 Server, Windows Server 2003/2008/2012/2019/2022. Became dominant enterprise OS.
+---
+[merged from TECH-WINNT] Windows NT Server 3.51/4.0 drove Novell displacement; evolved to Windows 2000/2003/2008 Server.
+---
+[merged from TECH-WNT-SRV] Deployed as sole OS for LAN server, application server, database server, and communications server at the Company. NT 4.0 was current version. Significant scalability and stability problems documented.
+---
+[merged from t2-09] Aberdeen dismissed NT for enterprise production workloads in 1997. NT evolved to Windows 2000/Server 2003 which gained significant enterprise traction.","ibm-as-400-integrated-pc-server-intellig-d94fc6"

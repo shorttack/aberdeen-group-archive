@@ -1,0 +1,107 @@
+{
+  "name": "client-server-benchmarks-ibm-sets-the-st-9a5a38",
+  "title": "Client/Server Benchmarks: IBM Sets the Standard",
+  "description": "This Technology Viewpoint describes IBM\u2019s Client/Server Benchmark, which combines transaction processing, decision support, and file-serving workloads in a fat-client/server environment. It reports initial IBM-sponsored tests comparing IBM\u2019s AS/400 30S with Compaq and Hewlett-Packard systems, assesses the benchmark\u2019s design and results, and argues for industry adoption.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112145443/http://www.as400.ibm.com:80/aberdeen/ibmvupnt.htm",
+      "sha1": "9a5a387ec000fc7e24da91e8337c6d9fd56000b9"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112165500/http://www.as400.ibm.com:80/aberdeen/execsumm.htm",
+      "sha1": "aa134c02c669f528488d219aeeaa375d1e2b13fe"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112165512/http://www.as400.ibm.com:80/aberdeen/gap.htm",
+      "sha1": "c1ac8b444cfc99dcf821a2bef38453b260343b74"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112165521/http://www.as400.ibm.com:80/aberdeen/basis.htm",
+      "sha1": "2af67a6ac24c9a3e045cd14b08d3c4671ecbfe04"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112192440/http://www.as400.ibm.com:80/aberdeen/table1.htm",
+      "sha1": "4f7cc2187d99af1a46b5597d297e43b450720098"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112165529/http://www.as400.ibm.com:80/aberdeen/standard.htm",
+      "sha1": "f5ffb505b366ab58346f7499f5030e7db69f9204"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112165541/http://www.as400.ibm.com:80/aberdeen/portable.htm",
+      "sha1": "f83bd53a80fe901d0912dce99baaf910c3a55524"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112165552/http://www.as400.ibm.com:80/aberdeen/results.htm",
+      "sha1": "c5ffceb4c35932826f196ac4580c0dcfbbfedda7"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112192509/http://www.as400.ibm.com:80/aberdeen/table2.htm",
+      "sha1": "82f79286a389c0ca89ce4e005d4bc688eeb5e449"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112165614/http://www.as400.ibm.com:80/aberdeen/winner1.htm",
+      "sha1": "1fa3d3d972f821a0ca7e5fac8519931607e47101"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112192531/http://www.as400.ibm.com:80/aberdeen/table3.htm",
+      "sha1": "6acd35f97ee026fc60865da2881de1d51891833e"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970113013115/http://www.as400.ibm.com:80/QDLS/400home/aberdeen/winner2.htm",
+      "sha1": "9cc0f06b4415ffb4e2c37b1db43252bb5f9dd55a"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970112192548/http://www.as400.ibm.com:80/aberdeen/table4.htm",
+      "sha1": "e5324668a13d1405d427a45b08eb44501973d4aa"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970113013152/http://www.as400.ibm.com:80/QDLS/400home/aberdeen/next.htm",
+      "sha1": "b95a2e109cf0e3a6b97aa908cfd77749db736157"
+    },
+    {
+      "title": "Client/Server Benchmarks: IBM Sets the Standard",
+      "path": "https://web.archive.org/web/19970113013209/http://www.as400.ibm.com:80/QDLS/400home/aberdeen/cnclusns.htm",
+      "sha1": "3b494e79ec5fe835b1d748ca21f778c2a67344f3"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

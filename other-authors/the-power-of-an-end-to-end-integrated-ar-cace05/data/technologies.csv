@@ -1,0 +1,17 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"JAVA","Java Programming Language","programming language","Sun Microsystems","mid-1990s","emerging","mature","Aberdeen notes Java is limited by language/class library constraints for complex OLTP in 1996; prediction was accurate for the era.","the-power-of-an-end-to-end-integrated-ar-cace05"
+"as400e-series","IBM AS/400e Series","platform","IBM","1997-2000","mature","legacy-supported","Rebranded AS/400 with 12-way 64-bit PowerPC SMP; renamed eServer iSeries in 2000, System i 2006, Power Systems 2008","the-power-of-an-end-to-end-integrated-ar-cace05"
+"db2-universal-database","IBM DB2 Universal Database Version 5.0","application","IBM","1997-present","growing","legacy","Combines parallel-scalable and replication products with core ORDBMS; Extender technology for complex/UDTs; Data Joiner and Data Propagator; Java/Internet support","the-power-of-an-end-to-end-integrated-ar-cace05"
+"dsd-engage","DSD engage","application","Clear Technologies","","","unknown","Added 2026-12-31 from the-power-of-an-end-to-end-integrated-ar-cace05","the-power-of-an-end-to-end-integrated-ar-cace05"
+"dsd-ezmerchant","DSD ezMerchant","application","Binary Tree","","","unknown","Added 2026-12-31 from the-power-of-an-end-to-end-integrated-ar-cace05","the-power-of-an-end-to-end-integrated-ar-cace05"
+"eai","Enterprise Application Integration (EAI)","application","various (webMethods/TIBCO/Vitria/SeeBeyond)","1990s-2000s","emerging","displaced-by-api-economy","EAI platforms named as part of the integration technology market explosion across 2000-2006, alongside ETL tools, data quality software, MDM systems, and SOA infrastructure.
+---
+[merged from eai-general] Listed as key enterprise integration technology alongside SOA, ETL, B2BI, EII, XML, CORBA.
+---
+[merged from eai-technology] EAI market $2.2B (2002) growing to $3.0B (2004); many ETL tools packaged as part of EAI; Aberdeen segments EAI as complementary to EII
+---
+[merged from enterprise-application-integration] Application integration as 'duct tape, chewing gum, and string'; being replaced by SOA-based approaches
+---
+[merged from enterprise-application-integration-eai] Traditional EAI/EII players: IONA, Informatica, iWay, FusionWare, Sterling Commerce, SUN/SeeBeyond, TIBCO, webMethods. Good entrenchment; speed and cost of implementations challenged by SOA pioneers.","the-power-of-an-end-to-end-integrated-ar-cace05"
+"net-commerce","IBM Net.Commerce","application","IBM","1997-present","emerging","legacy","Catalog-centric internet sales suite; connectivity to CICS MQ Series and ERP; mid-range; Aberdeen sees rapid acceptance","the-power-of-an-end-to-end-integrated-ar-cace05"
+"windows-nt","Windows NT Server/Workstation","Web Extension/Middleware","Digital Equipment Corporation","Windows NT 3.51","mature-EOL-approaching","Windows NT 3.5 end of life 2001; NT kernel architecture evolved through Windows 2000, XP, and into all modern Windows versions.","Windows NT 3.51 mentioned as a supported server and client platform for Oracle InterOffice. NT kernel architecture evolved into Windows 2000, XP, and all modern Windows versions; NT 3.51 itself obsolete. | Successor: Windows Server 2025","the-power-of-an-end-to-end-integrated-ar-cace05"

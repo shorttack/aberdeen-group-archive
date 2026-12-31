@@ -1,0 +1,42 @@
+{
+  "name": "the-power-of-an-end-to-end-integrated-ar-cace05",
+  "title": "The Power of an End-to-End Integrated Architecture to Leverage an E-Business Strategy",
+  "description": "Aberdeen evaluates IBM's AS/400e as a platform for Internet and e-Business strategies, highlighting its reliability, scalability, back-office integration, Java support, and administrative simplicity. The summary judges it well positioned for emerging Internet Application Architecture needs and particularly recommends that small and midsize businesses consider it.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Power of an End-to-End Integrated Architecture to Leverage an E-Business Strategy",
+      "path": "https://web.archive.org/web/20000303120622/http://www.as400.ibm.com:80/conslt/intarch.htm",
+      "sha1": "cace0533927244f46f6e37bf84e671c536991794"
+    },
+    {
+      "title": "The Power of an End-to-End Integrated Architecture to Leverage an E-Business Strategy",
+      "path": "https://web.archive.org/web/20000824084019/http://www.as400.ibm.com:80/conslt/intarch_1.htm",
+      "sha1": "888f4fab9dd88ec13212bf1ee9da45f1cc3e40d1"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "ibm-as-400-integrated-pc-server-intellig-d94fc6",
+  "title": "IBM AS/400 Integrated PC Server: Intelligently Engineering NT Integration To Meet Real IS Requirements",
+  "description": "This publication examines IBM\u2019s Windows NT Server Integrated PC Server for the AS/400, including its hardware configuration, operating-system support, administration, backup, and data-integration capabilities. It compares the integrated server with standalone PC servers and discusses uses in smaller enterprises and geographically distributed sites, including Aberdeen\u2019s expectations for future deployments.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IBM AS/400 Integrated PC Server: Intelligently Engineering NT Integration To Meet Real IS Requirements",
+      "path": "https://web.archive.org/web/20000303151815/http://www.as400.ibm.com:80/conslt/ntaberd.htm",
+      "sha1": "d94fc615b60ec6028a503d6c23452ed66fca4af9"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -12,7 +12,7 @@ The brief warns that the lack of anti-virus software for Palm Pilots and Windows
 
 ## Records
 
-`data/observations.csv` has 2 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 2 claims. Each rests on words quoted from the source, given in `notes` and checked by script. The study is not scorable for prescience: it has 1 forecast, judgment or piece of advice, and a rating needs at least 3.
 
 ## Rights
 

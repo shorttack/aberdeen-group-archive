@@ -1,0 +1,57 @@
+{
+  "name": "server-consolidation-its-about-rationali-76f884",
+  "title": "Server Consolidation: It's about Rationalizing the Architecture",
+  "description": "The profile presents server consolidation as part of a broader effort to rationalize enterprise architecture, emphasizing adaptable design, network infrastructure, support costs, and systems integration. It sets out four consolidation approaches and their trade-offs, then evaluates IBM services and offerings as an example of supplier-user architectural-design partnership.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Server Consolidation: It's about Rationalizing the Architecture",
+      "path": "https://web.archive.org/web/20010106235400/http://www.as400.ibm.com:80/conslt/aberdeen2.htm",
+      "sha1": "76f884d7fb92f183b4b9125238855a29e26b30c2"
+    },
+    {
+      "title": "Server Consolidation: It's about Rationalizing the Architecture",
+      "path": "https://web.archive.org/web/20010214234057/http://www.as400.ibm.com:80/conslt/aberdeen2_1.htm",
+      "sha1": "a91265c3383983deea4946c108603dae8c4f42df"
+    },
+    {
+      "title": "Server Consolidation: It's about Rationalizing the Architecture",
+      "path": "https://web.archive.org/web/20010214235809/http://www.as400.ibm.com:80/conslt/aberdeen2_2.htm",
+      "sha1": "b3a6cdd92563b53c9222b994221b0b789fbaa916"
+    },
+    {
+      "title": "Server Consolidation: It's about Rationalizing the Architecture",
+      "path": "https://web.archive.org/web/20010214235314/http://www.as400.ibm.com:80/conslt/aberdeen2_3.htm",
+      "sha1": "9e4a82b21026bda6d5fe397e57c299077df523c8"
+    },
+    {
+      "title": "Server Consolidation: It's about Rationalizing the Architecture",
+      "path": "https://web.archive.org/web/20000929212401/http://www.as400.ibm.com:80/conslt/aberdeen2.htm",
+      "sha1": "e3336997b199272e55616f47ae1f9603346b17a2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

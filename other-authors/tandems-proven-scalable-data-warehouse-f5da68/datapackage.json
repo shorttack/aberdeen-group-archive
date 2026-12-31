@@ -1,0 +1,37 @@
+{
+  "name": "tandems-proven-scalable-data-warehouse-f5da68",
+  "title": "Tandem\u2019s Proven Scalable Data Warehouse",
+  "description": "This profile examines Tandem\u2019s Himalaya parallel systems and integrated software as platforms for large-scale data warehouses, describing their scalability, query processing, availability, and pricing. It compares Tandem with AT&T GIS, IBM, and other suppliers, and reviews Tandem\u2019s partnerships, financial results, and prospects in the data warehouse market.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tandem\u2019s Proven Scalable Data Warehouse",
+      "path": "https://web.archive.org/web/19970126175209/http://www.tandem.com:80/INFOCTR/PDF/ARTICLES/ABERPRF.pdf",
+      "sha1": "f5da683c276d8bafbd699992431e31dfa789b09c"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

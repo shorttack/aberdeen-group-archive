@@ -12,7 +12,7 @@ Aberdeen examines why organizations were replacing VAX, AS/400, and HP/3000 syst
 
 ## Records
 
-`data/observations.csv` has 15 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 15 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 7 of them have been scored for prescience against searched, cited evidence, and the study is rated medium. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

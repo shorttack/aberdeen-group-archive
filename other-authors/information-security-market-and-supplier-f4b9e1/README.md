@@ -11,7 +11,7 @@ Aberdeen Group slide deck analyzing the information security market and supplier
 
 ## Records
 
-`data/observations.csv` has 23 records. Each was extracted by a local language model and kept only if the words it rests on were found exactly in the source; those words are in the `notes` column. Records have not been scored for prescience.
+`data/observations.csv` has 23 records. Each was extracted by a local language model and kept only if the words it rests on were found exactly in the source; those words are in the `notes` column. 5 claims have been scored for prescience against searched, cited evidence, and the study is rated high. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Source
 

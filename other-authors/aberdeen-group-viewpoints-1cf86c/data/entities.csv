@@ -8,7 +8,31 @@
 ---
 [merged from baan-corporation] Founded Barneveld Netherlands 1978; went public 1995; peaked ~$3B market cap 1997; 7 consecutive quarterly losses 1998-1999; sold to Invensys for $700M June 2000; Invensys sold to SSA Global for $135M June 2003; SSA merged into Infor 2006","aberdeen-group-viewpoints-1cf86c"
 "broadvision","BroadVision, Inc.","company","Enterprise Software / e-Commerce","active","BVSN (NASDAQ)","1993-present","Founded 1993 by Pehong Chen; IPO 1996; stock peaked at $26B market cap in 2000; struggled post dot-com crash; acquired by ESW Capital (private equity) in May 2020; still operating as of 2024 (NASDAQ: BVSN).","aberdeen-group-viewpoints-1cf86c"
-"digital-pathworks","Digital (PathWorks)","company","networking-software","discontinued","[none]","1985-1998","Listed as legacy NOS; discontinued with DEC acquisition by Compaq","aberdeen-group-viewpoints-1cf86c"
+"digital-equipment-corporation","Digital Equipment Corporation (DEC)","hardware-vendor","computer-hardware-software-services","dissolved","Compaq (1998); HP (2002)","1957-1998","role_in_study=primary-subject; status_notes=Acquired by Compaq in 1998; Compaq subsequently acquired by HP in 2002. DEC brand retired.; hq_location=Nashua, NH; source_url=https://en.wikipedia.org/wiki/Digital_Equipment_Corporation; status_at_pub=active; status_current=acquired
+---
+[merged from ENT-S2-001] Acquired by Compaq for $9.6B in June 1998 (then-largest tech acquisition). Compaq acquired by HP in 2002. Alpha processor IP sold to Intel in 2001.
+---
+[merged from ENT-S4-001] Acquired by Compaq for $9.6B in June 1998. Alpha architecture discontinued 2001-2004. HPTC group dissolved.
+---
+[merged from ENT-SGI-004] Competing TPC-C benchmark participant with AlphaServer 8400 5/350; acquired by Compaq in 1998
+---
+[merged from dec-corporation] XCON expert system (1980-1993); alias for digital-equipment-corporation used in Thread 1 observations
+---
+[merged from dec-digital-equipment] Listed in chart 1 supermini/transaction-processing competitive set
+---
+[merged from digital-equipment] $13B supplier; professional services = 40% of revenue ($5.4B); being bought by Compaq for systems integration expertise and sales force; Maynard MA; number three OEM in professional services
+---
+[merged from digital-equipment-corp] DEC's Alpha/OSF1 was 5th Unix attempt in 5 years; Aberdeen strongly recommended against DEC for Hercules; DEC acquired by Compaq for $9.6B in 1998 — outcome validated Aberdeen's concerns
+---
+[merged from e1-05] Key Forte distribution partner. Acquired by Compaq in 1998; Compaq merged with HP in 2002.
+---
+[merged from e2-05] AlphaServer TruCluster cited; DEC strategy described as NT-focused which hampered UNIX sales.
+---
+[merged from e3-07] $15B revenue in 1997. Acquired by Compaq for $9.6B in June 1998.
+---
+[merged from enc-05] Major competitor in manufacturing and distributed OLTP.
+---
+[merged from dec] Primary publisher and subject; headquartered in Maynard MA; Peter S. Kastner led Marketing and the DECtp product work documented in this journal","aberdeen-group-viewpoints-1cf86c"
 "hewlett-packard","Hewlett-Packard Company","hardware-vendor","Consumer Electronics / IT Hardware","active (split: HP Inc. / HPE 2015)","HP Inc. (consumer/PC) and Hewlett Packard Enterprise (enterprise), split November 2015","1939-present","Named as conspicuously absent from vertical SOA competitive landscape: 'Missing from this competitive playing field to date is HP, which has had outstanding vertical process models on the shelf for three years and now, with the new SOA infrastructure from the Mercury Interactive acquisition, is in a better position to enter the next-generation application space than ever before.' Use existing entity ID. | Source: HP Inc. and Hewlett Packard Enterprise both active after 2015 split. Original HP active as multiple successor entities.
 ---
 [merged from ENT-DOT-005] Major CORBA ecosystem participant in the late 1990s

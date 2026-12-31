@@ -12,7 +12,7 @@ The paper presents storage networking as the basis for a server-independent, ent
 
 ## Records
 
-`data/observations.csv` has 11 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 11 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 11 of them have been scored for prescience against searched, cited evidence, and the study is rated high. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

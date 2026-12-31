@@ -12,7 +12,7 @@ This brief argues that Intel-based multiprocessor workstations offer measurable 
 
 ## Records
 
-`data/observations.csv` has 14 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 14 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 6 of them have been scored for prescience against searched, cited evidence, and the study is rated medium. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

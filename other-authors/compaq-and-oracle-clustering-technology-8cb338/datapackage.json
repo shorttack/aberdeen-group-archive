@@ -1,8 +1,8 @@
 {
-  "name": "compaq-and-oracle-clustering-technology-a8628f",
+  "name": "compaq-and-oracle-clustering-technology-8cb338",
   "title": "Compaq and Oracle Clustering Technology: A Dramatic Jump In Real-World Clustering Scalability",
-  "description": "The abstract presents clustering as a response to growing scalability demands from Internet sites, data warehouses, and business-critical packaged applications. It describes DIGITAL TruCluster software and Oracle Parallel Server as offering high-end clustering scalability for enterprise-critical, database-dependent applications.",
-  "created": "2026-12-29",
+  "description": "This profile describes Compaq and Oracle clustering technology built around DIGITAL Alpha systems, DIGITAL UNIX, TruCluster software, and Oracle Parallel Server. It discusses benchmark results, technical features such as data partitioning and Fibre Channel support, and use cases including data warehouses, Web sites, and packaged applications.",
+  "created": "2026-12-31",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -12,8 +12,8 @@
   "sources": [
     {
       "title": "Compaq and Oracle Clustering Technology: A Dramatic Jump In Real-World Clustering Scalability",
-      "path": "https://web.archive.org/web/19981207070428/http://www.aberdeen.com:80/research/abstract/98050138.htm",
-      "sha1": "a8628f5ecd3a2370a8362cecedd9d498ca102697"
+      "path": "https://web.archive.org/web/19990224131801/http://www.alliance.digital.com:80/alliances/oracle/aberdeen/",
+      "sha1": "8cb338b0ee475b82a12b4c05818a6dc0cdf96e47"
     }
   ],
   "resources": [

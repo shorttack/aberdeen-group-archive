@@ -1,0 +1,37 @@
+{
+  "name": "digitals-personal-workstation-extending-e8bb06",
+  "title": "DIGITAL\u2019s Personal Workstation: Extending a Major Market Advantage",
+  "description": "Aberdeen profiles Digital Equipment Corporation\u2019s second-generation NT-based Personal Workstations, covering their processor platforms, graphics, integrated features, software, and distribution strategy. The profile compares Digital\u2019s position with competitors and describes the product\u2019s target markets, pricing, upgradeability, and channel support.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DIGITAL\u2019s Personal Workstation: Extending a Major Market Advantage",
+      "path": "https://web.archive.org/web/19970209003234/http://www.workstation.digital.com:80/events/Aberdeen/body.html",
+      "sha1": "e8bb0630595ba6791894c07d6ebd4223cb67308c"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

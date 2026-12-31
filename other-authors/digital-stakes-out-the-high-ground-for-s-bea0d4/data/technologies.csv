@@ -1,0 +1,17 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"alpha-processor","Digital Alpha Microprocessor","platform","Digital Equipment Corporation","1992-2004","emerging","obsolete","10-50% performance advantage over Intel for floating-point NT workstations; future uncertain post-Compaq merger","digital-stakes-out-the-high-ground-for-s-bea0d4"
+"alpha-server","AlphaServer","platform","Compaq","1994-2007","mature","obsolete","64-bit RISC server line based on Alpha ISA; HP ended Alpha development post-acquisition","digital-stakes-out-the-high-ground-for-s-bea0d4"
+"availability-to-promise-atp-server","Availability-to-Promise (ATP) server","application","SAP","","","unknown","Added 2026-12-31 from digital-stakes-out-the-high-ground-for-s-bea0d4","digital-stakes-out-the-high-ground-for-s-bea0d4"
+"digital-unix","Digital Unix (Tru64)","platform","Digital Equipment Corp -> Compaq","1993-1999","mature","obsolete","64-bit Unix for high-end decision support and data warehouses; renamed Tru64 UNIX after Compaq acquisition","digital-stakes-out-the-high-ground-for-s-bea0d4"
+"ia-64","Intel IA-64 Architecture (Merced)","platform","Intel/HP","1999-2017","emerging","legacy-unsupported","First 64-bit Intel family; Merced is upcoming; Aberdeen expects 5+ year conversion timeline; key market inflection point
+---
+[merged from ia-64-merced] Microsoft planned 64-bit NT 5.0 for IA-64; Itanium released 2001 but never achieved mass market; discontinued 2021
+---
+[merged from intel-ia64] 64-bit architecture co-developed with HP; scheduled late 1999; Aberdeen predicts 5-year IA-32 to IA-64 transition.
+---
+[merged from t2-05] HP anticipated Merced integration for 1999 V-Class. Merced (Itanium) shipped 2001, not 1999. Itanium ultimately failed to displace x86-64; discontinued 2021.
+---
+[merged from t3-05] HP co-developed Merced with Intel; expected early access advantage. Itanium shipped 2001; discontinued 2021 after failing to displace x86-64.","digital-stakes-out-the-high-ground-for-s-bea0d4"
+"prioris","Prioris","hardware","Digital","","","unknown","Added 2026-12-29 from digital-pulls-an-nt-alphaserver-fast-one-6563db","digital-stakes-out-the-high-ground-for-s-bea0d4"
+"sap-r3","SAP R/3 (mixed applications)","enterprise-suite","SAP AG","1992-present","mainstream","evolved-to-SAP-S4HANA","Three-tier client-server ERP suite; version 3.0 announced for AS/400 September 1995; introduced 1992 | version_in_study=3.0; successor_tech=SAP S/4HANA; status_note=SAP R/3 replaced by SAP ERP (ECC) then SAP S/4HANA; R/3 support ended 2015","digital-stakes-out-the-high-ground-for-s-bea0d4"
+"windows-nt","Windows NT Server/Workstation","Web Extension/Middleware","Digital Equipment Corporation","Windows NT 3.51","mature-EOL-approaching","Windows NT 3.5 end of life 2001; NT kernel architecture evolved through Windows 2000, XP, and into all modern Windows versions.","Windows NT 3.51 mentioned as a supported server and client platform for Oracle InterOffice. NT kernel architecture evolved into Windows 2000, XP, and all modern Windows versions; NT 3.51 itself obsolete. | Successor: Windows Server 2025","digital-stakes-out-the-high-ground-for-s-bea0d4"

@@ -11,7 +11,7 @@ A slide deck from Aberdeen Group presenting an overview of the ERP professional 
 
 ## Records
 
-`data/observations.csv` has 13 records. Each was extracted by a local language model and kept only if the words it rests on were found exactly in the source; those words are in the `notes` column. Records have not been scored for prescience.
+`data/observations.csv` has 13 records. Each was extracted by a local language model and kept only if the words it rests on were found exactly in the source; those words are in the `notes` column. 5 claims have been scored for prescience against searched, cited evidence, and the study is rated medium. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Source
 

@@ -12,7 +12,7 @@ The primer explains ERP as an integrated business software suite that connects i
 
 ## Records
 
-`data/observations.csv` has 26 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 26 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 10 of them have been scored for prescience against searched, cited evidence, and the study is rated high. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

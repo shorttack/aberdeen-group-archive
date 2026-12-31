@@ -12,7 +12,7 @@ Aberdeen examines growing enterprise demand for database access and argues that 
 
 ## Records
 
-`data/observations.csv` has 34 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 34 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 21 of them have been scored for prescience against searched, cited evidence, and the study is rated high. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

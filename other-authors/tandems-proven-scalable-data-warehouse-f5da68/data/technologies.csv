@@ -1,0 +1,16 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"himalaya-k20000","Himalaya K20000","platform","Tandem Computers","","","unknown","Added 2026-12-31 from tandems-proven-scalable-data-warehouse-f5da68","tandems-proven-scalable-data-warehouse-f5da68"
+"massively-parallel-processing","Massively Parallel Processing (MPP)","computer-architecture","Multiple","","","","Record reset 2026-12-23: its fields had described a different technology.","tandems-proven-scalable-data-warehouse-f5da68"
+"nonstop-sql-mp","NonStop SQL/MP","application","Tandem Computers","","","unknown","Added 2026-12-31 from tandems-proven-scalable-data-warehouse-f5da68","tandems-proven-scalable-data-warehouse-f5da68"
+"powerquery-for-the-sp2","POWERquery for the SP2","platform","IBM","","","unknown","Added 2026-12-31 from tandems-proven-scalable-data-warehouse-f5da68","tandems-proven-scalable-data-warehouse-f5da68"
+"tandem-himalaya","Tandem Himalaya","platform","Tandem Computers / Compaq / HPE","1989-","mature","legacy-supported","HPE Integrity NonStop servers are lineal successors; still used in mission-critical finance/telecom
+---
+[merged from himalaya] Tandem's enterprise cluster platform.","tandems-proven-scalable-data-warehouse-f5da68"
+"tandem-himalaya-k10000","Tandem Himalaya K-10000","platform","Tandem Computers","1994-1998","launch","legacy-discontinued","Subject system.","tandems-proven-scalable-data-warehouse-f5da68"
+"teradata-dw","Teradata Data Warehouse","enterprise-suite","","","mature","active","Massively parallel processing data warehouse; spun off from NCR 2007
+---
+[merged from teradata-data-warehouse] NCR's large-scale data warehouse; Teradata spun off from NCR in 2007
+---
+[merged from teradata-warehouse] Enterprise-scale analytic DBMS; Kastner conviction-level endorsement
+---
+[merged from teradata-dbms] Pure database parallel platform cited as an MPP exception.","tandems-proven-scalable-data-warehouse-f5da68"

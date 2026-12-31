@@ -1,0 +1,9 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"georim-atm-gateway","GeoRim ATM gateway","middleware","UB Networks","","","unknown","Added 2026-12-31 from tandem-launches-new-himalayas-for-1995-dc76f1","tandem-launches-new-himalayas-for-1995-dc76f1"
+"integrity-nr","Tandem Integrity NR/FT","platform","tandem-computers","1990s","mature","[DEFERRED]","Tandem's SMP-oriented commercial server line.","tandem-launches-new-himalayas-for-1995-dc76f1"
+"mips-r4400","MIPS R4400","hardware","MIPS Technologies","","","unknown","Added 2026-12-31 from tandem-launches-new-himalayas-for-1995-dc76f1","tandem-launches-new-himalayas-for-1995-dc76f1"
+"nonstop-kernel","NonStop Kernel","operating-system","Tandem Computers","","","unknown","Added 2026-12-31 from tandem-launches-new-himalayas-for-1995-dc76f1","tandem-launches-new-himalayas-for-1995-dc76f1"
+"tandem-4570-disk-subsystem","Tandem 4570 disk subsystem","storage","Tandem Computers","","","unknown","Added 2026-12-31 from tandem-launches-new-himalayas-for-1995-dc76f1","tandem-launches-new-himalayas-for-1995-dc76f1"
+"tandem-himalaya","Tandem Himalaya","platform","Tandem Computers / Compaq / HPE","1989-","mature","legacy-supported","HPE Integrity NonStop servers are lineal successors; still used in mission-critical finance/telecom
+---
+[merged from himalaya] Tandem's enterprise cluster platform.","tandem-launches-new-himalayas-for-1995-dc76f1"

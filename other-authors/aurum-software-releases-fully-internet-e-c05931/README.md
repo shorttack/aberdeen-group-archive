@@ -12,7 +12,7 @@ The profile describes AurumFrontOffice’s redesigned Internet-enabled, componen
 
 ## Records
 
-`data/observations.csv` has 16 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 16 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 4 of them have been scored for prescience against searched, cited evidence, and the study is rated high. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

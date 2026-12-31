@@ -12,7 +12,7 @@ Aberdeen Group predicts that XML, LDAP-enabled directories, and PKI will converg
 
 ## Records
 
-`data/observations.csv` has 4 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 4 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 3 of them have been scored for prescience against searched, cited evidence, and the study is rated low. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

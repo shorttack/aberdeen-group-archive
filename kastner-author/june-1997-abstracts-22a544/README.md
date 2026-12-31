@@ -12,7 +12,7 @@ This collection of June 1997 abstracts summarizes Aberdeen Group white papers an
 
 ## Records
 
-`data/observations.csv` has 32 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 32 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 9 of them have been scored for prescience against searched, cited evidence, and the study is rated medium. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

@@ -1,0 +1,37 @@
+{
+  "name": "digital-stakes-out-the-high-ground-for-s-bea0d4",
+  "title": "Digital Stakes out the High Ground for SAP R/3 on NT",
+  "description": "The report evaluates Digital Equipment Corporation\u2019s SAP R/3 offerings on Windows NT and UNIX across Intel and Alpha systems. It compares performance and scalability, describes Digital\u2019s R/3 services, and considers the implications of the Digital\u2013Intel agreement for the Alpha product family.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Digital Stakes out the High Ground for SAP R/3 on NT",
+      "path": "https://web.archive.org/web/19990504121507/http://www.alliance.digital.com:80/alliances/sap/aberdeen/index.htm",
+      "sha1": "bea0d420db69f88825b02d374dd7f6d6f95311f1"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

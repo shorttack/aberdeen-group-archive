@@ -12,7 +12,7 @@ This collection summarizes Aberdeen viewpoints, white papers, company and produc
 
 ## Records
 
-`data/observations.csv` has 35 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 35 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 11 of them have been scored for prescience against searched, cited evidence, and the study is rated medium. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

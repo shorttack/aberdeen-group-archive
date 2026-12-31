@@ -12,7 +12,7 @@ Aberdeen evaluates the TPC-A, TPC-B, and TPC-C commercial benchmarks amid contro
 
 ## Records
 
-`data/observations.csv` has 27 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 27 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 11 of them have been scored for prescience against searched, cited evidence, and the study is rated high. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

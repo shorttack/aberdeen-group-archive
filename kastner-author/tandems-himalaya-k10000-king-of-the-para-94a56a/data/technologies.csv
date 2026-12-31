@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"tandem-himalaya","Tandem Himalaya","platform","Tandem Computers / Compaq / HPE","1989-","mature","legacy-supported","HPE Integrity NonStop servers are lineal successors; still used in mission-critical finance/telecom
+---
+[merged from himalaya] Tandem's enterprise cluster platform.","tandems-himalaya-k10000-king-of-the-para-94a56a"
+"tandem-himalaya-k10000","Tandem Himalaya K-10000","platform","Tandem Computers","1994-1998","launch","legacy-discontinued","Subject system.","tandems-himalaya-k10000-king-of-the-para-94a56a"

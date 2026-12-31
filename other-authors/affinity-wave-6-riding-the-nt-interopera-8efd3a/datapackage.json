@@ -1,0 +1,37 @@
+{
+  "name": "affinity-wave-6-riding-the-nt-interopera-8efd3a",
+  "title": "Affinity Wave 6: Riding the NT Interoperability Tsunami",
+  "description": "Aberdeen assesses Compaq's Affinity Wave 6 as an NT-OpenVMS interoperability solution, describing its application integration, administration, and file-and-print capabilities. The brief also reviews OpenVMS Galaxy's partitioning features and anticipates that it may support NT instances in the future.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Affinity Wave 6: Riding the NT Interoperability Tsunami",
+      "path": "https://web.archive.org/web/19990429053416/http://www.openvms.digital.com:80/affinity/aberdeen/10981068.htm",
+      "sha1": "8efd3afd019fe9902f2592f37f3b3eb344e5739f"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

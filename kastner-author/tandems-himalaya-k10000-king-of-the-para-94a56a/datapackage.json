@@ -1,0 +1,37 @@
+{
+  "name": "tandems-himalaya-k10000-king-of-the-para-94a56a",
+  "title": "Tandem\u2019s Himalaya K10000: King of the Parallel Mountain",
+  "description": "This Aberdeen Group Product Viewpoint evaluates Tandem\u2019s Himalaya K10000 using its TPC-C benchmark results, scalability, price-performance, architecture, and software interfaces. It judges the system a candidate for large-enterprise transaction processing, decision support, and messaging, while noting limits to its openness and compatibility with other software environments.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tandem\u2019s Himalaya K10000: King of the Parallel Mountain",
+      "path": "https://web.archive.org/web/19970126065456/http://www.tandem.com:80/INFOCTR/PDF/ARTICLES/ABERKING.pdf",
+      "sha1": "94a56a5ff100bf271b9a937152c4e297dc01c1de"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+"entity_id","entity_name","entity_type","sector","status","successor","years_active","notes","study_id"
+"mips-computer","MIPS Computer Systems","company","computing","acquired","Silicon Graphics (1992)","1984-1992","MIPS 3330 in TPC-B chart
+---
+[merged from mips-computer-systems] R4000 64-bit; ACE consortium collapsed; acquired by SGI 1992","tandem-launches-new-himalayas-for-1995-dc76f1"
+"tandem-computers","Tandem Computers Incorporated","hardware-vendor","fault-tolerant computing / hardware","dissolved","Compaq (1997) -> HP (2002) -> HPE NonStop (2015-present)","1974-1997","role_in_study=platform-partner; status_notes=Tandem acquired by Compaq in 1997. Compaq subsequently acquired by HP in 2002.; hq_location=Cupertino, CA; source_url=https://en.wikipedia.org/wiki/Tandem_Computers; status_at_pub=active; status_current=acquired
+---
+[merged from e3-04] Non-Stop fault-tolerant systems. Acquired by Compaq 1997. Tandem handled 70% of world monetary transactions, 66% ATM/credit card, 90% stock transactions. NonStop eventually became HPE NonStop.","tandem-launches-new-himalayas-for-1995-dc76f1"
+"ub-networks","UB Networks (Ungermann-Bass)","company","networking","acquired","Newbridge Networks (1998)","1979-1998","Networking subsidiary of Tandem; originally Ungermann-Bass; acquired by Newbridge Networks for $115M","tandem-launches-new-himalayas-for-1995-dc76f1"

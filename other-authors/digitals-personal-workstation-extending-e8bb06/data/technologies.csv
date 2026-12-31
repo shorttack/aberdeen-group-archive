@@ -1,0 +1,8 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"alpha-processor","Digital Alpha Microprocessor","platform","Digital Equipment Corporation","1992-2004","emerging","obsolete","10-50% performance advantage over Intel for floating-point NT workstations; future uncertain post-Compaq merger","digitals-personal-workstation-extending-e8bb06"
+"clientworks","ClientWorks","application","Digital Equipment Corporation","","","unknown","Added 2026-12-31 from digitals-personal-workstation-extending-e8bb06","digitals-personal-workstation-extending-e8bb06"
+"digital-personal-workstation","Digital Personal Workstation","hardware","Digital Equipment Corporation","","","unknown","Added 2026-12-29 from december-1996-january-1997-abstracts-a52163","digitals-personal-workstation-extending-e8bb06"
+"nfs-maestro","NFS Maestro","application","Hummingbird","","","unknown","Added 2026-12-31 from digitals-personal-workstation-extending-e8bb06","digitals-personal-workstation-extending-e8bb06"
+"nt-workstation","Microsoft NT Workstation","platform","Microsoft","1993-2001","emerging","obsolete","Fat-client PC; 24 MB RAM recommended; $4,900 vs $1,940 for 5250 terminal per study","digitals-personal-workstation-extending-e8bb06"
+"pentium-pro","Intel Pentium Pro (P6)","processor","Intel","1995-1999","emerging","obsolete","Used in Digital's TPC-C record server; next-gen Klamath (266 MHz) and Deschutes (333 MHz) projected","digitals-personal-workstation-extending-e8bb06"
+"powerstorm","PowerStorm","hardware","Digital Equipment Corporation","","","unknown","Added 2026-12-31 from digitals-personal-workstation-extending-e8bb06","digitals-personal-workstation-extending-e8bb06"

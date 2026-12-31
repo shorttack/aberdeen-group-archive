@@ -4,28 +4,28 @@
      DO NOT hand-edit. Do NOT copy these numbers into prose elsewhere —
      link to this file instead. Regenerate after every masters change. -->
 
-_Generated 2026-12-30T20:13:58Z from the master CSVs. The embedding page count is from the wiki's last build._
+_Generated 2026-12-31T14:19:14Z from the master CSVs. The embedding page count is from the wiki's last build._
 
 ## Corpus shape
 | Metric | Count |
 |---|---:|
-| Studies | 1,873 |
-| Observations | 29,414 |
+| Studies | 1,879 |
+| Observations | 29,601 |
 | Entity rows | 2,911 |
-| Technology rows | 4,436 |
+| Technology rows | 4,449 |
 | Decades covered | 6 (1972–2026) |
 
 ## Long-horizon (holistic) prescience
 | Metric | Count |
 |---|---:|
-| Observation-level scores (`_master_prescience_scores.csv`) | 22,447 |
-| Observations carrying a long-horizon score | 22,288 |
-| Verdict enum = high | 336 |
-| Verdict enum = medium | 524 |
-| Verdict enum = low | 43 |
-| Verdict enum = not-applicable | 970 |
-| `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 1,081 |
-| `prescience_mean ≥ 4.2` (tight; 0 and -1 left out; at least 3 evidence-based scores, or 5 older ones) | 335 |
+| Observation-level scores (`_master_prescience_scores.csv`) | 22,816 |
+| Observations carrying a long-horizon score | 22,657 |
+| Verdict enum = high | 354 |
+| Verdict enum = medium | 539 |
+| Verdict enum = low | 45 |
+| Verdict enum = not-applicable | 941 |
+| `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 1,117 |
+| `prescience_mean ≥ 4.2` (tight; 0 and -1 left out; at least 3 evidence-based scores, or 5 older ones) | 353 |
 
 The **enum** is the mean verdict (the scorer makes the call; not hand-overridden). Studies whose
 rationale starts "Evidence rule over" were scored in December 2026 from searched, quoted sources and
@@ -42,4 +42,4 @@ the strictest mean threshold. They measure different things — pick per your qu
 ## Wiki
 | Metric | Count |
 |---|---:|
-| Embedding index pages (bge-m3, 1024-dim) | 10,914 |
+| Embedding index pages (bge-m3, 1024-dim) | 10,933 |

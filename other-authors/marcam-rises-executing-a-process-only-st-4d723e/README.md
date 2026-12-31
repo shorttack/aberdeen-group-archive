@@ -12,7 +12,7 @@ This profile examines Marcam Solutions’ strategy, products, customer base, par
 
 ## Records
 
-`data/observations.csv` has 28 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 28 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 6 of them have been scored for prescience against searched, cited evidence, and the study is rated low. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

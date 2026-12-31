@@ -12,7 +12,7 @@ Aberdeen Group summarizes a survey of R/3 customers who used AcceleratedSAP and 
 
 ## Records
 
-`data/observations.csv` has 7 claims. Each rests on words quoted from the source, given in `notes` and checked by script. They have not been scored for prescience.
+`data/observations.csv` has 7 claims. Each rests on words quoted from the source, given in `notes` and checked by script. 4 of them have been scored for prescience against searched, cited evidence, and the study is rated medium. Scores and evidence are in `_master_prescience_scores.csv`.
 
 ## Rights
 

@@ -1,0 +1,37 @@
+{
+  "name": "tandem-launches-new-himalayas-for-1995-dc76f1",
+  "title": "Tandem Launches New Himalayas for 1995",
+  "description": "This profile reviews Tandem\u2019s second-generation Himalaya launch and enhancements to its Integrity FT and Integrity NR systems, including processor, memory, storage, pricing, and performance details. It also describes Tandem\u2019s integration of ATM gateway functionality into Himalaya and assesses the implications for the company\u2019s products and market position.",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tandem Launches New Himalayas for 1995",
+      "path": "https://web.archive.org/web/19970126065738/http://www.tandem.com:80/INFOCTR/PDF/ARTICLES/TDNWHMPF.pdf",
+      "sha1": "dc76f150b547eda9e63b02af7c7b9aff214ebb41"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

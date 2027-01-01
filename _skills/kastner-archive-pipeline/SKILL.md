@@ -773,9 +773,9 @@ Not for evidence-rule studies (see "Evidence rule"). A full unscored sweep would
 - **v5 quirks that no longer apply**: hardcoded `obs in 492 prepared studies` string; `load_already_scored()` reading only File 1; no `--study-ids` flag.
 - The old "three-file architecture" (File 1 live output / File 2 master / File 3 repo snapshot) is a v5-era mental model. Post-v6+: one master + per-batch output files. "File 3" (a repo snapshot of File 1) is no longer refreshed at all — the CSV that used to sit at `aberdeen-group-archive/prescience_scores_pass_c_cloud_v1.csv` is a frozen forensic artifact from the v5 era.
 
-### Evidence rule (954 studies, December 30, 2026)
+### Evidence rule (982 studies, January 1, 2027)
 
-A study whose `prescience_rationale` starts "Evidence rule over" was scored from searched, quoted sources (`scorer_version` = `evidence_v1`). It needs 3 usable scores, half points are allowed, and the cutoffs are the same (4.2 and 3.0). Pass C and `write_study_verdict_rule_a_v6.py` must not touch these studies. They were written by `scripts/apply_evidence_scores_v3.py` (v2 for the first 762). Never score from a model's memory.
+A study whose `prescience_rationale` starts "Evidence rule over" was scored from searched, quoted sources (`scorer_version` = `evidence_v1`). It needs 3 usable scores, half points are allowed, and the cutoffs are the same (4.2 and 3.0). Pass C and `write_study_verdict_rule_a_v6.py` must not touch these studies. They were written by `scripts/apply_evidence_scores_v3.py` (v2 for the first 762). Never score from a model's memory. From the first batch after January 1, 2027, claims GPT-6.2 Sol finds too little evidence for get a second search by Haiku, through Claude Code, and one more look by Sol; the `rationale` says so. Steps: `_skills/archival-ingest/SKILL.md`, "Scoring". Explanation for readers: `docs/prescience-scoring-guide.md`.
 
 ### Verdict rules (Rule A, all other studies)
 

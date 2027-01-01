@@ -1,205 +1,88 @@
-```Aberdeen Group Research Prescience 1995-2025
-# Prescience Scoring Guide
+# How Prescience Scoring Works
 
-This document explains how prescience is defined and scored in the Archival Ingest Skill, and how it relates to the observations extracted from each study.
+*Updated January 1, 2027. This replaces the February 2026 guide, which described an earlier method.*
 
-## 1. What “Prescience” Means
+Prescience asks one question: **did what the analyst said hold up?** It is separate from importance (how much the study mattered at the time) and relevance (how useful it is now).
 
-Prescience measures how accurate a study’s forward-looking claims turned out to be, based on what actually happened later.
+Each claim gets a score. A study's rating is the average of its claims' scores. Current counts are in [`ARCHIVE_STATS.md`](../ARCHIVE_STATS.md).
 
-- It answers: “Did this study’s predictions about companies, technologies, or markets actually come true?”
-- It is separate from **importance** (how significant the study was at the time) and **relevance** (how useful it remains today).
+## Two methods are in use
 
-## 2. Prescience Rating Scale
+| | Evidence-based | Older |
+|---|---|---|
+| Used for | Most rated studies, since December 2026 | Studies not yet scored again |
+| Basis | Quotations found by searching, checked against their pages | One model's assessment, with no quotations to check |
+| Scored claims needed for a rating | 3 | 5 |
+| How to tell | The study's `prescience_rationale` starts "Evidence rule over" | Any other text |
 
-Each study’s row in `studies.csv` includes two fields related to prescience:
+The rest of this guide describes the evidence-based method, except where it says otherwise.
 
-- `prescience`
-- `prescience_rationale`
+## What gets scored
 
-The allowed values for `prescience` are:
+Forecasts, judgments and advice. Plain facts, product descriptions, and plans or views that belong to someone other than the analyst are not scored.
 
-- `high`
-- `medium`
-- `low`
-- `not-applicable`
+## How a claim is scored
 
-Interpretation:
+1. **Search.** AI models search the web for what happened after the study was published, looking for evidence on both sides. Pages on archive.org are left out, and so are the study itself and the analyst's own later statements.
+2. **Check the quotations.** A script looks for each quotation on the page it came from, word for word. If it is not there, it is not used.
+3. **Three models score the claim:** GPT-6 Luna, MiniMax M3.1 Flash and Muse Ember. Each sees the same quotations and is told to use only those, not its own knowledge. The middle score (the median) counts if at least two of them gave one. With two scores the median can be a half point.
+4. **A stronger model checks the close cases.** If a study averages from 3.5 up to 4.2 on at least three claims, it could be near the "high" line. GPT-6.2 Sol then scores all its claims, and its scores replace the medians.
+5. **A second search, when Sol finds too little evidence.** Claude Haiku searches again for just those claims, told what Sol said was missing. If it finds a new quotation that passes the check, Sol looks once more. There is no third look.
+6. **If Sol still gives no score,** the three-model median stands. If there is no median either, the claim gets 0 and is left out of the average.
 
-- **High**: Most of the study’s important predictions proved correct.
-- **Medium**: Mixed record; some predictions were accurate, others were not.
-- **Low**: Predominantly inaccurate or meaningfully misleading predictions.
-- **Not-applicable**: The study made no forward-looking claims.
+| Score | Meaning |
+|---:|---|
+| 5 | Held up essentially as stated |
+| 4 | Right in direction, with size or timing somewhat off |
+| 3 | Mixed: part right, part wrong |
+| 2 | Mostly wrong |
+| 1 | Contradicted by events |
+| 0 | Not enough evidence, or later events cannot test it |
+| -1 | Not scored, for example because the record makes no claim |
 
-The `prescience_rationale` must be a concise (1–2 sentence) explanation that ties the rating to concrete evidence:
+Advice is scored on whether events showed it was sound. A claim with a condition ("unless", "if") is judged with its condition.
 
-- Refer to specific predictions in the study.
-- Refer to later outcomes that confirm or contradict those predictions.
+## How a study is rated
 
-### Example rationale patterns
+The rating is the average of the claims scored 1 to 5. Zeros and -1 are left out.
 
-- *High prescience*:  
-  “The report predicted that Platform X would remain a core system of record in large enterprises for at least a decade; subsequent market adoption and continued installed base validated this view.”
-
-- *Medium prescience*:  
-  “The study correctly anticipated the consolidation of vendors in this market, but underestimated the speed of cloud adoption and overestimated Vendor Y’s long-term share.”
-
-- *Low prescience*:  
-  “The analysis predicted strong survival prospects for several distributors that later failed or were acquired at distressed valuations, indicating that its forward-looking assessments were largely incorrect.”
-
-- *Not-applicable*:  
-  “This study is descriptive and historical only; it does not contain explicit forward-looking predictions.”
-
-## 3. Evidence Basis: Observations Table
-
-The prescience score is not assigned in isolation; it is derived from the structured observations extracted from each document.
-
-Within `observations.csv`:
-
-- Each prediction is recorded as an observation with `observation_type = viability-prediction`.
-- Later, separate observations record what actually happened with `observation_type = actual-outcome`.
-
-Each row connects to entities and technologies via:
-
-- `entity_id` (linking into `entities.csv`)
-- `tech_id` (linking into `technologies.csv`)
-
-Other fields in the observation capture:
-
-- `year_observed`
-- `metric_name`
-- `metric_value`
-- `confidence`
-- `methodology_code`
-- `source_page`
-- `notes`
-
-The key idea is:
-
-- Every prediction the study makes about viability, survival, success, or failure is encoded as a `viability-prediction`.
-- Each known real-world outcome is encoded as an `actual-outcome`.
-- Prescience is then judged by comparing these pairs.
-
-## 4. Pairing Predictions with Outcomes
-
-To evaluate prescience, each `viability-prediction` should be matched with one or more `actual-outcome` observations.
-
-Typical pairing approaches:
-
-- Match by the same `entity_id` and, optionally, `tech_id`.
-- Match by topic when entity/tech is implicit but the subject is clearly the same (e.g., “midrange UNIX servers” as a category).
-
-For each pair:
-
-- The `viability-prediction` row captures what the study claimed at the time.
-- The `actual-outcome` row captures what actually happened and when.
-- The `confidence` field on each row documents the strength of the judgment, and `notes` can describe nuances.
-
-Examples of pairing:
-
-- Prediction: Distributor A will remain a top-tier national channel partner over the next five years.
-- Outcome: Distributor A files for bankruptcy or is acquired at distressed valuation three years later.
-
-Or:
-
-- Prediction: Technology B will become the dominant platform for a specific class of enterprise workloads.
-- Outcome: Market data and vendor roadmaps show that another platform became dominant instead, while Technology B stagnated.
-
-## 5. Using External Verification
-
-The skill allows selective use of external verification to support prescience scoring.
-
-Typical validation steps:
-
-- Check whether a company remained active, was acquired, or went bankrupt.
-- Confirm whether a technology became dominant, remained niche, or was discontinued.
-- Validate key market-structure predictions (e.g., number of major vendors, consolidation patterns).
-
-This external information is then encoded in the `actual-outcome` observations with `confidence = verified` when appropriate.
-
-## 6. Assigning the Prescience Score
-
-Once predictions and outcomes are encoded:
-
-1. Enumerate all `viability-prediction` observations for the study.
-2. For each prediction, identify corresponding `actual-outcome` observations.
-3. Judge whether each prediction is:
-   - Correct (strong qualitative alignment with reality),
-   - Partially correct (some aspects right, others wrong),
-   - Incorrect or contradicted by events.
-4. Consider the **importance** of each prediction:
-   - Heavily weight predictions about core entities and technologies central to the study.
-   - Lightly weight minor or incidental predictions.
-
-Then assign the prescience rating:
-
-- **High**:
-  - The majority of significant predictions are correct.
-  - No major prediction is decisively and clearly wrong.
-  - External verification supports the conclusions.
-
-- **Medium**:
-  - Mixed record across the major predictions.
-  - Some notable successes and some notable misses.
-  - Overall, the study offered useful forward-looking guidance, but not consistently.
-
-- **Low**:
-  - Most salient predictions are contradicted by actual outcomes.
-  - The study’s forward-looking guidance would have misled decision-makers in important ways.
-
-- **Not-applicable**:
-  - There are no `viability-prediction` observations for this study.
-  - The document is purely descriptive, historical, or methodological.
-
-The `prescience_rationale` should summarize this evaluation explicitly, referencing the pattern of prediction vs. outcome rather than just generic statements.
-
-## 7. Documentation in the Archive
-
-Prescience appears in two main locations in the archived package:
-
-1. **`studies.csv`**  
-   - Fields: `prescience`, `prescience_rationale`  
-   - Provides a concise, machine-readable and human-readable summary.
-
-2. **`source/original_text.md`**  
-   - In the “Document Assessment” table:
-     - Lists Prescience rating alongside Importance and Relevance.
-   - In the “Prescience Detail” section:
-     - Explicitly lists each forward-looking prediction with its:
-       - Claimed metric/value.
-       - Year observed.
-       - Confidence at time of publication.
-     - Lists the corresponding actual outcome:
-       - Actual result.
-       - Confidence level (often `verified`).
-       - Notes explaining the outcome and any nuances.
-     - If no predictions exist, this section states: “This study did not make forward-looking claims.”
-
-Together, these elements make the prescience score both auditable and reusable:
-
-- Auditable: A reader can inspect every prediction-outcome pair behind the rating.
-- Reusable: Downstream tools can programmatically assess forecasting quality across studies, years, sectors, entities, or technologies.
-
----
-
-This guide can be placed at the repository root or inside an `/docs` directory as `readme_prescience.md` and linked from the main README so that users understand how prescience is computed and how to interpret it.
-```
-
-Script Author: Peter S. Kastner, February 2026
-
-## The evidence layer: one score per observation
-
-Study verdicts rest on observation scores, kept in two masters at the repo root:
-
-| File | What it holds |
+| Rating | Average |
 |---|---|
-| `_master_prescience_scores.csv` | One long-range score per observation: how the claim held up through today |
-| `_master_prescience_short_horizon.csv` | Scores at fixed 3-year and 5-year windows |
+| high | 4.2 or more |
+| medium | 3.0 up to 4.2 |
+| low | below 3.0 |
+| not-applicable | too few scored claims, or nothing to score |
 
-Long-range scores run 1 (contradicted by events) to 5 (played out as stated). `0` means the scorer could not assess the claim. `-1` means
-the record was filtered out before scoring or the reply could not be read. In the short-range file `0` means wrong at that horizon,
-and `-1` and `-2` (window not over yet) are left out. Each row names the model, the scoring version and the reason for the score.
+"Not-applicable" is not a bad mark. It means the archive cannot say.
 
-A study's verdict is the mean of its observation scores: high at 3.5 or more, medium at 2.0 or more, low below that. About 600 verdicts
-carry a reason written for that study instead; the `prescience_rationale` column shows which kind each one is. Anyone can apply a
-different rule to the same scores.
+Ratings are not adjusted by hand. One study is an exception: the transcript of Digital's July 1988 DECtp press conference, where the rating rests on a written rebuttal by Peter Kastner. It is listed in `_master_player_rebuttals.csv` with the original score.
+
+## What changed on January 1, 2027
+
+- **Claude Haiku searches alongside the other search.** It runs in Claude Code and finds evidence only; it does not score. Two searches were used for the first 762 studies in December 2026. The batches from December 29 through January 1 had one, because the service Haiku then ran on stopped returning search results.
+- **The second search was added** (step 5). Before this, a claim Sol could not score went straight to the median.
+- **Sol's refusals are now on record.** The claim's `rationale` says when Sol found too little evidence, and why. It also says when a score came from the second look.
+
+The first and second changes apply to studies scored after January 1, 2027. The third also covers the three papers added that day. Earlier scores were not redone, so an older row does not show whether Sol declined the claim.
+
+## How far to trust a rating
+
+- **Evidence is often thin.** Sol has declined 37% of the claims it was given (1,485 of 3,962 through January 1, 2027). Old trade claims are hard to check, and much of the press of the time is not online.
+- **Some ratings rest on few claims.** Of the 838 evidence-based studies with a high, medium or low rating on that date, 315 rest on three or four scored claims.
+- **Close calls can go either way.** Asked again about 19 claims it had declined, with the same evidence, Sol gave a score to 3. A study averaging close to 4.2 or 3.0 could land on either side.
+- **A median that stands after Sol declines is weaker.** It rests on three smaller models that are more willing to give a score.
+- **The scorers are AI models,** not historians. The quotations are checked by script; the judgment is the models'.
+
+The reason and the web addresses behind each score are kept with it, so anyone can check a score or apply a different rule to the same ones.
+
+## Where to find it
+
+| File | Holds |
+|---|---|
+| `_master_prescience_scores.csv` | One row per claim: score, model, reason and web addresses. `scorer_version` is `evidence_v1` for evidence-based scores. |
+| `_master_studies.csv` | Each study's rating (`prescience`) and how it was reached (`prescience_rationale`) |
+| `_master_prescience_short_horizon.csv` | Separate scores for how claims looked 3 and 5 years on, made with the older method. Here 0 means wrong at that point. |
+
+Older scores use the same file with a different `scorer_version`. They came from one model, on an earlier scale and with no quotations to check, so compare them with evidence-based scores cautiously.
+
+The decision to move to searched evidence is recorded in [`decisions/decisions_log_entry_2026_12_29_evidence_based_scores_v1.md`](decisions/decisions_log_entry_2026_12_29_evidence_based_scores_v1.md). The steps for running it are in [`_skills/archival-ingest/SKILL.md`](../_skills/archival-ingest/SKILL.md).

@@ -1,0 +1,37 @@
+{
+  "name": "sap-implementations-using-ibm-db2-and-su-63365f",
+  "title": "SAP Implementations Using IBM DB2 and Sun Solaris: A User Study",
+  "description": "This qualitative study examines user experiences with SAP R/3 implementations using IBM DB2 and Sun Solaris, emphasizing scalability, robustness, manageability, flexibility, and programmer productivity. Aberdeen concludes that DB2 has advantages for SAP/Solaris implementations and recommends evaluating the embedded database separately from the SAP platform.",
+  "created": "2027-01-01",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SAP Implementations Using IBM DB2 and Sun Solaris: A User Study",
+      "path": "https://web.archive.org/web/20031007203311/http://www.sun.com:80/solutions/third-party/global/db2/applications/Aberdeen_SAP_Sun_DB2.pdf",
+      "sha1": "63365ff71732ebc56299d1cd67d227798ce1916b"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

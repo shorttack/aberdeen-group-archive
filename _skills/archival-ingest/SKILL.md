@@ -7,14 +7,14 @@ description: >
   or DCT files. Covers duplicate checks, reading by a cheap cloud model, quotation checks, matching names to
   the masters, a dry run, and the write. Scoring, wiki and GitHub work belong to other skills.
 metadata:
-  version: '21'
+  version: '22'
   author: Peter S. Kastner
   repository: github.com/shorttack/aberdeen-group-archive
 ---
 
-# Archival Ingest v21
+# Archival Ingest v22
 
-Turns documents into rows in the masters. Replaces v20 (May 2026). Run each step in order; stop at the dry run until Pete approves.
+Turns documents into rows in the masters. v22 (January 1, 2027) adds the held-text check, Haiku through Claude Code, a second search for claims Sol could not score, and a record of those it still could not. Run each step in order; stop at the dry run until Pete approves.
 
 ## Rules that do not bend
 
@@ -22,14 +22,30 @@ Turns documents into rows in the masters. Replaces v20 (May 2026). Run each step
 2. **Metadata is public; documents are not copied in.** An Internet Archive document stays at its address, which goes in `source_file` and `data_sources/internet_archive_links.csv`. Keep the downloaded file privately on the Mac: the Internet Archive can remove a page without notice.
 3. **Rights travel with each source.** Metadata is CC-BY-4.0. The document's own terms go in `license`. The Internet Archive's terms allow research use; they do not transfer copyright. Adding a public address to a held study never changes the restrictions on Pete's own copy.
 4. **Every claim carries exact words from the document**, checked by script. No match, no claim, unless flagged for review.
-5. **No rating from memory.** New studies are `not-applicable`, "Not yet scored". Scoring needs searched, cited evidence and is a separate job. No readable source, no score.
+5. **No rating from memory.** New studies are `not-applicable`, "Not yet scored". Scoring needs searched, cited evidence and is a separate job (see "Scoring" below). No readable source, no score.
 6. **No commit, wiki or GitHub step here.** Those wait for Pete's end of day.
 
 ## Steps
 
 ### 1. Find duplicates before paying to read
 
-Compare full text, not titles: titles missed about 24 of the 107 duplicates in the December 2026 harvest. Sort each document into one of these:
+Compare full text, not titles: titles missed about 24 of the 107 duplicates in the December 2026 harvest. A SHA-1 is not enough either: a page cut out of a longer one has a new SHA-1. On January 1, 2027, 99 single abstracts looked new and were read, although their text was already inside 11 held "Abstracts" studies.
+
+**Run the held-text check on every batch, before paying for any reading.** It needs `files.json` (`sha1`, `title`, `original_url`) and `text/{sha1}.txt` from step 2, and compares each document with every held study, the bulk "Abstracts" ones included:
+
+```bash
+/usr/local/bin/python3 ~/Archive/aberdeen-group-archive/scripts/check_held_text_v1.py check --work WORK_FOLDER
+```
+
+It writes `held_check.csv`:
+
+| Verdict | Meaning | Action |
+|---|---|---|
+| held | At least half of the text is in a held study | Do not read. Mark it `repeat` of that study in `decisions.csv`, which adds its address only. |
+| review | Partly held, address already listed, similar title, holds a held study's quotations, or under 40 words | Open both and decide |
+| new | None of these | Go on. New to the archive does not mean it is an Aberdeen paper: error pages and menu pages also come out as new. |
+
+To add a "held" or "review" document as a study anyway, write the reason in its `approved` column. The ingest script refuses it otherwise. Then sort each document into one of these:
 
 | Result | Action |
 |---|---|
@@ -39,12 +55,12 @@ Compare full text, not titles: titles missed about 24 of the 107 duplicates in t
 | Repeat within the batch | Keep one; record every address |
 | Contents page of a held study | Add the address only |
 
-**One record per title: the deepest version there is.** (Kastner, December 30, 2026.) When the archive or the batch holds the whole report, scrap its abstracts, contents pages, order pages, prospectuses, single sections, drafts and second copies. Do not make a study from them, and do not score them: a repeated claim gets rated twice. Compare titles, report numbers in the addresses (`08981025` is the same report in both places) and the text itself, because a longer page can still be the poorer version. A short version becomes a study only when no fuller one is known. Yearly or numbered editions are separate titles. When the fuller version arrives later, it replaces the short one: write a plan and run `scripts/merge_duplicate_studies_v3.py --plan FILE`, dry run first. Old IDs go to `alias-maps/`, and the dropped rows go to the private repo.
+**One record per title: the deepest version there is.** (Kastner, December 30, 2026.) When the archive or the batch holds the whole report, scrap its abstracts, contents pages, order pages, prospectuses, single sections, drafts and second copies. Do not make a study from them, and do not score them: a repeated claim gets rated twice. Compare titles, report numbers in the addresses (`08981025` is the same report in both places) and the text itself, because a longer page can still be the poorer version. A short version becomes a study only when no fuller one is known. Yearly or numbered editions are separate titles. When the fuller version arrives later, it replaces the short one: write a plan and run `scripts/merge_duplicate_studies_v4.py --plan FILE`, dry run first. Old IDs go to `alias-maps/`, and the dropped rows go to the private repo.
 
 **The harvest folder is live.** Search jobs in other sessions keep adding files to `~/Archive/Kastner_Only/internet-archive/`. Never move, rename, edit or delete anything there, and leave its `_state` files and `ia_*` jobs alone. For each batch:
 
 1. Copy `_manifest.csv`, and any manifest inside a subfolder such as `ibm-family/`, into the batch folder and work only from that copy, so the batch does not change while it runs.
-2. Skip any file whose SHA-1 is already in `data_sources/internet_archive_links.csv`.
+2. Skip any file whose SHA-1 is already in `data_sources/internet_archive_links.csv`. This only saves time; the held-text check still decides what is a duplicate.
 3. Skip files still being written: size changed within the last few minutes.
 4. Put corrected text in the batch folder, not in the harvest folder.
 5. When a later batch brings a fuller version of a held report, it replaces the held one (one record per title, above).
@@ -71,7 +87,7 @@ All text preparation runs locally and costs nothing. No model or outside service
 
 | Step | Where |
 |---|---|
-| Duplicates, text, checks, name matching, dry run, write | Mac, scripts only |
+| Duplicates, text, held-text check, checks, name matching, dry run, write | Mac, scripts only |
 | Reading for claims (step 3) | 1Min.AI by default; it sees the document's text |
 | Reading a document that must stay on the Mac | Local Qwen 3.8 (`qwen3.8:27b-mlx`) with the same prompt. In the 20-study test it found as many key points as Luna but labelled 6 key forecasts as facts and changed the meaning of 3 claims, so check every label and claim. |
 
@@ -112,10 +128,12 @@ Use what the document shows, then `data_sources/aberdeen_publications_1988_1998.
 
 ```bash
 cd ~/Archive/aberdeen-group-archive
-/usr/local/bin/python3 scripts/ingest_harvest_v1.py --work WORK_FOLDER
+/usr/local/bin/python3 scripts/ingest_harvest_v6.py --work WORK_FOLDER --final final_ready
 ```
 
-It writes the proposed rows to `WORK_FOLDER/dryrun/` and nothing else. Test the write on a copy with `--root COPY --commit`, then run the integrity gate on the copy. After Pete approves, add `--commit`, then:
+It writes the proposed rows to `WORK_FOLDER/dryrun/` and nothing else. `--final` names the folder of checked answers (default `final`). It stops if `held_check.csv` is missing, or if a new study in it is "held" or "review" without an approval.
+
+Test the write on a fresh copy of the repo inside `~/Claude`: `--root COPY --commit`, then the statistics with `--archive COPY --commit`, then the integrity gate. **Statistics come before the gate**; otherwise the gate fails on counts that are only out of date. After Pete approves, add `--commit`, then:
 
 ```bash
 cd ~/Archive/aberdeen-group-archive
@@ -124,7 +142,37 @@ cd ~/Archive/aberdeen-group-archive
 /usr/local/bin/python3 scripts/audit_master_integrity_v6.py --archive . --baseline scripts/ci/master_integrity_baseline_v1.json --out ../Perplexity_Only/audits/ingest_$(date -u +%Y%m%dT%H%M%SZ)
 ```
 
-The gate must say PASS. The ingest script expects the harvest's files (`decided.json`, `decisions.csv`, `final/`); for local files, build the same three or write a new version of it.
+The gate must say PASS. Then add the new studies' text to the comparison file, so the next batch is checked against them too:
+
+```bash
+/usr/local/bin/python3 scripts/check_held_text_v1.py update --work WORK_FOLDER --commit
+```
+
+The ingest script expects these files in the work folder; for local files, build the same ones:
+
+| File | Holds |
+|---|---|
+| `decided.json` | One entry per document: `id`, `sha1`, date, address. For a document found anywhere but the Internet Archive, `page_url` is its real address; the license and README then name that site. |
+| `decisions.csv` | One row per document: `item`, `decision` (new, repeat, better copy), `matching_study`, `repeat_of`, `title` |
+| `held_check.csv` | From the held-text check |
+| `final_ready/` | One checked answer per document to be added |
+| `names.json` | This batch's approved name matches |
+
+## Scoring (a separate job, after the ingest is approved)
+
+Scripts: `~/Archive/Perplexity_Only/evidence_scoring_20270101/`. Copy the folder for each batch, then change the folder paths inside `om.py`, `setup.py`, `judge_v2.py`, `combine_v1.py`, `combine_v2.py` and `out_v4.py`. Calls to 1Min.AI cost money: ask Pete first.
+
+1. Only forecasts, judgments and advice are scored. Luna writes the search queries.
+2. `evid_v5.py` gathers quotations two ways at the same time: from our own searches (Luna picks, on 1Min.AI), and from **Haiku through Claude Code** (`haiku_gather_v1.py`). `verify.py` keeps a quotation only if it is on its page word for word.
+3. Luna, MiniMax M3.1 Flash and Muse Ember each score every claim. The median counts when at least two gave a score.
+4. A study averaging 3.5 up to 4.2 on three or more claims goes to GPT-6.2 Sol, every claim. Sol's score replaces the median.
+5. **Second search**, for the claims where Sol found too little evidence: run `second_look_v1.py search`, then `second_look_v1.py ask`. Haiku searches for just those claims, told what Sol said was missing. Sol is asked again only about claims that gained a confirmed quotation. A score given now counts. If Sol declines again, the median stands; with no median either, the score is 0. There is no third look. `second_look_v1.py report` shows what changed.
+6. `out_v4.py` writes the input for `apply/apply_evidence_scores_v3.py`. **The claim's `rationale` says when Sol found too little evidence, or nothing that later events could test, with Sol's reason, and when a score came from the second look.** It stops if an answer from Sol or the second look is missing. Rows written before January 1, 2027 do not have this note.
+7. High is 4.2 and up, medium 3.0 and up, with at least 3 scored claims.
+
+**Haiku runs in Claude Code on Pete's plan, never by API key.** It finds evidence; it does not score. It runs web searches with its own queries and names the pages to read; the script downloads them; Haiku then picks quotations from the page text. Do not take quotations straight from its searches: Claude Code gives it addresses and a summary, so the words are often not the page's. In the second search it works the same way. It counts against the plan's 5-hour limit. The script stops when 85% of that is used and continues where it left off on the next run. 1Min.AI's own web search returned nothing for Haiku in December 2026 and January 2027.
+
+**Close calls.** Sol's answers vary a little on borderline claims: asked the same 19 claims again with the same evidence, it changed 3. Tell Pete when one claim decides a rating. The second search applies from the first batch after January 1, 2027; that day's batch and earlier ratings were not redone.
 
 ## What each study gets
 

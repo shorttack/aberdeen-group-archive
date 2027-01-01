@@ -1,0 +1,6 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"grid-computing","Grid / cluster computing","infrastructure","multi-vendor","2000-present","emerging","obsolete","Kastner sees leading companies translating massively parallel scientific computing lessons into a commercial computing grid; linked to real-time operational analysis.","suns-grid-computing-solutions-outdistanc-6f6830"
+"platform-lsf-4-2","Platform LSF 4.2","application","Platform Computing","","","unknown","Added 2027-01-01 from suns-grid-computing-solutions-outdistanc-6f6830","suns-grid-computing-solutions-outdistanc-6f6830"
+"platform-lsf-batch","Platform LSF Batch","application","Platform Computing","","","unknown","Added 2027-01-01 from suns-grid-computing-solutions-outdistanc-6f6830","suns-grid-computing-solutions-outdistanc-6f6830"
+"sun-grid-engine-5-3","Sun Grid Engine 5.3","application","Sun Microsystems","","","unknown","Added 2027-01-01 from suns-grid-computing-solutions-outdistanc-6f6830","suns-grid-computing-solutions-outdistanc-6f6830"
+"sun-grid-engine-enterprise-edition-5-3","Sun Grid Engine Enterprise Edition 5.3","application","Sun Microsystems","","","unknown","Added 2027-01-01 from suns-grid-computing-solutions-outdistanc-6f6830","suns-grid-computing-solutions-outdistanc-6f6830"

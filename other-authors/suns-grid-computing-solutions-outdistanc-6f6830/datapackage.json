@@ -1,0 +1,37 @@
+{
+  "name": "suns-grid-computing-solutions-outdistanc-6f6830",
+  "title": "Sun\u2019s Grid Computing Solutions Outdistance the Competition",
+  "description": "The white paper compares Sun\u2019s SGE and SGEEE with Platform Computing\u2019s LSF, emphasizing product functionality, pricing, and suitability for cluster, enterprise, and global grids. It explains grid computing concepts and requirements, describes the products in detail, and concludes that SGEEE offers capabilities and cost advantages over LSF for more sophisticated grids.",
+  "created": "2027-01-01",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Applies to this metadata, not to the document"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sun\u2019s Grid Computing Solutions Outdistance the Competition",
+      "path": "https://web.archive.org/web/20050512080422/http://www.sun.com:80/software/gridware/sge_aberdeen.pdf",
+      "sha1": "6f6830a7190271b39715a1cacf50914745047831"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studies",
+      "path": "data/studies.csv"
+    },
+    {
+      "name": "entities",
+      "path": "data/entities.csv"
+    },
+    {
+      "name": "technologies",
+      "path": "data/technologies.csv"
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv"
+    }
+  ]
+}

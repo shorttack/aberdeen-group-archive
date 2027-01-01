@@ -4,28 +4,28 @@
      DO NOT hand-edit. Do NOT copy these numbers into prose elsewhere —
      link to this file instead. Regenerate after every masters change. -->
 
-_Generated 2026-12-31T21:50:45Z from the master CSVs. The embedding page count is from the wiki's last build._
+_Generated 2027-01-01T18:01:59Z from the master CSVs. The embedding page count is from the wiki's last build._
 
 ## Corpus shape
 | Metric | Count |
 |---|---:|
-| Studies | 1,885 |
-| Observations | 29,808 |
-| Entity rows | 2,913 |
-| Technology rows | 4,465 |
+| Studies | 1,888 |
+| Observations | 29,884 |
+| Entity rows | 2,914 |
+| Technology rows | 4,473 |
 | Decades covered | 6 (1972–2026) |
 
 ## Long-horizon (holistic) prescience
 | Metric | Count |
 |---|---:|
-| Observation-level scores (`_master_prescience_scores.csv`) | 22,886 |
-| Observations carrying a long-horizon score | 22,727 |
-| Verdict enum = high | 356 |
-| Verdict enum = medium | 542 |
+| Observation-level scores (`_master_prescience_scores.csv`) | 22,920 |
+| Observations carrying a long-horizon score | 22,761 |
+| Verdict enum = high | 357 |
+| Verdict enum = medium | 544 |
 | Verdict enum = low | 46 |
 | Verdict enum = not-applicable | 941 |
-| `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 1,123 |
-| `prescience_mean ≥ 4.2` (tight; 0 and -1 left out; at least 3 evidence-based scores, or 5 older ones) | 355 |
+| `prescience_max ≥ 4` (loose view, `v_studies_with_high_prescience`) | 1,126 |
+| `prescience_mean ≥ 4.2` (tight; 0 and -1 left out; at least 3 evidence-based scores, or 5 older ones) | 356 |
 
 The **enum** is the mean verdict (the scorer makes the call; not hand-overridden). Studies whose
 rationale starts "Evidence rule over" were scored in December 2026 from searched, quoted sources and
@@ -42,4 +42,4 @@ the strictest mean threshold. They measure different things — pick per your qu
 ## Wiki
 | Metric | Count |
 |---|---:|
-| Embedding index pages (bge-m3, 1024-dim) | 10,957 |
+| Embedding index pages (bge-m3, 1024-dim) | 10,970 |

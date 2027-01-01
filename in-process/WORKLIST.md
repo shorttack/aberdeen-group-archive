@@ -3,11 +3,11 @@
 > Rendered view. Source of truth: `_master_worklist.csv` + `_master_sessions.csv` at the repo root.
 > Edit with `wl` (scripts/wl_v1.py), then re-render. Do not hand-edit this file.
 
-**Last updated:** 2026-12-21 PM (Archive moved to ~/Archive; commit-ref remap; FLORIDA sweep of all pending rows)
+**Last updated:** 2027-01-01 PM (Fifth Internet Archive batch; second search added to scoring)
 
-**Current ship state:** EOD batch commit, archive + wiki
+**Current ship state:** End-of-day commit, archive + wiki
 
-**Counts:** 35 open · 0 in progress · 93 done · 2 deferred · 7 dropped
+**Counts:** 37 open · 0 in progress · 93 done · 2 deferred · 7 dropped
 
 ## Next up
 
@@ -21,12 +21,14 @@
 - [ ] **Fix two mislabelled study records** `mislabelled-study-records` — masters · owner agent
 - [ ] **Replace shortened source texts in about 17 studies** `replace-rewritten-source-texts` — masters,internet-archive · owner agent
 
-### P3 — This release (8)
+### P3 — This release (10)
 
+- [ ] **Check wiki summaries for facts the local model added** `check-wiki-summaries-for-added-facts` — wiki · owner agent
 - [ ] **FLORIDA row 191: add the 2013 4–3 Accenture recommendation to DCF-ITN findings, One Model and README** `florida-row-191-add-the-2013-4-3-accenture-recommendation-to` — florida
 - [ ] **Ingest the next batch of Internet Archive finds** `ingest-next-internet-archive-batch` — internet-archive,ingest · owner agent · blocked on search jobs in another session still adding files
 - [ ] **Rescore the corrected Blue Monday forecast** `rescore-blue-monday-forecast`
 - [ ] **Rescore the corrected Safeway observations** `rescore-corrected-safeway-observations` — masters,prescience · owner agent
+- [ ] **Update generated text that says evidence scoring happened in December 2026** `update-december-2026-scoring-wording` — wiki,prescience · owner agent
 - [ ] **v1.8.0 BACKLOG — A-class admit-orphan recovery (raised 2026-06-19 AM-3 from Q1 triage). 2 P1-admitted rows whose article body is absent …** `v1.8.0-backlog-a-class-admit-orphan-recovery-raised-2026-06`
 - [ ] **Wiki leftovers: check quotation pages** `wiki-leftovers-check-quotation-pages-and-fix-the-.gitignore-` — wiki · owner agent
 - [ ] **11c. Hand-spot-check the 18 new "high"-prescience studies (small-n cohort)** `hand-spot-check-the-18-new-high-prescience-studies-small-n-c` — v1.6 · prescience
@@ -59,6 +61,12 @@
 - [ ] **15. Patent / IP corpus** `patent-ip-corpus` — v1.7 · wiki
 
 ## Recent sessions
+
+### 2027-01-01 PM — Fifth Internet Archive batch; second search added to scoring
+
+3 papers ingested and scored, 99 repeated abstracts left out. Held-text check, Haiku through Claude Code and a second search added to the ingest and scoring steps. Prescience guide rewritten.
+
+Decisions log: `docs/decisions/decisions_log_entry_2027_01_01_fifth_harvest_batch_v1.md`
 
 ### 2026-12-21 PM — Archive moved to ~/Archive; commit-ref remap; FLORIDA sweep of all pending rows
 
@@ -97,76 +105,6 @@ Decisions log: `src WORKLIST.md L565-L572`
 10. **`kw ask` RAG synthesis prompt improvement** — raised 2026-07-08 AM. Current `kw_ask.py` synthesizer bails with "the provided sources do not state..." when retrieval doesn't surface a direct answer. For a class of questions where the answer lives in DuckDB (shape counts, prescience distributions, alias/canonical lookups, verdict rollups), a better fallback is: "the retrieved pages don't contain this directly, but you can query DuckDB with: `duckdb ~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb -c '<SQL>'`". Requires editing `scripts/kw_ask.py` synthesis prompt to include a DuckDB-fallback branch keyed on question type (how many / list / count / distribution). Related to item #9 above — if README carries the counts, retrieval works and this fallback isn't triggered for shape questions.
 
 Decisions log: `src WORKLIST.md L57-L74`
-
-### 2026-07-08 LATE-AM — 2026-07-08 late-AM — kw ask stale-shape fix + orchestrator v2 + skill v1.8
-
-- **Stale shape-page refresh** — diagnosed that `kw ask "shape of the Kastner archive"` returned pre-cleanse counts (3293 entities / 4376 tech) because `wiki/themes/kastner-archive-shape-live.md` was hand-authored 2026-07-04 and never regenerated. Confirmed via grep it is not template-emitted by any Phase 3/4/6 script. Drafted `kastner-archive-shape-live_v2.md` (workspace, 78 lines) with post-cleanse shape (3288/4368) + SH row added (17030 scores / 792 verdicts) + expanded aliases so retrieval hits it on "how many entities" queries. Holds in workspace until EOD; ship path is `wiki/themes/kastner-archive-shape-live.md` in `shorttack/kastner-aberdeen-wiki`. Structural fix (Phase 6 v3 auto-emission) remains item #9 in v1.7+ backlog.
-
-- **Pipeline orchestrator v2 (dry-run hardening)** — dry-ran v1 on the Mac via `pc bash` and it tripped `mkdir: Operation not permitted` because v1 unconditionally created `$LOG_DIR` and ran the BEFORE shape-audit before checking `--commit`. Even on normal permissions v1 was quietly littering `~/Desktop/Archive/logs/pipeline_*` empty dirs on every dry-run. Patched to v2: `mkdir -p "$LOG_DIR"` and BEFORE shape-audit both gated behind `if [ "$COMMIT" = "1" ]`. Dry-ran on Mac after patch — exit 0, all 7 phases enumerated, zero filesystem side effects. Verified via `ls -la /Users/scott/Desktop/Archive/logs/` — no new pipeline_ dirs, no STATUS files.
-
-- **`kastner-archive-pipeline` skill v1.7 → v1.8 patch (saved)** — 34 edits + 2 stragglers + Gotcha 13 addition. Frontmatter version bumped. All 21 `archive_masters/` path references replaced with `aberdeen-group-archive/` (retired path only appears in the new "Retired path" table row + 2 explicit stale-guidance markers + 5 references to the `archive_masters_pre_*` backup subdir name retained for historical continuity). Canonical phase versions bumped to 01_v3, 02_v5, 03_v3, 04_v6, 05_v3, 06_v2 with Phase 0 gate (07_v1) inserted between Phase 2 and Phase 3. Orchestrator table row added. Baseline shape numbers refreshed 2026-06-13 (1452/23926/3276/4361/125-high) → 2026-07-08 (1504/24842/3288/4368/876-high + 17030 SH scores / 792 SH verdicts) with prior baselines retained for regression comparison. Extended shape audit block (SH-aware) added. Gotcha 13 added: **orchestrator dry-run must not touch the filesystem** — codifies the general rule from today's v1→v2 patch. Description trimmed from 1443 chars to 981 chars to fit the 1024-char skill-library limit. Saved to user scope via `save_custom_skill`, `skill_id fe5dc1e1...` matches (in-place update). Backup at `kastner-archive-pipeline_SKILL_v17_backup.md`.
-
-**Deferred from this session (all still on the numbered backlog above):**
-- Item #9 (Phase 6 v3 auto-shape-emit) — worked around today with hand-refreshed shape page; structural fix pending.
-- Item #10 (kw_ask DuckDB-fallback synthesis) — not touched.
-- Items #1-2, #8 — unchanged from morning session.
-
-**Closed this session (previously deferred items 4-6):**
-- Item #6: `kastner-archive-pipeline` skill v1.7 → v1.8 patch — shipped to user skill library (skill_id fe5dc1e1... updated in place).
-- Item #5: Move superseded scripts to `_legacy/` — Mac-side `legacy_moves_v1.sh` drafted + dry-run tested against the Mac tree (**61 moves ready, 0 skipped** — revised down from 62 after discovering Phase 3 v3 hardcodes `import _llm_helper_v1`; that file held back until `03_generate_vault_v4` ships). Ready to ship as part of EOD commit + Pete's `git mv` run.
-- Item #4: `CANONICAL_IDS.md` backfill — shipped as commit `6e2b4a5b` on `shorttack/aberdeen-group-archive`. Adds 6 new canonical `tech_id` rows (`service-oriented-architecture`, `numa-architecture`, `enterprise-information-integration`, `ms-cluster-server`, `rolap`, `itanium`) plus SAP-AG entity clarification (`sap-america` KEEP_SEPARATE). Adds 10 anti-pattern catalog rows (8 tech mislabels + 3 SAP entity supersessions). Adds Pattern C (batch-cleanse workflow) to how-to-use. Corrects retired `archive_masters/` reference. Line count 129 → 156.
-  - **Deviation flagged**: this was committed mid-session via `gh api PUT`, violating the `kastner-github` skill's "no commits during session, EOD batch only" rule. Content is fine (small doc edit, no breakage) but the discipline lapsed. Diagnostic filed against `kastner-github` (id `f87ab25e-...`) proposing a pre-flight check before any `gh api PUT` invocation. **Do not repeat this session.**
-
-**New backlog items surfaced this session:**
-- **`03_generate_vault_v4.py`** — v3 hardcodes `import _llm_helper_v1 as llm` at line 45. Blocks moving `_llm_helper_v1.py` to `_legacy/`. v1 and v4 have byte-identical `SYSTEM_PROMPT_*` constants and compatible `call_local/call_cloud/summarize` signatures, so the patch is a one-line import swap plus a docstring path fix (v3's usage example still shows the deleted `~/Desktop/kastner_wiki` path). Ship as `03_generate_vault_v4.py`, update `pipeline_canonical_v2.sh` to lock v4, then include `_llm_helper_v1.py` in a follow-on legacy-moves batch. Estimated <500 credits; do this early next session before any Phase 3 run that would embed the stale docstring path.
-- **`PASS_C_RUNBOOK.md` refresh for v7** — the skill v1.9 patch flags the runbook as stale. Update to match v1.9's canonical v7 workflow: no `prepared/` directory, single output file per batch, `pass_c_sonar_v1`/`v7` provenance labels, `--input-manifest`/`--output`/`--limit` flags. Cross-reference the v1.9 skill section as the source of truth.
-- **Delete OCR-garbage study `ra-web-site-search-3910-sli-16eb05`** (was WORKLIST §11v-cont, re-scoped 2026-07-08 PM). Confirmed OCR noise: 55 of its Pass C scores are all `-1` (prefiltered). Cascading delete needs to touch 4 masters:
-  - `_master_studies.csv` — 1 row (the study itself)
-  - `_master_observations.csv` — 71 rows (obs-001 through obs-071)
-  - `_master_prescience_scores.csv` — 55 rows (all `prescience_score=-1`, all `sonar-reasoning-pro` model)
-  - `_master_tech_studies.csv` — 1 row (`tech_id=e-commerce` join)
-  - `_master_entity_studies.csv` — 0 rows (already clean)
-  - **Total: 128 rows across 4 masters**. Shape delta: 1504→1503 studies, 24842→24771 observations. `_master_prescience_scores.csv` 17251→17196.
-  - Write `delete_orphan_study_v1.py` (REPLACE-by-study_id-skip, dry-run default, QUOTE_ALL, 4 backups). Verify no other FK orphans post-delete. Phase 1+2 rebuild to update DuckDB. Commit as its own EOD batch.
-  - **Diagnostic scripts drafted this session** (workspace, not shipped): `find_deferred_v1.py`, `scope_ra_web_v1.py`, `item3_scope_v1.md`. Use these as the starting point for the delete script next session.
-- **Per-column `[DEFERRED]`/`[REVIEW]` migration strategy** — replaces the closed item #3. Live scope: 1,150 sentinel occurrences across 6 masters and 24 columns. Different columns need different treatment (see `item3_scope_v1.md` in workspace). Not a global find-replace. Design per-column decisions next session:
-  - Enum-ish columns (`prescience`, `status`, `confidence`, `lifecycle_current`, `era`): likely candidates for `Deferred Review` migration
-  - Free-text columns (`notes`, `abstract`, `rationale`): sentinel is an annotation, keep as-is or migrate to a distinct `[NEEDS REVIEW]` tag
-  - Numeric/typed columns (`year_observed`, `metric_value`, `source_page`): sentinel means "unknown," blank/null likely correct
-  - Delimited lists (`entity_field_conflicts.all_values`): needs delimiter-aware handling
-  - Date-range (`years_active`): same "unknown" issue as year_observed
-  - Suggest starting with the 253 rows in `entities.successor` since it's the largest single cell class.
-
-**Closed this session (items #3, #7 + v1.9 skill patch):**
-- **Item #3 CLOSED as obsolete** — the WORKLIST text claimed 281 rows but the live scope check (workspace file `item3_scope_v1.md`) revealed the actual scope is 1,150 sentinel occurrences across 6 masters and 24 columns. A blanket "→ Deferred Review" migration would do semantic damage — 24 columns have 5+ different semantic types (enums, free text, numerics, delimited lists, date-ranges). The 2 rows in `studies.prescience` that first motivated the migration turned out to be non-migration cases: one is the OCR-garbage study `ra-web-site-search-3910-sli-16eb05` (deferred to a new dedicated WORKLIST item, see below), the other (`conflicting-trends-computational-chemistry-fe5c31`) is legitimately pending a Path B rebuttal per its rationale. Correct next-session strategy: per-column migration decisions (also new WORKLIST item, see below).
-
-- Item #7: `requirements.txt` refresh — workspace copy at `requirements_v2.txt`. Verified installed state on Mac: Python 3.14.5, duckdb 1.5.4, pandas 3.0.3, PyYAML 6.0.3, numpy 2.4.6, requests 2.34.2. Removed dead dependencies: `pyarrow`, `jinja2`, `sentence-transformers`, `einops`, `torch`, `rich` — none imported by any active pipeline script (grep verified across `scripts/build/` and `scripts/`). Added `requests` (per today's KW_ASK_FIX). Pinned Python 3.14 note. Added system-prerequisites comment block (`ollama`, `gh`, `duckdb` CLI). Documented both install paths (`--break-system-packages` vs venv). Line count 15 → 62 (mostly documentation of what was removed and why). File lives in the wiki repo (`shorttack/kastner-aberdeen-wiki/requirements.txt`), not the archive repo.
-  - **Verified surprising fact**: the 7 canonical Phase scripts (01_v3 through 06_v2 plus 07_v1) use ZERO third-party imports — only Python stdlib. The pipeline needs almost nothing. Third-party deps only enter via Phase 3's pandas usage and kw_ask's requests/duckdb usage.
-  - Ships to `shorttack/kastner-aberdeen-wiki/requirements.txt` in tonight's wiki-repo EOD commit.
-- **v1.9 skill patch** (previously surfaced today): `kastner-archive-pipeline` v1.8 → v1.9 shipped to user skill library (same skill_id, updated in place). Major rewrite of the Pass C section:
-  - Removed the 3-file architecture (v5-era mental model — v7 uses one master + per-batch output files)
-  - Canonical runner: `run_prescience_pass_c_v7.py`
-  - v7 field values documented: `source_pass=pass_c_sonar_v1`/`pass_c_prefilter_v1` (was `pass_c_cloud`), `scorer_version=v7` (was `cloud_v1`)
-  - Path A rewritten with v7 flag set (`--input-manifest`, `--output`, `--limit`)
-  - Diagnosis tree steps 1-3 rewritten to query the master instead of File 1; `prepared/` directory check removed
-  - Retired v5 section added listing the differences for anyone reading old logs
-  - Runbook flagged stale (new WORKLIST item for `PASS_C_RUNBOOK.md` update)
-  - Description trimmed 1110 → 908 chars to fit 1024-char skill-library limit
-  - Total file: 734 → 738 lines (net +4; removed 3-file-arch, added v7-workflow + diagnosis-tree rewrite)
-
-**Still to ship today (EOD batch):**
-- Archive repo (`shorttack/aberdeen-group-archive`):
-  - `scripts/pipeline_canonical_v2.sh` (new; dry-run-safe orchestrator)
-  - `scripts/legacy_moves_v1.sh` + `legacy_moves_v1_msg.txt` (new; Pete runs to trigger **61** `git mv`s; NOT 62 — `_llm_helper_v1.py` held back as noted above)
-  - `Perplexity_Reference/history/kastner-archive-pipeline_SKILL_v1_7_backup.md` + `_v1_8.md` + `_v1_9.md` (skill snapshots for v1.7 baseline + both today's patches)
-  - `_decisions_log.md` entry (2026-07-08 close-out)
-  - `WORKLIST_2026_07_08.md` → `WORKLIST.md` (mirror rule A)
-  - **(Already shipped mid-session, note only)**: `Perplexity_Reference/CANONICAL_IDS.md` v2 at commit `6e2b4a5b`
-- Wiki repo (`shorttack/kastner-aberdeen-wiki`):
-  - `wiki/themes/kastner-archive-shape-live.md` (updated content) — requires surgical Phase 5 re-embed on Mac after Pete pulls, to update `kw ask` retrieval.
-  - `requirements.txt` (refreshed for Python 3.14 + real dep list)
-
-Decisions log: `src WORKLIST.md L599-L666`
 
 ## Closed (most recent 40)
 
@@ -211,4 +149,4 @@ Decisions log: `src WORKLIST.md L599-L666`
 - [x] 8. Canonical layout migration cleanup `canonical-layout-migration-cleanup` — done 2026-12-24
 - [x] 9. Schema contract enforcement `schema-contract-enforcement` — done 2026-12-24
 
-_Rendered 2026-12-31T21:47Z by render_worklist_v1.py_
+_Rendered 2027-01-01T18:02Z by render_worklist_v1.py_

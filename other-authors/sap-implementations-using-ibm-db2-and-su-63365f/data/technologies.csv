@@ -1,0 +1,5 @@
+"tech_id","tech_name","category","vendor","era","lifecycle_at_study","lifecycle_current","notes","study_id"
+"db2-control-center","DB2 Control Center","application","IBM","","","unknown","Added 2027-01-01 from sap-implementations-using-ibm-db2-and-su-63365f","sap-implementations-using-ibm-db2-and-su-63365f"
+"tech-ets-005","DB2 (Database Server)","Relational Database","IBM","1983-present","Growth","Active (IBM Db2; rebranded 2017; Db2 12.1 released 2024)","DB2 became IBM Db2 in 2017. Remains a major enterprise RDBMS for z/OS and distributed platforms.
+---
+[merged from tech-iif-005] DataJoiner and DataPropagator tightly integrated with DB2. DB2 rebranded Db2 in 2017; active.","sap-implementations-using-ibm-db2-and-su-63365f"

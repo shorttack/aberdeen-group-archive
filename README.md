@@ -71,7 +71,7 @@ Each study is rated for the prescience of its forecasts when checked against sub
 
 Three prescience surfaces are exposed in `v_studies`, and they measure different things:
 
-- **`study_prescience_enum`** — the *mean* verdict (high at 4.2, medium at 3.0, low, or not-applicable). The scorer makes the call; verdicts are not hand-overridden. In December 2026, 762 studies were scored again from searched, quoted sources and need at least 3 scored claims; their `study_prescience_rationale` starts "Evidence rule over". The other studies keep older model scores and need 5.
+- **`study_prescience_enum`** — the *mean* verdict (high at 4.2, medium at 3.0, low, or not-applicable). The scorer makes the call; verdicts are not hand-overridden, with one documented exception (`_master_player_rebuttals.csv`). Since December 2026, studies are scored from searched, quoted sources and need at least 3 scored claims; their `study_prescience_rationale` starts "Evidence rule over". The other studies keep older model scores and need 5. How it works, and how far to trust it: [`docs/prescience-scoring-guide.md`](./docs/prescience-scoring-guide.md).
 - **`prescience_max ≥ 4`** (loose) — flags any study with at least one observation scored 4–5. This is what the `v_studies_with_high_prescience` view filters on, and what the "high-prescience studies" corpus headline refers to.
 - **`prescience_mean ≥ 4.2`** (tight) — the strictest mean threshold.
 

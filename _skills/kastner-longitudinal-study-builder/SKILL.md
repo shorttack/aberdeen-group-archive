@@ -2,11 +2,13 @@
 name: kastner-longitudinal-study-builder
 description: "Build longitudinal studies from Pete Kastner's Aberdeen archive in a fresh thread. Use when asked to create, scope, draft, or package a longitudinal study about an entity, technology, vendor, market category, or theme using the Kastner archive, DuckDB, kw ask, wiki pages, and master CSV evidence. v1.2 (2026-07-10) adds the persistent Entity Alias Map protocol — reuse per-cluster entity_alias_map_v1_<cluster>_only.csv (sap/oracle/sybase/informix/ingres/CA/ncr/software-ag/db2/cca) before rebuilding alias clusters; honor KEEP_SEPARATE judgment-call flags; extend via references/gen_alias_maps.py; record-only unless merge is separately approved. v1.1 (2026-07-10) adds the three-phase human-facing flow (Mode A): Phase 1 lock-in dossier, Phase 2 ingest Pete's enriched v2, Phase 3 narrative in Kastner's strong first-person voice with Unicode-superscript citations to an end Citations section (references/convert_citations.py); six-gate archive/wiki integration is Mode B. Enforces Pete's hard master-CSV safety rules."
 metadata:
-  version: "1.4"
+  version: "1.6"
   owner: "Pete Kastner"
 ---
 
 # Kastner Longitudinal Study Builder
+
+> **Who runs this.** Since January 1, 2027, Claude runs the archive, working directly on Pete's Mac. This skill was first written for Perplexity. Where an older passage still says `pc bash -- '...'`, run the command itself; for `pc push` or `pc pull`, copy the file; "sandbox", "workspace" and "bridge" all mean this Mac. Work files go in `~/Archive/Claude-Only/work/`, backups in `~/Archive/Claude-Only/backups/`. `~/Archive/Perplexity_Only/` holds older material: read it, do not add to it. What needs Pete's approval has not changed.
 
 ## When to Use This Skill
 
@@ -69,7 +71,7 @@ The two modes share the same evidence discipline; Mode A's Phase 1 = Gates 1+3, 
 
 ## The Three-Phase Deliverable Flow (Mode A — canonical)
 
-This is the flow Pete most often wants. Each phase produces a **versioned Markdown artifact** in `/home/user/workspace/` that is shared with Pete and becomes the input to the next phase. **Pause after each phase** — Pete reviews, sometimes hand-enriches, and returns the next version.
+This is the flow Pete most often wants. Each phase produces a **versioned Markdown artifact** in `~/Archive/Claude-Only/work/` that is shared with Pete and becomes the input to the next phase. **Pause after each phase** — Pete reviews, sometimes hand-enriches, and returns the next version.
 
 ### Phase 1 — Lock in the dossier (data extraction + organization, NO narrative)
 
@@ -80,7 +82,7 @@ Steps:
 1. **Clarify scope up front** with `ask_user_question` when it changes the query plan. The four questions that mattered on the Databases build: (a) alias handling, (b) whether to foreground Pete's personal role / Path-B layer, (c) deliverable form (single dossier vs. dossier + CSVs), (d) timeframe bounds.
 2. **Resolve aliases using the persistent alias maps (reuse before rebuild).** The masters are heavily alias-fragmented (Oracle had 6+ entity IDs, Informix ~10, CA ~9, Ingres/Sybase/NCR split). **Do not re-derive clusters from scratch** — a growing library of per-cluster alias maps already encodes this work. See the "Entity Alias Map" section below for paths, schema, and the reuse/extend/contribute protocol. In short: load any existing `entity_alias_map_v1_<cluster>_only.csv` for your topic's vendors and use its `alias_entity_id → canonical_entity_id` rows to build the read-only consolidation CTE; only build a new cluster map when none exists; always report **consolidated totals plus a per-alias appendix**. Alias resolution here is **analytical only** — never edit masters to merge unless Pete explicitly approves under `kastner-archive-pipeline`.
 3. **Extract via SQL**, not `kw ask`, for everything quantitative: consolidated vendor/tech volume, 5-year-bucket timeline, per-chapter study inventories (title, year, study_id, type, obs count, ★=Pete-authored), representative verbatim observation quotes per chapter, and the prescience layer (enum + mean + n).
-   - Write the extraction as a `.sql` file, push to the Mac (`pc push`), run read-only via `/opt/homebrew/bin/duckdb -readonly ... -c ".read <file>"`, and pull the output back. Do NOT hand-fire dozens of interactive queries.
+   - Write the extraction as a `.sql` file, run it read-only via `/opt/homebrew/bin/duckdb -readonly ... -c ".read <file>"`. Do NOT hand-fire dozens of interactive queries.
 4. **Assemble a single chapter-mapped dossier** (`<TOPIC>_DOSSIER_v1.md`): §0 method + alias map + consolidated volume, one section per requested chapter with evidence tables and quotes, a per-alias appendix, a **data-quality / gaps** section (flag under-tagged or sparse threads honestly), and a full study_id index by chapter.
 5. **Mark synthetic studies** (e.g. `2026-*` longitudinal and `volume-1-*` memoir chapters are Pete/Perplexity assemblies) so they are cited as scaffolding/secondary, not period-primary.
 6. Share the dossier. **Pause.** Pete may return an enriched `v2`.
@@ -135,7 +137,7 @@ Share the narrative (`<TOPIC>_NARRATIVE_v1.md`). Rewrites (voice, citation forma
 
 ### `kw ask` availability caveat (both phases)
 
-`kw ask` needs local Ollama on `localhost:11434`, which the **sandboxed `pc bash` shell cannot reach** (localhost socket connect is blocked). So during extraction, rely on **read-only SQL** (fully current) and treat `kw ask` interpretive synthesis as a **deferred enrichment step** Pete runs directly, or that runs when the environment allows. Note it in the dossier/narrative gaps section rather than blocking on it.
+`kw ask` needs Ollama running on this Mac. If it is not running, rely on **read-only SQL** (fully current) and treat `kw ask` interpretive synthesis as a **deferred enrichment step** Pete runs directly, or that runs when the environment allows. Note it in the dossier/narrative gaps section rather than blocking on it.
 
 ## Entity Alias Map (reuse this before rebuilding clusters)
 
@@ -342,17 +344,17 @@ Only after approval:
 - Do not add master CSV files, columns, or relocate masters unless Pete explicitly approves those exact changes.
 - After any wiki markdown changes, consider Phase 5 embeddings stale until recomputed.
 
-Use the canonical phase chain when a full or partial rebuild is needed. **Prefer the orchestrator** `pipeline_canonical_v9.sh` (pins the Python interpreter; see `kastner-archive-pipeline` Gotcha 14) over hand-invoking phases. Canonical script versions as of 2026-12-26:
+Use the canonical phase chain when a full or partial rebuild is needed. **Prefer the orchestrator** `pipeline_canonical_v14.sh` (pins the Python interpreter; see `kastner-archive-pipeline` Gotcha 14) over hand-invoking phases. Canonical script versions as of 2027-01-01:
 
 | Phase | Script |
 |---|---|
-| 1 | `scripts/build/01_load_csvs_v4.py` |
+| 1 | `scripts/build/01_load_csvs_v5.py` |
 | 2 | `scripts/build/02_build_data_layer_v5.py` |
-| 0 | `scripts/build/07_audit_masters_v1.py` (regression gate, runs after Phase 2) |
-| 3 | `scripts/build/03_generate_vault_v6.py` (tier-1 LLM, about 8 h) |
-| 4 | `scripts/build/04_generate_indices_v7.py` |
+| 0 | `scripts/build/07_audit_masters_v2.py` (regression gate, runs after Phase 2) |
+| 3 | `scripts/build/03_generate_vault_v9.py` (tier-1 LLM, about 8 h) |
+| 4 | `scripts/build/04_generate_indices_v9.py` |
 | 5 | `scripts/build/05_compute_embeddings_v5.py` |
-| 6 | `scripts/build/06_emit_scaffolding_v8.py` |
+| 6 | `scripts/build/06_emit_scaffolding_v10.py` |
 
 Always defer to `kastner-archive-pipeline` for the authoritative version chain and rebuild discipline — it is updated more often than this table.
 

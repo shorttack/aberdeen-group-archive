@@ -3,10 +3,12 @@ name: archive-queue-ingest
 description: "Daily-driver markdown ingest for Pete Kastner's Aberdeen archive. Use when asked to ingest from the queue, process the ingest queue, check for duplicates in the archive, recurse the archive-ingest directory, move new markdown studies through dedupe + add-study, or add a markdown file to the archive without going through the heavyweight archival-ingest pipeline. Markdown-only — defers to archival-ingest v20 for PDF, DOCX, XLSX, and observation extraction. Successor to archival-ingest v20 for the lightweight daily case."
 metadata:
   author: pete-kastner
-  version: '1'
+  version: '2'
 ---
 
 # Archive Queue Ingest
+
+> **Who runs this.** Since January 1, 2027, Claude runs the archive, working directly on Pete's Mac. This skill was first written for Perplexity. Where an older passage still says `pc bash -- '...'`, run the command itself; for `pc push` or `pc pull`, copy the file; "sandbox", "workspace" and "bridge" all mean this Mac. Work files go in `~/Archive/Claude-Only/work/`, backups in `~/Archive/Claude-Only/backups/`. `~/Archive/Perplexity_Only/` holds older material: read it, do not add to it. What needs Pete's approval has not changed.
 
 ## When to Use This Skill
 
@@ -243,7 +245,7 @@ The script is structured in three phases mapping to Workflow A Steps 1-4:
 3. `triage_and_commit()` — for survivors, derive disposition + commit (with `--commit`) or print dry-run summary
 
 The script delivery follows the `kastner-github` protocol:
-1. Author script in workspace (`/home/user/workspace/queue_ingest_v1.py`)
+1. Author script in workspace (`~/Archive/Claude-Only/work/queue_ingest_v1.py`)
 2. Commit to `shorttack/aberdeen-group-archive/scripts/queue_ingest_v1.py` via `gh api`
 3. Pete `git pull && cp scripts/queue_ingest_v1.py ~/Desktop/Archive/scripts/`
 4. Pete runs dry-run → reviews → `--commit`

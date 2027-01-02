@@ -7,14 +7,14 @@ description: >
   or DCT files. Covers duplicate checks, reading by a cheap cloud model, quotation checks, matching names to
   the masters, a dry run, and the write. Scoring, wiki and GitHub work belong to other skills.
 metadata:
-  version: '22'
+  version: '26'
   author: Peter S. Kastner
   repository: github.com/shorttack/aberdeen-group-archive
 ---
 
-# Archival Ingest v22
+# Archival Ingest v26
 
-Turns documents into rows in the masters. v22 (January 1, 2027) adds the held-text check, Haiku through Claude Code, a second search for claims Sol could not score, and a record of those it still could not. Run each step in order; stop at the dry run until Pete approves.
+Turns documents into rows in the masters. v26 (January 1, 2027) adds Pete's blind check of each scored batch. v25 (January 1, 2027) names the third version of the publications check, which also counts papers held only as an abstract. v24 names the handoff versions. v23 (January 1, 2027) names the new statistics and gate scripts. v22 (January 1, 2027) adds the held-text check, Haiku through Claude Code, a second search for claims Sol could not score, and a record of those it still could not. Run each step in order; stop at the dry run until Pete approves.
 
 ## Rules that do not bend
 
@@ -34,7 +34,7 @@ Compare full text, not titles: titles missed about 24 of the 107 duplicates in t
 **Run the held-text check on every batch, before paying for any reading.** It needs `files.json` (`sha1`, `title`, `original_url`) and `text/{sha1}.txt` from step 2, and compares each document with every held study, the bulk "Abstracts" ones included:
 
 ```bash
-/usr/local/bin/python3 ~/Archive/aberdeen-group-archive/scripts/check_held_text_v1.py check --work WORK_FOLDER
+/usr/local/bin/python3 ~/Archive/aberdeen-group-archive/scripts/check_held_text_v2.py check --work WORK_FOLDER
 ```
 
 It writes `held_check.csv`:
@@ -55,7 +55,7 @@ To add a "held" or "review" document as a study anyway, write the reason in its 
 | Repeat within the batch | Keep one; record every address |
 | Contents page of a held study | Add the address only |
 
-**One record per title: the deepest version there is.** (Kastner, December 30, 2026.) When the archive or the batch holds the whole report, scrap its abstracts, contents pages, order pages, prospectuses, single sections, drafts and second copies. Do not make a study from them, and do not score them: a repeated claim gets rated twice. Compare titles, report numbers in the addresses (`08981025` is the same report in both places) and the text itself, because a longer page can still be the poorer version. A short version becomes a study only when no fuller one is known. Yearly or numbered editions are separate titles. When the fuller version arrives later, it replaces the short one: write a plan and run `scripts/merge_duplicate_studies_v4.py --plan FILE`, dry run first. Old IDs go to `alias-maps/`, and the dropped rows go to the private repo.
+**One record per title: the deepest version there is.** (Kastner, December 30, 2026.) When the archive or the batch holds the whole report, scrap its abstracts, contents pages, order pages, prospectuses, single sections, drafts and second copies. Do not make a study from them, and do not score them: a repeated claim gets rated twice. Compare titles, report numbers in the addresses (`08981025` is the same report in both places) and the text itself, because a longer page can still be the poorer version. A short version becomes a study only when no fuller one is known. Yearly or numbered editions are separate titles. When the fuller version arrives later, it replaces the short one: write a plan and run `scripts/merge_duplicate_studies_v5.py --plan FILE`, dry run first. Old IDs go to `alias-maps/`, and the dropped rows go to the private repo.
 
 **The harvest folder is live.** Search jobs in other sessions keep adding files to `~/Archive/Kastner_Only/internet-archive/`. Never move, rename, edit or delete anything there, and leave its `_state` files and `ia_*` jobs alone. For each batch:
 
@@ -67,7 +67,7 @@ To add a "held" or "review" document as a study anyway, write the reason in its 
 
 ### 2. Prepare the text on the Mac
 
-All text preparation runs locally and costs nothing. No model or outside service sees a document until its text has passed this step. Run scripts with `/usr/local/bin/python3`; keep the text in the batch's folder under `~/Archive/Perplexity_Only/`, never in the repo or `/tmp`.
+All text preparation runs locally and costs nothing. No model or outside service sees a document until its text has passed this step. Run scripts with `/usr/local/bin/python3`; keep the text in the batch's folder under `~/Archive/Claude-Only/work/`, never in the repo or `/tmp`.
 
 | File | Tool on the Mac |
 |---|---|
@@ -128,7 +128,7 @@ Use what the document shows, then `data_sources/aberdeen_publications_1988_1998.
 
 ```bash
 cd ~/Archive/aberdeen-group-archive
-/usr/local/bin/python3 scripts/ingest_harvest_v6.py --work WORK_FOLDER --final final_ready
+/usr/local/bin/python3 scripts/ingest_harvest_v7.py --work WORK_FOLDER --final final_ready
 ```
 
 It writes the proposed rows to `WORK_FOLDER/dryrun/` and nothing else. `--final` names the folder of checked answers (default `final`). It stops if `held_check.csv` is missing, or if a new study in it is "held" or "review" without an approval.
@@ -137,15 +137,15 @@ Test the write on a fresh copy of the repo inside `~/Claude`: `--root COPY --com
 
 ```bash
 cd ~/Archive/aberdeen-group-archive
-/usr/local/bin/python3 scripts/check_publications_list_v1.py --ingest-map WORK_FOLDER/ingest_map.csv --commit
-/usr/local/bin/python3 scripts/generate_archive_stats_v4.py --commit
-/usr/local/bin/python3 scripts/audit_master_integrity_v6.py --archive . --baseline scripts/ci/master_integrity_baseline_v1.json --out ../Perplexity_Only/audits/ingest_$(date -u +%Y%m%dT%H%M%SZ)
+/usr/local/bin/python3 scripts/check_publications_list_v3.py --ingest-map WORK_FOLDER/ingest_map.csv --commit
+/usr/local/bin/python3 scripts/generate_archive_stats_v6.py --commit
+/usr/local/bin/python3 scripts/audit_master_integrity_v8.py --archive . --baseline scripts/ci/master_integrity_baseline_v1.json --out ../Claude-Only/audits/ingest_$(date -u +%Y%m%dT%H%M%SZ)
 ```
 
 The gate must say PASS. Then add the new studies' text to the comparison file, so the next batch is checked against them too:
 
 ```bash
-/usr/local/bin/python3 scripts/check_held_text_v1.py update --work WORK_FOLDER --commit
+/usr/local/bin/python3 scripts/check_held_text_v2.py update --work WORK_FOLDER --commit
 ```
 
 The ingest script expects these files in the work folder; for local files, build the same ones:
@@ -160,15 +160,29 @@ The ingest script expects these files in the work folder; for local files, build
 
 ## Scoring (a separate job, after the ingest is approved)
 
-Scripts: `~/Archive/Perplexity_Only/evidence_scoring_20270101/`. Copy the folder for each batch, then change the folder paths inside `om.py`, `setup.py`, `judge_v2.py`, `combine_v1.py`, `combine_v2.py` and `out_v4.py`. Calls to 1Min.AI cost money: ask Pete first.
+Scripts: `~/Archive/Claude-Only/evidence_scoring_20270101/` (a copy; the original stays in `Perplexity_Only`). Copy the folder for each batch, then change the folder paths inside `om.py`, `setup.py`, `judge_v2.py`, `combine_v1.py`, `combine_v2.py` and `out_v4.py`. Calls to 1Min.AI cost money: ask Pete first.
 
 1. Only forecasts, judgments and advice are scored. Luna writes the search queries.
 2. `evid_v5.py` gathers quotations two ways at the same time: from our own searches (Luna picks, on 1Min.AI), and from **Haiku through Claude Code** (`haiku_gather_v1.py`). `verify.py` keeps a quotation only if it is on its page word for word.
 3. Luna, MiniMax M3.1 Flash and Muse Ember each score every claim. The median counts when at least two gave a score.
 4. A study averaging 3.5 up to 4.2 on three or more claims goes to GPT-6.2 Sol, every claim. Sol's score replaces the median.
 5. **Second search**, for the claims where Sol found too little evidence: run `second_look_v1.py search`, then `second_look_v1.py ask`. Haiku searches for just those claims, told what Sol said was missing. Sol is asked again only about claims that gained a confirmed quotation. A score given now counts. If Sol declines again, the median stands; with no median either, the score is 0. There is no third look. `second_look_v1.py report` shows what changed.
-6. `out_v4.py` writes the input for `apply/apply_evidence_scores_v3.py`. **The claim's `rationale` says when Sol found too little evidence, or nothing that later events could test, with Sol's reason, and when a score came from the second look.** It stops if an answer from Sol or the second look is missing. Rows written before January 1, 2027 do not have this note.
-7. High is 4.2 and up, medium 3.0 and up, with at least 3 scored claims.
+6. `out_v4.py` writes the input for `scripts/apply_evidence_scores_v4.py` in the repo. **The claim's `rationale` says when Sol found too little evidence, or nothing that later events could test, with Sol's reason, and when a score came from the second look.** It stops if an answer from Sol or the second look is missing. Rows written before January 1, 2027 do not have this note. After the scores are written, run `scripts/fix_readme_scored_line_v3.py --commit` so each study's README stops saying it is unscored, then the statistics and the integrity check.
+7. High is 4.2 and up, medium 3.0 and up, with at least 3 scored claims. Give new studies no 3- or 5-year score: those are frozen.
+
+8. **Pete's blind check**, for every batch from January 1, 2027. Build the page before the scores are written to the masters, and send it to Pete:
+
+   ```bash
+   /usr/local/bin/python3 scripts/grade_claims_page_v1.py --scoring SCORING_FOLDER --batch NAME --out OUT_FOLDER
+   ```
+
+   It picks up to 30 claims, half at random and half where the models disagreed, and shows no score. Do not show Pete the key or any score for the batch first. Pete saves the file to Downloads or pastes the copied text. Then:
+
+   ```bash
+   /usr/local/bin/python3 scripts/grades_to_notes_v1.py --key OUT_FOLDER/grading_key_NAME.json --grades FILE
+   ```
+
+   Report the comparison, using the random claims to say how well the scoring agrees with Pete; the rest were chosen because they are hard. Once the new studies have wiki pages, add `--notes` to preview the comments as `kw note` pages, then `--notes --commit` to save them, and rebuild the search index. Comments stay word for word. **Pete's grades never change a score or a rating.** If Pete has not graded the batch, say so and carry on; the notes can come later.
 
 **Haiku runs in Claude Code on Pete's plan, never by API key.** It finds evidence; it does not score. It runs web searches with its own queries and names the pages to read; the script downloads them; Haiku then picks quotations from the page text. Do not take quotations straight from its searches: Claude Code gives it addresses and a summary, so the words are often not the page's. In the second search it works the same way. It counts against the plan's 5-hour limit. The script stops when 85% of that is used and continues where it left off on the next run. 1Min.AI's own web search returned nothing for Haiku in December 2026 and January 2027.
 

@@ -4,11 +4,13 @@ description: "One-time build skill for the Kastner Aberdeen Wiki — converts th
 license: CC-BY-4.0
 metadata:
   author: peter-s-kastner
-  version: '1.0'
+  version: '1.1'
   one_time: true
 ---
 
 # Kastner Aberdeen Wiki Builder
+
+> **Who runs this.** Since January 1, 2027, Claude runs the archive, working directly on Pete's Mac. This skill was first written for Perplexity. Where an older passage still says `pc bash -- '...'`, run the command itself; for `pc push` or `pc pull`, copy the file; "sandbox", "workspace" and "bridge" all mean this Mac. Work files go in `~/Archive/Claude-Only/work/`, backups in `~/Archive/Claude-Only/backups/`. `~/Archive/Perplexity_Only/` holds older material: read it, do not add to it. What needs Pete's approval has not changed.
 
 > **Purpose**: Walk the master CSVs of `aberdeen-group-archive` once and emit
 > a finished, read-optimized research environment: Obsidian vault + Parquet
@@ -30,10 +32,10 @@ Activate when the user asks any of:
 
 | Input | Default location | Required |
 |---|---|---|
-| Source archive | `/home/user/workspace/aberdeen-group-archive` (git checkout of `shorttack/aberdeen-group-archive`) | Yes |
+| Source archive | `~/Archive/Claude-Only/work/aberdeen-group-archive` (git checkout of `shorttack/aberdeen-group-archive`) | Yes |
 | Master CSVs | `{archive}/_master_studies.csv`, `_master_entities.csv`, `_master_technologies.csv`, `_master_observations.csv`, `_known_entities.csv`, `_known_technologies.csv`, `_collection_stats.csv` | Yes |
-| Output repo | `/home/user/workspace/kastner-aberdeen-wiki` (new, will be git-init'd) | Yes |
-| Perplexity LLM access | Via `bash` + `pplx-tool` (for tier-1 page summarization) | Yes |
+| Output repo | `~/Archive/Claude-Only/work/kastner-aberdeen-wiki` (new, will be git-init'd) | Yes |
+| Local model | Ollama on this Mac, chosen in `scripts/local_models_v1.py` (for tier-1 page summaries) | Yes |
 | Nomic-embed model | Available via `pplx-tool` or HuggingFace download; used for ~8,500 embeddings | Yes |
 
 ## 3. Architecture: Six Phases
@@ -185,7 +187,7 @@ Same v18 spirit as archival-ingest, adapted to read-only consumption:
 
 ## 8. Tier-1 LLM Summarization
 
-Per-page Perplexity calls during Phase 3. Total budget: **~420 pages**.
+Per-page local-model calls during Phase 3. Total budget: **~420 pages**.
 
 | Tier-1 set | Count | Rationale |
 |---|---:|---|
@@ -200,7 +202,7 @@ linked relations, "see DuckDB" pointer. No LLM calls.
 
 **LLM call shape** — see `references/llm-prompts.md`.
 
-**Failure handling**: if Perplexity errors, fall back to the long-tail template
+**Failure handling**: if the model fails, fall back to the long-tail template
 for that page and log the failure to `build_manifest.json`. Do not retry; this
 is a one-time build.
 
@@ -281,7 +283,7 @@ This is a **one-time build skill**. After the wiki is built and pushed:
 |---|---|
 | Missing source CSV | Halt; report which file |
 | Source CSV row count below threshold | Halt; report |
-| Perplexity LLM call fails | Log, fall back to template, continue |
+| Model call fails | Log, fall back to template, continue |
 | Embedding model unavailable | Halt Phase 5; write empty embeddings.parquet with note in manifest |
 | DuckDB view creation fails | Halt; report failing SQL |
 | Page-size cap exceeded after retry | Truncate with pointer, log to manifest |

@@ -1,12 +1,14 @@
 ---
 name: kastner-archive-pipeline
-description: "Operating Pete Kastner's Aberdeen archive pipeline: modifying master CSVs, backfills, rebuilding the DuckDB + parquet layer, refreshing wiki markdown + embeddings, Pass C prescience scoring. Use for adding a column to a master, backfilling, correcting rows, rebuilding wiki/DuckDB, regenerating parquets/pages, refreshing scaffolding, re-embedding, fixing shape numbers, running Pass C, rolling up verdicts. Codifies the SH-aware Phase 1-6 chain via pipeline_canonical_v11.sh, shape-audit query, stale-embeddings gotcha, Pass C. v1.18: orchestrator v10; 762 studies carry evidence-based scores that Pass C must not touch (3 usable scores; others 5; cutoffs 4.2/3.0). v1.12 (2026-07-11): canonical Pass C promote is promote_pass_c_v7_to_master_v1.py (--input); study verdicts use write_study_verdict_rule_a_v6.py; two v7 traps documented (manifest needs full obs rows incl metric_value; --output is a resume-skip list). v1.11: orchestrator v3 pins the Python interpreter (Gotcha 14)."
+description: "Operating Pete Kastner's Aberdeen archive pipeline: modifying master CSVs, backfills, rebuilding the DuckDB + parquet layer, refreshing wiki markdown + embeddings, Pass C prescience scoring. Use for adding a column to a master, backfilling, correcting rows, rebuilding wiki/DuckDB, regenerating parquets/pages, refreshing scaffolding, re-embedding, fixing shape numbers, running Pass C, rolling up verdicts. Codifies the SH-aware Phase 1-6 chain via pipeline_canonical_v14.sh, shape-audit query, stale-embeddings gotcha, Pass C. v1.19: orchestrator v12; 762 studies carry evidence-based scores that Pass C must not touch (3 usable scores; others 5; cutoffs 4.2/3.0). v1.12 (2026-07-11): canonical Pass C promote is promote_pass_c_v7_to_master_v1.py (--input); study verdicts use write_study_verdict_rule_a_v7.py; two v7 traps documented (manifest needs full obs rows incl metric_value; --output is a resume-skip list). v1.11: orchestrator v3 pins the Python interpreter (Gotcha 14)."
 metadata:
   author: pete-kastner
-  version: '1.18'
+  version: '1.22'
 ---
 
 # Kastner Archive Pipeline
+
+> **Who runs this.** Since January 1, 2027, Claude runs the archive, working directly on Pete's Mac. This skill was first written for Perplexity. Where an older passage still says `pc bash -- '...'`, run the command itself; for `pc push` or `pc pull`, copy the file; "sandbox", "workspace" and "bridge" all mean this Mac. Work files go in `~/Archive/Claude-Only/work/`, backups in `~/Archive/Claude-Only/backups/`. `~/Archive/Perplexity_Only/` holds older material: read it, do not add to it. What needs Pete's approval has not changed.
 
 ## When to Use This Skill
 
@@ -55,7 +57,7 @@ There is also a fourth path that appears in old runbooks:
 
 Scripts on the Mac live in **`~/Desktop/Archive/scripts/`** with this layout (mirrors the archive repo at `shorttack/aberdeen-group-archive/scripts/` after the 2026-06-01 §11j cleanup):
 
-- **`scripts/build/`** — the 6 canonical pipeline phase scripts + `_llm_helper_v5.py`. Run pipeline phases from here. Model names come from `scripts/local_models_v1.py`; run it to check they are installed.
+- **`scripts/build/`** — the 6 canonical pipeline phase scripts + `_llm_helper_v6.py`. Run pipeline phases from here. Model names come from `scripts/local_models_v1.py`; run it to check they are installed.
 - **`scripts/build/_legacy/`** — superseded pipeline versions (do not run).
 - **`scripts/`** (flat root) — canonical one-off utilities at current versions (apply_*, extract_*, migrate_*, pre_filter_*, roll_up_*, route_*, run_prescience_*, etc.).
 - **`scripts/_legacy/`** — superseded one-offs (do not run).
@@ -66,12 +68,12 @@ Forever-archive principle: nothing is deleted; legacy versions are visibility-se
 |---|---|---|
 | `01_load_csvs_v5.py` | Phase 1 | **SH-AWARE.** Reads masters from `--archive`, derives enriched columns (`pub_year`, prescience rollups, occurrence counts, joins), loads `_master_prescience_short_horizon.csv` + `_master_prescience_sh_verdicts.csv`, writes 14 parquets to `<wiki>/build_workspace/` and logs to `build_manifest.json`. v5 (2026-12-28) needs 3 usable scores for evidence-rule studies, 5 for others. v4 (2026-12-25) leaves -1 and 0 out of `prescience_mean`, which is NULL under 5 usable scores. v3 (2026-06-30, v2.0 release) adds SH ingest; v2 (pre-SH) is `_legacy/`. |
 | `02_build_data_layer_v5.py` | Phase 2 | Promotes parquets from `build_workspace/` to `<wiki>/data/`, creates `<wiki>/db/kastner.duckdb` with **32 views** including 5 new SH views (`v_prescience_sh`, `v_studies_with_sh_verdicts`, `v_prescience_sh_3y`, `v_prescience_sh_5y`, `v_prescience_sh_by_horizon`). v5 (2026-06-30) is SH-aware; v4 (2026-05-31 pre-SH) fixed the v3 decade-bucket bug (`//` integer division) and is at `_legacy/`. |
-| `07_audit_masters_v1.py` | Phase 0 | **REGRESSION HARNESS.** Runs after Phase 2 as a gate. Compares live DuckDB against `Perplexity_Only/audit_masters_baseline.json`: entity/tech collision ratios, tech-congruence violators (grandfathered set), successor-bleed anti-patterns. Fails loudly if any regression detected. Read-only. |
-| `03_generate_vault_v8.py` | Phase 3 | Writes wiki markdown pages under `<wiki>/wiki/`, with a model-written summary on tier-1 pages. v8 (2026-12-30) puts the overall verdict in the page text. v7 (2026-12-28) follows the evidence rule and shows half points. v6 (2026-12-25) matches the Phase 1 v4 `prescience_mean`; v5 (2026-12-24) uses the wiki pick in `local_models_v1.py` for every page, rejects blank or cut-off text and removes citations that were not supplied. v1 to v4 produced blank summaries. About 8 hours for some 1,250 summaries. |
-| `04_generate_indices_v8.py` | Phase 4 | Indices, Bases, Dataview queries. No model runs. Names both scoring methods. |
+| `07_audit_masters_v2.py` | Phase 0 | **REGRESSION HARNESS.** Runs after Phase 2 as a gate. Compares live DuckDB against `Claude-Only/audit_masters_baseline.json`: entity/tech collision ratios, tech-congruence violators (grandfathered set), successor-bleed anti-patterns. Fails loudly if any regression detected. Read-only. |
+| `03_generate_vault_v9.py` | Phase 3 | Writes wiki markdown pages under `<wiki>/wiki/`, with a model-written summary on tier-1 pages. v9 (2027-01-01) checks each draft by script and has it redrafted once if needed; `--cache FILE` lets a stopped run resume. After it, run `check_wiki_summaries_v1.py` and read what it flags. v8 (2026-12-30) puts the overall verdict in the page text. v7 (2026-12-28) follows the evidence rule and shows half points. v6 (2026-12-25) matches the Phase 1 v4 `prescience_mean`; v5 (2026-12-24) uses the wiki pick in `local_models_v1.py` for every page, rejects blank or cut-off text and removes citations that were not supplied. v1 to v4 produced blank summaries. About 8 hours for some 1,250 summaries. |
+| `04_generate_indices_v9.py` | Phase 4 | Indices, Bases, Dataview queries. No model runs. Names both scoring methods. |
 | `05_compute_embeddings_v5.py` | Phase 5 | Embeds pages with **bge-m3 (1024-dim)** via Ollama, only those whose text changed (hashes in `data/embeddings_hashes.json`); `--full` redoes all. Same six columns `kw_ask.py` reads: `(page_path, page_type, slug, title, vector, dim)`. Exits 1 if a page has no vector. v4 (qwen3-embedding) was rejected 2026-07-01. |
-| `06_emit_scaffolding_v9.py` | Phase 6 | AGENTS.md, chat-starter, README. v9 (2026-12-28) describes the evidence-based scores. v8 (2026-12-26) keeps the existing `.gitignore` and adds only missing required lines. v7 (2026-12-24) credits the prescience scores to `sonar-reasoning-pro`; v6 (2026-12-15): the generated .gitignore keeps `data/embeddings.parquet` and `data/_validated/` out of git. v2 (2026-07-01) is SH-aware — README lists both LH (Pass C, 8589 scored obs) and SH (17030 scores, 792 verdicts) with the dual-horizon architecture explained. Item #9 on WORKLIST (2026-07-08) proposes v3 that injects live DuckDB shape counts into the templates. |
-| `pipeline_canonical_v11.sh` | Orchestrator | **CANONICAL ENTRY POINT.** Runs Phase 1→2→0→3→4→5→6 with `--commit`, `--only`, `--skip`, `--resume-from`; dry-run by default. v11 (2026-12-30) uses 03_v8. v10 (2026-12-28) uses 01_v5, 03_v8, 04_v8, 06_v9 and `generate_archive_stats_v4.py`. v9 (2026-12-26) used 06_v8; do not run v7 or v8, whose Phase 6 wipes the wiki `.gitignore`. v8 moved to 01_v4, 03_v6 and `generate_archive_stats_v3.py`; v7 checks the models before Phase 3; v5 switched the count step to `generate_archive_stats_v2.py`. Pins the Python interpreter (Gotcha 14) and writes nothing in a dry run (Gotcha 13). |
+| `06_emit_scaffolding_v10.py` | Phase 6 | AGENTS.md, chat-starter, README. v10 (2027-01-01) adds the second search. v9 (2026-12-28) describes the evidence-based scores. v8 (2026-12-26) keeps the existing `.gitignore` and adds only missing required lines. v7 (2026-12-24) credits the prescience scores to `sonar-reasoning-pro`; v6 (2026-12-15): the generated .gitignore keeps `data/embeddings.parquet` and `data/_validated/` out of git. v2 (2026-07-01) is SH-aware — README lists both LH (Pass C, 8589 scored obs) and SH (17030 scores, 792 verdicts) with the dual-horizon architecture explained. Item #9 on WORKLIST (2026-07-08) proposes v3 that injects live DuckDB shape counts into the templates. |
+| `pipeline_canonical_v14.sh` | Orchestrator | **CANONICAL ENTRY POINT.** Runs Phase 1→2→0→3→4→5→6 with `--commit`, `--only`, `--skip`, `--resume-from`; dry-run by default. v14 (2027-01-01) uses 03_v9. v13 (2027-01-01) used 07_v2 and `generate_archive_stats_v6.py`, and reads the Phase 0 baseline from `Claude-Only`. v12 (2027-01-01) used 04_v9, 06_v10 and `generate_archive_stats_v5.py`. v11 (2026-12-30) uses 03_v8. v10 (2026-12-28) uses 01_v5, 03_v8, 04_v8, 06_v9 and `generate_archive_stats_v4.py`. v9 (2026-12-26) used 06_v8; do not run v7 or v8, whose Phase 6 wipes the wiki `.gitignore`. v8 moved to 01_v4, 03_v6 and `generate_archive_stats_v3.py`; v7 checks the models before Phase 3; v5 switched the count step to `generate_archive_stats_v2.py`. Pins the Python interpreter (Gotcha 14) and writes nothing in a dry run (Gotcha 13). |
 | `build_duckdb_only_v3.py` | (partial) | **AVOID for masters-edit rebuilds.** Loads tables only; does NOT derive `pub_year` or other enriched cols. |
 
 **For a typical masters-edit refresh, only Phase 1 and Phase 2 need to run** to update the DuckDB. **But Phases 3-6 are NOT optional if `kw ask` results need to reflect the change** — the wiki markdown pages, scaffolding docs (README, AGENTS.md, chat-starter.md), and the bge-m3 embedding index are downstream of Phases 1+2 and will silently report stale numbers if not refreshed. See Workflow C below for the decision tree, and Gotcha 7 for the stale-embeddings failure mode that prompted version 1.1 of this skill.
@@ -79,9 +81,9 @@ Forever-archive principle: nothing is deleted; legacy versions are visibility-se
 **Preferred way to run the full chain**: use the canonical orchestrator, not hand-invoked python calls:
 
 ```bash
-bash ~/Desktop/Archive/scripts/pipeline_canonical_v11.sh            # dry-run (prints plan, no writes)
-bash ~/Desktop/Archive/scripts/pipeline_canonical_v11.sh --commit   # run all phases
-bash ~/Desktop/Archive/scripts/pipeline_canonical_v11.sh --commit --only 1,2  # partial rebuild
+bash ~/Desktop/Archive/scripts/pipeline_canonical_v14.sh            # dry-run (prints plan, no writes)
+bash ~/Desktop/Archive/scripts/pipeline_canonical_v14.sh --commit   # run all phases
+bash ~/Desktop/Archive/scripts/pipeline_canonical_v14.sh --commit --only 1,2  # partial rebuild
 ```
 
 The orchestrator locks the version chain (01_v5, 02_v5, 07_v1, 03_v8, 04_v8, 05_v5, 06_v9), runs Phase 0 as a regression gate between Phase 2 and Phase 3, tees each phase's stdout/stderr to `<archive>/logs/pipeline_<STAMP>/<phase>.log`, writes STATUS_OK / STATUS_FAIL sentinels, and fires a macOS notification on completion or failure. Hand-invoking individual phases (as the tables below show) is still supported for re-runs and debugging, but a full rebuild goes through the orchestrator.
@@ -100,7 +102,7 @@ Ask if not specified:
 
 ### Step 2: Write the column-add script
 
-Path: `/home/user/workspace/add_<colname>_to_<table>_v1.py`
+Path: `~/Archive/Claude-Only/work/add_<colname>_to_<table>_v1.py`
 
 Pattern (mandatory):
 ```python
@@ -157,7 +159,7 @@ else:
 ### Step 3: Ship the script to Pete
 
 Per `kastner-github` skill protocol:
-1. Save to `/home/user/workspace/add_<colname>_to_<table>_v1.py`
+1. Save to `~/Archive/Claude-Only/work/add_<colname>_to_<table>_v1.py`
 2. Commit to `shorttack/aberdeen-group-archive/scripts/add_<colname>_to_<table>_v1.py` via `gh api PUT` (sandbox)
 3. Tell Pete to `git pull` and `cp scripts/add_<colname>_to_<table>_v1.py ~/Desktop/Archive/scripts/`
 4. Pete runs `python3 ~/Desktop/Archive/scripts/add_<colname>_to_<table>_v1.py` (dry-run) → paste output → `--commit` after agent approves
@@ -204,7 +206,7 @@ If the new column is meant to be **derived** (e.g., `pub_year` from filename + d
 
 ### The key facts learned (why a full Phase 3 is usually overkill)
 
-1. **Phase 3 (`03_generate_vault_v8.py`) has NO skip-existing logic.** Every run re-emits every page of the selected `--only-type`. The cheap part is the markdown scaffold; the **expensive** part is the tier-1 LLM enrichment, gated per-row by `local_do_llm = do_llm and (sid in high_psc_studies)`.
+1. **Phase 3 (`03_generate_vault_v9.py`) has NO skip-existing logic** unless `--cache FILE` names a file of finished summaries. Every run re-emits every page of the selected `--only-type`. The cheap part is the markdown scaffold; the **expensive** part is the tier-1 LLM enrichment, gated per-row by `local_do_llm = do_llm and (sid in high_psc_studies)`.
 2. **Tier-1 = `prescience_max >= 4`** (max *observation* prescience score, NOT the study enum). Freshly-scored synthetic studies with any obs at 4-5 therefore qualify as tier-1 and WILL get LLM-enriched.
 3. **`--limit-llm N` caps TOTAL LLM calls but does not target specific studies.** Because studies iterate in frame order and new `2026-kastner-*` studies sort last, a bare `--limit-llm 6` burns the budget on the first 6 tier-1 studies alphabetically — NOT the new ones. Same ordering trap as Pass C's `--limit`. Do not rely on `--limit-llm` to scope to new studies.
 4. **The emitters are self-contained.** `emit_study(row, study_obs, wiki, tier1, do_llm)` reads only from the parquets Phase 1 wrote (`<wiki>/data/studies.parquet`, `observations.parquet`) and writes one page to `<wiki>/wiki/studies/study-<slug>.md`. Nothing else is touched. So you can import `emit_study` and drive it over a filtered study set — identical page shape as a full run, no forked logic.
@@ -223,16 +225,16 @@ python3 ~/Desktop/Archive/scripts/refresh_wiki_pages_for_studies_v5.py \
 # add --skip-llm for a structural dry check (scaffold only, no LLM)
 
 # Phase 4 — indices (fast)
-python3 ~/Desktop/Archive/scripts/build/04_generate_indices_v8.py --wiki ~/Repos/kastner-aberdeen-wiki
+python3 ~/Desktop/Archive/scripts/build/04_generate_indices_v9.py --wiki ~/Repos/kastner-aberdeen-wiki
 
 # Phase 5 — re-embed (full, bge-m3, ~15 min; needs ollama serving bge-m3)
 caffeinate -i python3 ~/Desktop/Archive/scripts/build/05_compute_embeddings_v5.py --wiki ~/Repos/kastner-aberdeen-wiki
 
 # Phase 6 — scaffolding (README/AGENTS/chat-starter counts)
-python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v9.py --wiki ~/Repos/kastner-aberdeen-wiki
+python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v10.py --wiki ~/Repos/kastner-aberdeen-wiki
 ```
 
-**Prereq (CRITICAL ordering — learned the hard way 2026-07-14):** Phase 1+2 must run **AFTER Pass C promote + Rule A verdicts**, not merely after the masters merge. The targeted refresh's tier-1 gate reads `prescience_max` from `studies.parquet`. If you rebuilt the parquets right after the merge but before promoting scores, `prescience_max` is still NULL and `study_prescience_enum` is `[DEFERRED]` — so **every new study emits as tier-2 with NO LLM enrichment** (pages written, but only scaffold + obs tables, no analytical narrative). The symptom is `[tier-2] -> None` for studies you know are high/medium. Fix: re-run `pipeline_canonical_v11.sh --commit --only 1,2` so the parquets pick up the promoted scores + verdicts, confirm `prescience_max` is non-NULL (4-5) for the new studies, THEN run the targeted Phase 3. Correct sequence for a new-study batch: **merge masters → Phase 1+2 → Pass C score+promote+verdicts → Phase 1+2 AGAIN → targeted Phase 3 → Phase 4/5/6.** The second Phase 1+2 is non-optional.
+**Prereq (CRITICAL ordering — learned the hard way 2026-07-14):** Phase 1+2 must run **AFTER Pass C promote + Rule A verdicts**, not merely after the masters merge. The targeted refresh's tier-1 gate reads `prescience_max` from `studies.parquet`. If you rebuilt the parquets right after the merge but before promoting scores, `prescience_max` is still NULL and `study_prescience_enum` is `[DEFERRED]` — so **every new study emits as tier-2 with NO LLM enrichment** (pages written, but only scaffold + obs tables, no analytical narrative). The symptom is `[tier-2] -> None` for studies you know are high/medium. Fix: re-run `pipeline_canonical_v14.sh --commit --only 1,2` so the parquets pick up the promoted scores + verdicts, confirm `prescience_max` is non-NULL (4-5) for the new studies, THEN run the targeted Phase 3. Correct sequence for a new-study batch: **merge masters → Phase 1+2 → Pass C score+promote+verdicts → Phase 1+2 AGAIN → targeted Phase 3 → Phase 4/5/6.** The second Phase 1+2 is non-optional.
 
 **Smoke test after:** `kw ask` a question that only the new studies can answer; confirm they're retrieved.
 
@@ -241,7 +243,7 @@ python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v9.py --wiki ~/Repos
 | Situation | Path |
 |---|---|
 | Added ≤ ~20 studies; need `kw ask` recall tonight | **Workflow D** (targeted Phase 3 + full 4/5/6) — minutes, not hours |
-| Corpus-wide change (new column affecting all pages, re-scored whole archive, version bump) | Full `pipeline_canonical_v11.sh --commit` (the 6.5h overnight is correct here). If only facts or scores changed, not the summaries: Phases 1 and 2, then `scripts/refresh_wiki_pages_v6.py --scratch EMPTY_FOLDER --commit` (archive repo), then Phases 4, 5 and 6 |
+| Corpus-wide change (new column affecting all pages, re-scored whole archive, version bump) | Full `pipeline_canonical_v14.sh --commit` (the 6.5h overnight is correct here). If only facts or scores changed, not the summaries: Phases 1 and 2, then `scripts/refresh_wiki_pages_v7.py --scratch EMPTY_FOLDER --commit` (archive repo), then Phases 4, 5 and 6 |
 | Only need SQL/DuckDB to see the change (not `kw ask`) | Phase 1+2 only — skip 3-6 entirely |
 
 The rule of thumb from the decision tree still holds — but Workflow D means "pages + embeddings need refreshing for a SMALL set" no longer implies an overnight. Reserve the full Phase 3 for changes that actually touch most pages.
@@ -336,7 +338,7 @@ Build an extractor script (e.g., `extract_<col>_candidates_v1.py`) that produces
 - `source` indicates extraction rule (filename pattern, raw-text grep, hand-fill, etc.)
 - `confidence` lets Pete sort review by trust level
 
-Save to `/home/user/workspace/<col>_candidates_v1.csv`. Bump version on every iteration.
+Save to `~/Archive/Claude-Only/work/<col>_candidates_v1.csv`. Bump version on every iteration.
 
 ### Step 3: Pete reviews
 
@@ -384,21 +386,21 @@ In order. Each is independently re-runnable.
 
 ```bash
 # Preferred: use the orchestrator to run all downstream phases in order
-bash ~/Desktop/Archive/scripts/pipeline_canonical_v11.sh --commit --only 3,4,5,6
+bash ~/Desktop/Archive/scripts/pipeline_canonical_v14.sh --commit --only 3,4,5,6
 
 # Or hand-invoke individual phases (canonical versions locked as of 2026-07-08 v1.8):
 
 # Phase 3 — regenerate wiki/*.md pages (study, entity, tech, decade, theme, collection)
-python3 ~/Desktop/Archive/scripts/build/03_generate_vault_v8.py --wiki ~/Repos/kastner-aberdeen-wiki
+python3 ~/Desktop/Archive/scripts/build/03_generate_vault_v9.py --wiki ~/Repos/kastner-aberdeen-wiki
 
 # Phase 4 — indices, Dataview, Bases
-python3 ~/Desktop/Archive/scripts/build/04_generate_indices_v8.py --wiki ~/Repos/kastner-aberdeen-wiki
+python3 ~/Desktop/Archive/scripts/build/04_generate_indices_v9.py --wiki ~/Repos/kastner-aberdeen-wiki
 
 # Phase 5 — re-embed (bge-m3 1024-dim via Ollama; `ollama pull bge-m3` ~1.2 GB)
 python3 ~/Desktop/Archive/scripts/build/05_compute_embeddings_v5.py --wiki ~/Repos/kastner-aberdeen-wiki
 
 # Phase 6 — README, AGENTS.md, chat-starter.md (scaffolding — SH-aware)
-python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v9.py --wiki ~/Repos/kastner-aberdeen-wiki
+python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v10.py --wiki ~/Repos/kastner-aberdeen-wiki
 ```
 
 **Time budget**:
@@ -435,7 +437,7 @@ Keep this section as archaeology. If Pete ever moves the wiki back under `~/Desk
 
 This script loads CSVs into a fresh DuckDB but **does not run derivation logic**. It produces parquets at `~/Desktop/Archive/kastner_duckdb_build/data/` that **lack** `pub_year`, prescience rollups, and occurrence counts. **Never promote these parquets to `~/Repos/kastner-aberdeen-wiki/data/`.** The wiki will break.
 
-**Rule**: after any masters edit, the correct rebuild is `01_load_csvs_v5.py` → `02_build_data_layer_v5.py` (or `pipeline_canonical_v11.sh --commit --only 1,2`). Not `build_duckdb_only_v3.py`.
+**Rule**: after any masters edit, the correct rebuild is `01_load_csvs_v5.py` → `02_build_data_layer_v5.py` (or `pipeline_canonical_v14.sh --commit --only 1,2`). Not `build_duckdb_only_v3.py`.
 
 ### Gotcha 2: The wiki path migrated 2026-06-01 — old `~/Desktop/` path is dead
 
@@ -490,7 +492,7 @@ Never overwrite a `_v1`. If you'd edit it, save as `_v2`.
 
 ### Gotcha 8: Phase 6 scaffolding overwrites README and AGENTS.md
 
-Phase 6 (`06_emit_scaffolding_v9.py`) regenerates `README.md`, `AGENTS.md`, and `chat-starter.md` **from templates**. Any hand-edits to those files between builds are lost.
+Phase 6 (`06_emit_scaffolding_v10.py`) regenerates `README.md`, `AGENTS.md`, and `chat-starter.md` **from templates**. Any hand-edits to those files between builds are lost.
 
 **Mitigations**:
 - If you need a hand-authored note in those docs, put it in a section the template preserves (consult `kastner-wiki-builder` skill §5 Phase 6 for template structure)
@@ -559,7 +561,7 @@ done
 ```
 The one printing `OK` is the interpreter the pipeline should use.
 
-**Fix landed in `pipeline_canonical_v3.sh` (2026-07-09; carried forward in v4)**: the orchestrator now resolves `PYTHON_BIN` at startup by probing candidates (`/usr/local/bin/python3`, `/opt/homebrew/bin/python3`, `$(command -v python3)`, `/usr/bin/python3`) for the ability to `import pandas, pyarrow, duckdb`, uses the first that passes, prints it in the plan header (`Python: /usr/local/bin/python3`), and **fails preflight with an actionable message if none work** (both dry-run and commit — the probe is read-only, so Gotcha 13 dry-run-safety is preserved). Override explicitly with `PYTHON_BIN=/path/to/python3 bash pipeline_canonical_v11.sh ...`. All `run_phase` invocations call `"$PYTHON_BIN"`, not bare `python3`.
+**Fix landed in `pipeline_canonical_v3.sh` (2026-07-09; carried forward in v4)**: the orchestrator now resolves `PYTHON_BIN` at startup by probing candidates (`/usr/local/bin/python3`, `/opt/homebrew/bin/python3`, `$(command -v python3)`, `/usr/bin/python3`) for the ability to `import pandas, pyarrow, duckdb`, uses the first that passes, prints it in the plan header (`Python: /usr/local/bin/python3`), and **fails preflight with an actionable message if none work** (both dry-run and commit — the probe is read-only, so Gotcha 13 dry-run-safety is preserved). Override explicitly with `PYTHON_BIN=/path/to/python3 bash pipeline_canonical_v14.sh ...`. All `run_phase` invocations call `"$PYTHON_BIN"`, not bare `python3`.
 
 **General rule**: any orchestrator or long-running script in this archive that shells out to `python3` MUST pin the interpreter (resolve-and-verify at startup, or accept a `PYTHON_BIN` override). A bare `python3` is a latent trap — a `brew upgrade` months later can silently repoint it to an interpreter missing a compiled dep, and the failure surfaces as a confusing mid-phase ImportError, not as "wrong python". The phase scripts' own `#!/usr/bin/env python3` shebangs share this weakness; running them *through* the orchestrator (which pins the interpreter) is safer than invoking them directly. If you must hand-invoke a phase, prefix it: `/usr/local/bin/python3 03_generate_vault_v8.py ...`.
 
@@ -601,7 +603,7 @@ Write `2004` or `2004-03` when that is all a document shows. Never default to Ja
 
 ### Gotcha 19: Counts and links are checked, so fix the cause
 
-Run `scripts/audit_master_integrity_v6.py` after every master edit. G7 means `ARCHIVE_STATS.md` is stale: run `scripts/generate_archive_stats_v4.py --commit`. D4 or D5 means missing study links: run `scripts/add_missing_study_links_v2.py`. After a full rebuild run `scripts/write_wiki_redirects_v2.py`.
+Run `scripts/audit_master_integrity_v8.py` after every master edit. G7 means `ARCHIVE_STATS.md` is stale: run `scripts/generate_archive_stats_v6.py --commit`. D4 or D5 means missing study links: run `scripts/add_missing_study_links_v3.py`. After a full rebuild run `scripts/write_wiki_redirects_v2.py`.
 
 ### Gotcha 9: Producer/consumer schema drift — verify the contract empirically, never trust docstrings
 
@@ -628,16 +630,16 @@ Run `scripts/audit_master_integrity_v6.py` after every master edit. G7 means `AR
 | Verify masters column count | `duckdb -c "SELECT * FROM read_csv_auto('~/Desktop/Archive/aberdeen-group-archive/_master_studies.csv') LIMIT 1;"` |
 | Verify live DuckDB | `duckdb ~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb -c "SELECT COUNT(*) FROM v_studies;"` |
 | **Shape audit (run before AND after every rebuild)** | See "Shape audit" section above |
-| Full pipeline (canonical) | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v11.sh --commit` |
-| Full pipeline dry-run | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v11.sh` |
-| Partial rebuild (Phase 1+2 only) | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v11.sh --commit --only 1,2` |
+| Full pipeline (canonical) | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v14.sh --commit` |
+| Full pipeline dry-run | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v14.sh` |
+| Partial rebuild (Phase 1+2 only) | `bash ~/Desktop/Archive/scripts/pipeline_canonical_v14.sh --commit --only 1,2` |
 | Phase 1 (derive, SH-aware) | `python3 ~/Desktop/Archive/scripts/build/01_load_csvs_v5.py --archive ~/Desktop/Archive/aberdeen-group-archive --wiki ~/Repos/kastner-aberdeen-wiki` |
 | Phase 2 (DuckDB, 32 views) | `python3 ~/Desktop/Archive/scripts/build/02_build_data_layer_v5.py --wiki ~/Repos/kastner-aberdeen-wiki` |
-| Phase 0 (audit regression) | `python3 ~/Desktop/Archive/scripts/build/07_audit_masters_v1.py --db ~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb --baseline ~/Desktop/Archive/Perplexity_Only/audit_masters_baseline.json` |
-| Phase 3 (pages, SH-aware) | `python3 ~/Desktop/Archive/scripts/build/03_generate_vault_v8.py --wiki ~/Repos/kastner-aberdeen-wiki` |
-| Phase 4 (indices) | `python3 ~/Desktop/Archive/scripts/build/04_generate_indices_v8.py --wiki ~/Repos/kastner-aberdeen-wiki` |
+| Phase 0 (audit regression) | `python3 ~/Desktop/Archive/scripts/build/07_audit_masters_v2.py --db ~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb --baseline ~/Desktop/Archive/Claude-Only/audit_masters_baseline.json` |
+| Phase 3 (pages, SH-aware) | `python3 ~/Desktop/Archive/scripts/build/03_generate_vault_v9.py --wiki ~/Repos/kastner-aberdeen-wiki` |
+| Phase 4 (indices) | `python3 ~/Desktop/Archive/scripts/build/04_generate_indices_v9.py --wiki ~/Repos/kastner-aberdeen-wiki` |
 | Phase 5 (embed) | `python3 ~/Desktop/Archive/scripts/build/05_compute_embeddings_v5.py --wiki ~/Repos/kastner-aberdeen-wiki` (v3 emits `kw_ask.py`-compatible 6-column schema; see Gotcha 9) |
-| Phase 6 (scaffolding, SH-aware) | `python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v9.py --wiki ~/Repos/kastner-aberdeen-wiki` |
+| Phase 6 (scaffolding, SH-aware) | `python3 ~/Desktop/Archive/scripts/build/06_emit_scaffolding_v10.py --wiki ~/Repos/kastner-aberdeen-wiki` |
 | List `v_*` views | `duckdb ~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb -c "SHOW TABLES;"` (DuckDB shows views here too) |
 | Check Phase 1 manifest | `cat ~/Repos/kastner-aberdeen-wiki/build_manifest.json` |
 | Validate kw ask matches shape | `kw ask "what is the shape of the Kastner archive"` then compare to shape-audit numbers |
@@ -651,7 +653,7 @@ After Phase 1 + Phase 2 succeed and verification passes, route through `kastner-
 3. New scripts under `scripts/`
 4. Candidates CSV (if it represents a source of truth for the change, like `pub_year_candidates_v6.csv`)
 5. Audit trail (`<col>_apply_v<N>_applied.txt`)
-6. Worklist: record changes with `scripts/wl_v1.py`, then `scripts/render_worklist_v1.py --write`. Never edit `in-process/WORKLIST.md` by hand.
+6. Worklist: record changes with `scripts/wl_v2.py`, then `scripts/render_worklist_v2.py --write`. Never edit `in-process/WORKLIST.md` by hand.
 7. `_decisions_log.md` append — **must include the shape-audit output** (before + after)
 8. `future_work_v<N>.md` (if items deferred)
 
@@ -678,7 +680,7 @@ One commit to `shorttack/aberdeen-group-archive`. If Workflow C ran (Phases 3-6)
 5. Does the script use `csv.QUOTE_ALL` on write?
 6. Does the script write a backup `_master_<table>.csv.bak_<reason>_<utc-stamp>` BEFORE the write?
 7. Does the script preserve row count and report it?
-8. After the edit, am I running Phase 1 (`01_load_csvs_v5.py`) and Phase 2 (`02_build_data_layer_v5.py`) — preferably via `pipeline_canonical_v11.sh --commit --only 1,2`?
+8. After the edit, am I running Phase 1 (`01_load_csvs_v5.py`) and Phase 2 (`02_build_data_layer_v5.py`) — preferably via `pipeline_canonical_v14.sh --commit --only 1,2`?
 9. **Did I consult the Workflow C decision tree** to determine whether Phases 3-6 also need to run? (If `kw ask` results matter, the answer is usually yes.)
 10. Am I verifying against `~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb` (not the deleted `~/Desktop/kastner_wiki/` path)?
 11. Did I run the **shape audit again** after the rebuild and confirm the delta matches expectations?
@@ -688,9 +690,15 @@ One commit to `shorttack/aberdeen-group-archive`. If Workflow C ran (Phases 3-6)
 15. Does the EOD `_decisions_log.md` entry include both shape-audit outputs (before + after)?
 16. **Producer/consumer contract check** (see Gotcha 9): if I touched a script that writes a file consumed by another script (parquet, CSV, JSON), did I grep every consumer for every column reference and confirm each one exists in the producer's output? Did I diff the producer's docstring against the actual code? **No script that writes a contractual artifact ships without this verification.**
 
-## Pass C: v7 architecture + diagnosis tree (v1.9)
+## Pass C: retired January 1, 2027 (kept as a record)
 
-Pass C is cloud-API prescience scoring via Perplexity Sonar. **v1.9 (2026-07-08)** collapses the previous three-file architecture: v7 sweeps unscored observations directly against `_master_prescience_scores.csv` and writes results to a user-specified `--output` file, which is then merged into the master via `promote_pass_c_to_master_v1.py`. The old File 1 (`prescience_scores_pass_c_cloud_v1.csv`) is retired; v5 lives in `scripts/_legacy/` as of the 2026-07-08 legacy-moves batch.
+> **The 3- and 5-year scores are frozen** (Pete, January 1, 2027). Keep them as they are and give none to new studies; an empty 3- or 5-year field on a new study is correct.
+>
+> **Do not run these scripts.** Pete retired the Perplexity Sonar scorers (`run_prescience_pass_c_v5`, `v7` and `v8`, `run_prescience_short_horizon_v10`, `score_quotations_corpus_v1`, `score_quotations_calibration_*`) on January 1, 2027. The files stay, unchanged, and old scores keep the name of the scorer that gave them. New scores come from searched, quoted evidence: see "Scoring" in `archival-ingest` and `docs/prescience-scoring-guide_v2.md`. `generate_baseline_v1.py` is retired too: it would write July 2026 numbers over the Phase 0 baseline.
+>
+> Still in force below: the verdict rule, `write_study_verdict_rule_a_v7.py`, and the player-rebuttal steps.
+
+Pass C was cloud-API prescience scoring via Perplexity Sonar. **v1.9 (2026-07-08)** collapses the previous three-file architecture: v7 sweeps unscored observations directly against `_master_prescience_scores.csv` and writes results to a user-specified `--output` file, which is then merged into the master via `promote_pass_c_to_master_v1.py`. The old File 1 (`prescience_scores_pass_c_cloud_v1.csv`) is retired; v5 lives in `scripts/_legacy/` as of the 2026-07-08 legacy-moves batch.
 
 ### Canonical v7 workflow
 
@@ -699,7 +707,7 @@ Pass C is cloud-API prescience scoring via Perplexity Sonar. **v1.9 (2026-07-08)
 | Runner (canonical) | `~/Desktop/Archive/aberdeen-group-archive/scripts/run_prescience_pass_c_v7.py` | **v7 (2026-07-01)**. Reads master, sweeps unscored obs, respects prescience=`not-applicable` studies. `--input-manifest <csv>` for calibration or batched subsets. `--output <csv>` separates per-batch output. `--limit N` for dry cost probes. |
 | Score master | `~/Desktop/Archive/aberdeen-group-archive/_master_prescience_scores.csv` | 11 cols. Canonical scored-observations table. Both v7's resume logic and the promote script read this directly. |
 | Promote (v7) | `~/Desktop/Archive/aberdeen-group-archive/scripts/promote_pass_c_v7_to_master_v1.py` | **CANONICAL as of 2026-07-11.** Takes `--input <v7 batch CSV>`, maps the 11-col v7 batch onto the 12-col score master (synthesizes `row_class`='scored'/'prefiltered'), dedupes on `obs_id`, backup + QUOTE_ALL, dry-run default. **Use this, not the v5 `promote_pass_c_to_master_v1.py`** (that one is v5-era: hardcoded File-1 input path, no `--input`, omits `row_class` — it errors on `--input` and will not promote a v7 batch). |
-| Verdict (Rule A) | `~/Desktop/Archive/aberdeen-group-archive/scripts/write_study_verdict_rule_a_v6.py` | Computes a study's `prescience` enum from its scored obs (Rule A) and writes `prescience` + `prescience_rationale` into `_master_studies.csv`. `--study <id>`, or `--all --report <csv>`; dry-run default. Do not run v1 to v3: they use old cutoffs and count 0 as a score. `--include-authored` replaces hand-written verdicts, so use it only when the user approves that. |
+| Verdict (Rule A) | `~/Desktop/Archive/aberdeen-group-archive/scripts/write_study_verdict_rule_a_v7.py` | Computes a study's `prescience` enum from its scored obs (Rule A) and writes `prescience` + `prescience_rationale` into `_master_studies.csv`. `--study <id>`, or `--all --report <csv>`; dry-run default. Do not run v1 to v3: they use old cutoffs and count 0 as a score. `--include-authored` replaces hand-written verdicts, so use it only when the user approves that. |
 | Studies master (verdicts) | `~/Desktop/Archive/aberdeen-group-archive/_master_studies.csv` | Canonical for the `prescience` enum + rationale. Edit directly; commits ship at EOD. |
 | Master obs (v7 reads) | `~/Desktop/Archive/aberdeen-group-archive/_master_observations.csv` | Full observation universe. v7 sweeps unscored rows from here. |
 | Logs | `~/Desktop/Archive/logs/pass_c_sonar_v1_*.{md,jsonl}` | Per-run report, failures, prefilter audit. |
@@ -739,8 +747,8 @@ Not for evidence-rule studies (see "Evidence rule"). A full unscored sweep would
    It reads `scorer_version`/`source_pass`/`row_class` from the batch rows themselves (no flags needed) and dedupes on `obs_id`. **Do NOT use the old `promote_pass_c_to_master_v1.py`** — it takes no `--input`, reads a hardcoded retired File-1 path, and omits `row_class`.
 3. **Compute + write verdict** (Rule A) with the helper:
    ```bash
-   python3 scripts/write_study_verdict_rule_a_v6.py --study <study_id>            # dry-run
-   python3 scripts/write_study_verdict_rule_a_v6.py --study <study_id> --commit
+   python3 scripts/write_study_verdict_rule_a_v7.py --study <study_id>            # dry-run
+   python3 scripts/write_study_verdict_rule_a_v7.py --study <study_id> --commit
    ```
 4. **Commit at EOD.** No separate sync step.
 
@@ -775,11 +783,11 @@ Not for evidence-rule studies (see "Evidence rule"). A full unscored sweep would
 
 ### Evidence rule (982 studies, January 1, 2027)
 
-A study whose `prescience_rationale` starts "Evidence rule over" was scored from searched, quoted sources (`scorer_version` = `evidence_v1`). It needs 3 usable scores, half points are allowed, and the cutoffs are the same (4.2 and 3.0). Pass C and `write_study_verdict_rule_a_v6.py` must not touch these studies. They were written by `scripts/apply_evidence_scores_v3.py` (v2 for the first 762). Never score from a model's memory. From the first batch after January 1, 2027, claims GPT-6.2 Sol finds too little evidence for get a second search by Haiku, through Claude Code, and one more look by Sol; the `rationale` says so. Steps: `_skills/archival-ingest/SKILL.md`, "Scoring". Explanation for readers: `docs/prescience-scoring-guide.md`.
+A study whose `prescience_rationale` starts "Evidence rule over" was scored from searched, quoted sources (`scorer_version` = `evidence_v1`). It needs 3 usable scores, half points are allowed, and the cutoffs are the same (4.2 and 3.0). Pass C and `write_study_verdict_rule_a_v7.py` must not touch these studies. They were written by `scripts/apply_evidence_scores_v4.py` (v2 for the first 762). Never score from a model's memory. From the first batch after January 1, 2027, claims GPT-6.2 Sol finds too little evidence for get a second search by Haiku, through Claude Code, and one more look by Sol; the `rationale` says so. Steps: `_skills/archival-ingest/SKILL.md`, "Scoring". Explanation for readers: `docs/prescience-scoring-guide_v2.md`.
 
 ### Verdict rules (Rule A, all other studies)
 
-Approved 2026-12-25. `write_study_verdict_rule_a_v6.py` and `audit_master_integrity_v6.py` both apply it.
+Approved 2026-12-25. `write_study_verdict_rule_a_v7.py` and `audit_master_integrity_v8.py` both apply it.
 
 ```
 used = [s for s in pass_c_scores if s not in (-1, 0)]   # -1 = prefiltered, 0 = cannot assess

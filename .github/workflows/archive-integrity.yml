@@ -5,15 +5,15 @@
 # it never commits, never pushes, never touches Git LFS (lfs: false).
 #
 # Gate (fails the run):
-#   audit_master_integrity_v6.py --baseline  — fails only on REGRESSION vs the
+#   audit_master_integrity_v8.py --baseline  — fails only on REGRESSION vs the
 #   frozen baseline (new ERROR/WARN check, a check count that rose, or a master
 #   row count that fell). Known pre-existing findings do not fail the run.
 # Informational (never fails the run):
-#   check_commit_refs_v1.py --no-network     — commit hashes cited in text files
+#   check_commit_refs_v2.py --no-network     — commit hashes cited in text files
 #   that no longer resolve in this repo's history.
 #
 # Re-freeze the baseline after approved fixes (on the Mac):
-#   /usr/local/bin/python3 scripts/audit_master_integrity_v6.py --archive . \
+#   /usr/local/bin/python3 scripts/audit_master_integrity_v8.py --archive . \
 #     --write-baseline scripts/ci/master_integrity_baseline_v1.json
 # (bump to _v2.json if you want to keep the old one.)
 
@@ -50,7 +50,7 @@ jobs:
 
       - name: Master CSV integrity gate (baseline)
         run: |
-          python scripts/audit_master_integrity_v6.py \
+          python scripts/audit_master_integrity_v8.py \
             --archive . \
             --baseline scripts/ci/master_integrity_baseline_v1.json \
             --out audit_out
@@ -59,7 +59,7 @@ jobs:
         if: always()
         continue-on-error: true
         run: |
-          python scripts/check_commit_refs_v1.py \
+          python scripts/check_commit_refs_v2.py \
             --repo aberdeen-group-archive=. \
             --no-network \
             --out audit_out/commit_refs.csv

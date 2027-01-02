@@ -3,7 +3,7 @@ name: kastner-new-day
 description: "On-call only. Open a new working day on Pete Kastner's Aberdeen archive: confirm the last close-out, read the CSV worklist and propose the first step. Load ONLY when the user explicitly says 'run kastner-new-day', 'kastner new day skill' or 'start a new-day worklist', never on generic phrases like 'new day' or 'good morning'."
 metadata:
   author: pete-kastner
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Kastner New Day
@@ -19,11 +19,11 @@ The worklist lives in two masters at the archive root: `_master_worklist.csv` (i
 
    ```bash
    cd ~/Archive/aberdeen-group-archive
-   /usr/local/bin/python3 scripts/wl_v1.py show
+   /usr/local/bin/python3 scripts/wl_v2.py show
    ```
 
 4. Count the open items before and after any change to the list. The difference must equal the items added minus those closed, deferred or dropped.
-5. Record changes only with `wl_v1.py` (`add`, `edit`, `close --note`, `defer`, `drop`, `session`), then run `/usr/local/bin/python3 scripts/render_worklist_v1.py --write`.
+5. Record changes only with `wl_v2.py` (`add`, `edit`, `close --note`, `defer`, `drop`, `session`), then run `/usr/local/bin/python3 scripts/render_worklist_v2.py --write`.
 6. Tell the user, in a few lines: the last commit, the number of open items, anything uncommitted or waiting on them, and one proposed first step. Wait for their go-ahead.
 
 Done when the brief is sent and no file has been committed.

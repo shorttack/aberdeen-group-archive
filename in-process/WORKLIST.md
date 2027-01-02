@@ -1,13 +1,13 @@
 # Kastner Aberdeen Archive — Active Worklist
 
 > Rendered view. Source of truth: `_master_worklist.csv` + `_master_sessions.csv` at the repo root.
-> Edit with `wl` (scripts/wl_v1.py), then re-render. Do not hand-edit this file.
+> Edit with `wl` (scripts/wl_v2.py), then re-render. Do not hand-edit this file.
 
 **Last updated:** 2027-01-01 PM (Fifth Internet Archive batch; second search added to scoring)
 
 **Current ship state:** End-of-day commit, archive + wiki
 
-**Counts:** 37 open · 0 in progress · 93 done · 2 deferred · 7 dropped
+**Counts:** 35 open · 0 in progress · 96 done · 2 deferred · 7 dropped
 
 ## Next up
 
@@ -21,20 +21,19 @@
 - [ ] **Fix two mislabelled study records** `mislabelled-study-records` — masters · owner agent
 - [ ] **Replace shortened source texts in about 17 studies** `replace-rewritten-source-texts` — masters,internet-archive · owner agent
 
-### P3 — This release (10)
+### P3 — This release (9)
 
 - [ ] **Check wiki summaries for facts the local model added** `check-wiki-summaries-for-added-facts` — wiki · owner agent
 - [ ] **FLORIDA row 191: add the 2013 4–3 Accenture recommendation to DCF-ITN findings, One Model and README** `florida-row-191-add-the-2013-4-3-accenture-recommendation-to` — florida
-- [ ] **Ingest the next batch of Internet Archive finds** `ingest-next-internet-archive-batch` — internet-archive,ingest · owner agent · blocked on search jobs in another session still adding files
+- [ ] **Ingest the next batch of Internet Archive finds** `ingest-next-internet-archive-batch` — internet-archive,ingest · owner agent · blocked on rebuilt wiki in place
 - [ ] **Rescore the corrected Blue Monday forecast** `rescore-blue-monday-forecast`
 - [ ] **Rescore the corrected Safeway observations** `rescore-corrected-safeway-observations` — masters,prescience · owner agent
-- [ ] **Update generated text that says evidence scoring happened in December 2026** `update-december-2026-scoring-wording` — wiki,prescience · owner agent
 - [ ] **v1.8.0 BACKLOG — A-class admit-orphan recovery (raised 2026-06-19 AM-3 from Q1 triage). 2 P1-admitted rows whose article body is absent …** `v1.8.0-backlog-a-class-admit-orphan-recovery-raised-2026-06`
 - [ ] **Wiki leftovers: check quotation pages** `wiki-leftovers-check-quotation-pages-and-fix-the-.gitignore-` — wiki · owner agent
 - [ ] **11c. Hand-spot-check the 18 new "high"-prescience studies (small-n cohort)** `hand-spot-check-the-18-new-high-prescience-studies-small-n-c` — v1.6 · prescience
 - [ ] **1. Recover the three known-missing sources** `recover-the-three-known-missing-sources` — v1.6 · entities,ingest
 
-### P4 — Later (23)
+### P4 — Later (22)
 
 - [ ] **§11o first live exercise: drop 2-3 PDFs into `~/Desktop/Archive/_ingest_queue/` and walk Pass 1 → review → Pass 2 dry-run → `--commit` …** `11o-first-live-exercise-drop-2-3-pdfs-into-desktop-archive-i` — ingest
 - [ ] **§11s Kastner blog 2005 1H synthesis study (deferred 2026-06-04 AM). Material: Google Blogger export, 2922 lines, ~60 entries Feb-Jun 2005, …** `11s-kastner-blog-2005-1h-synthesis-study-deferred-2026-06-04`
@@ -56,7 +55,6 @@
 - [ ] **10. Tier-1 LLM regen for the 459 deferred pages** `tier-1-llm-regen-for-the-459-deferred-pages` — v1.6 · pipeline,prescience,entities
 - [ ] **7. Update the Kastner Technology Breadth Memoir with v1.5.1 metrics (AI-assisted)** `update-the-kastner-technology-breadth-memoir-with-v1.5.1-met` — v1.6 · memoir
 - [ ] **11o. `archive-queue-ingest` skill v2 + `prepare_for_ingest_v3.py` (PDF-routing daily-driver)** `archive-queue-ingest-skill-v2-prepareforingestv3.py-pdf-rout` — v1.7 · pipeline,wiki,embeddings,skill,ingest,masters
-- [ ] **12. Cloud provider wiring for `kw_ask.py`** `cloud-provider-wiring-for-kwask.py` — v1.7 · wiki
 - [ ] **14. Memoir Volume 2 ingest** `memoir-volume-2-ingest` — v1.7 · wiki,memoir,ingest
 - [ ] **15. Patent / IP corpus** `patent-ip-corpus` — v1.7 · wiki
 
@@ -67,6 +65,12 @@
 3 papers ingested and scored, 99 repeated abstracts left out. Held-text check, Haiku through Claude Code and a second search added to the ingest and scoring steps. Prescience guide rewritten.
 
 Decisions log: `docs/decisions/decisions_log_entry_2027_01_01_fifth_harvest_batch_v1.md`
+
+### 2027-01-01 PM — Handoff to Claude; scoring check; sixth batch prepared
+
+Archive scripts and skills moved to Claude versions. kw ask --cloud uses the Claude API. 3- and 5-year scores frozen. Pete's blind grades saved as notes and made a standing ingest step. Sixth batch of 10 papers read, scored and approved, not yet in the masters. Wiki rebuild running on a copy.
+
+Decisions log: `docs/decisions/decisions_log_entry_2027_01_01_scoring_check_and_sixth_batch_v1.md`
 
 ### 2026-12-21 PM — Archive moved to ~/Archive; commit-ref remap; FLORIDA sweep of all pending rows
 
@@ -86,28 +90,11 @@ Press (27) and non-press (82) source captures, registers in FLORIDA/sources/; 51
 
 Decisions log: `src WORKLIST.md L565-L572`
 
-### 2026-07-09  — Next session (2026-07-09+) — candidates for the next Kastner work block
-
-**Immediate follow-ups (all deferred from this session so I could focus on making the pipeline safer):**
-
-1. **Phase D — full tech alias sweep** (~130 clusters, ~328 aliases). Uses the same pattern as Phase A but at scale. Now unblocked by the v2 apply-script pattern and the orchestrator.
-2. **Phase C-broad — full entity alias sweep** (~150 clusters, ~388 aliases). Microsoft (11 IDs), Oracle (13 IDs), IBM (12+5 IDs), Sybase (6 IDs), Compaq (6 IDs), DEC (7 IDs), HP (7 IDs), etc.
-3. **Phase E — `[DEFERRED]`/`[REVIEW]` → `Deferred Review` migration** (281 rows).
-4. **`CANONICAL_IDS.md` backfill** for slugs formalized this week: `oltp`, `numa-architecture`, `enterprise-information-integration`, `ms-cluster-server`, `rolap`, `service-oriented-architecture`, `itanium`, plus anti-pattern rows for the 8 mislabel aliases.
-
-**Housekeeping (also deferred):**
-
-5. **Move superseded scripts to `_legacy/`** — `01_v2`, `02_v4`, `03_v2`, `04_v2/v3/v4/v5`, `05_v4`, `06_v1/v3/v4/v5`, `overnight_v2.sh`, `overnight_v3_resume.sh`, `eod_commit_v1.sh`, `monitor_phases_3to6_v1.sh` should relocate to `scripts/build/_legacy/` and `scripts/_legacy/` respectively. Nothing deleted, just visibility-segregated (forever-archive principle).
-6. **`kastner-archive-pipeline` skill v1.7 → v1.8 patch** — three-location table update (retired `~/Desktop/Archive/archive_masters/`; canonical masters live at repo root `~/Desktop/Archive/aberdeen-group-archive/`); candidates-CSV runtime location doc (alongside masters); SH-aware chain documented; apply-script idempotency guidance; reference to new `PIPELINE_CANONICAL.md`. Superseded by the pipeline doc for the version-locking piece, but the skill still needs the path corrections.
-7. **`requirements.txt` refresh** — says Python 3.11 (actual is 3.14); missing `requests`; possibly stale `torch`/`sentence-transformers` versions post-Homebrew upgrade.
-8. **KW Notes render patch for `\n---\n` delimiter** — concat delimiter approved 2026-07-07 Q4; still needs render-side patch so `---` between concat blocks doesn't inline-render as `<hr>` inside a paragraph on Obsidian.
-9. **README shape counts injection (Phase 6 template patch)** — raised 2026-07-08 AM after `kw ask "how many entities"` failed to surface `3288` because the retriever hit individual entity pages (top score 0.570, marginal) instead of a scaffold page containing the count. Phase 6 v2's README template lists DuckDB views + master files but does NOT inject live shape counts. Patch `06_emit_scaffolding_v2.py` to `_v3` that reads `<wiki>/db/kastner.duckdb` at emit time and interpolates the current shape (`studies=1504, entities=3288, technologies=4368, high_prescience=876, sh_scores=17030, sh_verdicts=792`) into README.md, AGENTS.md, and chat-starter.md. Gives `kw ask` a natural high-score target for shape questions. Adjacent task: bump the AGENTS.md "canonical queries" section to include the shape-audit SQL.
-10. **`kw ask` RAG synthesis prompt improvement** — raised 2026-07-08 AM. Current `kw_ask.py` synthesizer bails with "the provided sources do not state..." when retrieval doesn't surface a direct answer. For a class of questions where the answer lives in DuckDB (shape counts, prescience distributions, alias/canonical lookups, verdict rollups), a better fallback is: "the retrieved pages don't contain this directly, but you can query DuckDB with: `duckdb ~/Repos/kastner-aberdeen-wiki/db/kastner.duckdb -c '<SQL>'`". Requires editing `scripts/kw_ask.py` synthesis prompt to include a DuckDB-fallback branch keyed on question type (how many / list / count / distribution). Related to item #9 above — if README carries the counts, retrieval works and this fallback isn't triggered for shape questions.
-
-Decisions log: `src WORKLIST.md L57-L74`
-
 ## Closed (most recent 40)
 
+- [x] 12. Cloud provider wiring for `kw_ask.py` `cloud-provider-wiring-for-kwask.py` — done 2027-01-01
+- [x] Update generated text that says evidence scoring happened in December 2026 `update-december-2026-scoring-wording` — done 2027-01-01
+- [x] Decide what kw ask --cloud should use `kw-ask-cloud-calls-perplexity` — done 2027-01-01
 - [x] Annals manuscript Two Transactions per Screen: image checks and submission decision `annals-manuscript-two-transactions-per-screen-image-checks-a` — done 2026-12-30
 - [x] DECISION: replace the archive's OCR text for the FLORIDA court reels with the new OCR `decide-replace-florida-reel-ocr` — done 2026-12-30
 - [x] DECISION: move the court reel PDFs to Google Drive for archive `decide-move-ocr-reels-to-google-drive` — done 2026-12-30
@@ -145,8 +132,5 @@ Decisions log: `src WORKLIST.md L57-L74`
 - [x] §11p Git-author password leak postmortem (new, raised 2026-06-01) — write a forever-archive memo on the credential exposure: how `git … `11p-git-author-password-leak-postmortem-new-raised-2026-06-0` — done 2026-12-24
 - [x] 4a. Fix the pub_year date parser in `01_load_csvs_v2.py` `fix-the-pubyear-date-parser-in-01loadcsvsv2.py` — done 2026-12-24
 - [x] 4b. Full filename-vs-text year audit ("choice b" from v6 review) `full-filename-vs-text-year-audit-choice-b-from-v6-review` — done 2026-12-24
-- [x] 5. The 1,890 zero-occurrence entities + 1,323 zero-occurrence technologies `the-1-890-zero-occurrence-entities-1-323-zero-occurrence-tec` — done 2026-12-24
-- [x] 8. Canonical layout migration cleanup `canonical-layout-migration-cleanup` — done 2026-12-24
-- [x] 9. Schema contract enforcement `schema-contract-enforcement` — done 2026-12-24
 
-_Rendered 2027-01-01T18:02Z by render_worklist_v1.py_
+_Rendered 2027-01-02T01:35Z by render_worklist_v2.py_

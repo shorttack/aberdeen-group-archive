@@ -1,13 +1,15 @@
 ---
 name: kastner-eod
-description: "Low-cost end-of-day close-out for Pete Kastner's Aberdeen archive (shorttack repos). Use when the user says 'end of day', 'EOD', 'close out the day', 'ship it', 'do the EOD', or asks to commit/tag/release the archive or wiki at session end. Emits ONE self-verifying Mac-side script (scripts/eod.sh) that pulls-first, bumps Zenodo/citation metadata as part of any release, commits + pushes both repos, cuts a tagged GitHub release that fires the Zenodo webhook, and verifies the result against the remote — so the agent does NOT round-trip step-by-step through the bridge. Companion to kastner-new-day (session start) and kastner-github (commit mechanics)."
+description: "Low-cost end-of-day close-out for Pete Kastner's Aberdeen archive (shorttack repos). Use when the user says 'end of day', 'EOD', 'close out the day', 'ship it', 'do the EOD', or asks to commit/tag/release the archive or wiki at session end. Emits ONE self-verifying Mac-side script (scripts/eod_v2.sh) that pulls-first, bumps Zenodo/citation metadata as part of any release, commits + pushes both repos, cuts a tagged GitHub release that fires the Zenodo webhook, and verifies the result against the remote — so the agent does NOT round-trip step-by-step through the bridge. Companion to kastner-new-day (session start) and kastner-github (commit mechanics)."
 license: MIT
 metadata:
   author: computer
-  version: '1.0'
+  version: '1.2'
 ---
 
 # Kastner EOD (End of Day)
+
+> **Who runs this.** Since January 1, 2027, Claude runs the archive, working directly on Pete's Mac. This skill was first written for Perplexity. Where an older passage still says `pc bash -- '...'`, run the command itself; for `pc push` or `pc pull`, copy the file; "sandbox", "workspace" and "bridge" all mean this Mac. Work files go in `~/Archive/Claude-Only/work/`, backups in `~/Archive/Claude-Only/backups/`. `~/Archive/Perplexity_Only/` holds older material: read it, do not add to it. What needs Pete's approval has not changed.
 
 ## When to Use This Skill
 
@@ -29,7 +31,7 @@ NOT to re-check each git step.
 
 ## The golden rule (this is the cost lever)
 
-**Do not verify EOD step-by-step through the bridge. Hand over `scripts/eod.sh`
+**Do not verify EOD step-by-step through the bridge. Hand over `scripts/eod_v2.sh`
 and let it self-report PASS/FAIL.** Only inspect specific `[FAIL]` lines the
 script prints. Never pull README/WORKLIST/masters into agent context just to
 "confirm" — the script's remote-verify pass already does that on the Mac.
@@ -37,10 +39,14 @@ script prints. Never pull README/WORKLIST/masters into agent context just to
 ## Instructions
 
 1. **Copy the script to the Mac** (once, or when it changes):
-   deliver `scripts/eod.sh` to `~/Desktop/Archive/scripts/eod.sh` via the
+   deliver `scripts/eod_v2.sh` to `~/Desktop/Archive/scripts/eod_v2.sh` via the
    `kastner-github` script-delivery protocol (commit to `scripts/` → user pulls),
    or push it directly. Do not paste its contents into chat repeatedly.
 
+   **Before this, if the wiki changed:** new studies need more than Phases 1, 2, 4, 5 and 6. Run `scripts/refresh_wiki_pages_v8.py`
+   and give `--resummarize` the new studies and the companies and technologies they change. Then run
+   `scripts/check_wiki_summaries_v1.py --out FILE --pages ...` on those pages and correct what it flags. Look for a dropped
+   "probably" yourself: the check misses it. When many studies have been added since the last full Phase 3, run one overnight.
 2. **Prepare inputs the script needs** (cheap, one-time per EOD):
    - Commit-message files if you want custom messages:
      `~/Desktop/Archive/aberdeen-group-archive/commit_msg_*.txt` and/or the wiki's.
@@ -51,13 +57,13 @@ script prints. Never pull README/WORKLIST/masters into agent context just to
 3. **Hand the user the run commands** (they run on the Mac):
    ```bash
    # dry-run first — prints the plan, writes nothing
-   bash ~/Desktop/Archive/scripts/eod.sh
+   bash ~/Desktop/Archive/scripts/eod_v2.sh
 
    # execute: commit + push both repos
-   bash ~/Desktop/Archive/scripts/eod.sh --commit
+   bash ~/Desktop/Archive/scripts/eod_v2.sh --commit
 
    # execute + cut a release (bumps metadata, tags, gh release, fires Zenodo)
-   bash ~/Desktop/Archive/scripts/eod.sh --commit --release 2.1.3
+   bash ~/Desktop/Archive/scripts/eod_v2.sh --commit --release 2.1.3
    ```
 
 4. **Read the script's own output.** It ends with `✅ REMOTE VERIFY PASS` or
@@ -81,7 +87,7 @@ script prints. Never pull README/WORKLIST/masters into agent context just to
 - **Remote self-verify** (reads `origin/main` via `gh`, not the working copy):
   - archive README has 0 banned phrases (`confabulat|silent.loss|did not
     survive|partial scoring|perplexity computer|_decisions_log|data-hygiene`)
-  - `Perplexity_Only/`, `Perplexity_Reference/` and `_decisions_log.md` are absent from the remote tree
+  - `Claude-Only/`, `Perplexity_Only/`, `Perplexity_Reference/` and `_decisions_log.md` are absent from the remote tree
   - `.zenodo.json` version matches the release
   - wiki `SETUP.md` / `USER_GUIDE.md` have 0 `perplexity|sonar` brand refs
 
@@ -95,9 +101,9 @@ script prints. Never pull README/WORKLIST/masters into agent context just to
   fix-forward with a new version if one slips.
 - **No history rewrite.** Pete's standing rule. EOD never force-pushes or rewrites
   published history; stale tags are superseded, not retagged, unless Pete asks.
-- **The bridge cannot do git writes, `rm`, or `.git/index.lock` writes.** All
-  git/commit/tag/release/`rm` steps run on the Mac in the user's own shell. The
-  agent prepares files and hands over commands; it does not run the commits.
+- **Who commits.** Claude can run the script on this Mac, but `--commit` only when
+  Pete has said to publish. `--release` needs its own yes.
+- **The dry run does not list new files.** Check them with `git status --short -uall`.
 - **Interpreter pin.** The script auto-selects a python3 that imports
   pandas+pyarrow+duckdb (Homebrew's python3 has silently lacked pyarrow before).
 

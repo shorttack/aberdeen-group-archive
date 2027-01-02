@@ -1,22 +1,24 @@
 ---
 name: local-model-upgrade-gates
-description: "Five-gate decision flow for evaluating ANY candidate local LLM (Qwen, Gemma, Llama, Mistral, etc.) before pulling and refactoring. Use when Pete receives a Perplexity Events notification about a new local model, asks 'should I upgrade to model X', mentions a new Ollama release, or proposes changing a pick in local_models_v1.py. Codifies the lesson from §11q (2026-06-02): a 20 GB Qwen 3.6 pull + 4 hours of bug-chasing was avoidable with 5 minutes of paper review. Gate 0 (added 2026-06-14) requires reading Perplexity_Reference/OLLAMA_GOTCHAS.md so institutional memory enters the evaluation before benchmark reading. Locks identical fixtures (Phase 3 wiki gen + kw_ask synthesis + Pass C scoring) across all future evaluations so models are comparable apples-to-apples regardless of family."
+description: "Five-gate decision flow for evaluating ANY candidate local LLM (Qwen, Gemma, Llama, Mistral, etc.) before pulling and refactoring. Use when Pete hears about a new local model, asks 'should I upgrade to model X', mentions a new Ollama release, or proposes changing a pick in local_models_v1.py. Codifies the lesson from §11q (2026-06-02): a 20 GB Qwen 3.6 pull + 4 hours of bug-chasing was avoidable with 5 minutes of paper review. Gate 0 (added 2026-06-14) requires reading Perplexity_Reference/OLLAMA_GOTCHAS.md so institutional memory enters the evaluation before benchmark reading. Locks identical fixtures (Phase 3 wiki gen + kw_ask synthesis + Pass C scoring) across all future evaluations so models are comparable apples-to-apples regardless of family."
 metadata:
   author: pete-kastner
-  version: '1.6'
+  version: '1.7'
   created: '2026-06-02'
-  updated: '2026-12-24'
+  updated: '2027-01-01'
   changelog: 'v1.5 (2026-12-24) adds the December bakeoff picks, freeze rule and test files, and corrects the hardware; v1.4 (2026-09-28) records the workload-4 bakeoff verdict (Ollama qwen3.6:35b-mlx incumbent), updates Gate 6 so Ollama writes and Hybrid/PPLX never writes, and demotes sidecar/anchor pre-filters to a separate validation pass; v1.3 (2026-09-06) added workload-4 protocol requirements from the Hybrid smoke test; v1.2 (2026-06-14) rescales Pass C fixture to canonical 1-5 (matches master); v1.1 added Gate 0'
   scope: kastner-aberdeen-archive
 ---
 
 # Local Model Upgrade Gates
 
+> **Who runs this.** Since January 1, 2027, Claude runs the archive, working directly on Pete's Mac. This skill was first written for Perplexity. Where an older passage still says `pc bash -- '...'`, run the command itself; for `pc push` or `pc pull`, copy the file; "sandbox", "workspace" and "bridge" all mean this Mac. Work files go in `~/Archive/Claude-Only/work/`, backups in `~/Archive/Claude-Only/backups/`. `~/Archive/Perplexity_Only/` holds older material: read it, do not add to it. What needs Pete's approval has not changed.
+
 ## When to Use This Skill
 
 Activate whenever Pete is considering swapping the local LLM that powers any of the archive workloads. Trigger phrases:
 
-- "Perplexity Events notified me about Qwen X / Gemma X / Llama X / Mistral X"
+- "I was told about Qwen X / Gemma X / Llama X / Mistral X"
 - "Should I upgrade to <model>?"
 - "Should we change the kw ask / wiki / sorting model?"
 - "New <family> model dropped"
@@ -143,7 +145,7 @@ This gate has no judgment calls and no quality assessment. It exists purely to e
 | 4 | Cloud frontier/default | Secondary drafting/critique pool |
 | 5 | Ollama `qwen3.5:27b-mlx` | Removed from workload-4 contention; status in workloads 1-3 unchanged |
 
-No contestant passed every mechanical pre-filter (length, sidecar, coverage), so the ranking judges narrative quality, not protocol compliance. Enforce sidecars and citation anchors in a separate deterministic validation pass; do not require the writer to solve them. Pass criteria for future workload-4 candidates remain Pete's blind ranking against `qwen3.6:35b-mlx` as baseline-to-beat — not `run_gates.py`.
+No contestant passed every mechanical pre-filter (length, sidecar, coverage), so the ranking judges narrative quality, not protocol compliance. Enforce sidecars and citation anchors in a separate deterministic validation pass; do not require the writer to solve them. Pass criteria for future workload-4 candidates remain Pete's blind ranking against `qwen3.6:35b-mlx` as baseline-to-beat — not `run_gates_v2.py`.
 
 **Workload-4 protocol requirements (v1.3, revised by the verdict).** The 2026-09-06 smoke test (`Perplexity_Only/SMOKE_TEST_local_model_2026-09-06.md`) set three requirements for every contestant:
 
@@ -209,13 +211,13 @@ This gate is paper-only. It surfaces "we don't actually expect this to help" bef
 **Process:**
 
 1. Pull the candidate via `change_local_model_v3.sh` (or its current version) — the installer's pre-flight checks belong to the model-install lane, not this skill.
-2. Run `scripts/run_gates.py --incumbent <tag> --candidate <tag>` (in this skill's `scripts/`). It exercises all three fixtures against both models, records:
+2. Run `scripts/run_gates_v2.py --incumbent <tag> --candidate <tag>` (in this skill's `scripts/`). It exercises all three fixtures against both models, records:
    - Pass/fail for each fixture's structural criteria
    - Wall-clock to first token
    - Total tokens generated
    - Eval count
    - Side-by-side raw output for human read
-3. Output lands in `/home/user/workspace/model_eval_<candidate_tag>_<YYYYMMDD>/`:
+3. Output lands in `~/Archive/Claude-Only/work/model_eval_<candidate_tag>_<YYYYMMDD>/`:
    - `summary.md` — table of pass/fail + timing
    - `raw_outputs/<fixture>_<model>.txt` — full responses for manual quality read
    - `decision.md` — Pete's final call, pasted into decisions log
@@ -293,12 +295,12 @@ For all families, prefer MLX-native tags over GGUF on Pete's M5 Pro Mac mini. ML
 | Runtime | What it is | Fits which workloads | Fixture history |
 |---|---|---|---|
 | **Ollama on Mac** | Direct Ollama server, MLX-native tags preferred, incumbent for all archive workloads | Phase 3, `kw_ask`, Pass C, and Kastner-voice narrative drafting (workload 4 incumbent: `qwen3.6:35b-mlx`). The only runtime with a locked fixture regime today. | Pass C has Layer-2 κ history at 0.331 (Qwen 3.5 27B MLX); workload 4 has the 2026-09-07 blind-ranking baseline. |
-| **Hybrid / PPLX** | Cloud-orchestrated with local model (PPLX Qwen 3.6 35B A3B MLX) invoked for gated steps. App-managed; no Terminal, no Ollama. | Interactive Computer sessions where cloud planning + one-shot local reads are the shape of the work. Not scriptable from `pipeline_canonical_v9.sh`. | Workload 4 only: ranked 3rd of 5 (2026-09-07). |
+| **Hybrid / PPLX** | Cloud-orchestrated with local model (PPLX Qwen 3.6 35B A3B MLX) invoked for gated steps. App-managed; no Terminal, no Ollama. | Interactive Computer sessions where cloud planning + one-shot local reads are the shape of the work. Not scriptable from `pipeline_canonical_v13.sh`. | Workload 4 only: ranked 3rd of 5 (2026-09-07). |
 | **Cloud** | Frontier cloud models via Computer | Orchestration, web and restricted-source retrieval, assimilation and QA, Phase 1/2 interpretive synthesis, secondary narrative critique over public archive content, any workload needing cross-archive breadth. | Not applicable to this skill's regime. |
 
 **Decision rule:**
 
-1. **Batch, scripted, reproducibility-critical work (Phase 3 wiki gen, Pass C, `kw_ask` at scale)** → **Ollama on Mac.** Hybrid's orchestration model does not support unattended overnight runs driven by `pipeline_canonical_v9.sh`, and its lack of fixture history means adopting it for Pass C would invalidate prescience-score comparability. This is not a quality claim about PPLX; it is a claim about the runtime's fit to the surrounding tooling.
+1. **Batch, scripted, reproducibility-critical work (Phase 3 wiki gen, Pass C, `kw_ask` at scale)** → **Ollama on Mac.** Hybrid's orchestration model does not support unattended overnight runs driven by `pipeline_canonical_v13.sh`, and its lack of fixture history means adopting it for Pass C would invalidate prescience-score comparability. This is not a quality claim about PPLX; it is a claim about the runtime's fit to the surrounding tooling.
 2. **Interactive, one-shot, human-in-the-loop work (Phase 2 v2 ingest, narrow verification passes, ad-hoc `kw ask`-like questions when the bridge sandbox blocks localhost)** → **Hybrid/PPLX is a legitimate first-class option.** Zero cloud credits, runs entirely on the Mac, sensible when the question is bounded and the answer is not headed for a master CSV. Hybrid/PPLX never writes Kastner-voice prose.
 3. **Narrative drafting (workload 4)** → **Ollama `qwen3.6:35b-mlx`.** Ollama writes; cloud and Hybrid/PPLX orchestrate, research, and critique. For serious research, gather independent perspectives from the top four bakeoff contestants and synthesize before the Ollama writing pass. `kastner-build-study-on-mac` implements this split.
 4. **Never mix runtimes on a single load-bearing pipeline invocation.** A Pass C run is Ollama end-to-end or it is not a Pass C run; a Hybrid narrative pass is Hybrid end-to-end.
@@ -321,7 +323,7 @@ For all families, prefer MLX-native tags over GGUF on Pete's M5 Pro Mac mini. ML
 - `assets/fixtures/phase3_study_page.md` — Phase 3 fixture (LOCKED)
 - `assets/fixtures/kw_ask_synthesis.md` — kw_ask fixture (LOCKED)
 - `assets/fixtures/pass_c_scoring.md` — Pass C fixture v3 (LOCKED, 0-5 canonical + Layer 2 paired-fixture lock)
-- `scripts/run_gates.py` — Gate 4 A/B runner against Ollama
+- `scripts/run_gates_v2.py` — Gate 4 A/B runner against Ollama
 - `references/decisions_log_11q_2026_06_02.md` — the §11q evidence trail that motivated this skill
 - `references/decisions_log_qwen27b_calibration_failed_2026_06_14.md` — the 2026-06-14 Qwen failure evidence (Layer 2 paired-fixture established, κ_max=0.331 baseline)
 
@@ -337,4 +339,4 @@ For all families, prefer MLX-native tags over GGUF on Pete's M5 Pro Mac mini. ML
 | 1 | 5 min | Read Kaitchup + ArtificialAnalysis | Stop OR proceed; quote regressions found |
 | 2 | 3 min | Map candidate gains to 3 workloads | Stop OR list workloads that benefit |
 | 3 | 10 min | Read 3 fixtures, predict failures | Stop OR document predictions |
-| 4 | 30 min + 1 pull | Run A/B via `scripts/run_gates.py` | Pass/fail table; Pete's call |
+| 4 | 30 min + 1 pull | Run A/B via `scripts/run_gates_v2.py` | Pass/fail table; Pete's call |

@@ -1,0 +1,35 @@
+You are cataloguing an old Aberdeen Group publication for a research archive. Use ONLY the document below. Do not add anything you know from elsewhere, do not say what happened later, and do not say whether a forecast came true.
+
+Return one JSON object and nothing else:
+{"title": str,
+"date": "YYYY-MM or YYYY; empty if the document does not show it",
+"authors": [people the document credits with writing it; empty if none],
+"study_type": one of <<STUDY>>,
+"complete": "full" | "abstract" | "excerpt" (abstract = a short summary advertising a longer report; excerpt = part of a longer text),
+"subject_domain": "one short lowercase-hyphenated subject, such as data-warehousing",
+"abstract": "2-3 sentences",
+"importance": "high|medium|low", "importance_why": "one sentence, based only on what the document contains",
+"relevance": "high|medium|low", "relevance_why": "one sentence on what a researcher of computing history could use it for",
+"entities": [{"name": str, "type": "company|person|agency|institution|publication", "sector": "short lowercase-hyphenated"}],
+"technologies": [{"name": str, "vendor": "empty if none named", "category": "platform|application|protocol|language|framework|hardware|operating-system|middleware|storage", "stage": "emerging|growth|mature|declining, only if the document shows it, otherwise empty"}],
+"observations": [{"claim": "one self-contained sentence that names its subject", "item": "2 to 6 words naming what is measured or claimed", "quote": "the exact words from the document that support the whole claim, 5 to 40 words, one unbroken passage, copied letter for letter", "kind": "forecast|judgment|advice|fact", "type": str, "company": "main company or person it is about, spelled as in entities, or empty", "technology": "main technology it is about, spelled as in technologies, or empty", "year": "year the claim is about, only if the document gives it", "by_when": "for a forecast, the date or period the document gives, otherwise empty", "section": "nearest heading, or empty"}]}
+
+Kinds: forecast = says what will happen; judgment = the author's evaluation or opinion; advice = tells someone what to do; fact = a reported event, feature, number or statement by others.
+Types: forecast -> viability-prediction. advice -> strategic-recommendation. judgment -> technology-assessment, competitive-assessment, market-assessment or expert-opinion. fact -> market-data, survey-finding, benchmark-result, product-launch, corporate-action or technical-claim.
+Technologies are named products, product families, standards or established technical categories. Do not turn a general activity or a service into a technology.
+Importance: high only for original research data, a strong market forecast, or a first look at something the document itself calls new. A short abstract is normally low or medium.
+Wording of claims: state the claim itself. Never begin with "The document says" or "The publication states". When it is a supplier's own assertion write "IBM says ..."; when it is Aberdeen's opinion or forecast write "Aberdeen expects ..." or "Aberdeen judges ...". Write numbers exactly as the document prints them.
+"company" is who the claim is about. Use Aberdeen Group only when the claim is about Aberdeen itself, not when Aberdeen is just the source.
+"vendor" is filled in only when the document says whose product it is.
+"quote" must be one continuous run of words. Do not skip, reorder or change any word. If the support is in two places, quote the more important one.
+Cover the whole document, start to end. Give up to <<N>> observations. Every number, forecast, judgment and recommendation that matters should have its own observation, but do not split one sentence into several near-identical ones. Skip menus, copyright lines and contact details.
+
+Extra rules:
+- Authors are analysts credited with writing it. People listed under contact information, client services or marketing are not authors.
+- Keep the document's caution: "may", "could" and "should be able to" must not become "is" or "will".
+- "No one can afford not to do X" is advice, not a forecast.
+- Some pages print the ordinary word digital in capitals; use the context to tell it from Digital Equipment Corporation.
+- Do not make observations about the publication itself (its date, price, page count, author, or what it says it covers) unless there is nothing else.
+- If the document supports fewer observations than asked for, give fewer.
+
+DOCUMENT

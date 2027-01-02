@@ -1,9 +1,11 @@
 # EOD Checklist & Manual Fallback
 
-Read this when the user wants the human-facing pre-flight, or prefers to run the
-git steps by hand instead of `scripts/eod.sh`.
+Version 2 (2027-01-01): `eod_v2.sh`; the private-path check also looks for `Claude-Only`.
 
-## Pre-flight (before running eod.sh)
+Read this when the user wants the human-facing pre-flight, or prefers to run the
+git steps by hand instead of `scripts/eod_v2.sh`.
+
+## Pre-flight (before running eod_v2.sh)
 
 1. Notes-dir check (kastner-github rule): `git -C ~/Repos/kastner-aberdeen-wiki status --porcelain wiki/notes/` — if non-empty, those notes ride in the wiki commit or get a one-line deferral note in WORKLIST.
 2. WORKLIST refreshed for today (mirror rule A: `WORKLIST_<date>.md` and `WORKLIST.md` byte-identical; repo path is always `in-process/WORKLIST.md`).
@@ -52,7 +54,7 @@ gh api /repos/shorttack/aberdeen-group-archive/contents/README.md --jq '.content
   | base64 --decode | grep -ciE 'confabulat|silent.loss|did not survive|partial scoring|perplexity computer|_decisions_log|data-hygiene'
 # private paths gone from the tree?
 gh api '/repos/shorttack/aberdeen-group-archive/git/trees/main?recursive=1' --jq '.tree[].path' \
-  | grep -icE 'Perplexity_Only|Perplexity_Reference|_decisions_log'
+  | grep -icE 'Claude-Only|Perplexity_Only|Perplexity_Reference|_decisions_log'
 # zenodo metadata version matches the release?
 gh api /repos/shorttack/aberdeen-group-archive/contents/.zenodo.json --jq '.content' \
   | base64 --decode | python3 -c 'import json,sys;print(json.load(sys.stdin)["version"])'

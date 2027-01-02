@@ -3,8 +3,8 @@ name: expand-pc-deals
 description: "Model-extraction (agent-as-extraction-brain) re-ingest of Pete Kastner's Aberdeen PC Deals DCT sub-corpus. Use when asked to re-ingest, re-extract, model-extract, rebuild, or expand the PC Deals studies; to fix extraction loss modes (truncated fragments, quota-padding placeholders, phantom entities/technologies, type-miscast forecasts, lossy over-aggregation of dense tabular sources); or to convert the access PC Deals spreadsheet into per-SKU price journeys. The agent itself reads the B-side full text and authors faithful 5-CSV v20 packages; archival-ingest v20 supplies only the packaging skeleton. Hands off Pass C scoring and wiki rebuild to Pete's Mac."
 license: CC-BY-4.0
 metadata:
-  author: Peter S. Kastner / Perplexity Computer
-  version: '1.0'
+  author: Peter S. Kastner
+  version: '1.1'
   packaging_dependency: archival-ingest v20
   scope_note: PC Deals DCT sub-corpus (~44 studies, 2002-2003)
 ---
@@ -89,7 +89,7 @@ These run on **Pete's Mac** (well-proven, far cheaper than credits):
 - Script versioning mandatory (`_v1`, `_v2`).
 - `csv.QUOTE_ALL` on all writes.
 - Backup before any master edit.
-- Agent scratch/persistence space: `~/Desktop/Archive/Perplexity_Only/` on the Mac.
+- Work files: `~/Archive/Claude-Only/work/expand_pc_deals/`, or the folder named in `PC_DEALS_WORK`. The `_v2` scripts use it.
 
 ## Reference Numbers (3-study smoke test, 2026-06-27)
 

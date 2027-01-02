@@ -4,14 +4,12 @@ description: "Cache new evidence and required edits for Pete Kastner's FLORIDA S
 license: MIT
 metadata:
   author: peter-s-kastner
-  version: '1.3'
-  perplexity:
-    connectors:
-      - id: github_mcp_direct
-        reason: The canonical archive lives in shorttack/aberdeen-group-archive; sweeps may need to read or commit there.
+  version: '1.4'
 ---
 
 # FLORIDA Pending Changes
+
+> **Who runs this.** Since January 1, 2027, Claude runs the archive, working directly on Pete's Mac. This skill was first written for Perplexity. Where an older passage still says `pc bash -- '...'`, run the command itself; for `pc push` or `pc pull`, copy the file; "sandbox", "workspace" and "bridge" all mean this Mac. Work files go in `~/Archive/Claude-Only/work/`, backups in `~/Archive/Claude-Only/backups/`. `~/Archive/Perplexity_Only/` holds older material: read it, do not add to it. What needs Pete's approval has not changed.
 
 ## Why this exists
 
@@ -68,10 +66,10 @@ Scanned PDFs need OCR before they are useful. **OCR runs on Pete's Mac, never in
 
 **Standard, set August 24, 2026: OCR happens on the Mac.** Sandbox OCR costs credits for every page rendered and every page recognized, and it produces a worse artifact. The Mac has Tesseract 5.5.3, ocrmypdf 17.8.1, and Poppler already installed, twelve cores, and no per-page cost. Do not render PDFs to PNG in the sandbox and do not run Tesseract there. If the Mac is unreachable, say so and ask rather than silently falling back.
 
-**The tool:** `~/Desktop/Archive/scripts/ocr_pdf_v1.sh`
+**The tool:** `~/Desktop/Archive/scripts/ocr_pdf_v2.sh`
 
 ```
-ocr_pdf_v1.sh [-o DIR] [-j JOBS] [-p PARALLEL] [-l LANG] [-f] FILE_OR_DIR ...
+ocr_pdf_v2.sh [-o DIR] [-j JOBS] [-p PARALLEL] [-l LANG] [-f] FILE_OR_DIR ...
 ```
 
 Generalized from Pete's `~/ocr_run.sh`, which had its four inputs hardcoded. Same pipeline: ocrmypdf with `--skip-text --oversample 300 --optimize 1 --output-type pdf`, then per-page `pdftotext -layout` into Markdown with `## Page N` markers. Defaults are 3 files in parallel at 4 jobs each, tuned for the 12-core M4 Pro.
@@ -90,15 +88,7 @@ Per input it emits:
 
 **Always read a sample of the output before using it.** Exit code zero means the pipeline ran, not that the text is usable.
 
-**The permission constraint that shapes the whole workflow.** The bridge's shell cannot write anywhere under `/Users/scott` — not the Desktop, not the home directory. It can write `/tmp`. `pc push` is unaffected and can write into the archive. So:
-
-1. `pc bash 'bash ~/Desktop/Archive/scripts/ocr_pdf_v1.sh <input.pdf>'` — output lands in `/tmp/ocr_out`
-2. `pc pull /tmp/ocr_out/<base>.md` into the sandbox
-3. `pc push` the Markdown to `sources/...` and the `_ocr.pdf` to `PDFs/...`
-
-When Pete runs it himself in Terminal, `-o` can point straight at the archive and steps 2 and 3 disappear.
-
-**Budget and timeouts.** `pc bash` caps at 95 seconds and the executor frequently stops responding on long jobs. A 142-page scan takes several minutes. For anything beyond roughly 40 pages, hand Pete the command rather than driving it — one line he pastes into Terminal, then tell him what to say when it finishes. Chasing a hung bridge costs more than waiting for him.
+**Where the results go.** `~/Archive/Claude-Only/ocr_out/`, unless `-o` names another folder. Read a sample, then copy the Markdown to `sources/...` and the `_ocr.pdf` to `PDFs/...`. A long scan takes several minutes: run it in the background.
 
 **Step 2 — Write a findings note, but only if the material warrants analysis.**
 
@@ -149,18 +139,12 @@ These are Kastner's, learned from the archive's own errors. Apply them to every 
 
 ## 5. Working on the Mac
 
-The archive lives on Kastner's Mac at `~/Desktop/Archive/aberdeen-group-archive/FLORIDA/` (the GitHub checkout; there is no `~/Desktop/Archive/FLORIDA/`). Use `pc` with `api_credentials=["pc"]`.
-
-- The Mac shell is sandboxed: **no network access, and no writes anywhere under `/Users/scott`** — `mkdir` and `touch` both return "Operation not permitted" on the Desktop and in the home directory. `/tmp` and `/private/tmp` are writable. Download in the sandbox and `pc push` across; `pc push` has full permission and creates intermediate directories.
-- Consequently, anything that must *produce* files on the Mac either writes to `/tmp` and is pushed into place, or is delivered as a script for Pete to run himself. The second pattern is the house style — see his `kastner-eod` skill, which emits one self-verifying script rather than round-tripping through the bridge.
-- Edit large files by `pc pull` → edit in the sandbox → `pc push` back. Do not attempt many small `pc files edit` calls.
-- **The bridge times out often.** A `pc push` that returns a `mac_path` and a matching `size_bytes` succeeded even if the verification read afterward fails. Retry a push that returned nothing; do not retry one that returned a receipt.
-- Prefer working files in place over copying them off the device.
+The archive lives on Kastner's Mac at `~/Archive/aberdeen-group-archive/FLORIDA/` (the GitHub checkout; there is no `~/Archive/FLORIDA/`). Claude works on those files in place. Back a file up before changing it, and prefer one careful edit to many small ones.
 
 ## 6. Examples
 
 **A records response arrives with two report PDFs.**
-OCR both on the Mac with `ocr_pdf_v1.sh` — not in the sandbox. File the searchable PDFs under `PDFs/auditor-general/` and the transcriptions under `sources/auditor-general/`. Update the manifest. Write a findings note if the reports change what the archive believes. Append rows for each changed claim. Update the records-requests log with the response. Do not touch the papers.
+OCR both on the Mac with `ocr_pdf_v2.sh` — not in the sandbox. File the searchable PDFs under `PDFs/auditor-general/` and the transcriptions under `sources/auditor-general/`. Update the manifest. Write a findings note if the reports change what the archive believes. Append rows for each changed claim. Update the records-requests log with the response. Do not touch the papers.
 
 **Kastner offers a technical reading of a configuration.**
 Record his observation verbatim, then assess it — supporting what the evidence supports, correcting what it does not, and saying which is which. Put it in the findings note under a heading that attributes it to him. Log any resulting edit as a pending row.

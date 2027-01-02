@@ -4,7 +4,7 @@
 
 A structured archive of research studies, articles, memoirs, expert reports and related artifacts spanning **1972–2026**, centered on the work of **Peter S. Kastner** at Aberdeen Group, Arthur D. Little, PHI Computer Services, Prime Computer, Stratus Computer, Digital Equipment Corporation and Obian Group, with contributions from other Aberdeen analysts.
 
-Every study is a self-contained [Frictionless Data Package](https://frictionlessdata.io/): structured CSV tables, a JSON descriptor, a Schema.org dataset descriptor and a human-readable README. Each forecast-bearing observation is scored for **prescience** against what actually happened, over the long horizon and at fixed 3- and 5-year windows.
+Every study is a self-contained [Frictionless Data Package](https://frictionlessdata.io/): structured CSV tables, a JSON descriptor, a Schema.org dataset descriptor and a human-readable README. Forecasts, judgments and advice are scored for **prescience** against what actually happened. Some studies also keep 3- and 5-year scores from an older method, frozen in June 2026.
 
 **Current counts** — studies, observations, entities, technologies and prescience distributions — are counted from the master CSVs into [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md). This README does not repeat them.
 
@@ -21,7 +21,7 @@ Every study is a self-contained [Frictionless Data Package](https://frictionless
 | [`aberdeen-outbound-marketing/`](./aberdeen-outbound-marketing/) | Aberdeen marketing collateral, packaged as studies |
 | `_master_*.csv`, `_known_*.csv`, `_collection_stats.csv` | Corpus-wide master tables (at the root, where the pipeline reads them) |
 | [`alias-maps/`](./alias-maps/) | Per-vendor entity alias maps used by longitudinal studies |
-| [`_skills/`](./_skills/) | The Perplexity skills that ingest, score, rebuild and release the archive |
+| [`_skills/`](./_skills/) | The agent skills that ingest, score, rebuild and release the archive |
 | [`scripts/`](./scripts/) | Pipeline (`scripts/build/`, `pipeline_canonical_v5.sh`) and maintenance scripts |
 | [`docs/`](./docs/) | Prescience scoring guide, design decisions, tools and the off-GitHub file register |
 | [`reports/`](./reports/) | Audit, validation and provenance outputs |
@@ -58,7 +58,7 @@ The archive is organized by who wrote each study and, for Peter S. Kastner's own
 A second-pass deliverable built directly from this archive's master CSVs.
 
 - **Format**: Obsidian vault + DuckDB query layer + Parquet exports + bge-m3 embedding index (1024-dim).
-- **Pages**: study, entity, tech, and code pages plus decade/theme/collection/index pages, all rebuilt against the current masters. Study pages carry a **Short-horizon prescience** section rendering the 3y/5y verdicts so `kw ask` can answer horizon questions from retrieved text.
+- **Pages**: study, entity, tech, and code pages plus decade/theme/collection/index pages, all rebuilt against the current masters. Study pages carry a **Short-horizon prescience** section rendering the frozen 3y/5y verdicts, where a study has them, so `kw ask` can answer horizon questions from retrieved text.
 - **Embedding index**: bge-m3 (1024-dim); page count in [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md).
 - **Cross-linking**: Every study page emits `[[entity-slug]]` and `[[tech-slug]]` wikilinks, powering Dataview reverse-lookups on every entity and technology page.
 - **Local-first**: Opens in Obsidian, queryable from DuckDB, browsable from Python/pandas via the Parquet exports.
@@ -71,15 +71,17 @@ Each study is rated for the prescience of its forecasts when checked against sub
 
 Three prescience surfaces are exposed in `v_studies`, and they measure different things:
 
-- **`study_prescience_enum`** — the *mean* verdict (high at 4.2, medium at 3.0, low, or not-applicable). The scorer makes the call; verdicts are not hand-overridden, with one documented exception (`_master_player_rebuttals.csv`). Since December 2026, studies are scored from searched, quoted sources and need at least 3 scored claims; their `study_prescience_rationale` starts "Evidence rule over". The other studies keep older model scores and need 5. How it works, and how far to trust it: [`docs/prescience-scoring-guide.md`](./docs/prescience-scoring-guide.md).
+- **`study_prescience_enum`** — the *mean* verdict (high at 4.2, medium at 3.0, low, or not-applicable). The scorer makes the call; verdicts are not hand-overridden, with one documented exception (`_master_player_rebuttals.csv`). Since December 2026, studies are scored from searched, quoted sources and need at least 3 scored claims; their `study_prescience_rationale` starts "Evidence rule over". The other studies keep older model scores and need 5. How it works, and how far to trust it: [`docs/prescience-scoring-guide_v2.md`](./docs/prescience-scoring-guide_v2.md).
 - **`prescience_max ≥ 4`** (loose) — flags any study with at least one observation scored 4–5. This is what the `v_studies_with_high_prescience` view filters on, and what the "high-prescience studies" corpus headline refers to.
 - **`prescience_mean ≥ 4.2`** (tight) — the strictest mean threshold.
 
 Pick the surface that fits your question. Exact current counts for all three are in [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md).
 
-### Short-horizon prescience (3-year / 5-year)
+### Short-horizon prescience (3-year / 5-year): frozen
 
-Fixed-window reads sit alongside the holistic verdict. Every gradeable observation is scored at **3 years** and **5 years** after its anchor year, with rolled-up `prescience_3y_enum` / `prescience_5y_enum` study verdicts. Current 3y/5y verdict counts and the per-horizon high/medium/low distribution live in [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md) and the `v_sh_3y_distribution` / `v_sh_5y_distribution` views.
+**These scores are frozen.** They were made in June 2026 by an older method (Perplexity Sonar), without quotations checked against their sources, and no study added or scored since then has them. They are kept as a record. Do not compare them with the overall rating: they use a different scale and lower cutoffs (high at 3.5, medium at 2.0).
+
+For the studies that have them, observations were scored at **3 years** and **5 years** after their anchor year, with rolled-up `prescience_3y_enum` / `prescience_5y_enum` study verdicts. Current 3y/5y verdict counts and the per-horizon high/medium/low distribution live in [`ARCHIVE_STATS.md`](./ARCHIVE_STATS.md) and the `v_sh_3y_distribution` / `v_sh_5y_distribution` views.
 
 The observation-level scores live in `_master_prescience_short_horizon.csv` and are exposed as `v_prescience_sh`, `v_studies_with_sh_verdicts`, `v_observations_with_sh`, `v_sh_3y_distribution`, and `v_sh_5y_distribution`. Sentinel values: `-1` = prefiltered / parse-reject; `-2` = window not elapsed. Both are excluded from verdict means.
 
@@ -126,14 +128,14 @@ Version history: [`CHANGELOG.md`](./CHANGELOG.md) and [`releases/`](./releases/)
 
 | File | Contents |
 |---|---|
-| `_master_studies.csv` | One row per study, including the 3-year and 5-year prescience verdicts |
+| `_master_studies.csv` | One row per study, including the prescience rating and, for some, the frozen 3-year and 5-year verdicts |
 | `_master_observations.csv` | Every structured observation |
 | `_master_entities.csv` · `_master_technologies.csv` | Per-study entity and technology rows |
 | `_master_entity_studies.csv` · `_master_tech_studies.csv` | Entity→study and technology→study bridges |
 | `_known_entities.csv` · `_known_technologies.csv` | Deduplicated entity and technology caches |
 | `_master_codes.csv` | Controlled vocabulary for observation types |
 | `_master_prescience_scores.csv` | Observation-level long-horizon (holistic) scores |
-| `_master_prescience_short_horizon.csv` | Observation-level 3-year and 5-year scores |
+| `_master_prescience_short_horizon.csv` | Observation-level 3-year and 5-year scores, frozen June 2026 |
 | `_master_quotations_prescience.csv` | Scored Kastner press quotations |
 | `_master_player_rebuttals.csv` | Author rebuttals of scorer verdicts |
 | `_master_entity_field_conflicts.csv` | Entity-field conflict audit |
@@ -237,15 +239,15 @@ For a fully pre-built DuckDB database and Parquet exports against these same mas
 
 ### Ingestion and maintenance
 
-Studies are added with the [`archival-ingest`](./_skills/archival-ingest/SKILL.md) skill (v21): one record per title, always the deepest version, and every claim checked against the exact words of its source. The ingest script proposes rows and writes nothing until it is given `--commit`:
+Studies are added with the [`archival-ingest`](./_skills/archival-ingest/SKILL.md) skill (v26): one record per title, always the deepest version, and every claim checked against the exact words of its source. The ingest script proposes rows and writes nothing until it is given `--commit`:
 
 ```bash
-python3 scripts/ingest_harvest_v2.py --work WORK_FOLDER
+python3 scripts/ingest_harvest_v7.py --work WORK_FOLDER
 ```
 
 Every study is audited at three layers: per-study referential integrity (A), CSV write validation (B) and cross-study cache integrity (C).
 
-The masters feed a six-phase rebuild of the companion wiki (`scripts/pipeline_canonical_v11.sh`, phases in `scripts/build/`) and the prescience passes. The skills in [`_skills/`](./_skills/) document each operation:
+The masters feed a six-phase rebuild of the companion wiki (`scripts/pipeline_canonical_v14.sh`, phases in `scripts/build/`) and the prescience passes. The skills in [`_skills/`](./_skills/) document each operation:
 
 | Skill | Purpose |
 |---|---|
@@ -260,7 +262,7 @@ The masters feed a six-phase rebuild of the companion wiki (`scripts/pipeline_ca
 | `local-model-upgrade-gates` | Evaluate a new local model before adopting it |
 | `kastner-github` · `kastner-eod` · `kastner-new-day` | Commit, release and session mechanics |
 
-The skills were written for the maintainer's Perplexity agent and refer to his local paths; adapt them before use elsewhere.
+The skills were written for the maintainer's own agent (Claude since January 2027, Perplexity before) and refer to his local paths; adapt them before use elsewhere.
 
 ## Versions
 

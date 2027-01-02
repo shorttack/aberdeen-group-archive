@@ -4,14 +4,12 @@ description: "Build a longitudinal study for Pete Kastner's Aberdeen archive wit
 license: MIT
 metadata:
   author: pete-kastner
-  version: '1.0'
-  perplexity:
-    connectors:
-      - id: github_mcp_direct
-        reason: Fetches archive masters, alias maps, and voice spec from shorttack/aberdeen-group-archive when the sandbox needs them before dispatching to the Mac.
+  version: '1.1'
 ---
 
 # Build a Kastner Longitudinal Study on the Mac (Hybrid)
+
+> **Who runs this.** Since January 1, 2027, Claude runs the archive, working directly on Pete's Mac. This skill was first written for Perplexity. Where an older passage still says `pc bash -- '...'`, run the command itself; for `pc push` or `pc pull`, copy the file; "sandbox", "workspace" and "bridge" all mean this Mac. Work files go in `~/Archive/Claude-Only/work/`, backups in `~/Archive/Claude-Only/backups/`. `~/Archive/Perplexity_Only/` holds older material: read it, do not add to it. What needs Pete's approval has not changed.
 
 ## When to Use This Skill
 
@@ -27,9 +25,9 @@ Three actors, one deliverable. Never blur their roles.
 
 | Actor | Runtime | Does | Does NOT do |
 |---|---|---|---|
-| **Cloud (you, Perplexity Computer)** | Frontier cloud model | Plan the study; issue task briefs to Mac workers; retrieve external material (web + `kastner-restricted-sources`); assimilate worker outputs; QA before Pete review | Write Kastner-voice prose; touch `_master_*.csv` |
+| **Cloud (you, Claude)** | Frontier cloud model | Plan the study; issue task briefs to Mac workers; retrieve external material (web + `kastner-restricted-sources`); assimilate worker outputs; QA before Pete review | Write Kastner-voice prose; touch `_master_*.csv` |
 | **Ollama on Mac** | `qwen3.6:35b-mlx` (ranked 1st of 5 in the 2026-09-06 bakeoff) | Author the Phase 3 Kastner-voice narrative; run local `kw ask` synthesis; extract long verbatim quotes | Web retrieval; any dossier assembly requiring external material |
-| **Hybrid / PPLX** | PPLX Qwen 3.6 35B via Perplexity Mac app | Bounded interactive reads over a single local file; fallback for `kw ask` when the sandbox blocks localhost; dossier-chunk retrieval | Any writing (Kastner-voice or otherwise); Pass C scoring |
+| **Hybrid / PPLX** (optional; only if Pete runs it) | PPLX Qwen 3.6 35B via Perplexity Mac app | Bounded interactive reads over a single local file; fallback for `kw ask` when the sandbox blocks localhost; dossier-chunk retrieval | Any writing (Kastner-voice or otherwise); Pass C scoring |
 
 **The rule:** Ollama writes. Cloud and PPLX do everything else. If a step doesn't clearly belong to one actor, stop and ask before improvising.
 
@@ -83,19 +81,19 @@ Read Pete's returned `_v2` in full. Verify new `study_id`s resolve; flag unverif
 
 Numbered protocol:
 
-1. **Assemble the write brief.** One markdown file, pushed to `/tmp/write_brief_<TOPIC>_<TIMESTAMP>.md` on the Mac. It contains:
+1. **Assemble the write brief.** One markdown file, saved as `~/Archive/Claude-Only/work/write_brief_<TOPIC>_<TIMESTAMP>.md` on the Mac. It contains:
    - The complete `kastner_voice_prompt_v1.md` text (Ollama has no skill loader)
    - The v2 dossier as the sole factual source
    - The thesis Pete specified
    - Citation-tag rule: `[study-<id>]` inline immediately after each sentence carrying that evidence
    - Explicit "do not invent study_ids" and "do not paraphrase Pete-supplied facts"
    - Target: full-length draft, no length cap unless Pete set one
-2. **Deliver the run command** to Pete (do not attempt to drive Ollama through the bridge — the bridge sandbox cannot reach `localhost:11434`; see the parent skill's `kw ask` caveat). Give him one line:
+2. **Run the writing pass** with Ollama on this Mac, in the background:
    ```bash
-   ollama run qwen3.6:35b-mlx < /tmp/write_brief_<TOPIC>_<TIMESTAMP>.md > /tmp/narrative_<TOPIC>_v1.md
+   ollama run qwen3.6:35b-mlx < ~/Archive/Claude-Only/work/write_brief_<TOPIC>_<TIMESTAMP>.md > ~/Archive/Claude-Only/work/narrative_<TOPIC>_v1.md
    ```
-3. **Wait for Pete to signal completion.** He runs it in Terminal; large narratives may take a long time. Do not poll.
-4. **Assimilate.** Once Pete says it is done, bring `/tmp/narrative_<TOPIC>_v1.md` from the Mac into the sandbox. Then QA against the Ollama-Output Audit Checklist below.
+3. **Wait for it to finish.** Large narratives may take a long time. Do not poll.
+4. **Assimilate.** Read `~/Archive/Claude-Only/work/narrative_<TOPIC>_v1.md`. Then QA against the Ollama-Output Audit Checklist below.
 5. **Convert citations.** Run `references/convert_citations.py` from the parent skill on the inline-tag draft to produce Unicode-superscript numbers and an end `## Citations` section. Do not renumber by hand.
 6. **Share the narrative** as `<TOPIC>_NARRATIVE_v1.md`. Reuse the same `share_file` `name` on rewrites for version history.
 

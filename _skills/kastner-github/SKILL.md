@@ -2,10 +2,12 @@
 name: kastner-github
 description: Operating GitHub for Pete Kastner's Aberdeen archive ecosystem (shorttack org). Use whenever committing files to, reading files from, releasing, or organizing the repos `shorttack/aberdeen-group-archive` (public), `shorttack/kastner-aberdeen-wiki` (public), or `shorttack/kastner-restricted-sources` (private). Codifies the connector path, sandbox-vs-Mac split, the script-delivery protocol, and the specific `gh api` patterns that have actually worked vs. the ones that have repeatedly failed.
 metadata:
-  version: '3'
+  version: '4'
 ---
 
 # Kastner GitHub Operations
+
+> **Who runs this.** Since January 1, 2027, Claude runs the archive, working directly on Pete's Mac. This skill was first written for Perplexity. Where an older passage still says `pc bash -- '...'`, run the command itself; for `pc push` or `pc pull`, copy the file; "sandbox", "workspace" and "bridge" all mean this Mac. Work files go in `~/Archive/Claude-Only/work/`, backups in `~/Archive/Claude-Only/backups/`. `~/Archive/Perplexity_Only/` holds older material: read it, do not add to it. What needs Pete's approval has not changed.
 
 ## Identity and repos
 
@@ -27,12 +29,12 @@ Established 2026-05-26. This is the operating rhythm for Pete's archive work —
 
 ### Session start
 
-1. Read the open worklist items with `scripts/wl_v1.py show` in `~/Archive/aberdeen-group-archive`. Load `kastner-new-day` only when the user names it.
+1. Read the open worklist items with `scripts/wl_v2.py show` in `~/Archive/aberdeen-group-archive`. Load `kastner-new-day` only when the user names it.
 2. Say where things stand and propose one concrete next action.
 
 ### During session
 
-- The worklist is `_master_worklist.csv` plus `_master_sessions.csv`. Change it only with `scripts/wl_v1.py` (`add`, `edit`, `close --note`, `defer`, `drop`), then `scripts/render_worklist_v1.py --write`. `in-process/WORKLIST.md` is a rendered view: never edit it by hand.
+- The worklist is `_master_worklist.csv` plus `_master_sessions.csv`. Change it only with `scripts/wl_v2.py` (`add`, `edit`, `close --note`, `defer`, `drop`), then `scripts/render_worklist_v2.py --write`. `in-process/WORKLIST.md` is a rendered view: never edit it by hand.
 - Version every script (`_v1`, `_v2`) and never overwrite a shipped one.
 - Do not commit during the session. At most one commit per repo per day, made when the user says "end of day" or "ship it".
 - `gh repo edit` settings such as the description are visible to the public. Ask first.
@@ -43,13 +45,13 @@ If Pete says "checkpoint" — push the in-flight changes via the end-of-day batc
 
 ### End of day / end of session
 
-1. Run the close-out with `kastner-eod` (`scripts/eod.sh`). It pulls first, commits and pushes each touched repo once, and checks the result against the remote. Commit `kastner-restricted-sources` first if it changed.
+1. Run the close-out with `kastner-eod` (`scripts/eod_v2.sh`). It pulls first, commits and pushes each touched repo once, and checks the result against the remote. Commit `kastner-restricted-sources` first if it changed.
 2. Before staging, run `kw pending`. Include any uncommitted wiki notes, or name them as left out.
 3. Render the worklist and check it landed. Never report the day closed until this passes:
 
    ```bash
    cd ~/Archive/aberdeen-group-archive
-   /usr/local/bin/python3 scripts/render_worklist_v1.py --write
+   /usr/local/bin/python3 scripts/render_worklist_v2.py --write
    git fetch -q && git diff --quiet origin/main -- _master_worklist.csv _master_sessions.csv in-process/WORKLIST.md && echo "worklist is on origin"
    ```
 
@@ -86,7 +88,7 @@ This pattern is the **end-of-day workhorse**. It produces one clean commit per r
 When creating blobs over ~1 MB, do NOT pass `-f content=`. Encode to base64 in a file and feed via `--input`:
 
 ```bash
-base64 -w0 /home/user/workspace/big_file.csv > /tmp/big.b64
+base64 -w0 ~/Archive/Claude-Only/work/big_file.csv > /tmp/big.b64
 python3 -c "import json; print(json.dumps({'content': open('/tmp/big.b64').read(), 'encoding': 'base64'}))" > /tmp/blob_req.json
 BLOB_SHA=$(gh api --method POST /repos/$REPO/git/blobs --input /tmp/blob_req.json --jq '.sha')
 ```
@@ -134,7 +136,7 @@ The workspace sandbox and Pete's Mac (`scott`) are two different machines:
 
 The Files panel becomes unusable past ~30 artifacts in a session. **Do not deliver scripts via the file panel.** The protocol Pete locked in:
 
-1. Write the script in `/home/user/workspace/`
+1. Write the script in `~/Archive/Claude-Only/work/`
 2. Commit it to `shorttack/aberdeen-group-archive/scripts/<filename>` via `gh api PUT`
 3. Tell Pete to `git pull` in the public clone, then `cp scripts/<filename> /Users/scott/Desktop/Archive/scripts/`
 4. Or, equivalently, drag from the repo on his desktop into `/Archive/scripts/`
@@ -169,7 +171,7 @@ gh api /repos/shorttack/aberdeen-group-archive/git/trees/main?recursive=1 \
 ### Create a new file via API
 
 ```bash
-B64=$(base64 -w0 /home/user/workspace/myfile.py)
+B64=$(base64 -w0 ~/Archive/Claude-Only/work/myfile.py)
 gh api --method PUT /repos/shorttack/aberdeen-group-archive/contents/scripts/myfile_v1.py \
   -f message="Add myfile_v1.py" \
   -f content="$B64"
@@ -179,7 +181,7 @@ gh api --method PUT /repos/shorttack/aberdeen-group-archive/contents/scripts/myf
 
 ```bash
 SHA=$(gh api /repos/shorttack/aberdeen-group-archive/contents/_decisions_log.md --jq '.sha')
-B64=$(base64 -w0 /home/user/workspace/_decisions_log_v2.md)
+B64=$(base64 -w0 ~/Archive/Claude-Only/work/_decisions_log_v2.md)
 gh api --method PUT /repos/shorttack/aberdeen-group-archive/contents/_decisions_log.md \
   -f message="Append v1.5 entry to _decisions_log.md" \
   -f content="$B64" \
@@ -222,7 +224,7 @@ gh api --method DELETE /repos/.../contents/kastner-author/Oracle-Ellison-and-PSK
 **Fix**: write the JSON request body to a file and use `--input`:
 
 ```bash
-B64=$(base64 -w0 /home/user/workspace/big_thing.pdf)
+B64=$(base64 -w0 ~/Archive/Claude-Only/work/big_thing.pdf)
 jq -n --arg msg "Add big_thing.pdf" \
       --arg c "$B64" \
       '{message: $msg, content: $c}' > /tmp/req.json
@@ -242,7 +244,7 @@ SHA=$(echo "$EXISTING" | jq -r '.sha')
 echo "$EXISTING" | jq -r '.content' | base64 -d > /tmp/existing.md
 
 # 2. Append the new entry locally
-cat /home/user/workspace/decisions_log_entry_year_observed_v1.md >> /tmp/existing.md
+cat ~/Archive/Claude-Only/work/decisions_log_entry_year_observed_v1.md >> /tmp/existing.md
 
 # 3. PUT back with the original sha
 B64=$(base64 -w0 /tmp/existing.md)

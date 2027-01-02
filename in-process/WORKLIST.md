@@ -7,7 +7,7 @@
 
 **Current ship state:** End-of-day commit, archive + wiki
 
-**Counts:** 35 open · 0 in progress · 96 done · 2 deferred · 7 dropped
+**Counts:** 36 open · 0 in progress · 96 done · 2 deferred · 7 dropped
 
 ## Next up
 
@@ -21,9 +21,10 @@
 - [ ] **Fix two mislabelled study records** `mislabelled-study-records` — masters · owner agent
 - [ ] **Replace shortened source texts in about 17 studies** `replace-rewritten-source-texts` — masters,internet-archive · owner agent
 
-### P3 — This release (9)
+### P3 — This release (10)
 
 - [ ] **Check wiki summaries for facts the local model added** `check-wiki-summaries-for-added-facts` — wiki · owner agent
+- [ ] **Consolidate FLORIDA material into one place** `consolidate-florida-material` — florida,cleanup · owner agent
 - [ ] **FLORIDA row 191: add the 2013 4–3 Accenture recommendation to DCF-ITN findings, One Model and README** `florida-row-191-add-the-2013-4-3-accenture-recommendation-to` — florida
 - [ ] **Ingest the next batch of Internet Archive finds** `ingest-next-internet-archive-batch` — internet-archive,ingest · owner agent · blocked on rebuilt wiki in place
 - [ ] **Rescore the corrected Blue Monday forecast** `rescore-blue-monday-forecast`
@@ -133,4 +134,4 @@ Decisions log: `src WORKLIST.md L565-L572`
 - [x] 4a. Fix the pub_year date parser in `01_load_csvs_v2.py` `fix-the-pubyear-date-parser-in-01loadcsvsv2.py` — done 2026-12-24
 - [x] 4b. Full filename-vs-text year audit ("choice b" from v6 review) `full-filename-vs-text-year-audit-choice-b-from-v6-review` — done 2026-12-24
 
-_Rendered 2027-01-02T01:35Z by render_worklist_v2.py_
+_Rendered 2027-01-02T01:37Z by render_worklist_v2.py_
